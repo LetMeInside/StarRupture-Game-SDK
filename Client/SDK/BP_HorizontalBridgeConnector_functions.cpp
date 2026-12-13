@@ -29,7 +29,7 @@ void ABP_HorizontalBridgeConnector_C::GetBuildingMeshes(class UMeshComponent** M
 
 	Params::BP_HorizontalBridgeConnector_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridgeConnector_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridgeConnector_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_HorizontalBridgeConnector_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

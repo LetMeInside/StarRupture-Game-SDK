@@ -34,7 +34,7 @@ void UAnimationBudgetBlueprintLibrary::EnableAnimationBudget(class UObject* Worl
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "AnimationBudgetBlueprintLibrary", "EnableAnimationBudget"))
+	if (InSDKUtils::CanCall(Func, "AnimationBudgetBlueprintLibrary", "EnableAnimationBudget", SDK_PARMS_SIZE(Params::AnimationBudgetBlueprintLibrary_EnableAnimationBudget, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ void UAnimationBudgetBlueprintLibrary::SetAnimationBudgetParameters(class UObjec
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InParameters = std::move(InParameters);
 
-	if (InSDKUtils::CanCall(Func, "AnimationBudgetBlueprintLibrary", "SetAnimationBudgetParameters"))
+	if (InSDKUtils::CanCall(Func, "AnimationBudgetBlueprintLibrary", "SetAnimationBudgetParameters", SDK_PARMS_SIZE(Params::AnimationBudgetBlueprintLibrary_SetAnimationBudgetParameters, InParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ void USkeletalMeshComponentBudgeted::SetAutoRegisterWithBudgetAllocator(bool bIn
 
 	Parms.bInAutoRegisterWithBudgetAllocator = bInAutoRegisterWithBudgetAllocator;
 
-	if (InSDKUtils::CanCall(Func, "SkeletalMeshComponentBudgeted", "SetAutoRegisterWithBudgetAllocator"))
+	if (InSDKUtils::CanCall(Func, "SkeletalMeshComponentBudgeted", "SetAutoRegisterWithBudgetAllocator", SDK_PARMS_SIZE(Params::SkeletalMeshComponentBudgeted_SetAutoRegisterWithBudgetAllocator, bInAutoRegisterWithBudgetAllocator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

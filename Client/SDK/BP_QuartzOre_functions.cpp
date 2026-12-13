@@ -24,7 +24,7 @@ void ABP_QuartzOre_C::BP_OnSpawnedWithResourceDepleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSpawnedWithResourceDepleted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "BP_OnSpawnedWithResourceDepleted"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "BP_OnSpawnedWithResourceDepleted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_QuartzOre_C::ExecuteUbergraph_BP_QuartzOre(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "ExecuteUbergraph_BP_QuartzOre"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "ExecuteUbergraph_BP_QuartzOre", SDK_PARMS_SIZE(Params::BP_QuartzOre_C_ExecuteUbergraph_BP_QuartzOre, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void ABP_QuartzOre_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "OnResourceDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "OnResourceDepletedCosmeticsStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_QuartzOre_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_QuartzOre_C::SetAllStaticMeshesToHidden()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAllStaticMeshesToHidden", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "SetAllStaticMeshesToHidden"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "SetAllStaticMeshesToHidden", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_QuartzOre_C::SetAllStaticMeshesToVisible()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAllStaticMeshesToVisible", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "SetAllStaticMeshesToVisible"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "SetAllStaticMeshesToVisible", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_QuartzOre_C::SetupAndProcessDissolveForAllStaticMeshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupAndProcessDissolveForAllStaticMeshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "SetupAndProcessDissolveForAllStaticMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "SetupAndProcessDissolveForAllStaticMeshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void ABP_QuartzOre_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -150,7 +150,7 @@ void ABP_QuartzOre_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_QuartzOre_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

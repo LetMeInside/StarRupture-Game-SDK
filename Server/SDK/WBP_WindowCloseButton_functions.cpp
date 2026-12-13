@@ -24,7 +24,7 @@ void UWBP_WindowCloseButton_C::OnButtonClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnButtonClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "OnButtonClicked"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "OnButtonClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_WindowCloseButton_C::ExecuteUbergraph_WBP_WindowCloseButton(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "ExecuteUbergraph_WBP_WindowCloseButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "ExecuteUbergraph_WBP_WindowCloseButton", SDK_PARMS_SIZE(Params::WBP_WindowCloseButton_C_ExecuteUbergraph_WBP_WindowCloseButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void UWBP_WindowCloseButton_C::CustomEvent_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_2", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent_2"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent_2", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UWBP_WindowCloseButton_C::CustomEvent_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_1", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent_1"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent_1", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void UWBP_WindowCloseButton_C::CustomEvent_0()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent_0", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent_0"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent_0", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void UWBP_WindowCloseButton_C::CustomEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "CustomEvent", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void UWBP_WindowCloseButton_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_WindowCloseButton_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

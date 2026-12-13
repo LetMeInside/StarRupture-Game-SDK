@@ -26,7 +26,7 @@ void UMeshTopologySelectionMechanicProperties::InvertSelection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshTopologySelectionMechanicProperties", "InvertSelection");
 
-	if (InSDKUtils::CanCall(Func, "MeshTopologySelectionMechanicProperties", "InvertSelection"))
+	if (InSDKUtils::CanCall(Func, "MeshTopologySelectionMechanicProperties", "InvertSelection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -48,7 +48,7 @@ void UMeshTopologySelectionMechanicProperties::SelectAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshTopologySelectionMechanicProperties", "SelectAll");
 
-	if (InSDKUtils::CanCall(Func, "MeshTopologySelectionMechanicProperties", "SelectAll"))
+	if (InSDKUtils::CanCall(Func, "MeshTopologySelectionMechanicProperties", "SelectAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -76,7 +76,7 @@ void UOctreeDynamicMeshComponent::SetDynamicMesh(class UDynamicMesh* NewMesh)
 
 	Parms.NewMesh = NewMesh;
 
-	if (InSDKUtils::CanCall(Func, "OctreeDynamicMeshComponent", "SetDynamicMesh"))
+	if (InSDKUtils::CanCall(Func, "OctreeDynamicMeshComponent", "SetDynamicMesh", SDK_PARMS_SIZE(Params::OctreeDynamicMeshComponent_SetDynamicMesh, NewMesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -113,7 +113,7 @@ int32 ULineSetComponent::AddLines(const TArray<struct FVector>& InStart, const T
 	Parms.InThickness = InThickness;
 	Parms.InDepthBias = InDepthBias;
 
-	if (InSDKUtils::CanCall(Func, "LineSetComponent", "AddLines"))
+	if (InSDKUtils::CanCall(Func, "LineSetComponent", "AddLines", SDK_PARMS_SIZE(Params::LineSetComponent_AddLines, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -137,7 +137,7 @@ void ULineSetComponent::Clear()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LineSetComponent", "Clear");
 
-	if (InSDKUtils::CanCall(Func, "LineSetComponent", "Clear"))
+	if (InSDKUtils::CanCall(Func, "LineSetComponent", "Clear", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -165,7 +165,7 @@ void ULineSetComponent::SetLineMaterial(class UMaterialInterface* InLineMaterial
 
 	Parms.InLineMaterial = InLineMaterial;
 
-	if (InSDKUtils::CanCall(Func, "LineSetComponent", "SetLineMaterial"))
+	if (InSDKUtils::CanCall(Func, "LineSetComponent", "SetLineMaterial", SDK_PARMS_SIZE(Params::LineSetComponent_SetLineMaterial, InLineMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ class ULineSetComponent* UPreviewGeometry::AddLineSet(const class FString& LineS
 
 	Parms.LineSetIdentifier = std::move(LineSetIdentifier);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "AddLineSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "AddLineSet", SDK_PARMS_SIZE(Params::PreviewGeometry_AddLineSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -225,7 +225,7 @@ class UPointSetComponent* UPreviewGeometry::AddPointSet(const class FString& Poi
 
 	Parms.PointSetIdentifier = std::move(PointSetIdentifier);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "AddPointSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "AddPointSet", SDK_PARMS_SIZE(Params::PreviewGeometry_AddPointSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ class UTriangleSetComponent* UPreviewGeometry::AddTriangleSet(const class FStrin
 
 	Parms.TriangleSetIdentifier = std::move(TriangleSetIdentifier);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "AddTriangleSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "AddTriangleSet", SDK_PARMS_SIZE(Params::PreviewGeometry_AddTriangleSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -288,7 +288,7 @@ void UPreviewGeometry::CreateInWorld(class UWorld* World, const struct FTransfor
 	Parms.World = World;
 	Parms.WithTransform = std::move(WithTransform);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "CreateInWorld"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "CreateInWorld", SDK_PARMS_SIZE(Params::PreviewGeometry_CreateInWorld, WithTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ void UPreviewGeometry::Disconnect()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PreviewGeometry", "Disconnect");
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "Disconnect"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "Disconnect", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -339,7 +339,7 @@ class ULineSetComponent* UPreviewGeometry::FindLineSet(const class FString& Line
 
 	Parms.LineSetIdentifier = std::move(LineSetIdentifier);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "FindLineSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "FindLineSet", SDK_PARMS_SIZE(Params::PreviewGeometry_FindLineSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ class UPointSetComponent* UPreviewGeometry::FindPointSet(const class FString& Po
 
 	Parms.PointSetIdentifier = std::move(PointSetIdentifier);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "FindPointSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "FindPointSet", SDK_PARMS_SIZE(Params::PreviewGeometry_FindPointSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -401,7 +401,7 @@ class UTriangleSetComponent* UPreviewGeometry::FindTriangleSet(const class FStri
 
 	Parms.TriangleSetIdentifier = std::move(TriangleSetIdentifier);
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "FindTriangleSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "FindTriangleSet", SDK_PARMS_SIZE(Params::PreviewGeometry_FindTriangleSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -431,7 +431,7 @@ void UPreviewGeometry::RemoveAllLineSets(bool bDestroy)
 
 	Parms.bDestroy = bDestroy;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveAllLineSets"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveAllLineSets", SDK_PARMS_SIZE(Params::PreviewGeometry_RemoveAllLineSets, bDestroy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -459,7 +459,7 @@ void UPreviewGeometry::RemoveAllPointSets(bool bDestroy)
 
 	Parms.bDestroy = bDestroy;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveAllPointSets"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveAllPointSets", SDK_PARMS_SIZE(Params::PreviewGeometry_RemoveAllPointSets, bDestroy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -487,7 +487,7 @@ void UPreviewGeometry::RemoveAllTriangleSets(bool bDestroy)
 
 	Parms.bDestroy = bDestroy;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveAllTriangleSets"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveAllTriangleSets", SDK_PARMS_SIZE(Params::PreviewGeometry_RemoveAllTriangleSets, bDestroy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -518,7 +518,7 @@ bool UPreviewGeometry::RemoveLineSet(const class FString& LineSetIdentifier, boo
 	Parms.LineSetIdentifier = std::move(LineSetIdentifier);
 	Parms.bDestroy = bDestroy;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveLineSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveLineSet", SDK_PARMS_SIZE(Params::PreviewGeometry_RemoveLineSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -551,7 +551,7 @@ bool UPreviewGeometry::RemovePointSet(const class FString& PointSetIdentifier, b
 	Parms.PointSetIdentifier = std::move(PointSetIdentifier);
 	Parms.bDestroy = bDestroy;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemovePointSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemovePointSet", SDK_PARMS_SIZE(Params::PreviewGeometry_RemovePointSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -584,7 +584,7 @@ bool UPreviewGeometry::RemoveTriangleSet(const class FString& TriangleSetIdentif
 	Parms.TriangleSetIdentifier = std::move(TriangleSetIdentifier);
 	Parms.bDestroy = bDestroy;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveTriangleSet"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "RemoveTriangleSet", SDK_PARMS_SIZE(Params::PreviewGeometry_RemoveTriangleSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -614,7 +614,7 @@ void UPreviewGeometry::SetAllLineSetsMaterial(class UMaterialInterface* Material
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetAllLineSetsMaterial"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetAllLineSetsMaterial", SDK_PARMS_SIZE(Params::PreviewGeometry_SetAllLineSetsMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -642,7 +642,7 @@ void UPreviewGeometry::SetAllPointSetsMaterial(class UMaterialInterface* Materia
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetAllPointSetsMaterial"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetAllPointSetsMaterial", SDK_PARMS_SIZE(Params::PreviewGeometry_SetAllPointSetsMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -673,7 +673,7 @@ bool UPreviewGeometry::SetLineSetMaterial(const class FString& LineSetIdentifier
 	Parms.LineSetIdentifier = std::move(LineSetIdentifier);
 	Parms.NewMaterial = NewMaterial;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetLineSetMaterial"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetLineSetMaterial", SDK_PARMS_SIZE(Params::PreviewGeometry_SetLineSetMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -706,7 +706,7 @@ bool UPreviewGeometry::SetLineSetVisibility(const class FString& LineSetIdentifi
 	Parms.LineSetIdentifier = std::move(LineSetIdentifier);
 	Parms.bVisible = bVisible;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetLineSetVisibility"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetLineSetVisibility", SDK_PARMS_SIZE(Params::PreviewGeometry_SetLineSetVisibility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -739,7 +739,7 @@ bool UPreviewGeometry::SetPointSetMaterial(const class FString& PointSetIdentifi
 	Parms.PointSetIdentifier = std::move(PointSetIdentifier);
 	Parms.NewMaterial = NewMaterial;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetPointSetMaterial"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetPointSetMaterial", SDK_PARMS_SIZE(Params::PreviewGeometry_SetPointSetMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -772,7 +772,7 @@ bool UPreviewGeometry::SetPointSetVisibility(const class FString& PointSetIdenti
 	Parms.PointSetIdentifier = std::move(PointSetIdentifier);
 	Parms.bVisible = bVisible;
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetPointSetVisibility"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "SetPointSetVisibility", SDK_PARMS_SIZE(Params::PreviewGeometry_SetPointSetVisibility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -800,7 +800,7 @@ class APreviewGeometryActor* UPreviewGeometry::GetActor() const
 
 	Params::PreviewGeometry_GetActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "GetActor"))
+	if (InSDKUtils::CanCall(Func, "PreviewGeometry", "GetActor", SDK_PARMS_SIZE(Params::PreviewGeometry_GetActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -837,7 +837,7 @@ int32 UPointSetComponent::AddPoints(const TArray<struct FVector>& Positions, con
 	Parms.InSize = InSize;
 	Parms.InDepthBias = InDepthBias;
 
-	if (InSDKUtils::CanCall(Func, "PointSetComponent", "AddPoints"))
+	if (InSDKUtils::CanCall(Func, "PointSetComponent", "AddPoints", SDK_PARMS_SIZE(Params::PointSetComponent_AddPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -861,7 +861,7 @@ void UPointSetComponent::Clear()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PointSetComponent", "Clear");
 
-	if (InSDKUtils::CanCall(Func, "PointSetComponent", "Clear"))
+	if (InSDKUtils::CanCall(Func, "PointSetComponent", "Clear", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -889,7 +889,7 @@ void UPointSetComponent::SetPointMaterial(class UMaterialInterface* InPointMater
 
 	Parms.InPointMaterial = InPointMaterial;
 
-	if (InSDKUtils::CanCall(Func, "PointSetComponent", "SetPointMaterial"))
+	if (InSDKUtils::CanCall(Func, "PointSetComponent", "SetPointMaterial", SDK_PARMS_SIZE(Params::PointSetComponent_SetPointMaterial, InPointMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -918,7 +918,7 @@ struct FCreateMaterialObjectResult UModelingObjectsCreationAPI::CreateMaterialOb
 
 	Parms.CreateMaterialParams = std::move(CreateMaterialParams);
 
-	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateMaterialObject"))
+	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateMaterialObject", SDK_PARMS_SIZE(Params::ModelingObjectsCreationAPI_CreateMaterialObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -949,7 +949,7 @@ struct FCreateMeshObjectResult UModelingObjectsCreationAPI::CreateMeshObject(con
 
 	Parms.CreateMeshParams = std::move(CreateMeshParams);
 
-	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateMeshObject"))
+	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateMeshObject", SDK_PARMS_SIZE(Params::ModelingObjectsCreationAPI_CreateMeshObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -980,7 +980,7 @@ struct FCreateActorResult UModelingObjectsCreationAPI::CreateNewActor(const stru
 
 	Parms.CreateActorParams = std::move(CreateActorParams);
 
-	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateNewActor"))
+	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateNewActor", SDK_PARMS_SIZE(Params::ModelingObjectsCreationAPI_CreateNewActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1011,7 +1011,7 @@ struct FCreateComponentResult UModelingObjectsCreationAPI::CreateNewComponentOnA
 
 	Parms.CreateComponentParams = std::move(CreateComponentParams);
 
-	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateNewComponentOnActor"))
+	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateNewComponentOnActor", SDK_PARMS_SIZE(Params::ModelingObjectsCreationAPI_CreateNewComponentOnActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1042,7 +1042,7 @@ struct FCreateTextureObjectResult UModelingObjectsCreationAPI::CreateTextureObje
 
 	Parms.CreateTexParams = std::move(CreateTexParams);
 
-	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateTextureObject"))
+	if (InSDKUtils::CanCall(Func, "ModelingObjectsCreationAPI", "CreateTextureObject", SDK_PARMS_SIZE(Params::ModelingObjectsCreationAPI_CreateTextureObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1070,7 +1070,7 @@ const TArray<class FString> UCreateMeshObjectTypeProperties::GetOutputTypeNamesF
 
 	Params::CreateMeshObjectTypeProperties_GetOutputTypeNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreateMeshObjectTypeProperties", "GetOutputTypeNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "CreateMeshObjectTypeProperties", "GetOutputTypeNamesFunc", SDK_PARMS_SIZE(Params::CreateMeshObjectTypeProperties_GetOutputTypeNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1098,7 +1098,7 @@ ECreateObjectTypeHint UCreateMeshObjectTypeProperties::GetCurrentCreateMeshType(
 
 	Params::CreateMeshObjectTypeProperties_GetCurrentCreateMeshType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreateMeshObjectTypeProperties", "GetCurrentCreateMeshType"))
+	if (InSDKUtils::CanCall(Func, "CreateMeshObjectTypeProperties", "GetCurrentCreateMeshType", SDK_PARMS_SIZE(Params::CreateMeshObjectTypeProperties_GetCurrentCreateMeshType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1126,7 +1126,7 @@ bool UCreateMeshObjectTypeProperties::ShouldShowPropertySet() const
 
 	Params::CreateMeshObjectTypeProperties_ShouldShowPropertySet Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreateMeshObjectTypeProperties", "ShouldShowPropertySet"))
+	if (InSDKUtils::CanCall(Func, "CreateMeshObjectTypeProperties", "ShouldShowPropertySet", SDK_PARMS_SIZE(Params::CreateMeshObjectTypeProperties_ShouldShowPropertySet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1154,7 +1154,7 @@ TArray<class FString> UPolygroupLayersProperties::GetGroupLayersFunc()
 
 	Params::PolygroupLayersProperties_GetGroupLayersFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PolygroupLayersProperties", "GetGroupLayersFunc"))
+	if (InSDKUtils::CanCall(Func, "PolygroupLayersProperties", "GetGroupLayersFunc", SDK_PARMS_SIZE(Params::PolygroupLayersProperties_GetGroupLayersFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1182,7 +1182,7 @@ TArray<class FString> UWeightMapSetProperties::GetWeightMapsFunc()
 
 	Params::WeightMapSetProperties_GetWeightMapsFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WeightMapSetProperties", "GetWeightMapsFunc"))
+	if (InSDKUtils::CanCall(Func, "WeightMapSetProperties", "GetWeightMapsFunc", SDK_PARMS_SIZE(Params::WeightMapSetProperties_GetWeightMapsFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

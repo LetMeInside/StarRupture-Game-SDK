@@ -24,7 +24,7 @@ void ABP_PackageSender_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_PackageSender_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_PackageSender_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_PackageSender_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_PackageSender_C::PostPlayBuildingEffect(bool bWasBuildingEffectPlayed_P
 
 	Parms.bWasBuildingEffectPlayed_PostPlayBuildingEffect = bWasBuildingEffectPlayed_PostPlayBuildingEffect;
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_PackageSender_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed_PostPlayBuildingEffect)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void ABP_PackageSender_C::OnItemsSent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemsSent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "OnItemsSent"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "OnItemsSent", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -129,7 +129,7 @@ void ABP_PackageSender_C::Get_Meshes(class USceneComponent* Static, class UScene
 	Parms.Static = Static;
 	Parms.Dynamic = Dynamic;
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_PackageSender_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -153,7 +153,7 @@ void ABP_PackageSender_C::ExecuteUbergraph_BP_PackageSender(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "ExecuteUbergraph_BP_PackageSender"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "ExecuteUbergraph_BP_PackageSender", SDK_PARMS_SIZE(Params::BP_PackageSender_C_ExecuteUbergraph_BP_PackageSender, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -168,7 +168,7 @@ void ABP_PackageSender_C::Drone_start()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Drone_start", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Drone_start"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Drone_start", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -183,7 +183,7 @@ void ABP_PackageSender_C::Door_Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Door_Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Door_Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Door_Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -198,7 +198,7 @@ void ABP_PackageSender_C::Door_Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Door_Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Door_Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageSender_C", "Door_Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

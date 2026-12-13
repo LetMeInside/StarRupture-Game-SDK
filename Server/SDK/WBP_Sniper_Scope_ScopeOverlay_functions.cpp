@@ -24,7 +24,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::UpdateOverlayColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateOverlayColors", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "UpdateOverlayColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "UpdateOverlayColors", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::UpdateCrosshairSpread(double Delta_Second
 
 	Parms.Delta_Seconds = Delta_Seconds;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "UpdateCrosshairSpread"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "UpdateCrosshairSpread", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_UpdateCrosshairSpread, Delta_Seconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -68,7 +68,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::Tick(const struct FGeometry& MyGeometry_T
 	Parms.MyGeometry_Tick = std::move(MyGeometry_Tick);
 	Parms.InDeltaTime_Tick = InDeltaTime_Tick;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Tick"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Tick", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_Tick, InDeltaTime_Tick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::PawnChanged(class APawn* OldPawn, class A
 	Parms.OldPawn = OldPawn;
 	Parms.NewPawn = NewPawn;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "PawnChanged"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "PawnChanged", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_PawnChanged, NewPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -112,7 +112,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::OnTagRemoved_9D08466543D5D2C4AC0E5AB4CA70
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "OnTagRemoved_9D08466543D5D2C4AC0E5AB4CA70AAC6"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "OnTagRemoved_9D08466543D5D2C4AC0E5AB4CA70AAC6", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_OnTagRemoved_9D08466543D5D2C4AC0E5AB4CA70AAC6, Tag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -133,7 +133,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::OnTagAdded_9D08466543D5D2C4AC0E5AB4CA70AA
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "OnTagAdded_9D08466543D5D2C4AC0E5AB4CA70AAC6"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "OnTagAdded_9D08466543D5D2C4AC0E5AB4CA70AAC6", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_OnTagAdded_9D08466543D5D2C4AC0E5AB4CA70AAC6, Tag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -152,7 +152,7 @@ struct FSlateBrush UWBP_Sniper_Scope_ScopeOverlay_C::Get_ScopeOverlay_Brush()
 
 	Params::WBP_Sniper_Scope_ScopeOverlay_C_Get_ScopeOverlay_Brush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Get_ScopeOverlay_Brush"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Get_ScopeOverlay_Brush", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_Get_ScopeOverlay_Brush, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -175,7 +175,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::ExecuteUbergraph_WBP_Sniper_Scope_ScopeOv
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "ExecuteUbergraph_WBP_Sniper_Scope_ScopeOverlay"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "ExecuteUbergraph_WBP_Sniper_Scope_ScopeOverlay", SDK_PARMS_SIZE(Params::WBP_Sniper_Scope_ScopeOverlay_C_ExecuteUbergraph_WBP_Sniper_Scope_ScopeOverlay, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -190,7 +190,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Destruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Destruct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -205,7 +205,7 @@ void UWBP_Sniper_Scope_ScopeOverlay_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_Sniper_Scope_ScopeOverlay_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -32,7 +32,7 @@ void AMediaPlate::SetHoldoutCompositeEnabled(bool bInEnabled)
 
 	Parms.bInEnabled = bInEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlate", "SetHoldoutCompositeEnabled"))
+	if (InSDKUtils::CanCall(Func, "MediaPlate", "SetHoldoutCompositeEnabled", SDK_PARMS_SIZE(Params::MediaPlate_SetHoldoutCompositeEnabled, bInEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ bool AMediaPlate::IsHoldoutCompositeEnabled() const
 
 	Params::MediaPlate_IsHoldoutCompositeEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlate", "IsHoldoutCompositeEnabled"))
+	if (InSDKUtils::CanCall(Func, "MediaPlate", "IsHoldoutCompositeEnabled", SDK_PARMS_SIZE(Params::MediaPlate_IsHoldoutCompositeEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UMediaPlateComponent::Close()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "Close");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Close"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Close", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -108,7 +108,7 @@ float UMediaPlateComponent::GetLetterboxAspectRatio()
 
 	Params::MediaPlateComponent_GetLetterboxAspectRatio Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetLetterboxAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetLetterboxAspectRatio", SDK_PARMS_SIZE(Params::MediaPlateComponent_GetLetterboxAspectRatio, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -136,7 +136,7 @@ bool UMediaPlateComponent::GetLoop()
 
 	Params::MediaPlateComponent_GetLoop Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetLoop"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetLoop", SDK_PARMS_SIZE(Params::MediaPlateComponent_GetLoop, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ class UMediaPlayer* UMediaPlateComponent::GetMediaPlayer()
 
 	Params::MediaPlateComponent_GetMediaPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetMediaPlayer", SDK_PARMS_SIZE(Params::MediaPlateComponent_GetMediaPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -195,7 +195,7 @@ class UMediaTexture* UMediaPlateComponent::GetMediaTexture(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetMediaTexture"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetMediaTexture", SDK_PARMS_SIZE(Params::MediaPlateComponent_GetMediaTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -223,7 +223,7 @@ bool UMediaPlateComponent::Next()
 
 	Params::MediaPlateComponent_Next Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Next"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Next", SDK_PARMS_SIZE(Params::MediaPlateComponent_Next, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -247,7 +247,7 @@ void UMediaPlateComponent::OnMediaEnd()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "OnMediaEnd");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaEnd"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaEnd", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -275,7 +275,7 @@ void UMediaPlateComponent::OnMediaOpened(const class FString& DeviceUrl)
 
 	Parms.DeviceUrl = std::move(DeviceUrl);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaOpened"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaOpened", SDK_PARMS_SIZE(Params::MediaPlateComponent_OnMediaOpened, DeviceUrl)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -297,7 +297,7 @@ void UMediaPlateComponent::OnMediaResumed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "OnMediaResumed");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaResumed"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaResumed", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -319,7 +319,7 @@ void UMediaPlateComponent::OnMediaSuspended()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "OnMediaSuspended");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaSuspended"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OnMediaSuspended", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -341,7 +341,7 @@ void UMediaPlateComponent::Open()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "Open");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Open"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Open", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -376,7 +376,7 @@ void UMediaPlateComponent::OpenLatent(const class UObject* InWorldContextObject,
 	Parms.InTimeout = InTimeout;
 	Parms.bInWaitForTexture = bInWaitForTexture;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OpenLatent"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "OpenLatent", SDK_PARMS_SIZE(Params::MediaPlateComponent_OpenLatent, bOutSuccess)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -401,7 +401,7 @@ void UMediaPlateComponent::Pause()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "Pause");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Pause"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Pause", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -423,7 +423,7 @@ void UMediaPlateComponent::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlateComponent", "Play");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Play"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Play", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -449,7 +449,7 @@ bool UMediaPlateComponent::Previous()
 
 	Params::MediaPlateComponent_Previous Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Previous"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Previous", SDK_PARMS_SIZE(Params::MediaPlateComponent_Previous, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -477,7 +477,7 @@ bool UMediaPlateComponent::Rewind()
 
 	Params::MediaPlateComponent_Rewind Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Rewind"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Rewind", SDK_PARMS_SIZE(Params::MediaPlateComponent_Rewind, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -508,7 +508,7 @@ bool UMediaPlateComponent::Seek(const struct FTimespan& Time)
 
 	Parms.Time = std::move(Time);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Seek"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "Seek", SDK_PARMS_SIZE(Params::MediaPlateComponent_Seek, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -538,7 +538,7 @@ void UMediaPlateComponent::SelectExternalMedia(const class FString& InFilePath)
 
 	Parms.InFilePath = std::move(InFilePath);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SelectExternalMedia"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SelectExternalMedia", SDK_PARMS_SIZE(Params::MediaPlateComponent_SelectExternalMedia, InFilePath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -566,7 +566,7 @@ void UMediaPlateComponent::SelectMediaPlaylistAsset(const class UMediaPlaylist* 
 
 	Parms.InMediaPlaylist = InMediaPlaylist;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SelectMediaPlaylistAsset"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SelectMediaPlaylistAsset", SDK_PARMS_SIZE(Params::MediaPlateComponent_SelectMediaPlaylistAsset, InMediaPlaylist)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -594,7 +594,7 @@ void UMediaPlateComponent::SelectMediaSourceAsset(const class UMediaSource* InMe
 
 	Parms.InMediaSource = InMediaSource;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SelectMediaSourceAsset"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SelectMediaSourceAsset", SDK_PARMS_SIZE(Params::MediaPlateComponent_SelectMediaSourceAsset, InMediaSource)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -622,7 +622,7 @@ void UMediaPlateComponent::SetEnableAudio(bool bInEnableAudio)
 
 	Parms.bInEnableAudio = bInEnableAudio;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetEnableAudio"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetEnableAudio", SDK_PARMS_SIZE(Params::MediaPlateComponent_SetEnableAudio, bInEnableAudio)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -650,7 +650,7 @@ void UMediaPlateComponent::SetIsAspectRatioAuto(bool bInIsAspectRatioAuto)
 
 	Parms.bInIsAspectRatioAuto = bInIsAspectRatioAuto;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetIsAspectRatioAuto"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetIsAspectRatioAuto", SDK_PARMS_SIZE(Params::MediaPlateComponent_SetIsAspectRatioAuto, bInIsAspectRatioAuto)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -678,7 +678,7 @@ void UMediaPlateComponent::SetLetterboxAspectRatio(float AspectRatio)
 
 	Parms.AspectRatio = AspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetLetterboxAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetLetterboxAspectRatio", SDK_PARMS_SIZE(Params::MediaPlateComponent_SetLetterboxAspectRatio, AspectRatio)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -706,7 +706,7 @@ void UMediaPlateComponent::SetLoop(bool bInLoop)
 
 	Parms.bInLoop = bInLoop;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetLoop"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetLoop", SDK_PARMS_SIZE(Params::MediaPlateComponent_SetLoop, bInLoop)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -734,7 +734,7 @@ void UMediaPlateComponent::SetMeshRange(const struct FVector2D& InMeshRange)
 
 	Parms.InMeshRange = std::move(InMeshRange);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetMeshRange"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetMeshRange", SDK_PARMS_SIZE(Params::MediaPlateComponent_SetMeshRange, InMeshRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -762,7 +762,7 @@ void UMediaPlateComponent::SetPlayOnlyWhenVisible(bool bInPlayOnlyWhenVisible)
 
 	Parms.bInPlayOnlyWhenVisible = bInPlayOnlyWhenVisible;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetPlayOnlyWhenVisible"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "SetPlayOnlyWhenVisible", SDK_PARMS_SIZE(Params::MediaPlateComponent_SetPlayOnlyWhenVisible, bInPlayOnlyWhenVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -788,7 +788,7 @@ bool UMediaPlateComponent::GetIsAspectRatioAuto() const
 
 	Params::MediaPlateComponent_GetIsAspectRatioAuto Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetIsAspectRatioAuto"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetIsAspectRatioAuto", SDK_PARMS_SIZE(Params::MediaPlateComponent_GetIsAspectRatioAuto, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -816,7 +816,7 @@ struct FVector2D UMediaPlateComponent::GetMeshRange() const
 
 	Params::MediaPlateComponent_GetMeshRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetMeshRange"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "GetMeshRange", SDK_PARMS_SIZE(Params::MediaPlateComponent_GetMeshRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -847,7 +847,7 @@ bool UMediaPlateComponent::IsEventStateChangeAllowed(EMediaPlateEventState InReq
 
 	Parms.InRequestEventState = InRequestEventState;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "IsEventStateChangeAllowed"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "IsEventStateChangeAllowed", SDK_PARMS_SIZE(Params::MediaPlateComponent_IsEventStateChangeAllowed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -875,7 +875,7 @@ bool UMediaPlateComponent::IsMediaPlatePlaying() const
 
 	Params::MediaPlateComponent_IsMediaPlatePlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "IsMediaPlatePlaying"))
+	if (InSDKUtils::CanCall(Func, "MediaPlateComponent", "IsMediaPlatePlaying", SDK_PARMS_SIZE(Params::MediaPlateComponent_IsMediaPlatePlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

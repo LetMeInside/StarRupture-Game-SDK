@@ -30,7 +30,7 @@ void UGA_ZiplineTravelStarted_C::ExecuteUbergraph_GA_ZiplineTravelStarted(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "ExecuteUbergraph_GA_ZiplineTravelStarted"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "ExecuteUbergraph_GA_ZiplineTravelStarted", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_ExecuteUbergraph_GA_ZiplineTravelStarted, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_ZiplineTravelStarted_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UGA_ZiplineTravelStarted_C::OnCancelled_F088488449056A4F888E89BCB4C129EB(cl
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnCancelled_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnCancelled_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnCancelled_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UGA_ZiplineTravelStarted_C::OnFppMontageBlendOut_F088488449056A4F888E89BCB4
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageBlendOut_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageBlendOut_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnFppMontageBlendOut_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UGA_ZiplineTravelStarted_C::OnFppMontageEnded_F088488449056A4F888E89BCB4C12
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageEnded_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageEnded_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnFppMontageEnded_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void UGA_ZiplineTravelStarted_C::OnFppMontageNotifyBegin_F088488449056A4F888E89B
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageNotifyBegin_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageNotifyBegin_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnFppMontageNotifyBegin_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void UGA_ZiplineTravelStarted_C::OnFppMontageNotifyEnd_F088488449056A4F888E89BCB
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageNotifyEnd_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnFppMontageNotifyEnd_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnFppMontageNotifyEnd_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -171,7 +171,7 @@ void UGA_ZiplineTravelStarted_C::OnInterrupted_F088488449056A4F888E89BCB4C129EB(
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnInterrupted_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnInterrupted_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnInterrupted_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -192,7 +192,7 @@ void UGA_ZiplineTravelStarted_C::OnNotLocallyControlledTppMontageBlendOut_F08848
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnNotLocallyControlledTppMontageBlendOut_F088488449056A4F888E89BCB4C129EB"))
+	if (InSDKUtils::CanCall(Func, "GA_ZiplineTravelStarted_C", "OnNotLocallyControlledTppMontageBlendOut_F088488449056A4F888E89BCB4C129EB", SDK_PARMS_SIZE(Params::GA_ZiplineTravelStarted_C_OnNotLocallyControlledTppMontageBlendOut_F088488449056A4F888E89BCB4C129EB, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

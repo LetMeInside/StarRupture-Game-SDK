@@ -33,7 +33,7 @@ float USoundUtilitiesBPFunctionLibrary::ConvertDecibelsToLinear(const float InDe
 
 	Parms.InDecibels = InDecibels;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "ConvertDecibelsToLinear"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "ConvertDecibelsToLinear", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_ConvertDecibelsToLinear, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ float USoundUtilitiesBPFunctionLibrary::ConvertLinearToDecibels(const float InLi
 	Parms.InLinear = InLinear;
 	Parms.InFloor = InFloor;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "ConvertLinearToDecibels"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "ConvertLinearToDecibels", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_ConvertLinearToDecibels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -97,7 +97,7 @@ float USoundUtilitiesBPFunctionLibrary::GetBandwidthFromQ(const float InQ)
 
 	Parms.InQ = InQ;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetBandwidthFromQ"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetBandwidthFromQ", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetBandwidthFromQ, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -132,7 +132,7 @@ float USoundUtilitiesBPFunctionLibrary::GetBeatTempo(float BeatsPerMinute, int32
 	Parms.BeatMultiplier = BeatMultiplier;
 	Parms.DivisionsOfWholeNote = DivisionsOfWholeNote;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetBeatTempo"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetBeatTempo", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetBeatTempo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -163,7 +163,7 @@ float USoundUtilitiesBPFunctionLibrary::GetFrequencyFromMIDIPitch(const int32 Mi
 
 	Parms.MidiNote = MidiNote;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetFrequencyFromMIDIPitch"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetFrequencyFromMIDIPitch", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetFrequencyFromMIDIPitch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ float USoundUtilitiesBPFunctionLibrary::GetFrequencyMultiplierFromSemitones(cons
 
 	Parms.InPitchSemitones = InPitchSemitones;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetFrequencyMultiplierFromSemitones"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetFrequencyMultiplierFromSemitones", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetFrequencyMultiplierFromSemitones, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -225,7 +225,7 @@ float USoundUtilitiesBPFunctionLibrary::GetGainFromMidiVelocity(int32 InVelocity
 
 	Parms.InVelocity = InVelocity;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetGainFromMidiVelocity"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetGainFromMidiVelocity", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetGainFromMidiVelocity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -260,7 +260,7 @@ float USoundUtilitiesBPFunctionLibrary::GetLinearFrequencyClamped(const float In
 	Parms.InDomain = std::move(InDomain);
 	Parms.InRange = std::move(InRange);
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetLinearFrequencyClamped"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetLinearFrequencyClamped", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetLinearFrequencyClamped, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -295,7 +295,7 @@ float USoundUtilitiesBPFunctionLibrary::GetLogFrequencyClamped(const float InVal
 	Parms.InDomain = std::move(InDomain);
 	Parms.InRange = std::move(InRange);
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetLogFrequencyClamped"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetLogFrequencyClamped", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetLogFrequencyClamped, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ int32 USoundUtilitiesBPFunctionLibrary::GetMIDIPitchFromFrequency(const float Fr
 
 	Parms.Frequency = Frequency;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetMIDIPitchFromFrequency"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetMIDIPitchFromFrequency", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetMIDIPitchFromFrequency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -359,7 +359,7 @@ float USoundUtilitiesBPFunctionLibrary::GetPitchScaleFromMIDIPitch(const int32 B
 	Parms.BaseMidiNote = BaseMidiNote;
 	Parms.TargetMidiNote = TargetMidiNote;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetPitchScaleFromMIDIPitch"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetPitchScaleFromMIDIPitch", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetPitchScaleFromMIDIPitch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -390,7 +390,7 @@ float USoundUtilitiesBPFunctionLibrary::GetQFromBandwidth(const float InBandwidt
 
 	Parms.InBandwidth = InBandwidth;
 
-	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetQFromBandwidth"))
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetQFromBandwidth", SDK_PARMS_SIZE(Params::SoundUtilitiesBPFunctionLibrary_GetQFromBandwidth, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

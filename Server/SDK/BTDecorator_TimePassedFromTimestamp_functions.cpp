@@ -33,7 +33,7 @@ bool UBTDecorator_TimePassedFromTimestamp_C::PerformConditionCheckAI(class AAICo
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_TimePassedFromTimestamp_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_TimePassedFromTimestamp_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_TimePassedFromTimestamp_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

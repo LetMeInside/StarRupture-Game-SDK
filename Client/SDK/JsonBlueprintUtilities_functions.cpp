@@ -34,7 +34,7 @@ bool UJsonBlueprintFunctionLibrary::FromFile(const struct FFilePath& File, struc
 
 	Parms.File = std::move(File);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "FromFile"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "FromFile", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_FromFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ bool UJsonBlueprintFunctionLibrary::FromString(const class FString& JsonString, 
 
 	Parms.JsonString = std::move(JsonString);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "FromString"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "FromString", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_FromString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -106,7 +106,7 @@ bool UJsonBlueprintFunctionLibrary::GetField(const struct FJsonObjectWrapper& Js
 	Parms.JsonObject = std::move(JsonObject);
 	Parms.FieldName = std::move(FieldName);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "GetField"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "GetField", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_GetField, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -141,7 +141,7 @@ bool UJsonBlueprintFunctionLibrary::GetFieldNames(const struct FJsonObjectWrappe
 
 	Parms.JsonObject = std::move(JsonObject);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "GetFieldNames"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "GetFieldNames", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_GetFieldNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -177,7 +177,7 @@ bool UJsonBlueprintFunctionLibrary::HasField(const struct FJsonObjectWrapper& Js
 	Parms.JsonObject = std::move(JsonObject);
 	Parms.FieldName = std::move(FieldName);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "HasField"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "HasField", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_HasField, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -212,7 +212,7 @@ bool UJsonBlueprintFunctionLibrary::SetField(const struct FJsonObjectWrapper& Js
 	Parms.FieldName = std::move(FieldName);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "SetField"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "SetField", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_SetField, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -244,7 +244,7 @@ bool UJsonBlueprintFunctionLibrary::StructToJsonString(const int32& Struct, clas
 
 	Parms.Struct = Struct;
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "StructToJsonString"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "StructToJsonString", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_StructToJsonString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -280,7 +280,7 @@ bool UJsonBlueprintFunctionLibrary::ToFile(const struct FJsonObjectWrapper& Json
 	Parms.JsonObject = std::move(JsonObject);
 	Parms.File = std::move(File);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "ToFile"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "ToFile", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_ToFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ bool UJsonBlueprintFunctionLibrary::ToString(const struct FJsonObjectWrapper& Js
 
 	Parms.JsonObject = std::move(JsonObject);
 
-	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "ToString"))
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "ToString", SDK_PARMS_SIZE(Params::JsonBlueprintFunctionLibrary_ToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

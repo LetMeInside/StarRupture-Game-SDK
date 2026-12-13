@@ -30,7 +30,7 @@ void UWBP_HeaderLineEncyclopedia_C::ExecuteUbergraph_WBP_HeaderLineEncyclopedia(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "ExecuteUbergraph_WBP_HeaderLineEncyclopedia"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "ExecuteUbergraph_WBP_HeaderLineEncyclopedia", SDK_PARMS_SIZE(Params::WBP_HeaderLineEncyclopedia_C_ExecuteUbergraph_WBP_HeaderLineEncyclopedia, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_HeaderLineEncyclopedia_C::Set_Text_Size(class UClass* InStyle)
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "Set Text Size"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "Set Text Size", SDK_PARMS_SIZE(Params::WBP_HeaderLineEncyclopedia_C_Set_Text_Size, InStyle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void UWBP_HeaderLineEncyclopedia_C::SetShowUnreadIconBP(bool Visible)
 
 	Parms.Visible = Visible;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetShowUnreadIconBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetShowUnreadIconBP", SDK_PARMS_SIZE(Params::WBP_HeaderLineEncyclopedia_C_SetShowUnreadIconBP, Visible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void UWBP_HeaderLineEncyclopedia_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetTextStyle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetTextStyle", SDK_PARMS_SIZE(Params::WBP_HeaderLineEncyclopedia_C_SetTextStyle, isHighlight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void UWBP_HeaderLineEncyclopedia_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetTitle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetTitle", SDK_PARMS_SIZE(Params::WBP_HeaderLineEncyclopedia_C_SetTitle, InTitle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

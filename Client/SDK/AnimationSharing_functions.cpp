@@ -28,7 +28,7 @@ class UEnum* UAnimationSharingStateProcessor::GetAnimationStateEnum()
 
 	Params::AnimationSharingStateProcessor_GetAnimationStateEnum Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimationSharingStateProcessor", "GetAnimationStateEnum"))
+	if (InSDKUtils::CanCall(Func, "AnimationSharingStateProcessor", "GetAnimationStateEnum", SDK_PARMS_SIZE(Params::AnimationSharingStateProcessor_GetAnimationStateEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void UAnimationSharingStateProcessor::ProcessActorState(int32* OutState, class A
 	Parms.CurrentState = CurrentState;
 	Parms.OnDemandState = OnDemandState;
 
-	if (InSDKUtils::CanCall(Func, "AnimationSharingStateProcessor", "ProcessActorState"))
+	if (InSDKUtils::CanCall(Func, "AnimationSharingStateProcessor", "ProcessActorState", SDK_PARMS_SIZE(Params::AnimationSharingStateProcessor_ProcessActorState, bShouldProcess)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -94,7 +94,7 @@ void UAnimSharingStateInstance::GetInstancedActors(TArray<class AActor*>* Actors
 
 	Params::AnimSharingStateInstance_GetInstancedActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimSharingStateInstance", "GetInstancedActors"))
+	if (InSDKUtils::CanCall(Func, "AnimSharingStateInstance", "GetInstancedActors", SDK_PARMS_SIZE(Params::AnimSharingStateInstance_GetInstancedActors, Actors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ bool UAnimationSharingManager::AnimationSharingEnabled()
 
 	Params::AnimationSharingManager_AnimationSharingEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "AnimationSharingEnabled"))
+	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "AnimationSharingEnabled", SDK_PARMS_SIZE(Params::AnimationSharingManager_AnimationSharingEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -156,7 +156,7 @@ bool UAnimationSharingManager::CreateAnimationSharingManager(class UObject* Worl
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Setup = Setup;
 
-	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "CreateAnimationSharingManager"))
+	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "CreateAnimationSharingManager", SDK_PARMS_SIZE(Params::AnimationSharingManager_CreateAnimationSharingManager, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -187,7 +187,7 @@ class UAnimationSharingManager* UAnimationSharingManager::GetAnimationSharingMan
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "GetAnimationSharingManager"))
+	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "GetAnimationSharingManager", SDK_PARMS_SIZE(Params::AnimationSharingManager_GetAnimationSharingManager, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ void UAnimationSharingManager::RegisterActorWithSkeletonBP(class AActor* InActor
 	Parms.InActor = InActor;
 	Parms.SharingSkeleton = SharingSkeleton;
 
-	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "RegisterActorWithSkeletonBP"))
+	if (InSDKUtils::CanCall(Func, "AnimationSharingManager", "RegisterActorWithSkeletonBP", SDK_PARMS_SIZE(Params::AnimationSharingManager_RegisterActorWithSkeletonBP, SharingSkeleton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -31,7 +31,7 @@ class UCrUW_ActionButton* UWBP_QuickActionsContextMenu_C::AddAction(ECrUIInputAc
 
 	Parms.InAction = InAction;
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "AddAction"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "AddAction", SDK_PARMS_SIZE(Params::WBP_QuickActionsContextMenu_C_AddAction, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -48,7 +48,7 @@ void UWBP_QuickActionsContextMenu_C::ClearMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearMenu", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "ClearMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "ClearMenu", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -63,7 +63,7 @@ void UWBP_QuickActionsContextMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void UWBP_QuickActionsContextMenu_C::ExecuteUbergraph_WBP_QuickActionsContextMen
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "ExecuteUbergraph_WBP_QuickActionsContextMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "ExecuteUbergraph_WBP_QuickActionsContextMenu", SDK_PARMS_SIZE(Params::WBP_QuickActionsContextMenu_C_ExecuteUbergraph_WBP_QuickActionsContextMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void UWBP_QuickActionsContextMenu_C::SetUsableWidget(bool InUsable)
 
 	Parms.InUsable = InUsable;
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "SetUsableWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "SetUsableWidget", SDK_PARMS_SIZE(Params::WBP_QuickActionsContextMenu_C_SetUsableWidget, InUsable)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

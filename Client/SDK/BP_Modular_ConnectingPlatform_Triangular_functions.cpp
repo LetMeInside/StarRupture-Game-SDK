@@ -29,7 +29,7 @@ void ABP_Modular_ConnectingPlatform_Triangular_C::GetBuildingMeshes(class UMeshC
 
 	Params::BP_Modular_ConnectingPlatform_Triangular_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_ConnectingPlatform_Triangular_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_ConnectingPlatform_Triangular_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Modular_ConnectingPlatform_Triangular_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

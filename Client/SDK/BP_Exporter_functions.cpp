@@ -24,7 +24,7 @@ void ABP_Exporter_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Exporter_C::ExecuteUbergraph_BP_Exporter(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "ExecuteUbergraph_BP_Exporter"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "ExecuteUbergraph_BP_Exporter", SDK_PARMS_SIZE(Params::BP_Exporter_C_ExecuteUbergraph_BP_Exporter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Exporter_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Exporter_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_Exporter_C::OnCorporationChanged(class FName NewCorporation)
 
 	Parms.NewCorporation = NewCorporation;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "OnCorporationChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "OnCorporationChanged", SDK_PARMS_SIZE(Params::BP_Exporter_C_OnCorporationChanged, NewCorporation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_Exporter_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -117,7 +117,7 @@ void ABP_Exporter_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -132,7 +132,7 @@ void ABP_Exporter_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Exporter_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

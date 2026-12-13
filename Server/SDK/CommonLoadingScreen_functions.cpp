@@ -30,7 +30,7 @@ class FString ULoadingScreenManager::GetDebugReasonForShowingOrHidingLoadingScre
 
 	Params::LoadingScreenManager_GetDebugReasonForShowingOrHidingLoadingScreen Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LoadingScreenManager", "GetDebugReasonForShowingOrHidingLoadingScreen"))
+	if (InSDKUtils::CanCall(Func, "LoadingScreenManager", "GetDebugReasonForShowingOrHidingLoadingScreen", SDK_PARMS_SIZE(Params::LoadingScreenManager_GetDebugReasonForShowingOrHidingLoadingScreen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -63,7 +63,7 @@ class ULoadingProcessTask* ULoadingProcessTask::CreateLoadingScreenProcessTask(c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ShowLoadingScreenReason = std::move(ShowLoadingScreenReason);
 
-	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "CreateLoadingScreenProcessTask"))
+	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "CreateLoadingScreenProcessTask", SDK_PARMS_SIZE(Params::LoadingProcessTask_CreateLoadingScreenProcessTask, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -93,7 +93,7 @@ void ULoadingProcessTask::SetShowLoadingScreenReason(const class FString& InReas
 
 	Parms.InReason = std::move(InReason);
 
-	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "SetShowLoadingScreenReason"))
+	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "SetShowLoadingScreenReason", SDK_PARMS_SIZE(Params::LoadingProcessTask_SetShowLoadingScreenReason, InReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -115,7 +115,7 @@ void ULoadingProcessTask::Unregister()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LoadingProcessTask", "Unregister");
 
-	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "Unregister"))
+	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "Unregister", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void ABP_ResourceRedistributor_C::ExecuteUbergraph_BP_ResourceRedistributor(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "ExecuteUbergraph_BP_ResourceRedistributor"))
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "ExecuteUbergraph_BP_ResourceRedistributor", SDK_PARMS_SIZE(Params::BP_ResourceRedistributor_C_ExecuteUbergraph_BP_ResourceRedistributor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ void ABP_ResourceRedistributor_C::GetMaterialInstance(class UMaterialInstanceDyn
 
 	Params::BP_ResourceRedistributor_C_GetMaterialInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "GetMaterialInstance"))
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "GetMaterialInstance", SDK_PARMS_SIZE(Params::BP_ResourceRedistributor_C_GetMaterialInstance, MaterialInstance)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -71,7 +71,7 @@ void ABP_ResourceRedistributor_C::GetMaterialInstanceIcon(class UMaterialInstanc
 
 	Params::BP_ResourceRedistributor_C_GetMaterialInstanceIcon Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "GetMaterialInstanceIcon"))
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "GetMaterialInstanceIcon", SDK_PARMS_SIZE(Params::BP_ResourceRedistributor_C_GetMaterialInstanceIcon, MaterialInstance)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ void ABP_ResourceRedistributor_C::UpdateFilter(const class UAuItemDataBase* Item
 
 	Parms.ItemFilter = ItemFilter;
 
-	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "UpdateFilter"))
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "UpdateFilter", SDK_PARMS_SIZE(Params::BP_ResourceRedistributor_C_UpdateFilter, ItemFilter)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -118,7 +118,7 @@ void ABP_ResourceRedistributor_C::UpdateItemCount(int32 Count, int32 MaxCount)
 	Parms.Count = Count;
 	Parms.MaxCount = MaxCount;
 
-	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "UpdateItemCount"))
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "UpdateItemCount", SDK_PARMS_SIZE(Params::BP_ResourceRedistributor_C_UpdateItemCount, MaxCount)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

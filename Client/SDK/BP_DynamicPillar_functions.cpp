@@ -30,7 +30,7 @@ void ABP_DynamicPillar_C::ExecuteUbergraph_BP_DynamicPillar(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DynamicPillar_C", "ExecuteUbergraph_BP_DynamicPillar"))
+	if (InSDKUtils::CanCall(Func, "BP_DynamicPillar_C", "ExecuteUbergraph_BP_DynamicPillar", SDK_PARMS_SIZE(Params::BP_DynamicPillar_C_ExecuteUbergraph_BP_DynamicPillar, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_DynamicPillar_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DynamicPillar_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_DynamicPillar_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

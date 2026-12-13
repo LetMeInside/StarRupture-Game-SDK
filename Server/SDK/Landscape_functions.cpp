@@ -32,7 +32,7 @@ void ALandscapeProxy::ChangeComponentScreenSizeToUseSubSections(float InComponen
 
 	Parms.InComponentScreenSizeToUseSubSections = InComponentScreenSizeToUseSubSections;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "ChangeComponentScreenSizeToUseSubSections"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "ChangeComponentScreenSizeToUseSubSections", SDK_PARMS_SIZE(Params::LandscapeProxy_ChangeComponentScreenSizeToUseSubSections, InComponentScreenSizeToUseSubSections)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void ALandscapeProxy::ChangeLODDistanceFactor(float InLODDistanceFactor)
 
 	Parms.InLODDistanceFactor = InLODDistanceFactor;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "ChangeLODDistanceFactor"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "ChangeLODDistanceFactor", SDK_PARMS_SIZE(Params::LandscapeProxy_ChangeLODDistanceFactor, InLODDistanceFactor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void ALandscapeProxy::EditorApplySpline(class USplineComponent* InSplineComponen
 	Parms.PaintLayer = PaintLayer;
 	Parms.EditLayerName = EditLayerName;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "EditorApplySpline"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "EditorApplySpline", SDK_PARMS_SIZE(Params::LandscapeProxy_EditorApplySpline, EditLayerName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -138,7 +138,7 @@ void ALandscapeProxy::EditorSetLandscapeMaterial(class UMaterialInterface* NewLa
 
 	Parms.NewLandscapeMaterial = NewLandscapeMaterial;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "EditorSetLandscapeMaterial"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "EditorSetLandscapeMaterial", SDK_PARMS_SIZE(Params::LandscapeProxy_EditorSetLandscapeMaterial, NewLandscapeMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ class ALandscape* ALandscapeProxy::GetLandscapeActor()
 
 	Params::LandscapeProxy_GetLandscapeActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "GetLandscapeActor"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "GetLandscapeActor", SDK_PARMS_SIZE(Params::LandscapeProxy_GetLandscapeActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -199,7 +199,7 @@ bool ALandscapeProxy::LandscapeExportHeightmapToRenderTarget(class UTextureRende
 	Parms.InExportHeightIntoRGChannel = InExportHeightIntoRGChannel;
 	Parms.InExportLandscapeProxies = InExportLandscapeProxies;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "LandscapeExportHeightmapToRenderTarget"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "LandscapeExportHeightmapToRenderTarget", SDK_PARMS_SIZE(Params::LandscapeProxy_LandscapeExportHeightmapToRenderTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -231,7 +231,7 @@ void ALandscapeProxy::SetLandscapeMaterialScalarParameterValue(class FName Param
 	Parms.ParameterName = ParameterName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetLandscapeMaterialScalarParameterValue"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetLandscapeMaterialScalarParameterValue", SDK_PARMS_SIZE(Params::LandscapeProxy_SetLandscapeMaterialScalarParameterValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -261,7 +261,7 @@ void ALandscapeProxy::SetLandscapeMaterialTextureParameterValue(class FName Para
 	Parms.ParameterName = ParameterName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetLandscapeMaterialTextureParameterValue"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetLandscapeMaterialTextureParameterValue", SDK_PARMS_SIZE(Params::LandscapeProxy_SetLandscapeMaterialTextureParameterValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -291,7 +291,7 @@ void ALandscapeProxy::SetLandscapeMaterialVectorParameterValue(class FName Param
 	Parms.ParameterName = ParameterName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetLandscapeMaterialVectorParameterValue"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetLandscapeMaterialVectorParameterValue", SDK_PARMS_SIZE(Params::LandscapeProxy_SetLandscapeMaterialVectorParameterValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -319,7 +319,7 @@ void ALandscapeProxy::SetVirtualTextureRenderPassType(ERuntimeVirtualTextureMain
 
 	Parms.InType = InType;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetVirtualTextureRenderPassType"))
+	if (InSDKUtils::CanCall(Func, "LandscapeProxy", "SetVirtualTextureRenderPassType", SDK_PARMS_SIZE(Params::LandscapeProxy_SetVirtualTextureRenderPassType, InType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -352,7 +352,7 @@ bool ALandscape::RenderHeightmap(const struct FTransform& InWorldTransform, cons
 	Parms.InExtents = std::move(InExtents);
 	Parms.OutRenderTarget = OutRenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "Landscape", "RenderHeightmap"))
+	if (InSDKUtils::CanCall(Func, "Landscape", "RenderHeightmap", SDK_PARMS_SIZE(Params::Landscape_RenderHeightmap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -389,7 +389,7 @@ bool ALandscape::RenderWeightmap(const struct FTransform& InWorldTransform, cons
 	Parms.InWeightmapLayerName = InWeightmapLayerName;
 	Parms.OutRenderTarget = OutRenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "Landscape", "RenderWeightmap"))
+	if (InSDKUtils::CanCall(Func, "Landscape", "RenderWeightmap", SDK_PARMS_SIZE(Params::Landscape_RenderWeightmap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -426,7 +426,7 @@ bool ALandscape::RenderWeightmaps(const struct FTransform& InWorldTransform, con
 	Parms.InWeightmapLayerNames = std::move(InWeightmapLayerNames);
 	Parms.OutRenderTarget = OutRenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "Landscape", "RenderWeightmaps"))
+	if (InSDKUtils::CanCall(Func, "Landscape", "RenderWeightmaps", SDK_PARMS_SIZE(Params::Landscape_RenderWeightmaps, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -457,7 +457,7 @@ TArray<class FName> ALandscape::GetTargetLayerNames(bool bInIncludeVisibilityLay
 
 	Parms.bInIncludeVisibilityLayer = bInIncludeVisibilityLayer;
 
-	if (InSDKUtils::CanCall(Func, "Landscape", "GetTargetLayerNames"))
+	if (InSDKUtils::CanCall(Func, "Landscape", "GetTargetLayerNames", SDK_PARMS_SIZE(Params::Landscape_GetTargetLayerNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -490,7 +490,7 @@ float ULandscapeComponent::EditorGetPaintLayerWeightAtLocation(const struct FVec
 	Parms.InLocation = std::move(InLocation);
 	Parms.PaintLayer = PaintLayer;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "EditorGetPaintLayerWeightAtLocation"))
+	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "EditorGetPaintLayerWeightAtLocation", SDK_PARMS_SIZE(Params::LandscapeComponent_EditorGetPaintLayerWeightAtLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -523,7 +523,7 @@ float ULandscapeComponent::EditorGetPaintLayerWeightByNameAtLocation(const struc
 	Parms.InLocation = std::move(InLocation);
 	Parms.InPaintLayerName = InPaintLayerName;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "EditorGetPaintLayerWeightByNameAtLocation"))
+	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "EditorGetPaintLayerWeightByNameAtLocation", SDK_PARMS_SIZE(Params::LandscapeComponent_EditorGetPaintLayerWeightByNameAtLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -553,7 +553,7 @@ void ULandscapeComponent::SetForcedLOD(int32 InForcedLOD)
 
 	Parms.InForcedLOD = InForcedLOD;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "SetForcedLOD"))
+	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "SetForcedLOD", SDK_PARMS_SIZE(Params::LandscapeComponent_SetForcedLOD, InForcedLOD)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -581,7 +581,7 @@ void ULandscapeComponent::SetLODBias(int32 InLODBias)
 
 	Parms.InLODBias = InLODBias;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "SetLODBias"))
+	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "SetLODBias", SDK_PARMS_SIZE(Params::LandscapeComponent_SetLODBias, InLODBias)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -610,7 +610,7 @@ class UMaterialInstanceDynamic* ULandscapeComponent::GetMaterialInstanceDynamic(
 
 	Parms.InIndex = InIndex;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "GetMaterialInstanceDynamic"))
+	if (InSDKUtils::CanCall(Func, "LandscapeComponent", "GetMaterialInstanceDynamic", SDK_PARMS_SIZE(Params::LandscapeComponent_GetMaterialInstanceDynamic, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -638,7 +638,7 @@ class ULandscapeComponent* ULandscapeHeightfieldCollisionComponent::GetRenderCom
 
 	Params::LandscapeHeightfieldCollisionComponent_GetRenderComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LandscapeHeightfieldCollisionComponent", "GetRenderComponent"))
+	if (InSDKUtils::CanCall(Func, "LandscapeHeightfieldCollisionComponent", "GetRenderComponent", SDK_PARMS_SIZE(Params::LandscapeHeightfieldCollisionComponent_GetRenderComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -666,7 +666,7 @@ TArray<class USplineMeshComponent*> ULandscapeSplinesComponent::GetSplineMeshCom
 
 	Params::LandscapeSplinesComponent_GetSplineMeshComponents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LandscapeSplinesComponent", "GetSplineMeshComponents"))
+	if (InSDKUtils::CanCall(Func, "LandscapeSplinesComponent", "GetSplineMeshComponents", SDK_PARMS_SIZE(Params::LandscapeSplinesComponent_GetSplineMeshComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -692,7 +692,7 @@ void ALandscapeBlueprintBrushBase::GetBlueprintRenderDependencies(TArray<class U
 
 	Params::LandscapeBlueprintBrushBase_GetBlueprintRenderDependencies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "GetBlueprintRenderDependencies"))
+	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "GetBlueprintRenderDependencies", SDK_PARMS_SIZE(Params::LandscapeBlueprintBrushBase_GetBlueprintRenderDependencies, OutStreamableAssets)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -720,7 +720,7 @@ void ALandscapeBlueprintBrushBase::Initialize(const struct FTransform& InLandsca
 	Parms.InLandscapeSize = std::move(InLandscapeSize);
 	Parms.InLandscapeRenderTargetSize = std::move(InLandscapeRenderTargetSize);
 
-	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "Initialize", SDK_PARMS_SIZE(Params::LandscapeBlueprintBrushBase_Initialize, InLandscapeRenderTargetSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -751,7 +751,7 @@ class UTextureRenderTarget2D* ALandscapeBlueprintBrushBase::Render(bool InIsHeig
 	Parms.InCombinedResult = InCombinedResult;
 	Parms.InWeightmapLayerName = InWeightmapLayerName;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "Render"))
+	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "Render", SDK_PARMS_SIZE(Params::LandscapeBlueprintBrushBase_Render, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -780,7 +780,7 @@ class UTextureRenderTarget2D* ALandscapeBlueprintBrushBase::RenderLayer(const st
 
 	Parms.InParameters = std::move(InParameters);
 
-	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "RenderLayer"))
+	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "RenderLayer", SDK_PARMS_SIZE(Params::LandscapeBlueprintBrushBase_RenderLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -810,7 +810,7 @@ void ALandscapeBlueprintBrushBase::RequestLandscapeUpdate(bool bInUserTriggered)
 
 	Parms.bInUserTriggered = bInUserTriggered;
 
-	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "RequestLandscapeUpdate"))
+	if (InSDKUtils::CanCall(Func, "LandscapeBlueprintBrushBase", "RequestLandscapeUpdate", SDK_PARMS_SIZE(Params::LandscapeBlueprintBrushBase_RequestLandscapeUpdate, bInUserTriggered)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

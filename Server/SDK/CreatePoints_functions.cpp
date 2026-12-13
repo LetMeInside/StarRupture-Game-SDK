@@ -33,7 +33,7 @@ void UCreatePoints_C::ExecuteWithContext(struct FPCGContext& InContext_ExecuteWi
 	Parms.InContext_ExecuteWithContext = std::move(InContext_ExecuteWithContext);
 	Parms.Input_ExecuteWithContext = std::move(Input_ExecuteWithContext);
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "ExecuteWithContext"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "ExecuteWithContext", SDK_PARMS_SIZE(Params::CreatePoints_C_ExecuteWithContext, Output_ExecuteWithContext)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -57,7 +57,7 @@ class FName UCreatePoints_C::NodeTitleOverride() const
 
 	Params::CreatePoints_C_NodeTitleOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeTitleOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeTitleOverride", SDK_PARMS_SIZE(Params::CreatePoints_C_NodeTitleOverride, ReturnValue_NodeTitleOverride)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -78,7 +78,7 @@ struct FLinearColor UCreatePoints_C::NodeColorOverride() const
 
 	Params::CreatePoints_C_NodeColorOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeColorOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeColorOverride", SDK_PARMS_SIZE(Params::CreatePoints_C_NodeColorOverride, ReturnValue_NodeColorOverride)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -111,7 +111,7 @@ bool UCreatePoints_C::IterationLoopBody(const struct FPCGContext& InContext_Iter
 	Parms.InB_IterationLoopBody = InB_IterationLoopBody;
 	Parms.OutMetadata_IterationLoopBody = OutMetadata_IterationLoopBody;
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IterationLoopBody"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IterationLoopBody", SDK_PARMS_SIZE(Params::CreatePoints_C_IterationLoopBody, ReturnValue_IterationLoopBody)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ bool UCreatePoints_C::IsCacheableOverride() const
 
 	Params::CreatePoints_C_IsCacheableOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IsCacheableOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IsCacheableOverride", SDK_PARMS_SIZE(Params::CreatePoints_C_IsCacheableOverride, ReturnValue_IsCacheableOverride)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

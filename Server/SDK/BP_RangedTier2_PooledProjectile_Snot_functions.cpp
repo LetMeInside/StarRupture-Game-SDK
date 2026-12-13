@@ -40,7 +40,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::BndEvt__BP_RangedTier2_PooledProje
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::BndEvt__BP_RangedTier2_PooledProje
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -82,7 +82,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::DestroyDecal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyDecal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "DestroyDecal"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "DestroyDecal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -103,7 +103,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::ExecuteUbergraph_BP_RangedTier2_Po
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "ExecuteUbergraph_BP_RangedTier2_PooledProjectile_Snot"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "ExecuteUbergraph_BP_RangedTier2_PooledProjectile_Snot", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_ExecuteUbergraph_BP_RangedTier2_PooledProjectile_Snot, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -118,7 +118,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::OnProjectileActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "OnProjectileActivated"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "OnProjectileActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -133,7 +133,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::OnProjectileDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileDeactivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "OnProjectileDeactivated"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "OnProjectileDeactivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -154,7 +154,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::OnProjectileShot(const struct FCrA
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "OnProjectileShot"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "OnProjectileShot", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_OnProjectileShot, InProjectileParameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -169,7 +169,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -184,7 +184,7 @@ void ABP_RangedTier2_PooledProjectile_Snot_C::SpawnDecal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnDecal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "SpawnDecal"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "SpawnDecal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -203,7 +203,7 @@ bool ABP_RangedTier2_PooledProjectile_Snot_C::CanReturnToPool() const
 
 	Params::BP_RangedTier2_PooledProjectile_Snot_C_CanReturnToPool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "CanReturnToPool"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "CanReturnToPool", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_CanReturnToPool, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -224,7 +224,7 @@ bool ABP_RangedTier2_PooledProjectile_Snot_C::CanReturnToPoolAfterHit() const
 
 	Params::BP_RangedTier2_PooledProjectile_Snot_C_CanReturnToPoolAfterHit Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "CanReturnToPoolAfterHit"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "CanReturnToPoolAfterHit", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_CanReturnToPoolAfterHit, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -245,7 +245,7 @@ bool ABP_RangedTier2_PooledProjectile_Snot_C::ShouldForceReturnToPool() const
 
 	Params::BP_RangedTier2_PooledProjectile_Snot_C_ShouldForceReturnToPool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "ShouldForceReturnToPool"))
+	if (InSDKUtils::CanCall(Func, "BP_RangedTier2_PooledProjectile_Snot_C", "ShouldForceReturnToPool", SDK_PARMS_SIZE(Params::BP_RangedTier2_PooledProjectile_Snot_C_ShouldForceReturnToPool, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

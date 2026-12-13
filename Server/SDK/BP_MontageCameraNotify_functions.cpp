@@ -37,7 +37,7 @@ bool UBP_MontageCameraNotify_C::Received_NotifyBegin(class USkeletalMeshComponen
 	Parms.TotalDuration = TotalDuration;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_MontageCameraNotify_C", "Received_NotifyBegin"))
+	if (InSDKUtils::CanCall(Func, "BP_MontageCameraNotify_C", "Received_NotifyBegin", SDK_PARMS_SIZE(Params::BP_MontageCameraNotify_C_Received_NotifyBegin, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ bool UBP_MontageCameraNotify_C::Received_NotifyEnd(class USkeletalMeshComponent*
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_MontageCameraNotify_C", "Received_NotifyEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_MontageCameraNotify_C", "Received_NotifyEnd", SDK_PARMS_SIZE(Params::BP_MontageCameraNotify_C_Received_NotifyEnd, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ bool UBP_MontageCameraNotify_C::Received_NotifyTick(class USkeletalMeshComponent
 	Parms.FrameDeltaTime = FrameDeltaTime;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_MontageCameraNotify_C", "Received_NotifyTick"))
+	if (InSDKUtils::CanCall(Func, "BP_MontageCameraNotify_C", "Received_NotifyTick", SDK_PARMS_SIZE(Params::BP_MontageCameraNotify_C_Received_NotifyTick, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -35,7 +35,7 @@ class FText ULocalizableMessageLibrary::Conv_LocalizableMessageToText(class UObj
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "Conv_LocalizableMessageToText"))
+	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "Conv_LocalizableMessageToText", SDK_PARMS_SIZE(Params::LocalizableMessageLibrary_Conv_LocalizableMessageToText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ bool ULocalizableMessageLibrary::IsEmpty_LocalizableMessage(const struct FLocali
 
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "IsEmpty_LocalizableMessage"))
+	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "IsEmpty_LocalizableMessage", SDK_PARMS_SIZE(Params::LocalizableMessageLibrary_IsEmpty_LocalizableMessage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -96,7 +96,7 @@ void ULocalizableMessageLibrary::Reset_LocalizableMessage(struct FLocalizableMes
 
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "Reset_LocalizableMessage"))
+	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "Reset_LocalizableMessage", SDK_PARMS_SIZE(Params::LocalizableMessageLibrary_Reset_LocalizableMessage, Message)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

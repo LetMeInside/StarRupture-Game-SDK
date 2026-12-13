@@ -32,7 +32,7 @@ void UBTT_Exploder_Tier3_FindMoveBackLocation_C::ReceiveExecuteAI(class AAIContr
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindMoveBackLocation_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindMoveBackLocation_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_FindMoveBackLocation_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_Exploder_Tier3_FindMoveBackLocation_C::ExecuteUbergraph_BTT_Exploder_T
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindMoveBackLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_FindMoveBackLocation"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindMoveBackLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_FindMoveBackLocation", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_FindMoveBackLocation_C_ExecuteUbergraph_BTT_Exploder_Tier3_FindMoveBackLocation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

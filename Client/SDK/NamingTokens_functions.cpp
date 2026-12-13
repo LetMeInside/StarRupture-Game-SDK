@@ -24,7 +24,7 @@ void UNamingTokens::OnPostEvaluate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostEvaluate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "NamingTokens", "OnPostEvaluate"))
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "OnPostEvaluate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -50,7 +50,7 @@ void UNamingTokens::OnPreEvaluate(const struct FNamingTokensEvaluationData& InEv
 
 	Parms.InEvaluationData = std::move(InEvaluationData);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokens", "OnPreEvaluate"))
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "OnPreEvaluate", SDK_PARMS_SIZE(Params::NamingTokens_OnPreEvaluate, InEvaluationData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -76,7 +76,7 @@ class FText UNamingTokens::ProcessTokenTemplateFunction()
 
 	Params::NamingTokens_ProcessTokenTemplateFunction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NamingTokens", "ProcessTokenTemplateFunction"))
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "ProcessTokenTemplateFunction", SDK_PARMS_SIZE(Params::NamingTokens_ProcessTokenTemplateFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -102,7 +102,7 @@ struct FDateTime UNamingTokens::GetCurrentDateTime() const
 
 	Params::NamingTokens_GetCurrentDateTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NamingTokens", "GetCurrentDateTime"))
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "GetCurrentDateTime", SDK_PARMS_SIZE(Params::NamingTokens_GetCurrentDateTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ void UNamingTokensEngineSubsystem::ClearCachedNamingTokens()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NamingTokensEngineSubsystem", "ClearCachedNamingTokens");
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "ClearCachedNamingTokens"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "ClearCachedNamingTokens", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -159,7 +159,7 @@ struct FNamingTokenResultData UNamingTokensEngineSubsystem::EvaluateTokenString(
 	Parms.InFilter = std::move(InFilter);
 	Parms.InContexts = std::move(InContexts);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "EvaluateTokenString"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "EvaluateTokenString", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_EvaluateTokenString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ struct FNamingTokenResultData UNamingTokensEngineSubsystem::EvaluateTokenText(co
 	Parms.InFilter = std::move(InFilter);
 	Parms.InContexts = std::move(InContexts);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "EvaluateTokenText"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "EvaluateTokenText", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_EvaluateTokenText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -224,7 +224,7 @@ void UNamingTokensEngineSubsystem::RegisterGlobalNamespace(const class FString& 
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "RegisterGlobalNamespace"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "RegisterGlobalNamespace", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_RegisterGlobalNamespace, InNameSpace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -252,7 +252,7 @@ void UNamingTokensEngineSubsystem::UnregisterGlobalNamespace(const class FString
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "UnregisterGlobalNamespace"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "UnregisterGlobalNamespace", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_UnregisterGlobalNamespace, InNameSpace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -278,7 +278,7 @@ TArray<class FString> UNamingTokensEngineSubsystem::GetAllNamespaces() const
 
 	Params::NamingTokensEngineSubsystem_GetAllNamespaces Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetAllNamespaces"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetAllNamespaces", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_GetAllNamespaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -306,7 +306,7 @@ TArray<class FString> UNamingTokensEngineSubsystem::GetGlobalNamespaces() const
 
 	Params::NamingTokensEngineSubsystem_GetGlobalNamespaces Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetGlobalNamespaces"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetGlobalNamespaces", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_GetGlobalNamespaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -337,7 +337,7 @@ TArray<class UNamingTokens*> UNamingTokensEngineSubsystem::GetMultipleNamingToke
 
 	Parms.InNamespaces = std::move(InNamespaces);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetMultipleNamingTokens"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetMultipleNamingTokens", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_GetMultipleNamingTokens, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -368,7 +368,7 @@ class UNamingTokens* UNamingTokensEngineSubsystem::GetNamingTokens(const class F
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetNamingTokens"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetNamingTokens", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_GetNamingTokens, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -399,7 +399,7 @@ class UNamingTokens* UNamingTokensEngineSubsystem::GetNamingTokensNative(const c
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetNamingTokensNative"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetNamingTokensNative", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_GetNamingTokensNative, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -430,7 +430,7 @@ bool UNamingTokensEngineSubsystem::IsGlobalNamespaceRegistered(const class FStri
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "IsGlobalNamespaceRegistered"))
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "IsGlobalNamespaceRegistered", SDK_PARMS_SIZE(Params::NamingTokensEngineSubsystem_IsGlobalNamespaceRegistered, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

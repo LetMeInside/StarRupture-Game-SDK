@@ -31,7 +31,7 @@ bool URCBehaviourBindNode::Execute(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBindNode", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBindNode", "Execute", SDK_PARMS_SIZE(Params::RCBehaviourBindNode_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ bool URCBehaviourBindNode::IsSupported(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBindNode", "IsSupported"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBindNode", "IsSupported", SDK_PARMS_SIZE(Params::RCBehaviourBindNode_IsSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void URCBehaviourBindNode::OnPassed(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBindNode", "OnPassed"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBindNode", "OnPassed", SDK_PARMS_SIZE(Params::RCBehaviourBindNode_OnPassed, InBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -115,7 +115,7 @@ bool URCBehaviourBlueprintNode::Execute(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "Execute", SDK_PARMS_SIZE(Params::RCBehaviourBlueprintNode_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ bool URCBehaviourBlueprintNode::IsSupported(class URCBehaviour* InBehaviour) con
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "IsSupported"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "IsSupported", SDK_PARMS_SIZE(Params::RCBehaviourBlueprintNode_IsSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void URCBehaviourBlueprintNode::OnPassed(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "OnPassed"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "OnPassed", SDK_PARMS_SIZE(Params::RCBehaviourBlueprintNode_OnPassed, InBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ void URCBehaviourBlueprintNode::PreExecute(class URCBehaviour* InBehaviour) cons
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "PreExecute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourBlueprintNode", "PreExecute", SDK_PARMS_SIZE(Params::RCBehaviourBlueprintNode_PreExecute, InBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -225,7 +225,7 @@ bool URCBehaviourConditionalNode::Execute(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourConditionalNode", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourConditionalNode", "Execute", SDK_PARMS_SIZE(Params::RCBehaviourConditionalNode_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -254,7 +254,7 @@ bool URCBehaviourConditionalNode::IsSupported(class URCBehaviour* InBehaviour) c
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourConditionalNode", "IsSupported"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourConditionalNode", "IsSupported", SDK_PARMS_SIZE(Params::RCBehaviourConditionalNode_IsSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -282,7 +282,7 @@ void URCBehaviourConditionalNode::OnPassed(class URCBehaviour* InBehaviour) cons
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourConditionalNode", "OnPassed"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourConditionalNode", "OnPassed", SDK_PARMS_SIZE(Params::RCBehaviourConditionalNode_OnPassed, InBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -309,7 +309,7 @@ bool URCBehaviourOnValueChangedNode::Execute(class URCBehaviour* InBehaviour) co
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourOnValueChangedNode", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourOnValueChangedNode", "Execute", SDK_PARMS_SIZE(Params::RCBehaviourOnValueChangedNode_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -338,7 +338,7 @@ bool URCBehaviourOnValueChangedNode::IsSupported(class URCBehaviour* InBehaviour
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourOnValueChangedNode", "IsSupported"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourOnValueChangedNode", "IsSupported", SDK_PARMS_SIZE(Params::RCBehaviourOnValueChangedNode_IsSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -367,7 +367,7 @@ bool URCBehaviourRangeMapNode::Execute(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourRangeMapNode", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourRangeMapNode", "Execute", SDK_PARMS_SIZE(Params::RCBehaviourRangeMapNode_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -396,7 +396,7 @@ bool URCBehaviourRangeMapNode::IsSupported(class URCBehaviour* InBehaviour) cons
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourRangeMapNode", "IsSupported"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourRangeMapNode", "IsSupported", SDK_PARMS_SIZE(Params::RCBehaviourRangeMapNode_IsSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -424,7 +424,7 @@ void URCBehaviourRangeMapNode::OnPassed(class URCBehaviour* InBehaviour) const
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourRangeMapNode", "OnPassed"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourRangeMapNode", "OnPassed", SDK_PARMS_SIZE(Params::RCBehaviourRangeMapNode_OnPassed, InBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -451,7 +451,7 @@ bool URCBehaviourSetAssetByPathNode::Execute(class URCBehaviour* InBehaviour) co
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourSetAssetByPathNode", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourSetAssetByPathNode", "Execute", SDK_PARMS_SIZE(Params::RCBehaviourSetAssetByPathNode_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -480,7 +480,7 @@ bool URCBehaviourSetAssetByPathNode::IsSupported(class URCBehaviour* InBehaviour
 
 	Parms.InBehaviour = InBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "RCBehaviourSetAssetByPathNode", "IsSupported"))
+	if (InSDKUtils::CanCall(Func, "RCBehaviourSetAssetByPathNode", "IsSupported", SDK_PARMS_SIZE(Params::RCBehaviourSetAssetByPathNode_IsSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -504,7 +504,7 @@ void URemoteControlLogicTestData::TestIntFunction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RemoteControlLogicTestData", "TestIntFunction");
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlLogicTestData", "TestIntFunction"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlLogicTestData", "TestIntFunction", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

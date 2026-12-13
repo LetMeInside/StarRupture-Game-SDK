@@ -30,7 +30,7 @@ void UBTT_PlaySoundAtLocation_C::ExecuteUbergraph_BTT_PlaySoundAtLocation(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_PlaySoundAtLocation_C", "ExecuteUbergraph_BTT_PlaySoundAtLocation"))
+	if (InSDKUtils::CanCall(Func, "BTT_PlaySoundAtLocation_C", "ExecuteUbergraph_BTT_PlaySoundAtLocation", SDK_PARMS_SIZE(Params::BTT_PlaySoundAtLocation_C_ExecuteUbergraph_BTT_PlaySoundAtLocation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_PlaySoundAtLocation_C::ReceiveExecuteAI(class AAIController* OwnerCont
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_PlaySoundAtLocation_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_PlaySoundAtLocation_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_PlaySoundAtLocation_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

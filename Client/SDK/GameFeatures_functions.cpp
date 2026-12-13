@@ -33,7 +33,7 @@ void UGameFeatureData::GetPluginName(const class UGameFeatureData* GFD, class FS
 
 	Parms.GFD = GFD;
 
-	if (InSDKUtils::CanCall(Func, "GameFeatureData", "GetPluginName"))
+	if (InSDKUtils::CanCall(Func, "GameFeatureData", "GetPluginName", SDK_PARMS_SIZE(Params::GameFeatureData_GetPluginName, PluginName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -33,7 +33,7 @@ EACLVisualFidelity UAnimationCompressionLibraryDatabase::GetVisualFidelity(class
 
 	Parms.DatabaseAsset = DatabaseAsset;
 
-	if (InSDKUtils::CanCall(Func, "AnimationCompressionLibraryDatabase", "GetVisualFidelity"))
+	if (InSDKUtils::CanCall(Func, "AnimationCompressionLibraryDatabase", "GetVisualFidelity", SDK_PARMS_SIZE(Params::AnimationCompressionLibraryDatabase_GetVisualFidelity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ void UAnimationCompressionLibraryDatabase::SetVisualFidelity(class UObject* Worl
 	Parms.DatabaseAsset = DatabaseAsset;
 	Parms.VisualFidelity = VisualFidelity;
 
-	if (InSDKUtils::CanCall(Func, "AnimationCompressionLibraryDatabase", "SetVisualFidelity"))
+	if (InSDKUtils::CanCall(Func, "AnimationCompressionLibraryDatabase", "SetVisualFidelity", SDK_PARMS_SIZE(Params::AnimationCompressionLibraryDatabase_SetVisualFidelity, VisualFidelity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

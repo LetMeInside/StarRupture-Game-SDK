@@ -32,7 +32,7 @@ void UMediaSubtitlesPlayer::BindToMediaPlayer(class UMediaPlayer* InMediaPlayer)
 
 	Parms.InMediaPlayer = InMediaPlayer;
 
-	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "BindToMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "BindToMediaPlayer", SDK_PARMS_SIZE(Params::MediaSubtitlesPlayer_BindToMediaPlayer, InMediaPlayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ void UMediaSubtitlesPlayer::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaSubtitlesPlayer", "Play");
 
-	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "Play"))
+	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "Play", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UMediaSubtitlesPlayer::SetSubtitles(class UOverlays* Subtitles)
 
 	Parms.Subtitles = Subtitles;
 
-	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "SetSubtitles"))
+	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "SetSubtitles", SDK_PARMS_SIZE(Params::MediaSubtitlesPlayer_SetSubtitles, Subtitles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -104,7 +104,7 @@ void UMediaSubtitlesPlayer::Stop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaSubtitlesPlayer", "Stop");
 
-	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "Stop"))
+	if (InSDKUtils::CanCall(Func, "MediaSubtitlesPlayer", "Stop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -130,7 +130,7 @@ bool USubtitleDisplay::HasSubtitles() const
 
 	Params::SubtitleDisplay_HasSubtitles Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SubtitleDisplay", "HasSubtitles"))
+	if (InSDKUtils::CanCall(Func, "SubtitleDisplay", "HasSubtitles", SDK_PARMS_SIZE(Params::SubtitleDisplay_HasSubtitles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

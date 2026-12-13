@@ -32,7 +32,7 @@ void UInterchangeGenericMeshPipeline::SetCombineSkeletalMeshes(bool InbCombineSk
 
 	Parms.InbCombineSkeletalMeshes = InbCombineSkeletalMeshes;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeGenericMeshPipeline", "SetCombineSkeletalMeshes"))
+	if (InSDKUtils::CanCall(Func, "InterchangeGenericMeshPipeline", "SetCombineSkeletalMeshes", SDK_PARMS_SIZE(Params::InterchangeGenericMeshPipeline_SetCombineSkeletalMeshes, InbCombineSkeletalMeshes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ bool UInterchangeGenericMeshPipeline::GetCombineSkeletalMeshes() const
 
 	Params::InterchangeGenericMeshPipeline_GetCombineSkeletalMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeGenericMeshPipeline", "GetCombineSkeletalMeshes"))
+	if (InSDKUtils::CanCall(Func, "InterchangeGenericMeshPipeline", "GetCombineSkeletalMeshes", SDK_PARMS_SIZE(Params::InterchangeGenericMeshPipeline_GetCombineSkeletalMeshes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ class UInterchangePipelineMeshesUtilities* UInterchangePipelineMeshesUtilities::
 
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "CreateInterchangePipelineMeshesUtilities"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "CreateInterchangePipelineMeshesUtilities", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_CreateInterchangePipelineMeshesUtilities, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ void UInterchangePipelineMeshesUtilities::GetAllGeometryCacheGeometry(TArray<cla
 
 	Params::InterchangePipelineMeshesUtilities_GetAllGeometryCacheGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllGeometryCacheGeometry"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllGeometryCacheGeometry", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllGeometryCacheGeometry, MeshGeometryUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -146,7 +146,7 @@ void UInterchangePipelineMeshesUtilities::GetAllGeometryCacheInstance(TArray<cla
 
 	Params::InterchangePipelineMeshesUtilities_GetAllGeometryCacheInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllGeometryCacheInstance"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllGeometryCacheInstance", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllGeometryCacheInstance, MeshInstanceUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshGeometry(TArray<class FStrin
 
 	Params::InterchangePipelineMeshesUtilities_GetAllMeshGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshGeometry"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshGeometry", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllMeshGeometry, MeshGeometryUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -204,7 +204,7 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshGeometryNotInstanced(TArray<
 
 	Params::InterchangePipelineMeshesUtilities_GetAllMeshGeometryNotInstanced Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshGeometryNotInstanced"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshGeometryNotInstanced", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllMeshGeometryNotInstanced, MeshGeometryUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -233,7 +233,7 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshInstanceUids(TArray<class FS
 
 	Params::InterchangePipelineMeshesUtilities_GetAllMeshInstanceUids Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshInstanceUids"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshInstanceUids", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllMeshInstanceUids, MeshInstanceUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -265,7 +265,7 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshInstanceUidsUsingMeshGeometr
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshInstanceUidsUsingMeshGeometryUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshInstanceUidsUsingMeshGeometryUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllMeshInstanceUidsUsingMeshGeometryUid, MeshInstanceUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -294,7 +294,7 @@ void UInterchangePipelineMeshesUtilities::GetAllSkinnedMeshGeometry(TArray<class
 
 	Params::InterchangePipelineMeshesUtilities_GetAllSkinnedMeshGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllSkinnedMeshGeometry"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllSkinnedMeshGeometry", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllSkinnedMeshGeometry, MeshGeometryUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -323,7 +323,7 @@ void UInterchangePipelineMeshesUtilities::GetAllSkinnedMeshInstance(TArray<class
 
 	Params::InterchangePipelineMeshesUtilities_GetAllSkinnedMeshInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllSkinnedMeshInstance"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllSkinnedMeshInstance", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllSkinnedMeshInstance, MeshInstanceUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -352,7 +352,7 @@ void UInterchangePipelineMeshesUtilities::GetAllStaticMeshGeometry(TArray<class 
 
 	Params::InterchangePipelineMeshesUtilities_GetAllStaticMeshGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllStaticMeshGeometry"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllStaticMeshGeometry", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllStaticMeshGeometry, MeshGeometryUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -381,7 +381,7 @@ void UInterchangePipelineMeshesUtilities::GetAllStaticMeshInstance(TArray<class 
 
 	Params::InterchangePipelineMeshesUtilities_GetAllStaticMeshInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllStaticMeshInstance"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllStaticMeshInstance", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetAllStaticMeshInstance, MeshInstanceUids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -413,7 +413,7 @@ const struct FInterchangeMeshGeometry UInterchangePipelineMeshesUtilities::GetMe
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshGeometryByUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshGeometryByUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetMeshGeometryByUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -444,7 +444,7 @@ class FString UInterchangePipelineMeshesUtilities::GetMeshGeometrySkeletonRootUi
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshGeometrySkeletonRootUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshGeometrySkeletonRootUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetMeshGeometrySkeletonRootUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -475,7 +475,7 @@ const struct FInterchangeMeshInstance UInterchangePipelineMeshesUtilities::GetMe
 
 	Parms.MeshInstanceUid = std::move(MeshInstanceUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshInstanceByUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshInstanceByUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetMeshInstanceByUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -506,7 +506,7 @@ class FString UInterchangePipelineMeshesUtilities::GetMeshInstanceSkeletonRootUi
 
 	Parms.MeshInstanceUid = std::move(MeshInstanceUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshInstanceSkeletonRootUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshInstanceSkeletonRootUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_GetMeshInstanceSkeletonRootUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -537,7 +537,7 @@ bool UInterchangePipelineMeshesUtilities::IsValidMeshGeometryUid(const class FSt
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "IsValidMeshGeometryUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "IsValidMeshGeometryUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_IsValidMeshGeometryUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -568,7 +568,7 @@ bool UInterchangePipelineMeshesUtilities::IsValidMeshInstanceUid(const class FSt
 
 	Parms.MeshInstanceUid = std::move(MeshInstanceUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "IsValidMeshInstanceUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "IsValidMeshInstanceUid", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_IsValidMeshInstanceUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -598,7 +598,7 @@ void UInterchangePipelineMeshesUtilities::SetContext(const struct FInterchangePi
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "SetContext"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "SetContext", SDK_PARMS_SIZE(Params::InterchangePipelineMeshesUtilities_SetContext, Context)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

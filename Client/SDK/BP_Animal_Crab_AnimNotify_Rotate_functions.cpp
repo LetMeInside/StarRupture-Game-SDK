@@ -37,7 +37,7 @@ bool UBP_Animal_Crab_AnimNotify_Rotate_C::Received_NotifyTick(class USkeletalMes
 	Parms.FrameDeltaTime = FrameDeltaTime;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_AnimNotify_Rotate_C", "Received_NotifyTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_AnimNotify_Rotate_C", "Received_NotifyTick", SDK_PARMS_SIZE(Params::BP_Animal_Crab_AnimNotify_Rotate_C_Received_NotifyTick, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

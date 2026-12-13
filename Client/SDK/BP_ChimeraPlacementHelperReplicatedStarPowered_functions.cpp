@@ -30,7 +30,7 @@ void ABP_ChimeraPlacementHelperReplicatedStarPowered_C::ExecuteUbergraph_BP_Chim
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "ExecuteUbergraph_BP_ChimeraPlacementHelperReplicatedStarPowered"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "ExecuteUbergraph_BP_ChimeraPlacementHelperReplicatedStarPowered", SDK_PARMS_SIZE(Params::BP_ChimeraPlacementHelperReplicatedStarPowered_C_ExecuteUbergraph_BP_ChimeraPlacementHelperReplicatedStarPowered, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_ChimeraPlacementHelperReplicatedStarPowered_C::OnFoundationSetUp(const 
 
 	Parms.FoundationTransforms = std::move(FoundationTransforms);
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "OnFoundationSetUp"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "OnFoundationSetUp", SDK_PARMS_SIZE(Params::BP_ChimeraPlacementHelperReplicatedStarPowered_C_OnFoundationSetUp, FoundationTransforms)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_ChimeraPlacementHelperReplicatedStarPowered_C::SetMeshColor(const struc
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_ChimeraPlacementHelperReplicatedStarPowered_C_SetMeshColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_ChimeraPlacementHelperReplicatedStarPowered_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedStarPowered_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

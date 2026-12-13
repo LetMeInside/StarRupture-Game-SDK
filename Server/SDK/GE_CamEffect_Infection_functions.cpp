@@ -30,7 +30,7 @@ void UGE_CamEffect_Infection_C::ExecuteUbergraph_GE_CamEffect_Infection(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Infection_C", "ExecuteUbergraph_GE_CamEffect_Infection"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Infection_C", "ExecuteUbergraph_GE_CamEffect_Infection", SDK_PARMS_SIZE(Params::GE_CamEffect_Infection_C_ExecuteUbergraph_GE_CamEffect_Infection, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Infection_C::OnAttributeChanged_8D5D7615440AB91BDA3E31BCF19FE
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Infection_C", "OnAttributeChanged_8D5D7615440AB91BDA3E31BCF19FEFE1"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Infection_C", "OnAttributeChanged_8D5D7615440AB91BDA3E31BCF19FEFE1", SDK_PARMS_SIZE(Params::GE_CamEffect_Infection_C_OnAttributeChanged_8D5D7615440AB91BDA3E31BCF19FEFE1, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Infection_C::OnInitialized(class UAbilitySystemComponent* Abi
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Infection_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Infection_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Infection_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

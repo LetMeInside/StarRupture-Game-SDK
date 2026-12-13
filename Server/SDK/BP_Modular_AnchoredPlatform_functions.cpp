@@ -24,7 +24,7 @@ void ABP_Modular_AnchoredPlatform_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_AnchoredPlatform_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_AnchoredPlatform_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -44,7 +44,7 @@ void ABP_Modular_AnchoredPlatform_C::GetBuildingMeshes(class UMeshComponent** Ma
 
 	Params::BP_Modular_AnchoredPlatform_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_AnchoredPlatform_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_AnchoredPlatform_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Modular_AnchoredPlatform_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

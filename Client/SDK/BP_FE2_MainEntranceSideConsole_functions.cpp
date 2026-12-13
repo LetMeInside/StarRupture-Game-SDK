@@ -24,7 +24,7 @@ void ABP_FE2_MainEntranceSideConsole_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE2_MainEntranceSideConsole_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE2_MainEntranceSideConsole_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE2_MainEntranceSideConsole_C::SetupLight()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupLight", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "SetupLight"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "SetupLight", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_FE2_MainEntranceSideConsole_C::LightSet_ON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LightSet_ON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "LightSet_ON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "LightSet_ON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void ABP_FE2_MainEntranceSideConsole_C::LightSet_OFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LightSet_OFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "LightSet_OFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "LightSet_OFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -114,7 +114,7 @@ void ABP_FE2_MainEntranceSideConsole_C::LightSet_ERROR()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LightSet_ERROR", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "LightSet_ERROR"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "LightSet_ERROR", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void ABP_FE2_MainEntranceSideConsole_C::K2_OnInteract(class APlayerController* I
 
 	Parms.InPc = InPc;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "K2_OnInteract"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "K2_OnInteract", SDK_PARMS_SIZE(Params::BP_FE2_MainEntranceSideConsole_C_K2_OnInteract, InPc)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void ABP_FE2_MainEntranceSideConsole_C::SlideUp()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SlideUp", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "SlideUp"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "SlideUp", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void ABP_FE2_MainEntranceSideConsole_C::SlideDown()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SlideDown", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "SlideDown"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "SlideDown", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -180,7 +180,7 @@ void ABP_FE2_MainEntranceSideConsole_C::RefreshConsole()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshConsole", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "RefreshConsole"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "RefreshConsole", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -201,7 +201,7 @@ void ABP_FE2_MainEntranceSideConsole_C::ExecuteUbergraph_BP_FE2_MainEntranceSide
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "ExecuteUbergraph_BP_FE2_MainEntranceSideConsole"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntranceSideConsole_C", "ExecuteUbergraph_BP_FE2_MainEntranceSideConsole", SDK_PARMS_SIZE(Params::BP_FE2_MainEntranceSideConsole_C_ExecuteUbergraph_BP_FE2_MainEntranceSideConsole, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

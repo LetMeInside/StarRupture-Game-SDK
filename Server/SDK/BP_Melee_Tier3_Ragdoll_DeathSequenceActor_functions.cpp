@@ -30,7 +30,7 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP_Melee_Tie
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_DeathSequenceActor"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_DeathSequenceActor", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C_ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_DeathSequenceActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnDissolveProgressChanged(flo
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C_OnDissolveProgressChanged, DissolveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnPrepareRagdollType()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareRagdollType", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnPrepareRagdollType"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnPrepareRagdollType", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnRagdollStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnReuse(const struct FTransfo
 
 	Parms.Transform = std::move(Transform);
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnReuse"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnReuse", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C_OnReuse, Transform)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnTakenFromPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTakenFromPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnTakenFromPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnTakenFromPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

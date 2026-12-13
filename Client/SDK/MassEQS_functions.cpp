@@ -35,7 +35,7 @@ bool UMassEQSBlueprintLibrary::ContainsEntity(const TArray<struct FMassEnvQueryE
 	Parms.EntityList = std::move(EntityList);
 	Parms.EntityInfo = std::move(EntityInfo);
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "ContainsEntity"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "ContainsEntity", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_ContainsEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -68,7 +68,7 @@ bool UMassEQSBlueprintLibrary::EntityComparison(const struct FMassEnvQueryEntity
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "EntityComparison"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "EntityComparison", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_EntityComparison, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -99,7 +99,7 @@ class FString UMassEQSBlueprintLibrary::EntityToString(const struct FMassEnvQuer
 
 	Parms.EntityInfo = std::move(EntityInfo);
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "EntityToString"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "EntityToString", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_EntityToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -130,7 +130,7 @@ struct FVector UMassEQSBlueprintLibrary::GetCachedEntityPosition(const struct FM
 
 	Parms.EntityInfo = std::move(EntityInfo);
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "GetCachedEntityPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "GetCachedEntityPosition", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_GetCachedEntityPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -163,7 +163,7 @@ struct FVector UMassEQSBlueprintLibrary::GetCurrentEntityPosition(const class AA
 	Parms.Owner = Owner;
 	Parms.EntityInfo = std::move(EntityInfo);
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "GetCurrentEntityPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "GetCurrentEntityPosition", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_GetCurrentEntityPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ TArray<struct FMassEnvQueryEntityInfoBlueprintWrapper> UMassEQSBlueprintLibrary:
 
 	Parms.QueryInstance = QueryInstance;
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "GetEnviromentQueryResultAsEntityInfo"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "GetEnviromentQueryResultAsEntityInfo", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_GetEnviromentQueryResultAsEntityInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ void UMassEQSBlueprintLibrary::SendSignalToEntity(const class AActor* Owner, con
 	Parms.EntityInfo = std::move(EntityInfo);
 	Parms.Signal = Signal;
 
-	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "SendSignalToEntity"))
+	if (InSDKUtils::CanCall(Func, "MassEQSBlueprintLibrary", "SendSignalToEntity", SDK_PARMS_SIZE(Params::MassEQSBlueprintLibrary_SendSignalToEntity, Signal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

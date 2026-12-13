@@ -24,7 +24,7 @@ void ABP_FE2_Room_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE2_Room_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE2_Room_C::SetupMaterials()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupMaterials", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetupMaterials"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetupMaterials", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE2_Room_C::SetLightYellow_STABLE()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightYellow_STABLE", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightYellow_STABLE"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightYellow_STABLE", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_FE2_Room_C::SetLightYellow()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightYellow", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightYellow"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightYellow", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void ABP_FE2_Room_C::SetLightON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -114,7 +114,7 @@ void ABP_FE2_Room_C::SetLightOFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightOFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightOFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightOFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -129,7 +129,7 @@ void ABP_FE2_Room_C::SetLightError()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightError", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightError"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "SetLightError", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -144,7 +144,7 @@ void ABP_FE2_Room_C::RoomOpen()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RoomOpen", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "RoomOpen"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "RoomOpen", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -159,7 +159,7 @@ void ABP_FE2_Room_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -180,7 +180,7 @@ void ABP_FE2_Room_C::ExecuteUbergraph_BP_FE2_Room(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "ExecuteUbergraph_BP_FE2_Room"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Room_C", "ExecuteUbergraph_BP_FE2_Room", SDK_PARMS_SIZE(Params::BP_FE2_Room_C_ExecuteUbergraph_BP_FE2_Room, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

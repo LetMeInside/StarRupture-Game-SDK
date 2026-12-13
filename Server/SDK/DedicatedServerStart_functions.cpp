@@ -24,7 +24,7 @@ void ADedicatedServerStart_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -47,7 +47,7 @@ void ADedicatedServerStart_C::InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_2(c
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_2"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_2", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_2, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ void ADedicatedServerStart_C::InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_1(c
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_1"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_1", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_NumPadZero_K2Node_InputDebugKeyEvent_1, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ADedicatedServerStart_C::InpActEvt_NumPadOne_K2Node_InputDebugKeyEvent_0(co
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_NumPadOne_K2Node_InputDebugKeyEvent_0"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_NumPadOne_K2Node_InputDebugKeyEvent_0", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_NumPadOne_K2Node_InputDebugKeyEvent_0, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -116,7 +116,7 @@ void ADedicatedServerStart_C::InpActEvt_Insert_K2Node_InputDebugKeyEvent_3(const
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_Insert_K2Node_InputDebugKeyEvent_3"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_Insert_K2Node_InputDebugKeyEvent_3", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_Insert_K2Node_InputDebugKeyEvent_3, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -139,7 +139,7 @@ void ADedicatedServerStart_C::InpActEvt_F9_K2Node_InputDebugKeyEvent_5(const str
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_F9_K2Node_InputDebugKeyEvent_5"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_F9_K2Node_InputDebugKeyEvent_5", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_F9_K2Node_InputDebugKeyEvent_5, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -162,7 +162,7 @@ void ADedicatedServerStart_C::InpActEvt_F7_K2Node_InputDebugKeyEvent_4(const str
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_F7_K2Node_InputDebugKeyEvent_4"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_F7_K2Node_InputDebugKeyEvent_4", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_F7_K2Node_InputDebugKeyEvent_4, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -185,7 +185,7 @@ void ADedicatedServerStart_C::InpActEvt_F6_K2Node_InputDebugKeyEvent_7(const str
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_F6_K2Node_InputDebugKeyEvent_7"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_F6_K2Node_InputDebugKeyEvent_7", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_F6_K2Node_InputDebugKeyEvent_7, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -208,7 +208,7 @@ void ADedicatedServerStart_C::InpActEvt_End_K2Node_InputDebugKeyEvent_6(const st
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_End_K2Node_InputDebugKeyEvent_6"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "InpActEvt_End_K2Node_InputDebugKeyEvent_6", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_InpActEvt_End_K2Node_InputDebugKeyEvent_6, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -229,7 +229,7 @@ void ADedicatedServerStart_C::ExecuteUbergraph_DedicatedServerStart(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "ExecuteUbergraph_DedicatedServerStart"))
+	if (InSDKUtils::CanCall(Func, "DedicatedServerStart_C", "ExecuteUbergraph_DedicatedServerStart", SDK_PARMS_SIZE(Params::DedicatedServerStart_C_ExecuteUbergraph_DedicatedServerStart, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

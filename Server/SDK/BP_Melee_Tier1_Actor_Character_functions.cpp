@@ -24,7 +24,7 @@ void ABP_Melee_Tier1_Actor_Character_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Melee_Tier1_Actor_Character_C::OnVisualVariationChanged(const struct FV
 
 	Parms.NewVisualVariationSeed_OnVisualVariationChanged = std::move(NewVisualVariationSeed_OnVisualVariationChanged);
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnVisualVariationChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnVisualVariationChanged", SDK_PARMS_SIZE(Params::BP_Melee_Tier1_Actor_Character_C_OnVisualVariationChanged, NewVisualVariationSeed_OnVisualVariationChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void ABP_Melee_Tier1_Actor_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnExitActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnExitActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_Melee_Tier1_Actor_Character_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnEnterActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnEnterActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -94,7 +94,7 @@ void ABP_Melee_Tier1_Actor_Character_C::GetNiagaraEyeSystem(class UNiagaraCompon
 
 	Params::BP_Melee_Tier1_Actor_Character_C_GetNiagaraEyeSystem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "GetNiagaraEyeSystem"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "GetNiagaraEyeSystem", SDK_PARMS_SIZE(Params::BP_Melee_Tier1_Actor_Character_C_GetNiagaraEyeSystem, NewParam_GetNiagaraEyeSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -118,7 +118,7 @@ void ABP_Melee_Tier1_Actor_Character_C::ExecuteUbergraph_BP_Melee_Tier1_Actor_Ch
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "ExecuteUbergraph_BP_Melee_Tier1_Actor_Character"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "ExecuteUbergraph_BP_Melee_Tier1_Actor_Character", SDK_PARMS_SIZE(Params::BP_Melee_Tier1_Actor_Character_C_ExecuteUbergraph_BP_Melee_Tier1_Actor_Character, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -139,7 +139,7 @@ void ABP_Melee_Tier1_Actor_Character_C::OnMeshVisibilityUpdated(bool bIsMeshHidd
 
 	Parms.bIsMeshHidden_OnMeshVisibilityUpdated = bIsMeshHidden_OnMeshVisibilityUpdated;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnMeshVisibilityUpdated"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_Character_C", "OnMeshVisibilityUpdated", SDK_PARMS_SIZE(Params::BP_Melee_Tier1_Actor_Character_C_OnMeshVisibilityUpdated, bIsMeshHidden_OnMeshVisibilityUpdated)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

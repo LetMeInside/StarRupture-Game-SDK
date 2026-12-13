@@ -28,7 +28,7 @@ bool IAudioGameplayCondition::ConditionMet() const
 
 	Params::AudioGameplayCondition_ConditionMet Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayCondition", "ConditionMet"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayCondition", "ConditionMet", SDK_PARMS_SIZE(Params::AudioGameplayCondition_ConditionMet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -57,7 +57,7 @@ bool IAudioGameplayCondition::ConditionMet_Position(const struct FVector& Positi
 
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayCondition", "ConditionMet_Position"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayCondition", "ConditionMet_Position", SDK_PARMS_SIZE(Params::AudioGameplayCondition_ConditionMet_Position, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -79,7 +79,7 @@ void IAudioGameplayVolumeInteraction::OnListenerEnter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnListenerEnter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerEnter"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerEnter", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -99,7 +99,7 @@ void IAudioGameplayVolumeInteraction::OnListenerExit()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnListenerExit", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerExit"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerExit", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -128,7 +128,7 @@ class UAudioComponentGroup* UAudioComponentGroup::StaticGetOrCreateComponentGrou
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "StaticGetOrCreateComponentGroup"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "StaticGetOrCreateComponentGroup", SDK_PARMS_SIZE(Params::AudioComponentGroup_StaticGetOrCreateComponentGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -158,7 +158,7 @@ void UAudioComponentGroup::AddExtension(TScriptInterface<class IAudioComponentGr
 
 	Parms.NewExtension = NewExtension;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "AddExtension"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "AddExtension", SDK_PARMS_SIZE(Params::AudioComponentGroup_AddExtension, NewExtension)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ void UAudioComponentGroup::AddExternalComponent(class UAudioComponent* Component
 
 	Parms.ComponentToAdd = ComponentToAdd;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "AddExternalComponent"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "AddExternalComponent", SDK_PARMS_SIZE(Params::AudioComponentGroup_AddExternalComponent, ComponentToAdd)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -214,7 +214,7 @@ void UAudioComponentGroup::BroadcastEvent(const class FName EventName)
 
 	Parms.EventName = EventName;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "BroadcastEvent"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "BroadcastEvent", SDK_PARMS_SIZE(Params::AudioComponentGroup_BroadcastEvent, EventName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -236,7 +236,7 @@ void UAudioComponentGroup::BroadcastKill()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioComponentGroup", "BroadcastKill");
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "BroadcastKill"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "BroadcastKill", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -258,7 +258,7 @@ void UAudioComponentGroup::BroadcastStopAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioComponentGroup", "BroadcastStopAll");
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "BroadcastStopAll"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "BroadcastStopAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -280,7 +280,7 @@ void UAudioComponentGroup::DisableVirtualization()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioComponentGroup", "DisableVirtualization");
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "DisableVirtualization"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "DisableVirtualization", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -302,7 +302,7 @@ void UAudioComponentGroup::EnableVirtualization()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioComponentGroup", "EnableVirtualization");
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "EnableVirtualization"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "EnableVirtualization", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -330,7 +330,7 @@ void UAudioComponentGroup::RemoveExtension(TScriptInterface<class IAudioComponen
 
 	Parms.NewExtension = NewExtension;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "RemoveExtension"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "RemoveExtension", SDK_PARMS_SIZE(Params::AudioComponentGroup_RemoveExtension, NewExtension)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -358,7 +358,7 @@ void UAudioComponentGroup::RemoveExternalComponent(class UAudioComponent* Compon
 
 	Parms.ComponentToRemove = ComponentToRemove;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "RemoveExternalComponent"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "RemoveExternalComponent", SDK_PARMS_SIZE(Params::AudioComponentGroup_RemoveExternalComponent, ComponentToRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -386,7 +386,7 @@ void UAudioComponentGroup::SetLowPassFilter(const float InFrequency)
 
 	Parms.InFrequency = InFrequency;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SetLowPassFilter"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SetLowPassFilter", SDK_PARMS_SIZE(Params::AudioComponentGroup_SetLowPassFilter, InFrequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -414,7 +414,7 @@ void UAudioComponentGroup::SetPitchMultiplier(const float InPitch)
 
 	Parms.InPitch = InPitch;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SetPitchMultiplier"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SetPitchMultiplier", SDK_PARMS_SIZE(Params::AudioComponentGroup_SetPitchMultiplier, InPitch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -442,7 +442,7 @@ void UAudioComponentGroup::SetVolumeMultiplier(const float InVolume)
 
 	Parms.InVolume = InVolume;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SetVolumeMultiplier"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SetVolumeMultiplier", SDK_PARMS_SIZE(Params::AudioComponentGroup_SetVolumeMultiplier, InVolume)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -472,7 +472,7 @@ void UAudioComponentGroup::StopSound(class USoundBase* Sound, const float FadeTi
 	Parms.Sound = Sound;
 	Parms.FadeTime = FadeTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "StopSound"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "StopSound", SDK_PARMS_SIZE(Params::AudioComponentGroup_StopSound, FadeTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -502,7 +502,7 @@ void UAudioComponentGroup::SubscribeToBool(const class FName ParamName, TDelegat
 	Parms.ParamName = ParamName;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SubscribeToBool"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SubscribeToBool", SDK_PARMS_SIZE(Params::AudioComponentGroup_SubscribeToBool, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -532,7 +532,7 @@ void UAudioComponentGroup::SubscribeToEvent(const class FName EventName, TDelega
 	Parms.EventName = EventName;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SubscribeToEvent"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SubscribeToEvent", SDK_PARMS_SIZE(Params::AudioComponentGroup_SubscribeToEvent, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -562,7 +562,7 @@ void UAudioComponentGroup::SubscribeToStringParam(const class FName ParamName, T
 	Parms.ParamName = ParamName;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SubscribeToStringParam"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "SubscribeToStringParam", SDK_PARMS_SIZE(Params::AudioComponentGroup_SubscribeToStringParam, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -590,7 +590,7 @@ void UAudioComponentGroup::UnsubscribeObject(const class UObject* Object)
 
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "UnsubscribeObject"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "UnsubscribeObject", SDK_PARMS_SIZE(Params::AudioComponentGroup_UnsubscribeObject, Object)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -619,7 +619,7 @@ bool UAudioComponentGroup::GetBoolParamValue(const class FName ParamName) const
 
 	Parms.ParamName = ParamName;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "GetBoolParamValue"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "GetBoolParamValue", SDK_PARMS_SIZE(Params::AudioComponentGroup_GetBoolParamValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -650,7 +650,7 @@ float UAudioComponentGroup::GetFloatParamValue(const class FName ParamName) cons
 
 	Parms.ParamName = ParamName;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "GetFloatParamValue"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "GetFloatParamValue", SDK_PARMS_SIZE(Params::AudioComponentGroup_GetFloatParamValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -681,7 +681,7 @@ class FString UAudioComponentGroup::GetStringParamValue(const class FName ParamN
 
 	Parms.ParamName = ParamName;
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "GetStringParamValue"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "GetStringParamValue", SDK_PARMS_SIZE(Params::AudioComponentGroup_GetStringParamValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -709,7 +709,7 @@ bool UAudioComponentGroup::IsPlayingAny() const
 
 	Params::AudioComponentGroup_IsPlayingAny Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "IsPlayingAny"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "IsPlayingAny", SDK_PARMS_SIZE(Params::AudioComponentGroup_IsPlayingAny, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -737,7 +737,7 @@ bool UAudioComponentGroup::IsVirtualized() const
 
 	Params::AudioComponentGroup_IsVirtualized Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "IsVirtualized"))
+	if (InSDKUtils::CanCall(Func, "AudioComponentGroup", "IsVirtualized", SDK_PARMS_SIZE(Params::AudioComponentGroup_IsVirtualized, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -759,7 +759,7 @@ void UAudioComponentGroup::ResetParameters()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAudioParameterControllerInterface::StaticClass(), GetStaticName(L"ResetParameters", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "ResetParameters"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "ResetParameters", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -787,7 +787,7 @@ void UAudioComponentGroup::SetBoolArrayParameter(class FName InName, const TArra
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetBoolArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -815,7 +815,7 @@ void UAudioComponentGroup::SetBoolParameter(class FName InName, bool InBool)
 	Parms.InName = InName;
 	Parms.InBool = InBool;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetBoolParameter, InBool)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -843,7 +843,7 @@ void UAudioComponentGroup::SetFloatArrayParameter(class FName InName, const TArr
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetFloatArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -871,7 +871,7 @@ void UAudioComponentGroup::SetFloatParameter(class FName InName, float InFloat)
 	Parms.InName = InName;
 	Parms.InFloat = InFloat;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetFloatParameter, InFloat)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -899,7 +899,7 @@ void UAudioComponentGroup::SetIntArrayParameter(class FName InName, const TArray
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetIntArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -927,7 +927,7 @@ void UAudioComponentGroup::SetIntParameter(class FName InName, int32 inInt)
 	Parms.InName = InName;
 	Parms.inInt = inInt;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetIntParameter, inInt)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -955,7 +955,7 @@ void UAudioComponentGroup::SetObjectArrayParameter(class FName InName, const TAr
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetObjectArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -983,7 +983,7 @@ void UAudioComponentGroup::SetObjectParameter(class FName InName, class UObject*
 	Parms.InName = InName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetObjectParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1009,7 +1009,7 @@ void UAudioComponentGroup::SetParameters_Blueprint(const TArray<struct FAudioPar
 
 	Parms.InParameters = std::move(InParameters);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetParameters_Blueprint"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetParameters_Blueprint", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetParameters_Blueprint, InParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1037,7 +1037,7 @@ void UAudioComponentGroup::SetStringArrayParameter(class FName InName, const TAr
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetStringArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1065,7 +1065,7 @@ void UAudioComponentGroup::SetStringParameter(class FName InName, const class FS
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetStringParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1091,7 +1091,7 @@ void UAudioComponentGroup::SetTriggerParameter(class FName InName)
 
 	Parms.InName = InName;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetTriggerParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetTriggerParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetTriggerParameter, InName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1117,7 +1117,7 @@ const TArray<struct FAudioParameter> UAudioParameterComponent::GetParameters() c
 
 	Params::AudioParameterComponent_GetParameters Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterComponent", "GetParameters"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterComponent", "GetParameters", SDK_PARMS_SIZE(Params::AudioParameterComponent_GetParameters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1139,7 +1139,7 @@ void UAudioParameterComponent::ResetParameters()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAudioParameterControllerInterface::StaticClass(), GetStaticName(L"ResetParameters", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "ResetParameters"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "ResetParameters", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1167,7 +1167,7 @@ void UAudioParameterComponent::SetBoolArrayParameter(class FName InName, const T
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetBoolArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1195,7 +1195,7 @@ void UAudioParameterComponent::SetBoolParameter(class FName InName, bool InBool)
 	Parms.InName = InName;
 	Parms.InBool = InBool;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetBoolParameter, InBool)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1223,7 +1223,7 @@ void UAudioParameterComponent::SetFloatArrayParameter(class FName InName, const 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetFloatArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1251,7 +1251,7 @@ void UAudioParameterComponent::SetFloatParameter(class FName InName, float InFlo
 	Parms.InName = InName;
 	Parms.InFloat = InFloat;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetFloatParameter, InFloat)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1279,7 +1279,7 @@ void UAudioParameterComponent::SetIntArrayParameter(class FName InName, const TA
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetIntArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1307,7 +1307,7 @@ void UAudioParameterComponent::SetIntParameter(class FName InName, int32 inInt)
 	Parms.InName = InName;
 	Parms.inInt = inInt;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetIntParameter, inInt)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1335,7 +1335,7 @@ void UAudioParameterComponent::SetObjectArrayParameter(class FName InName, const
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetObjectArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1363,7 +1363,7 @@ void UAudioParameterComponent::SetObjectParameter(class FName InName, class UObj
 	Parms.InName = InName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetObjectParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1389,7 +1389,7 @@ void UAudioParameterComponent::SetParameters_Blueprint(const TArray<struct FAudi
 
 	Parms.InParameters = std::move(InParameters);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetParameters_Blueprint"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetParameters_Blueprint", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetParameters_Blueprint, InParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1417,7 +1417,7 @@ void UAudioParameterComponent::SetStringArrayParameter(class FName InName, const
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringArrayParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringArrayParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetStringArrayParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1445,7 +1445,7 @@ void UAudioParameterComponent::SetStringParameter(class FName InName, const clas
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetStringParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1471,7 +1471,7 @@ void UAudioParameterComponent::SetTriggerParameter(class FName InName)
 
 	Parms.InName = InName;
 
-	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetTriggerParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetTriggerParameter", SDK_PARMS_SIZE(Params::AudioParameterControllerInterface_SetTriggerParameter, InName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1495,7 +1495,7 @@ void UAudioParameterComponent::GetActorSoundParams(TArray<struct FAudioParameter
 
 	Params::ActorSoundParameterInterface_GetActorSoundParams Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ActorSoundParameterInterface", "GetActorSoundParams"))
+	if (InSDKUtils::CanCall(Func, "ActorSoundParameterInterface", "GetActorSoundParams", SDK_PARMS_SIZE(Params::ActorSoundParameterInterface_GetActorSoundParams, Params_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

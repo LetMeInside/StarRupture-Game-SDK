@@ -24,7 +24,7 @@ void ABP_WindPowerGenerator_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_WindPowerGenerator_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_WindPowerGenerator_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_WindPowerGenerator_C::PostPlayBuildingEffect(bool bWasBuildingEffectPla
 
 	Parms.bWasBuildingEffectPlayed_PostPlayBuildingEffect = bWasBuildingEffectPlayed_PostPlayBuildingEffect;
 
-	if (InSDKUtils::CanCall(Func, "BP_WindPowerGenerator_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_WindPowerGenerator_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_WindPowerGenerator_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed_PostPlayBuildingEffect)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_WindPowerGenerator_C::ExecuteUbergraph_BP_WindPowerGenerator(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_WindPowerGenerator_C", "ExecuteUbergraph_BP_WindPowerGenerator"))
+	if (InSDKUtils::CanCall(Func, "BP_WindPowerGenerator_C", "ExecuteUbergraph_BP_WindPowerGenerator", SDK_PARMS_SIZE(Params::BP_WindPowerGenerator_C_ExecuteUbergraph_BP_WindPowerGenerator, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

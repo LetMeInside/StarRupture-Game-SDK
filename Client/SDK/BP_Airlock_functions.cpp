@@ -30,7 +30,7 @@ void ABP_Airlock_C::ExecuteUbergraph_BP_Airlock(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "ExecuteUbergraph_BP_Airlock"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "ExecuteUbergraph_BP_Airlock", SDK_PARMS_SIZE(Params::BP_Airlock_C_ExecuteUbergraph_BP_Airlock, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Airlock_C::OnOpenStateChanged(bool bInOpen)
 
 	Parms.bInOpen = bInOpen;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "OnOpenStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "OnOpenStateChanged", SDK_PARMS_SIZE(Params::BP_Airlock_C_OnOpenStateChanged, bInOpen)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Airlock_C::PlayInteractionUnSuccessfulSound(EDoorState DoorState)
 
 	Parms.DoorState = DoorState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "PlayInteractionUnSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "PlayInteractionUnSuccessfulSound", SDK_PARMS_SIZE(Params::BP_Airlock_C_PlayInteractionUnSuccessfulSound, DoorState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_Airlock_C::PostPlayBuildingEffect(bool bWasBuildingEffectPlayed)
 
 	Parms.bWasBuildingEffectPlayed = bWasBuildingEffectPlayed;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_Airlock_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_Airlock_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -127,7 +127,7 @@ const class UShapeComponent* ABP_Airlock_C::GetAirlockHabitatExteriorComponent()
 
 	Params::BP_Airlock_C_GetAirlockHabitatExteriorComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "GetAirlockHabitatExteriorComponent"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "GetAirlockHabitatExteriorComponent", SDK_PARMS_SIZE(Params::BP_Airlock_C_GetAirlockHabitatExteriorComponent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -148,7 +148,7 @@ const class UShapeComponent* ABP_Airlock_C::GetAirlockInteriorComponent() const
 
 	Params::BP_Airlock_C_GetAirlockInteriorComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "GetAirlockInteriorComponent"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "GetAirlockInteriorComponent", SDK_PARMS_SIZE(Params::BP_Airlock_C_GetAirlockInteriorComponent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void ABP_Forge_C::ExecuteUbergraph_BP_Forge(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "ExecuteUbergraph_BP_Forge"))
+	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "ExecuteUbergraph_BP_Forge", SDK_PARMS_SIZE(Params::BP_Forge_C_ExecuteUbergraph_BP_Forge, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Forge_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Forge_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Forge_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_Forge_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_Forge_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -35,7 +35,7 @@ bool UDataRegistrySubsystem::AcquireItemBP(const struct FDataRegistryId& ItemId,
 	Parms.ItemId = std::move(ItemId);
 	Parms.AcquireCallback = AcquireCallback;
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "AcquireItemBP"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "AcquireItemBP", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_AcquireItemBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ class FString UDataRegistrySubsystem::Conv_DataRegistryIdToString(const struct F
 
 	Parms.DataRegistryId = std::move(DataRegistryId);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "Conv_DataRegistryIdToString"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "Conv_DataRegistryIdToString", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_Conv_DataRegistryIdToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -97,7 +97,7 @@ class FString UDataRegistrySubsystem::Conv_DataRegistryTypeToString(const struct
 
 	Parms.DataRegistryType = std::move(DataRegistryType);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "Conv_DataRegistryTypeToString"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "Conv_DataRegistryTypeToString", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_Conv_DataRegistryTypeToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -130,7 +130,7 @@ bool UDataRegistrySubsystem::EqualEqual_DataRegistryId(const struct FDataRegistr
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EqualEqual_DataRegistryId"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EqualEqual_DataRegistryId", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_EqualEqual_DataRegistryId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -163,7 +163,7 @@ bool UDataRegistrySubsystem::EqualEqual_DataRegistryType(const struct FDataRegis
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EqualEqual_DataRegistryType"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EqualEqual_DataRegistryType", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_EqualEqual_DataRegistryType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -199,7 +199,7 @@ void UDataRegistrySubsystem::EvaluateDataRegistryCurve(const struct FDataRegistr
 	Parms.InputValue = InputValue;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EvaluateDataRegistryCurve"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EvaluateDataRegistryCurve", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_EvaluateDataRegistryCurve, OutValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -235,7 +235,7 @@ void UDataRegistrySubsystem::FindCachedItemBP(const struct FDataRegistryId& Item
 
 	Parms.ItemId = std::move(ItemId);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "FindCachedItemBP"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "FindCachedItemBP", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_FindCachedItemBP, OutItem)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -273,7 +273,7 @@ void UDataRegistrySubsystem::FindCachedItemFromLookupBP(const struct FDataRegist
 	Parms.ItemId = std::move(ItemId);
 	Parms.ResolvedLookup = std::move(ResolvedLookup);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "FindCachedItemFromLookupBP"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "FindCachedItemFromLookupBP", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_FindCachedItemFromLookupBP, OutItem)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ bool UDataRegistrySubsystem::GetCachedItemBP(const struct FDataRegistryId& ItemI
 	Parms.ItemId = std::move(ItemId);
 	Parms.OutItem = std::move(OutItem);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetCachedItemBP"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetCachedItemBP", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_GetCachedItemBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -346,7 +346,7 @@ bool UDataRegistrySubsystem::GetCachedItemFromLookupBP(const struct FDataRegistr
 	Parms.ItemId = std::move(ItemId);
 	Parms.ResolvedLookup = std::move(ResolvedLookup);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetCachedItemFromLookupBP"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetCachedItemFromLookupBP", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_GetCachedItemFromLookupBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -380,7 +380,7 @@ void UDataRegistrySubsystem::GetPossibleDataRegistryIdList(const struct FDataReg
 
 	Parms.RegistryType = std::move(RegistryType);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetPossibleDataRegistryIdList"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetPossibleDataRegistryIdList", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_GetPossibleDataRegistryIdList, OutIdList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -412,7 +412,7 @@ bool UDataRegistrySubsystem::IsValidDataRegistryId(const struct FDataRegistryId&
 
 	Parms.DataRegistryId = std::move(DataRegistryId);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "IsValidDataRegistryId"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "IsValidDataRegistryId", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_IsValidDataRegistryId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -443,7 +443,7 @@ bool UDataRegistrySubsystem::IsValidDataRegistryType(const struct FDataRegistryT
 
 	Parms.DataRegistryType = std::move(DataRegistryType);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "IsValidDataRegistryType"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "IsValidDataRegistryType", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_IsValidDataRegistryType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -476,7 +476,7 @@ bool UDataRegistrySubsystem::NotEqual_DataRegistryId(const struct FDataRegistryI
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "NotEqual_DataRegistryId"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "NotEqual_DataRegistryId", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_NotEqual_DataRegistryId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -509,7 +509,7 @@ bool UDataRegistrySubsystem::NotEqual_DataRegistryType(const struct FDataRegistr
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "NotEqual_DataRegistryType"))
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "NotEqual_DataRegistryType", SDK_PARMS_SIZE(Params::DataRegistrySubsystem_NotEqual_DataRegistryType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

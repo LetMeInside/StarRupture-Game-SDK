@@ -33,7 +33,7 @@ bool UBTDecorator_CooldownFromLastNavlinkJump_C::PerformConditionCheckAI(class A
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_CooldownFromLastNavlinkJump_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_CooldownFromLastNavlinkJump_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_CooldownFromLastNavlinkJump_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

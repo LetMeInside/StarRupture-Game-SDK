@@ -37,7 +37,7 @@ void UStreamlineLibrary::BreakStreamlineFeatureRequirements(EStreamlineFeatureRe
 
 	Parms.Requirements = Requirements;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "BreakStreamlineFeatureRequirements"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "BreakStreamlineFeatureRequirements", SDK_PARMS_SIZE(Params::StreamlineLibrary_BreakStreamlineFeatureRequirements, HardwareSchedulingRequired)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -81,7 +81,7 @@ struct FStreamlineFeatureRequirements UStreamlineLibrary::GetStreamlineFeatureIn
 
 	Parms.Feature = Feature;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "GetStreamlineFeatureInformation"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "GetStreamlineFeatureInformation", SDK_PARMS_SIZE(Params::StreamlineLibrary_GetStreamlineFeatureInformation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -112,7 +112,7 @@ bool UStreamlineLibrary::IsStreamlineFeatureSupported(EStreamlineFeature Feature
 
 	Parms.Feature = Feature;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "IsStreamlineFeatureSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "IsStreamlineFeatureSupported", SDK_PARMS_SIZE(Params::StreamlineLibrary_IsStreamlineFeatureSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -143,7 +143,7 @@ EStreamlineFeatureSupport UStreamlineLibrary::QueryStreamlineFeatureSupport(EStr
 
 	Parms.Feature = Feature;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "QueryStreamlineFeatureSupport"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "QueryStreamlineFeatureSupport", SDK_PARMS_SIZE(Params::StreamlineLibrary_QueryStreamlineFeatureSupport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

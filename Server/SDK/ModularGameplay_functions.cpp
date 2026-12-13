@@ -34,7 +34,7 @@ void UGameFrameworkComponentManager::AddReceiver(class AActor* Receiver, bool bA
 	Parms.Receiver = Receiver;
 	Parms.bAddOnlyInGameWorlds = bAddOnlyInGameWorlds;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "AddReceiver"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "AddReceiver", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_AddReceiver, bAddOnlyInGameWorlds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -71,7 +71,7 @@ bool UGameFrameworkComponentManager::RegisterAndCallForActorInitState(class AAct
 	Parms.Delegate = Delegate;
 	Parms.bCallImmediately = bCallImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RegisterAndCallForActorInitState"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RegisterAndCallForActorInitState", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_RegisterAndCallForActorInitState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ bool UGameFrameworkComponentManager::RegisterAndCallForClassInitState(TSoftClass
 	Parms.Delegate = Delegate;
 	Parms.bCallImmediately = bCallImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RegisterAndCallForClassInitState"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RegisterAndCallForClassInitState", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_RegisterAndCallForClassInitState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -140,7 +140,7 @@ void UGameFrameworkComponentManager::RemoveReceiver(class AActor* Receiver)
 
 	Parms.Receiver = Receiver;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RemoveReceiver"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RemoveReceiver", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_RemoveReceiver, Receiver)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UGameFrameworkComponentManager::SendExtensionEvent(class AActor* Receiver, 
 	Parms.EventName = EventName;
 	Parms.bOnlyInGameWorlds = bOnlyInGameWorlds;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "SendExtensionEvent"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "SendExtensionEvent", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_SendExtensionEvent, bOnlyInGameWorlds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -203,7 +203,7 @@ bool UGameFrameworkComponentManager::UnregisterActorInitStateDelegate(class AAct
 	Parms.Actor = Actor;
 	Parms.DelegateToRemove = DelegateToRemove;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "UnregisterActorInitStateDelegate"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "UnregisterActorInitStateDelegate", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_UnregisterActorInitStateDelegate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -236,7 +236,7 @@ bool UGameFrameworkComponentManager::UnregisterClassInitStateDelegate(TSoftClass
 	Parms.ActorClass = ActorClass;
 	Parms.DelegateToRemove = DelegateToRemove;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "UnregisterClassInitStateDelegate"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "UnregisterClassInitStateDelegate", SDK_PARMS_SIZE(Params::GameFrameworkComponentManager_UnregisterClassInitStateDelegate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -269,7 +269,7 @@ bool IGameFrameworkInitStateInterface::RegisterAndCallForInitStateChange(const s
 	Parms.Delegate = Delegate;
 	Parms.bCallImmediately = bCallImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "RegisterAndCallForInitStateChange"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "RegisterAndCallForInitStateChange", SDK_PARMS_SIZE(Params::GameFrameworkInitStateInterface_RegisterAndCallForInitStateChange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -298,7 +298,7 @@ bool IGameFrameworkInitStateInterface::UnregisterInitStateDelegate(TDelegate<voi
 
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "UnregisterInitStateDelegate"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "UnregisterInitStateDelegate", SDK_PARMS_SIZE(Params::GameFrameworkInitStateInterface_UnregisterInitStateDelegate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -324,7 +324,7 @@ class FName IGameFrameworkInitStateInterface::GetFeatureName() const
 
 	Params::GameFrameworkInitStateInterface_GetFeatureName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "GetFeatureName"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "GetFeatureName", SDK_PARMS_SIZE(Params::GameFrameworkInitStateInterface_GetFeatureName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -350,7 +350,7 @@ struct FGameplayTag IGameFrameworkInitStateInterface::GetInitState() const
 
 	Params::GameFrameworkInitStateInterface_GetInitState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "GetInitState"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "GetInitState", SDK_PARMS_SIZE(Params::GameFrameworkInitStateInterface_GetInitState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ bool IGameFrameworkInitStateInterface::HasReachedInitState(const struct FGamepla
 
 	Parms.DesiredState = std::move(DesiredState);
 
-	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "HasReachedInitState"))
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "HasReachedInitState", SDK_PARMS_SIZE(Params::GameFrameworkInitStateInterface_HasReachedInitState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

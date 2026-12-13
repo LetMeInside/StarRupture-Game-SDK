@@ -36,7 +36,7 @@ void UGeometryCollectionBlueprintLibrary::SetCustomInstanceDataByIndex(class UGe
 	Parms.CustomDataIndex = CustomDataIndex;
 	Parms.CustomDataValue = CustomDataValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetCustomInstanceDataByIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetCustomInstanceDataByIndex", SDK_PARMS_SIZE(Params::GeometryCollectionBlueprintLibrary_SetCustomInstanceDataByIndex, CustomDataValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -68,7 +68,7 @@ void UGeometryCollectionBlueprintLibrary::SetCustomInstanceDataByName(class UGeo
 	Parms.CustomDataName = CustomDataName;
 	Parms.CustomDataValue = CustomDataValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetCustomInstanceDataByName"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetCustomInstanceDataByName", SDK_PARMS_SIZE(Params::GeometryCollectionBlueprintLibrary_SetCustomInstanceDataByName, CustomDataValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -100,7 +100,7 @@ void UGeometryCollectionBlueprintLibrary::SetISMPoolCustomInstanceData(class UGe
 	Parms.CustomDataIndex = CustomDataIndex;
 	Parms.CustomDataValue = CustomDataValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetISMPoolCustomInstanceData"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetISMPoolCustomInstanceData", SDK_PARMS_SIZE(Params::GeometryCollectionBlueprintLibrary_SetISMPoolCustomInstanceData, CustomDataValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -130,7 +130,7 @@ void UGeometryCollectionISMPoolSubSystem::OnActorEndPlay(class AActor* InSource,
 	Parms.InSource = InSource;
 	Parms.Reason = Reason;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionISMPoolSubSystem", "OnActorEndPlay"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionISMPoolSubSystem", "OnActorEndPlay", SDK_PARMS_SIZE(Params::GeometryCollectionISMPoolSubSystem_OnActorEndPlay, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -158,7 +158,7 @@ void UChaosDestructionListener::AddChaosSolverActor(class AChaosSolverActor* Cha
 
 	Parms.ChaosSolverActor = ChaosSolverActor;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "AddChaosSolverActor"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "AddChaosSolverActor", SDK_PARMS_SIZE(Params::ChaosDestructionListener_AddChaosSolverActor, ChaosSolverActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ void UChaosDestructionListener::AddGeometryCollectionActor(class AGeometryCollec
 
 	Parms.GeometryCollectionActor = GeometryCollectionActor;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "AddGeometryCollectionActor"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "AddGeometryCollectionActor", SDK_PARMS_SIZE(Params::ChaosDestructionListener_AddGeometryCollectionActor, GeometryCollectionActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -214,7 +214,7 @@ void UChaosDestructionListener::RemoveChaosSolverActor(class AChaosSolverActor* 
 
 	Parms.ChaosSolverActor = ChaosSolverActor;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "RemoveChaosSolverActor"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "RemoveChaosSolverActor", SDK_PARMS_SIZE(Params::ChaosDestructionListener_RemoveChaosSolverActor, ChaosSolverActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -242,7 +242,7 @@ void UChaosDestructionListener::RemoveGeometryCollectionActor(class AGeometryCol
 
 	Parms.GeometryCollectionActor = GeometryCollectionActor;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "RemoveGeometryCollectionActor"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "RemoveGeometryCollectionActor", SDK_PARMS_SIZE(Params::ChaosDestructionListener_RemoveGeometryCollectionActor, GeometryCollectionActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -270,7 +270,7 @@ void UChaosDestructionListener::SetBreakingEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetBreakingEventEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetBreakingEventEnabled", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetBreakingEventEnabled, bIsEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -298,7 +298,7 @@ void UChaosDestructionListener::SetBreakingEventRequestSettings(const struct FCh
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetBreakingEventRequestSettings"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetBreakingEventRequestSettings", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetBreakingEventRequestSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ void UChaosDestructionListener::SetCollisionEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetCollisionEventEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetCollisionEventEnabled", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetCollisionEventEnabled, bIsEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -354,7 +354,7 @@ void UChaosDestructionListener::SetCollisionEventRequestSettings(const struct FC
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetCollisionEventRequestSettings"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetCollisionEventRequestSettings", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetCollisionEventRequestSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -382,7 +382,7 @@ void UChaosDestructionListener::SetRemovalEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetRemovalEventEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetRemovalEventEnabled", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetRemovalEventEnabled, bIsEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -410,7 +410,7 @@ void UChaosDestructionListener::SetRemovalEventRequestSettings(const struct FCha
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetRemovalEventRequestSettings"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetRemovalEventRequestSettings", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetRemovalEventRequestSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -438,7 +438,7 @@ void UChaosDestructionListener::SetTrailingEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetTrailingEventEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetTrailingEventEnabled", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetTrailingEventEnabled, bIsEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -466,7 +466,7 @@ void UChaosDestructionListener::SetTrailingEventRequestSettings(const struct FCh
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetTrailingEventRequestSettings"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetTrailingEventRequestSettings", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SetTrailingEventRequestSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -496,7 +496,7 @@ void UChaosDestructionListener::SortBreakingEvents(TArray<struct FChaosBreakingE
 	Parms.BreakingEvents = std::move(BreakingEvents);
 	Parms.SortMethod = SortMethod;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortBreakingEvents"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortBreakingEvents", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SortBreakingEvents, SortMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -528,7 +528,7 @@ void UChaosDestructionListener::SortCollisionEvents(TArray<struct FChaosCollisio
 	Parms.CollisionEvents = std::move(CollisionEvents);
 	Parms.SortMethod = SortMethod;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortCollisionEvents"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortCollisionEvents", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SortCollisionEvents, SortMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -560,7 +560,7 @@ void UChaosDestructionListener::SortRemovalEvents(TArray<struct FChaosRemovalEve
 	Parms.RemovalEvents = std::move(RemovalEvents);
 	Parms.SortMethod = SortMethod;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortRemovalEvents"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortRemovalEvents", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SortRemovalEvents, SortMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -592,7 +592,7 @@ void UChaosDestructionListener::SortTrailingEvents(TArray<struct FChaosTrailingE
 	Parms.TrailingEvents = std::move(TrailingEvents);
 	Parms.SortMethod = SortMethod;
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortTrailingEvents"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortTrailingEvents", SDK_PARMS_SIZE(Params::ChaosDestructionListener_SortTrailingEvents, SortMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -620,7 +620,7 @@ bool UChaosDestructionListener::IsEventListening() const
 
 	Params::ChaosDestructionListener_IsEventListening Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "IsEventListening"))
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "IsEventListening", SDK_PARMS_SIZE(Params::ChaosDestructionListener_IsEventListening, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -654,7 +654,7 @@ bool AGeometryCollectionActor::RaycastSingle(const struct FVector& Start, const 
 	Parms.Start = std::move(Start);
 	Parms.End = std::move(End);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionActor", "RaycastSingle"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionActor", "RaycastSingle", SDK_PARMS_SIZE(Params::GeometryCollectionActor_RaycastSingle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -689,7 +689,7 @@ void UGeometryCollectionComponent::ApplyAngularVelocity(int32 ItemIndex, const s
 	Parms.ItemIndex = ItemIndex;
 	Parms.AngularVelocity = std::move(AngularVelocity);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyAngularVelocity"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyAngularVelocity", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyAngularVelocity, AngularVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -711,7 +711,7 @@ void UGeometryCollectionComponent::ApplyAssetDefaults()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "ApplyAssetDefaults");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyAssetDefaults"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyAssetDefaults", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -741,7 +741,7 @@ void UGeometryCollectionComponent::ApplyBreakingAngularVelocity(int32 ItemIndex,
 	Parms.ItemIndex = ItemIndex;
 	Parms.AngularVelocity = std::move(AngularVelocity);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyBreakingAngularVelocity"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyBreakingAngularVelocity", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyBreakingAngularVelocity, AngularVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ void UGeometryCollectionComponent::ApplyBreakingLinearVelocity(int32 ItemIndex, 
 	Parms.ItemIndex = ItemIndex;
 	Parms.LinearVelocity = std::move(LinearVelocity);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyBreakingLinearVelocity"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyBreakingLinearVelocity", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyBreakingLinearVelocity, LinearVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -809,7 +809,7 @@ void UGeometryCollectionComponent::ApplyExternalStrain(int32 ItemIndex, const st
 	Parms.PropagationFactor = PropagationFactor;
 	Parms.Strain = Strain;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyExternalStrain"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyExternalStrain", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyExternalStrain, Strain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -847,7 +847,7 @@ void UGeometryCollectionComponent::ApplyInternalStrain(int32 ItemIndex, const st
 	Parms.PropagationFactor = PropagationFactor;
 	Parms.Strain = Strain;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyInternalStrain"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyInternalStrain", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyInternalStrain, Strain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -877,7 +877,7 @@ void UGeometryCollectionComponent::ApplyKinematicField(float Radius, const struc
 	Parms.Radius = Radius;
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyKinematicField"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyKinematicField", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyKinematicField, Position)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -907,7 +907,7 @@ void UGeometryCollectionComponent::ApplyLinearVelocity(int32 ItemIndex, const st
 	Parms.ItemIndex = ItemIndex;
 	Parms.LinearVelocity = std::move(LinearVelocity);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyLinearVelocity"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyLinearVelocity", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyLinearVelocity, LinearVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -941,7 +941,7 @@ void UGeometryCollectionComponent::ApplyPhysicsField(bool Enabled, EGeometryColl
 	Parms.MetaData = MetaData;
 	Parms.Field = Field;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyPhysicsField"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyPhysicsField", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ApplyPhysicsField, Field)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -963,7 +963,7 @@ void UGeometryCollectionComponent::CrumbleActiveClusters()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "CrumbleActiveClusters");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "CrumbleActiveClusters"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "CrumbleActiveClusters", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -991,7 +991,7 @@ void UGeometryCollectionComponent::CrumbleCluster(int32 ItemIndex)
 
 	Parms.ItemIndex = ItemIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "CrumbleCluster"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "CrumbleCluster", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_CrumbleCluster, ItemIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1019,7 +1019,7 @@ void UGeometryCollectionComponent::EnableRootProxyForCustomRenderer(bool bEnable
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "EnableRootProxyForCustomRenderer"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "EnableRootProxyForCustomRenderer", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_EnableRootProxyForCustomRenderer, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1047,7 +1047,7 @@ void UGeometryCollectionComponent::ForceBrokenForCustomRenderer(bool bForceBroke
 
 	Parms.bForceBroken = bForceBroken;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ForceBrokenForCustomRenderer"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ForceBrokenForCustomRenderer", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ForceBrokenForCustomRenderer, bForceBroken)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1073,7 +1073,7 @@ class FString UGeometryCollectionComponent::GetDebugInfo()
 
 	Params::GeometryCollectionComponent_GetDebugInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetDebugInfo"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetDebugInfo", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetDebugInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1104,7 +1104,7 @@ int32 UGeometryCollectionComponent::GetInitialLevel(int32 ItemIndex)
 
 	Parms.ItemIndex = ItemIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetInitialLevel"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetInitialLevel", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetInitialLevel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1136,7 +1136,7 @@ void UGeometryCollectionComponent::GetMassAndExtents(int32 ItemIndex, float* Out
 
 	Parms.ItemIndex = ItemIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetMassAndExtents"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetMassAndExtents", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetMassAndExtents, OutExtents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1164,7 +1164,7 @@ void UGeometryCollectionComponent::OnRep_RepData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "OnRep_RepData");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepData"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1186,7 +1186,7 @@ void UGeometryCollectionComponent::OnRep_RepDynamicData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "OnRep_RepDynamicData");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepDynamicData"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepDynamicData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1208,7 +1208,7 @@ void UGeometryCollectionComponent::OnRep_RepStateData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "OnRep_RepStateData");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepStateData"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepStateData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1234,7 +1234,7 @@ void UGeometryCollectionComponent::ReceivePhysicsCollision(const struct FChaosPh
 
 	Parms.CollisionInfo = std::move(CollisionInfo);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ReceivePhysicsCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ReceivePhysicsCollision", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_ReceivePhysicsCollision, CollisionInfo)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1251,7 +1251,7 @@ void UGeometryCollectionComponent::RemoveAllAnchors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "RemoveAllAnchors");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "RemoveAllAnchors"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "RemoveAllAnchors", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1279,7 +1279,7 @@ void UGeometryCollectionComponent::SetAbandonedParticleCollisionProfileName(clas
 
 	Parms.CollisionProfile = CollisionProfile;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAbandonedParticleCollisionProfileName"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAbandonedParticleCollisionProfileName", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetAbandonedParticleCollisionProfileName, CollisionProfile)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1311,7 +1311,7 @@ void UGeometryCollectionComponent::SetAnchoredByBox(const struct FBox& WorldSpac
 	Parms.bAnchored = bAnchored;
 	Parms.MaxLevel = MaxLevel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByBox", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetAnchoredByBox, MaxLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1341,7 +1341,7 @@ void UGeometryCollectionComponent::SetAnchoredByIndex(int32 Index_0, bool bAncho
 	Parms.Index_0 = Index_0;
 	Parms.bAnchored = bAnchored;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByIndex", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetAnchoredByIndex, bAnchored)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1375,7 +1375,7 @@ void UGeometryCollectionComponent::SetAnchoredByTransformedBox(const struct FBox
 	Parms.bAnchored = bAnchored;
 	Parms.MaxLevel = MaxLevel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByTransformedBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByTransformedBox", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetAnchoredByTransformedBox, MaxLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1403,7 +1403,7 @@ void UGeometryCollectionComponent::SetDamageModel(EDamageModelTypeEnum InDamageM
 
 	Parms.InDamageModel = InDamageModel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamageModel"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamageModel", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetDamageModel, InDamageModel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1431,7 +1431,7 @@ void UGeometryCollectionComponent::SetDamagePropagationData(const struct FGeomet
 
 	Parms.InDamagePropagationData = std::move(InDamagePropagationData);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamagePropagationData"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamagePropagationData", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetDamagePropagationData, InDamagePropagationData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1459,7 +1459,7 @@ void UGeometryCollectionComponent::SetDamageThreshold(const TArray<float>& InDam
 
 	Parms.InDamageThreshold = std::move(InDamageThreshold);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamageThreshold"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamageThreshold", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetDamageThreshold, InDamageThreshold)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1487,7 +1487,7 @@ void UGeometryCollectionComponent::SetDensityFromPhysicsMaterial(bool bInDensity
 
 	Parms.bInDensityFromPhysicsMaterial = bInDensityFromPhysicsMaterial;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDensityFromPhysicsMaterial"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDensityFromPhysicsMaterial", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetDensityFromPhysicsMaterial, bInDensityFromPhysicsMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1515,7 +1515,7 @@ void UGeometryCollectionComponent::SetEnableDamageFromCollision(bool bValue)
 
 	Parms.bValue = bValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetEnableDamageFromCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetEnableDamageFromCollision", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetEnableDamageFromCollision, bValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1543,7 +1543,7 @@ void UGeometryCollectionComponent::SetGravityGroupIndex(int32 InGravityGroupInde
 
 	Parms.InGravityGroupIndex = InGravityGroupIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetGravityGroupIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetGravityGroupIndex", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetGravityGroupIndex, InGravityGroupIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1573,7 +1573,7 @@ void UGeometryCollectionComponent::SetLocalRestTransforms(const TArray<struct FT
 	Parms.Transforms = std::move(Transforms);
 	Parms.bOnlyLeaves = bOnlyLeaves;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetLocalRestTransforms"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetLocalRestTransforms", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetLocalRestTransforms, bOnlyLeaves)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1601,7 +1601,7 @@ void UGeometryCollectionComponent::SetNotifyBreaks(bool bNewNotifyBreaks)
 
 	Parms.bNewNotifyBreaks = bNewNotifyBreaks;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyBreaks"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyBreaks", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyBreaks, bNewNotifyBreaks)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1631,7 +1631,7 @@ void UGeometryCollectionComponent::SetNotifyCrumblings(bool bNewNotifyCrumblings
 	Parms.bNewNotifyCrumblings = bNewNotifyCrumblings;
 	Parms.bNewCrumblingEventIncludesChildren = bNewCrumblingEventIncludesChildren;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyCrumblings"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyCrumblings", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyCrumblings, bNewCrumblingEventIncludesChildren)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1659,7 +1659,7 @@ void UGeometryCollectionComponent::SetNotifyGlobalBreaks(bool bNewNotifyGlobalBr
 
 	Parms.bNewNotifyGlobalBreaks = bNewNotifyGlobalBreaks;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalBreaks"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalBreaks", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyGlobalBreaks, bNewNotifyGlobalBreaks)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1687,7 +1687,7 @@ void UGeometryCollectionComponent::SetNotifyGlobalCollision(bool bNewNotifyGloba
 
 	Parms.bNewNotifyGlobalCollisions = bNewNotifyGlobalCollisions;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalCollision", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyGlobalCollision, bNewNotifyGlobalCollisions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1717,7 +1717,7 @@ void UGeometryCollectionComponent::SetNotifyGlobalCrumblings(bool bNewNotifyGlob
 	Parms.bNewNotifyGlobalCrumblings = bNewNotifyGlobalCrumblings;
 	Parms.bGlobalNewCrumblingEventIncludesChildren = bGlobalNewCrumblingEventIncludesChildren;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalCrumblings"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalCrumblings", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyGlobalCrumblings, bGlobalNewCrumblingEventIncludesChildren)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1745,7 +1745,7 @@ void UGeometryCollectionComponent::SetNotifyGlobalRemovals(bool bNewNotifyGlobal
 
 	Parms.bNewNotifyGlobalRemovals = bNewNotifyGlobalRemovals;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalRemovals"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalRemovals", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyGlobalRemovals, bNewNotifyGlobalRemovals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1773,7 +1773,7 @@ void UGeometryCollectionComponent::SetNotifyRemovals(bool bNewNotifyRemovals)
 
 	Parms.bNewNotifyRemovals = bNewNotifyRemovals;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyRemovals"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyRemovals", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetNotifyRemovals, bNewNotifyRemovals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1801,7 +1801,7 @@ void UGeometryCollectionComponent::SetOneWayInteractionLevel(int32 InOneWayInter
 
 	Parms.InOneWayInteractionLevel = InOneWayInteractionLevel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetOneWayInteractionLevel"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetOneWayInteractionLevel", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetOneWayInteractionLevel, InOneWayInteractionLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1829,7 +1829,7 @@ void UGeometryCollectionComponent::SetPerLevelCollisionProfileNames(const TArray
 
 	Parms.ProfileNames = std::move(ProfileNames);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetPerLevelCollisionProfileNames"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetPerLevelCollisionProfileNames", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetPerLevelCollisionProfileNames, ProfileNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1859,7 +1859,7 @@ void UGeometryCollectionComponent::SetPerParticleCollisionProfileName(const TArr
 	Parms.BoneIds = std::move(BoneIds);
 	Parms.ProfileName = ProfileName;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetPerParticleCollisionProfileName"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetPerParticleCollisionProfileName", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetPerParticleCollisionProfileName, ProfileName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1889,7 +1889,7 @@ void UGeometryCollectionComponent::SetRestCollection(const class UGeometryCollec
 	Parms.RestCollectionIn = RestCollectionIn;
 	Parms.bApplyAssetDefaults = bApplyAssetDefaults;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetRestCollection"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetRestCollection", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetRestCollection, bApplyAssetDefaults)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1919,7 +1919,7 @@ void UGeometryCollectionComponent::SetRootProxyComponentSpaceTransform(int32 Ind
 	Parms.Index_0 = Index_0;
 	Parms.RootProxyTransform = std::move(RootProxyTransform);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetRootProxyComponentSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetRootProxyComponentSpaceTransform", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetRootProxyComponentSpaceTransform, RootProxyTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1947,7 +1947,7 @@ void UGeometryCollectionComponent::SetSolverActor(class AChaosSolverActor* InSol
 
 	Parms.InSolverActor = InSolverActor;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetSolverActor"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetSolverActor", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetSolverActor, InSolverActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1975,7 +1975,7 @@ void UGeometryCollectionComponent::SetUseMaterialDamageModifiers(bool bInUseMate
 
 	Parms.bInUseMaterialDamageModifiers = bInUseMaterialDamageModifiers;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetUseMaterialDamageModifiers"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetUseMaterialDamageModifiers", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetUseMaterialDamageModifiers, bInUseMaterialDamageModifiers)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2003,7 +2003,7 @@ void UGeometryCollectionComponent::SetUseStaticMeshCollisionForTraces(bool bInUs
 
 	Parms.bInUseStaticMeshCollisionForTraces = bInUseStaticMeshCollisionForTraces;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetUseStaticMeshCollisionForTraces"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetUseStaticMeshCollisionForTraces", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_SetUseStaticMeshCollisionForTraces, bInUseStaticMeshCollisionForTraces)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2029,7 +2029,7 @@ TArray<float> UGeometryCollectionComponent::GetDamageThreshold() const
 
 	Params::GeometryCollectionComponent_GetDamageThreshold Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetDamageThreshold"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetDamageThreshold", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetDamageThreshold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2057,7 +2057,7 @@ TArray<struct FTransform> UGeometryCollectionComponent::GetInitialLocalRestTrans
 
 	Params::GeometryCollectionComponent_GetInitialLocalRestTransforms Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetInitialLocalRestTransforms"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetInitialLocalRestTransforms", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetInitialLocalRestTransforms, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2085,7 +2085,7 @@ struct FBox UGeometryCollectionComponent::GetLocalBounds() const
 
 	Params::GeometryCollectionComponent_GetLocalBounds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetLocalBounds"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetLocalBounds", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetLocalBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2116,7 +2116,7 @@ TArray<struct FTransform> UGeometryCollectionComponent::GetLocalRestTransforms(b
 
 	Parms.bInitialTransforms = bInitialTransforms;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetLocalRestTransforms"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetLocalRestTransforms", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetLocalRestTransforms, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2144,7 +2144,7 @@ struct FTransform UGeometryCollectionComponent::GetRootCurrentTransform() const
 
 	Params::GeometryCollectionComponent_GetRootCurrentTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootCurrentTransform"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootCurrentTransform", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetRootCurrentTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2172,7 +2172,7 @@ int32 UGeometryCollectionComponent::GetRootIndex() const
 
 	Params::GeometryCollectionComponent_GetRootIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootIndex", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetRootIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2200,7 +2200,7 @@ struct FTransform UGeometryCollectionComponent::GetRootInitialTransform() const
 
 	Params::GeometryCollectionComponent_GetRootInitialTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootInitialTransform"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootInitialTransform", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetRootInitialTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2228,7 +2228,7 @@ class AChaosSolverActor* UGeometryCollectionComponent::GetSolverActor() const
 
 	Params::GeometryCollectionComponent_GetSolverActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetSolverActor"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetSolverActor", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetSolverActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2256,7 +2256,7 @@ bool UGeometryCollectionComponent::GetUseStaticMeshCollisionForTraces() const
 
 	Params::GeometryCollectionComponent_GetUseStaticMeshCollisionForTraces Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetUseStaticMeshCollisionForTraces"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetUseStaticMeshCollisionForTraces", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_GetUseStaticMeshCollisionForTraces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2284,7 +2284,7 @@ bool UGeometryCollectionComponent::IsRootBroken() const
 
 	Params::GeometryCollectionComponent_IsRootBroken Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "IsRootBroken"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "IsRootBroken", SDK_PARMS_SIZE(Params::GeometryCollectionComponent_IsRootBroken, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2314,7 +2314,7 @@ void UGeometryCollection::SetConvertVertexColorsToSRGB(bool bValue)
 
 	Parms.bValue = bValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetConvertVertexColorsToSRGB"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetConvertVertexColorsToSRGB", SDK_PARMS_SIZE(Params::GeometryCollection_SetConvertVertexColorsToSRGB, bValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2342,7 +2342,7 @@ void UGeometryCollection::SetDataflowAsset(class UDataflow* InDataflowAsset)
 
 	Parms.InDataflowAsset = InDataflowAsset;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetDataflowAsset"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetDataflowAsset", SDK_PARMS_SIZE(Params::GeometryCollection_SetDataflowAsset, InDataflowAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2370,7 +2370,7 @@ void UGeometryCollection::SetEnableNanite(bool bValue)
 
 	Parms.bValue = bValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetEnableNanite"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetEnableNanite", SDK_PARMS_SIZE(Params::GeometryCollection_SetEnableNanite, bValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2396,7 +2396,7 @@ class UDataflow* UGeometryCollection::GetDataflowAsset() const
 
 	Params::GeometryCollection_GetDataflowAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCollection", "GetDataflowAsset"))
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "GetDataflowAsset", SDK_PARMS_SIZE(Params::GeometryCollection_GetDataflowAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2425,7 +2425,7 @@ bool UGeometryCollection::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserDa
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_AddAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2454,7 +2454,7 @@ class UAssetUserData* UGeometryCollection::GetAssetUserDataOfClass(TSubclassOf<c
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_GetAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2483,7 +2483,7 @@ bool UGeometryCollection::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserDa
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_HasAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

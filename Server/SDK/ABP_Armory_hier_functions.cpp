@@ -30,7 +30,7 @@ void UABP_Armory_hier_C::ExecuteUbergraph_ABP_Armory_hier(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "ExecuteUbergraph_ABP_Armory_hier"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "ExecuteUbergraph_ABP_Armory_hier", SDK_PARMS_SIZE(Params::ABP_Armory_hier_C_ExecuteUbergraph_ABP_Armory_hier, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UABP_Armory_hier_C::BlueprintBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "BlueprintBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "BlueprintBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UABP_Armory_hier_C::AnimNotify_Right_arm_laser_4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Right_arm_laser_4", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_4"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_4", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UABP_Armory_hier_C::AnimNotify_Right_arm_laser_3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Right_arm_laser_3", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_3"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_3", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void UABP_Armory_hier_C::AnimNotify_Right_arm_laser_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Right_arm_laser_2", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_2"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_2", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void UABP_Armory_hier_C::AnimNotify_Right_arm_laser_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Right_arm_laser_1", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_1"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Right_arm_laser_1", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void UABP_Armory_hier_C::AnimNotify_Left_arm_laser_4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Left_arm_laser_4", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_4"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_4", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void UABP_Armory_hier_C::AnimNotify_Left_arm_laser_3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Left_arm_laser_3", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_3"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_3", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -150,7 +150,7 @@ void UABP_Armory_hier_C::AnimNotify_Left_arm_laser_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Left_arm_laser_2", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_2"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_2", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void UABP_Armory_hier_C::AnimNotify_Left_arm_laser_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Left_arm_laser_1", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_1"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimNotify_Left_arm_laser_1", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -184,7 +184,7 @@ void UABP_Armory_hier_C::AnimGraph(struct FPoseLink* AnimGraph)
 
 	Params::ABP_Armory_hier_C_AnimGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimGraph"))
+	if (InSDKUtils::CanCall(Func, "ABP_Armory_hier_C", "AnimGraph", SDK_PARMS_SIZE(Params::ABP_Armory_hier_C_AnimGraph, AnimGraph)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

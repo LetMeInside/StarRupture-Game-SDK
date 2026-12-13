@@ -30,7 +30,7 @@ class UAuItemDataBase* UAuItemRecipeData::GetItemDataBase() const
 
 	Params::AuItemRecipeData_GetItemDataBase Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetItemDataBase"))
+	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetItemDataBase", SDK_PARMS_SIZE(Params::AuItemRecipeData_GetItemDataBase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ TArray<struct FAuSimpleItem> UAuItemRecipeData::GetNeededResources() const
 
 	Params::AuItemRecipeData_GetNeededResources Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetNeededResources"))
+	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetNeededResources", SDK_PARMS_SIZE(Params::AuItemRecipeData_GetNeededResources, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ struct FAuSimpleItem UAuItemRecipeData::GetOutputItem() const
 
 	Params::AuItemRecipeData_GetOutputItem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetOutputItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetOutputItem", SDK_PARMS_SIZE(Params::AuItemRecipeData_GetOutputItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ TArray<struct FAuSimpleItem> UAuItemRecipeData::GetOutputItems() const
 
 	Params::AuItemRecipeData_GetOutputItems Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetOutputItems"))
+	if (InSDKUtils::CanCall(Func, "AuItemRecipeData", "GetOutputItems", SDK_PARMS_SIZE(Params::AuItemRecipeData_GetOutputItems, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

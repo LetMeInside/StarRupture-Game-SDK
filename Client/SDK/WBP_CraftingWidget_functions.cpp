@@ -24,7 +24,7 @@ void UWBP_CraftingWidget_C::BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_CraftingWidget_C::BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItems_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void UWBP_CraftingWidget_C::BndEvt__WBP_CrafterInterior_TransferRequiredItemsx10
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CrafterInterior_TransferRequiredItemsx100_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItemsx100_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItemsx100_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void UWBP_CraftingWidget_C::BndEvt__WBP_CrafterInterior_TransferRequiredItemsx10
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CrafterInterior_TransferRequiredItemsx100_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItemsx100_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CrafterInterior_TransferRequiredItemsx100_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void UWBP_CraftingWidget_C::BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_C
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_ComponentBoundEvent_4_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void UWBP_CraftingWidget_C::BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_C
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "BndEvt__WBP_CraftingWidget_InfiniteCrafting_K2Node_ComponentBoundEvent_5_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -114,7 +114,7 @@ void UWBP_CraftingWidget_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void UWBP_CraftingWidget_C::ExecuteUbergraph_WBP_CraftingWidget(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "ExecuteUbergraph_WBP_CraftingWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingWidget_C", "ExecuteUbergraph_WBP_CraftingWidget", SDK_PARMS_SIZE(Params::WBP_CraftingWidget_C_ExecuteUbergraph_WBP_CraftingWidget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

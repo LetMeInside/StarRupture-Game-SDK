@@ -24,7 +24,7 @@ void UWBP_BuildingInfo_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_BuildingInfo_C::ExecuteUbergraph_WBP_BuildingInfo(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "ExecuteUbergraph_WBP_BuildingInfo"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "ExecuteUbergraph_WBP_BuildingInfo", SDK_PARMS_SIZE(Params::WBP_BuildingInfo_C_ExecuteUbergraph_WBP_BuildingInfo, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void UWBP_BuildingInfo_C::HideEfficiencyBox()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideEfficiencyBox", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "HideEfficiencyBox"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "HideEfficiencyBox", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UWBP_BuildingInfo_C::HideSendersBox()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSendersBox", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "HideSendersBox"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingInfo_C", "HideSendersBox", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

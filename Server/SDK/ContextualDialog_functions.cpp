@@ -31,7 +31,7 @@ bool IContextualDialogInterface::CanExecuteAnyContextualResponse(bool bIsImporta
 
 	Parms.bIsImportant = bIsImportant;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "CanExecuteAnyContextualResponse"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "CanExecuteAnyContextualResponse", SDK_PARMS_SIZE(Params::ContextualDialogInterface_CanExecuteAnyContextualResponse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ bool IContextualDialogInterface::ExecuteContextualResponse(const struct FContext
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "ExecuteContextualResponse"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "ExecuteContextualResponse", SDK_PARMS_SIZE(Params::ContextualDialogInterface_ExecuteContextualResponse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ bool IContextualDialogInterface::IsCharacterTalking()
 
 	Params::ContextualDialogInterface_IsCharacterTalking Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "IsCharacterTalking"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "IsCharacterTalking", SDK_PARMS_SIZE(Params::ContextualDialogInterface_IsCharacterTalking, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void IContextualDialogInterface::OnNoReplyDialogueRuleFound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnNoReplyDialogueRuleFound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "OnNoReplyDialogueRuleFound"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "OnNoReplyDialogueRuleFound", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -139,7 +139,7 @@ bool IContextualDialogInterface::OnResponseFinished(const struct FContextualResp
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "OnResponseFinished"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogInterface", "OnResponseFinished", SDK_PARMS_SIZE(Params::ContextualDialogInterface_OnResponseFinished, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -180,7 +180,7 @@ bool UContextualDialogLibrary::AddPropertyValue(class UObject* Target, class FNa
 	Parms.BoolPropertyValue = BoolPropertyValue;
 	Parms.PropertyType = PropertyType;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "AddPropertyValue"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "AddPropertyValue", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_AddPropertyValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -221,7 +221,7 @@ bool UContextualDialogLibrary::ExecuteContextualEvent(class AActor* Target, cons
 	Parms.IncreaseCounter = IncreaseCounter;
 	Parms.bSkipDialoguesRulesCheck = bSkipDialoguesRulesCheck;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "ExecuteContextualEvent"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "ExecuteContextualEvent", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_ExecuteContextualEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -252,7 +252,7 @@ TSet<class FName> UContextualDialogLibrary::GetAllContextsNames(class UDataTable
 
 	Parms.ObjectsDefinitions = ObjectsDefinitions;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllContextsNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllContextsNames", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllContextsNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -283,7 +283,7 @@ TSet<class FName> UContextualDialogLibrary::GetAllDefinedObjectsGroups(class UDa
 
 	Parms.ObjectsDefinitions = ObjectsDefinitions;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllDefinedObjectsGroups"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllDefinedObjectsGroups", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllDefinedObjectsGroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -314,7 +314,7 @@ TSet<class FName> UContextualDialogLibrary::GetAllDefinedObjectsNames(class UDat
 
 	Parms.ObjectsDefinitions = ObjectsDefinitions;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllDefinedObjectsNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllDefinedObjectsNames", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllDefinedObjectsNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -345,7 +345,7 @@ TArray<class FName> UContextualDialogLibrary::GetAllDynamicPropertiesNames(class
 
 	Parms.RulesDataTable = RulesDataTable;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllDynamicPropertiesNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllDynamicPropertiesNames", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllDynamicPropertiesNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -378,7 +378,7 @@ TSet<class FName> UContextualDialogLibrary::GetAllObjectsNamesInAGroup(class UDa
 	Parms.ObjectsDefinitions = ObjectsDefinitions;
 	Parms.GroupName = GroupName;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllObjectsNamesInAGroup"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllObjectsNamesInAGroup", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllObjectsNamesInAGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -409,7 +409,7 @@ TArray<class FName> UContextualDialogLibrary::GetAllPropertiesNames(class UDataT
 
 	Parms.PropertiesDefinition = PropertiesDefinition;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllPropertiesNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllPropertiesNames", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllPropertiesNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -440,7 +440,7 @@ TSet<class FName> UContextualDialogLibrary::GetAllPropertiesNamesSet(class UData
 
 	Parms.PropertiesDefinition = PropertiesDefinition;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllPropertiesNamesSet"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllPropertiesNamesSet", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllPropertiesNamesSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -471,7 +471,7 @@ TMap<class FName, class FText> UContextualDialogLibrary::GetAllPropertiesWithDes
 
 	Parms.PropertiesDefinition = PropertiesDefinition;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllPropertiesWithDescriptionsMap"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllPropertiesWithDescriptionsMap", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllPropertiesWithDescriptionsMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -502,7 +502,7 @@ TArray<class FName> UContextualDialogLibrary::GetAllResponsesNames(class UDataTa
 
 	Parms.RulesDataTable = RulesDataTable;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllResponsesNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllResponsesNames", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllResponsesNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -533,7 +533,7 @@ TArray<class FName> UContextualDialogLibrary::GetAllRulesNames(class UDataTable*
 
 	Parms.RulesDataTable = RulesDataTable;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllRulesNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetAllRulesNames", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetAllRulesNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -564,7 +564,7 @@ struct FCondition UContextualDialogLibrary::GetConditionFromString(const class F
 
 	Parms.ConditionPhrase = std::move(ConditionPhrase);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetConditionFromString"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetConditionFromString", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetConditionFromString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -596,7 +596,7 @@ TArray<struct FCondition> UContextualDialogLibrary::GetConditionsFromJson(const 
 
 	Parms.Expression = std::move(Expression);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetConditionsFromJson"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetConditionsFromJson", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetConditionsFromJson, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -630,7 +630,7 @@ class UPropertiesHolderComponent* UContextualDialogLibrary::GetContextualPropert
 
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetContextualPropertiesHolderComponent"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetContextualPropertiesHolderComponent", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetContextualPropertiesHolderComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -661,7 +661,7 @@ class UContextualQueryObject* UContextualDialogLibrary::GetContextualQueryObject
 
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetContextualQueryObject"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetContextualQueryObject", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetContextualQueryObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -694,7 +694,7 @@ struct FPropertyDefinition UContextualDialogLibrary::GetPropertyDefinitionForPro
 	Parms.PropertyName = PropertyName;
 	Parms.PropertiesDefinition = PropertiesDefinition;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetPropertyDefinitionForPropertyName"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetPropertyDefinitionForPropertyName", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetPropertyDefinitionForPropertyName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -727,7 +727,7 @@ class FText UContextualDialogLibrary::GetPropertyDescription(class FName Propert
 	Parms.PropertyName = PropertyName;
 	Parms.PropertiesDefinition = PropertiesDefinition;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetPropertyDescription"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetPropertyDescription", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetPropertyDescription, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -760,7 +760,7 @@ struct FPropertyModification UContextualDialogLibrary::GetPropertyModificationFr
 	Parms.PropertyName = std::move(PropertyName);
 	Parms.Expression = std::move(Expression);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetPropertyModificationFromString"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "GetPropertyModificationFromString", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_GetPropertyModificationFromString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -793,7 +793,7 @@ bool UContextualDialogLibrary::IsPropertyNameBoolType(const class FString& Prope
 
 	Parms.PropertyName = std::move(PropertyName);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "IsPropertyNameBoolType"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "IsPropertyNameBoolType", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_IsPropertyNameBoolType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -829,7 +829,7 @@ void UContextualDialogLibrary::LogAllProperties(class UObject* Target)
 
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "LogAllProperties"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "LogAllProperties", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_LogAllProperties, Target)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -861,7 +861,7 @@ bool UContextualDialogLibrary::RemoveProperty(class UObject* Target, const class
 	Parms.Target = Target;
 	Parms.PropertyName = std::move(PropertyName);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "RemoveProperty"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "RemoveProperty", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_RemoveProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -899,7 +899,7 @@ bool UContextualDialogLibrary::SetNumberPropertyValueForActors(const TArray<clas
 	Parms.PropertyName = PropertyName;
 	Parms.NewPropertyValue = NewPropertyValue;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "SetNumberPropertyValueForActors"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogLibrary", "SetNumberPropertyValueForActors", SDK_PARMS_SIZE(Params::ContextualDialogLibrary_SetNumberPropertyValueForActors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -931,7 +931,7 @@ void UContextualDialogSubsystem::AddObjectLookingDurationDelta(class FName Objec
 	Parms.ObjectName = ObjectName;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "AddObjectLookingDurationDelta"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "AddObjectLookingDurationDelta", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_AddObjectLookingDurationDelta, DeltaSeconds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -963,7 +963,7 @@ void UContextualDialogSubsystem::AsyncLoadDialogueWave(class AActor* ActorReques
 	Parms.SoftDialogueWave = SoftDialogueWave;
 	Parms.OnLoadDelegate = OnLoadDelegate;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "AsyncLoadDialogueWave"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "AsyncLoadDialogueWave", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_AsyncLoadDialogueWave, OnLoadDelegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -989,7 +989,7 @@ bool UContextualDialogSubsystem::ClearCooldownsData()
 
 	Params::ContextualDialogSubsystem_ClearCooldownsData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ClearCooldownsData"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ClearCooldownsData", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_ClearCooldownsData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1022,7 +1022,7 @@ class UContextualRuleObject* UContextualDialogSubsystem::ConstructContextualRule
 	Parms.InRuleName = InRuleName;
 	Parms.RuleData = std::move(RuleData);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ConstructContextualRuleObject"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ConstructContextualRuleObject", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_ConstructContextualRuleObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1046,7 +1046,7 @@ void UContextualDialogSubsystem::DebugLogAllRulesCountForEachContextType()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ContextualDialogSubsystem", "DebugLogAllRulesCountForEachContextType");
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "DebugLogAllRulesCountForEachContextType"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "DebugLogAllRulesCountForEachContextType", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1077,7 +1077,7 @@ bool UContextualDialogSubsystem::ExecuteQueuedResponse(class AActor* TargetActor
 	Parms.TargetActor = TargetActor;
 	Parms.bIgnoreActorAndAcceptFirst = bIgnoreActorAndAcceptFirst;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ExecuteQueuedResponse"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ExecuteQueuedResponse", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_ExecuteQueuedResponse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1110,7 +1110,7 @@ bool UContextualDialogSubsystem::ExecuteRuleResponseForTargetActor(class AActor*
 	Parms.TargetActor = TargetActor;
 	Parms.RuleObject = RuleObject;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ExecuteRuleResponseForTargetActor"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "ExecuteRuleResponseForTargetActor", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_ExecuteRuleResponseForTargetActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1142,7 +1142,7 @@ class UContextualRuleObject* UContextualDialogSubsystem::FindMatchingRuleForQuer
 
 	Parms.QueryObject = QueryObject;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "FindMatchingRuleForQuery"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "FindMatchingRuleForQuery", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_FindMatchingRuleForQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1173,7 +1173,7 @@ TArray<class AActor*> UContextualDialogSubsystem::GetActorsWithContextualDialogI
 
 	Params::ContextualDialogSubsystem_GetActorsWithContextualDialogInterface Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetActorsWithContextualDialogInterface"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetActorsWithContextualDialogInterface", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_GetActorsWithContextualDialogInterface, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1204,7 +1204,7 @@ class UContextualQueryObject* UContextualDialogSubsystem::GetContextualQueryObje
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetContextualQueryObjectForActor"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetContextualQueryObjectForActor", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_GetContextualQueryObjectForActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1235,7 +1235,7 @@ float UContextualDialogSubsystem::GetObjectLookingDuration(class FName ObjectNam
 
 	Parms.ObjectName = ObjectName;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetObjectLookingDuration"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetObjectLookingDuration", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_GetObjectLookingDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1263,7 +1263,7 @@ TArray<class APawn*> UContextualDialogSubsystem::GetPawnsWithContextualDialogInt
 
 	Params::ContextualDialogSubsystem_GetPawnsWithContextualDialogInterface Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetPawnsWithContextualDialogInterface"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetPawnsWithContextualDialogInterface", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_GetPawnsWithContextualDialogInterface, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1296,7 +1296,7 @@ bool UContextualDialogSubsystem::IsResponseQueued(class AActor* TargetActor, cla
 	Parms.TargetActor = TargetActor;
 	Parms.ResponseName = ResponseName;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "IsResponseQueued"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "IsResponseQueued", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_IsResponseQueued, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1329,7 +1329,7 @@ bool UContextualDialogSubsystem::IsRuleAvailable(class UContextualRuleObject* Ru
 	Parms.RuleObject = RuleObject;
 	Parms.TargetActor = TargetActor;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "IsRuleAvailable"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "IsRuleAvailable", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_IsRuleAvailable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1360,7 +1360,7 @@ bool UContextualDialogSubsystem::LoadRulesFromDataTable(class UDataTable* DataTa
 
 	Parms.DataTable = DataTable;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LoadRulesFromDataTable"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LoadRulesFromDataTable", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_LoadRulesFromDataTable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1391,7 +1391,7 @@ bool UContextualDialogSubsystem::LoadRulesFromDataTables(const TArray<class UDat
 
 	Parms.DataTables = std::move(DataTables);
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LoadRulesFromDataTables"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LoadRulesFromDataTables", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_LoadRulesFromDataTables, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1415,7 +1415,7 @@ void UContextualDialogSubsystem::LogGlobalCooldowns()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ContextualDialogSubsystem", "LogGlobalCooldowns");
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LogGlobalCooldowns"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LogGlobalCooldowns", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1437,7 +1437,7 @@ void UContextualDialogSubsystem::LogLocalCooldowns()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ContextualDialogSubsystem", "LogLocalCooldowns");
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LogLocalCooldowns"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "LogLocalCooldowns", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1459,7 +1459,7 @@ void UContextualDialogSubsystem::OnDialogueWaveAsyncLoadComplete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ContextualDialogSubsystem", "OnDialogueWaveAsyncLoadComplete");
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "OnDialogueWaveAsyncLoadComplete"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "OnDialogueWaveAsyncLoadComplete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1488,7 +1488,7 @@ float UContextualDialogSubsystem::GetGlobalDynamicPropertyValueByName(class FNam
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetGlobalDynamicPropertyValueByName"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetGlobalDynamicPropertyValueByName", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_GetGlobalDynamicPropertyValueByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1521,7 +1521,7 @@ float UContextualDialogSubsystem::GetLocalDynamicPropertyValueByName(class AActo
 	Parms.Actor = Actor;
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetLocalDynamicPropertyValueByName"))
+	if (InSDKUtils::CanCall(Func, "ContextualDialogSubsystem", "GetLocalDynamicPropertyValueByName", SDK_PARMS_SIZE(Params::ContextualDialogSubsystem_GetLocalDynamicPropertyValueByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1549,7 +1549,7 @@ class AActor* UContextualQueryObject::GetOwningActor()
 
 	Params::ContextualQueryObject_GetOwningActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualQueryObject", "GetOwningActor"))
+	if (InSDKUtils::CanCall(Func, "ContextualQueryObject", "GetOwningActor", SDK_PARMS_SIZE(Params::ContextualQueryObject_GetOwningActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1580,7 +1580,7 @@ bool UContextualQueryObject::ContainsProperty(class FName PropertyName) const
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "ContextualQueryObject", "ContainsProperty"))
+	if (InSDKUtils::CanCall(Func, "ContextualQueryObject", "ContainsProperty", SDK_PARMS_SIZE(Params::ContextualQueryObject_ContainsProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1606,7 +1606,7 @@ bool UContextualResponse::ExecuteResponse()
 
 	Params::ContextualResponse_ExecuteResponse Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualResponse", "ExecuteResponse"))
+	if (InSDKUtils::CanCall(Func, "ContextualResponse", "ExecuteResponse", SDK_PARMS_SIZE(Params::ContextualResponse_ExecuteResponse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1632,7 +1632,7 @@ bool UContextualResponse::OnResponseFinished()
 
 	Params::ContextualResponse_OnResponseFinished Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualResponse", "OnResponseFinished"))
+	if (InSDKUtils::CanCall(Func, "ContextualResponse", "OnResponseFinished", SDK_PARMS_SIZE(Params::ContextualResponse_OnResponseFinished, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1658,7 +1658,7 @@ bool UContextualResponse::OnResponseStarted()
 
 	Params::ContextualResponse_OnResponseStarted Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualResponse", "OnResponseStarted"))
+	if (InSDKUtils::CanCall(Func, "ContextualResponse", "OnResponseStarted", SDK_PARMS_SIZE(Params::ContextualResponse_OnResponseStarted, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1689,7 +1689,7 @@ bool UContextualRuleObject::DoesQueryPassThisRule(class UContextualQueryObject* 
 
 	Parms.Query = Query;
 
-	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "DoesQueryPassThisRule"))
+	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "DoesQueryPassThisRule", SDK_PARMS_SIZE(Params::ContextualRuleObject_DoesQueryPassThisRule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1717,7 +1717,7 @@ TArray<class FName> UContextualRuleObject::GetAllResponsesNames()
 
 	Params::ContextualRuleObject_GetAllResponsesNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetAllResponsesNames"))
+	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetAllResponsesNames", SDK_PARMS_SIZE(Params::ContextualRuleObject_GetAllResponsesNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1749,7 +1749,7 @@ int32 UContextualRuleObject::GetCurrentResponseDataAndIndex(struct FContextualRe
 
 	Parms.CurrentlyFrozenResponses = std::move(CurrentlyFrozenResponses);
 
-	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetCurrentResponseDataAndIndex"))
+	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetCurrentResponseDataAndIndex", SDK_PARMS_SIZE(Params::ContextualRuleObject_GetCurrentResponseDataAndIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1780,7 +1780,7 @@ float UContextualRuleObject::GetRulePriority()
 
 	Params::ContextualRuleObject_GetRulePriority Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetRulePriority"))
+	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetRulePriority", SDK_PARMS_SIZE(Params::ContextualRuleObject_GetRulePriority, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1808,7 +1808,7 @@ class FName UContextualRuleObject::GetRuleName() const
 
 	Params::ContextualRuleObject_GetRuleName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetRuleName"))
+	if (InSDKUtils::CanCall(Func, "ContextualRuleObject", "GetRuleName", SDK_PARMS_SIZE(Params::ContextualRuleObject_GetRuleName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1836,7 +1836,7 @@ TSet<class FName> UProjectSpecificFunctionLibrary::GetProjectSpecificGroupNames(
 
 	Params::ProjectSpecificFunctionLibrary_GetProjectSpecificGroupNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificGroupNames"))
+	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificGroupNames", SDK_PARMS_SIZE(Params::ProjectSpecificFunctionLibrary_GetProjectSpecificGroupNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1864,7 +1864,7 @@ TSet<class FName> UProjectSpecificFunctionLibrary::GetProjectSpecificObjectNames
 
 	Params::ProjectSpecificFunctionLibrary_GetProjectSpecificObjectNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificObjectNames"))
+	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificObjectNames", SDK_PARMS_SIZE(Params::ProjectSpecificFunctionLibrary_GetProjectSpecificObjectNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1895,7 +1895,7 @@ TSet<class FName> UProjectSpecificFunctionLibrary::GetProjectSpecificObjectNames
 
 	Parms.GroupName = GroupName;
 
-	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificObjectNamesForAGroup"))
+	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificObjectNamesForAGroup", SDK_PARMS_SIZE(Params::ProjectSpecificFunctionLibrary_GetProjectSpecificObjectNamesForAGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1923,7 +1923,7 @@ TSet<class FName> UProjectSpecificFunctionLibrary::GetProjectSpecificPropertiesN
 
 	Params::ProjectSpecificFunctionLibrary_GetProjectSpecificPropertiesNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificPropertiesNames"))
+	if (InSDKUtils::CanCall(Func, "ProjectSpecificFunctionLibrary", "GetProjectSpecificPropertiesNames", SDK_PARMS_SIZE(Params::ProjectSpecificFunctionLibrary_GetProjectSpecificPropertiesNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1956,7 +1956,7 @@ bool UPropertiesHolderComponent::AddNameProperty(class FName PropertyName, class
 	Parms.PropertyName = PropertyName;
 	Parms.PropertyValue = PropertyValue;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "AddNameProperty"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "AddNameProperty", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_AddNameProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1989,7 +1989,7 @@ bool UPropertiesHolderComponent::AddNumberProperty(class FName PropertyName, flo
 	Parms.PropertyName = PropertyName;
 	Parms.PropertyValue = PropertyValue;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "AddNumberProperty"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "AddNumberProperty", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_AddNumberProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2020,7 +2020,7 @@ bool UPropertiesHolderComponent::ContainsProperty(class FName PropertyName)
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "ContainsProperty"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "ContainsProperty", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_ContainsProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2048,7 +2048,7 @@ TMap<class FString, class FString> UPropertiesHolderComponent::GetAllPropertiesW
 
 	Params::PropertiesHolderComponent_GetAllPropertiesWithValuesAsStrings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetAllPropertiesWithValuesAsStrings"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetAllPropertiesWithValuesAsStrings", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetAllPropertiesWithValuesAsStrings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2079,7 +2079,7 @@ int32 UPropertiesHolderComponent::GetContextualEventExecutionAmount(class FName 
 
 	Parms.ContextName = ContextName;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetContextualEventExecutionAmount"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetContextualEventExecutionAmount", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetContextualEventExecutionAmount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2112,7 +2112,7 @@ int32 UPropertiesHolderComponent::GetContextualEventExecutionAmountForValue(clas
 	Parms.ContextName = ContextName;
 	Parms.ContextValue = ContextValue;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetContextualEventExecutionAmountForValue"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetContextualEventExecutionAmountForValue", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetContextualEventExecutionAmountForValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2144,7 +2144,7 @@ bool UPropertiesHolderComponent::GetNamePropertyValue(class FName PropertyName, 
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetNamePropertyValue"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetNamePropertyValue", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetNamePropertyValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2179,7 +2179,7 @@ bool UPropertiesHolderComponent::GetNumberPropertyValue(class FName PropertyName
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetNumberPropertyValue"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetNumberPropertyValue", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetNumberPropertyValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2210,7 +2210,7 @@ const class FName UPropertiesHolderComponent::GetUniqueOwnerName()
 
 	Params::PropertiesHolderComponent_GetUniqueOwnerName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetUniqueOwnerName"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetUniqueOwnerName", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetUniqueOwnerName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2241,7 +2241,7 @@ bool UPropertiesHolderComponent::RemoveProperty(class FName PropertyName)
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "RemoveProperty"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "RemoveProperty", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_RemoveProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2279,7 +2279,7 @@ void UPropertiesHolderComponent::Server_ExecuteContextualEvent(class AActor* Tar
 	Parms.TargetActor = TargetActor;
 	Parms.IncreaseCounter = IncreaseCounter;
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "Server_ExecuteContextualEvent"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "Server_ExecuteContextualEvent", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_Server_ExecuteContextualEvent, IncreaseCounter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2307,7 +2307,7 @@ void UPropertiesHolderComponent::SetExecutedContextualEventsArray(const TArray<s
 
 	Parms.NewEventsArray = std::move(NewEventsArray);
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "SetExecutedContextualEventsArray"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "SetExecutedContextualEventsArray", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_SetExecutedContextualEventsArray, NewEventsArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2333,7 +2333,7 @@ TArray<struct FContextualEventCounter> UPropertiesHolderComponent::GetAllExecute
 
 	Params::PropertiesHolderComponent_GetAllExecutedContextualEventsArray Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetAllExecutedContextualEventsArray"))
+	if (InSDKUtils::CanCall(Func, "PropertiesHolderComponent", "GetAllExecutedContextualEventsArray", SDK_PARMS_SIZE(Params::PropertiesHolderComponent_GetAllExecutedContextualEventsArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

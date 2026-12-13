@@ -30,7 +30,7 @@ const TArray<class FString> UBakeInputMeshProperties::GetSourceUVLayerNamesFunc(
 
 	Params::BakeInputMeshProperties_GetSourceUVLayerNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeInputMeshProperties", "GetSourceUVLayerNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeInputMeshProperties", "GetSourceUVLayerNamesFunc", SDK_PARMS_SIZE(Params::BakeInputMeshProperties_GetSourceUVLayerNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ const TArray<class FString> UBakeInputMeshProperties::GetTargetUVLayerNamesFunc(
 
 	Params::BakeInputMeshProperties_GetTargetUVLayerNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeInputMeshProperties", "GetTargetUVLayerNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeInputMeshProperties", "GetTargetUVLayerNamesFunc", SDK_PARMS_SIZE(Params::BakeInputMeshProperties_GetTargetUVLayerNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ const TArray<class FString> UBakeTexture2DProperties::GetUVLayerNamesFunc() cons
 
 	Params::BakeTexture2DProperties_GetUVLayerNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeTexture2DProperties", "GetUVLayerNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeTexture2DProperties", "GetUVLayerNamesFunc", SDK_PARMS_SIZE(Params::BakeTexture2DProperties_GetUVLayerNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ const TArray<class FString> UBakeMultiTexture2DProperties::GetUVLayerNamesFunc()
 
 	Params::BakeMultiTexture2DProperties_GetUVLayerNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeMultiTexture2DProperties", "GetUVLayerNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeMultiTexture2DProperties", "GetUVLayerNamesFunc", SDK_PARMS_SIZE(Params::BakeMultiTexture2DProperties_GetUVLayerNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -138,7 +138,7 @@ void URevolveSplineToolActionPropertySet::ResetAxis()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RevolveSplineToolActionPropertySet", "ResetAxis");
 
-	if (InSDKUtils::CanCall(Func, "RevolveSplineToolActionPropertySet", "ResetAxis"))
+	if (InSDKUtils::CanCall(Func, "RevolveSplineToolActionPropertySet", "ResetAxis", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ const TArray<class FString> UBakeMeshAttributeMapsToolProperties::GetMapPreviewN
 
 	Params::BakeMeshAttributeMapsToolProperties_GetMapPreviewNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeMeshAttributeMapsToolProperties", "GetMapPreviewNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeMeshAttributeMapsToolProperties", "GetMapPreviewNamesFunc", SDK_PARMS_SIZE(Params::BakeMeshAttributeMapsToolProperties_GetMapPreviewNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -192,7 +192,7 @@ const TArray<class FString> UBakeMultiMeshAttributeMapsToolProperties::GetMapPre
 
 	Params::BakeMultiMeshAttributeMapsToolProperties_GetMapPreviewNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeMultiMeshAttributeMapsToolProperties", "GetMapPreviewNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeMultiMeshAttributeMapsToolProperties", "GetMapPreviewNamesFunc", SDK_PARMS_SIZE(Params::BakeMultiMeshAttributeMapsToolProperties_GetMapPreviewNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ const TArray<class FString> UBakeMultiMeshInputToolProperties::GetTargetUVLayerN
 
 	Params::BakeMultiMeshInputToolProperties_GetTargetUVLayerNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BakeMultiMeshInputToolProperties", "GetTargetUVLayerNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "BakeMultiMeshInputToolProperties", "GetTargetUVLayerNamesFunc", SDK_PARMS_SIZE(Params::BakeMultiMeshInputToolProperties_GetTargetUVLayerNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -244,7 +244,7 @@ void UCubeGridToolActions::AcceptAndStartNew()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "AcceptAndStartNew");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "AcceptAndStartNew"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "AcceptAndStartNew", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -266,7 +266,7 @@ void UCubeGridToolActions::CornerMode()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "CornerMode");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "CornerMode"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "CornerMode", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -288,7 +288,7 @@ void UCubeGridToolActions::Flip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "Flip");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "Flip"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "Flip", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ void UCubeGridToolActions::Pull()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "Pull");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "Pull"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "Pull", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -332,7 +332,7 @@ void UCubeGridToolActions::Push()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "Push");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "Push"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "Push", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -354,7 +354,7 @@ void UCubeGridToolActions::ResetGridFromActor()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "ResetGridFromActor");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "ResetGridFromActor"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "ResetGridFromActor", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -376,7 +376,7 @@ void UCubeGridToolActions::SlideBack()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "SlideBack");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "SlideBack"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "SlideBack", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -398,7 +398,7 @@ void UCubeGridToolActions::SlideForward()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CubeGridToolActions", "SlideForward");
 
-	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "SlideForward"))
+	if (InSDKUtils::CanCall(Func, "CubeGridToolActions", "SlideForward", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -420,7 +420,7 @@ void UEditPivotToolActionPropertySet::Back()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Back");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Back"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Back", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -442,7 +442,7 @@ void UEditPivotToolActionPropertySet::Bottom()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Bottom");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Bottom"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Bottom", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -464,7 +464,7 @@ void UEditPivotToolActionPropertySet::Center()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Center");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Center"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Center", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -486,7 +486,7 @@ void UEditPivotToolActionPropertySet::Front()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Front");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Front"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Front", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -508,7 +508,7 @@ void UEditPivotToolActionPropertySet::Left()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Left");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Left"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Left", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -530,7 +530,7 @@ void UEditPivotToolActionPropertySet::Right()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Right");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Right"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Right", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -552,7 +552,7 @@ void UEditPivotToolActionPropertySet::Top()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "Top");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Top"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "Top", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -574,7 +574,7 @@ void UEditPivotToolActionPropertySet::WorldOrigin()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditPivotToolActionPropertySet", "WorldOrigin");
 
-	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "WorldOrigin"))
+	if (InSDKUtils::CanCall(Func, "EditPivotToolActionPropertySet", "WorldOrigin", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -600,7 +600,7 @@ const TArray<class FString> UMeshInspectorMaterialProperties::GetUVChannelNamesF
 
 	Params::MeshInspectorMaterialProperties_GetUVChannelNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshInspectorMaterialProperties", "GetUVChannelNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "MeshInspectorMaterialProperties", "GetUVChannelNamesFunc", SDK_PARMS_SIZE(Params::MeshInspectorMaterialProperties_GetUVChannelNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -624,7 +624,7 @@ void UMeshSelectionEditActions::Clear()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "Clear");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Clear"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Clear", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -646,7 +646,7 @@ void UMeshSelectionEditActions::ExpandToMaterials()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "ExpandToMaterials");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "ExpandToMaterials"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "ExpandToMaterials", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -668,7 +668,7 @@ void UMeshSelectionEditActions::FloodFill()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "FloodFill");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "FloodFill"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "FloodFill", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -690,7 +690,7 @@ void UMeshSelectionEditActions::Grow()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "Grow");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Grow"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Grow", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -712,7 +712,7 @@ void UMeshSelectionEditActions::Invert()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "Invert");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Invert"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Invert", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -734,7 +734,7 @@ void UMeshSelectionEditActions::LargestAreaPart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "LargestAreaPart");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "LargestAreaPart"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "LargestAreaPart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -756,7 +756,7 @@ void UMeshSelectionEditActions::LargestTriCountPart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "LargestTriCountPart");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "LargestTriCountPart"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "LargestTriCountPart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -778,7 +778,7 @@ void UMeshSelectionEditActions::OptimizeBorder()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "OptimizeBorder");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "OptimizeBorder"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "OptimizeBorder", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -800,7 +800,7 @@ void UMeshSelectionEditActions::SelectAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "SelectAll");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "SelectAll"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "SelectAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -822,7 +822,7 @@ void UMeshSelectionEditActions::Shrink()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionEditActions", "Shrink");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Shrink"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionEditActions", "Shrink", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -844,7 +844,7 @@ void UMeshSelectionMeshEditActions::CreatePolygroup()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "CreatePolygroup");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "CreatePolygroup"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "CreatePolygroup", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -866,7 +866,7 @@ void UMeshSelectionMeshEditActions::Delete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "Delete");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Delete"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Delete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -888,7 +888,7 @@ void UMeshSelectionMeshEditActions::Disconnect()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "Disconnect");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Disconnect"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Disconnect", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -910,7 +910,7 @@ void UMeshSelectionMeshEditActions::Duplicate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "Duplicate");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Duplicate"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Duplicate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -932,7 +932,7 @@ void UMeshSelectionMeshEditActions::FlipNormals()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "FlipNormals");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "FlipNormals"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "FlipNormals", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -954,7 +954,7 @@ void UMeshSelectionMeshEditActions::Separate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "Separate");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Separate"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "Separate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -976,7 +976,7 @@ void UMeshSelectionMeshEditActions::SmoothBorder()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSelectionMeshEditActions", "SmoothBorder");
 
-	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "SmoothBorder"))
+	if (InSDKUtils::CanCall(Func, "MeshSelectionMeshEditActions", "SmoothBorder", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -998,7 +998,7 @@ void UMirrorToolActionPropertySet::Backward()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "Backward");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Backward"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Backward", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1020,7 +1020,7 @@ void UMirrorToolActionPropertySet::Down()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "Down");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Down"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Down", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1042,7 +1042,7 @@ void UMirrorToolActionPropertySet::Forward()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "Forward");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Forward"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Forward", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1064,7 +1064,7 @@ void UMirrorToolActionPropertySet::Left()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "Left");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Left"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Left", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1086,7 +1086,7 @@ void UMirrorToolActionPropertySet::Right()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "Right");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Right"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Right", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1108,7 +1108,7 @@ void UMirrorToolActionPropertySet::ShiftToCenter()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "ShiftToCenter");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "ShiftToCenter"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "ShiftToCenter", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1130,7 +1130,7 @@ void UMirrorToolActionPropertySet::Up()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MirrorToolActionPropertySet", "Up");
 
-	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Up"))
+	if (InSDKUtils::CanCall(Func, "MirrorToolActionPropertySet", "Up", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1152,7 +1152,7 @@ void USimpleCollisionEditorToolActionProperties::AddBox()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SimpleCollisionEditorToolActionProperties", "AddBox");
 
-	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "AddBox"))
+	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "AddBox", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1174,7 +1174,7 @@ void USimpleCollisionEditorToolActionProperties::AddCapsule()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SimpleCollisionEditorToolActionProperties", "AddCapsule");
 
-	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "AddCapsule"))
+	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "AddCapsule", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1196,7 +1196,7 @@ void USimpleCollisionEditorToolActionProperties::AddSphere()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SimpleCollisionEditorToolActionProperties", "AddSphere");
 
-	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "AddSphere"))
+	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "AddSphere", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1218,7 +1218,7 @@ void USimpleCollisionEditorToolActionProperties::Delete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SimpleCollisionEditorToolActionProperties", "Delete");
 
-	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "Delete"))
+	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "Delete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1240,7 +1240,7 @@ void USimpleCollisionEditorToolActionProperties::DeleteAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SimpleCollisionEditorToolActionProperties", "DeleteAll");
 
-	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "DeleteAll"))
+	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "DeleteAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1262,7 +1262,7 @@ void USimpleCollisionEditorToolActionProperties::Duplicate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SimpleCollisionEditorToolActionProperties", "Duplicate");
 
-	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "Duplicate"))
+	if (InSDKUtils::CanCall(Func, "SimpleCollisionEditorToolActionProperties", "Duplicate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1284,7 +1284,7 @@ void UPlaneCutTool::Cut()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PlaneCutTool", "Cut");
 
-	if (InSDKUtils::CanCall(Func, "PlaneCutTool", "Cut"))
+	if (InSDKUtils::CanCall(Func, "PlaneCutTool", "Cut", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1306,7 +1306,7 @@ void UPlaneCutTool::FlipPlane()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PlaneCutTool", "FlipPlane");
 
-	if (InSDKUtils::CanCall(Func, "PlaneCutTool", "FlipPlane"))
+	if (InSDKUtils::CanCall(Func, "PlaneCutTool", "FlipPlane", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1332,7 +1332,7 @@ const TArray<class FString> UTransferMeshToolProperties::GetSourceLODNamesFunc()
 
 	Params::TransferMeshToolProperties_GetSourceLODNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TransferMeshToolProperties", "GetSourceLODNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "TransferMeshToolProperties", "GetSourceLODNamesFunc", SDK_PARMS_SIZE(Params::TransferMeshToolProperties_GetSourceLODNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1360,7 +1360,7 @@ const TArray<class FString> UTransferMeshToolProperties::GetTargetLODNamesFunc()
 
 	Params::TransferMeshToolProperties_GetTargetLODNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TransferMeshToolProperties", "GetTargetLODNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "TransferMeshToolProperties", "GetTargetLODNamesFunc", SDK_PARMS_SIZE(Params::TransferMeshToolProperties_GetTargetLODNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

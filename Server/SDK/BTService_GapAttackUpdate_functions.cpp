@@ -34,7 +34,7 @@ void UBTService_GapAttackUpdate_C::ReceiveTickAI(class AAIController* OwnerContr
 	Parms.ControlledPawn_ReceiveTickAI = ControlledPawn_ReceiveTickAI;
 	Parms.DeltaSeconds_ReceiveTickAI = DeltaSeconds_ReceiveTickAI;
 
-	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "ReceiveTickAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "ReceiveTickAI", SDK_PARMS_SIZE(Params::BTService_GapAttackUpdate_C_ReceiveTickAI, DeltaSeconds_ReceiveTickAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ void UBTService_GapAttackUpdate_C::OnDeactivateGapAttack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivateGapAttack", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "OnDeactivateGapAttack"))
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "OnDeactivateGapAttack", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -64,7 +64,7 @@ void UBTService_GapAttackUpdate_C::OnActivateGapAttack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivateGapAttack", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "OnActivateGapAttack"))
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "OnActivateGapAttack", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -85,7 +85,7 @@ void UBTService_GapAttackUpdate_C::ExecuteUbergraph_BTService_GapAttackUpdate(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "ExecuteUbergraph_BTService_GapAttackUpdate"))
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "ExecuteUbergraph_BTService_GapAttackUpdate", SDK_PARMS_SIZE(Params::BTService_GapAttackUpdate_C_ExecuteUbergraph_BTService_GapAttackUpdate, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -104,7 +104,7 @@ void UBTService_GapAttackUpdate_C::CanPerformGapAttack(bool* Result)
 
 	Params::BTService_GapAttackUpdate_C_CanPerformGapAttack Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "CanPerformGapAttack"))
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "CanPerformGapAttack", SDK_PARMS_SIZE(Params::BTService_GapAttackUpdate_C_CanPerformGapAttack, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

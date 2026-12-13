@@ -30,7 +30,7 @@ void UBTTask_Animal_Panzerhund_SetDustDamageActivity_C::ExecuteUbergraph_BTTask_
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetDustDamageActivity_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SetDustDamageActivity"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetDustDamageActivity_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SetDustDamageActivity", SDK_PARMS_SIZE(Params::BTTask_Animal_Panzerhund_SetDustDamageActivity_C_ExecuteUbergraph_BTTask_Animal_Panzerhund_SetDustDamageActivity, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Animal_Panzerhund_SetDustDamageActivity_C::ReceiveExecuteAI(class A
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetDustDamageActivity_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetDustDamageActivity_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Animal_Panzerhund_SetDustDamageActivity_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

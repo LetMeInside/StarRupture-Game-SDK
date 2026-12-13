@@ -30,7 +30,7 @@ void ABP_PlacementHelperReplicated_VerticalConnector_C::ExecuteUbergraph_BP_Plac
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "ExecuteUbergraph_BP_PlacementHelperReplicated_VerticalConnector"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "ExecuteUbergraph_BP_PlacementHelperReplicated_VerticalConnector", SDK_PARMS_SIZE(Params::BP_PlacementHelperReplicated_VerticalConnector_C_ExecuteUbergraph_BP_PlacementHelperReplicated_VerticalConnector, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_PlacementHelperReplicated_VerticalConnector_C::SetMeshColor(const struc
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_PlacementHelperReplicated_VerticalConnector_C_SetMeshColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_PlacementHelperReplicated_VerticalConnector_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

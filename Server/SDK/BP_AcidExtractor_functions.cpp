@@ -24,7 +24,7 @@ void ABP_AcidExtractor_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_AcidExtractor_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_AcidExtractor_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_AcidExtractor_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuil
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_AcidExtractor_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_AcidExtractor_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_AcidExtractor_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_AcidExtractor_C::ExecuteUbergraph_BP_AcidExtractor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_AcidExtractor_C", "ExecuteUbergraph_BP_AcidExtractor"))
+	if (InSDKUtils::CanCall(Func, "BP_AcidExtractor_C", "ExecuteUbergraph_BP_AcidExtractor", SDK_PARMS_SIZE(Params::BP_AcidExtractor_C_ExecuteUbergraph_BP_AcidExtractor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

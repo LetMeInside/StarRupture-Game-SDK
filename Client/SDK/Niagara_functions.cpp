@@ -35,7 +35,7 @@ void UNiagaraPreviewAxis::ApplyToPreview(class UNiagaraComponent* PreviewCompone
 	Parms.PreviewIndex = PreviewIndex;
 	Parms.bIsXAxis = bIsXAxis;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewAxis", "ApplyToPreview"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewAxis", "ApplyToPreview", SDK_PARMS_SIZE(Params::NiagaraPreviewAxis_ApplyToPreview, OutLabelText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ int32 UNiagaraPreviewAxis::Num()
 
 	Params::NiagaraPreviewAxis_Num Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewAxis", "Num"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewAxis", "Num", SDK_PARMS_SIZE(Params::NiagaraPreviewAxis_Num, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ bool UNiagaraDataChannelReader::InitAccess(const struct FNiagaraDataChannelSearc
 	Parms.SearchParams = std::move(SearchParams);
 	Parms.bReadPrevFrameData = bReadPrevFrameData;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "InitAccess"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "InitAccess", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_InitAccess, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ int32 UNiagaraDataChannelReader::Num() const
 
 	Params::NiagaraDataChannelReader_Num Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "Num"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "Num", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_Num, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -157,7 +157,7 @@ bool UNiagaraDataChannelReader::ReadBool(class FName VarName, int32 Index_0, boo
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadBool"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadBool", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ uint8 UNiagaraDataChannelReader::ReadEnum(class FName VarName, int32 Index_0, bo
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadEnum"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadEnum", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -231,7 +231,7 @@ double UNiagaraDataChannelReader::ReadFloat(class FName VarName, int32 Index_0, 
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadFloat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadFloat", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -268,7 +268,7 @@ struct FNiagaraID UNiagaraDataChannelReader::ReadID(class FName VarName, int32 I
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadID"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadID", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -305,7 +305,7 @@ int32 UNiagaraDataChannelReader::ReadInt(class FName VarName, int32 Index_0, boo
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadInt"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadInt", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -342,7 +342,7 @@ struct FLinearColor UNiagaraDataChannelReader::ReadLinearColor(class FName VarNa
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadLinearColor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadLinearColor", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadLinearColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ struct FVector UNiagaraDataChannelReader::ReadPosition(class FName VarName, int3
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadPosition"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadPosition", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -416,7 +416,7 @@ struct FQuat UNiagaraDataChannelReader::ReadQuat(class FName VarName, int32 Inde
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadQuat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadQuat", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadQuat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -453,7 +453,7 @@ struct FNiagaraSpawnInfo UNiagaraDataChannelReader::ReadSpawnInfo(class FName Va
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadSpawnInfo"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadSpawnInfo", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadSpawnInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -490,7 +490,7 @@ struct FVector UNiagaraDataChannelReader::ReadVector(class FName VarName, int32 
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadVector"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadVector", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -527,7 +527,7 @@ struct FVector2D UNiagaraDataChannelReader::ReadVector2D(class FName VarName, in
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadVector2D"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadVector2D", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -564,7 +564,7 @@ struct FVector4 UNiagaraDataChannelReader::ReadVector4(class FName VarName, int3
 	Parms.VarName = VarName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadVector4"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelReader", "ReadVector4", SDK_PARMS_SIZE(Params::NiagaraDataChannelReader_ReadVector4, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -608,7 +608,7 @@ bool UNiagaraDataChannelWriter::InitWrite(const struct FNiagaraDataChannelSearch
 	Parms.bVisibleToGPU = bVisibleToGPU;
 	Parms.DebugSource = std::move(DebugSource);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "InitWrite"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "InitWrite", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_InitWrite, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -642,7 +642,7 @@ void UNiagaraDataChannelWriter::WriteBool(class FName VarName, int32 Index_0, bo
 	Parms.Index_0 = Index_0;
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteBool"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteBool", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteBool, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -674,7 +674,7 @@ void UNiagaraDataChannelWriter::WriteEnum(class FName VarName, int32 Index_0, ui
 	Parms.Index_0 = Index_0;
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteEnum"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteEnum", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteEnum, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -706,7 +706,7 @@ void UNiagaraDataChannelWriter::WriteFloat(class FName VarName, int32 Index_0, d
 	Parms.Index_0 = Index_0;
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteFloat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteFloat", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteFloat, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -738,7 +738,7 @@ void UNiagaraDataChannelWriter::WriteID(class FName VarName, int32 Index_0, cons
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteID"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteID", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteID, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -770,7 +770,7 @@ void UNiagaraDataChannelWriter::WriteInt(class FName VarName, int32 Index_0, int
 	Parms.Index_0 = Index_0;
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteInt"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteInt", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteInt, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -802,7 +802,7 @@ void UNiagaraDataChannelWriter::WriteLinearColor(class FName VarName, int32 Inde
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteLinearColor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteLinearColor", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteLinearColor, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -834,7 +834,7 @@ void UNiagaraDataChannelWriter::WritePosition(class FName VarName, int32 Index_0
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WritePosition"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WritePosition", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WritePosition, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -866,7 +866,7 @@ void UNiagaraDataChannelWriter::WriteQuat(class FName VarName, int32 Index_0, co
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteQuat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteQuat", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteQuat, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -898,7 +898,7 @@ void UNiagaraDataChannelWriter::WriteSpawnInfo(class FName VarName, int32 Index_
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteSpawnInfo"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteSpawnInfo", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteSpawnInfo, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -930,7 +930,7 @@ void UNiagaraDataChannelWriter::WriteVector(class FName VarName, int32 Index_0, 
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteVector"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteVector", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteVector, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -962,7 +962,7 @@ void UNiagaraDataChannelWriter::WriteVector2D(class FName VarName, int32 Index_0
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteVector2D"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteVector2D", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteVector2D, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -994,7 +994,7 @@ void UNiagaraDataChannelWriter::WriteVector4(class FName VarName, int32 Index_0,
 	Parms.Index_0 = Index_0;
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteVector4"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "WriteVector4", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_WriteVector4, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1020,7 +1020,7 @@ int32 UNiagaraDataChannelWriter::Num() const
 
 	Params::NiagaraDataChannelWriter_Num Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "Num"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelWriter", "Num", SDK_PARMS_SIZE(Params::NiagaraDataChannelWriter_Num, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1054,7 +1054,7 @@ void UNiagaraDIRigidMeshCollisionFunctionLibrary::SetSourceActors(class UNiagara
 	Parms.OverrideName = OverrideName;
 	Parms.SourceActors = std::move(SourceActors);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDIRigidMeshCollisionFunctionLibrary", "SetSourceActors"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDIRigidMeshCollisionFunctionLibrary", "SetSourceActors", SDK_PARMS_SIZE(Params::NiagaraDIRigidMeshCollisionFunctionLibrary_SetSourceActors, SourceActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1080,7 +1080,7 @@ class UNiagaraDataChannelReader* UNiagaraDataChannelHandler::GetDataChannelReade
 
 	Params::NiagaraDataChannelHandler_GetDataChannelReader Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "GetDataChannelReader"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "GetDataChannelReader", SDK_PARMS_SIZE(Params::NiagaraDataChannelHandler_GetDataChannelReader, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1108,7 +1108,7 @@ class UNiagaraDataChannelWriter* UNiagaraDataChannelHandler::GetDataChannelWrite
 
 	Params::NiagaraDataChannelHandler_GetDataChannelWriter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "GetDataChannelWriter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "GetDataChannelWriter", SDK_PARMS_SIZE(Params::NiagaraDataChannelHandler_GetDataChannelWriter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1141,7 +1141,7 @@ void UNiagaraDataChannelHandler::SubscribeToDataChannelUpdates(TDelegate<void(co
 	Parms.UpdateDelegate = UpdateDelegate;
 	Parms.SearchParams = std::move(SearchParams);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "SubscribeToDataChannelUpdates"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "SubscribeToDataChannelUpdates", SDK_PARMS_SIZE(Params::NiagaraDataChannelHandler_SubscribeToDataChannelUpdates, UnsubscribeToken)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1172,7 +1172,7 @@ void UNiagaraDataChannelHandler::UnsubscribeFromDataChannelUpdates(const int32& 
 
 	Parms.UnsubscribeToken = UnsubscribeToken;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "UnsubscribeFromDataChannelUpdates"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelHandler", "UnsubscribeFromDataChannelUpdates", SDK_PARMS_SIZE(Params::NiagaraDataChannelHandler_UnsubscribeFromDataChannelUpdates, UnsubscribeToken)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1202,7 +1202,7 @@ void INiagaraParticleCallbackHandler::ReceiveParticleData(const TArray<struct FB
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.SimulationPositionOffset = std::move(SimulationPositionOffset);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParticleCallbackHandler", "ReceiveParticleData"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParticleCallbackHandler", "ReceiveParticleData", SDK_PARMS_SIZE(Params::NiagaraParticleCallbackHandler_ReceiveParticleData, SimulationPositionOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1230,7 +1230,7 @@ void ANiagaraActor::OnNiagaraSystemFinished(class UNiagaraComponent* FinishedCom
 
 	Parms.FinishedComponent = FinishedComponent;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraActor", "OnNiagaraSystemFinished"))
+	if (InSDKUtils::CanCall(Func, "NiagaraActor", "OnNiagaraSystemFinished", SDK_PARMS_SIZE(Params::NiagaraActor_OnNiagaraSystemFinished, FinishedComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1258,7 +1258,7 @@ void ANiagaraActor::SetDestroyOnSystemFinish(bool bShouldDestroyOnSystemFinish)
 
 	Parms.bShouldDestroyOnSystemFinish = bShouldDestroyOnSystemFinish;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraActor", "SetDestroyOnSystemFinish"))
+	if (InSDKUtils::CanCall(Func, "NiagaraActor", "SetDestroyOnSystemFinish", SDK_PARMS_SIZE(Params::NiagaraActor_SetDestroyOnSystemFinish, bShouldDestroyOnSystemFinish)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1284,7 +1284,7 @@ bool ANiagaraActor::GetDestroyOnSystemFinish() const
 
 	Params::NiagaraActor_GetDestroyOnSystemFinish Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraActor", "GetDestroyOnSystemFinish"))
+	if (InSDKUtils::CanCall(Func, "NiagaraActor", "GetDestroyOnSystemFinish", SDK_PARMS_SIZE(Params::NiagaraActor_GetDestroyOnSystemFinish, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1310,7 +1310,7 @@ TArray<class UFXSystemComponent*> ANiagaraLensEffectBase::GetParticleComponents(
 
 	Params::CameraLensEffectInterface_GetParticleComponents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraLensEffectInterface", "GetParticleComponents"))
+	if (InSDKUtils::CanCall(Func, "CameraLensEffectInterface", "GetParticleComponents", SDK_PARMS_SIZE(Params::CameraLensEffectInterface_GetParticleComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1336,7 +1336,7 @@ class UFXSystemComponent* ANiagaraLensEffectBase::GetPrimaryParticleComponent() 
 
 	Params::CameraLensEffectInterface_GetPrimaryParticleComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraLensEffectInterface", "GetPrimaryParticleComponent"))
+	if (InSDKUtils::CanCall(Func, "CameraLensEffectInterface", "GetPrimaryParticleComponent", SDK_PARMS_SIZE(Params::CameraLensEffectInterface_GetPrimaryParticleComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1364,7 +1364,7 @@ bool UNiagaraStatelessModule_DecalAttributes::IsOrientationEnabled() const
 
 	Params::NiagaraStatelessModule_DecalAttributes_IsOrientationEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_DecalAttributes", "IsOrientationEnabled"))
+	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_DecalAttributes", "IsOrientationEnabled", SDK_PARMS_SIZE(Params::NiagaraStatelessModule_DecalAttributes_IsOrientationEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1392,7 +1392,7 @@ bool UNiagaraStatelessModule_MeshIndex::NeedsMeshIndexWeights() const
 
 	Params::NiagaraStatelessModule_MeshIndex_NeedsMeshIndexWeights Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_MeshIndex", "NeedsMeshIndexWeights"))
+	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_MeshIndex", "NeedsMeshIndexWeights", SDK_PARMS_SIZE(Params::NiagaraStatelessModule_MeshIndex_NeedsMeshIndexWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1420,7 +1420,7 @@ bool UNiagaraStatelessModule_ScaleMeshSize::UseScaleCurveRange() const
 
 	Params::NiagaraStatelessModule_ScaleMeshSize_UseScaleCurveRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_ScaleMeshSize", "UseScaleCurveRange"))
+	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_ScaleMeshSize", "UseScaleCurveRange", SDK_PARMS_SIZE(Params::NiagaraStatelessModule_ScaleMeshSize_UseScaleCurveRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1448,7 +1448,7 @@ class UNiagaraSystem* UNiagaraBaselineController::GetSystem()
 
 	Params::NiagaraBaselineController_GetSystem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "GetSystem"))
+	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "GetSystem", SDK_PARMS_SIZE(Params::NiagaraBaselineController_GetSystem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1470,7 +1470,7 @@ void UNiagaraBaselineController::OnBeginTest()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBeginTest", FnName));
 
-	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnBeginTest"))
+	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnBeginTest", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1496,7 +1496,7 @@ void UNiagaraBaselineController::OnEndTest(const struct FNiagaraPerfBaselineStat
 
 	Parms.Stats = std::move(Stats);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnEndTest"))
+	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnEndTest", SDK_PARMS_SIZE(Params::NiagaraBaselineController_OnEndTest, Stats)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1522,7 +1522,7 @@ void UNiagaraBaselineController::OnOwnerTick(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnOwnerTick"))
+	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnOwnerTick", SDK_PARMS_SIZE(Params::NiagaraBaselineController_OnOwnerTick, DeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1546,7 +1546,7 @@ bool UNiagaraBaselineController::OnTickTest()
 
 	Params::NiagaraBaselineController_OnTickTest Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnTickTest"))
+	if (InSDKUtils::CanCall(Func, "NiagaraBaselineController", "OnTickTest", SDK_PARMS_SIZE(Params::NiagaraBaselineController_OnTickTest, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1574,7 +1574,7 @@ bool UNiagaraStatelessModule_ScaleRibbonWidth::UseScaleCurveRange() const
 
 	Params::NiagaraStatelessModule_ScaleRibbonWidth_UseScaleCurveRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_ScaleRibbonWidth", "UseScaleCurveRange"))
+	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_ScaleRibbonWidth", "UseScaleCurveRange", SDK_PARMS_SIZE(Params::NiagaraStatelessModule_ScaleRibbonWidth_UseScaleCurveRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1602,7 +1602,7 @@ bool UNiagaraStatelessModule_ScaleSpriteSize::UseScaleCurveRange() const
 
 	Params::NiagaraStatelessModule_ScaleSpriteSize_UseScaleCurveRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_ScaleSpriteSize", "UseScaleCurveRange"))
+	if (InSDKUtils::CanCall(Func, "NiagaraStatelessModule_ScaleSpriteSize", "UseScaleCurveRange", SDK_PARMS_SIZE(Params::NiagaraStatelessModule_ScaleSpriteSize_UseScaleCurveRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1638,7 +1638,7 @@ bool UNiagaraDataInterfaceGrid3DCollection::FillRawVolumeTexture(const class UNi
 	Parms.Component = Component;
 	Parms.Dest = Dest;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "FillRawVolumeTexture"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "FillRawVolumeTexture", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid3DCollection_FillRawVolumeTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1682,7 +1682,7 @@ bool UNiagaraDataInterfaceGrid3DCollection::FillVolumeTexture(const class UNiaga
 	Parms.Dest = Dest;
 	Parms.AttributeIndex = AttributeIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "FillVolumeTexture"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "FillVolumeTexture", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid3DCollection_FillVolumeTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1715,7 +1715,7 @@ void UNiagaraDataInterfaceGrid3DCollection::GetRawTextureSize(const class UNiaga
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "GetRawTextureSize"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "GetRawTextureSize", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid3DCollection_GetRawTextureSize, SizeZ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1755,7 +1755,7 @@ void UNiagaraDataInterfaceGrid3DCollection::GetTextureSize(const class UNiagaraC
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "GetTextureSize"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid3DCollection", "GetTextureSize", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid3DCollection_GetTextureSize, SizeZ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1796,7 +1796,7 @@ void UNiagaraDataInterfaceArrayMesh::SetNiagaraArrayMesh(class UNiagaraComponent
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayMesh", "SetNiagaraArrayMesh"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayMesh", "SetNiagaraArrayMesh", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayMesh_SetNiagaraArrayMesh, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1828,7 +1828,7 @@ void UNiagaraDataInterfaceArrayMesh::SetNiagaraArrayMeshSM(class UNiagaraCompone
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayMesh", "SetNiagaraArrayMeshSM"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayMesh", "SetNiagaraArrayMeshSM", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayMesh_SetNiagaraArrayMeshSM, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1854,7 +1854,7 @@ ENiagaraSimCacheAttributeCaptureMode UNiagaraSimCache::GetAttributeCaptureMode()
 
 	Params::NiagaraSimCache_GetAttributeCaptureMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetAttributeCaptureMode"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetAttributeCaptureMode", SDK_PARMS_SIZE(Params::NiagaraSimCache_GetAttributeCaptureMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1885,7 +1885,7 @@ class FName UNiagaraSimCache::GetEmitterName(int32 EmitterIndex) const
 
 	Parms.EmitterIndex = EmitterIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetEmitterName"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetEmitterName", SDK_PARMS_SIZE(Params::NiagaraSimCache_GetEmitterName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1913,7 +1913,7 @@ TArray<class FName> UNiagaraSimCache::GetEmitterNames() const
 
 	Params::NiagaraSimCache_GetEmitterNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetEmitterNames"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetEmitterNames", SDK_PARMS_SIZE(Params::NiagaraSimCache_GetEmitterNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1941,7 +1941,7 @@ int32 UNiagaraSimCache::GetNumEmitters() const
 
 	Params::NiagaraSimCache_GetNumEmitters Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetNumEmitters"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetNumEmitters", SDK_PARMS_SIZE(Params::NiagaraSimCache_GetNumEmitters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1969,7 +1969,7 @@ int32 UNiagaraSimCache::GetNumFrames() const
 
 	Params::NiagaraSimCache_GetNumFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetNumFrames"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetNumFrames", SDK_PARMS_SIZE(Params::NiagaraSimCache_GetNumFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1997,7 +1997,7 @@ float UNiagaraSimCache::GetStartSeconds() const
 
 	Params::NiagaraSimCache_GetStartSeconds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetStartSeconds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "GetStartSeconds", SDK_PARMS_SIZE(Params::NiagaraSimCache_GetStartSeconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2025,7 +2025,7 @@ bool UNiagaraSimCache::IsCacheValid() const
 
 	Params::NiagaraSimCache_IsCacheValid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "IsCacheValid"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "IsCacheValid", SDK_PARMS_SIZE(Params::NiagaraSimCache_IsCacheValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2053,7 +2053,7 @@ bool UNiagaraSimCache::IsEmpty() const
 
 	Params::NiagaraSimCache_IsEmpty Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "IsEmpty"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "IsEmpty", SDK_PARMS_SIZE(Params::NiagaraSimCache_IsEmpty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2088,7 +2088,7 @@ void UNiagaraSimCache::ReadColorAttribute(TArray<struct FLinearColor>* OutValues
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadColorAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadColorAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadColorAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2124,7 +2124,7 @@ class UObject* UNiagaraSimCache::ReadDataInterfaceAs(class UClass* RequestedType
 	Parms.AttributeName = AttributeName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadDataInterfaceAs"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadDataInterfaceAs", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadDataInterfaceAs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2159,7 +2159,7 @@ void UNiagaraSimCache::ReadFloatAttribute(TArray<float>* OutValues, class FName 
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadFloatAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadFloatAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2195,7 +2195,7 @@ void UNiagaraSimCache::ReadIDAttribute(TArray<struct FNiagaraID>* OutValues, cla
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadIDAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadIDAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadIDAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2231,7 +2231,7 @@ void UNiagaraSimCache::ReadIntAttribute(TArray<int32>* OutValues, class FName At
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadIntAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadIntAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadIntAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2269,7 +2269,7 @@ void UNiagaraSimCache::ReadPositionAttribute(TArray<struct FVector>* OutValues, 
 	Parms.bLocalSpaceToWorld = bLocalSpaceToWorld;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadPositionAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadPositionAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadPositionAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2307,7 +2307,7 @@ void UNiagaraSimCache::ReadPositionAttributeWithRebase(TArray<struct FVector>* O
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadPositionAttributeWithRebase"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadPositionAttributeWithRebase", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadPositionAttributeWithRebase, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2345,7 +2345,7 @@ void UNiagaraSimCache::ReadQuatAttribute(TArray<struct FQuat>* OutValues, class 
 	Parms.bLocalSpaceToWorld = bLocalSpaceToWorld;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadQuatAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadQuatAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadQuatAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2383,7 +2383,7 @@ void UNiagaraSimCache::ReadQuatAttributeWithRebase(TArray<struct FQuat>* OutValu
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadQuatAttributeWithRebase"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadQuatAttributeWithRebase", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadQuatAttributeWithRebase, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2419,7 +2419,7 @@ void UNiagaraSimCache::ReadVector2Attribute(TArray<struct FVector2D>* OutValues,
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadVector2Attribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadVector2Attribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadVector2Attribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2455,7 +2455,7 @@ void UNiagaraSimCache::ReadVector4Attribute(TArray<struct FVector4>* OutValues, 
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadVector4Attribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadVector4Attribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadVector4Attribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2491,7 +2491,7 @@ void UNiagaraSimCache::ReadVectorAttribute(TArray<struct FVector>* OutValues, cl
 	Parms.EmitterName = EmitterName;
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadVectorAttribute"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCache", "ReadVectorAttribute", SDK_PARMS_SIZE(Params::NiagaraSimCache_ReadVectorAttribute, FrameIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2526,7 +2526,7 @@ void UNiagaraDataInterfaceSceneCapture2D::SetSceneCapture2DManagedShowOnlyActors
 	Parms.ParameterName = ParameterName;
 	Parms.ShowOnlyActors = std::move(ShowOnlyActors);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceSceneCapture2D", "SetSceneCapture2DManagedShowOnlyActors"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceSceneCapture2D", "SetSceneCapture2DManagedShowOnlyActors", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceSceneCapture2D_SetSceneCapture2DManagedShowOnlyActors, ShowOnlyActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2554,7 +2554,7 @@ void ANiagaraPreviewGrid::ActivatePreviews(bool bReset)
 
 	Parms.bReset = bReset;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "ActivatePreviews"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "ActivatePreviews", SDK_PARMS_SIZE(Params::NiagaraPreviewGrid_ActivatePreviews, bReset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2576,7 +2576,7 @@ void ANiagaraPreviewGrid::DeactivatePreviews()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NiagaraPreviewGrid", "DeactivatePreviews");
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "DeactivatePreviews"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "DeactivatePreviews", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2602,7 +2602,7 @@ void ANiagaraPreviewGrid::GetPreviews(TArray<class UNiagaraComponent*>* OutPrevi
 
 	Params::NiagaraPreviewGrid_GetPreviews Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "GetPreviews"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "GetPreviews", SDK_PARMS_SIZE(Params::NiagaraPreviewGrid_GetPreviews, OutPreviews)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2633,7 +2633,7 @@ void ANiagaraPreviewGrid::SetPaused(bool bPaused)
 
 	Parms.bPaused = bPaused;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "SetPaused"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewGrid", "SetPaused", SDK_PARMS_SIZE(Params::NiagaraPreviewGrid_SetPaused, bPaused)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2665,7 +2665,7 @@ void UNiagaraDataInterfaceStaticMesh::SetNiagaraStaticMeshDIInstanceIndex(class 
 	Parms.UserParameterName = UserParameterName;
 	Parms.NewInstanceIndex = NewInstanceIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceStaticMesh", "SetNiagaraStaticMeshDIInstanceIndex"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceStaticMesh", "SetNiagaraStaticMeshDIInstanceIndex", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceStaticMesh_SetNiagaraStaticMeshDIInstanceIndex, NewInstanceIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2695,7 +2695,7 @@ void UNiagaraDataInterfaceStaticMesh::OnSourceEndPlay(class AActor* InSource, EE
 	Parms.InSource = InSource;
 	Parms.Reason = Reason;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceStaticMesh", "OnSourceEndPlay"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceStaticMesh", "OnSourceEndPlay", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceStaticMesh_OnSourceEndPlay, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2729,7 +2729,7 @@ void UNiagaraDataInterfaceUObjectPropertyReader::SetUObjectReaderPropertyRemap(c
 	Parms.GraphName = GraphName;
 	Parms.RemapName = RemapName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceUObjectPropertyReader", "SetUObjectReaderPropertyRemap"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceUObjectPropertyReader", "SetUObjectReaderPropertyRemap", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceUObjectPropertyReader_SetUObjectReaderPropertyRemap, RemapName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2759,7 +2759,7 @@ void UNiagaraComponent::AdvanceSimulation(int32 TickCount, float TickDeltaSecond
 	Parms.TickCount = TickCount;
 	Parms.TickDeltaSeconds = TickDeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "AdvanceSimulation"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "AdvanceSimulation", SDK_PARMS_SIZE(Params::NiagaraComponent_AdvanceSimulation, TickDeltaSeconds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2789,7 +2789,7 @@ void UNiagaraComponent::AdvanceSimulationByTime(float SimulateTime, float TickDe
 	Parms.SimulateTime = SimulateTime;
 	Parms.TickDeltaSeconds = TickDeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "AdvanceSimulationByTime"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "AdvanceSimulationByTime", SDK_PARMS_SIZE(Params::NiagaraComponent_AdvanceSimulationByTime, TickDeltaSeconds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2817,7 +2817,7 @@ void UNiagaraComponent::ClearEmitterFixedBounds(class FName EmitterName)
 
 	Parms.EmitterName = EmitterName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ClearEmitterFixedBounds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ClearEmitterFixedBounds", SDK_PARMS_SIZE(Params::NiagaraComponent_ClearEmitterFixedBounds, EmitterName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2845,7 +2845,7 @@ void UNiagaraComponent::ClearSimCache(bool bResetSystem)
 
 	Parms.bResetSystem = bResetSystem;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ClearSimCache"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ClearSimCache", SDK_PARMS_SIZE(Params::NiagaraComponent_ClearSimCache, bResetSystem)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2867,7 +2867,7 @@ void UNiagaraComponent::ClearSystemFixedBounds()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NiagaraComponent", "ClearSystemFixedBounds");
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ClearSystemFixedBounds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ClearSystemFixedBounds", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2896,7 +2896,7 @@ class UNiagaraDataInterface* UNiagaraComponent::GetDataInterface(const class FSt
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetDataInterface"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetDataInterface", SDK_PARMS_SIZE(Params::NiagaraComponent_GetDataInterface, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2920,7 +2920,7 @@ void UNiagaraComponent::InitForPerformanceBaseline()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NiagaraComponent", "InitForPerformanceBaseline");
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "InitForPerformanceBaseline"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "InitForPerformanceBaseline", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2942,7 +2942,7 @@ void UNiagaraComponent::ReinitializeSystem()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NiagaraComponent", "ReinitializeSystem");
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ReinitializeSystem"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ReinitializeSystem", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2964,7 +2964,7 @@ void UNiagaraComponent::ResetSystem()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NiagaraComponent", "ResetSystem");
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ResetSystem"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "ResetSystem", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2992,7 +2992,7 @@ void UNiagaraComponent::SeekToDesiredAge(float InDesiredAge)
 
 	Parms.InDesiredAge = InDesiredAge;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SeekToDesiredAge"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SeekToDesiredAge", SDK_PARMS_SIZE(Params::NiagaraComponent_SeekToDesiredAge, InDesiredAge)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3020,7 +3020,7 @@ void UNiagaraComponent::SetAgeUpdateMode(ENiagaraAgeUpdateMode InAgeUpdateMode)
 
 	Parms.InAgeUpdateMode = InAgeUpdateMode;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAgeUpdateMode"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAgeUpdateMode", SDK_PARMS_SIZE(Params::NiagaraComponent_SetAgeUpdateMode, InAgeUpdateMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3048,7 +3048,7 @@ void UNiagaraComponent::SetAllowScalability(bool bAllow)
 
 	Parms.bAllow = bAllow;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAllowScalability"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAllowScalability", SDK_PARMS_SIZE(Params::NiagaraComponent_SetAllowScalability, bAllow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3078,7 +3078,7 @@ void UNiagaraComponent::SetAsset(class UNiagaraSystem* InAsset, bool bResetExist
 	Parms.InAsset = InAsset;
 	Parms.bResetExistingOverrideParameters = bResetExistingOverrideParameters;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAsset"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAsset", SDK_PARMS_SIZE(Params::NiagaraComponent_SetAsset, bResetExistingOverrideParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3106,7 +3106,7 @@ void UNiagaraComponent::SetAutoDestroy(bool bInAutoDestroy)
 
 	Parms.bInAutoDestroy = bInAutoDestroy;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAutoDestroy"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetAutoDestroy", SDK_PARMS_SIZE(Params::NiagaraComponent_SetAutoDestroy, bInAutoDestroy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3134,7 +3134,7 @@ void UNiagaraComponent::SetCanRenderWhileSeeking(bool bInCanRenderWhileSeeking)
 
 	Parms.bInCanRenderWhileSeeking = bInCanRenderWhileSeeking;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetCanRenderWhileSeeking"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetCanRenderWhileSeeking", SDK_PARMS_SIZE(Params::NiagaraComponent_SetCanRenderWhileSeeking, bInCanRenderWhileSeeking)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3162,7 +3162,7 @@ void UNiagaraComponent::SetCustomTimeDilation(float Dilation)
 
 	Parms.Dilation = Dilation;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetCustomTimeDilation"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetCustomTimeDilation", SDK_PARMS_SIZE(Params::NiagaraComponent_SetCustomTimeDilation, Dilation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3190,7 +3190,7 @@ void UNiagaraComponent::SetDesiredAge(float InDesiredAge)
 
 	Parms.InDesiredAge = InDesiredAge;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetDesiredAge"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetDesiredAge", SDK_PARMS_SIZE(Params::NiagaraComponent_SetDesiredAge, InDesiredAge)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3220,7 +3220,7 @@ void UNiagaraComponent::SetEmitterFixedBounds(class FName EmitterName, const str
 	Parms.EmitterName = EmitterName;
 	Parms.LocalBounds = std::move(LocalBounds);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetEmitterFixedBounds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetEmitterFixedBounds", SDK_PARMS_SIZE(Params::NiagaraComponent_SetEmitterFixedBounds, LocalBounds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3248,7 +3248,7 @@ void UNiagaraComponent::SetForceLocalPlayerEffect(bool bIsPlayerEffect)
 
 	Parms.bIsPlayerEffect = bIsPlayerEffect;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetForceLocalPlayerEffect"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetForceLocalPlayerEffect", SDK_PARMS_SIZE(Params::NiagaraComponent_SetForceLocalPlayerEffect, bIsPlayerEffect)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3276,7 +3276,7 @@ void UNiagaraComponent::SetForceSolo(bool bInForceSolo)
 
 	Parms.bInForceSolo = bInForceSolo;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetForceSolo"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetForceSolo", SDK_PARMS_SIZE(Params::NiagaraComponent_SetForceSolo, bInForceSolo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3304,7 +3304,7 @@ void UNiagaraComponent::SetGpuComputeDebug(bool bEnableDebug)
 
 	Parms.bEnableDebug = bEnableDebug;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetGpuComputeDebug"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetGpuComputeDebug", SDK_PARMS_SIZE(Params::NiagaraComponent_SetGpuComputeDebug, bEnableDebug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3332,7 +3332,7 @@ void UNiagaraComponent::SetLockDesiredAgeDeltaTimeToSeekDelta(bool bLock)
 
 	Parms.bLock = bLock;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetLockDesiredAgeDeltaTimeToSeekDelta"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetLockDesiredAgeDeltaTimeToSeekDelta", SDK_PARMS_SIZE(Params::NiagaraComponent_SetLockDesiredAgeDeltaTimeToSeekDelta, bLock)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3360,7 +3360,7 @@ void UNiagaraComponent::SetMaxSimTime(float InMaxTime)
 
 	Parms.InMaxTime = InMaxTime;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetMaxSimTime"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetMaxSimTime", SDK_PARMS_SIZE(Params::NiagaraComponent_SetMaxSimTime, InMaxTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3390,7 +3390,7 @@ void UNiagaraComponent::SetNiagaraVariableActor(const class FString& InVariableN
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableActor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableActor", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableActor, Actor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3420,7 +3420,7 @@ void UNiagaraComponent::SetNiagaraVariableBool(const class FString& InVariableNa
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableBool"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableBool", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableBool, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3450,7 +3450,7 @@ void UNiagaraComponent::SetNiagaraVariableFloat(const class FString& InVariableN
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableFloat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableFloat", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableFloat, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3480,7 +3480,7 @@ void UNiagaraComponent::SetNiagaraVariableInt(const class FString& InVariableNam
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableInt"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableInt", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableInt, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3510,7 +3510,7 @@ void UNiagaraComponent::SetNiagaraVariableLinearColor(const class FString& InVar
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableLinearColor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableLinearColor", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableLinearColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3540,7 +3540,7 @@ void UNiagaraComponent::SetNiagaraVariableMatrix(const class FString& InVariable
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableMatrix"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableMatrix", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableMatrix, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3570,7 +3570,7 @@ void UNiagaraComponent::SetNiagaraVariableObject(const class FString& InVariable
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableObject"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableObject", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableObject, Object)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3600,7 +3600,7 @@ void UNiagaraComponent::SetNiagaraVariablePosition(const class FString& InVariab
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariablePosition"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariablePosition", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariablePosition, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3630,7 +3630,7 @@ void UNiagaraComponent::SetNiagaraVariableQuat(const class FString& InVariableNa
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableQuat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableQuat", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableQuat, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3660,7 +3660,7 @@ void UNiagaraComponent::SetNiagaraVariableVec2(const class FString& InVariableNa
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableVec2"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableVec2", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableVec2, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3690,7 +3690,7 @@ void UNiagaraComponent::SetNiagaraVariableVec3(const class FString& InVariableNa
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableVec3"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableVec3", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableVec3, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3720,7 +3720,7 @@ void UNiagaraComponent::SetNiagaraVariableVec4(const class FString& InVariableNa
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableVec4"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetNiagaraVariableVec4", SDK_PARMS_SIZE(Params::NiagaraComponent_SetNiagaraVariableVec4, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3748,7 +3748,7 @@ void UNiagaraComponent::SetOcclusionQueryMode(ENiagaraOcclusionQueryMode Mode)
 
 	Parms.Mode = Mode;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetOcclusionQueryMode"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetOcclusionQueryMode", SDK_PARMS_SIZE(Params::NiagaraComponent_SetOcclusionQueryMode, Mode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3776,7 +3776,7 @@ void UNiagaraComponent::SetPaused(bool bInPaused)
 
 	Parms.bInPaused = bInPaused;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetPaused"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetPaused", SDK_PARMS_SIZE(Params::NiagaraComponent_SetPaused, bInPaused)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3808,7 +3808,7 @@ void UNiagaraComponent::SetPreviewLODDistance(bool bEnablePreviewLODDistance, fl
 	Parms.PreviewLODDistance = PreviewLODDistance;
 	Parms.PreviewMaxDistance = PreviewMaxDistance;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetPreviewLODDistance"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetPreviewLODDistance", SDK_PARMS_SIZE(Params::NiagaraComponent_SetPreviewLODDistance, PreviewMaxDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3836,7 +3836,7 @@ void UNiagaraComponent::SetRandomSeedOffset(int32 NewRandomSeedOffset)
 
 	Parms.NewRandomSeedOffset = NewRandomSeedOffset;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetRandomSeedOffset"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetRandomSeedOffset", SDK_PARMS_SIZE(Params::NiagaraComponent_SetRandomSeedOffset, NewRandomSeedOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3864,7 +3864,7 @@ void UNiagaraComponent::SetRenderingEnabled(bool bInRenderingEnabled)
 
 	Parms.bInRenderingEnabled = bInRenderingEnabled;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetRenderingEnabled"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetRenderingEnabled", SDK_PARMS_SIZE(Params::NiagaraComponent_SetRenderingEnabled, bInRenderingEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3892,7 +3892,7 @@ void UNiagaraComponent::SetSeekDelta(float InSeekDelta)
 
 	Parms.InSeekDelta = InSeekDelta;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetSeekDelta"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetSeekDelta", SDK_PARMS_SIZE(Params::NiagaraComponent_SetSeekDelta, InSeekDelta)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3922,7 +3922,7 @@ void UNiagaraComponent::SetSimCache(class UNiagaraSimCache* SimCache_0, bool bRe
 	Parms.SimCache_0 = SimCache_0;
 	Parms.bResetSystem = bResetSystem;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetSimCache"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetSimCache", SDK_PARMS_SIZE(Params::NiagaraComponent_SetSimCache, bResetSystem)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3950,7 +3950,7 @@ void UNiagaraComponent::SetSystemFixedBounds(const struct FBox& LocalBounds)
 
 	Parms.LocalBounds = std::move(LocalBounds);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetSystemFixedBounds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetSystemFixedBounds", SDK_PARMS_SIZE(Params::NiagaraComponent_SetSystemFixedBounds, LocalBounds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3978,7 +3978,7 @@ void UNiagaraComponent::SetTickBehavior(ENiagaraTickBehavior NewTickBehavior)
 
 	Parms.NewTickBehavior = NewTickBehavior;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetTickBehavior"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetTickBehavior", SDK_PARMS_SIZE(Params::NiagaraComponent_SetTickBehavior, NewTickBehavior)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4008,7 +4008,7 @@ void UNiagaraComponent::SetVariableActor(class FName InVariableName, class AActo
 	Parms.InVariableName = InVariableName;
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableActor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableActor", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableActor, Actor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4038,7 +4038,7 @@ void UNiagaraComponent::SetVariableBool(class FName InVariableName, bool InValue
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableBool"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableBool", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableBool, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4068,7 +4068,7 @@ void UNiagaraComponent::SetVariableFloat(class FName InVariableName, float InVal
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableFloat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableFloat", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableFloat, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4098,7 +4098,7 @@ void UNiagaraComponent::SetVariableInt(class FName InVariableName, int32 InValue
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableInt"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableInt", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableInt, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4128,7 +4128,7 @@ void UNiagaraComponent::SetVariableLinearColor(class FName InVariableName, const
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableLinearColor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableLinearColor", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableLinearColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4158,7 +4158,7 @@ void UNiagaraComponent::SetVariableMaterial(class FName InVariableName, class UM
 	Parms.InVariableName = InVariableName;
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableMaterial"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableMaterial", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableMaterial, Object)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4188,7 +4188,7 @@ void UNiagaraComponent::SetVariableMatrix(class FName InVariableName, const stru
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableMatrix"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableMatrix", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableMatrix, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4218,7 +4218,7 @@ void UNiagaraComponent::SetVariableObject(class FName InVariableName, class UObj
 	Parms.InVariableName = InVariableName;
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableObject"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableObject", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableObject, Object)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4248,7 +4248,7 @@ void UNiagaraComponent::SetVariablePosition(class FName InVariableName, const st
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariablePosition"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariablePosition", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariablePosition, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4278,7 +4278,7 @@ void UNiagaraComponent::SetVariableQuat(class FName InVariableName, const struct
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableQuat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableQuat", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableQuat, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4308,7 +4308,7 @@ void UNiagaraComponent::SetVariableStaticMesh(class FName InVariableName, class 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableStaticMesh", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableStaticMesh, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4338,7 +4338,7 @@ void UNiagaraComponent::SetVariableTexture(class FName InVariableName, class UTe
 	Parms.InVariableName = InVariableName;
 	Parms.Texture = Texture;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableTexture"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableTexture", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableTexture, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4368,7 +4368,7 @@ void UNiagaraComponent::SetVariableTextureRenderTarget(class FName InVariableNam
 	Parms.InVariableName = InVariableName;
 	Parms.TextureRenderTarget = TextureRenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableTextureRenderTarget"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableTextureRenderTarget", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableTextureRenderTarget, TextureRenderTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4398,7 +4398,7 @@ void UNiagaraComponent::SetVariableVec2(class FName InVariableName, const struct
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableVec2"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableVec2", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableVec2, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4428,7 +4428,7 @@ void UNiagaraComponent::SetVariableVec3(class FName InVariableName, const struct
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableVec3"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableVec3", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableVec3, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4458,7 +4458,7 @@ void UNiagaraComponent::SetVariableVec4(class FName InVariableName, const struct
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableVec4"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "SetVariableVec4", SDK_PARMS_SIZE(Params::NiagaraComponent_SetVariableVec4, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4484,7 +4484,7 @@ ENiagaraAgeUpdateMode UNiagaraComponent::GetAgeUpdateMode() const
 
 	Params::NiagaraComponent_GetAgeUpdateMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetAgeUpdateMode"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetAgeUpdateMode", SDK_PARMS_SIZE(Params::NiagaraComponent_GetAgeUpdateMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4512,7 +4512,7 @@ bool UNiagaraComponent::GetAllowScalability() const
 
 	Params::NiagaraComponent_GetAllowScalability Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetAllowScalability"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetAllowScalability", SDK_PARMS_SIZE(Params::NiagaraComponent_GetAllowScalability, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4540,7 +4540,7 @@ class UNiagaraSystem* UNiagaraComponent::GetAsset() const
 
 	Params::NiagaraComponent_GetAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetAsset"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetAsset", SDK_PARMS_SIZE(Params::NiagaraComponent_GetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4568,7 +4568,7 @@ float UNiagaraComponent::GetCustomTimeDilation() const
 
 	Params::NiagaraComponent_GetCustomTimeDilation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetCustomTimeDilation"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetCustomTimeDilation", SDK_PARMS_SIZE(Params::NiagaraComponent_GetCustomTimeDilation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4596,7 +4596,7 @@ float UNiagaraComponent::GetDesiredAge() const
 
 	Params::NiagaraComponent_GetDesiredAge Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetDesiredAge"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetDesiredAge", SDK_PARMS_SIZE(Params::NiagaraComponent_GetDesiredAge, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4627,7 +4627,7 @@ struct FBox UNiagaraComponent::GetEmitterFixedBounds(class FName EmitterName) co
 
 	Parms.EmitterName = EmitterName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetEmitterFixedBounds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetEmitterFixedBounds", SDK_PARMS_SIZE(Params::NiagaraComponent_GetEmitterFixedBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4655,7 +4655,7 @@ bool UNiagaraComponent::GetForceLocalPlayerEffect() const
 
 	Params::NiagaraComponent_GetForceLocalPlayerEffect Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetForceLocalPlayerEffect"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetForceLocalPlayerEffect", SDK_PARMS_SIZE(Params::NiagaraComponent_GetForceLocalPlayerEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4683,7 +4683,7 @@ bool UNiagaraComponent::GetForceSolo() const
 
 	Params::NiagaraComponent_GetForceSolo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetForceSolo"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetForceSolo", SDK_PARMS_SIZE(Params::NiagaraComponent_GetForceSolo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4711,7 +4711,7 @@ bool UNiagaraComponent::GetLockDesiredAgeDeltaTimeToSeekDelta() const
 
 	Params::NiagaraComponent_GetLockDesiredAgeDeltaTimeToSeekDelta Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetLockDesiredAgeDeltaTimeToSeekDelta"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetLockDesiredAgeDeltaTimeToSeekDelta", SDK_PARMS_SIZE(Params::NiagaraComponent_GetLockDesiredAgeDeltaTimeToSeekDelta, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4739,7 +4739,7 @@ float UNiagaraComponent::GetMaxSimTime() const
 
 	Params::NiagaraComponent_GetMaxSimTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetMaxSimTime"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetMaxSimTime", SDK_PARMS_SIZE(Params::NiagaraComponent_GetMaxSimTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4767,7 +4767,7 @@ ENiagaraOcclusionQueryMode UNiagaraComponent::GetOcclusionQueryMode() const
 
 	Params::NiagaraComponent_GetOcclusionQueryMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetOcclusionQueryMode"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetOcclusionQueryMode", SDK_PARMS_SIZE(Params::NiagaraComponent_GetOcclusionQueryMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4795,7 +4795,7 @@ float UNiagaraComponent::GetPreviewLODDistance() const
 
 	Params::NiagaraComponent_GetPreviewLODDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetPreviewLODDistance"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetPreviewLODDistance", SDK_PARMS_SIZE(Params::NiagaraComponent_GetPreviewLODDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4823,7 +4823,7 @@ bool UNiagaraComponent::GetPreviewLODDistanceEnabled() const
 
 	Params::NiagaraComponent_GetPreviewLODDistanceEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetPreviewLODDistanceEnabled"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetPreviewLODDistanceEnabled", SDK_PARMS_SIZE(Params::NiagaraComponent_GetPreviewLODDistanceEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4851,7 +4851,7 @@ int32 UNiagaraComponent::GetRandomSeedOffset() const
 
 	Params::NiagaraComponent_GetRandomSeedOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetRandomSeedOffset"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetRandomSeedOffset", SDK_PARMS_SIZE(Params::NiagaraComponent_GetRandomSeedOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4879,7 +4879,7 @@ float UNiagaraComponent::GetSeekDelta() const
 
 	Params::NiagaraComponent_GetSeekDelta Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetSeekDelta"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetSeekDelta", SDK_PARMS_SIZE(Params::NiagaraComponent_GetSeekDelta, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4907,7 +4907,7 @@ class UNiagaraSimCache* UNiagaraComponent::GetSimCache() const
 
 	Params::NiagaraComponent_GetSimCache Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetSimCache"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetSimCache", SDK_PARMS_SIZE(Params::NiagaraComponent_GetSimCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4935,7 +4935,7 @@ struct FBox UNiagaraComponent::GetSystemFixedBounds() const
 
 	Params::NiagaraComponent_GetSystemFixedBounds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetSystemFixedBounds"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetSystemFixedBounds", SDK_PARMS_SIZE(Params::NiagaraComponent_GetSystemFixedBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4963,7 +4963,7 @@ ENiagaraTickBehavior UNiagaraComponent::GetTickBehavior() const
 
 	Params::NiagaraComponent_GetTickBehavior Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetTickBehavior"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "GetTickBehavior", SDK_PARMS_SIZE(Params::NiagaraComponent_GetTickBehavior, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4991,7 +4991,7 @@ bool UNiagaraComponent::IsPaused() const
 
 	Params::NiagaraComponent_IsPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "IsPaused"))
+	if (InSDKUtils::CanCall(Func, "NiagaraComponent", "IsPaused", SDK_PARMS_SIZE(Params::NiagaraComponent_IsPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5028,7 +5028,7 @@ int32 UNiagaraDataChannelLibrary::GetDataChannelElementCount(const class UObject
 	Parms.SearchParams = std::move(SearchParams);
 	Parms.bReadPreviousFrame = bReadPreviousFrame;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "GetDataChannelElementCount"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "GetDataChannelElementCount", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_GetDataChannelElementCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5061,7 +5061,7 @@ class UNiagaraDataChannelHandler* UNiagaraDataChannelLibrary::GetNiagaraDataChan
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Channel = Channel;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "GetNiagaraDataChannel"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "GetNiagaraDataChannel", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_GetNiagaraDataChannel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5098,7 +5098,7 @@ class UNiagaraDataChannelReader* UNiagaraDataChannelLibrary::ReadFromNiagaraData
 	Parms.SearchParams = std::move(SearchParams);
 	Parms.bReadPreviousFrame = bReadPreviousFrame;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "ReadFromNiagaraDataChannel"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "ReadFromNiagaraDataChannel", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_ReadFromNiagaraDataChannel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5137,7 +5137,7 @@ void UNiagaraDataChannelLibrary::ReadFromNiagaraDataChannelSingle(const class UO
 	Parms.SearchParams = std::move(SearchParams);
 	Parms.bReadPreviousFrame = bReadPreviousFrame;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "ReadFromNiagaraDataChannelSingle"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "ReadFromNiagaraDataChannelSingle", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_ReadFromNiagaraDataChannelSingle, ReadResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5175,7 +5175,7 @@ void UNiagaraDataChannelLibrary::SubscribeToNiagaraDataChannel(const class UObje
 	Parms.SearchParams = std::move(SearchParams);
 	Parms.UpdateDelegate = UpdateDelegate;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "SubscribeToNiagaraDataChannel"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "SubscribeToNiagaraDataChannel", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_SubscribeToNiagaraDataChannel, UnsubscribeToken)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5210,7 +5210,7 @@ void UNiagaraDataChannelLibrary::UnsubscribeFromNiagaraDataChannel(const class U
 	Parms.Channel = Channel;
 	Parms.UnsubscribeToken = UnsubscribeToken;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "UnsubscribeFromNiagaraDataChannel"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "UnsubscribeFromNiagaraDataChannel", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_UnsubscribeFromNiagaraDataChannel, UnsubscribeToken)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5253,7 +5253,7 @@ class UNiagaraDataChannelWriter* UNiagaraDataChannelLibrary::WriteToNiagaraDataC
 	Parms.bVisibleToGPU = bVisibleToGPU;
 	Parms.DebugSource = std::move(DebugSource);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "WriteToNiagaraDataChannel"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "WriteToNiagaraDataChannel", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_WriteToNiagaraDataChannel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5293,7 +5293,7 @@ void UNiagaraDataChannelLibrary::WriteToNiagaraDataChannelSingle(const class UOb
 	Parms.bVisibleToNiagaraCPU = bVisibleToNiagaraCPU;
 	Parms.bVisibleToNiagaraGPU = bVisibleToNiagaraGPU;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "WriteToNiagaraDataChannelSingle"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataChannelLibrary", "WriteToNiagaraDataChannelSingle", SDK_PARMS_SIZE(Params::NiagaraDataChannelLibrary_WriteToNiagaraDataChannelSingle, bVisibleToNiagaraGPU)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5324,7 +5324,7 @@ TArray<bool> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayBool(clas
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayBool"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayBool", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5359,7 +5359,7 @@ bool UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayBoolValue(class U
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayBoolValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayBoolValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayBoolValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5392,7 +5392,7 @@ TArray<struct FLinearColor> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagar
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayColor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayColor", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5427,7 +5427,7 @@ struct FLinearColor UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayCo
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayColorValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayColorValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayColorValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5460,7 +5460,7 @@ TArray<float> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayFloat(cl
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayFloat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayFloat", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5495,7 +5495,7 @@ float UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayFloatValue(class
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayFloatValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayFloatValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayFloatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5528,7 +5528,7 @@ TArray<int32> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayInt32(cl
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayInt32"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayInt32", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5563,7 +5563,7 @@ int32 UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayInt32Value(class
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayInt32Value"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayInt32Value", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayInt32Value, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5598,7 +5598,7 @@ TArray<struct FMatrix> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArra
 	Parms.OverrideName = OverrideName;
 	Parms.bApplyLWCRebase = bApplyLWCRebase;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayMatrix"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayMatrix", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayMatrix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5635,7 +5635,7 @@ struct FMatrix UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayMatrixV
 	Parms.Index_0 = Index_0;
 	Parms.bApplyLWCRebase = bApplyLWCRebase;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayMatrixValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayMatrixValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayMatrixValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5668,7 +5668,7 @@ TArray<struct FVector> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArra
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayPosition"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayPosition", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5703,7 +5703,7 @@ struct FVector UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayPositio
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayPositionValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayPositionValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayPositionValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5736,7 +5736,7 @@ TArray<struct FQuat> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayQ
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayQuat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayQuat", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayQuat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5771,7 +5771,7 @@ struct FQuat UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayQuatValue
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayQuatValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayQuatValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayQuatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5804,7 +5804,7 @@ TArray<int32> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayUInt8(cl
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayUInt8"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayUInt8", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayUInt8, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5839,7 +5839,7 @@ int32 UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayUInt8Value(class
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayUInt8Value"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayUInt8Value", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayUInt8Value, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5872,7 +5872,7 @@ TArray<struct FVector> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArra
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5905,7 +5905,7 @@ TArray<struct FVector2D> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraAr
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector2D"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector2D", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5940,7 +5940,7 @@ struct FVector2D UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayVecto
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector2DValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector2DValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayVector2DValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5973,7 +5973,7 @@ TArray<struct FVector4> UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArr
 	Parms.NiagaraSystem = NiagaraSystem;
 	Parms.OverrideName = OverrideName;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector4"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector4", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayVector4, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6008,7 +6008,7 @@ struct FVector4 UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayVector
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector4Value"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVector4Value", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayVector4Value, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6043,7 +6043,7 @@ struct FVector UNiagaraDataInterfaceArrayFunctionLibrary::GetNiagaraArrayVectorV
 	Parms.OverrideName = OverrideName;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVectorValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "GetNiagaraArrayVectorValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_GetNiagaraArrayVectorValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6077,7 +6077,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayBool(class UNiaga
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayBool"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayBool", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayBool, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6113,7 +6113,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayBoolValue(class U
 	Parms.Value = Value;
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayBoolValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayBoolValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayBoolValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6145,7 +6145,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayColor(class UNiag
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayColor"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayColor", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayColor, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6181,7 +6181,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayColorValue(class 
 	Parms.Value = std::move(Value);
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayColorValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayColorValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayColorValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6213,7 +6213,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayFloat(class UNiag
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayFloat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayFloat", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayFloat, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6249,7 +6249,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayFloatValue(class 
 	Parms.Value = Value;
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayFloatValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayFloatValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayFloatValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6281,7 +6281,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayInt32(class UNiag
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayInt32"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayInt32", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayInt32, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6317,7 +6317,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayInt32Value(class 
 	Parms.Value = Value;
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayInt32Value"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayInt32Value", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayInt32Value, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6351,7 +6351,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayMatrix(class UNia
 	Parms.ArrayData = std::move(ArrayData);
 	Parms.bApplyLWCRebase = bApplyLWCRebase;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayMatrix"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayMatrix", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayMatrix, bApplyLWCRebase)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6389,7 +6389,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayMatrixValue(class
 	Parms.bSizeToFit = bSizeToFit;
 	Parms.bApplyLWCRebase = bApplyLWCRebase;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayMatrixValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayMatrixValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayMatrixValue, bApplyLWCRebase)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6421,7 +6421,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayPosition(class UN
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayPosition"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayPosition", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayPosition, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6457,7 +6457,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayPositionValue(cla
 	Parms.Value = std::move(Value);
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayPositionValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayPositionValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayPositionValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6489,7 +6489,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayQuat(class UNiaga
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayQuat"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayQuat", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayQuat, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6525,7 +6525,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayQuatValue(class U
 	Parms.Value = std::move(Value);
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayQuatValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayQuatValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayQuatValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6557,7 +6557,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayUInt8(class UNiag
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayUInt8"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayUInt8", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayUInt8, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6593,7 +6593,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayUInt8Value(class 
 	Parms.Value = Value;
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayUInt8Value"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayUInt8Value", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayUInt8Value, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6625,7 +6625,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayVector(class UNia
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayVector, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6657,7 +6657,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayVector2D(class UN
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector2D"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector2D", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayVector2D, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6693,7 +6693,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayVector2DValue(cla
 	Parms.Value = std::move(Value);
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector2DValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector2DValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayVector2DValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6725,7 +6725,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayVector4(class UNi
 	Parms.OverrideName = OverrideName;
 	Parms.ArrayData = std::move(ArrayData);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector4"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector4", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayVector4, ArrayData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6761,7 +6761,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayVector4Value(clas
 	Parms.Value = std::move(Value);
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector4Value"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVector4Value", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayVector4Value, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6797,7 +6797,7 @@ void UNiagaraDataInterfaceArrayFunctionLibrary::SetNiagaraArrayVectorValue(class
 	Parms.Value = std::move(Value);
 	Parms.bSizeToFit = bSizeToFit;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVectorValue"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceArrayFunctionLibrary", "SetNiagaraArrayVectorValue", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceArrayFunctionLibrary_SetNiagaraArrayVectorValue, bSizeToFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6835,7 +6835,7 @@ bool UNiagaraSimCacheFunctionLibrary::CaptureNiagaraSimCacheImmediate(class UNia
 	Parms.bAdvanceSimulation = bAdvanceSimulation;
 	Parms.AdvanceDeltaTime = AdvanceDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCacheFunctionLibrary", "CaptureNiagaraSimCacheImmediate"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCacheFunctionLibrary", "CaptureNiagaraSimCacheImmediate", SDK_PARMS_SIZE(Params::NiagaraSimCacheFunctionLibrary_CaptureNiagaraSimCacheImmediate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6869,7 +6869,7 @@ class UNiagaraSimCache* UNiagaraSimCacheFunctionLibrary::CreateNiagaraSimCache(c
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraSimCacheFunctionLibrary", "CreateNiagaraSimCache"))
+	if (InSDKUtils::CanCall(Func, "NiagaraSimCacheFunctionLibrary", "CreateNiagaraSimCache", SDK_PARMS_SIZE(Params::NiagaraSimCacheFunctionLibrary_CreateNiagaraSimCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6904,7 +6904,7 @@ bool UNiagaraDataInterfaceGrid2DCollection::FillRawTexture2D(const class UNiagar
 	Parms.Component = Component;
 	Parms.Dest = Dest;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "FillRawTexture2D"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "FillRawTexture2D", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid2DCollection_FillRawTexture2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6945,7 +6945,7 @@ bool UNiagaraDataInterfaceGrid2DCollection::FillTexture2D(const class UNiagaraCo
 	Parms.Dest = Dest;
 	Parms.AttributeIndex = AttributeIndex;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "FillTexture2D"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "FillTexture2D", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid2DCollection_FillTexture2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6977,7 +6977,7 @@ void UNiagaraDataInterfaceGrid2DCollection::GetRawTextureSize(const class UNiaga
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "GetRawTextureSize"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "GetRawTextureSize", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid2DCollection_GetRawTextureSize, SizeY)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7013,7 +7013,7 @@ void UNiagaraDataInterfaceGrid2DCollection::GetTextureSize(const class UNiagaraC
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "GetTextureSize"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceGrid2DCollection", "GetTextureSize", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceGrid2DCollection_GetTextureSize, SizeY)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7049,7 +7049,7 @@ void UNiagaraDataInterfaceSkeletalMesh::OnSourceEndPlay(class AActor* InSource, 
 	Parms.InSource = InSource;
 	Parms.Reason = Reason;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceSkeletalMesh", "OnSourceEndPlay"))
+	if (InSDKUtils::CanCall(Func, "NiagaraDataInterfaceSkeletalMesh", "OnSourceEndPlay", SDK_PARMS_SIZE(Params::NiagaraDataInterfaceSkeletalMesh_OnSourceEndPlay, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7078,7 +7078,7 @@ int32 UNiagaraFunctionLibrary::AcquireNiagaraGPURayTracedCollisionGroup(class UO
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "AcquireNiagaraGPURayTracedCollisionGroup"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "AcquireNiagaraGPURayTracedCollisionGroup", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_AcquireNiagaraGPURayTracedCollisionGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7111,7 +7111,7 @@ class UNiagaraParameterCollectionInstance* UNiagaraFunctionLibrary::GetNiagaraPa
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Collection = Collection;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "GetNiagaraParameterCollection"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "GetNiagaraParameterCollection", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_GetNiagaraParameterCollection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7145,7 +7145,7 @@ void UNiagaraFunctionLibrary::OverrideSystemUserVariableSkeletalMeshComponent(cl
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.SkeletalMeshComponent = SkeletalMeshComponent;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "OverrideSystemUserVariableSkeletalMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "OverrideSystemUserVariableSkeletalMeshComponent", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_OverrideSystemUserVariableSkeletalMeshComponent, SkeletalMeshComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7177,7 +7177,7 @@ void UNiagaraFunctionLibrary::OverrideSystemUserVariableStaticMesh(class UNiagar
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.StaticMesh = StaticMesh;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "OverrideSystemUserVariableStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "OverrideSystemUserVariableStaticMesh", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_OverrideSystemUserVariableStaticMesh, StaticMesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7209,7 +7209,7 @@ void UNiagaraFunctionLibrary::OverrideSystemUserVariableStaticMeshComponent(clas
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.StaticMeshComponent = StaticMeshComponent;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "OverrideSystemUserVariableStaticMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "OverrideSystemUserVariableStaticMeshComponent", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_OverrideSystemUserVariableStaticMeshComponent, StaticMeshComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7239,7 +7239,7 @@ void UNiagaraFunctionLibrary::ReleaseNiagaraGPURayTracedCollisionGroup(class UOb
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.CollisionGroup = CollisionGroup;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "ReleaseNiagaraGPURayTracedCollisionGroup"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "ReleaseNiagaraGPURayTracedCollisionGroup", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_ReleaseNiagaraGPURayTracedCollisionGroup, CollisionGroup)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7271,7 +7271,7 @@ void UNiagaraFunctionLibrary::SetActorNiagaraGPURayTracedCollisionGroup(class UO
 	Parms.Actor = Actor;
 	Parms.CollisionGroup = CollisionGroup;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetActorNiagaraGPURayTracedCollisionGroup"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetActorNiagaraGPURayTracedCollisionGroup", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetActorNiagaraGPURayTracedCollisionGroup, CollisionGroup)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7303,7 +7303,7 @@ void UNiagaraFunctionLibrary::SetComponentNiagaraGPURayTracedCollisionGroup(clas
 	Parms.Primitive = Primitive;
 	Parms.CollisionGroup = CollisionGroup;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetComponentNiagaraGPURayTracedCollisionGroup"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetComponentNiagaraGPURayTracedCollisionGroup", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetComponentNiagaraGPURayTracedCollisionGroup, CollisionGroup)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7351,7 +7351,7 @@ void UNiagaraFunctionLibrary::SetSceneCapture2DDataInterfaceManagedMode(class UN
 	Parms.bManagedCaptureOnMovement = bManagedCaptureOnMovement;
 	Parms.ShowOnlyActors = std::move(ShowOnlyActors);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSceneCapture2DDataInterfaceManagedMode"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSceneCapture2DDataInterfaceManagedMode", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetSceneCapture2DDataInterfaceManagedMode, ShowOnlyActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7383,7 +7383,7 @@ void UNiagaraFunctionLibrary::SetSkeletalMeshDataInterfaceFilteredBones(class UN
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.FilteredBones = std::move(FilteredBones);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSkeletalMeshDataInterfaceFilteredBones"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSkeletalMeshDataInterfaceFilteredBones", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetSkeletalMeshDataInterfaceFilteredBones, FilteredBones)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7415,7 +7415,7 @@ void UNiagaraFunctionLibrary::SetSkeletalMeshDataInterfaceFilteredSockets(class 
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.FilteredSockets = std::move(FilteredSockets);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSkeletalMeshDataInterfaceFilteredSockets"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSkeletalMeshDataInterfaceFilteredSockets", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetSkeletalMeshDataInterfaceFilteredSockets, FilteredSockets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7447,7 +7447,7 @@ void UNiagaraFunctionLibrary::SetSkeletalMeshDataInterfaceSamplingRegions(class 
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.SamplingRegions = std::move(SamplingRegions);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSkeletalMeshDataInterfaceSamplingRegions"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetSkeletalMeshDataInterfaceSamplingRegions", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetSkeletalMeshDataInterfaceSamplingRegions, SamplingRegions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7479,7 +7479,7 @@ void UNiagaraFunctionLibrary::SetTexture2DArrayObject(class UNiagaraComponent* N
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.Texture = Texture;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetTexture2DArrayObject"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetTexture2DArrayObject", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetTexture2DArrayObject, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7511,7 +7511,7 @@ void UNiagaraFunctionLibrary::SetTextureObject(class UNiagaraComponent* NiagaraS
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.Texture = Texture;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetTextureObject"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetTextureObject", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetTextureObject, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7543,7 +7543,7 @@ void UNiagaraFunctionLibrary::SetVolumeTextureObject(class UNiagaraComponent* Ni
 	Parms.OverrideName = std::move(OverrideName);
 	Parms.Texture = Texture;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetVolumeTextureObject"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SetVolumeTextureObject", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SetVolumeTextureObject, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7588,7 +7588,7 @@ class UNiagaraComponent* UNiagaraFunctionLibrary::SpawnSystemAtLocation(const cl
 	Parms.PoolingMethod = PoolingMethod;
 	Parms.bPreCullCheck = bPreCullCheck;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAtLocation"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAtLocation", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SpawnSystemAtLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7619,7 +7619,7 @@ class UNiagaraComponent* UNiagaraFunctionLibrary::SpawnSystemAtLocationWithParam
 
 	Parms.SpawnParams = std::move(SpawnParams);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAtLocationWithParams"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAtLocationWithParams", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SpawnSystemAtLocationWithParams, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7668,7 +7668,7 @@ class UNiagaraComponent* UNiagaraFunctionLibrary::SpawnSystemAttached(class UNia
 	Parms.PoolingMethod = PoolingMethod;
 	Parms.bPreCullCheck = bPreCullCheck;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAttached"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAttached", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SpawnSystemAttached, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7699,7 +7699,7 @@ class UNiagaraComponent* UNiagaraFunctionLibrary::SpawnSystemAttachedWithParams(
 
 	Parms.SpawnParams = std::move(SpawnParams);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAttachedWithParams"))
+	if (InSDKUtils::CanCall(Func, "NiagaraFunctionLibrary", "SpawnSystemAttachedWithParams", SDK_PARMS_SIZE(Params::NiagaraFunctionLibrary_SpawnSystemAttachedWithParams, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7730,7 +7730,7 @@ bool UNiagaraParameterCollectionInstance::GetBoolParameter(const class FString& 
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetBoolParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetBoolParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7761,7 +7761,7 @@ struct FLinearColor UNiagaraParameterCollectionInstance::GetColorParameter(const
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetColorParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetColorParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetColorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7792,7 +7792,7 @@ float UNiagaraParameterCollectionInstance::GetFloatParameter(const class FString
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetFloatParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetFloatParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7823,7 +7823,7 @@ int32 UNiagaraParameterCollectionInstance::GetIntParameter(const class FString& 
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetIntParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetIntParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetIntParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7854,7 +7854,7 @@ struct FQuat UNiagaraParameterCollectionInstance::GetQuatParameter(const class F
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetQuatParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetQuatParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetQuatParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7885,7 +7885,7 @@ struct FVector2D UNiagaraParameterCollectionInstance::GetVector2DParameter(const
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetVector2DParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetVector2DParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetVector2DParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7916,7 +7916,7 @@ struct FVector4 UNiagaraParameterCollectionInstance::GetVector4Parameter(const c
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetVector4Parameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetVector4Parameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetVector4Parameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7947,7 +7947,7 @@ struct FVector UNiagaraParameterCollectionInstance::GetVectorParameter(const cla
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetVectorParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "GetVectorParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_GetVectorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7979,7 +7979,7 @@ void UNiagaraParameterCollectionInstance::SetBoolParameter(const class FString& 
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetBoolParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetBoolParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8009,7 +8009,7 @@ void UNiagaraParameterCollectionInstance::SetColorParameter(const class FString&
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetColorParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetColorParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetColorParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8039,7 +8039,7 @@ void UNiagaraParameterCollectionInstance::SetFloatParameter(const class FString&
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetFloatParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetFloatParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8069,7 +8069,7 @@ void UNiagaraParameterCollectionInstance::SetIntParameter(const class FString& I
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetIntParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetIntParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetIntParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8099,7 +8099,7 @@ void UNiagaraParameterCollectionInstance::SetQuatParameter(const class FString& 
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetQuatParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetQuatParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetQuatParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8129,7 +8129,7 @@ void UNiagaraParameterCollectionInstance::SetVector2DParameter(const class FStri
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetVector2DParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetVector2DParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetVector2DParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8159,7 +8159,7 @@ void UNiagaraParameterCollectionInstance::SetVector4Parameter(const class FStrin
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetVector4Parameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetVector4Parameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetVector4Parameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8189,7 +8189,7 @@ void UNiagaraParameterCollectionInstance::SetVectorParameter(const class FString
 	Parms.InVariableName = std::move(InVariableName);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetVectorParameter"))
+	if (InSDKUtils::CanCall(Func, "NiagaraParameterCollectionInstance", "SetVectorParameter", SDK_PARMS_SIZE(Params::NiagaraParameterCollectionInstance_SetVectorParameter, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8217,7 +8217,7 @@ void ANiagaraPreviewBase::SetLabelText(const class FText& InXAxisText, const cla
 	Parms.InXAxisText = std::move(InXAxisText);
 	Parms.InYAxisText = std::move(InYAxisText);
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewBase", "SetLabelText"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewBase", "SetLabelText", SDK_PARMS_SIZE(Params::NiagaraPreviewBase_SetLabelText, InYAxisText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8238,7 +8238,7 @@ void ANiagaraPreviewBase::SetSystem(class UNiagaraSystem* InSystem)
 
 	Parms.InSystem = InSystem;
 
-	if (InSDKUtils::CanCall(Func, "NiagaraPreviewBase", "SetSystem"))
+	if (InSDKUtils::CanCall(Func, "NiagaraPreviewBase", "SetSystem", SDK_PARMS_SIZE(Params::NiagaraPreviewBase_SetSystem, InSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8255,7 +8255,7 @@ void UNiagaraScript::RaiseOnGPUCompilationComplete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NiagaraScript", "RaiseOnGPUCompilationComplete");
 
-	if (InSDKUtils::CanCall(Func, "NiagaraScript", "RaiseOnGPUCompilationComplete"))
+	if (InSDKUtils::CanCall(Func, "NiagaraScript", "RaiseOnGPUCompilationComplete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8291,7 +8291,7 @@ class UAsyncNiagaraCaptureSimCache* UAsyncNiagaraCaptureSimCache::CaptureNiagara
 	Parms.NiagaraComponent = NiagaraComponent;
 	Parms.CaptureParameters = std::move(CaptureParameters);
 
-	if (InSDKUtils::CanCall(Func, "AsyncNiagaraCaptureSimCache", "CaptureNiagaraSimCache"))
+	if (InSDKUtils::CanCall(Func, "AsyncNiagaraCaptureSimCache", "CaptureNiagaraSimCache", SDK_PARMS_SIZE(Params::AsyncNiagaraCaptureSimCache_CaptureNiagaraSimCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8338,7 +8338,7 @@ class UAsyncNiagaraCaptureSimCache* UAsyncNiagaraCaptureSimCache::CaptureNiagara
 	Parms.bAdvanceSimulation = bAdvanceSimulation;
 	Parms.AdvanceDeltaTime = AdvanceDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "AsyncNiagaraCaptureSimCache", "CaptureNiagaraSimCacheMultiFrame"))
+	if (InSDKUtils::CanCall(Func, "AsyncNiagaraCaptureSimCache", "CaptureNiagaraSimCacheMultiFrame", SDK_PARMS_SIZE(Params::AsyncNiagaraCaptureSimCache_CaptureNiagaraSimCacheMultiFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8383,7 +8383,7 @@ class UAsyncNiagaraCaptureSimCache* UAsyncNiagaraCaptureSimCache::CaptureNiagara
 	Parms.bAdvanceSimulation = bAdvanceSimulation;
 	Parms.AdvanceDeltaTime = AdvanceDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "AsyncNiagaraCaptureSimCache", "CaptureNiagaraSimCacheUntilComplete"))
+	if (InSDKUtils::CanCall(Func, "AsyncNiagaraCaptureSimCache", "CaptureNiagaraSimCacheUntilComplete", SDK_PARMS_SIZE(Params::AsyncNiagaraCaptureSimCache_CaptureNiagaraSimCacheUntilComplete, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

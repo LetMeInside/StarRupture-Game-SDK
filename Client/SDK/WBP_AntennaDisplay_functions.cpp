@@ -30,7 +30,7 @@ void UWBP_AntennaDisplay_C::Init(double Percent_0)
 
 	Parms.Percent_0 = Percent_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "Init"))
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "Init", SDK_PARMS_SIZE(Params::WBP_AntennaDisplay_C_Init, Percent_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_AntennaDisplay_C::SetBackgroundColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetBackgroundColor", SDK_PARMS_SIZE(Params::WBP_AntennaDisplay_C_SetBackgroundColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void UWBP_AntennaDisplay_C::SetPercent(double Percent_0)
 
 	Parms.Percent_0 = Percent_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetPercent"))
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetPercent", SDK_PARMS_SIZE(Params::WBP_AntennaDisplay_C_SetPercent, Percent_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -101,7 +101,7 @@ void UWBP_AntennaDisplay_C::SetPercentageIcon(const struct FLinearColor& Color, 
 	Parms.InText = std::move(InText);
 	Parms.Animation = Animation;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetPercentageIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetPercentageIcon", SDK_PARMS_SIZE(Params::WBP_AntennaDisplay_C_SetPercentageIcon, Animation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -122,7 +122,7 @@ void UWBP_AntennaDisplay_C::SetProgressColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetProgressColor"))
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetProgressColor", SDK_PARMS_SIZE(Params::WBP_AntennaDisplay_C_SetProgressColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -145,7 +145,7 @@ void UWBP_AntennaDisplay_C::SetState(ECrAntennaState State, const struct FLinear
 	Parms.State = State;
 	Parms.StateColor = std::move(StateColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetState"))
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetState", SDK_PARMS_SIZE(Params::WBP_AntennaDisplay_C_SetState, StateColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

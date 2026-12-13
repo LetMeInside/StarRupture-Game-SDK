@@ -24,7 +24,7 @@ void ABP_CloningBed_C::BedFree_value__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BedFree value__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedFree value__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedFree value__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_CloningBed_C::BedFree_value__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BedFree value__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedFree value__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedFree value__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_CloningBed_C::BedOwnedTaken_value__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BedOwnedTaken value__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedOwnedTaken value__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedOwnedTaken value__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_CloningBed_C::BedOwnedTaken_value__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BedOwnedTaken value__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedOwnedTaken value__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "BedOwnedTaken value__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_CloningBed_C::ChangeWindowMaterial(class UMaterialInterface* Material)
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "ChangeWindowMaterial"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "ChangeWindowMaterial", SDK_PARMS_SIZE(Params::BP_CloningBed_C_ChangeWindowMaterial, Material)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -111,7 +111,7 @@ void ABP_CloningBed_C::ExecuteUbergraph_BP_CloningBed(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "ExecuteUbergraph_BP_CloningBed"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "ExecuteUbergraph_BP_CloningBed", SDK_PARMS_SIZE(Params::BP_CloningBed_C_ExecuteUbergraph_BP_CloningBed, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ void ABP_CloningBed_C::OnBuildingOwnershipChanged(ECrBuildingOwnership NewOwners
 
 	Parms.NewOwnership = NewOwnership;
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "OnBuildingOwnershipChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "OnBuildingOwnershipChanged", SDK_PARMS_SIZE(Params::BP_CloningBed_C_OnBuildingOwnershipChanged, NewOwnership)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -153,7 +153,7 @@ void ABP_CloningBed_C::OnBuildWithInsideWallCheck(bool bIsInsideWall)
 
 	Parms.bIsInsideWall = bIsInsideWall;
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "OnBuildWithInsideWallCheck"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "OnBuildWithInsideWallCheck", SDK_PARMS_SIZE(Params::BP_CloningBed_C_OnBuildWithInsideWallCheck, bIsInsideWall)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -168,7 +168,7 @@ void ABP_CloningBed_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -183,7 +183,7 @@ void ABP_CloningBed_C::Window_Opacity__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Window Opacity__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "Window Opacity__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "Window Opacity__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -198,7 +198,7 @@ void ABP_CloningBed_C::Window_Opacity__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Window Opacity__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "Window Opacity__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "Window Opacity__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -220,7 +220,7 @@ class FText ABP_CloningBed_C::GetInteractionAdditionalTextFromOwnership(ECrBuild
 
 	Parms.InOwnership = InOwnership;
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "GetInteractionAdditionalTextFromOwnership"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_C", "GetInteractionAdditionalTextFromOwnership", SDK_PARMS_SIZE(Params::BP_CloningBed_C_GetInteractionAdditionalTextFromOwnership, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

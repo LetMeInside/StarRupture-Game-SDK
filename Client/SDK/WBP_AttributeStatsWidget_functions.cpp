@@ -24,7 +24,7 @@ void UWBP_AttributeStatsWidget_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_AttributeStatsWidget_C", "Destruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeStatsWidget_C", "Destruct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_AttributeStatsWidget_C::ExecuteUbergraph_WBP_AttributeStatsWidget(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AttributeStatsWidget_C", "ExecuteUbergraph_WBP_AttributeStatsWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeStatsWidget_C", "ExecuteUbergraph_WBP_AttributeStatsWidget", SDK_PARMS_SIZE(Params::WBP_AttributeStatsWidget_C_ExecuteUbergraph_WBP_AttributeStatsWidget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

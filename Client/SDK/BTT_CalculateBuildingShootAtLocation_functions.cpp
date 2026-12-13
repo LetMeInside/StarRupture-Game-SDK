@@ -30,7 +30,7 @@ void UBTT_CalculateBuildingShootAtLocation_C::ExecuteUbergraph_BTT_CalculateBuil
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_CalculateBuildingShootAtLocation_C", "ExecuteUbergraph_BTT_CalculateBuildingShootAtLocation"))
+	if (InSDKUtils::CanCall(Func, "BTT_CalculateBuildingShootAtLocation_C", "ExecuteUbergraph_BTT_CalculateBuildingShootAtLocation", SDK_PARMS_SIZE(Params::BTT_CalculateBuildingShootAtLocation_C_ExecuteUbergraph_BTT_CalculateBuildingShootAtLocation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_CalculateBuildingShootAtLocation_C::ReceiveExecuteAI(class AAIControll
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_CalculateBuildingShootAtLocation_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_CalculateBuildingShootAtLocation_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_CalculateBuildingShootAtLocation_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

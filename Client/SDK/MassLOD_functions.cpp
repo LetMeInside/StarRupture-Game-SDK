@@ -34,7 +34,7 @@ void UMassLODSubsystem::OnPlayerControllerEndPlay(class AActor* Actor, EEndPlayR
 	Parms.Actor = Actor;
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "MassLODSubsystem", "OnPlayerControllerEndPlay"))
+	if (InSDKUtils::CanCall(Func, "MassLODSubsystem", "OnPlayerControllerEndPlay", SDK_PARMS_SIZE(Params::MassLODSubsystem_OnPlayerControllerEndPlay, EndPlayReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

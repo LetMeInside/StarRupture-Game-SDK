@@ -29,7 +29,7 @@ void ABP_Radar_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArray<clas
 
 	Params::BP_Radar_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Radar_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Radar_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Radar_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

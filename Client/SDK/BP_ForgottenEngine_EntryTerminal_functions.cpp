@@ -30,7 +30,7 @@ void ABP_ForgottenEngine_EntryTerminal_C::ExecuteUbergraph_BP_ForgottenEngine_En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_EntryTerminal_C", "ExecuteUbergraph_BP_ForgottenEngine_EntryTerminal"))
+	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_EntryTerminal_C", "ExecuteUbergraph_BP_ForgottenEngine_EntryTerminal", SDK_PARMS_SIZE(Params::BP_ForgottenEngine_EntryTerminal_C_ExecuteUbergraph_BP_ForgottenEngine_EntryTerminal, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_ForgottenEngine_EntryTerminal_C::OnMachineActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMachineActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_EntryTerminal_C", "OnMachineActivated"))
+	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_EntryTerminal_C", "OnMachineActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_ForgottenEngine_EntryTerminal_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_EntryTerminal_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_EntryTerminal_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

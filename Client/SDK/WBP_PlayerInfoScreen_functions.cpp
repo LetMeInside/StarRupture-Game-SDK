@@ -30,7 +30,7 @@ void UWBP_PlayerInfoScreen_C::ExecuteUbergraph_WBP_PlayerInfoScreen(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoScreen_C", "ExecuteUbergraph_WBP_PlayerInfoScreen"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoScreen_C", "ExecuteUbergraph_WBP_PlayerInfoScreen", SDK_PARMS_SIZE(Params::WBP_PlayerInfoScreen_C_ExecuteUbergraph_WBP_PlayerInfoScreen, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_PlayerInfoScreen_C::InitPlayerState(EProfessionType CurrentProfession)
 
 	Parms.CurrentProfession = CurrentProfession;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoScreen_C", "InitPlayerState"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoScreen_C", "InitPlayerState", SDK_PARMS_SIZE(Params::WBP_PlayerInfoScreen_C_InitPlayerState, CurrentProfession)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

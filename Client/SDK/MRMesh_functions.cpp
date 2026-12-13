@@ -32,7 +32,7 @@ void UMockDataMeshTrackerComponent::ConnectMRMesh(class UMRMeshComponent* InMRMe
 
 	Parms.InMRMeshPtr = InMRMeshPtr;
 
-	if (InSDKUtils::CanCall(Func, "MockDataMeshTrackerComponent", "ConnectMRMesh"))
+	if (InSDKUtils::CanCall(Func, "MockDataMeshTrackerComponent", "ConnectMRMesh", SDK_PARMS_SIZE(Params::MockDataMeshTrackerComponent_ConnectMRMesh, InMRMeshPtr)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UMockDataMeshTrackerComponent::DisconnectMRMesh(class UMRMeshComponent* InM
 
 	Parms.InMRMeshPtr = InMRMeshPtr;
 
-	if (InSDKUtils::CanCall(Func, "MockDataMeshTrackerComponent", "DisconnectMRMesh"))
+	if (InSDKUtils::CanCall(Func, "MockDataMeshTrackerComponent", "DisconnectMRMesh", SDK_PARMS_SIZE(Params::MockDataMeshTrackerComponent_DisconnectMRMesh, InMRMeshPtr)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UMRMeshComponent::Clear()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MRMeshComponent", "Clear");
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "Clear"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "Clear", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -104,7 +104,7 @@ void UMRMeshComponent::ForceNavMeshUpdate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MRMeshComponent", "ForceNavMeshUpdate");
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "ForceNavMeshUpdate"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "ForceNavMeshUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ void UMRMeshComponent::RequestNavMeshUpdate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MRMeshComponent", "RequestNavMeshUpdate");
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "RequestNavMeshUpdate"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "RequestNavMeshUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ void UMRMeshComponent::SetEnableMeshOcclusion(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetEnableMeshOcclusion"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetEnableMeshOcclusion", SDK_PARMS_SIZE(Params::MRMeshComponent_SetEnableMeshOcclusion, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -182,7 +182,7 @@ void UMRMeshComponent::SetUseWireframe(bool bUseWireframe)
 
 	Parms.bUseWireframe = bUseWireframe;
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetUseWireframe"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetUseWireframe", SDK_PARMS_SIZE(Params::MRMeshComponent_SetUseWireframe, bUseWireframe)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -210,7 +210,7 @@ void UMRMeshComponent::SetWireframeColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetWireframeColor"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetWireframeColor", SDK_PARMS_SIZE(Params::MRMeshComponent_SetWireframeColor, InColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -238,7 +238,7 @@ void UMRMeshComponent::SetWireframeMaterial(class UMaterialInterface* InMaterial
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetWireframeMaterial"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "SetWireframeMaterial", SDK_PARMS_SIZE(Params::MRMeshComponent_SetWireframeMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -264,7 +264,7 @@ bool UMRMeshComponent::GetEnableMeshOcclusion() const
 
 	Params::MRMeshComponent_GetEnableMeshOcclusion Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "GetEnableMeshOcclusion"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "GetEnableMeshOcclusion", SDK_PARMS_SIZE(Params::MRMeshComponent_GetEnableMeshOcclusion, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -292,7 +292,7 @@ bool UMRMeshComponent::GetUseWireframe() const
 
 	Params::MRMeshComponent_GetUseWireframe Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "GetUseWireframe"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "GetUseWireframe", SDK_PARMS_SIZE(Params::MRMeshComponent_GetUseWireframe, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -320,7 +320,7 @@ const struct FLinearColor UMRMeshComponent::GetWireframeColor() const
 
 	Params::MRMeshComponent_GetWireframeColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "GetWireframeColor"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "GetWireframeColor", SDK_PARMS_SIZE(Params::MRMeshComponent_GetWireframeColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -348,7 +348,7 @@ bool UMRMeshComponent::IsConnected() const
 
 	Params::MRMeshComponent_IsConnected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "IsConnected"))
+	if (InSDKUtils::CanCall(Func, "MRMeshComponent", "IsConnected", SDK_PARMS_SIZE(Params::MRMeshComponent_IsConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -378,7 +378,7 @@ void UMeshReconstructorBase::ConnectMRMesh(class UMRMeshComponent* Mesh)
 
 	Parms.Mesh = Mesh;
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "ConnectMRMesh"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "ConnectMRMesh", SDK_PARMS_SIZE(Params::MeshReconstructorBase_ConnectMRMesh, Mesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -400,7 +400,7 @@ void UMeshReconstructorBase::DisconnectMRMesh()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshReconstructorBase", "DisconnectMRMesh");
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "DisconnectMRMesh"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "DisconnectMRMesh", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -422,7 +422,7 @@ void UMeshReconstructorBase::PauseReconstruction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshReconstructorBase", "PauseReconstruction");
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "PauseReconstruction"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "PauseReconstruction", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -444,7 +444,7 @@ void UMeshReconstructorBase::StartReconstruction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshReconstructorBase", "StartReconstruction");
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "StartReconstruction"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "StartReconstruction", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -466,7 +466,7 @@ void UMeshReconstructorBase::StopReconstruction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshReconstructorBase", "StopReconstruction");
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "StopReconstruction"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "StopReconstruction", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -492,7 +492,7 @@ bool UMeshReconstructorBase::IsReconstructionPaused() const
 
 	Params::MeshReconstructorBase_IsReconstructionPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "IsReconstructionPaused"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "IsReconstructionPaused", SDK_PARMS_SIZE(Params::MeshReconstructorBase_IsReconstructionPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -520,7 +520,7 @@ bool UMeshReconstructorBase::IsReconstructionStarted() const
 
 	Params::MeshReconstructorBase_IsReconstructionStarted Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "IsReconstructionStarted"))
+	if (InSDKUtils::CanCall(Func, "MeshReconstructorBase", "IsReconstructionStarted", SDK_PARMS_SIZE(Params::MeshReconstructorBase_IsReconstructionStarted, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

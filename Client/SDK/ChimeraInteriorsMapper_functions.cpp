@@ -30,7 +30,7 @@ class UTextureRenderTarget2D* UCrInteriorsMapperWorldSubsystem::GetBoxMappersExt
 
 	Params::CrInteriorsMapperWorldSubsystem_GetBoxMappersExtentRenderTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetBoxMappersExtentRenderTarget"))
+	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetBoxMappersExtentRenderTarget", SDK_PARMS_SIZE(Params::CrInteriorsMapperWorldSubsystem_GetBoxMappersExtentRenderTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ class UTextureRenderTarget2D* UCrInteriorsMapperWorldSubsystem::GetBoxMappersOri
 
 	Params::CrInteriorsMapperWorldSubsystem_GetBoxMappersOriginRenderTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetBoxMappersOriginRenderTarget"))
+	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetBoxMappersOriginRenderTarget", SDK_PARMS_SIZE(Params::CrInteriorsMapperWorldSubsystem_GetBoxMappersOriginRenderTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ class UTextureRenderTarget2D* UCrInteriorsMapperWorldSubsystem::GetSphereMappers
 
 	Params::CrInteriorsMapperWorldSubsystem_GetSphereMappersRenderTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetSphereMappersRenderTarget"))
+	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetSphereMappersRenderTarget", SDK_PARMS_SIZE(Params::CrInteriorsMapperWorldSubsystem_GetSphereMappersRenderTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

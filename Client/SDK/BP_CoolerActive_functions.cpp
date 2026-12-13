@@ -30,7 +30,7 @@ void ABP_CoolerActive_C::ExecuteUbergraph_BP_CoolerActive(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "ExecuteUbergraph_BP_CoolerActive"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "ExecuteUbergraph_BP_CoolerActive", SDK_PARMS_SIZE(Params::BP_CoolerActive_C_ExecuteUbergraph_BP_CoolerActive, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_CoolerActive_C::OnHeaterCoolerConnectionsChanged(const TArray<class FNa
 
 	Parms.ConnectedSockets = std::move(ConnectedSockets);
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerConnectionsChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerConnectionsChanged", SDK_PARMS_SIZE(Params::BP_CoolerActive_C_OnHeaterCoolerConnectionsChanged, ConnectedSockets)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_CoolerActive_C::OnHeaterCoolerInventoryChanged(float UsedSpaceNormalize
 
 	Parms.UsedSpaceNormalized = UsedSpaceNormalized;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerInventoryChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerInventoryChanged", SDK_PARMS_SIZE(Params::BP_CoolerActive_C_OnHeaterCoolerInventoryChanged, UsedSpaceNormalized)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_CoolerActive_C::OnHeaterCoolerStateChanged(ECrMassHeaterCoolerState Sta
 
 	Parms.State = State;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerStateChanged", SDK_PARMS_SIZE(Params::BP_CoolerActive_C_OnHeaterCoolerStateChanged, State)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void ABP_CoolerActive_C::OnSocketConnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnSocketConnected"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnSocketConnected", SDK_PARMS_SIZE(Params::BP_CoolerActive_C_OnSocketConnected, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void ABP_CoolerActive_C::OnSocketDisconnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnSocketDisconnected"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnSocketDisconnected", SDK_PARMS_SIZE(Params::BP_CoolerActive_C_OnSocketDisconnected, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

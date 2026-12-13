@@ -30,7 +30,7 @@ void UWBP_AttributeBarWidget_C::ExecuteUbergraph_WBP_AttributeBarWidget(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AttributeBarWidget_C", "ExecuteUbergraph_WBP_AttributeBarWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeBarWidget_C", "ExecuteUbergraph_WBP_AttributeBarWidget", SDK_PARMS_SIZE(Params::WBP_AttributeBarWidget_C_ExecuteUbergraph_WBP_AttributeBarWidget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_AttributeBarWidget_C::SetAttributeIcon(EAttributeType InType)
 
 	Parms.InType = InType;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AttributeBarWidget_C", "SetAttributeIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeBarWidget_C", "SetAttributeIcon", SDK_PARMS_SIZE(Params::WBP_AttributeBarWidget_C_SetAttributeIcon, InType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

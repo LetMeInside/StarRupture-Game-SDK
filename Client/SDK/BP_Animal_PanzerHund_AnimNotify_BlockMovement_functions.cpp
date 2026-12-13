@@ -37,7 +37,7 @@ bool UBP_Animal_PanzerHund_AnimNotify_BlockMovement_C::Received_NotifyBegin(clas
 	Parms.TotalDuration = TotalDuration;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_AnimNotify_BlockMovement_C", "Received_NotifyBegin"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_AnimNotify_BlockMovement_C", "Received_NotifyBegin", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_AnimNotify_BlockMovement_C_Received_NotifyBegin, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ bool UBP_Animal_PanzerHund_AnimNotify_BlockMovement_C::Received_NotifyEnd(class 
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_AnimNotify_BlockMovement_C", "Received_NotifyEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_AnimNotify_BlockMovement_C", "Received_NotifyEnd", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_AnimNotify_BlockMovement_C_Received_NotifyEnd, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

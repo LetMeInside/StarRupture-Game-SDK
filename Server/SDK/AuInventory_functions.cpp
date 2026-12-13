@@ -32,7 +32,7 @@ void UAuInventoryBPF::ClearSlot(struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "ClearSlot"))
+	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "ClearSlot", SDK_PARMS_SIZE(Params::AuInventoryBPF_ClearSlot, Slot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ bool UAuInventoryBPF::Equal(const struct FAuItemSlot& SlotOne, const struct FAuI
 	Parms.SlotOne = std::move(SlotOne);
 	Parms.SlotTwo = std::move(SlotTwo);
 
-	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "Equal"))
+	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "Equal", SDK_PARMS_SIZE(Params::AuInventoryBPF_Equal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -96,7 +96,7 @@ bool UAuInventoryBPF::IsSlotValid(const struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "IsSlotValid"))
+	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "IsSlotValid", SDK_PARMS_SIZE(Params::AuInventoryBPF_IsSlotValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

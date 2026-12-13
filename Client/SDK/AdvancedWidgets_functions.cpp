@@ -32,7 +32,7 @@ void URadialSlider::SetAngularOffset(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetAngularOffset"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetAngularOffset", SDK_PARMS_SIZE(Params::RadialSlider_SetAngularOffset, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void URadialSlider::SetCenterBackgroundColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetCenterBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetCenterBackgroundColor", SDK_PARMS_SIZE(Params::RadialSlider_SetCenterBackgroundColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void URadialSlider::SetCustomDefaultValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetCustomDefaultValue"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetCustomDefaultValue", SDK_PARMS_SIZE(Params::RadialSlider_SetCustomDefaultValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void URadialSlider::SetHandStartEndRatio(const struct FVector2D& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetHandStartEndRatio"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetHandStartEndRatio", SDK_PARMS_SIZE(Params::RadialSlider_SetHandStartEndRatio, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ void URadialSlider::SetLocked(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetLocked"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetLocked", SDK_PARMS_SIZE(Params::RadialSlider_SetLocked, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void URadialSlider::SetShowSliderHand(bool InShowSliderHand)
 
 	Parms.InShowSliderHand = InShowSliderHand;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetShowSliderHand"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetShowSliderHand", SDK_PARMS_SIZE(Params::RadialSlider_SetShowSliderHand, InShowSliderHand)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ void URadialSlider::SetShowSliderHandle(bool InShowSliderHandle)
 
 	Parms.InShowSliderHandle = InShowSliderHandle;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetShowSliderHandle"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetShowSliderHandle", SDK_PARMS_SIZE(Params::RadialSlider_SetShowSliderHandle, InShowSliderHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ void URadialSlider::SetSliderBarColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderBarColor"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderBarColor", SDK_PARMS_SIZE(Params::RadialSlider_SetSliderBarColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ void URadialSlider::SetSliderHandleColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderHandleColor"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderHandleColor", SDK_PARMS_SIZE(Params::RadialSlider_SetSliderHandleColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ void URadialSlider::SetSliderHandleEndAngle(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderHandleEndAngle"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderHandleEndAngle", SDK_PARMS_SIZE(Params::RadialSlider_SetSliderHandleEndAngle, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ void URadialSlider::SetSliderHandleStartAngle(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderHandleStartAngle"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderHandleStartAngle", SDK_PARMS_SIZE(Params::RadialSlider_SetSliderHandleStartAngle, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -340,7 +340,7 @@ void URadialSlider::SetSliderProgressColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderProgressColor"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderProgressColor", SDK_PARMS_SIZE(Params::RadialSlider_SetSliderProgressColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -368,7 +368,7 @@ void URadialSlider::SetSliderRange(const struct FRuntimeFloatCurve& InSliderRang
 
 	Parms.InSliderRange = std::move(InSliderRange);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderRange"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetSliderRange", SDK_PARMS_SIZE(Params::RadialSlider_SetSliderRange, InSliderRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -396,7 +396,7 @@ void URadialSlider::SetStepSize(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetStepSize"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetStepSize", SDK_PARMS_SIZE(Params::RadialSlider_SetStepSize, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -424,7 +424,7 @@ void URadialSlider::SetUseVerticalDrag(bool InUseVerticalDrag)
 
 	Parms.InUseVerticalDrag = InUseVerticalDrag;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetUseVerticalDrag"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetUseVerticalDrag", SDK_PARMS_SIZE(Params::RadialSlider_SetUseVerticalDrag, InUseVerticalDrag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -452,7 +452,7 @@ void URadialSlider::SetValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetValue", SDK_PARMS_SIZE(Params::RadialSlider_SetValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -480,7 +480,7 @@ void URadialSlider::SetValueTags(const TArray<float>& InValueTags)
 
 	Parms.InValueTags = std::move(InValueTags);
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetValueTags"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "SetValueTags", SDK_PARMS_SIZE(Params::RadialSlider_SetValueTags, InValueTags)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -506,7 +506,7 @@ float URadialSlider::GetCustomDefaultValue() const
 
 	Params::RadialSlider_GetCustomDefaultValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "GetCustomDefaultValue"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "GetCustomDefaultValue", SDK_PARMS_SIZE(Params::RadialSlider_GetCustomDefaultValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -534,7 +534,7 @@ float URadialSlider::GetNormalizedSliderHandlePosition() const
 
 	Params::RadialSlider_GetNormalizedSliderHandlePosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "GetNormalizedSliderHandlePosition"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "GetNormalizedSliderHandlePosition", SDK_PARMS_SIZE(Params::RadialSlider_GetNormalizedSliderHandlePosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -562,7 +562,7 @@ float URadialSlider::GetValue() const
 
 	Params::RadialSlider_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RadialSlider", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "RadialSlider", "GetValue", SDK_PARMS_SIZE(Params::RadialSlider_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

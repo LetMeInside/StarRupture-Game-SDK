@@ -30,7 +30,7 @@ void UGA_InsetResourceToBuilding_C::ExecuteUbergraph_GA_InsetResourceToBuilding(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_InsetResourceToBuilding_C", "ExecuteUbergraph_GA_InsetResourceToBuilding"))
+	if (InSDKUtils::CanCall(Func, "GA_InsetResourceToBuilding_C", "ExecuteUbergraph_GA_InsetResourceToBuilding", SDK_PARMS_SIZE(Params::GA_InsetResourceToBuilding_C_ExecuteUbergraph_GA_InsetResourceToBuilding, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_InsetResourceToBuilding_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_InsetResourceToBuilding_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_InsetResourceToBuilding_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

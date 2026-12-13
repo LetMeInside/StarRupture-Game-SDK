@@ -32,7 +32,7 @@ void UAudioGameplayVolumeMutator::SetPriority(int32 InPriority)
 
 	Parms.InPriority = InPriority;
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeMutator", "SetPriority"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeMutator", "SetPriority", SDK_PARMS_SIZE(Params::AudioGameplayVolumeMutator_SetPriority, InPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void UAttenuationVolumeComponent::SetExteriorVolume(float Volume, float Interpol
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	if (InSDKUtils::CanCall(Func, "AttenuationVolumeComponent", "SetExteriorVolume"))
+	if (InSDKUtils::CanCall(Func, "AttenuationVolumeComponent", "SetExteriorVolume", SDK_PARMS_SIZE(Params::AttenuationVolumeComponent_SetExteriorVolume, InterpolateTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ void UAttenuationVolumeComponent::SetInteriorVolume(float Volume, float Interpol
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	if (InSDKUtils::CanCall(Func, "AttenuationVolumeComponent", "SetInteriorVolume"))
+	if (InSDKUtils::CanCall(Func, "AttenuationVolumeComponent", "SetInteriorVolume", SDK_PARMS_SIZE(Params::AttenuationVolumeComponent_SetInteriorVolume, InterpolateTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -112,7 +112,7 @@ void AAudioGameplayVolume::OnListenerEnter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListenerEnter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnListenerEnter"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnListenerEnter", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -132,7 +132,7 @@ void AAudioGameplayVolume::OnListenerExit()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListenerExit", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnListenerExit"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnListenerExit", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ void AAudioGameplayVolume::OnRep_bEnabled()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioGameplayVolume", "OnRep_bEnabled");
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnRep_bEnabled"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnRep_bEnabled", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -182,7 +182,7 @@ void AAudioGameplayVolume::SetEnabled(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "SetEnabled"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "SetEnabled", SDK_PARMS_SIZE(Params::AudioGameplayVolume_SetEnabled, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -202,7 +202,7 @@ void UAudioGameplayVolumeComponentBase::OnListenerEnter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAudioGameplayVolumeInteraction::StaticClass(), GetStaticName(L"OnListenerEnter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerEnter"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerEnter", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -222,7 +222,7 @@ void UAudioGameplayVolumeComponentBase::OnListenerExit()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAudioGameplayVolumeInteraction::StaticClass(), GetStaticName(L"OnListenerExit", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerExit"))
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerExit", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -252,7 +252,7 @@ void UFilterVolumeComponent::SetExteriorLPF(float Volume, float InterpolateTime)
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	if (InSDKUtils::CanCall(Func, "FilterVolumeComponent", "SetExteriorLPF"))
+	if (InSDKUtils::CanCall(Func, "FilterVolumeComponent", "SetExteriorLPF", SDK_PARMS_SIZE(Params::FilterVolumeComponent_SetExteriorLPF, InterpolateTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -282,7 +282,7 @@ void UFilterVolumeComponent::SetInteriorLPF(float Volume, float InterpolateTime)
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	if (InSDKUtils::CanCall(Func, "FilterVolumeComponent", "SetInteriorLPF"))
+	if (InSDKUtils::CanCall(Func, "FilterVolumeComponent", "SetInteriorLPF", SDK_PARMS_SIZE(Params::FilterVolumeComponent_SetInteriorLPF, InterpolateTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ void UReverbVolumeComponent::SetReverbSettings(const struct FReverbSettings& New
 
 	Parms.NewReverbSettings = std::move(NewReverbSettings);
 
-	if (InSDKUtils::CanCall(Func, "ReverbVolumeComponent", "SetReverbSettings"))
+	if (InSDKUtils::CanCall(Func, "ReverbVolumeComponent", "SetReverbSettings", SDK_PARMS_SIZE(Params::ReverbVolumeComponent_SetReverbSettings, NewReverbSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -338,7 +338,7 @@ void USubmixOverrideVolumeComponent::SetSubmixOverrideSettings(const TArray<stru
 
 	Parms.NewSubmixOverrideSettings = std::move(NewSubmixOverrideSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixOverrideVolumeComponent", "SetSubmixOverrideSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixOverrideVolumeComponent", "SetSubmixOverrideSettings", SDK_PARMS_SIZE(Params::SubmixOverrideVolumeComponent_SetSubmixOverrideSettings, NewSubmixOverrideSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -366,7 +366,7 @@ void USubmixSendVolumeComponent::SetSubmixSendSettings(const TArray<struct FAudi
 
 	Parms.NewSubmixSendSettings = std::move(NewSubmixSendSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixSendVolumeComponent", "SetSubmixSendSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixSendVolumeComponent", "SetSubmixSendSettings", SDK_PARMS_SIZE(Params::SubmixSendVolumeComponent_SetSubmixSendSettings, NewSubmixSendSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

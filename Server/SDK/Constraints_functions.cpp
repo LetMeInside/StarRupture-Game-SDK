@@ -41,7 +41,7 @@ bool UConstraintsScriptingLibrary::AddConstraint(class UWorld* InWorld, class UT
 	Parms.InConstraint = InConstraint;
 	Parms.bMaintainOffset = bMaintainOffset;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "AddConstraint"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "AddConstraint", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_AddConstraint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -74,7 +74,7 @@ class UTickableTransformConstraint* UConstraintsScriptingLibrary::CreateFromType
 	Parms.InWorld = InWorld;
 	Parms.InType = InType;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateFromType"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateFromType", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_CreateFromType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -109,7 +109,7 @@ class UTransformableComponentHandle* UConstraintsScriptingLibrary::CreateTransfo
 	Parms.InSceneComponent = InSceneComponent;
 	Parms.InSocketName = InSocketName;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateTransformableComponentHandle"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateTransformableComponentHandle", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_CreateTransformableComponentHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ class UTransformableHandle* UConstraintsScriptingLibrary::CreateTransformableHan
 	Parms.InObject = InObject;
 	Parms.InAttachmentName = InAttachmentName;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateTransformableHandle"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateTransformableHandle", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_CreateTransformableHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ TArray<class UTickableConstraint*> UConstraintsScriptingLibrary::GetConstraintsA
 
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "GetConstraintsArray"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "GetConstraintsArray", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_GetConstraintsArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -208,7 +208,7 @@ bool UConstraintsScriptingLibrary::RemoveConstraint(class UWorld* InWorld, int32
 	Parms.InWorld = InWorld;
 	Parms.InIndex = InIndex;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "RemoveConstraint"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "RemoveConstraint", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_RemoveConstraint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -241,7 +241,7 @@ bool UConstraintsScriptingLibrary::RemoveThisConstraint(class UWorld* InWorld, c
 	Parms.InWorld = InWorld;
 	Parms.InTickableConstraint = InTickableConstraint;
 
-	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "RemoveThisConstraint"))
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "RemoveThisConstraint", SDK_PARMS_SIZE(Params::ConstraintsScriptingLibrary_RemoveThisConstraint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

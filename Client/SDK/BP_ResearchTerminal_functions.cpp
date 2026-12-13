@@ -30,7 +30,7 @@ void ABP_ResearchTerminal_C::ExecuteUbergraph_BP_ResearchTerminal(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "ExecuteUbergraph_BP_ResearchTerminal"))
+	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "ExecuteUbergraph_BP_ResearchTerminal", SDK_PARMS_SIZE(Params::BP_ResearchTerminal_C_ExecuteUbergraph_BP_ResearchTerminal, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_ResearchTerminal_C::OnBuildWithInsideWallCheck(bool bIsInsideWall)
 
 	Parms.bIsInsideWall = bIsInsideWall;
 
-	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "OnBuildWithInsideWallCheck"))
+	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "OnBuildWithInsideWallCheck", SDK_PARMS_SIZE(Params::BP_ResearchTerminal_C_OnBuildWithInsideWallCheck, bIsInsideWall)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_ResearchTerminal_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_ResearchTerminal_C_OnUIOpened, bOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_ResearchTerminal_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ResearchTerminal_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

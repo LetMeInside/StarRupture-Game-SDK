@@ -30,7 +30,7 @@ void ABP_FloatingDrone_C::ExecuteUbergraph_BP_FloatingDrone(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FloatingDrone_C", "ExecuteUbergraph_BP_FloatingDrone"))
+	if (InSDKUtils::CanCall(Func, "BP_FloatingDrone_C", "ExecuteUbergraph_BP_FloatingDrone", SDK_PARMS_SIZE(Params::BP_FloatingDrone_C_ExecuteUbergraph_BP_FloatingDrone, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_FloatingDrone_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FloatingDrone_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FloatingDrone_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_FloatingDrone_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_FloatingDrone_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FloatingDrone_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_FloatingDrone_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ EMovieSceneCaptureProtocolState UMovieSceneCaptureProtocolBase::GetState() const
 
 	Params::MovieSceneCaptureProtocolBase_GetState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureProtocolBase", "GetState"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureProtocolBase", "GetState", SDK_PARMS_SIZE(Params::MovieSceneCaptureProtocolBase_GetState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ bool UMovieSceneCaptureProtocolBase::IsCapturing() const
 
 	Params::MovieSceneCaptureProtocolBase_IsCapturing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureProtocolBase", "IsCapturing"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureProtocolBase", "IsCapturing", SDK_PARMS_SIZE(Params::MovieSceneCaptureProtocolBase_IsCapturing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ class UMovieSceneCaptureProtocolBase* UMovieSceneCapture::GetAudioCaptureProtoco
 
 	Params::MovieSceneCapture_GetAudioCaptureProtocol Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "GetAudioCaptureProtocol"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "GetAudioCaptureProtocol", SDK_PARMS_SIZE(Params::MovieSceneCapture_GetAudioCaptureProtocol, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ class UMovieSceneCaptureProtocolBase* UMovieSceneCapture::GetImageCaptureProtoco
 
 	Params::MovieSceneCapture_GetImageCaptureProtocol Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "GetImageCaptureProtocol"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "GetImageCaptureProtocol", SDK_PARMS_SIZE(Params::MovieSceneCapture_GetImageCaptureProtocol, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ void UMovieSceneCapture::SetAudioCaptureProtocolType(TSubclassOf<class UMovieSce
 
 	Parms.ProtocolType = ProtocolType;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "SetAudioCaptureProtocolType"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "SetAudioCaptureProtocolType", SDK_PARMS_SIZE(Params::MovieSceneCapture_SetAudioCaptureProtocolType, ProtocolType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UMovieSceneCapture::SetImageCaptureProtocolType(TSubclassOf<class UMovieSce
 
 	Parms.ProtocolType = ProtocolType;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "SetImageCaptureProtocolType"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCapture", "SetImageCaptureProtocolType", SDK_PARMS_SIZE(Params::MovieSceneCapture_SetImageCaptureProtocolType, ProtocolType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ class UMovieSceneAudioCaptureProtocolBase* UMovieSceneCaptureEnvironment::FindAu
 
 	Params::MovieSceneCaptureEnvironment_FindAudioCaptureProtocol Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "FindAudioCaptureProtocol"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "FindAudioCaptureProtocol", SDK_PARMS_SIZE(Params::MovieSceneCaptureEnvironment_FindAudioCaptureProtocol, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -226,7 +226,7 @@ class UMovieSceneImageCaptureProtocolBase* UMovieSceneCaptureEnvironment::FindIm
 
 	Params::MovieSceneCaptureEnvironment_FindImageCaptureProtocol Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "FindImageCaptureProtocol"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "FindImageCaptureProtocol", SDK_PARMS_SIZE(Params::MovieSceneCaptureEnvironment_FindImageCaptureProtocol, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -254,7 +254,7 @@ float UMovieSceneCaptureEnvironment::GetCaptureElapsedTime()
 
 	Params::MovieSceneCaptureEnvironment_GetCaptureElapsedTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "GetCaptureElapsedTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "GetCaptureElapsedTime", SDK_PARMS_SIZE(Params::MovieSceneCaptureEnvironment_GetCaptureElapsedTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -282,7 +282,7 @@ int32 UMovieSceneCaptureEnvironment::GetCaptureFrameNumber()
 
 	Params::MovieSceneCaptureEnvironment_GetCaptureFrameNumber Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "GetCaptureFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "GetCaptureFrameNumber", SDK_PARMS_SIZE(Params::MovieSceneCaptureEnvironment_GetCaptureFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ bool UMovieSceneCaptureEnvironment::IsCaptureInProgress()
 
 	Params::MovieSceneCaptureEnvironment_IsCaptureInProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "IsCaptureInProgress"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCaptureEnvironment", "IsCaptureInProgress", SDK_PARMS_SIZE(Params::MovieSceneCaptureEnvironment_IsCaptureInProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -332,7 +332,7 @@ void UUserDefinedCaptureProtocol::OnBeginFinalize()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBeginFinalize", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnBeginFinalize"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnBeginFinalize", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -347,7 +347,7 @@ void UUserDefinedCaptureProtocol::OnCaptureFrame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCaptureFrame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnCaptureFrame"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnCaptureFrame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -362,7 +362,7 @@ void UUserDefinedCaptureProtocol::OnFinalize()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinalize", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnFinalize"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnFinalize", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -377,7 +377,7 @@ void UUserDefinedCaptureProtocol::OnPauseCapture()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPauseCapture", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnPauseCapture"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnPauseCapture", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -402,7 +402,7 @@ void UUserDefinedCaptureProtocol::OnPixelsReceived(const struct FCapturedPixels&
 	Parms.ID = std::move(ID);
 	Parms.FrameMetrics = std::move(FrameMetrics);
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnPixelsReceived"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnPixelsReceived", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_OnPixelsReceived, FrameMetrics)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -417,7 +417,7 @@ void UUserDefinedCaptureProtocol::OnPreTick()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPreTick", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnPreTick"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnPreTick", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -436,7 +436,7 @@ bool UUserDefinedCaptureProtocol::OnSetup()
 
 	Params::UserDefinedCaptureProtocol_OnSetup Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnSetup"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnSetup", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_OnSetup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -458,7 +458,7 @@ void UUserDefinedCaptureProtocol::OnStartCapture()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStartCapture", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnStartCapture"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnStartCapture", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -473,7 +473,7 @@ void UUserDefinedCaptureProtocol::OnTick()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnTick"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnTick", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -488,7 +488,7 @@ void UUserDefinedCaptureProtocol::OnWarmUp()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWarmUp", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnWarmUp"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnWarmUp", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -513,7 +513,7 @@ void UUserDefinedCaptureProtocol::ResolveBuffer(class UTexture* Buffer, const st
 	Parms.Buffer = Buffer;
 	Parms.BufferID = std::move(BufferID);
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "ResolveBuffer"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "ResolveBuffer", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_ResolveBuffer, BufferID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -541,7 +541,7 @@ void UUserDefinedCaptureProtocol::StartCapturingFinalPixels(const struct FCaptur
 
 	Parms.StreamID = std::move(StreamID);
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "StartCapturingFinalPixels"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "StartCapturingFinalPixels", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_StartCapturingFinalPixels, StreamID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -563,7 +563,7 @@ void UUserDefinedCaptureProtocol::StopCapturingFinalPixels()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserDefinedCaptureProtocol", "StopCapturingFinalPixels");
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "StopCapturingFinalPixels"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "StopCapturingFinalPixels", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -592,7 +592,7 @@ class FString UUserDefinedCaptureProtocol::GenerateFilename(const struct FFrameM
 
 	Parms.InFrameMetrics = std::move(InFrameMetrics);
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "GenerateFilename"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "GenerateFilename", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_GenerateFilename, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -620,7 +620,7 @@ struct FFrameMetrics UUserDefinedCaptureProtocol::GetCurrentFrameMetrics() const
 
 	Params::UserDefinedCaptureProtocol_GetCurrentFrameMetrics Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "GetCurrentFrameMetrics"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "GetCurrentFrameMetrics", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_GetCurrentFrameMetrics, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -646,7 +646,7 @@ bool UUserDefinedCaptureProtocol::OnCanFinalize() const
 
 	Params::UserDefinedCaptureProtocol_OnCanFinalize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnCanFinalize"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedCaptureProtocol", "OnCanFinalize", SDK_PARMS_SIZE(Params::UserDefinedCaptureProtocol_OnCanFinalize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -679,7 +679,7 @@ class FString UUserDefinedImageCaptureProtocol::GenerateFilenameForBuffer(class 
 	Parms.Buffer = Buffer;
 	Parms.StreamID = std::move(StreamID);
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedImageCaptureProtocol", "GenerateFilenameForBuffer"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedImageCaptureProtocol", "GenerateFilenameForBuffer", SDK_PARMS_SIZE(Params::UserDefinedImageCaptureProtocol_GenerateFilenameForBuffer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -707,7 +707,7 @@ class FString UUserDefinedImageCaptureProtocol::GenerateFilenameForCurrentFrame(
 
 	Params::UserDefinedImageCaptureProtocol_GenerateFilenameForCurrentFrame Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedImageCaptureProtocol", "GenerateFilenameForCurrentFrame"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedImageCaptureProtocol", "GenerateFilenameForCurrentFrame", SDK_PARMS_SIZE(Params::UserDefinedImageCaptureProtocol_GenerateFilenameForCurrentFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -743,7 +743,7 @@ void UUserDefinedImageCaptureProtocol::WriteImageToDisk(const struct FCapturedPi
 	Parms.FrameMetrics = std::move(FrameMetrics);
 	Parms.bCopyImageData = bCopyImageData;
 
-	if (InSDKUtils::CanCall(Func, "UserDefinedImageCaptureProtocol", "WriteImageToDisk"))
+	if (InSDKUtils::CanCall(Func, "UserDefinedImageCaptureProtocol", "WriteImageToDisk", SDK_PARMS_SIZE(Params::UserDefinedImageCaptureProtocol_WriteImageToDisk, bCopyImageData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

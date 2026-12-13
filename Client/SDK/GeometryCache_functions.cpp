@@ -31,7 +31,7 @@ bool UGeometryCache::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> I
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_AddAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ class UAssetUserData* UGeometryCache::GetAssetUserDataOfClass(TSubclassOf<class 
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_GetAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ bool UGeometryCache::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> I
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_HasAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -121,7 +121,7 @@ void UGeometryCacheTrack_FlipbookAnimation::AddMeshSample(const struct FGeometry
 	Parms.MeshData = std::move(MeshData);
 	Parms.SampleTime = SampleTime;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheTrack_FlipbookAnimation", "AddMeshSample"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheTrack_FlipbookAnimation", "AddMeshSample", SDK_PARMS_SIZE(Params::GeometryCacheTrack_FlipbookAnimation_AddMeshSample, SampleTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -147,7 +147,7 @@ class UGeometryCacheComponent* AGeometryCacheActor::GetGeometryCacheComponent() 
 
 	Params::GeometryCacheActor_GetGeometryCacheComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheActor", "GetGeometryCacheComponent"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheActor", "GetGeometryCacheComponent", SDK_PARMS_SIZE(Params::GeometryCacheActor_GetGeometryCacheComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -171,7 +171,7 @@ void UGeometryCacheComponent::Pause()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCacheComponent", "Pause");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "Pause"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "Pause", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -193,7 +193,7 @@ void UGeometryCacheComponent::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCacheComponent", "Play");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "Play"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "Play", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -215,7 +215,7 @@ void UGeometryCacheComponent::PlayFromStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCacheComponent", "PlayFromStart");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "PlayFromStart"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "PlayFromStart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -237,7 +237,7 @@ void UGeometryCacheComponent::PlayReversed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCacheComponent", "PlayReversed");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "PlayReversed"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "PlayReversed", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -259,7 +259,7 @@ void UGeometryCacheComponent::PlayReversedFromEnd()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCacheComponent", "PlayReversedFromEnd");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "PlayReversedFromEnd"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "PlayReversedFromEnd", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -287,7 +287,7 @@ void UGeometryCacheComponent::SetExtrapolateFrames(const bool bNewExtrapolating)
 
 	Parms.bNewExtrapolating = bNewExtrapolating;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetExtrapolateFrames"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetExtrapolateFrames", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetExtrapolateFrames, bNewExtrapolating)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -316,7 +316,7 @@ bool UGeometryCacheComponent::SetGeometryCache(class UGeometryCache* NewGeomCach
 
 	Parms.NewGeomCache = NewGeomCache;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetGeometryCache"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetGeometryCache", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetGeometryCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -346,7 +346,7 @@ void UGeometryCacheComponent::SetLooping(const bool bNewLooping)
 
 	Parms.bNewLooping = bNewLooping;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetLooping"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetLooping", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetLooping, bNewLooping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -374,7 +374,7 @@ void UGeometryCacheComponent::SetMotionVectorScale(const float NewMotionVectorSc
 
 	Parms.NewMotionVectorScale = NewMotionVectorScale;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetMotionVectorScale"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetMotionVectorScale", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetMotionVectorScale, NewMotionVectorScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -402,7 +402,7 @@ void UGeometryCacheComponent::SetOverrideWireframeColor(bool bOverride)
 
 	Parms.bOverride = bOverride;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetOverrideWireframeColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetOverrideWireframeColor", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetOverrideWireframeColor, bOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -430,7 +430,7 @@ void UGeometryCacheComponent::SetPlaybackSpeed(const float NewPlaybackSpeed)
 
 	Parms.NewPlaybackSpeed = NewPlaybackSpeed;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetPlaybackSpeed"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetPlaybackSpeed", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetPlaybackSpeed, NewPlaybackSpeed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -458,7 +458,7 @@ void UGeometryCacheComponent::SetStartTimeOffset(const float NewStartTimeOffset)
 
 	Parms.NewStartTimeOffset = NewStartTimeOffset;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetStartTimeOffset"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetStartTimeOffset", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetStartTimeOffset, NewStartTimeOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -486,7 +486,7 @@ void UGeometryCacheComponent::SetWireframeOverrideColor(const struct FLinearColo
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetWireframeOverrideColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "SetWireframeOverrideColor", SDK_PARMS_SIZE(Params::GeometryCacheComponent_SetWireframeOverrideColor, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -508,7 +508,7 @@ void UGeometryCacheComponent::Stop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCacheComponent", "Stop");
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "Stop"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "Stop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -542,7 +542,7 @@ void UGeometryCacheComponent::TickAtThisTime(const float Time, bool bInIsRunning
 	Parms.bInBackwards = bInBackwards;
 	Parms.bInIsLooping = bInIsLooping;
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "TickAtThisTime"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "TickAtThisTime", SDK_PARMS_SIZE(Params::GeometryCacheComponent_TickAtThisTime, bInIsLooping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -568,7 +568,7 @@ float UGeometryCacheComponent::GetAnimationTime() const
 
 	Params::GeometryCacheComponent_GetAnimationTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetAnimationTime"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetAnimationTime", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetAnimationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -596,7 +596,7 @@ float UGeometryCacheComponent::GetDuration() const
 
 	Params::GeometryCacheComponent_GetDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetDuration"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetDuration", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -624,7 +624,7 @@ float UGeometryCacheComponent::GetElapsedTime() const
 
 	Params::GeometryCacheComponent_GetElapsedTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetElapsedTime"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetElapsedTime", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetElapsedTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -652,7 +652,7 @@ float UGeometryCacheComponent::GetMotionVectorScale() const
 
 	Params::GeometryCacheComponent_GetMotionVectorScale Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetMotionVectorScale"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetMotionVectorScale", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetMotionVectorScale, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -680,7 +680,7 @@ int32 UGeometryCacheComponent::GetNumberOfFrames() const
 
 	Params::GeometryCacheComponent_GetNumberOfFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetNumberOfFrames"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetNumberOfFrames", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetNumberOfFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -708,7 +708,7 @@ int32 UGeometryCacheComponent::GetNumberOfTracks() const
 
 	Params::GeometryCacheComponent_GetNumberOfTracks Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetNumberOfTracks"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetNumberOfTracks", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetNumberOfTracks, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -736,7 +736,7 @@ bool UGeometryCacheComponent::GetOverrideWireframeColor() const
 
 	Params::GeometryCacheComponent_GetOverrideWireframeColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetOverrideWireframeColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetOverrideWireframeColor", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetOverrideWireframeColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -764,7 +764,7 @@ float UGeometryCacheComponent::GetPlaybackDirection() const
 
 	Params::GeometryCacheComponent_GetPlaybackDirection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetPlaybackDirection"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetPlaybackDirection", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetPlaybackDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -792,7 +792,7 @@ float UGeometryCacheComponent::GetPlaybackSpeed() const
 
 	Params::GeometryCacheComponent_GetPlaybackSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetPlaybackSpeed"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetPlaybackSpeed", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetPlaybackSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -820,7 +820,7 @@ float UGeometryCacheComponent::GetStartTimeOffset() const
 
 	Params::GeometryCacheComponent_GetStartTimeOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetStartTimeOffset"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetStartTimeOffset", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetStartTimeOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -848,7 +848,7 @@ struct FLinearColor UGeometryCacheComponent::GetWireframeOverrideColor() const
 
 	Params::GeometryCacheComponent_GetWireframeOverrideColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetWireframeOverrideColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "GetWireframeOverrideColor", SDK_PARMS_SIZE(Params::GeometryCacheComponent_GetWireframeOverrideColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -876,7 +876,7 @@ bool UGeometryCacheComponent::IsExtrapolatingFrames() const
 
 	Params::GeometryCacheComponent_IsExtrapolatingFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsExtrapolatingFrames"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsExtrapolatingFrames", SDK_PARMS_SIZE(Params::GeometryCacheComponent_IsExtrapolatingFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -904,7 +904,7 @@ bool UGeometryCacheComponent::IsLooping() const
 
 	Params::GeometryCacheComponent_IsLooping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsLooping"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsLooping", SDK_PARMS_SIZE(Params::GeometryCacheComponent_IsLooping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -932,7 +932,7 @@ bool UGeometryCacheComponent::IsPlaying() const
 
 	Params::GeometryCacheComponent_IsPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsPlaying"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsPlaying", SDK_PARMS_SIZE(Params::GeometryCacheComponent_IsPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -960,7 +960,7 @@ bool UGeometryCacheComponent::IsPlayingReversed() const
 
 	Params::GeometryCacheComponent_IsPlayingReversed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsPlayingReversed"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheComponent", "IsPlayingReversed", SDK_PARMS_SIZE(Params::GeometryCacheComponent_IsPlayingReversed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -990,7 +990,7 @@ void UGeometryCacheTrack_TransformAnimation::SetMesh(const struct FGeometryCache
 
 	Parms.NewMeshData = std::move(NewMeshData);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheTrack_TransformAnimation", "SetMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheTrack_TransformAnimation", "SetMesh", SDK_PARMS_SIZE(Params::GeometryCacheTrack_TransformAnimation_SetMesh, NewMeshData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1018,7 +1018,7 @@ void UGeometryCacheTrack_TransformGroupAnimation::SetMesh(const struct FGeometry
 
 	Parms.NewMeshData = std::move(NewMeshData);
 
-	if (InSDKUtils::CanCall(Func, "GeometryCacheTrack_TransformGroupAnimation", "SetMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryCacheTrack_TransformGroupAnimation", "SetMesh", SDK_PARMS_SIZE(Params::GeometryCacheTrack_TransformGroupAnimation_SetMesh, NewMeshData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

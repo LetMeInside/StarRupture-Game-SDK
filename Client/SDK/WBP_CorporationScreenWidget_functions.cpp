@@ -30,7 +30,7 @@ void UWBP_CorporationScreenWidget_C::ExecuteUbergraph_WBP_CorporationScreenWidge
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "ExecuteUbergraph_WBP_CorporationScreenWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "ExecuteUbergraph_WBP_CorporationScreenWidget", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_ExecuteUbergraph_WBP_CorporationScreenWidget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ float UWBP_CorporationScreenWidget_C::Get_CorpoProgress_Percent()
 
 	Params::WBP_CorporationScreenWidget_C_Get_CorpoProgress_Percent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "Get_CorpoProgress_Percent"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "Get_CorpoProgress_Percent", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_Get_CorpoProgress_Percent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void UWBP_CorporationScreenWidget_C::HasAllRewardsClaimed(bool bClaimed)
 
 	Parms.bClaimed = bClaimed;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "HasAllRewardsClaimed"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "HasAllRewardsClaimed", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_HasAllRewardsClaimed, bClaimed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void UWBP_CorporationScreenWidget_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "PreConstruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "PreConstruct", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_PreConstruct, IsDesignTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void UWBP_CorporationScreenWidget_C::SetMax(bool BMax)
 
 	Parms.BMax = BMax;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "SetMax"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "SetMax", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_SetMax, BMax)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void UWBP_CorporationScreenWidget_C::SetupData(class UCrCorporationData* Data)
 
 	Parms.Data = Data;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "SetupData"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "SetupData", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_SetupData, Data)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -156,7 +156,7 @@ void UWBP_CorporationScreenWidget_C::UpdateCorporationLevel(int32 Level)
 
 	Parms.Level = Level;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "UpdateCorporationLevel"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "UpdateCorporationLevel", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_UpdateCorporationLevel, Level)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -177,7 +177,7 @@ void UWBP_CorporationScreenWidget_C::UpdateCorporationPercent(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "UpdateCorporationPercent"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationScreenWidget_C", "UpdateCorporationPercent", SDK_PARMS_SIZE(Params::WBP_CorporationScreenWidget_C_UpdateCorporationPercent, InPercent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

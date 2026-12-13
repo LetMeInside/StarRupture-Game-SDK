@@ -24,7 +24,7 @@ void ABP_Ranged_Tier3_Actor_AiController_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_Actor_AiController_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_Actor_AiController_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Ranged_Tier3_Actor_AiController_C::ExecuteUbergraph_BP_Ranged_Tier3_Act
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_Actor_AiController_C", "ExecuteUbergraph_BP_Ranged_Tier3_Actor_AiController"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_Actor_AiController_C", "ExecuteUbergraph_BP_Ranged_Tier3_Actor_AiController", SDK_PARMS_SIZE(Params::BP_Ranged_Tier3_Actor_AiController_C_ExecuteUbergraph_BP_Ranged_Tier3_Actor_AiController, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

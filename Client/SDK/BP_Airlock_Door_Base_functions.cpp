@@ -30,7 +30,7 @@ void ABP_Airlock_Door_Base_C::ExecuteUbergraph_BP_Airlock_Door_Base(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "ExecuteUbergraph_BP_Airlock_Door_Base"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "ExecuteUbergraph_BP_Airlock_Door_Base", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_ExecuteUbergraph_BP_Airlock_Door_Base, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void ABP_Airlock_Door_Base_C::Get_EmissiveColor(EDoorState State, struct FSlateC
 
 	Parms.State = State;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "Get_EmissiveColor"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "Get_EmissiveColor", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_Get_EmissiveColor, Linear_Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -82,7 +82,7 @@ void ABP_Airlock_Door_Base_C::Get_TerminalColor(EDoorState Door_State, struct FS
 
 	Parms.Door_State = Door_State;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "Get_TerminalColor"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "Get_TerminalColor", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_Get_TerminalColor, Linear_Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -110,7 +110,7 @@ void ABP_Airlock_Door_Base_C::Get_TerminalIcon(EDoorState Door_State, class UTex
 
 	Parms.Door_State = Door_State;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "Get_TerminalIcon"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "Get_TerminalIcon", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_Get_TerminalIcon, Texture)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void ABP_Airlock_Door_Base_C::GetDoorTextureForDoorState(EDoorState Door_State, 
 
 	Parms.Door_State = Door_State;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "GetDoorTextureForDoorState"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "GetDoorTextureForDoorState", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_GetDoorTextureForDoorState, Texture)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -153,7 +153,7 @@ void ABP_Airlock_Door_Base_C::GetTextureForRequiredItem()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTextureForRequiredItem", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "GetTextureForRequiredItem"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "GetTextureForRequiredItem", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -172,7 +172,7 @@ bool ABP_Airlock_Door_Base_C::PlayDoorCloseSound()
 
 	Params::BP_Airlock_Door_Base_C_PlayDoorCloseSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayDoorCloseSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayDoorCloseSound", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_PlayDoorCloseSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -193,7 +193,7 @@ bool ABP_Airlock_Door_Base_C::PlayDoorOpenSound()
 
 	Params::BP_Airlock_Door_Base_C_PlayDoorOpenSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayDoorOpenSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayDoorOpenSound", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_PlayDoorOpenSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -214,7 +214,7 @@ bool ABP_Airlock_Door_Base_C::PlayInteractionSuccessfulSound()
 
 	Params::BP_Airlock_Door_Base_C_PlayInteractionSuccessfulSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayInteractionSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayInteractionSuccessfulSound", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_PlayInteractionSuccessfulSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -235,7 +235,7 @@ bool ABP_Airlock_Door_Base_C::PlayInteractionUnSuccessfulSound()
 
 	Params::BP_Airlock_Door_Base_C_PlayInteractionUnSuccessfulSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayInteractionUnSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "PlayInteractionUnSuccessfulSound", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_PlayInteractionUnSuccessfulSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -260,7 +260,7 @@ void ABP_Airlock_Door_Base_C::SetDynamicMaterial(class UStaticMeshComponent* Sta
 	Parms.StaticMesh = StaticMesh;
 	Parms.MaterialInstanceDynamic = MaterialInstanceDynamic;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "SetDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "SetDynamicMaterial", SDK_PARMS_SIZE(Params::BP_Airlock_Door_Base_C_SetDynamicMaterial, MaterialInstanceDynamic)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -275,7 +275,7 @@ void ABP_Airlock_Door_Base_C::UpdateMaterials()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMaterials", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "UpdateMaterials"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "UpdateMaterials", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -290,7 +290,7 @@ void ABP_Airlock_Door_Base_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_Door_Base_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -33,7 +33,7 @@ struct FHitResult UChaosSolverEngineBlueprintLibrary::ConvertPhysicsCollisionToH
 
 	Parms.PhysicsCollision = std::move(PhysicsCollision);
 
-	if (InSDKUtils::CanCall(Func, "ChaosSolverEngineBlueprintLibrary", "ConvertPhysicsCollisionToHitResult"))
+	if (InSDKUtils::CanCall(Func, "ChaosSolverEngineBlueprintLibrary", "ConvertPhysicsCollisionToHitResult", SDK_PARMS_SIZE(Params::ChaosSolverEngineBlueprintLibrary_ConvertPhysicsCollisionToHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -57,7 +57,7 @@ void AChaosSolverActor::SetAsCurrentWorldSolver()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosSolverActor", "SetAsCurrentWorldSolver");
 
-	if (InSDKUtils::CanCall(Func, "ChaosSolverActor", "SetAsCurrentWorldSolver"))
+	if (InSDKUtils::CanCall(Func, "ChaosSolverActor", "SetAsCurrentWorldSolver", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -85,7 +85,7 @@ void AChaosSolverActor::SetSolverActive(bool bActive)
 
 	Parms.bActive = bActive;
 
-	if (InSDKUtils::CanCall(Func, "ChaosSolverActor", "SetSolverActive"))
+	if (InSDKUtils::CanCall(Func, "ChaosSolverActor", "SetSolverActive", SDK_PARMS_SIZE(Params::ChaosSolverActor_SetSolverActive, bActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

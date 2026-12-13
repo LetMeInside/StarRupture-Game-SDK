@@ -32,7 +32,7 @@ void UBP_CustomToolActorsManager_C::AddActor(const struct FGameplayTag& Tag, cla
 	Parms.Tag = std::move(Tag);
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "BP_CustomToolActorsManager_C", "AddActor"))
+	if (InSDKUtils::CanCall(Func, "BP_CustomToolActorsManager_C", "AddActor", SDK_PARMS_SIZE(Params::BP_CustomToolActorsManager_C_AddActor, Actor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UBP_CustomToolActorsManager_C::SetActorVisibility(const struct FGameplayTag
 	Parms.Tag = std::move(Tag);
 	Parms.New_Visible = New_Visible;
 
-	if (InSDKUtils::CanCall(Func, "BP_CustomToolActorsManager_C", "SetActorVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_CustomToolActorsManager_C", "SetActorVisibility", SDK_PARMS_SIZE(Params::BP_CustomToolActorsManager_C_SetActorVisibility, New_Visible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

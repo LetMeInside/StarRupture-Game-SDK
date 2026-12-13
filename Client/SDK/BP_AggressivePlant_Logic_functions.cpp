@@ -40,7 +40,7 @@ void ABP_AggressivePlant_Logic_C::BndEvt__BP_AggressivePlant_CapsuleCollision_K2
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void ABP_AggressivePlant_Logic_C::BndEvt__BP_AggressivePlant_CapsuleCollision_K2
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -88,7 +88,7 @@ void ABP_AggressivePlant_Logic_C::ChangedDelegate(bool NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ChangedDelegate"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ChangedDelegate", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_ChangedDelegate, NewValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -109,7 +109,7 @@ void ABP_AggressivePlant_Logic_C::ExecuteUbergraph_BP_AggressivePlant_Logic(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ExecuteUbergraph_BP_AggressivePlant_Logic"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ExecuteUbergraph_BP_AggressivePlant_Logic", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_ExecuteUbergraph_BP_AggressivePlant_Logic, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -128,7 +128,7 @@ void ABP_AggressivePlant_Logic_C::GetCurrentWaveNormalizedProgress(double* Norma
 
 	Params::BP_AggressivePlant_Logic_C_GetCurrentWaveNormalizedProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "GetCurrentWaveNormalizedProgress"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "GetCurrentWaveNormalizedProgress", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_GetCurrentWaveNormalizedProgress, NormalizedCurrentStageProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void ABP_AggressivePlant_Logic_C::GetCurrentWaveStage(EEnviroWaveStage* CurrentW
 
 	Params::BP_AggressivePlant_Logic_C_GetCurrentWaveStage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "GetCurrentWaveStage"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "GetCurrentWaveStage", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_GetCurrentWaveStage, CurrentWaveStage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -168,7 +168,7 @@ void ABP_AggressivePlant_Logic_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -189,7 +189,7 @@ void ABP_AggressivePlant_Logic_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -210,7 +210,7 @@ void ABP_AggressivePlant_Logic_C::SetHidden(bool IsHidden)
 
 	Parms.IsHidden = IsHidden;
 
-	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "SetHidden"))
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "SetHidden", SDK_PARMS_SIZE(Params::BP_AggressivePlant_Logic_C_SetHidden, IsHidden)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

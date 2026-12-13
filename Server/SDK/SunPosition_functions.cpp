@@ -51,7 +51,7 @@ void USunPositionFunctionLibrary::GetSunPosition(float Latitude, float Longitude
 	Parms.Minutes = Minutes;
 	Parms.Seconds = Seconds;
 
-	if (InSDKUtils::CanCall(Func, "SunPositionFunctionLibrary", "GetSunPosition"))
+	if (InSDKUtils::CanCall(Func, "SunPositionFunctionLibrary", "GetSunPosition", SDK_PARMS_SIZE(Params::SunPositionFunctionLibrary_GetSunPosition, SunPositionData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

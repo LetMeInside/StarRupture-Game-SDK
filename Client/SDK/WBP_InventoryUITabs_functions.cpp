@@ -24,7 +24,7 @@ void UWBP_InventoryUITabs_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_InventoryUITabs_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "Destruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "Destruct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_InventoryUITabs_C::ExecuteUbergraph_WBP_InventoryUITabs(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "ExecuteUbergraph_WBP_InventoryUITabs"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "ExecuteUbergraph_WBP_InventoryUITabs", SDK_PARMS_SIZE(Params::WBP_InventoryUITabs_C_ExecuteUbergraph_WBP_InventoryUITabs, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_InventoryUITabs_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "PreConstruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "PreConstruct", SDK_PARMS_SIZE(Params::WBP_InventoryUITabs_C_PreConstruct, IsDesignTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UWBP_InventoryUITabs_C::SetActiveTab(EUIWidgetType TabType)
 
 	Parms.TabType = TabType;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "SetActiveTab"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "SetActiveTab", SDK_PARMS_SIZE(Params::WBP_InventoryUITabs_C_SetActiveTab, TabType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -123,7 +123,7 @@ void UWBP_InventoryUITabs_C::SetDataPointValue(int32 InPoints)
 
 	Parms.InPoints = InPoints;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "SetDataPointValue"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryUITabs_C", "SetDataPointValue", SDK_PARMS_SIZE(Params::WBP_InventoryUITabs_C_SetDataPointValue, InPoints)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void ABP_FE2_leg_Child_B_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_Child_B_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_Child_B_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_FE2_leg_Child_B_C::ExecuteUbergraph_BP_FE2_leg_Child_B(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_Child_B_C", "ExecuteUbergraph_BP_FE2_leg_Child_B"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_Child_B_C", "ExecuteUbergraph_BP_FE2_leg_Child_B", SDK_PARMS_SIZE(Params::BP_FE2_leg_Child_B_C_ExecuteUbergraph_BP_FE2_leg_Child_B, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

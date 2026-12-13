@@ -33,7 +33,7 @@ int32 ULiveLinkBlueprintLibrary::ChildCount(struct FLiveLinkTransform& LiveLinkT
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "ChildCount"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "ChildCount", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_ChildCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ void ULiveLinkBlueprintLibrary::ComponentSpaceTransform(struct FLiveLinkTransfor
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "ComponentSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "ComponentSpaceTransform", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_ComponentSpaceTransform, Transform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -101,7 +101,7 @@ bool ULiveLinkBlueprintLibrary::EvaluateLiveLinkFrame(const struct FLiveLinkSubj
 
 	Parms.SubjectRepresentation = std::move(SubjectRepresentation);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrame"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrame", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_EvaluateLiveLinkFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -140,7 +140,7 @@ bool ULiveLinkBlueprintLibrary::EvaluateLiveLinkFrameAtSceneTime(const struct FL
 	Parms.Role = Role;
 	Parms.SceneTime = std::move(SceneTime);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrameAtSceneTime"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrameAtSceneTime", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_EvaluateLiveLinkFrameAtSceneTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -179,7 +179,7 @@ bool ULiveLinkBlueprintLibrary::EvaluateLiveLinkFrameAtWorldTimeOffset(const str
 	Parms.Role = Role;
 	Parms.WorldTimeOffset = WorldTimeOffset;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrameAtWorldTimeOffset"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrameAtWorldTimeOffset", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_EvaluateLiveLinkFrameAtWorldTimeOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -216,7 +216,7 @@ bool ULiveLinkBlueprintLibrary::EvaluateLiveLinkFrameWithSpecificRole(const stru
 	Parms.SubjectName = std::move(SubjectName);
 	Parms.Role = Role;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrameWithSpecificRole"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "EvaluateLiveLinkFrameWithSpecificRole", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_EvaluateLiveLinkFrameWithSpecificRole, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -251,7 +251,7 @@ bool ULiveLinkBlueprintLibrary::GetAnimationFrameData(struct FSubjectFrameHandle
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetAnimationFrameData"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetAnimationFrameData", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetAnimationFrameData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -288,7 +288,7 @@ bool ULiveLinkBlueprintLibrary::GetAnimationStaticData(struct FSubjectFrameHandl
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetAnimationStaticData"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetAnimationStaticData", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetAnimationStaticData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -324,7 +324,7 @@ void ULiveLinkBlueprintLibrary::GetBasicData(struct FSubjectFrameHandle& Subject
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetBasicData"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetBasicData", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetBasicData, BasicBlueprintData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -358,7 +358,7 @@ void ULiveLinkBlueprintLibrary::GetChildren(struct FLiveLinkTransform& LiveLinkT
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetChildren"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetChildren", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetChildren, Children)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -392,7 +392,7 @@ void ULiveLinkBlueprintLibrary::GetCurves(struct FSubjectFrameHandle& SubjectFra
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetCurves"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetCurves", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetCurves, Curves)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -426,7 +426,7 @@ TArray<struct FLiveLinkSubjectName> ULiveLinkBlueprintLibrary::GetLiveLinkEnable
 
 	Parms.bIncludeVirtualSubject = bIncludeVirtualSubject;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkEnabledSubjectNames"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkEnabledSubjectNames", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetLiveLinkEnabledSubjectNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -457,7 +457,7 @@ TSubclassOf<class ULiveLinkRole> ULiveLinkBlueprintLibrary::GetLiveLinkSubjectRo
 
 	Parms.SubjectName = std::move(SubjectName);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkSubjectRole"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkSubjectRole", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetLiveLinkSubjectRole, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -490,7 +490,7 @@ TArray<struct FLiveLinkSubjectKey> ULiveLinkBlueprintLibrary::GetLiveLinkSubject
 	Parms.bIncludeDisabledSubject = bIncludeDisabledSubject;
 	Parms.bIncludeVirtualSubject = bIncludeVirtualSubject;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkSubjects"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkSubjects", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetLiveLinkSubjects, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -521,7 +521,7 @@ ELiveLinkSubjectState ULiveLinkBlueprintLibrary::GetLiveLinkSubjectState(const s
 
 	Parms.SubjectName = std::move(SubjectName);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkSubjectState"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetLiveLinkSubjectState", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetLiveLinkSubjectState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -552,7 +552,7 @@ void ULiveLinkBlueprintLibrary::GetMetadata(struct FSubjectFrameHandle& SubjectF
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetMetadata"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetMetadata", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetMetadata, MetaData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -586,7 +586,7 @@ void ULiveLinkBlueprintLibrary::GetParent(struct FLiveLinkTransform& LiveLinkTra
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetParent"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetParent", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetParent, Parent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -623,7 +623,7 @@ bool ULiveLinkBlueprintLibrary::GetPropertyValue(struct FLiveLinkBasicBlueprintD
 	Parms.BasicData = std::move(BasicData);
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetPropertyValue"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetPropertyValue", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetPropertyValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -659,7 +659,7 @@ void ULiveLinkBlueprintLibrary::GetRootTransform(struct FSubjectFrameHandle& Sub
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetRootTransform"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetRootTransform", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetRootTransform, LiveLinkTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -693,7 +693,7 @@ class FText ULiveLinkBlueprintLibrary::GetSourceMachineName(struct FLiveLinkSour
 
 	Parms.SourceHandle = std::move(SourceHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceMachineName"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceMachineName", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetSourceMachineName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -726,7 +726,7 @@ class FText ULiveLinkBlueprintLibrary::GetSourceStatus(struct FLiveLinkSourceHan
 
 	Parms.SourceHandle = std::move(SourceHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceStatus"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceStatus", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetSourceStatus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -759,7 +759,7 @@ class FText ULiveLinkBlueprintLibrary::GetSourceType(struct FLiveLinkSourceHandl
 
 	Parms.SourceHandle = std::move(SourceHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceType"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceType", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetSourceType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -792,7 +792,7 @@ class FText ULiveLinkBlueprintLibrary::GetSourceTypeFromGuid(const struct FGuid&
 
 	Parms.SourceGuid = std::move(SourceGuid);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceTypeFromGuid"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSourceTypeFromGuid", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetSourceTypeFromGuid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -823,7 +823,7 @@ TSubclassOf<class ULiveLinkRole> ULiveLinkBlueprintLibrary::GetSpecificLiveLinkS
 
 	Parms.SubjectKey = std::move(SubjectKey);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSpecificLiveLinkSubjectRole"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetSpecificLiveLinkSubjectRole", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetSpecificLiveLinkSubjectRole, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -856,7 +856,7 @@ void ULiveLinkBlueprintLibrary::GetTransformByIndex(struct FSubjectFrameHandle& 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 	Parms.TransformIndex = TransformIndex;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetTransformByIndex", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetTransformByIndex, LiveLinkTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -892,7 +892,7 @@ void ULiveLinkBlueprintLibrary::GetTransformByName(struct FSubjectFrameHandle& S
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 	Parms.TransformName_0 = TransformName_0;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetTransformByName"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "GetTransformByName", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_GetTransformByName, LiveLinkTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -926,7 +926,7 @@ bool ULiveLinkBlueprintLibrary::HasParent(struct FLiveLinkTransform& LiveLinkTra
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "HasParent"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "HasParent", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_HasParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -959,7 +959,7 @@ bool ULiveLinkBlueprintLibrary::IsLiveLinkSubjectEnabled(const struct FLiveLinkS
 
 	Parms.SubjectName = std::move(SubjectName);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "IsLiveLinkSubjectEnabled"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "IsLiveLinkSubjectEnabled", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_IsLiveLinkSubjectEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -990,7 +990,7 @@ bool ULiveLinkBlueprintLibrary::IsSourceStillValid(struct FLiveLinkSourceHandle&
 
 	Parms.SourceHandle = std::move(SourceHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "IsSourceStillValid"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "IsSourceStillValid", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_IsSourceStillValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1025,7 +1025,7 @@ bool ULiveLinkBlueprintLibrary::IsSpecificLiveLinkSubjectEnabled(const struct FL
 	Parms.SubjectKey = std::move(SubjectKey);
 	Parms.bForThisFrame = bForThisFrame;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "IsSpecificLiveLinkSubjectEnabled"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "IsSpecificLiveLinkSubjectEnabled", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_IsSpecificLiveLinkSubjectEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1056,7 +1056,7 @@ int32 ULiveLinkBlueprintLibrary::NumberOfTransforms(struct FSubjectFrameHandle& 
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "NumberOfTransforms"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "NumberOfTransforms", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_NumberOfTransforms, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1089,7 +1089,7 @@ void ULiveLinkBlueprintLibrary::ParentBoneSpaceTransform(struct FLiveLinkTransfo
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "ParentBoneSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "ParentBoneSpaceTransform", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_ParentBoneSpaceTransform, Transform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1122,7 +1122,7 @@ void ULiveLinkBlueprintLibrary::PauseSubject(const struct FLiveLinkSubjectName& 
 
 	Parms.SubjectName = std::move(SubjectName);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "PauseSubject"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "PauseSubject", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_PauseSubject, SubjectName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1151,7 +1151,7 @@ bool ULiveLinkBlueprintLibrary::RemoveSource(struct FLiveLinkSourceHandle& Sourc
 
 	Parms.SourceHandle = std::move(SourceHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "RemoveSource"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "RemoveSource", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_RemoveSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1185,7 +1185,7 @@ void ULiveLinkBlueprintLibrary::SetLiveLinkSubjectEnabled(const struct FLiveLink
 	Parms.SubjectKey = std::move(SubjectKey);
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "SetLiveLinkSubjectEnabled"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "SetLiveLinkSubjectEnabled", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_SetLiveLinkSubjectEnabled, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1214,7 +1214,7 @@ void ULiveLinkBlueprintLibrary::TransformName(struct FLiveLinkTransform& LiveLin
 
 	Parms.LiveLinkTransform = std::move(LiveLinkTransform);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "TransformName"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "TransformName", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_TransformName, Name_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1248,7 +1248,7 @@ void ULiveLinkBlueprintLibrary::TransformNames(struct FSubjectFrameHandle& Subje
 
 	Parms.SubjectFrameHandle = std::move(SubjectFrameHandle);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "TransformNames"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "TransformNames", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_TransformNames, TransformNames_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1281,7 +1281,7 @@ void ULiveLinkBlueprintLibrary::UnpauseSubject(const struct FLiveLinkSubjectName
 
 	Parms.SubjectName = std::move(SubjectName);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "UnpauseSubject"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintLibrary", "UnpauseSubject", SDK_PARMS_SIZE(Params::LiveLinkBlueprintLibrary_UnpauseSubject, SubjectName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1310,7 +1310,7 @@ void ULiveLinkMessageBusFinder::ConnectToProvider(struct FProviderPollResult& Pr
 
 	Parms.Provider = std::move(Provider);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkMessageBusFinder", "ConnectToProvider"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkMessageBusFinder", "ConnectToProvider", SDK_PARMS_SIZE(Params::LiveLinkMessageBusFinder_ConnectToProvider, SourceHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1341,7 +1341,7 @@ class ULiveLinkMessageBusFinder* ULiveLinkMessageBusFinder::ConstructMessageBusF
 
 	Params::LiveLinkMessageBusFinder_ConstructMessageBusFinder Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkMessageBusFinder", "ConstructMessageBusFinder"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkMessageBusFinder", "ConstructMessageBusFinder", SDK_PARMS_SIZE(Params::LiveLinkMessageBusFinder_ConstructMessageBusFinder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1376,7 +1376,7 @@ void ULiveLinkMessageBusFinder::GetAvailableProviders(class UObject* WorldContex
 	Parms.LatentInfo = std::move(LatentInfo);
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkMessageBusFinder", "GetAvailableProviders"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkMessageBusFinder", "GetAvailableProviders", SDK_PARMS_SIZE(Params::LiveLinkMessageBusFinder_GetAvailableProviders, AvailableProviders)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1409,7 +1409,7 @@ void ULiveLinkPreset::ApplyToClientLatent(class UObject* WorldContextObject, con
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.LatentInfo = std::move(LatentInfo);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "ApplyToClientLatent"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "ApplyToClientLatent", SDK_PARMS_SIZE(Params::LiveLinkPreset_ApplyToClientLatent, LatentInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1431,7 +1431,7 @@ void ULiveLinkPreset::BuildFromClient()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LiveLinkPreset", "BuildFromClient");
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "BuildFromClient"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "BuildFromClient", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1460,7 +1460,7 @@ bool ULiveLinkPreset::AddToClient(const bool bRecreatePresets) const
 
 	Parms.bRecreatePresets = bRecreatePresets;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "AddToClient"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "AddToClient", SDK_PARMS_SIZE(Params::LiveLinkPreset_AddToClient, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1488,7 +1488,7 @@ bool ULiveLinkPreset::ApplyToClient() const
 
 	Params::LiveLinkPreset_ApplyToClient Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "ApplyToClient"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkPreset", "ApplyToClient", SDK_PARMS_SIZE(Params::LiveLinkPreset_ApplyToClient, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1510,7 +1510,7 @@ void ULiveLinkBlueprintVirtualSubject::OnInitialize()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialize", FnName));
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "OnInitialize"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "OnInitialize", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1525,7 +1525,7 @@ void ULiveLinkBlueprintVirtualSubject::OnUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "OnUpdate"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "OnUpdate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1551,7 +1551,7 @@ bool ULiveLinkBlueprintVirtualSubject::UpdateVirtualSubjectFrameData_Internal(co
 	Parms.InStruct = std::move(InStruct);
 	Parms.bInShouldStampCurrentTime = bInShouldStampCurrentTime;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "UpdateVirtualSubjectFrameData_Internal"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "UpdateVirtualSubjectFrameData_Internal", SDK_PARMS_SIZE(Params::LiveLinkBlueprintVirtualSubject_UpdateVirtualSubjectFrameData_Internal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1582,7 +1582,7 @@ bool ULiveLinkBlueprintVirtualSubject::UpdateVirtualSubjectStaticData_Internal(c
 
 	Parms.InStruct = std::move(InStruct);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "UpdateVirtualSubjectStaticData_Internal"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkBlueprintVirtualSubject", "UpdateVirtualSubjectStaticData_Internal", SDK_PARMS_SIZE(Params::LiveLinkBlueprintVirtualSubject_UpdateVirtualSubjectStaticData_Internal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -24,7 +24,7 @@ void ABP_FactoryTier2_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FactoryTier2_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_FactoryTier2_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuild
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_FactoryTier2_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_FactoryTier2_C::ExecuteUbergraph_BP_FactoryTier2(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "ExecuteUbergraph_BP_FactoryTier2"))
+	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "ExecuteUbergraph_BP_FactoryTier2", SDK_PARMS_SIZE(Params::BP_FactoryTier2_C_ExecuteUbergraph_BP_FactoryTier2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void ABP_FactoryTier2_C::Get_Meshes(class USceneComponent* Static, class USceneC
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FactoryTier2_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_FactoryTier2_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

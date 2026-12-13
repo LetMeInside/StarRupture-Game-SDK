@@ -24,7 +24,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::BndEvt__WB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_SaveOverwriteConfirmation_NO_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_NO_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_NO_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::BndEvt__WB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_SaveOverwriteConfirmation_NO_K2Node_ComponentBoundEvent_3_OnButtonPressedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_NO_K2Node_ComponentBoundEvent_3_OnButtonPressedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_NO_K2Node_ComponentBoundEvent_3_OnButtonPressedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::BndEvt__WB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_SaveOverwriteConfirmation_Yes_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_Yes_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_Yes_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::BndEvt__WB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_SaveOverwriteConfirmation_Yes_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_Yes_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "BndEvt__WBP_SaveOverwriteConfirmation_Yes_K2Node_ComponentBoundEvent_2_OnButtonPressedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::Construct(
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -106,7 +106,7 @@ class UWidget* WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::
 
 	Parms.Navigation_0 = Navigation_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Down"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Down", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_Down, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::ExecuteUbe
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "ExecuteUbergraph_WBP_SaveOverwriteConfirmation"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "ExecuteUbergraph_WBP_SaveOverwriteConfirmation", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_ExecuteUbergraph_WBP_SaveOverwriteConfirmation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -151,7 +151,7 @@ class UWidget* WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::
 
 	Parms.Navigation_0 = Navigation_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Left"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Left", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_Left, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -177,7 +177,7 @@ struct FEventReply WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InFocusEvent = std::move(InFocusEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "OnFocusReceived"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "OnFocusReceived", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_OnFocusReceived, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -201,7 +201,7 @@ class UWidget* WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::
 
 	Parms.Navigation_0 = Navigation_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Right"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Right", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_Right, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -226,7 +226,7 @@ void WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::Tick(const
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InDeltaTime = InDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Tick"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Tick", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_Tick, InDeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -248,7 +248,7 @@ class UWidget* WBP_SaveOverwriteConfirmation::UWBP_SaveOverwriteConfirmation_C::
 
 	Parms.Navigation_0 = Navigation_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Up"))
+	if (InSDKUtils::CanCall(Func, "WBP_SaveOverwriteConfirmation_C", "Up", SDK_PARMS_SIZE(Params::WBP_SaveOverwriteConfirmation_C_Up, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

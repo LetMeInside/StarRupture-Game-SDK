@@ -30,7 +30,7 @@ void UWBP_MapMenuLegendButton_C::ExecuteUbergraph_WBP_MapMenuLegendButton(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "ExecuteUbergraph_WBP_MapMenuLegendButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "ExecuteUbergraph_WBP_MapMenuLegendButton", SDK_PARMS_SIZE(Params::WBP_MapMenuLegendButton_C_ExecuteUbergraph_WBP_MapMenuLegendButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UWBP_MapMenuLegendButton_C::OnHoverChangedEvent(class UObject* Item, bool b
 	Parms.Item = Item;
 	Parms.bIsHovered = bIsHovered;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "OnHoverChangedEvent"))
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "OnHoverChangedEvent", SDK_PARMS_SIZE(Params::WBP_MapMenuLegendButton_C_OnHoverChangedEvent, bIsHovered)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -74,7 +74,7 @@ void UWBP_MapMenuLegendButton_C::SetRightShift(bool RightShift)
 
 	Parms.RightShift = RightShift;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "SetRightShift"))
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "SetRightShift", SDK_PARMS_SIZE(Params::WBP_MapMenuLegendButton_C_SetRightShift, RightShift)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ void UWBP_MapMenuLegendButton_C::SetTopSpace(bool TopSpace)
 
 	Parms.TopSpace = TopSpace;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "SetTopSpace"))
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "SetTopSpace", SDK_PARMS_SIZE(Params::WBP_MapMenuLegendButton_C_SetTopSpace, TopSpace)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

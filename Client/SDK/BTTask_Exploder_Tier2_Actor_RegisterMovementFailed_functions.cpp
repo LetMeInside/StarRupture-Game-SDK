@@ -30,7 +30,7 @@ void UBTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C::ExecuteUbergraph_BTT
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C", "ExecuteUbergraph_BTTask_Exploder_Tier2_Actor_RegisterMovementFailed"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C", "ExecuteUbergraph_BTTask_Exploder_Tier2_Actor_RegisterMovementFailed", SDK_PARMS_SIZE(Params::BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C_ExecuteUbergraph_BTTask_Exploder_Tier2_Actor_RegisterMovementFailed, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C::ReceiveExecuteAI(cla
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void ABP_FE_entrance_door_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE_entrance_door_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE_entrance_door_C::ShowBattery()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowBattery", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "ShowBattery"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "ShowBattery", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE_entrance_door_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_FE_entrance_door_C::PlayOpen()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayOpen", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "PlayOpen"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "PlayOpen", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void ABP_FE_entrance_door_C::PlayClose()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayClose", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "PlayClose"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "PlayClose", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -114,7 +114,7 @@ void ABP_FE_entrance_door_C::OnUpdateDoorVisuals()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateDoorVisuals", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUpdateDoorVisuals"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUpdateDoorVisuals", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -129,7 +129,7 @@ void ABP_FE_entrance_door_C::OnUpdateDoorOpenStateImmediate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateDoorOpenStateImmediate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUpdateDoorOpenStateImmediate"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUpdateDoorOpenStateImmediate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -144,7 +144,7 @@ void ABP_FE_entrance_door_C::OnUpdateDoorOpenState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateDoorOpenState", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUpdateDoorOpenState"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUpdateDoorOpenState", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void ABP_FE_entrance_door_C::OnUnlocked(class AActor* ActorActivating_OnUnlocked
 
 	Parms.ActorActivating_OnUnlocked = ActorActivating_OnUnlocked;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUnlocked"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnUnlocked", SDK_PARMS_SIZE(Params::BP_FE_entrance_door_C_OnUnlocked, ActorActivating_OnUnlocked)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -192,7 +192,7 @@ void ABP_FE_entrance_door_C::OnPlayerExited(class UPrimitiveComponent* Overlappe
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnPlayerExited"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnPlayerExited", SDK_PARMS_SIZE(Params::BP_FE_entrance_door_C_OnPlayerExited, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -223,7 +223,7 @@ void ABP_FE_entrance_door_C::OnPlayerEntered(class UPrimitiveComponent* Overlapp
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnPlayerEntered"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "OnPlayerEntered", SDK_PARMS_SIZE(Params::BP_FE_entrance_door_C_OnPlayerEntered, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -238,7 +238,7 @@ void ABP_FE_entrance_door_C::HideBattery()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideBattery", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "HideBattery"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "HideBattery", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -259,7 +259,7 @@ void ABP_FE_entrance_door_C::ExecuteUbergraph_BP_FE_entrance_door(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "ExecuteUbergraph_BP_FE_entrance_door"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_entrance_door_C", "ExecuteUbergraph_BP_FE_entrance_door", SDK_PARMS_SIZE(Params::BP_FE_entrance_door_C_ExecuteUbergraph_BP_FE_entrance_door, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

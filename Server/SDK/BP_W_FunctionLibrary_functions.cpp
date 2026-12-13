@@ -32,7 +32,7 @@ void UBP_W_FunctionLibrary_C::HideBox(class USkeletalMeshComponent* SkeletalMesh
 	Parms.SkeletalMesh = SkeletalMesh;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "HideBox"))
+	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "HideBox", SDK_PARMS_SIZE(Params::BP_W_FunctionLibrary_C_HideBox, __WorldContext)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -57,7 +57,7 @@ void UBP_W_FunctionLibrary_C::AttachMeshesToBonesByName(class USceneComponent* S
 	Parms.Array = std::move(Array);
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "AttachMeshesToBonesByName"))
+	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "AttachMeshesToBonesByName", SDK_PARMS_SIZE(Params::BP_W_FunctionLibrary_C_AttachMeshesToBonesByName, __WorldContext)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -85,7 +85,7 @@ void UBP_W_FunctionLibrary_C::Get_Meshes(class USceneComponent* Parent_A, class 
 	Parms.Parent_B = Parent_B;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_W_FunctionLibrary_C_Get_Meshes, TabMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

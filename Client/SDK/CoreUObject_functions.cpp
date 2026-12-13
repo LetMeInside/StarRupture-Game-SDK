@@ -150,7 +150,7 @@ void UObject::ExecuteUbergraph(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "Object", "ExecuteUbergraph"))
+	if (InSDKUtils::CanCall(Func, "Object", "ExecuteUbergraph", SDK_PARMS_SIZE(Params::Object_ExecuteUbergraph, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void AFS_Explosion_C::ExecuteUbergraph_FS_Explosion(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "FS_Explosion_C", "ExecuteUbergraph_FS_Explosion"))
+	if (InSDKUtils::CanCall(Func, "FS_Explosion_C", "ExecuteUbergraph_FS_Explosion", SDK_PARMS_SIZE(Params::FS_Explosion_C_ExecuteUbergraph_FS_Explosion, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void AFS_Explosion_C::Explode()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Explode", FnName));
 
-	if (InSDKUtils::CanCall(Func, "FS_Explosion_C", "Explode"))
+	if (InSDKUtils::CanCall(Func, "FS_Explosion_C", "Explode", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

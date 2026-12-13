@@ -24,7 +24,7 @@ void ABP_ExporterTier2_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_ExporterTier2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_ExporterTier2_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_ExporterTier2_C::OnCorporationChanged(class FName NewCorporation_OnCorp
 
 	Parms.NewCorporation_OnCorporationChanged = NewCorporation_OnCorporationChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "OnCorporationChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "OnCorporationChanged", SDK_PARMS_SIZE(Params::BP_ExporterTier2_C_OnCorporationChanged, NewCorporation_OnCorporationChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -96,7 +96,7 @@ void ABP_ExporterTier2_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuil
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_ExporterTier2_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void ABP_ExporterTier2_C::ExecuteUbergraph_BP_ExporterTier2(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "ExecuteUbergraph_BP_ExporterTier2"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "ExecuteUbergraph_BP_ExporterTier2", SDK_PARMS_SIZE(Params::BP_ExporterTier2_C_ExecuteUbergraph_BP_ExporterTier2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ void ABP_ExporterTier2_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_ExporterTier2_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -26,7 +26,7 @@ void AMassSpawner::ClearTemplates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "ClearTemplates");
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "ClearTemplates"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "ClearTemplates", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -48,7 +48,7 @@ void AMassSpawner::DoDespawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "DoDespawning");
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "DoDespawning"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "DoDespawning", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ void AMassSpawner::DoSpawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "DoSpawning");
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "DoSpawning"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "DoSpawning", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ void AMassSpawner::ScaleSpawningCount(float Scale)
 
 	Parms.Scale = Scale;
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "ScaleSpawningCount"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "ScaleSpawningCount", SDK_PARMS_SIZE(Params::MassSpawner_ScaleSpawningCount, Scale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -120,7 +120,7 @@ void AMassSpawner::UnloadConfig()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "UnloadConfig");
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "UnloadConfig"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "UnloadConfig", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -146,7 +146,7 @@ int32 AMassSpawner::GetCount() const
 
 	Params::MassSpawner_GetCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "GetCount"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "GetCount", SDK_PARMS_SIZE(Params::MassSpawner_GetCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -174,7 +174,7 @@ float AMassSpawner::GetSpawningCountScale() const
 
 	Params::MassSpawner_GetSpawningCountScale Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassSpawner", "GetSpawningCountScale"))
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "GetSpawningCountScale", SDK_PARMS_SIZE(Params::MassSpawner_GetSpawningCountScale, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

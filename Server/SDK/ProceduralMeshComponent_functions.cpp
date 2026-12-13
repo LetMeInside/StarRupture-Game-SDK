@@ -38,7 +38,7 @@ void UKismetProceduralMeshLibrary::CalculateTangentsForMesh(const TArray<struct 
 	Parms.Triangles = std::move(Triangles);
 	Parms.UVs = std::move(UVs);
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CalculateTangentsForMesh"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CalculateTangentsForMesh", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_CalculateTangentsForMesh, Tangents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -80,7 +80,7 @@ void UKismetProceduralMeshLibrary::ConvertQuadToTriangles(TArray<int32>& Triangl
 	Parms.Vert2 = Vert2;
 	Parms.Vert3 = Vert3;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "ConvertQuadToTriangles"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "ConvertQuadToTriangles", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_ConvertQuadToTriangles, Vert3)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UKismetProceduralMeshLibrary::CopyProceduralMeshFromStaticMeshComponent(cla
 	Parms.ProcMeshComponent = ProcMeshComponent;
 	Parms.bCreateCollision = bCreateCollision;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CopyProceduralMeshFromStaticMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CopyProceduralMeshFromStaticMeshComponent", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_CopyProceduralMeshFromStaticMeshComponent, bCreateCollision)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -152,7 +152,7 @@ void UKismetProceduralMeshLibrary::CreateGridMeshSplit(int32 NumX, int32 NumY, T
 	Parms.NumY = NumY;
 	Parms.GridSpacing = GridSpacing;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CreateGridMeshSplit"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CreateGridMeshSplit", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_CreateGridMeshSplit, GridSpacing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -197,7 +197,7 @@ void UKismetProceduralMeshLibrary::CreateGridMeshTriangles(int32 NumX, int32 Num
 	Parms.NumY = NumY;
 	Parms.bWinding = bWinding;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CreateGridMeshTriangles"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CreateGridMeshTriangles", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_CreateGridMeshTriangles, Triangles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -235,7 +235,7 @@ void UKismetProceduralMeshLibrary::CreateGridMeshWelded(int32 NumX, int32 NumY, 
 	Parms.NumY = NumY;
 	Parms.GridSpacing = GridSpacing;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CreateGridMeshWelded"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "CreateGridMeshWelded", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_CreateGridMeshWelded, GridSpacing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -277,7 +277,7 @@ void UKismetProceduralMeshLibrary::GenerateBoxMesh(const struct FVector& BoxRadi
 
 	Parms.BoxRadius = std::move(BoxRadius);
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "GenerateBoxMesh"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "GenerateBoxMesh", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_GenerateBoxMesh, Tangents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -327,7 +327,7 @@ void UKismetProceduralMeshLibrary::GetSectionFromProceduralMesh(class UProcedura
 	Parms.InProcMesh = InProcMesh;
 	Parms.SectionIndex = SectionIndex;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "GetSectionFromProceduralMesh"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "GetSectionFromProceduralMesh", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_GetSectionFromProceduralMesh, Tangents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ void UKismetProceduralMeshLibrary::GetSectionFromStaticMesh(class UStaticMesh* I
 	Parms.LODIndex = LODIndex;
 	Parms.SectionIndex = SectionIndex;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "GetSectionFromStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "GetSectionFromStaticMesh", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_GetSectionFromStaticMesh, Tangents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -433,7 +433,7 @@ void UKismetProceduralMeshLibrary::SliceProceduralMesh(class UProceduralMeshComp
 	Parms.CapOption = CapOption;
 	Parms.CapMaterial = CapMaterial;
 
-	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "SliceProceduralMesh"))
+	if (InSDKUtils::CanCall(Func, "KismetProceduralMeshLibrary", "SliceProceduralMesh", SDK_PARMS_SIZE(Params::KismetProceduralMeshLibrary_SliceProceduralMesh, CapMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -464,7 +464,7 @@ void UProceduralMeshComponent::AddCollisionConvexMesh(const TArray<struct FVecto
 
 	Parms.ConvexVerts = std::move(ConvexVerts);
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "AddCollisionConvexMesh"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "AddCollisionConvexMesh", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_AddCollisionConvexMesh, ConvexVerts)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -486,7 +486,7 @@ void UProceduralMeshComponent::ClearAllMeshSections()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ProceduralMeshComponent", "ClearAllMeshSections");
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "ClearAllMeshSections"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "ClearAllMeshSections", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -508,7 +508,7 @@ void UProceduralMeshComponent::ClearCollisionConvexMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ProceduralMeshComponent", "ClearCollisionConvexMeshes");
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "ClearCollisionConvexMeshes"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "ClearCollisionConvexMeshes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -536,7 +536,7 @@ void UProceduralMeshComponent::ClearMeshSection(int32 SectionIndex)
 
 	Parms.SectionIndex = SectionIndex;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "ClearMeshSection"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "ClearMeshSection", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_ClearMeshSection, SectionIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -578,7 +578,7 @@ void UProceduralMeshComponent::CreateMeshSection(int32 SectionIndex, const TArra
 	Parms.Tangents = std::move(Tangents);
 	Parms.bCreateCollision = bCreateCollision;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "CreateMeshSection"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "CreateMeshSection", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_CreateMeshSection, bCreateCollision)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -628,7 +628,7 @@ void UProceduralMeshComponent::CreateMeshSection_LinearColor(int32 SectionIndex,
 	Parms.bCreateCollision = bCreateCollision;
 	Parms.bSRGBConversion = bSRGBConversion;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "CreateMeshSection_LinearColor"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "CreateMeshSection_LinearColor", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_CreateMeshSection_LinearColor, bSRGBConversion)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -658,7 +658,7 @@ void UProceduralMeshComponent::SetMeshSectionVisible(int32 SectionIndex, bool bN
 	Parms.SectionIndex = SectionIndex;
 	Parms.bNewVisibility = bNewVisibility;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "SetMeshSectionVisible"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "SetMeshSectionVisible", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_SetMeshSectionVisible, bNewVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -696,7 +696,7 @@ void UProceduralMeshComponent::UpdateMeshSection(int32 SectionIndex, const TArra
 	Parms.VertexColors = std::move(VertexColors);
 	Parms.Tangents = std::move(Tangents);
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "UpdateMeshSection"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "UpdateMeshSection", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_UpdateMeshSection, Tangents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -742,7 +742,7 @@ void UProceduralMeshComponent::UpdateMeshSection_LinearColor(int32 SectionIndex,
 	Parms.Tangents = std::move(Tangents);
 	Parms.bSRGBConversion = bSRGBConversion;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "UpdateMeshSection_LinearColor"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "UpdateMeshSection_LinearColor", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_UpdateMeshSection_LinearColor, bSRGBConversion)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -768,7 +768,7 @@ int32 UProceduralMeshComponent::GetNumSections() const
 
 	Params::ProceduralMeshComponent_GetNumSections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "GetNumSections"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "GetNumSections", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_GetNumSections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -799,7 +799,7 @@ bool UProceduralMeshComponent::IsMeshSectionVisible(int32 SectionIndex) const
 
 	Parms.SectionIndex = SectionIndex;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "IsMeshSectionVisible"))
+	if (InSDKUtils::CanCall(Func, "ProceduralMeshComponent", "IsMeshSectionVisible", SDK_PARMS_SIZE(Params::ProceduralMeshComponent_IsMeshSectionVisible, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void UGA_UseBuilding_C::ExecuteUbergraph_GA_UseBuilding(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_UseBuilding_C", "ExecuteUbergraph_GA_UseBuilding"))
+	if (InSDKUtils::CanCall(Func, "GA_UseBuilding_C", "ExecuteUbergraph_GA_UseBuilding", SDK_PARMS_SIZE(Params::GA_UseBuilding_C_ExecuteUbergraph_GA_UseBuilding, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_UseBuilding_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_UseBuilding_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_UseBuilding_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

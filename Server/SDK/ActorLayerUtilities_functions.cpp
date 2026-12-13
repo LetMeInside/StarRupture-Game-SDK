@@ -34,7 +34,7 @@ void ULayersBlueprintLibrary::AddActorToLayer(class AActor* InActor, const struc
 	Parms.InActor = InActor;
 	Parms.Layer = std::move(Layer);
 
-	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "AddActorToLayer"))
+	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "AddActorToLayer", SDK_PARMS_SIZE(Params::LayersBlueprintLibrary_AddActorToLayer, Layer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ TArray<class AActor*> ULayersBlueprintLibrary::GetActors(class UObject* WorldCon
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ActorLayer = std::move(ActorLayer);
 
-	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "GetActors"))
+	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "GetActors", SDK_PARMS_SIZE(Params::LayersBlueprintLibrary_GetActors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -97,7 +97,7 @@ void ULayersBlueprintLibrary::RemoveActorFromLayer(class AActor* InActor, const 
 	Parms.InActor = InActor;
 	Parms.Layer = std::move(Layer);
 
-	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "RemoveActorFromLayer"))
+	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "RemoveActorFromLayer", SDK_PARMS_SIZE(Params::LayersBlueprintLibrary_RemoveActorFromLayer, Layer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

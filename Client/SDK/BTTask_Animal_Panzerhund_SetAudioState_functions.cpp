@@ -30,7 +30,7 @@ void UBTTask_Animal_Panzerhund_SetAudioState_C::ExecuteUbergraph_BTTask_Animal_P
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetAudioState_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SetAudioState"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetAudioState_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SetAudioState", SDK_PARMS_SIZE(Params::BTTask_Animal_Panzerhund_SetAudioState_C_ExecuteUbergraph_BTTask_Animal_Panzerhund_SetAudioState, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Animal_Panzerhund_SetAudioState_C::ReceiveExecuteAI(class AAIContro
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetAudioState_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetAudioState_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Animal_Panzerhund_SetAudioState_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

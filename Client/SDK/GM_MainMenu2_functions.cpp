@@ -24,7 +24,7 @@ void AGM_MainMenu2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GM_MainMenu2_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "GM_MainMenu2_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void AGM_MainMenu2_C::ExecuteUbergraph_GM_MainMenu2(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GM_MainMenu2_C", "ExecuteUbergraph_GM_MainMenu2"))
+	if (InSDKUtils::CanCall(Func, "GM_MainMenu2_C", "ExecuteUbergraph_GM_MainMenu2", SDK_PARMS_SIZE(Params::GM_MainMenu2_C_ExecuteUbergraph_GM_MainMenu2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

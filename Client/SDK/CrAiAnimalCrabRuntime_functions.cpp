@@ -28,7 +28,7 @@ bool ICrAiAnimalCrabInterface::AreTentaclesHidden()
 
 	Params::CrAiAnimalCrabInterface_AreTentaclesHidden Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "AreTentaclesHidden"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "AreTentaclesHidden", SDK_PARMS_SIZE(Params::CrAiAnimalCrabInterface_AreTentaclesHidden, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ class UCrAiAnimalCrabUpdateStateComponent* ICrAiAnimalCrabInterface::GetCrabUpda
 
 	Params::CrAiAnimalCrabInterface_GetCrabUpdateStateComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "GetCrabUpdateStateComponent"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "GetCrabUpdateStateComponent", SDK_PARMS_SIZE(Params::CrAiAnimalCrabInterface_GetCrabUpdateStateComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void ICrAiAnimalCrabInterface::SetTentaclesHidden(bool bHidden)
 
 	Parms.bHidden = bHidden;
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "SetTentaclesHidden"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "SetTentaclesHidden", SDK_PARMS_SIZE(Params::CrAiAnimalCrabInterface_SetTentaclesHidden, bHidden)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ void UCrAiAnimalCrabUpdateStateComponent::OnGrowbackSubstageChanged(const struct
 	Parms.Substage = Substage;
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnGrowbackSubstageChanged"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnGrowbackSubstageChanged", SDK_PARMS_SIZE(Params::CrAiAnimalCrabUpdateStateComponent_OnGrowbackSubstageChanged, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ void UCrAiAnimalCrabUpdateStateComponent::OnShotInAwarenessZone(const struct FAu
 
 	Parms.EquippedWeapon = std::move(EquippedWeapon);
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnShotInAwarenessZone"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnShotInAwarenessZone", SDK_PARMS_SIZE(Params::CrAiAnimalCrabUpdateStateComponent_OnShotInAwarenessZone, EquippedWeapon)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -176,7 +176,7 @@ void UCrAiAnimalCrabUpdateStateComponent::OnShotToDangerZone(const struct FAuEqu
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnShotToDangerZone"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnShotToDangerZone", SDK_PARMS_SIZE(Params::CrAiAnimalCrabUpdateStateComponent_OnShotToDangerZone, CustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -210,7 +210,7 @@ void UCrAiAnimalCrabUpdateStateComponent::OnWaveStateChanged(EEnviroWave Wave, E
 	Parms.Settings = std::move(Settings);
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnWaveStateChanged"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnWaveStateChanged", SDK_PARMS_SIZE(Params::CrAiAnimalCrabUpdateStateComponent_OnWaveStateChanged, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -232,7 +232,7 @@ void UCrAiAnimalCrabUpdateStateComponent::ResetDamageTimestamp()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiAnimalCrabUpdateStateComponent", "ResetDamageTimestamp");
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "ResetDamageTimestamp"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "ResetDamageTimestamp", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -258,7 +258,7 @@ void UCrAiAnimalCrabUpdateStateComponent::OnPooledOwnerActivityChanged(bool bNew
 
 	Parms.bNewEnabled = bNewEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged", SDK_PARMS_SIZE(Params::MassEnemyPooledActorComponentInterface_OnPooledOwnerActivityChanged, bNewEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

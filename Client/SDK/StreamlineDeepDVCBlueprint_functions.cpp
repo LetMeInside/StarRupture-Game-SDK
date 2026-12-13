@@ -30,7 +30,7 @@ float UStreamlineLibraryDeepDVC::GetDeepDVCIntensity()
 
 	Params::StreamlineLibraryDeepDVC_GetDeepDVCIntensity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDeepDVCIntensity"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDeepDVCIntensity", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_GetDeepDVCIntensity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ EStreamlineDeepDVCMode UStreamlineLibraryDeepDVC::GetDeepDVCMode()
 
 	Params::StreamlineLibraryDeepDVC_GetDeepDVCMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDeepDVCMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDeepDVCMode", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_GetDeepDVCMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ float UStreamlineLibraryDeepDVC::GetDeepDVCSaturationBoost()
 
 	Params::StreamlineLibraryDeepDVC_GetDeepDVCSaturationBoost Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDeepDVCSaturationBoost"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDeepDVCSaturationBoost", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_GetDeepDVCSaturationBoost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ EStreamlineDeepDVCMode UStreamlineLibraryDeepDVC::GetDefaultDeepDVCMode()
 
 	Params::StreamlineLibraryDeepDVC_GetDefaultDeepDVCMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDefaultDeepDVCMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetDefaultDeepDVCMode", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_GetDefaultDeepDVCMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ TArray<EStreamlineDeepDVCMode> UStreamlineLibraryDeepDVC::GetSupportedDeepDVCMod
 
 	Params::StreamlineLibraryDeepDVC_GetSupportedDeepDVCModes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetSupportedDeepDVCModes"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "GetSupportedDeepDVCModes", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_GetSupportedDeepDVCModes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ bool UStreamlineLibraryDeepDVC::IsDeepDVCModeSupported(EStreamlineDeepDVCMode De
 
 	Parms.DeepDVCMode = DeepDVCMode;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "IsDeepDVCModeSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "IsDeepDVCModeSupported", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_IsDeepDVCModeSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ bool UStreamlineLibraryDeepDVC::IsDeepDVCSupported()
 
 	Params::StreamlineLibraryDeepDVC_IsDeepDVCSupported Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "IsDeepDVCSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "IsDeepDVCSupported", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_IsDeepDVCSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -229,7 +229,7 @@ EStreamlineFeatureSupport UStreamlineLibraryDeepDVC::QueryDeepDVCSupport()
 
 	Params::StreamlineLibraryDeepDVC_QueryDeepDVCSupport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "QueryDeepDVCSupport"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "QueryDeepDVCSupport", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_QueryDeepDVCSupport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -259,7 +259,7 @@ void UStreamlineLibraryDeepDVC::SetDeepDVCIntensity(float Intensity)
 
 	Parms.Intensity = Intensity;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "SetDeepDVCIntensity"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "SetDeepDVCIntensity", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_SetDeepDVCIntensity, Intensity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -287,7 +287,7 @@ void UStreamlineLibraryDeepDVC::SetDeepDVCMode(EStreamlineDeepDVCMode DeepDVCMod
 
 	Parms.DeepDVCMode = DeepDVCMode;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "SetDeepDVCMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "SetDeepDVCMode", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_SetDeepDVCMode, DeepDVCMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -315,7 +315,7 @@ void UStreamlineLibraryDeepDVC::SetDeepDVCSaturationBoost(float Intensity)
 
 	Parms.Intensity = Intensity;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "SetDeepDVCSaturationBoost"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDeepDVC", "SetDeepDVCSaturationBoost", SDK_PARMS_SIZE(Params::StreamlineLibraryDeepDVC_SetDeepDVCSaturationBoost, Intensity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

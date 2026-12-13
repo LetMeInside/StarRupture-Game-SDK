@@ -30,7 +30,7 @@ class UTexture2D* UAnimToTextureDataAsset::BP_GetBonePositionTexture()
 
 	Params::AnimToTextureDataAsset_BP_GetBonePositionTexture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBonePositionTexture"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBonePositionTexture", SDK_PARMS_SIZE(Params::AnimToTextureDataAsset_BP_GetBonePositionTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ class UTexture2D* UAnimToTextureDataAsset::BP_GetBoneRotationTexture()
 
 	Params::AnimToTextureDataAsset_BP_GetBoneRotationTexture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBoneRotationTexture"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBoneRotationTexture", SDK_PARMS_SIZE(Params::AnimToTextureDataAsset_BP_GetBoneRotationTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ class UTexture2D* UAnimToTextureDataAsset::BP_GetBoneWeightTexture()
 
 	Params::AnimToTextureDataAsset_BP_GetBoneWeightTexture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBoneWeightTexture"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBoneWeightTexture", SDK_PARMS_SIZE(Params::AnimToTextureDataAsset_BP_GetBoneWeightTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ class USkeletalMesh* UAnimToTextureDataAsset::BP_GetSkeletalMesh()
 
 	Params::AnimToTextureDataAsset_BP_GetSkeletalMesh Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetSkeletalMesh", SDK_PARMS_SIZE(Params::AnimToTextureDataAsset_BP_GetSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ class UStaticMesh* UAnimToTextureDataAsset::BP_GetStaticMesh()
 
 	Params::AnimToTextureDataAsset_BP_GetStaticMesh Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetStaticMesh", SDK_PARMS_SIZE(Params::AnimToTextureDataAsset_BP_GetStaticMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ int32 UAnimToTextureDataAsset::GetIndexFromAnimSequence(const class UAnimSequenc
 
 	Parms.Sequence = Sequence;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "GetIndexFromAnimSequence"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "GetIndexFromAnimSequence", SDK_PARMS_SIZE(Params::AnimToTextureDataAsset_GetIndexFromAnimSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -197,7 +197,7 @@ void UAnimToTextureDataAsset::ResetInfo()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AnimToTextureDataAsset", "ResetInfo");
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "ResetInfo"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "ResetInfo", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -232,7 +232,7 @@ bool UAnimToTextureInstancePlaybackLibrary::BatchUpdateInstancesAutoPlayData(cla
 	Parms.Transforms = std::move(Transforms);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "BatchUpdateInstancesAutoPlayData"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "BatchUpdateInstancesAutoPlayData", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_BatchUpdateInstancesAutoPlayData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -269,7 +269,7 @@ bool UAnimToTextureInstancePlaybackLibrary::BatchUpdateInstancesFrameData(class 
 	Parms.Transforms = std::move(Transforms);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "BatchUpdateInstancesFrameData"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "BatchUpdateInstancesFrameData", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_BatchUpdateInstancesFrameData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -307,7 +307,7 @@ bool UAnimToTextureInstancePlaybackLibrary::GetAutoPlayDataFromDataAsset(const c
 	Parms.TimeOffset = TimeOffset;
 	Parms.Playrate = Playrate;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetAutoPlayDataFromDataAsset"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetAutoPlayDataFromDataAsset", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_GetAutoPlayDataFromDataAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -351,7 +351,7 @@ float UAnimToTextureInstancePlaybackLibrary::GetFrame(float Time, float StartFra
 	Parms.Playrate = Playrate;
 	Parms.SampleRate = SampleRate;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetFrame"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetFrame", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_GetFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -391,7 +391,7 @@ bool UAnimToTextureInstancePlaybackLibrary::GetFrameDataFromDataAsset(const clas
 	Parms.TimeOffset = TimeOffset;
 	Parms.Playrate = Playrate;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetFrameDataFromDataAsset"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetFrameDataFromDataAsset", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_GetFrameDataFromDataAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -429,7 +429,7 @@ bool UAnimToTextureInstancePlaybackLibrary::SetupInstancedMeshComponent(class UI
 	Parms.NumInstances = NumInstances;
 	Parms.bAutoPlay = bAutoPlay;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "SetupInstancedMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "SetupInstancedMeshComponent", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_SetupInstancedMeshComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -466,7 +466,7 @@ bool UAnimToTextureInstancePlaybackLibrary::UpdateInstanceAutoPlayData(class UIn
 	Parms.AutoPlayData = std::move(AutoPlayData);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "UpdateInstanceAutoPlayData"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "UpdateInstanceAutoPlayData", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_UpdateInstanceAutoPlayData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -503,7 +503,7 @@ bool UAnimToTextureInstancePlaybackLibrary::UpdateInstanceFrameData(class UInsta
 	Parms.FrameData = std::move(FrameData);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "UpdateInstanceFrameData"))
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "UpdateInstanceFrameData", SDK_PARMS_SIZE(Params::AnimToTextureInstancePlaybackLibrary_UpdateInstanceFrameData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

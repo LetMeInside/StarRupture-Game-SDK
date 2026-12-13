@@ -30,7 +30,7 @@ void ABP_DeathSequenceActor_C::ExecuteUbergraph_BP_DeathSequenceActor(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DeathSequenceActor_C", "ExecuteUbergraph_BP_DeathSequenceActor"))
+	if (InSDKUtils::CanCall(Func, "BP_DeathSequenceActor_C", "ExecuteUbergraph_BP_DeathSequenceActor", SDK_PARMS_SIZE(Params::BP_DeathSequenceActor_C_ExecuteUbergraph_BP_DeathSequenceActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_DeathSequenceActor_C::OnVisualVariationSeedChanged(const struct FVector
 
 	Parms.NewSeed = std::move(NewSeed);
 
-	if (InSDKUtils::CanCall(Func, "BP_DeathSequenceActor_C", "OnVisualVariationSeedChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_DeathSequenceActor_C", "OnVisualVariationSeedChanged", SDK_PARMS_SIZE(Params::BP_DeathSequenceActor_C_OnVisualVariationSeedChanged, NewSeed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

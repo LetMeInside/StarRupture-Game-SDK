@@ -41,7 +41,7 @@ class ULegacyCameraShake* ULegacyCameraShake::StartLegacyCameraShake(class APlay
 	Parms.PlaySpace = PlaySpace;
 	Parms.UserPlaySpaceRot = std::move(UserPlaySpaceRot);
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "StartLegacyCameraShake"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "StartLegacyCameraShake", SDK_PARMS_SIZE(Params::LegacyCameraShake_StartLegacyCameraShake, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ class ULegacyCameraShake* ULegacyCameraShake::StartLegacyCameraShakeFromSource(c
 	Parms.PlaySpace = PlaySpace;
 	Parms.UserPlaySpaceRot = std::move(UserPlaySpaceRot);
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "StartLegacyCameraShakeFromSource"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "StartLegacyCameraShakeFromSource", SDK_PARMS_SIZE(Params::LegacyCameraShake_StartLegacyCameraShakeFromSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -115,7 +115,7 @@ void ULegacyCameraShake::BlueprintUpdateCameraShake(float DeltaTime, float Alpha
 	Parms.Alpha = Alpha;
 	Parms.POV = std::move(POV);
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "BlueprintUpdateCameraShake"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "BlueprintUpdateCameraShake", SDK_PARMS_SIZE(Params::LegacyCameraShake_BlueprintUpdateCameraShake, ModifiedPOV)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -139,7 +139,7 @@ void ULegacyCameraShake::ReceivePlayShake(float Scale)
 
 	Parms.Scale = Scale;
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceivePlayShake"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceivePlayShake", SDK_PARMS_SIZE(Params::LegacyCameraShake_ReceivePlayShake, Scale)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -160,7 +160,7 @@ void ULegacyCameraShake::ReceiveStopShake(bool bImmediately)
 
 	Parms.bImmediately = bImmediately;
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceiveStopShake"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceiveStopShake", SDK_PARMS_SIZE(Params::LegacyCameraShake_ReceiveStopShake, bImmediately)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -179,7 +179,7 @@ bool ULegacyCameraShake::ReceiveIsFinished() const
 
 	Params::LegacyCameraShake_ReceiveIsFinished Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceiveIsFinished"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceiveIsFinished", SDK_PARMS_SIZE(Params::LegacyCameraShake_ReceiveIsFinished, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -210,7 +210,7 @@ class ULegacyCameraShake* ULegacyCameraShakeFunctionLibrary::Conv_LegacyCameraSh
 
 	Parms.CameraShake = CameraShake;
 
-	if (InSDKUtils::CanCall(Func, "LegacyCameraShakeFunctionLibrary", "Conv_LegacyCameraShake"))
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShakeFunctionLibrary", "Conv_LegacyCameraShake", SDK_PARMS_SIZE(Params::LegacyCameraShakeFunctionLibrary_Conv_LegacyCameraShake, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -243,7 +243,7 @@ class UCameraAnimationCameraModifier* UCameraAnimationCameraModifier::GetCameraA
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerIndex = PlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifier"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifier", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_GetCameraAnimationCameraModifier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -276,7 +276,7 @@ class UCameraAnimationCameraModifier* UCameraAnimationCameraModifier::GetCameraA
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ControllerId = ControllerId;
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifierFromID"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifierFromID", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_GetCameraAnimationCameraModifierFromID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -307,7 +307,7 @@ class UCameraAnimationCameraModifier* UCameraAnimationCameraModifier::GetCameraA
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifierFromPlayerController"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifierFromPlayerController", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_GetCameraAnimationCameraModifierFromPlayerController, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -340,7 +340,7 @@ struct FCameraAnimationHandle UCameraAnimationCameraModifier::PlayCameraAnimatio
 	Parms.Sequence = Sequence;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "PlayCameraAnimation"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "PlayCameraAnimation", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_PlayCameraAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ void UCameraAnimationCameraModifier::StopAllCameraAnimations(bool bImmediate)
 
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopAllCameraAnimations"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopAllCameraAnimations", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_StopAllCameraAnimations, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -400,7 +400,7 @@ void UCameraAnimationCameraModifier::StopAllCameraAnimationsOf(class UCameraAnim
 	Parms.Sequence = Sequence;
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopAllCameraAnimationsOf"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopAllCameraAnimationsOf", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_StopAllCameraAnimationsOf, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -430,7 +430,7 @@ void UCameraAnimationCameraModifier::StopCameraAnimation(const struct FCameraAni
 	Parms.Handle = std::move(Handle);
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopCameraAnimation"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopCameraAnimation", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_StopCameraAnimation, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -459,7 +459,7 @@ bool UCameraAnimationCameraModifier::IsCameraAnimationActive(const struct FCamer
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "IsCameraAnimationActive"))
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "IsCameraAnimationActive", SDK_PARMS_SIZE(Params::CameraAnimationCameraModifier_IsCameraAnimationActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -490,7 +490,7 @@ class UCameraAnimationCameraModifier* UEngineCameraAnimationFunctionLibrary::Con
 
 	Parms.PlayerCameraManager = PlayerCameraManager;
 
-	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraAnimationCameraModifier"))
+	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraAnimationCameraModifier", SDK_PARMS_SIZE(Params::EngineCameraAnimationFunctionLibrary_Conv_CameraAnimationCameraModifier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -521,7 +521,7 @@ ECameraAnimationPlaySpace UEngineCameraAnimationFunctionLibrary::Conv_CameraAnim
 
 	Parms.CameraShakePlaySpace = CameraShakePlaySpace;
 
-	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraAnimationPlaySpace"))
+	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraAnimationPlaySpace", SDK_PARMS_SIZE(Params::EngineCameraAnimationFunctionLibrary_Conv_CameraAnimationPlaySpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -552,7 +552,7 @@ ECameraShakePlaySpace UEngineCameraAnimationFunctionLibrary::Conv_CameraShakePla
 
 	Parms.CameraAnimationPlaySpace = CameraAnimationPlaySpace;
 
-	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraShakePlaySpace"))
+	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraShakePlaySpace", SDK_PARMS_SIZE(Params::EngineCameraAnimationFunctionLibrary_Conv_CameraShakePlaySpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -587,7 +587,7 @@ struct FCameraAnimationHandle UEngineCamerasSubsystem::PlayCameraAnimation(class
 	Parms.Sequence = Sequence;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "PlayCameraAnimation"))
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "PlayCameraAnimation", SDK_PARMS_SIZE(Params::EngineCamerasSubsystem_PlayCameraAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -619,7 +619,7 @@ void UEngineCamerasSubsystem::StopAllCameraAnimations(class APlayerController* P
 	Parms.PlayerController = PlayerController;
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopAllCameraAnimations"))
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopAllCameraAnimations", SDK_PARMS_SIZE(Params::EngineCamerasSubsystem_StopAllCameraAnimations, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -651,7 +651,7 @@ void UEngineCamerasSubsystem::StopAllCameraAnimationsOf(class APlayerController*
 	Parms.Sequence = Sequence;
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopAllCameraAnimationsOf"))
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopAllCameraAnimationsOf", SDK_PARMS_SIZE(Params::EngineCamerasSubsystem_StopAllCameraAnimationsOf, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -683,7 +683,7 @@ void UEngineCamerasSubsystem::StopCameraAnimation(class APlayerController* Playe
 	Parms.Handle = std::move(Handle);
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopCameraAnimation"))
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopCameraAnimation", SDK_PARMS_SIZE(Params::EngineCamerasSubsystem_StopCameraAnimation, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -714,7 +714,7 @@ bool UEngineCamerasSubsystem::IsCameraAnimationActive(class APlayerController* P
 	Parms.PlayerController = PlayerController;
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "IsCameraAnimationActive"))
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "IsCameraAnimationActive", SDK_PARMS_SIZE(Params::EngineCamerasSubsystem_IsCameraAnimationActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

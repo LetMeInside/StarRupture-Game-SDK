@@ -35,7 +35,7 @@ void UStateTreeFunctionLibrary::K2_GetParametersProperty(const struct FStateTree
 	Parms.Reference = std::move(Reference);
 	Parms.PropertyId = std::move(PropertyId);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "K2_GetParametersProperty"))
+	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "K2_GetParametersProperty", SDK_PARMS_SIZE(Params::StateTreeFunctionLibrary_K2_GetParametersProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ void UStateTreeFunctionLibrary::K2_SetParametersProperty(struct FStateTreeRefere
 	Parms.PropertyId = std::move(PropertyId);
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "K2_SetParametersProperty"))
+	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "K2_SetParametersProperty", SDK_PARMS_SIZE(Params::StateTreeFunctionLibrary_K2_SetParametersProperty, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -101,7 +101,7 @@ struct FStateTreeReference UStateTreeFunctionLibrary::MakeStateTreeReference(cla
 
 	Parms.StateTree = StateTree;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "MakeStateTreeReference"))
+	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "MakeStateTreeReference", SDK_PARMS_SIZE(Params::StateTreeFunctionLibrary_MakeStateTreeReference, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -133,7 +133,7 @@ void UStateTreeFunctionLibrary::SetStateTree(struct FStateTreeReference& Referen
 	Parms.Reference = std::move(Reference);
 	Parms.StateTree = StateTree;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "SetStateTree"))
+	if (InSDKUtils::CanCall(Func, "StateTreeFunctionLibrary", "SetStateTree", SDK_PARMS_SIZE(Params::StateTreeFunctionLibrary_SetStateTree, StateTree)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -165,7 +165,7 @@ void UStateTreeNodeBlueprintBase::RequestTransition(const struct FStateTreeState
 	Parms.TargetState = std::move(TargetState);
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "RequestTransition"))
+	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "RequestTransition", SDK_PARMS_SIZE(Params::StateTreeNodeBlueprintBase_RequestTransition, Priority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -193,7 +193,7 @@ void UStateTreeNodeBlueprintBase::SendEvent(const struct FStateTreeEvent& Event)
 
 	Parms.Event = std::move(Event);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "SendEvent"))
+	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "SendEvent", SDK_PARMS_SIZE(Params::StateTreeNodeBlueprintBase_SendEvent, Event)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -222,7 +222,7 @@ class FText UStateTreeNodeBlueprintBase::GetPropertyDescriptionByPropertyName(cl
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "GetPropertyDescriptionByPropertyName"))
+	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "GetPropertyDescriptionByPropertyName", SDK_PARMS_SIZE(Params::StateTreeNodeBlueprintBase_GetPropertyDescriptionByPropertyName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -252,7 +252,7 @@ void UStateTreeNodeBlueprintBase::GetPropertyReference(const struct FStateTreeBl
 
 	Parms.PropertyRef = std::move(PropertyRef);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "GetPropertyReference"))
+	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "GetPropertyReference", SDK_PARMS_SIZE(Params::StateTreeNodeBlueprintBase_GetPropertyReference, PropertyRef)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -281,7 +281,7 @@ bool UStateTreeNodeBlueprintBase::IsPropertyRefValid(const struct FStateTreeBlue
 
 	Parms.PropertyRef = std::move(PropertyRef);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "IsPropertyRefValid"))
+	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "IsPropertyRefValid", SDK_PARMS_SIZE(Params::StateTreeNodeBlueprintBase_IsPropertyRefValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ class FText UStateTreeNodeBlueprintBase::ReceiveGetDescription(EStateTreeNodeFor
 
 	Parms.Formatting = Formatting;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "ReceiveGetDescription"))
+	if (InSDKUtils::CanCall(Func, "StateTreeNodeBlueprintBase", "ReceiveGetDescription", SDK_PARMS_SIZE(Params::StateTreeNodeBlueprintBase_ReceiveGetDescription, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -331,7 +331,7 @@ bool UStateTreeConditionBlueprintBase::ReceiveTestCondition() const
 
 	Params::StateTreeConditionBlueprintBase_ReceiveTestCondition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StateTreeConditionBlueprintBase", "ReceiveTestCondition"))
+	if (InSDKUtils::CanCall(Func, "StateTreeConditionBlueprintBase", "ReceiveTestCondition", SDK_PARMS_SIZE(Params::StateTreeConditionBlueprintBase_ReceiveTestCondition, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -352,7 +352,7 @@ float UStateTreeConsiderationBlueprintBase::ReceiveGetScore() const
 
 	Params::StateTreeConsiderationBlueprintBase_ReceiveGetScore Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StateTreeConsiderationBlueprintBase", "ReceiveGetScore"))
+	if (InSDKUtils::CanCall(Func, "StateTreeConsiderationBlueprintBase", "ReceiveGetScore", SDK_PARMS_SIZE(Params::StateTreeConsiderationBlueprintBase_ReceiveGetScore, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -375,7 +375,7 @@ void UStateTreeEvaluatorBlueprintBase::ReceiveTick(const float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeEvaluatorBlueprintBase", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "StateTreeEvaluatorBlueprintBase", "ReceiveTick", SDK_PARMS_SIZE(Params::StateTreeEvaluatorBlueprintBase_ReceiveTick, DeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -390,7 +390,7 @@ void UStateTreeEvaluatorBlueprintBase::ReceiveTreeStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTreeStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "StateTreeEvaluatorBlueprintBase", "ReceiveTreeStart"))
+	if (InSDKUtils::CanCall(Func, "StateTreeEvaluatorBlueprintBase", "ReceiveTreeStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -405,7 +405,7 @@ void UStateTreeEvaluatorBlueprintBase::ReceiveTreeStop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveTreeStop", FnName));
 
-	if (InSDKUtils::CanCall(Func, "StateTreeEvaluatorBlueprintBase", "ReceiveTreeStop"))
+	if (InSDKUtils::CanCall(Func, "StateTreeEvaluatorBlueprintBase", "ReceiveTreeStop", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -430,7 +430,7 @@ void UStateTreeTaskBlueprintBase::BindDelegate(const struct FStateTreeDelegateLi
 	Parms.Listener = std::move(Listener);
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "BindDelegate"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "BindDelegate", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_BindDelegate, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -458,7 +458,7 @@ void UStateTreeTaskBlueprintBase::BroadcastDelegate(const struct FStateTreeDeleg
 
 	Parms.Dispatcher = std::move(Dispatcher);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "BroadcastDelegate"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "BroadcastDelegate", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_BroadcastDelegate, Dispatcher)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -486,7 +486,7 @@ void UStateTreeTaskBlueprintBase::FinishTask(const bool bSucceeded)
 
 	Parms.bSucceeded = bSucceeded;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "FinishTask"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "FinishTask", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_FinishTask, bSucceeded)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -513,7 +513,7 @@ EStateTreeRunStatus UStateTreeTaskBlueprintBase::ReceiveEnterState(const struct 
 
 	Parms.Transition = std::move(Transition);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveEnterState"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveEnterState", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_ReceiveEnterState, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -536,7 +536,7 @@ void UStateTreeTaskBlueprintBase::ReceiveExitState(const struct FStateTreeTransi
 
 	Parms.Transition = std::move(Transition);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveExitState"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveExitState", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_ReceiveExitState, Transition)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -557,7 +557,7 @@ void UStateTreeTaskBlueprintBase::ReceiveLatentEnterState(const struct FStateTre
 
 	Parms.Transition = std::move(Transition);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveLatentEnterState"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveLatentEnterState", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_ReceiveLatentEnterState, Transition)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -578,7 +578,7 @@ void UStateTreeTaskBlueprintBase::ReceiveLatentTick(const float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveLatentTick"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveLatentTick", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_ReceiveLatentTick, DeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -601,7 +601,7 @@ void UStateTreeTaskBlueprintBase::ReceiveStateCompleted(const EStateTreeRunStatu
 	Parms.CompletionStatus = CompletionStatus;
 	Parms.CompletedActiveStates = std::move(CompletedActiveStates);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveStateCompleted"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveStateCompleted", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_ReceiveStateCompleted, CompletedActiveStates)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -623,7 +623,7 @@ EStateTreeRunStatus UStateTreeTaskBlueprintBase::ReceiveTick(const float DeltaTi
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "ReceiveTick", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_ReceiveTick, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -648,7 +648,7 @@ void UStateTreeTaskBlueprintBase::UnbindDelegate(const struct FStateTreeDelegate
 
 	Parms.Listener = std::move(Listener);
 
-	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "UnbindDelegate"))
+	if (InSDKUtils::CanCall(Func, "StateTreeTaskBlueprintBase", "UnbindDelegate", SDK_PARMS_SIZE(Params::StateTreeTaskBlueprintBase_UnbindDelegate, Listener)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

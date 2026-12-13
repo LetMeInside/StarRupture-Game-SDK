@@ -30,7 +30,7 @@ const TArray<class FName> UCommonInputBaseControllerData::GetRegisteredGamepads(
 
 	Params::CommonInputBaseControllerData_GetRegisteredGamepads Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputBaseControllerData", "GetRegisteredGamepads"))
+	if (InSDKUtils::CanCall(Func, "CommonInputBaseControllerData", "GetRegisteredGamepads", SDK_PARMS_SIZE(Params::CommonInputBaseControllerData_GetRegisteredGamepads, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ bool UCommonInputSettings::IsEnhancedInputSupportEnabled()
 
 	Params::CommonInputSettings_IsEnhancedInputSupportEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSettings", "IsEnhancedInputSupportEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSettings", "IsEnhancedInputSupportEnabled", SDK_PARMS_SIZE(Params::CommonInputSettings_IsEnhancedInputSupportEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UCommonInputSubsystem::BroadcastInputMethodChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonInputSubsystem", "BroadcastInputMethodChanged");
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "BroadcastInputMethodChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "BroadcastInputMethodChanged", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UCommonInputSubsystem::SetCurrentInputType(ECommonInputType NewInputType)
 
 	Parms.NewInputType = NewInputType;
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "SetCurrentInputType"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "SetCurrentInputType", SDK_PARMS_SIZE(Params::CommonInputSubsystem_SetCurrentInputType, NewInputType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -138,7 +138,7 @@ void UCommonInputSubsystem::SetGamepadInputType(const class FName InGamepadInput
 
 	Parms.InGamepadInputType = InGamepadInputType;
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "SetGamepadInputType"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "SetGamepadInputType", SDK_PARMS_SIZE(Params::CommonInputSubsystem_SetGamepadInputType, InGamepadInputType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ const class FName UCommonInputSubsystem::GetCurrentGamepadName() const
 
 	Params::CommonInputSubsystem_GetCurrentGamepadName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "GetCurrentGamepadName"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "GetCurrentGamepadName", SDK_PARMS_SIZE(Params::CommonInputSubsystem_GetCurrentGamepadName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -192,7 +192,7 @@ ECommonInputType UCommonInputSubsystem::GetCurrentInputType() const
 
 	Params::CommonInputSubsystem_GetCurrentInputType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "GetCurrentInputType"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "GetCurrentInputType", SDK_PARMS_SIZE(Params::CommonInputSubsystem_GetCurrentInputType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ ECommonInputType UCommonInputSubsystem::GetDefaultInputType() const
 
 	Params::CommonInputSubsystem_GetDefaultInputType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "GetDefaultInputType"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "GetDefaultInputType", SDK_PARMS_SIZE(Params::CommonInputSubsystem_GetDefaultInputType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -251,7 +251,7 @@ bool UCommonInputSubsystem::IsInputMethodActive(ECommonInputType InputMethod) co
 
 	Parms.InputMethod = InputMethod;
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "IsInputMethodActive"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "IsInputMethodActive", SDK_PARMS_SIZE(Params::CommonInputSubsystem_IsInputMethodActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -279,7 +279,7 @@ bool UCommonInputSubsystem::IsUsingPointerInput() const
 
 	Params::CommonInputSubsystem_IsUsingPointerInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "IsUsingPointerInput"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "IsUsingPointerInput", SDK_PARMS_SIZE(Params::CommonInputSubsystem_IsUsingPointerInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -307,7 +307,7 @@ bool UCommonInputSubsystem::ShouldShowInputKeys() const
 
 	Params::CommonInputSubsystem_ShouldShowInputKeys Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "ShouldShowInputKeys"))
+	if (InSDKUtils::CanCall(Func, "CommonInputSubsystem", "ShouldShowInputKeys", SDK_PARMS_SIZE(Params::CommonInputSubsystem_ShouldShowInputKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

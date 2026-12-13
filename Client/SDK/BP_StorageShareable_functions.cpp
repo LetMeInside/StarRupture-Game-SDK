@@ -30,7 +30,7 @@ void ABP_StorageShareable_C::ExecuteUbergraph_BP_StorageShareable(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "ExecuteUbergraph_BP_StorageShareable"))
+	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "ExecuteUbergraph_BP_StorageShareable", SDK_PARMS_SIZE(Params::BP_StorageShareable_C_ExecuteUbergraph_BP_StorageShareable, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_StorageShareable_C::OnNameChanged(const class FString& NewName)
 
 	Parms.NewName = std::move(NewName);
 
-	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "OnNameChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "OnNameChanged", SDK_PARMS_SIZE(Params::BP_StorageShareable_C_OnNameChanged, NewName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_StorageShareable_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_StorageShareable_C_OnUIOpened, bOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_StorageShareable_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void ABP_StorageShareable_C::UpdateDisplayedPersonalStorageName()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDisplayedPersonalStorageName", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "UpdateDisplayedPersonalStorageName"))
+	if (InSDKUtils::CanCall(Func, "BP_StorageShareable_C", "UpdateDisplayedPersonalStorageName", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

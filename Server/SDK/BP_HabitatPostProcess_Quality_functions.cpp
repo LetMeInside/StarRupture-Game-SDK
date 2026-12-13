@@ -24,7 +24,7 @@ void ABP_HabitatPostProcess_Quality_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_Quality_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_Quality_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_HabitatPostProcess_Quality_C::OnGlobalIlluminationQualityChanged(int32 
 
 	Parms.Quality_OnGlobalIlluminationQualityChanged = Quality_OnGlobalIlluminationQualityChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_Quality_C", "OnGlobalIlluminationQualityChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_Quality_C", "OnGlobalIlluminationQualityChanged", SDK_PARMS_SIZE(Params::BP_HabitatPostProcess_Quality_C_OnGlobalIlluminationQualityChanged, Quality_OnGlobalIlluminationQualityChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_HabitatPostProcess_Quality_C::ExecuteUbergraph_BP_HabitatPostProcess_Qu
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_Quality_C", "ExecuteUbergraph_BP_HabitatPostProcess_Quality"))
+	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_Quality_C", "ExecuteUbergraph_BP_HabitatPostProcess_Quality", SDK_PARMS_SIZE(Params::BP_HabitatPostProcess_Quality_C_ExecuteUbergraph_BP_HabitatPostProcess_Quality, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

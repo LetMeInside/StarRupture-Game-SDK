@@ -35,7 +35,7 @@ bool UBP_Exploder_Tier3_Actor_AnimNotify_SpawnCyst_C::Received_Notify(class USke
 	Parms.Animation_Received_Notify = Animation_Received_Notify;
 	Parms.EventReference_Received_Notify = std::move(EventReference_Received_Notify);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_AnimNotify_SpawnCyst_C", "Received_Notify"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_AnimNotify_SpawnCyst_C", "Received_Notify", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Actor_AnimNotify_SpawnCyst_C_Received_Notify, ReturnValue_Received_Notify)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

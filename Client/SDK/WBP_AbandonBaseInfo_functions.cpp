@@ -30,7 +30,7 @@ void UWBP_AbandonBaseInfo_C::BP_OnAbandonBaseCompleted(const struct FLinearColor
 
 	Parms.FinishedColor = std::move(FinishedColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "BP_OnAbandonBaseCompleted"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "BP_OnAbandonBaseCompleted", SDK_PARMS_SIZE(Params::WBP_AbandonBaseInfo_C_BP_OnAbandonBaseCompleted, FinishedColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_AbandonBaseInfo_C::BP_OnShowAbandonBaseInfo(bool ShowImmediately)
 
 	Parms.ShowImmediately = ShowImmediately;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "BP_OnShowAbandonBaseInfo"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "BP_OnShowAbandonBaseInfo", SDK_PARMS_SIZE(Params::WBP_AbandonBaseInfo_C_BP_OnShowAbandonBaseInfo, ShowImmediately)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_AbandonBaseInfo_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -87,7 +87,7 @@ void UWBP_AbandonBaseInfo_C::ExecuteUbergraph_WBP_AbandonBaseInfo(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "ExecuteUbergraph_WBP_AbandonBaseInfo"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "ExecuteUbergraph_WBP_AbandonBaseInfo", SDK_PARMS_SIZE(Params::WBP_AbandonBaseInfo_C_ExecuteUbergraph_WBP_AbandonBaseInfo, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UWBP_AbandonBaseInfo_C::FadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeOut", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "FadeOut"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "FadeOut", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -117,7 +117,7 @@ void UWBP_AbandonBaseInfo_C::Finished_FAC34DCF4C0DA25FCB2CC5947D03B5D1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_FAC34DCF4C0DA25FCB2CC5947D03B5D1", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "Finished_FAC34DCF4C0DA25FCB2CC5947D03B5D1"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "Finished_FAC34DCF4C0DA25FCB2CC5947D03B5D1", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -132,7 +132,7 @@ void UWBP_AbandonBaseInfo_C::InitTexts()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitTexts", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "InitTexts"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "InitTexts", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -147,7 +147,7 @@ void UWBP_AbandonBaseInfo_C::ResetBaseIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetBaseIcon", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "ResetBaseIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "ResetBaseIcon", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -170,7 +170,7 @@ void UWBP_AbandonBaseInfo_C::SetInfectionStatus(bool bInInfected, bool bIsInfect
 	Parms.bInInfected = bInInfected;
 	Parms.bIsInfectionPresent = bIsInfectionPresent;
 
-	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "SetInfectionStatus"))
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseInfo_C", "SetInfectionStatus", SDK_PARMS_SIZE(Params::WBP_AbandonBaseInfo_C_SetInfectionStatus, bIsInfectionPresent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -37,7 +37,7 @@ bool UBP_Notify_DisableInputs_C::Received_NotifyBegin(class USkeletalMeshCompone
 	Parms.TotalDuration = TotalDuration;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Notify_DisableInputs_C", "Received_NotifyBegin"))
+	if (InSDKUtils::CanCall(Func, "BP_Notify_DisableInputs_C", "Received_NotifyBegin", SDK_PARMS_SIZE(Params::BP_Notify_DisableInputs_C_Received_NotifyBegin, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ bool UBP_Notify_DisableInputs_C::Received_NotifyEnd(class USkeletalMeshComponent
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Notify_DisableInputs_C", "Received_NotifyEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_Notify_DisableInputs_C", "Received_NotifyEnd", SDK_PARMS_SIZE(Params::BP_Notify_DisableInputs_C_Received_NotifyEnd, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

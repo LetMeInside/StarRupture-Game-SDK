@@ -32,7 +32,7 @@ void UAbilitySystemCheatManagerExtension::AbilityActivate(const class FString& P
 
 	Parms.PartialName = std::move(PartialName);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityActivate"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityActivate", SDK_PARMS_SIZE(Params::AbilitySystemCheatManagerExtension_AbilityActivate, PartialName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UAbilitySystemCheatManagerExtension::AbilityCancel(const class FString& Par
 
 	Parms.PartialName = std::move(PartialName);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityCancel"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityCancel", SDK_PARMS_SIZE(Params::AbilitySystemCheatManagerExtension_AbilityCancel, PartialName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UAbilitySystemCheatManagerExtension::AbilityGrant(const class FString& Asse
 
 	Parms.AssetSearchString = std::move(AssetSearchString);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityGrant"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityGrant", SDK_PARMS_SIZE(Params::AbilitySystemCheatManagerExtension_AbilityGrant, AssetSearchString)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UAbilitySystemCheatManagerExtension::AbilityListGranted() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemCheatManagerExtension", "AbilityListGranted");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityListGranted"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "AbilityListGranted", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -140,7 +140,7 @@ void UAbilitySystemCheatManagerExtension::EffectApply(const class FString& Parti
 	Parms.PartialName = std::move(PartialName);
 	Parms.EffectLevel = EffectLevel;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "EffectApply"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "EffectApply", SDK_PARMS_SIZE(Params::AbilitySystemCheatManagerExtension_EffectApply, EffectLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -162,7 +162,7 @@ void UAbilitySystemCheatManagerExtension::EffectListActive() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemCheatManagerExtension", "EffectListActive");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "EffectListActive"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "EffectListActive", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -190,7 +190,7 @@ void UAbilitySystemCheatManagerExtension::EffectRemove(const class FString& Name
 
 	Parms.NameOrHandle = std::move(NameOrHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "EffectRemove"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemCheatManagerExtension", "EffectRemove", SDK_PARMS_SIZE(Params::AbilitySystemCheatManagerExtension_EffectRemove, NameOrHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ class UAbilityTask_WaitCancel* UAbilityTask_WaitCancel::WaitCancel(class UGamepl
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitCancel", "WaitCancel"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitCancel", "WaitCancel", SDK_PARMS_SIZE(Params::AbilityTask_WaitCancel_WaitCancel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -243,7 +243,7 @@ void UAbilityTask_WaitCancel::OnCancelCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitCancel", "OnCancelCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitCancel", "OnCancelCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitCancel", "OnCancelCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -265,7 +265,7 @@ void UAbilityTask_WaitCancel::OnLocalCancelCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitCancel", "OnLocalCancelCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitCancel", "OnLocalCancelCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitCancel", "OnLocalCancelCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -289,7 +289,7 @@ struct FGameplayTagContainer UGameplayEffect::BP_GetOwnedGameplayTags() const
 
 	Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -318,7 +318,7 @@ bool UGameplayEffect::HasAllMatchingGameplayTags(const struct FGameplayTagContai
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAllMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -347,7 +347,7 @@ bool UGameplayEffect::HasAnyMatchingGameplayTags(const struct FGameplayTagContai
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAnyMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -376,7 +376,7 @@ bool UGameplayEffect::HasMatchingGameplayTag(const struct FGameplayTag& TagToChe
 
 	Parms.TagToCheck = std::move(TagToCheck);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasMatchingGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -400,7 +400,7 @@ void UAbilityAsync::EndAction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityAsync", "EndAction");
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync", "EndAction"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync", "EndAction", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -431,7 +431,7 @@ class UAbilityAsync_WaitGameplayTagCountChanged* UAbilityAsync_WaitGameplayTagCo
 	Parms.TargetActor = TargetActor;
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagCountChanged", "WaitGameplayTagCountChangedOnActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagCountChanged", "WaitGameplayTagCountChangedOnActor", SDK_PARMS_SIZE(Params::AbilityAsync_WaitGameplayTagCountChanged_WaitGameplayTagCountChangedOnActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -482,7 +482,7 @@ class UAbilityTask_PlayAnimAndWait* UAbilityTask_PlayAnimAndWait::CreatePlayAnim
 	Parms.AnimRootMotionTranslationScale = AnimRootMotionTranslationScale;
 	Parms.InPlayCount = InPlayCount;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "CreatePlayAnimAndWaitProxy"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "CreatePlayAnimAndWaitProxy", SDK_PARMS_SIZE(Params::AbilityTask_PlayAnimAndWait_CreatePlayAnimAndWaitProxy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -512,7 +512,7 @@ void UAbilityTask_PlayAnimAndWait::OnMontageBlendedIn(class UAnimMontage* Montag
 
 	Parms.Montage = Montage;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageBlendedIn"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageBlendedIn", SDK_PARMS_SIZE(Params::AbilityTask_PlayAnimAndWait_OnMontageBlendedIn, Montage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -542,7 +542,7 @@ void UAbilityTask_PlayAnimAndWait::OnMontageBlendingOut(class UAnimMontage* Mont
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageBlendingOut"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageBlendingOut", SDK_PARMS_SIZE(Params::AbilityTask_PlayAnimAndWait_OnMontageBlendingOut, bInterrupted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -572,7 +572,7 @@ void UAbilityTask_PlayAnimAndWait::OnMontageEnded(class UAnimMontage* Montage, b
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageEnded"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageEnded", SDK_PARMS_SIZE(Params::AbilityTask_PlayAnimAndWait_OnMontageEnded, bInterrupted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -594,7 +594,7 @@ void UAbilityTask_PlayAnimAndWait::OnMontageInterrupted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_PlayAnimAndWait", "OnMontageInterrupted");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageInterrupted"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayAnimAndWait", "OnMontageInterrupted", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -627,7 +627,7 @@ class UAbilityTask_WaitGameplayTagCountChanged* UAbilityTask_WaitGameplayTagCoun
 	Parms.Tag = std::move(Tag);
 	Parms.InOptionalExternalTarget = InOptionalExternalTarget;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagCountChanged", "WaitGameplayTagCountChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagCountChanged", "WaitGameplayTagCountChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayTagCountChanged_WaitGameplayTagCountChange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -659,7 +659,7 @@ void UGameplayCueNotify_Static::K2_HandleGameplayCue(class AActor* MyTarget, EGa
 	Parms.EventType = EventType;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "K2_HandleGameplayCue"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "K2_HandleGameplayCue", SDK_PARMS_SIZE(Params::GameplayCueNotify_Static_K2_HandleGameplayCue, Parameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -683,7 +683,7 @@ bool UGameplayCueNotify_Static::OnActive(class AActor* MyTarget, const struct FG
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "OnActive"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "OnActive", SDK_PARMS_SIZE(Params::GameplayCueNotify_Static_OnActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -714,7 +714,7 @@ bool UGameplayCueNotify_Static::OnExecute(class AActor* MyTarget, const struct F
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "OnExecute"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "OnExecute", SDK_PARMS_SIZE(Params::GameplayCueNotify_Static_OnExecute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -745,7 +745,7 @@ bool UGameplayCueNotify_Static::OnRemove(class AActor* MyTarget, const struct FG
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "OnRemove"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "OnRemove", SDK_PARMS_SIZE(Params::GameplayCueNotify_Static_OnRemove, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -776,7 +776,7 @@ bool UGameplayCueNotify_Static::WhileActive(class AActor* MyTarget, const struct
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "WhileActive"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Static", "WhileActive", SDK_PARMS_SIZE(Params::GameplayCueNotify_Static_WhileActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -811,7 +811,7 @@ class UAbilityAsync_WaitAttributeChanged* UAbilityAsync_WaitAttributeChanged::Wa
 	Parms.Attribute = std::move(Attribute);
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitAttributeChanged", "WaitForAttributeChanged"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitAttributeChanged", "WaitForAttributeChanged", SDK_PARMS_SIZE(Params::AbilityAsync_WaitAttributeChanged_WaitForAttributeChanged, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -852,7 +852,7 @@ class UAbilityAsync_WaitGameplayEffectApplied* UAbilityAsync_WaitGameplayEffectA
 	Parms.TriggerOnce = TriggerOnce;
 	Parms.ListenForPeriodicEffect = ListenForPeriodicEffect;
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayEffectApplied", "WaitGameplayEffectAppliedToActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayEffectApplied", "WaitGameplayEffectAppliedToActor", SDK_PARMS_SIZE(Params::AbilityAsync_WaitGameplayEffectApplied_WaitGameplayEffectAppliedToActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -889,7 +889,7 @@ class UAbilityAsync_WaitGameplayEvent* UAbilityAsync_WaitGameplayEvent::WaitGame
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 	Parms.OnlyMatchExact = OnlyMatchExact;
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayEvent", "WaitGameplayEventToActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayEvent", "WaitGameplayEventToActor", SDK_PARMS_SIZE(Params::AbilityAsync_WaitGameplayEvent_WaitGameplayEventToActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -924,7 +924,7 @@ class UAbilityAsync_WaitGameplayTagAdded* UAbilityAsync_WaitGameplayTagAdded::Wa
 	Parms.Tag = std::move(Tag);
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagAdded", "WaitGameplayTagAddToActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagAdded", "WaitGameplayTagAddToActor", SDK_PARMS_SIZE(Params::AbilityAsync_WaitGameplayTagAdded_WaitGameplayTagAddToActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -959,7 +959,7 @@ class UAbilityAsync_WaitGameplayTagRemoved* UAbilityAsync_WaitGameplayTagRemoved
 	Parms.Tag = std::move(Tag);
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagRemoved", "WaitGameplayTagRemoveFromActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagRemoved", "WaitGameplayTagRemoveFromActor", SDK_PARMS_SIZE(Params::AbilityAsync_WaitGameplayTagRemoved_WaitGameplayTagRemoveFromActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -996,7 +996,7 @@ class UAbilityAsync_WaitGameplayTagQuery* UAbilityAsync_WaitGameplayTagQuery::Wa
 	Parms.TriggerCondition = TriggerCondition;
 	Parms.bOnlyTriggerOnce = bOnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagQuery", "WaitGameplayTagQueryOnActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityAsync_WaitGameplayTagQuery", "WaitGameplayTagQueryOnActor", SDK_PARMS_SIZE(Params::AbilityAsync_WaitGameplayTagQuery_WaitGameplayTagQueryOnActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1031,7 +1031,7 @@ struct FActiveGameplayEffectHandle UGameplayAbility::BP_ApplyGameplayEffectToOwn
 	Parms.GameplayEffectLevel = GameplayEffectLevel;
 	Parms.Stacks = Stacks;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_ApplyGameplayEffectToOwner"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_ApplyGameplayEffectToOwner", SDK_PARMS_SIZE(Params::GameplayAbility_BP_ApplyGameplayEffectToOwner, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1068,7 +1068,7 @@ TArray<struct FActiveGameplayEffectHandle> UGameplayAbility::BP_ApplyGameplayEff
 	Parms.GameplayEffectLevel = GameplayEffectLevel;
 	Parms.Stacks = Stacks;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_ApplyGameplayEffectToTarget"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_ApplyGameplayEffectToTarget", SDK_PARMS_SIZE(Params::GameplayAbility_BP_ApplyGameplayEffectToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1100,7 +1100,7 @@ void UGameplayAbility::BP_RemoveGameplayEffectFromOwnerWithAssetTags(const struc
 	Parms.WithAssetTags = std::move(WithAssetTags);
 	Parms.StacksToRemove = StacksToRemove;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_RemoveGameplayEffectFromOwnerWithAssetTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_RemoveGameplayEffectFromOwnerWithAssetTags", SDK_PARMS_SIZE(Params::GameplayAbility_BP_RemoveGameplayEffectFromOwnerWithAssetTags, StacksToRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1130,7 +1130,7 @@ void UGameplayAbility::BP_RemoveGameplayEffectFromOwnerWithGrantedTags(const str
 	Parms.WithGrantedTags = std::move(WithGrantedTags);
 	Parms.StacksToRemove = StacksToRemove;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_RemoveGameplayEffectFromOwnerWithGrantedTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_RemoveGameplayEffectFromOwnerWithGrantedTags", SDK_PARMS_SIZE(Params::GameplayAbility_BP_RemoveGameplayEffectFromOwnerWithGrantedTags, StacksToRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1160,7 +1160,7 @@ void UGameplayAbility::BP_RemoveGameplayEffectFromOwnerWithHandle(const struct F
 	Parms.Handle = std::move(Handle);
 	Parms.StacksToRemove = StacksToRemove;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_RemoveGameplayEffectFromOwnerWithHandle"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "BP_RemoveGameplayEffectFromOwnerWithHandle", SDK_PARMS_SIZE(Params::GameplayAbility_BP_RemoveGameplayEffectFromOwnerWithHandle, StacksToRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1188,7 +1188,7 @@ void UGameplayAbility::CancelTaskByInstanceName(class FName InstanceName)
 
 	Parms.InstanceName = InstanceName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "CancelTaskByInstanceName"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "CancelTaskByInstanceName", SDK_PARMS_SIZE(Params::GameplayAbility_CancelTaskByInstanceName, InstanceName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1218,7 +1218,7 @@ void UGameplayAbility::ConfirmTaskByInstanceName(class FName InstanceName, bool 
 	Parms.InstanceName = InstanceName;
 	Parms.bEndTask = bEndTask;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "ConfirmTaskByInstanceName"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "ConfirmTaskByInstanceName", SDK_PARMS_SIZE(Params::GameplayAbility_ConfirmTaskByInstanceName, bEndTask)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1246,7 +1246,7 @@ void UGameplayAbility::EndAbilityState(class FName OptionalStateNameToEnd)
 
 	Parms.OptionalStateNameToEnd = OptionalStateNameToEnd;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "EndAbilityState"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "EndAbilityState", SDK_PARMS_SIZE(Params::GameplayAbility_EndAbilityState, OptionalStateNameToEnd)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1274,7 +1274,7 @@ void UGameplayAbility::EndTaskByInstanceName(class FName InstanceName)
 
 	Parms.InstanceName = InstanceName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "EndTaskByInstanceName"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "EndTaskByInstanceName", SDK_PARMS_SIZE(Params::GameplayAbility_EndTaskByInstanceName, InstanceName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1294,7 +1294,7 @@ void UGameplayAbility::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1315,7 +1315,7 @@ void UGameplayAbility::K2_ActivateAbilityFromEvent(const struct FGameplayEventDa
 
 	Parms.EventData = std::move(EventData);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ActivateAbilityFromEvent"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ActivateAbilityFromEvent", SDK_PARMS_SIZE(Params::GameplayAbility_K2_ActivateAbilityFromEvent, EventData)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1342,7 +1342,7 @@ void UGameplayAbility::K2_AddGameplayCue(const struct FGameplayTag& GameplayCueT
 	Parms.Context = std::move(Context);
 	Parms.bRemoveOnAbilityEnd = bRemoveOnAbilityEnd;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_AddGameplayCue"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_AddGameplayCue", SDK_PARMS_SIZE(Params::GameplayAbility_K2_AddGameplayCue, bRemoveOnAbilityEnd)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1374,7 +1374,7 @@ void UGameplayAbility::K2_AddGameplayCueWithParams(const struct FGameplayTag& Ga
 	Parms.GameplayCueParameter = std::move(GameplayCueParameter);
 	Parms.bRemoveOnAbilityEnd = bRemoveOnAbilityEnd;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_AddGameplayCueWithParams"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_AddGameplayCueWithParams", SDK_PARMS_SIZE(Params::GameplayAbility_K2_AddGameplayCueWithParams, bRemoveOnAbilityEnd)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1403,7 +1403,7 @@ struct FActiveGameplayEffectHandle UGameplayAbility::K2_ApplyGameplayEffectSpecT
 
 	Parms.EffectSpecHandle = std::move(EffectSpecHandle);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ApplyGameplayEffectSpecToOwner"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ApplyGameplayEffectSpecToOwner", SDK_PARMS_SIZE(Params::GameplayAbility_K2_ApplyGameplayEffectSpecToOwner, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1436,7 +1436,7 @@ TArray<struct FActiveGameplayEffectHandle> UGameplayAbility::K2_ApplyGameplayEff
 	Parms.EffectSpecHandle = std::move(EffectSpecHandle);
 	Parms.TargetData = std::move(TargetData);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ApplyGameplayEffectSpecToTarget"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ApplyGameplayEffectSpecToTarget", SDK_PARMS_SIZE(Params::GameplayAbility_K2_ApplyGameplayEffectSpecToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1460,7 +1460,7 @@ void UGameplayAbility::K2_CancelAbility()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbility", "K2_CancelAbility");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CancelAbility"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CancelAbility", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1486,7 +1486,7 @@ bool UGameplayAbility::K2_CheckAbilityCooldown()
 
 	Params::GameplayAbility_K2_CheckAbilityCooldown Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CheckAbilityCooldown"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CheckAbilityCooldown", SDK_PARMS_SIZE(Params::GameplayAbility_K2_CheckAbilityCooldown, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1514,7 +1514,7 @@ bool UGameplayAbility::K2_CheckAbilityCost()
 
 	Params::GameplayAbility_K2_CheckAbilityCost Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CheckAbilityCost"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CheckAbilityCost", SDK_PARMS_SIZE(Params::GameplayAbility_K2_CheckAbilityCost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1542,7 +1542,7 @@ bool UGameplayAbility::K2_CommitAbility()
 
 	Params::GameplayAbility_K2_CommitAbility Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitAbility"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitAbility", SDK_PARMS_SIZE(Params::GameplayAbility_K2_CommitAbility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1575,7 +1575,7 @@ bool UGameplayAbility::K2_CommitAbilityCooldown(bool BroadcastCommitEvent, bool 
 	Parms.BroadcastCommitEvent = BroadcastCommitEvent;
 	Parms.ForceCooldown = ForceCooldown;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitAbilityCooldown"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitAbilityCooldown", SDK_PARMS_SIZE(Params::GameplayAbility_K2_CommitAbilityCooldown, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1606,7 +1606,7 @@ bool UGameplayAbility::K2_CommitAbilityCost(bool BroadcastCommitEvent)
 
 	Parms.BroadcastCommitEvent = BroadcastCommitEvent;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitAbilityCost"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitAbilityCost", SDK_PARMS_SIZE(Params::GameplayAbility_K2_CommitAbilityCost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1628,7 +1628,7 @@ void UGameplayAbility::K2_CommitExecute()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_CommitExecute", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitExecute"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CommitExecute", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1645,7 +1645,7 @@ void UGameplayAbility::K2_EndAbility()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbility", "K2_EndAbility");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_EndAbility"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_EndAbility", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1667,7 +1667,7 @@ void UGameplayAbility::K2_EndAbilityLocally()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbility", "K2_EndAbilityLocally");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_EndAbilityLocally"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_EndAbilityLocally", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1697,7 +1697,7 @@ void UGameplayAbility::K2_ExecuteGameplayCue(const struct FGameplayTag& Gameplay
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ExecuteGameplayCue"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ExecuteGameplayCue", SDK_PARMS_SIZE(Params::GameplayAbility_K2_ExecuteGameplayCue, Context)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1727,7 +1727,7 @@ void UGameplayAbility::K2_ExecuteGameplayCueWithParams(const struct FGameplayTag
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 	Parms.GameplayCueParameters = std::move(GameplayCueParameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ExecuteGameplayCueWithParams"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ExecuteGameplayCueWithParams", SDK_PARMS_SIZE(Params::GameplayAbility_K2_ExecuteGameplayCueWithParams, GameplayCueParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1753,7 +1753,7 @@ void UGameplayAbility::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_OnEndAbility"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_OnEndAbility", SDK_PARMS_SIZE(Params::GameplayAbility_K2_OnEndAbility, bWasCancelled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1776,7 +1776,7 @@ void UGameplayAbility::K2_RemoveGameplayCue(const struct FGameplayTag& GameplayC
 
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_RemoveGameplayCue"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_RemoveGameplayCue", SDK_PARMS_SIZE(Params::GameplayAbility_K2_RemoveGameplayCue, GameplayCueTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1802,7 +1802,7 @@ struct FGameplayAbilityTargetingLocationInfo UGameplayAbility::MakeTargetLocatio
 
 	Params::GameplayAbility_MakeTargetLocationInfoFromOwnerActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MakeTargetLocationInfoFromOwnerActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MakeTargetLocationInfoFromOwnerActor", SDK_PARMS_SIZE(Params::GameplayAbility_MakeTargetLocationInfoFromOwnerActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1833,7 +1833,7 @@ struct FGameplayAbilityTargetingLocationInfo UGameplayAbility::MakeTargetLocatio
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MakeTargetLocationInfoFromOwnerSkeletalMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MakeTargetLocationInfoFromOwnerSkeletalMeshComponent", SDK_PARMS_SIZE(Params::GameplayAbility_MakeTargetLocationInfoFromOwnerSkeletalMeshComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1863,7 +1863,7 @@ void UGameplayAbility::MontageJumpToSection(class FName SectionName)
 
 	Parms.SectionName = SectionName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MontageJumpToSection"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MontageJumpToSection", SDK_PARMS_SIZE(Params::GameplayAbility_MontageJumpToSection, SectionName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1893,7 +1893,7 @@ void UGameplayAbility::MontageSetNextSectionName(class FName FromSectionName, cl
 	Parms.FromSectionName = FromSectionName;
 	Parms.ToSectionName = ToSectionName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MontageSetNextSectionName"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MontageSetNextSectionName", SDK_PARMS_SIZE(Params::GameplayAbility_MontageSetNextSectionName, ToSectionName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1921,7 +1921,7 @@ void UGameplayAbility::MontageStop(float OverrideBlendOutTime)
 
 	Parms.OverrideBlendOutTime = OverrideBlendOutTime;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MontageStop"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MontageStop", SDK_PARMS_SIZE(Params::GameplayAbility_MontageStop, OverrideBlendOutTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1943,7 +1943,7 @@ void UGameplayAbility::RemoveGrantedByEffect()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbility", "RemoveGrantedByEffect");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "RemoveGrantedByEffect"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "RemoveGrantedByEffect", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1973,7 +1973,7 @@ void UGameplayAbility::SendGameplayEvent(const struct FGameplayTag& EventTag, co
 	Parms.EventTag = std::move(EventTag);
 	Parms.Payload = std::move(Payload);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "SendGameplayEvent"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "SendGameplayEvent", SDK_PARMS_SIZE(Params::GameplayAbility_SendGameplayEvent, Payload)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2001,7 +2001,7 @@ void UGameplayAbility::SetCanBeCanceled(bool bCanBeCanceled)
 
 	Parms.bCanBeCanceled = bCanBeCanceled;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "SetCanBeCanceled"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "SetCanBeCanceled", SDK_PARMS_SIZE(Params::GameplayAbility_SetCanBeCanceled, bCanBeCanceled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2029,7 +2029,7 @@ void UGameplayAbility::SetShouldBlockOtherAbilities(bool bShouldBlockAbilities)
 
 	Parms.bShouldBlockAbilities = bShouldBlockAbilities;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "SetShouldBlockOtherAbilities"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "SetShouldBlockOtherAbilities", SDK_PARMS_SIZE(Params::GameplayAbility_SetShouldBlockOtherAbilities, bShouldBlockAbilities)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2055,7 +2055,7 @@ int32 UGameplayAbility::GetAbilityLevel() const
 
 	Params::GameplayAbility_GetAbilityLevel Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAbilityLevel"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAbilityLevel", SDK_PARMS_SIZE(Params::GameplayAbility_GetAbilityLevel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2088,7 +2088,7 @@ int32 UGameplayAbility::GetAbilityLevel_BP(const struct FGameplayAbilitySpecHand
 	Parms.Handle = std::move(Handle);
 	Parms.ActorInfo = std::move(ActorInfo);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAbilityLevel_BP"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAbilityLevel_BP", SDK_PARMS_SIZE(Params::GameplayAbility_GetAbilityLevel_BP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2116,7 +2116,7 @@ class UAbilitySystemComponent* UGameplayAbility::GetAbilitySystemComponentFromAc
 
 	Params::GameplayAbility_GetAbilitySystemComponentFromActorInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAbilitySystemComponentFromActorInfo"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAbilitySystemComponentFromActorInfo", SDK_PARMS_SIZE(Params::GameplayAbility_GetAbilitySystemComponentFromActorInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2144,7 +2144,7 @@ struct FGameplayAbilityActorInfo UGameplayAbility::GetActorInfo() const
 
 	Params::GameplayAbility_GetActorInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetActorInfo"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetActorInfo", SDK_PARMS_SIZE(Params::GameplayAbility_GetActorInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2172,7 +2172,7 @@ class AActor* UGameplayAbility::GetAvatarActorFromActorInfo() const
 
 	Params::GameplayAbility_GetAvatarActorFromActorInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAvatarActorFromActorInfo"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetAvatarActorFromActorInfo", SDK_PARMS_SIZE(Params::GameplayAbility_GetAvatarActorFromActorInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2203,7 +2203,7 @@ struct FGameplayEffectContextHandle UGameplayAbility::GetContextFromOwner(const 
 
 	Parms.OptionalTargetData = std::move(OptionalTargetData);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetContextFromOwner"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetContextFromOwner", SDK_PARMS_SIZE(Params::GameplayAbility_GetContextFromOwner, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2231,7 +2231,7 @@ float UGameplayAbility::GetCooldownTimeRemaining() const
 
 	Params::GameplayAbility_GetCooldownTimeRemaining Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetCooldownTimeRemaining"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetCooldownTimeRemaining", SDK_PARMS_SIZE(Params::GameplayAbility_GetCooldownTimeRemaining, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2259,7 +2259,7 @@ class UAnimMontage* UGameplayAbility::GetCurrentMontage() const
 
 	Params::GameplayAbility_GetCurrentMontage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetCurrentMontage"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetCurrentMontage", SDK_PARMS_SIZE(Params::GameplayAbility_GetCurrentMontage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2287,7 +2287,7 @@ class UObject* UGameplayAbility::GetCurrentSourceObject() const
 
 	Params::GameplayAbility_GetCurrentSourceObject Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetCurrentSourceObject"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetCurrentSourceObject", SDK_PARMS_SIZE(Params::GameplayAbility_GetCurrentSourceObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2315,7 +2315,7 @@ struct FGameplayEffectContextHandle UGameplayAbility::GetGrantedByEffectContext(
 
 	Params::GameplayAbility_GetGrantedByEffectContext Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetGrantedByEffectContext"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetGrantedByEffectContext", SDK_PARMS_SIZE(Params::GameplayAbility_GetGrantedByEffectContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2343,7 +2343,7 @@ class AActor* UGameplayAbility::GetOwningActorFromActorInfo() const
 
 	Params::GameplayAbility_GetOwningActorFromActorInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetOwningActorFromActorInfo"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetOwningActorFromActorInfo", SDK_PARMS_SIZE(Params::GameplayAbility_GetOwningActorFromActorInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2371,7 +2371,7 @@ class USkeletalMeshComponent* UGameplayAbility::GetOwningComponentFromActorInfo(
 
 	Params::GameplayAbility_GetOwningComponentFromActorInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetOwningComponentFromActorInfo"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetOwningComponentFromActorInfo", SDK_PARMS_SIZE(Params::GameplayAbility_GetOwningComponentFromActorInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2404,7 +2404,7 @@ class UObject* UGameplayAbility::GetSourceObject_BP(const struct FGameplayAbilit
 	Parms.Handle = std::move(Handle);
 	Parms.ActorInfo = std::move(ActorInfo);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetSourceObject_BP"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "GetSourceObject_BP", SDK_PARMS_SIZE(Params::GameplayAbility_GetSourceObject_BP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2428,7 +2428,7 @@ void UGameplayAbility::InvalidateClientPredictionKey() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbility", "InvalidateClientPredictionKey");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "InvalidateClientPredictionKey"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "InvalidateClientPredictionKey", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2454,7 +2454,7 @@ bool UGameplayAbility::IsLocallyControlled() const
 
 	Params::GameplayAbility_IsLocallyControlled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "IsLocallyControlled"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "IsLocallyControlled", SDK_PARMS_SIZE(Params::GameplayAbility_IsLocallyControlled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2486,7 +2486,7 @@ bool UGameplayAbility::K2_CanActivateAbility(const struct FGameplayAbilityActorI
 	Parms.ActorInfo = std::move(ActorInfo);
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CanActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_CanActivateAbility", SDK_PARMS_SIZE(Params::GameplayAbility_K2_CanActivateAbility, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2512,7 +2512,7 @@ bool UGameplayAbility::K2_HasAuthority() const
 
 	Params::GameplayAbility_K2_HasAuthority Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_HasAuthority"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_HasAuthority", SDK_PARMS_SIZE(Params::GameplayAbility_K2_HasAuthority, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2543,7 +2543,7 @@ bool UGameplayAbility::K2_ShouldAbilityRespondToEvent(const struct FGameplayAbil
 	Parms.ActorInfo = std::move(ActorInfo);
 	Parms.Payload = std::move(Payload);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ShouldAbilityRespondToEvent"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "K2_ShouldAbilityRespondToEvent", SDK_PARMS_SIZE(Params::GameplayAbility_K2_ShouldAbilityRespondToEvent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2571,7 +2571,7 @@ struct FGameplayEffectSpecHandle UGameplayAbility::MakeOutgoingGameplayEffectSpe
 	Parms.GameplayEffectClass = GameplayEffectClass;
 	Parms.Level = Level;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MakeOutgoingGameplayEffectSpec"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbility", "MakeOutgoingGameplayEffectSpec", SDK_PARMS_SIZE(Params::GameplayAbility_MakeOutgoingGameplayEffectSpec, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2595,7 +2595,7 @@ void AGameplayAbilityTargetActor::CancelTargeting()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbilityTargetActor", "CancelTargeting");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityTargetActor", "CancelTargeting"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityTargetActor", "CancelTargeting", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2617,7 +2617,7 @@ void AGameplayAbilityTargetActor::ConfirmTargeting()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayAbilityTargetActor", "ConfirmTargeting");
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityTargetActor", "ConfirmTargeting"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityTargetActor", "ConfirmTargeting", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2645,7 +2645,7 @@ void AGameplayAbilityWorldReticle::FaceTowardSource(bool bFaceIn2D)
 
 	Parms.bFaceIn2D = bFaceIn2D;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "FaceTowardSource"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "FaceTowardSource", SDK_PARMS_SIZE(Params::GameplayAbilityWorldReticle_FaceTowardSource, bFaceIn2D)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2665,7 +2665,7 @@ void AGameplayAbilityWorldReticle::OnParametersInitialized()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnParametersInitialized", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "OnParametersInitialized"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "OnParametersInitialized", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2686,7 +2686,7 @@ void AGameplayAbilityWorldReticle::OnTargetingAnActor(bool bNewValue)
 
 	Parms.bNewValue = bNewValue;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "OnTargetingAnActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "OnTargetingAnActor", SDK_PARMS_SIZE(Params::GameplayAbilityWorldReticle_OnTargetingAnActor, bNewValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2707,7 +2707,7 @@ void AGameplayAbilityWorldReticle::OnValidTargetChanged(bool bNewValue)
 
 	Parms.bNewValue = bNewValue;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "OnValidTargetChanged"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "OnValidTargetChanged", SDK_PARMS_SIZE(Params::GameplayAbilityWorldReticle_OnValidTargetChanged, bNewValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2730,7 +2730,7 @@ void AGameplayAbilityWorldReticle::SetReticleMaterialParamFloat(class FName Para
 	Parms.ParamName = ParamName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "SetReticleMaterialParamFloat"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "SetReticleMaterialParamFloat", SDK_PARMS_SIZE(Params::GameplayAbilityWorldReticle_SetReticleMaterialParamFloat, Value)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2753,7 +2753,7 @@ void AGameplayAbilityWorldReticle::SetReticleMaterialParamVector(class FName Par
 	Parms.ParamName = ParamName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "SetReticleMaterialParamVector"))
+	if (InSDKUtils::CanCall(Func, "GameplayAbilityWorldReticle", "SetReticleMaterialParamVector", SDK_PARMS_SIZE(Params::GameplayAbilityWorldReticle_SetReticleMaterialParamVector, Value)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2797,7 +2797,7 @@ class UAbilityTask_ApplyRootMotionConstantForce* UAbilityTask_ApplyRootMotionCon
 	Parms.ClampVelocityOnFinish = ClampVelocityOnFinish;
 	Parms.bEnableGravity_0 = bEnableGravity_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionConstantForce", "ApplyRootMotionConstantForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionConstantForce", "ApplyRootMotionConstantForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionConstantForce_ApplyRootMotionConstantForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2852,7 +2852,7 @@ class UAbilityTask_ApplyRootMotionJumpForce* UAbilityTask_ApplyRootMotionJumpFor
 	Parms.PathOffsetCurve_0 = PathOffsetCurve_0;
 	Parms.TimeMappingCurve_0 = TimeMappingCurve_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionJumpForce", "ApplyRootMotionJumpForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionJumpForce", "ApplyRootMotionJumpForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionJumpForce_ApplyRootMotionJumpForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2876,7 +2876,7 @@ void UAbilityTask_ApplyRootMotionJumpForce::Finish()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_ApplyRootMotionJumpForce", "Finish");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionJumpForce", "Finish"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionJumpForce", "Finish", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2904,7 +2904,7 @@ void UAbilityTask_ApplyRootMotionJumpForce::OnLandedCallback(const struct FHitRe
 
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionJumpForce", "OnLandedCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionJumpForce", "OnLandedCallback", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionJumpForce_OnLandedCallback, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2967,7 +2967,7 @@ class UAbilityTask_ApplyRootMotionMoveToActorForce* UAbilityTask_ApplyRootMotion
 	Parms.bDisableDestinationReachedInterrupt_0 = bDisableDestinationReachedInterrupt_0;
 	Parms.ReachedDestinationDistance_0 = ReachedDestinationDistance_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "ApplyRootMotionMoveToActorForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "ApplyRootMotionMoveToActorForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionMoveToActorForce_ApplyRootMotionMoveToActorForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3034,7 +3034,7 @@ class UAbilityTask_ApplyRootMotionMoveToActorForce* UAbilityTask_ApplyRootMotion
 	Parms.bDisableDestinationReachedInterrupt_0 = bDisableDestinationReachedInterrupt_0;
 	Parms.ReachedDestinationDistance_0 = ReachedDestinationDistance_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "ApplyRootMotionMoveToComponentForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "ApplyRootMotionMoveToComponentForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionMoveToActorForce_ApplyRootMotionMoveToComponentForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3103,7 +3103,7 @@ class UAbilityTask_ApplyRootMotionMoveToActorForce* UAbilityTask_ApplyRootMotion
 	Parms.bDisableDestinationReachedInterrupt_0 = bDisableDestinationReachedInterrupt_0;
 	Parms.ReachedDestinationDistance_0 = ReachedDestinationDistance_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "ApplyRootMotionMoveToTargetDataActorForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "ApplyRootMotionMoveToTargetDataActorForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionMoveToActorForce_ApplyRootMotionMoveToTargetDataActorForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3127,7 +3127,7 @@ void UAbilityTask_ApplyRootMotionMoveToActorForce::OnRep_TargetLocation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_ApplyRootMotionMoveToActorForce", "OnRep_TargetLocation");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "OnRep_TargetLocation"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "OnRep_TargetLocation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3157,7 +3157,7 @@ void UAbilityTask_ApplyRootMotionMoveToActorForce::OnTargetActorSwapped(class AA
 	Parms.OriginalTarget = OriginalTarget;
 	Parms.NewTarget = NewTarget;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "OnTargetActorSwapped"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToActorForce", "OnTargetActorSwapped", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionMoveToActorForce_OnTargetActorSwapped, NewTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3206,7 +3206,7 @@ class UAbilityTask_ApplyRootMotionMoveToForce* UAbilityTask_ApplyRootMotionMoveT
 	Parms.SetVelocityOnFinish = std::move(SetVelocityOnFinish);
 	Parms.ClampVelocityOnFinish = ClampVelocityOnFinish;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToForce", "ApplyRootMotionMoveToForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionMoveToForce", "ApplyRootMotionMoveToForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionMoveToForce_ApplyRootMotionMoveToForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3269,7 +3269,7 @@ class UAbilityTask_ApplyRootMotionRadialForce* UAbilityTask_ApplyRootMotionRadia
 	Parms.SetVelocityOnFinish = std::move(SetVelocityOnFinish);
 	Parms.ClampVelocityOnFinish = ClampVelocityOnFinish;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionRadialForce", "ApplyRootMotionRadialForce"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_ApplyRootMotionRadialForce", "ApplyRootMotionRadialForce", SDK_PARMS_SIZE(Params::AbilityTask_ApplyRootMotionRadialForce_ApplyRootMotionRadialForce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3310,7 +3310,7 @@ class UAbilityTask_MoveToLocation* UAbilityTask_MoveToLocation::MoveToLocation(c
 	Parms.OptionalInterpolationCurve = OptionalInterpolationCurve;
 	Parms.OptionalVectorInterpolationCurve = OptionalVectorInterpolationCurve;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_MoveToLocation", "MoveToLocation"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_MoveToLocation", "MoveToLocation", SDK_PARMS_SIZE(Params::AbilityTask_MoveToLocation_MoveToLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3343,7 +3343,7 @@ class UAbilityTask_NetworkSyncPoint* UAbilityTask_NetworkSyncPoint::WaitNetSync(
 	Parms.OwningAbility = OwningAbility;
 	Parms.SyncType = SyncType;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_NetworkSyncPoint", "WaitNetSync"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_NetworkSyncPoint", "WaitNetSync", SDK_PARMS_SIZE(Params::AbilityTask_NetworkSyncPoint_WaitNetSync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3367,7 +3367,7 @@ void UAbilityTask_NetworkSyncPoint::OnSignalCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_NetworkSyncPoint", "OnSignalCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_NetworkSyncPoint", "OnSignalCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_NetworkSyncPoint", "OnSignalCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3412,7 +3412,7 @@ class UAbilityTask_PlayMontageAndWait* UAbilityTask_PlayMontageAndWait::CreatePl
 	Parms.StartTimeSeconds_0 = StartTimeSeconds_0;
 	Parms.bAllowInterruptAfterBlendOut_0 = bAllowInterruptAfterBlendOut_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "CreatePlayMontageAndWaitProxy"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "CreatePlayMontageAndWaitProxy", SDK_PARMS_SIZE(Params::AbilityTask_PlayMontageAndWait_CreatePlayMontageAndWaitProxy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3436,7 +3436,7 @@ void UAbilityTask_PlayMontageAndWait::OnGameplayAbilityCancelled()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_PlayMontageAndWait", "OnGameplayAbilityCancelled");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnGameplayAbilityCancelled"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnGameplayAbilityCancelled", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3464,7 +3464,7 @@ void UAbilityTask_PlayMontageAndWait::OnMontageBlendedIn(class UAnimMontage* Mon
 
 	Parms.Montage = Montage;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageBlendedIn"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageBlendedIn", SDK_PARMS_SIZE(Params::AbilityTask_PlayMontageAndWait_OnMontageBlendedIn, Montage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3494,7 +3494,7 @@ void UAbilityTask_PlayMontageAndWait::OnMontageBlendingOut(class UAnimMontage* M
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageBlendingOut"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageBlendingOut", SDK_PARMS_SIZE(Params::AbilityTask_PlayMontageAndWait_OnMontageBlendingOut, bInterrupted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3524,7 +3524,7 @@ void UAbilityTask_PlayMontageAndWait::OnMontageEnded(class UAnimMontage* Montage
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageEnded"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageEnded", SDK_PARMS_SIZE(Params::AbilityTask_PlayMontageAndWait_OnMontageEnded, bInterrupted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3546,7 +3546,7 @@ void UAbilityTask_PlayMontageAndWait::OnMontageInterrupted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_PlayMontageAndWait", "OnMontageInterrupted");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageInterrupted"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PlayMontageAndWait", "OnMontageInterrupted", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3579,7 +3579,7 @@ class UAbilityTask_Repeat* UAbilityTask_Repeat::RepeatAction(class UGameplayAbil
 	Parms.TimeBetweenActions = TimeBetweenActions;
 	Parms.TotalActionCount = TotalActionCount;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_Repeat", "RepeatAction"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_Repeat", "RepeatAction", SDK_PARMS_SIZE(Params::AbilityTask_Repeat_RepeatAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3614,7 +3614,7 @@ class UAbilityTask_SpawnActor* UAbilityTask_SpawnActor::SpawnActor(class UGamepl
 	Parms.TargetData = std::move(TargetData);
 	Parms.Class_0 = Class_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_SpawnActor", "SpawnActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_SpawnActor", "SpawnActor", SDK_PARMS_SIZE(Params::AbilityTask_SpawnActor_SpawnActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3650,7 +3650,7 @@ bool UAbilityTask_SpawnActor::BeginSpawningActor(class UGameplayAbility* OwningA
 	Parms.TargetData = std::move(TargetData);
 	Parms.Class_0 = Class_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_SpawnActor", "BeginSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_SpawnActor", "BeginSpawningActor", SDK_PARMS_SIZE(Params::AbilityTask_SpawnActor_BeginSpawningActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3687,7 +3687,7 @@ void UAbilityTask_SpawnActor::FinishSpawningActor(class UGameplayAbility* Owning
 	Parms.TargetData = std::move(TargetData);
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_SpawnActor", "FinishSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_SpawnActor", "FinishSpawningActor", SDK_PARMS_SIZE(Params::AbilityTask_SpawnActor_FinishSpawningActor, SpawnedActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3720,7 +3720,7 @@ class UAbilityTask_StartAbilityState* UAbilityTask_StartAbilityState::StartAbili
 	Parms.StateName = StateName;
 	Parms.bEndCurrentState = bEndCurrentState;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_StartAbilityState", "StartAbilityState"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_StartAbilityState", "StartAbilityState", SDK_PARMS_SIZE(Params::AbilityTask_StartAbilityState_StartAbilityState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3757,7 +3757,7 @@ class UAbilityTask_VisualizeTargeting* UAbilityTask_VisualizeTargeting::Visualiz
 	Parms.TaskInstanceName = TaskInstanceName;
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "VisualizeTargeting"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "VisualizeTargeting", SDK_PARMS_SIZE(Params::AbilityTask_VisualizeTargeting_VisualizeTargeting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3794,7 +3794,7 @@ class UAbilityTask_VisualizeTargeting* UAbilityTask_VisualizeTargeting::Visualiz
 	Parms.TaskInstanceName = TaskInstanceName;
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "VisualizeTargetingUsingActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "VisualizeTargetingUsingActor", SDK_PARMS_SIZE(Params::AbilityTask_VisualizeTargeting_VisualizeTargetingUsingActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3828,7 +3828,7 @@ bool UAbilityTask_VisualizeTargeting::BeginSpawningActor(class UGameplayAbility*
 	Parms.OwningAbility = OwningAbility;
 	Parms.Class_0 = Class_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "BeginSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "BeginSpawningActor", SDK_PARMS_SIZE(Params::AbilityTask_VisualizeTargeting_BeginSpawningActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3863,7 +3863,7 @@ void UAbilityTask_VisualizeTargeting::FinishSpawningActor(class UGameplayAbility
 	Parms.OwningAbility = OwningAbility;
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "FinishSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_VisualizeTargeting", "FinishSpawningActor", SDK_PARMS_SIZE(Params::AbilityTask_VisualizeTargeting_FinishSpawningActor, SpawnedActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3900,7 +3900,7 @@ class UAbilityTask_WaitAbilityActivate* UAbilityTask_WaitAbilityActivate::WaitFo
 	Parms.IncludeTriggeredAbilities = IncludeTriggeredAbilities;
 	Parms.TriggerOnce = TriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "WaitForAbilityActivate"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "WaitForAbilityActivate", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityActivate_WaitForAbilityActivate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3937,7 +3937,7 @@ class UAbilityTask_WaitAbilityActivate* UAbilityTask_WaitAbilityActivate::WaitFo
 	Parms.IncludeTriggeredAbilities = IncludeTriggeredAbilities;
 	Parms.TriggerOnce = TriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "WaitForAbilityActivate_Query"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "WaitForAbilityActivate_Query", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityActivate_WaitForAbilityActivate_Query, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3974,7 +3974,7 @@ class UAbilityTask_WaitAbilityActivate* UAbilityTask_WaitAbilityActivate::WaitFo
 	Parms.IncludeTriggeredAbilities = IncludeTriggeredAbilities;
 	Parms.TriggerOnce = TriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "WaitForAbilityActivateWithTagRequirements"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "WaitForAbilityActivateWithTagRequirements", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityActivate_WaitForAbilityActivateWithTagRequirements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4004,7 +4004,7 @@ void UAbilityTask_WaitAbilityActivate::OnAbilityActivate(class UGameplayAbility*
 
 	Parms.ActivatedAbility = ActivatedAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "OnAbilityActivate"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityActivate", "OnAbilityActivate", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityActivate_OnAbilityActivate, ActivatedAbility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4039,7 +4039,7 @@ class UAbilityTask_WaitAbilityCommit* UAbilityTask_WaitAbilityCommit::WaitForAbi
 	Parms.WithoutTage = std::move(WithoutTage);
 	Parms.TriggerOnce = TriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityCommit", "WaitForAbilityCommit"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityCommit", "WaitForAbilityCommit", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityCommit_WaitForAbilityCommit, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4074,7 +4074,7 @@ class UAbilityTask_WaitAbilityCommit* UAbilityTask_WaitAbilityCommit::WaitForAbi
 	Parms.Query = std::move(Query);
 	Parms.TriggerOnce = TriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityCommit", "WaitForAbilityCommit_Query"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityCommit", "WaitForAbilityCommit_Query", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityCommit_WaitForAbilityCommit_Query, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4104,7 +4104,7 @@ void UAbilityTask_WaitAbilityCommit::OnAbilityCommit(class UGameplayAbility* Act
 
 	Parms.ActivatedAbility = ActivatedAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityCommit", "OnAbilityCommit"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAbilityCommit", "OnAbilityCommit", SDK_PARMS_SIZE(Params::AbilityTask_WaitAbilityCommit_OnAbilityCommit, ActivatedAbility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4143,7 +4143,7 @@ class UAbilityTask_WaitAttributeChange* UAbilityTask_WaitAttributeChange::WaitFo
 	Parms.TriggerOnce = TriggerOnce;
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChange", "WaitForAttributeChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChange", "WaitForAttributeChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitAttributeChange_WaitForAttributeChange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4188,7 +4188,7 @@ class UAbilityTask_WaitAttributeChange* UAbilityTask_WaitAttributeChange::WaitFo
 	Parms.TriggerOnce = TriggerOnce;
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChange", "WaitForAttributeChangeWithComparison"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChange", "WaitForAttributeChangeWithComparison", SDK_PARMS_SIZE(Params::AbilityTask_WaitAttributeChange_WaitForAttributeChangeWithComparison, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4231,7 +4231,7 @@ class UAbilityTask_WaitAttributeChangeRatioThreshold* UAbilityTask_WaitAttribute
 	Parms.bTriggerOnce = bTriggerOnce;
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChangeRatioThreshold", "WaitForAttributeChangeRatioThreshold"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChangeRatioThreshold", "WaitForAttributeChangeRatioThreshold", SDK_PARMS_SIZE(Params::AbilityTask_WaitAttributeChangeRatioThreshold_WaitForAttributeChangeRatioThreshold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4272,7 +4272,7 @@ class UAbilityTask_WaitAttributeChangeThreshold* UAbilityTask_WaitAttributeChang
 	Parms.bTriggerOnce = bTriggerOnce;
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChangeThreshold", "WaitForAttributeChangeThreshold"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitAttributeChangeThreshold", "WaitForAttributeChangeThreshold", SDK_PARMS_SIZE(Params::AbilityTask_WaitAttributeChangeThreshold_WaitForAttributeChangeThreshold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4303,7 +4303,7 @@ class UAbilityTask_WaitConfirm* UAbilityTask_WaitConfirm::WaitConfirm(class UGam
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirm", "WaitConfirm"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirm", "WaitConfirm", SDK_PARMS_SIZE(Params::AbilityTask_WaitConfirm_WaitConfirm, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4333,7 +4333,7 @@ void UAbilityTask_WaitConfirm::OnConfirmCallback(class UGameplayAbility* InAbili
 
 	Parms.InAbility = InAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirm", "OnConfirmCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirm", "OnConfirmCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitConfirm_OnConfirmCallback, InAbility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4362,7 +4362,7 @@ class UAbilityTask_WaitConfirmCancel* UAbilityTask_WaitConfirmCancel::WaitConfir
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "WaitConfirmCancel"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "WaitConfirmCancel", SDK_PARMS_SIZE(Params::AbilityTask_WaitConfirmCancel_WaitConfirmCancel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4386,7 +4386,7 @@ void UAbilityTask_WaitConfirmCancel::OnCancelCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitConfirmCancel", "OnCancelCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnCancelCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnCancelCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4408,7 +4408,7 @@ void UAbilityTask_WaitConfirmCancel::OnConfirmCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitConfirmCancel", "OnConfirmCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnConfirmCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnConfirmCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4430,7 +4430,7 @@ void UAbilityTask_WaitConfirmCancel::OnLocalCancelCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitConfirmCancel", "OnLocalCancelCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnLocalCancelCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnLocalCancelCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4452,7 +4452,7 @@ void UAbilityTask_WaitConfirmCancel::OnLocalConfirmCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitConfirmCancel", "OnLocalConfirmCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnLocalConfirmCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitConfirmCancel", "OnLocalConfirmCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4483,7 +4483,7 @@ class UAbilityTask_WaitDelay* UAbilityTask_WaitDelay::WaitDelay(class UGameplayA
 	Parms.OwningAbility = OwningAbility;
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitDelay", "WaitDelay"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitDelay", "WaitDelay", SDK_PARMS_SIZE(Params::AbilityTask_WaitDelay_WaitDelay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4517,7 +4517,7 @@ void UAbilityTask_WaitGameplayEffectApplied::OnApplyGameplayEffectCallback(class
 	Parms.SpecApplied = std::move(SpecApplied);
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied", "OnApplyGameplayEffectCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied", "OnApplyGameplayEffectCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectApplied_OnApplyGameplayEffectCallback, ActiveHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4558,7 +4558,7 @@ class UAbilityTask_WaitGameplayEffectApplied_Self* UAbilityTask_WaitGameplayEffe
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 	Parms.ListenForPeriodicEffect = ListenForPeriodicEffect;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Self", "WaitGameplayEffectAppliedToSelf"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Self", "WaitGameplayEffectAppliedToSelf", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectApplied_Self_WaitGameplayEffectAppliedToSelf, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4601,7 +4601,7 @@ class UAbilityTask_WaitGameplayEffectApplied_Self* UAbilityTask_WaitGameplayEffe
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 	Parms.ListenForPeriodicEffect = ListenForPeriodicEffect;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Self", "WaitGameplayEffectAppliedToSelf_Query"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Self", "WaitGameplayEffectAppliedToSelf_Query", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectApplied_Self_WaitGameplayEffectAppliedToSelf_Query, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4644,7 +4644,7 @@ class UAbilityTask_WaitGameplayEffectApplied_Target* UAbilityTask_WaitGameplayEf
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 	Parms.ListenForPeriodicEffects = ListenForPeriodicEffects;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Target", "WaitGameplayEffectAppliedToTarget"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Target", "WaitGameplayEffectAppliedToTarget", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectApplied_Target_WaitGameplayEffectAppliedToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4687,7 +4687,7 @@ class UAbilityTask_WaitGameplayEffectApplied_Target* UAbilityTask_WaitGameplayEf
 	Parms.OptionalExternalOwner = OptionalExternalOwner;
 	Parms.ListenForPeriodicEffect = ListenForPeriodicEffect;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Target", "WaitGameplayEffectAppliedToTarget_Query"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectApplied_Target", "WaitGameplayEffectAppliedToTarget_Query", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectApplied_Target_WaitGameplayEffectAppliedToTarget_Query, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4726,7 +4726,7 @@ class UAbilityTask_WaitGameplayEffectBlockedImmunity* UAbilityTask_WaitGameplayE
 	Parms.OptionalExternalTarget = OptionalExternalTarget;
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectBlockedImmunity", "WaitGameplayEffectBlockedByImmunity"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectBlockedImmunity", "WaitGameplayEffectBlockedByImmunity", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectBlockedImmunity_WaitGameplayEffectBlockedByImmunity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4759,7 +4759,7 @@ class UAbilityTask_WaitGameplayEffectRemoved* UAbilityTask_WaitGameplayEffectRem
 	Parms.OwningAbility = OwningAbility;
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectRemoved", "WaitForGameplayEffectRemoved"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectRemoved", "WaitForGameplayEffectRemoved", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectRemoved_WaitForGameplayEffectRemoved, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4789,7 +4789,7 @@ void UAbilityTask_WaitGameplayEffectRemoved::OnGameplayEffectRemoved(const struc
 
 	Parms.InGameplayEffectRemovalInfo = std::move(InGameplayEffectRemovalInfo);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectRemoved", "OnGameplayEffectRemoved"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectRemoved", "OnGameplayEffectRemoved", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectRemoved_OnGameplayEffectRemoved, InGameplayEffectRemovalInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4820,7 +4820,7 @@ class UAbilityTask_WaitGameplayEffectStackChange* UAbilityTask_WaitGameplayEffec
 	Parms.OwningAbility = OwningAbility;
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectStackChange", "WaitForGameplayEffectStackChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectStackChange", "WaitForGameplayEffectStackChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectStackChange_WaitForGameplayEffectStackChange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4854,7 +4854,7 @@ void UAbilityTask_WaitGameplayEffectStackChange::OnGameplayEffectStackChange(con
 	Parms.NewCount = NewCount;
 	Parms.OldCount = OldCount;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectStackChange", "OnGameplayEffectStackChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEffectStackChange", "OnGameplayEffectStackChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEffectStackChange_OnGameplayEffectStackChange, OldCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4891,7 +4891,7 @@ class UAbilityTask_WaitGameplayEvent* UAbilityTask_WaitGameplayEvent::WaitGamepl
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 	Parms.OnlyMatchExact = OnlyMatchExact;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEvent", "WaitGameplayEvent"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayEvent", "WaitGameplayEvent", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayEvent_WaitGameplayEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4923,7 +4923,7 @@ void UAbilityTask_WaitGameplayTag::GameplayTagCallback(const struct FGameplayTag
 	Parms.Tag = std::move(Tag);
 	Parms.NewCount = NewCount;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTag", "GameplayTagCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTag", "GameplayTagCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayTag_GameplayTagCallback, NewCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4958,7 +4958,7 @@ class UAbilityTask_WaitGameplayTagAdded* UAbilityTask_WaitGameplayTagAdded::Wait
 	Parms.InOptionalExternalTarget = InOptionalExternalTarget;
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagAdded", "WaitGameplayTagAdd"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagAdded", "WaitGameplayTagAdd", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayTagAdded_WaitGameplayTagAdd, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4995,7 +4995,7 @@ class UAbilityTask_WaitGameplayTagRemoved* UAbilityTask_WaitGameplayTagRemoved::
 	Parms.InOptionalExternalTarget = InOptionalExternalTarget;
 	Parms.OnlyTriggerOnce = OnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagRemoved", "WaitGameplayTagRemove"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagRemoved", "WaitGameplayTagRemove", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayTagRemoved_WaitGameplayTagRemove, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5034,7 +5034,7 @@ class UAbilityTask_WaitGameplayTagQuery* UAbilityTask_WaitGameplayTagQuery::Wait
 	Parms.TriggerCondition = TriggerCondition;
 	Parms.bOnlyTriggerOnce = bOnlyTriggerOnce;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagQuery", "WaitGameplayTagQuery"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagQuery", "WaitGameplayTagQuery", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayTagQuery_WaitGameplayTagQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5066,7 +5066,7 @@ void UAbilityTask_WaitGameplayTagQuery::UpdateTargetTags(const struct FGameplayT
 	Parms.Tag = std::move(Tag);
 	Parms.NewCount = NewCount;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagQuery", "UpdateTargetTags"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitGameplayTagQuery", "UpdateTargetTags", SDK_PARMS_SIZE(Params::AbilityTask_WaitGameplayTagQuery_UpdateTargetTags, NewCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5097,7 +5097,7 @@ class UAbilityTask_WaitInputPress* UAbilityTask_WaitInputPress::WaitInputPress(c
 	Parms.OwningAbility = OwningAbility;
 	Parms.bTestAlreadyPressed = bTestAlreadyPressed;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputPress", "WaitInputPress"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputPress", "WaitInputPress", SDK_PARMS_SIZE(Params::AbilityTask_WaitInputPress_WaitInputPress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5121,7 +5121,7 @@ void UAbilityTask_WaitInputPress::OnPressCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitInputPress", "OnPressCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputPress", "OnPressCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputPress", "OnPressCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5152,7 +5152,7 @@ class UAbilityTask_WaitInputRelease* UAbilityTask_WaitInputRelease::WaitInputRel
 	Parms.OwningAbility = OwningAbility;
 	Parms.bTestAlreadyReleased = bTestAlreadyReleased;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputRelease", "WaitInputRelease"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputRelease", "WaitInputRelease", SDK_PARMS_SIZE(Params::AbilityTask_WaitInputRelease_WaitInputRelease, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5176,7 +5176,7 @@ void UAbilityTask_WaitInputRelease::OnReleaseCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitInputRelease", "OnReleaseCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputRelease", "OnReleaseCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitInputRelease", "OnReleaseCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5207,7 +5207,7 @@ class UAbilityTask_WaitMovementModeChange* UAbilityTask_WaitMovementModeChange::
 	Parms.OwningAbility = OwningAbility;
 	Parms.NewMode = NewMode;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitMovementModeChange", "CreateWaitMovementModeChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitMovementModeChange", "CreateWaitMovementModeChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitMovementModeChange_CreateWaitMovementModeChange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5241,7 +5241,7 @@ void UAbilityTask_WaitMovementModeChange::OnMovementModeChange(class ACharacter*
 	Parms.PrevMovementMode = PrevMovementMode;
 	Parms.PreviousCustomMode = PreviousCustomMode;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitMovementModeChange", "OnMovementModeChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitMovementModeChange", "OnMovementModeChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitMovementModeChange_OnMovementModeChange, PreviousCustomMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5270,7 +5270,7 @@ class UAbilityTask_WaitOverlap* UAbilityTask_WaitOverlap::WaitForOverlap(class U
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitOverlap", "WaitForOverlap"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitOverlap", "WaitForOverlap", SDK_PARMS_SIZE(Params::AbilityTask_WaitOverlap_WaitForOverlap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5308,7 +5308,7 @@ void UAbilityTask_WaitOverlap::OnHitCallback(class UPrimitiveComponent* HitComp,
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitOverlap", "OnHitCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitOverlap", "OnHitCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitOverlap_OnHitCallback, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5343,7 +5343,7 @@ class UAbilityTask_WaitTargetData* UAbilityTask_WaitTargetData::WaitTargetData(c
 	Parms.ConfirmationType = ConfirmationType;
 	Parms.Class_0 = Class_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "WaitTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "WaitTargetData", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_WaitTargetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5380,7 +5380,7 @@ class UAbilityTask_WaitTargetData* UAbilityTask_WaitTargetData::WaitTargetDataUs
 	Parms.ConfirmationType = ConfirmationType;
 	Parms.TargetActor_0 = TargetActor_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "WaitTargetDataUsingActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "WaitTargetDataUsingActor", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_WaitTargetDataUsingActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5414,7 +5414,7 @@ bool UAbilityTask_WaitTargetData::BeginSpawningActor(class UGameplayAbility* Own
 	Parms.OwningAbility = OwningAbility;
 	Parms.Class_0 = Class_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "BeginSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "BeginSpawningActor", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_BeginSpawningActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5449,7 +5449,7 @@ void UAbilityTask_WaitTargetData::FinishSpawningActor(class UGameplayAbility* Ow
 	Parms.OwningAbility = OwningAbility;
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "FinishSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "FinishSpawningActor", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_FinishSpawningActor, SpawnedActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5477,7 +5477,7 @@ void UAbilityTask_WaitTargetData::OnTargetDataCancelledCallback(const struct FGa
 
 	Parms.Data = std::move(Data);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataCancelledCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataCancelledCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_OnTargetDataCancelledCallback, Data)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5505,7 +5505,7 @@ void UAbilityTask_WaitTargetData::OnTargetDataReadyCallback(const struct FGamepl
 
 	Parms.Data = std::move(Data);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataReadyCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataReadyCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_OnTargetDataReadyCallback, Data)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5535,7 +5535,7 @@ void UAbilityTask_WaitTargetData::OnTargetDataReplicatedCallback(const struct FG
 	Parms.Data = std::move(Data);
 	Parms.ActivationTag = std::move(ActivationTag);
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataReplicatedCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataReplicatedCallback", SDK_PARMS_SIZE(Params::AbilityTask_WaitTargetData_OnTargetDataReplicatedCallback, ActivationTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5557,7 +5557,7 @@ void UAbilityTask_WaitTargetData::OnTargetDataReplicatedCancelledCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilityTask_WaitTargetData", "OnTargetDataReplicatedCancelledCallback");
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataReplicatedCancelledCallback"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitTargetData", "OnTargetDataReplicatedCancelledCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5590,7 +5590,7 @@ class UAbilityTask_WaitVelocityChange* UAbilityTask_WaitVelocityChange::CreateWa
 	Parms.Direction = std::move(Direction);
 	Parms.MinimumMagnitude = MinimumMagnitude;
 
-	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitVelocityChange", "CreateWaitVelocityChange"))
+	if (InSDKUtils::CanCall(Func, "AbilityTask_WaitVelocityChange", "CreateWaitVelocityChange", SDK_PARMS_SIZE(Params::AbilityTask_WaitVelocityChange_CreateWaitVelocityChange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5621,7 +5621,7 @@ struct FGameplayAbilityTargetDataHandle UAbilitySystemBlueprintLibrary::AbilityT
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AbilityTargetDataFromActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5654,7 +5654,7 @@ struct FGameplayAbilityTargetDataHandle UAbilitySystemBlueprintLibrary::AbilityT
 	Parms.ActorArray = std::move(ActorArray);
 	Parms.OneTargetPerHandle = OneTargetPerHandle;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromActorArray"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromActorArray", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AbilityTargetDataFromActorArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5685,7 +5685,7 @@ struct FGameplayAbilityTargetDataHandle UAbilitySystemBlueprintLibrary::AbilityT
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AbilityTargetDataFromHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5718,7 +5718,7 @@ struct FGameplayAbilityTargetDataHandle UAbilitySystemBlueprintLibrary::AbilityT
 	Parms.SourceLocation = std::move(SourceLocation);
 	Parms.TargetLocation = std::move(TargetLocation);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromLocations"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AbilityTargetDataFromLocations", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AbilityTargetDataFromLocations, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5751,7 +5751,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AddAssetTag(con
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.NewGameplayTag = std::move(NewGameplayTag);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddAssetTag"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddAssetTag", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddAssetTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5784,7 +5784,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AddAssetTags(co
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.NewGameplayTags = std::move(NewGameplayTags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddAssetTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddAssetTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddAssetTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5817,7 +5817,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AddGrantedTag(c
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.NewGameplayTag = std::move(NewGameplayTag);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddGrantedTag"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddGrantedTag", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddGrantedTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5850,7 +5850,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AddGrantedTags(
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.NewGameplayTags = std::move(NewGameplayTags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddGrantedTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddGrantedTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddGrantedTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5883,7 +5883,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AddLinkedGamepl
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.LinkedGameplayEffect = LinkedGameplayEffect;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddLinkedGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddLinkedGameplayEffect", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddLinkedGameplayEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5916,7 +5916,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AddLinkedGamepl
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.LinkedGameplayEffectSpec = std::move(LinkedGameplayEffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddLinkedGameplayEffectSpec"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddLinkedGameplayEffectSpec", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddLinkedGameplayEffectSpec, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5951,7 +5951,7 @@ bool UAbilitySystemBlueprintLibrary::AddLooseGameplayTags(class AActor* Actor, c
 	Parms.GameplayTags = std::move(GameplayTags);
 	Parms.bShouldReplicate = bShouldReplicate;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddLooseGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AddLooseGameplayTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AddLooseGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5984,7 +5984,7 @@ struct FGameplayAbilityTargetDataHandle UAbilitySystemBlueprintLibrary::AppendTa
 	Parms.TargetHandle = std::move(TargetHandle);
 	Parms.HandleToAdd = std::move(HandleToAdd);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AppendTargetDataHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AppendTargetDataHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AppendTargetDataHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6019,7 +6019,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AssignSetByCall
 	Parms.DataName = DataName;
 	Parms.Magnitude = Magnitude;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AssignSetByCallerMagnitude"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AssignSetByCallerMagnitude", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AssignSetByCallerMagnitude, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6054,7 +6054,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::AssignTagSetByC
 	Parms.DataTag = std::move(DataTag);
 	Parms.Magnitude = Magnitude;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AssignTagSetByCallerMagnitude"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "AssignTagSetByCallerMagnitude", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_AssignTagSetByCallerMagnitude, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6093,7 +6093,7 @@ struct FGameplayTagChangedEventWrapperSpecHandle UAbilitySystemBlueprintLibrary:
 	Parms.bExecuteImmediatelyIfTagApplied = bExecuteImmediatelyIfTagApplied;
 	Parms.TagListeningPolicy = TagListeningPolicy;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BindEventWrapperToAnyOfGameplayTagContainerChanged"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BindEventWrapperToAnyOfGameplayTagContainerChanged", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_BindEventWrapperToAnyOfGameplayTagContainerChanged, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6132,7 +6132,7 @@ struct FGameplayTagChangedEventWrapperSpecHandle UAbilitySystemBlueprintLibrary:
 	Parms.bExecuteImmediatelyIfTagApplied = bExecuteImmediatelyIfTagApplied;
 	Parms.TagListeningPolicy = TagListeningPolicy;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BindEventWrapperToAnyOfGameplayTagsChanged"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BindEventWrapperToAnyOfGameplayTagsChanged", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_BindEventWrapperToAnyOfGameplayTagsChanged, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6171,7 +6171,7 @@ struct FGameplayTagChangedEventWrapperSpecHandle UAbilitySystemBlueprintLibrary:
 	Parms.bExecuteImmediatelyIfTagApplied = bExecuteImmediatelyIfTagApplied;
 	Parms.TagListeningPolicy = TagListeningPolicy;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BindEventWrapperToGameplayTagChanged"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BindEventWrapperToGameplayTagChanged", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_BindEventWrapperToGameplayTagChanged, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6218,7 +6218,7 @@ void UAbilitySystemBlueprintLibrary::BreakGameplayCueParameters(const struct FGa
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BreakGameplayCueParameters"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "BreakGameplayCueParameters", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_BreakGameplayCueParameters, bReplicateLocationWhenUsingMinimalRepProxy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6302,7 +6302,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::CloneSpecHandle
 	Parms.InEffectCauser = InEffectCauser;
 	Parms.GameplayEffectSpecHandle_Clone = std::move(GameplayEffectSpecHandle_Clone);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "CloneSpecHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "CloneSpecHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_CloneSpecHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6335,7 +6335,7 @@ double UAbilitySystemBlueprintLibrary::Conv_ScalableFloatToDouble(const struct F
 	Parms.Input = std::move(Input);
 	Parms.Level = Level;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "Conv_ScalableFloatToDouble"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "Conv_ScalableFloatToDouble", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_Conv_ScalableFloatToDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6368,7 +6368,7 @@ float UAbilitySystemBlueprintLibrary::Conv_ScalableFloatToFloat(const struct FSc
 	Parms.Input = std::move(Input);
 	Parms.Level = Level;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "Conv_ScalableFloatToFloat"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "Conv_ScalableFloatToFloat", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_Conv_ScalableFloatToFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6403,7 +6403,7 @@ bool UAbilitySystemBlueprintLibrary::DoesGameplayCueMeetTagRequirements(const st
 	Parms.SourceTagReqs = std::move(SourceTagReqs);
 	Parms.TargetTagReqs = std::move(TargetTagReqs);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "DoesGameplayCueMeetTagRequirements"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "DoesGameplayCueMeetTagRequirements", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_DoesGameplayCueMeetTagRequirements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6438,7 +6438,7 @@ bool UAbilitySystemBlueprintLibrary::DoesTargetDataContainActor(const struct FGa
 	Parms.Index_0 = Index_0;
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "DoesTargetDataContainActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "DoesTargetDataContainActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_DoesTargetDataContainActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6472,7 +6472,7 @@ void UAbilitySystemBlueprintLibrary::EffectContextAddHitResult(const struct FGam
 	Parms.HitResult = std::move(HitResult);
 	Parms.bReset = bReset;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextAddHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextAddHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextAddHitResult, bReset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6501,7 +6501,7 @@ class AActor* UAbilitySystemBlueprintLibrary::EffectContextGetEffectCauser(const
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetEffectCauser"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetEffectCauser", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextGetEffectCauser, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6532,7 +6532,7 @@ struct FHitResult UAbilitySystemBlueprintLibrary::EffectContextGetHitResult(cons
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextGetHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6563,7 +6563,7 @@ class AActor* UAbilitySystemBlueprintLibrary::EffectContextGetInstigatorActor(co
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetInstigatorActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetInstigatorActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextGetInstigatorActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6594,7 +6594,7 @@ struct FVector UAbilitySystemBlueprintLibrary::EffectContextGetOrigin(const stru
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetOrigin"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetOrigin", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextGetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6625,7 +6625,7 @@ class AActor* UAbilitySystemBlueprintLibrary::EffectContextGetOriginalInstigator
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetOriginalInstigatorActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetOriginalInstigatorActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextGetOriginalInstigatorActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6656,7 +6656,7 @@ class UObject* UAbilitySystemBlueprintLibrary::EffectContextGetSourceObject(cons
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetSourceObject"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextGetSourceObject", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextGetSourceObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6687,7 +6687,7 @@ bool UAbilitySystemBlueprintLibrary::EffectContextHasHitResult(const struct FGam
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextHasHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextHasHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextHasHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6718,7 +6718,7 @@ bool UAbilitySystemBlueprintLibrary::EffectContextIsInstigatorLocallyControlled(
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextIsInstigatorLocallyControlled"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextIsInstigatorLocallyControlled", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextIsInstigatorLocallyControlled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6749,7 +6749,7 @@ bool UAbilitySystemBlueprintLibrary::EffectContextIsValid(const struct FGameplay
 
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextIsValid"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextIsValid", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextIsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6781,7 +6781,7 @@ void UAbilitySystemBlueprintLibrary::EffectContextSetOrigin(const struct FGamepl
 	Parms.EffectContext = std::move(EffectContext);
 	Parms.Origin = std::move(Origin);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextSetOrigin"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EffectContextSetOrigin", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EffectContextSetOrigin, Origin)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6812,7 +6812,7 @@ bool UAbilitySystemBlueprintLibrary::EqualEqual_ActiveGameplayEffectHandle(const
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EqualEqual_ActiveGameplayEffectHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EqualEqual_ActiveGameplayEffectHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EqualEqual_ActiveGameplayEffectHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6845,7 +6845,7 @@ bool UAbilitySystemBlueprintLibrary::EqualEqual_GameplayAbilitySpecHandle(const 
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EqualEqual_GameplayAbilitySpecHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EqualEqual_GameplayAbilitySpecHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EqualEqual_GameplayAbilitySpecHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6878,7 +6878,7 @@ bool UAbilitySystemBlueprintLibrary::EqualEqual_GameplayAttributeGameplayAttribu
 	Parms.AttributeA = std::move(AttributeA);
 	Parms.AttributeB = std::move(AttributeB);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EqualEqual_GameplayAttributeGameplayAttribute"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EqualEqual_GameplayAttributeGameplayAttribute", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EqualEqual_GameplayAttributeGameplayAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6916,7 +6916,7 @@ float UAbilitySystemBlueprintLibrary::EvaluateAttributeValueWithTags(class UAbil
 	Parms.SourceTags = std::move(SourceTags);
 	Parms.TargetTags = std::move(TargetTags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EvaluateAttributeValueWithTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EvaluateAttributeValueWithTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EvaluateAttributeValueWithTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6959,7 +6959,7 @@ float UAbilitySystemBlueprintLibrary::EvaluateAttributeValueWithTagsAndBase(clas
 	Parms.TargetTags = std::move(TargetTags);
 	Parms.BaseValue = BaseValue;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EvaluateAttributeValueWithTagsAndBase"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "EvaluateAttributeValueWithTagsAndBase", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_EvaluateAttributeValueWithTagsAndBase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6995,7 +6995,7 @@ struct FGameplayAbilityTargetDataHandle UAbilitySystemBlueprintLibrary::FilterTa
 	Parms.TargetDataHandle = std::move(TargetDataHandle);
 	Parms.ActorFilterClass = std::move(ActorFilterClass);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "FilterTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "FilterTargetData", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_FilterTargetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7029,7 +7029,7 @@ void UAbilitySystemBlueprintLibrary::ForwardGameplayCueToTarget(TScriptInterface
 	Parms.EventType = EventType;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "ForwardGameplayCueToTarget"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "ForwardGameplayCueToTarget", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_ForwardGameplayCueToTarget, Parameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7058,7 +7058,7 @@ class UAbilitySystemComponent* UAbilitySystemBlueprintLibrary::GetAbilitySystemC
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetAbilitySystemComponent"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetAbilitySystemComponent", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetAbilitySystemComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7089,7 +7089,7 @@ class FString UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectDebugString
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectDebugString"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectDebugString", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectDebugString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7120,7 +7120,7 @@ float UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectExpectedEndTime(con
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectExpectedEndTime"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectExpectedEndTime", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectExpectedEndTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7153,7 +7153,7 @@ float UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectRemainingDuration(c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectRemainingDuration"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectRemainingDuration", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectRemainingDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7184,7 +7184,7 @@ int32 UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectStackCount(const st
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectStackCount"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectStackCount", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectStackCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7215,7 +7215,7 @@ int32 UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectStackLimitCount(con
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectStackLimitCount"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectStackLimitCount", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectStackLimitCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7246,7 +7246,7 @@ float UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectStartTime(const str
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectStartTime"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectStartTime", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectStartTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7277,7 +7277,7 @@ float UAbilitySystemBlueprintLibrary::GetActiveGameplayEffectTotalDuration(const
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectTotalDuration"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActiveGameplayEffectTotalDuration", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActiveGameplayEffectTotalDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7310,7 +7310,7 @@ class AActor* UAbilitySystemBlueprintLibrary::GetActorByIndex(const struct FGame
 	Parms.Parameters = std::move(Parameters);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActorByIndex"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActorByIndex", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActorByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7341,7 +7341,7 @@ int32 UAbilitySystemBlueprintLibrary::GetActorCount(const struct FGameplayCuePar
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActorCount"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActorCount", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActorCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7374,7 +7374,7 @@ TArray<class AActor*> UAbilitySystemBlueprintLibrary::GetActorsFromTargetData(co
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActorsFromTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetActorsFromTargetData", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetActorsFromTargetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7405,7 +7405,7 @@ TArray<class AActor*> UAbilitySystemBlueprintLibrary::GetAllActorsFromTargetData
 
 	Parms.TargetData = std::move(TargetData);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetAllActorsFromTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetAllActorsFromTargetData", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetAllActorsFromTargetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7436,7 +7436,7 @@ TArray<struct FGameplayEffectSpecHandle> UAbilitySystemBlueprintLibrary::GetAllL
 
 	Parms.SpecHandle = std::move(SpecHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetAllLinkedGameplayEffectSpecHandles"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetAllLinkedGameplayEffectSpecHandles", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetAllLinkedGameplayEffectSpecHandles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7467,7 +7467,7 @@ int32 UAbilitySystemBlueprintLibrary::GetDataCountFromTargetData(const struct FG
 
 	Parms.TargetData = std::move(TargetData);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetDataCountFromTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetDataCountFromTargetData", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetDataCountFromTargetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7498,7 +7498,7 @@ class FString UAbilitySystemBlueprintLibrary::GetDebugStringFromGameplayAttribut
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetDebugStringFromGameplayAttribute"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetDebugStringFromGameplayAttribute", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetDebugStringFromGameplayAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7529,7 +7529,7 @@ struct FGameplayEffectContextHandle UAbilitySystemBlueprintLibrary::GetEffectCon
 
 	Parms.SpecHandle = std::move(SpecHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetEffectContext"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetEffectContext", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetEffectContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7563,7 +7563,7 @@ float UAbilitySystemBlueprintLibrary::GetFloatAttribute(const class AActor* Acto
 	Parms.Actor = Actor;
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttribute", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetFloatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7600,7 +7600,7 @@ float UAbilitySystemBlueprintLibrary::GetFloatAttributeBase(const class AActor* 
 	Parms.Actor = Actor;
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttributeBase"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttributeBase", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetFloatAttributeBase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7637,7 +7637,7 @@ float UAbilitySystemBlueprintLibrary::GetFloatAttributeBaseFromAbilitySystemComp
 	Parms.AbilitySystemComponent = AbilitySystemComponent;
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttributeBaseFromAbilitySystemComponent"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttributeBaseFromAbilitySystemComponent", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetFloatAttributeBaseFromAbilitySystemComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7674,7 +7674,7 @@ float UAbilitySystemBlueprintLibrary::GetFloatAttributeFromAbilitySystemComponen
 	Parms.AbilitySystem = AbilitySystem;
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttributeFromAbilitySystemComponent"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetFloatAttributeFromAbilitySystemComponent", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetFloatAttributeFromAbilitySystemComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7711,7 +7711,7 @@ const class UGameplayAbility* UAbilitySystemBlueprintLibrary::GetGameplayAbility
 	Parms.AbilitySystem = AbilitySystem;
 	Parms.AbilitySpecHandle = std::move(AbilitySpecHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayAbilityFromSpecHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayAbilityFromSpecHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayAbilityFromSpecHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7748,7 +7748,7 @@ bool UAbilitySystemBlueprintLibrary::GetGameplayCueDirection(class AActor* Targe
 	Parms.TargetActor = TargetActor;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayCueDirection"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayCueDirection", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayCueDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7786,7 +7786,7 @@ bool UAbilitySystemBlueprintLibrary::GetGameplayCueEndLocationAndNormal(class AA
 	Parms.TargetActor = TargetActor;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayCueEndLocationAndNormal"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayCueEndLocationAndNormal", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayCueEndLocationAndNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7823,7 +7823,7 @@ const struct FGameplayTagContainer UAbilitySystemBlueprintLibrary::GetGameplayEf
 
 	Parms.EffectClass = EffectClass;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectAssetTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectAssetTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayEffectAssetTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7854,7 +7854,7 @@ const class UGameplayEffect* UAbilitySystemBlueprintLibrary::GetGameplayEffectFr
 
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectFromActiveEffectHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectFromActiveEffectHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayEffectFromActiveEffectHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7885,7 +7885,7 @@ const struct FGameplayTagContainer UAbilitySystemBlueprintLibrary::GetGameplayEf
 
 	Parms.EffectClass = EffectClass;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectGrantedTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectGrantedTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayEffectGrantedTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7918,7 +7918,7 @@ const class UGameplayEffectUIData* UAbilitySystemBlueprintLibrary::GetGameplayEf
 	Parms.EffectClass = EffectClass;
 	Parms.DataType = DataType;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectUIData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetGameplayEffectUIData", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetGameplayEffectUIData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7949,7 +7949,7 @@ struct FHitResult UAbilitySystemBlueprintLibrary::GetHitResult(const struct FGam
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7982,7 +7982,7 @@ struct FHitResult UAbilitySystemBlueprintLibrary::GetHitResultFromTargetData(con
 	Parms.HitResult = std::move(HitResult);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetHitResultFromTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetHitResultFromTargetData", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetHitResultFromTargetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8013,7 +8013,7 @@ class AActor* UAbilitySystemBlueprintLibrary::GetInstigatorActor(const struct FG
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetInstigatorActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetInstigatorActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetInstigatorActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8044,7 +8044,7 @@ struct FTransform UAbilitySystemBlueprintLibrary::GetInstigatorTransform(const s
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetInstigatorTransform"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetInstigatorTransform", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetInstigatorTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8077,7 +8077,7 @@ float UAbilitySystemBlueprintLibrary::GetModifiedAttributeMagnitude(const struct
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetModifiedAttributeMagnitude"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetModifiedAttributeMagnitude", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetModifiedAttributeMagnitude, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8108,7 +8108,7 @@ struct FVector UAbilitySystemBlueprintLibrary::GetOrigin(const struct FGameplayC
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetOrigin"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetOrigin", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8141,7 +8141,7 @@ struct FVector UAbilitySystemBlueprintLibrary::GetTargetDataEndPoint(const struc
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetTargetDataEndPoint"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetTargetDataEndPoint", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetTargetDataEndPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8174,7 +8174,7 @@ struct FTransform UAbilitySystemBlueprintLibrary::GetTargetDataEndPointTransform
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetTargetDataEndPointTransform"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetTargetDataEndPointTransform", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetTargetDataEndPointTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8207,7 +8207,7 @@ struct FTransform UAbilitySystemBlueprintLibrary::GetTargetDataOrigin(const stru
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetTargetDataOrigin"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "GetTargetDataOrigin", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_GetTargetDataOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8238,7 +8238,7 @@ bool UAbilitySystemBlueprintLibrary::HasHitResult(const struct FGameplayCueParam
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "HasHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "HasHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_HasHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8269,7 +8269,7 @@ bool UAbilitySystemBlueprintLibrary::IsGameplayAbilityActive(const class UGamepl
 
 	Parms.GameplayAbility = GameplayAbility;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsGameplayAbilityActive"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsGameplayAbilityActive", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_IsGameplayAbilityActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8300,7 +8300,7 @@ bool UAbilitySystemBlueprintLibrary::IsInstigatorLocallyControlled(const struct 
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsInstigatorLocallyControlled"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsInstigatorLocallyControlled", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_IsInstigatorLocallyControlled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8331,7 +8331,7 @@ bool UAbilitySystemBlueprintLibrary::IsInstigatorLocallyControlledPlayer(const s
 
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsInstigatorLocallyControlledPlayer"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsInstigatorLocallyControlledPlayer", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_IsInstigatorLocallyControlledPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8362,7 +8362,7 @@ bool UAbilitySystemBlueprintLibrary::IsValid(const struct FGameplayAttribute& At
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "IsValid", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8395,7 +8395,7 @@ struct FGameplayTargetDataFilterHandle UAbilitySystemBlueprintLibrary::MakeFilte
 	Parms.Filter = std::move(Filter);
 	Parms.FilterActor = FilterActor;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeFilterHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeFilterHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_MakeFilterHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8458,7 +8458,7 @@ struct FGameplayCueParameters UAbilitySystemBlueprintLibrary::MakeGameplayCuePar
 	Parms.TargetAttachComponent = TargetAttachComponent;
 	Parms.bReplicateLocationWhenUsingMinimalRepProxy = bReplicateLocationWhenUsingMinimalRepProxy;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeGameplayCueParameters"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeGameplayCueParameters", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_MakeGameplayCueParameters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8495,7 +8495,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::MakeSpecHandle(
 	Parms.InEffectCauser = InEffectCauser;
 	Parms.InLevel = InLevel;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeSpecHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeSpecHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_MakeSpecHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8532,7 +8532,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::MakeSpecHandleB
 	Parms.EffectCauser = EffectCauser;
 	Parms.Level = Level;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeSpecHandleByClass"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "MakeSpecHandleByClass", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_MakeSpecHandleByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8565,7 +8565,7 @@ bool UAbilitySystemBlueprintLibrary::NotEqual_ActiveGameplayEffectHandle(const s
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "NotEqual_ActiveGameplayEffectHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "NotEqual_ActiveGameplayEffectHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_NotEqual_ActiveGameplayEffectHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8598,7 +8598,7 @@ bool UAbilitySystemBlueprintLibrary::NotEqual_GameplayAbilitySpecHandle(const st
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "NotEqual_GameplayAbilitySpecHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "NotEqual_GameplayAbilitySpecHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_NotEqual_GameplayAbilitySpecHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8631,7 +8631,7 @@ bool UAbilitySystemBlueprintLibrary::NotEqual_GameplayAttributeGameplayAttribute
 	Parms.AttributeA = std::move(AttributeA);
 	Parms.AttributeB = std::move(AttributeB);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "NotEqual_GameplayAttributeGameplayAttribute"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "NotEqual_GameplayAttributeGameplayAttribute", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_NotEqual_GameplayAttributeGameplayAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8666,7 +8666,7 @@ bool UAbilitySystemBlueprintLibrary::RemoveLooseGameplayTags(class AActor* Actor
 	Parms.GameplayTags = std::move(GameplayTags);
 	Parms.bShouldReplicate = bShouldReplicate;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "RemoveLooseGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "RemoveLooseGameplayTags", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_RemoveLooseGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8700,7 +8700,7 @@ void UAbilitySystemBlueprintLibrary::SendGameplayEventToActor(class AActor* Acto
 	Parms.EventTag = std::move(EventTag);
 	Parms.Payload = std::move(Payload);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SendGameplayEventToActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SendGameplayEventToActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_SendGameplayEventToActor, Payload)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8731,7 +8731,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::SetDuration(con
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SetDuration"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SetDuration", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_SetDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8764,7 +8764,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::SetStackCount(c
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.StackCount = StackCount;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SetStackCount"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SetStackCount", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_SetStackCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8795,7 +8795,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemBlueprintLibrary::SetStackCountTo
 
 	Parms.SpecHandle = std::move(SpecHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SetStackCountToMax"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "SetStackCountToMax", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_SetStackCountToMax, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8828,7 +8828,7 @@ bool UAbilitySystemBlueprintLibrary::TargetDataHasActor(const struct FGameplayAb
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasActor", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_TargetDataHasActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8861,7 +8861,7 @@ bool UAbilitySystemBlueprintLibrary::TargetDataHasEndPoint(const struct FGamepla
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasEndPoint"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasEndPoint", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_TargetDataHasEndPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8894,7 +8894,7 @@ bool UAbilitySystemBlueprintLibrary::TargetDataHasHitResult(const struct FGamepl
 	Parms.HitResult = std::move(HitResult);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasHitResult"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasHitResult", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_TargetDataHasHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8927,7 +8927,7 @@ bool UAbilitySystemBlueprintLibrary::TargetDataHasOrigin(const struct FGameplayA
 	Parms.TargetData = std::move(TargetData);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasOrigin"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "TargetDataHasOrigin", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_TargetDataHasOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8957,7 +8957,7 @@ void UAbilitySystemBlueprintLibrary::UnbindAllGameplayTagChangedEventWrappersFor
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "UnbindAllGameplayTagChangedEventWrappersForHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "UnbindAllGameplayTagChangedEventWrappersForHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_UnbindAllGameplayTagChangedEventWrappersForHandle, Handle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8987,7 +8987,7 @@ void UAbilitySystemBlueprintLibrary::UnbindGameplayTagChangedEventWrapperForHand
 	Parms.Tag = std::move(Tag);
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "UnbindGameplayTagChangedEventWrapperForHandle"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemBlueprintLibrary", "UnbindGameplayTagChangedEventWrapperForHandle", SDK_PARMS_SIZE(Params::AbilitySystemBlueprintLibrary_UnbindGameplayTagChangedEventWrapperForHandle, Handle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9016,7 +9016,7 @@ struct FActiveGameplayEffectHandle UAbilitySystemComponent::BP_ApplyGameplayEffe
 
 	Parms.SpecHandle = std::move(SpecHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectSpecToSelf"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectSpecToSelf", SDK_PARMS_SIZE(Params::AbilitySystemComponent_BP_ApplyGameplayEffectSpecToSelf, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9049,7 +9049,7 @@ struct FActiveGameplayEffectHandle UAbilitySystemComponent::BP_ApplyGameplayEffe
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectSpecToTarget"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectSpecToTarget", SDK_PARMS_SIZE(Params::AbilitySystemComponent_BP_ApplyGameplayEffectSpecToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9084,7 +9084,7 @@ struct FActiveGameplayEffectHandle UAbilitySystemComponent::BP_ApplyGameplayEffe
 	Parms.Level = Level;
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectToSelf"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectToSelf", SDK_PARMS_SIZE(Params::AbilitySystemComponent_BP_ApplyGameplayEffectToSelf, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9121,7 +9121,7 @@ struct FActiveGameplayEffectHandle UAbilitySystemComponent::BP_ApplyGameplayEffe
 	Parms.Level = Level;
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectToTarget"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "BP_ApplyGameplayEffectToTarget", SDK_PARMS_SIZE(Params::AbilitySystemComponent_BP_ApplyGameplayEffectToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9151,7 +9151,7 @@ void UAbilitySystemComponent::ClearAbility(const struct FGameplayAbilitySpecHand
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClearAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClearAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClearAbility, Handle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9173,7 +9173,7 @@ void UAbilitySystemComponent::ClearAllAbilities()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "ClearAllAbilities");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClearAllAbilities"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClearAllAbilities", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9201,7 +9201,7 @@ void UAbilitySystemComponent::ClearAllAbilitiesWithInputID(int32 InputID)
 
 	Parms.InputID = InputID;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClearAllAbilitiesWithInputID"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClearAllAbilitiesWithInputID", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClearAllAbilitiesWithInputID, InputID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9231,7 +9231,7 @@ void UAbilitySystemComponent::ClientActivateAbilityFailed(const struct FGameplay
 	Parms.AbilityToActivate = std::move(AbilityToActivate);
 	Parms.PredictionKey = PredictionKey;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientActivateAbilityFailed"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientActivateAbilityFailed", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientActivateAbilityFailed, PredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9261,7 +9261,7 @@ void UAbilitySystemComponent::ClientActivateAbilitySucceed(const struct FGamepla
 	Parms.AbilityToActivate = std::move(AbilityToActivate);
 	Parms.PredictionKey = std::move(PredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientActivateAbilitySucceed"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientActivateAbilitySucceed", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientActivateAbilitySucceed, PredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9293,7 +9293,7 @@ void UAbilitySystemComponent::ClientActivateAbilitySucceedWithEventData(const st
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.TriggerEventData = std::move(TriggerEventData);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientActivateAbilitySucceedWithEventData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientActivateAbilitySucceedWithEventData", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientActivateAbilitySucceedWithEventData, TriggerEventData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9323,7 +9323,7 @@ void UAbilitySystemComponent::ClientCancelAbility(const struct FGameplayAbilityS
 	Parms.AbilityToCancel = std::move(AbilityToCancel);
 	Parms.ActivationInfo = std::move(ActivationInfo);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientCancelAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientCancelAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientCancelAbility, ActivationInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9353,7 +9353,7 @@ void UAbilitySystemComponent::ClientEndAbility(const struct FGameplayAbilitySpec
 	Parms.AbilityToEnd = std::move(AbilityToEnd);
 	Parms.ActivationInfo = std::move(ActivationInfo);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientEndAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientEndAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientEndAbility, ActivationInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9383,7 +9383,7 @@ void UAbilitySystemComponent::ClientPrintDebug_Response(const TArray<class FStri
 	Parms.Strings = std::move(Strings);
 	Parms.GameFlags = GameFlags;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientPrintDebug_Response"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientPrintDebug_Response", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientPrintDebug_Response, GameFlags)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9415,7 +9415,7 @@ void UAbilitySystemComponent::ClientSetReplicatedEvent(EAbilityGenericReplicated
 	Parms.AbilityHandle = std::move(AbilityHandle);
 	Parms.AbilityOriginalPredictionKey = std::move(AbilityOriginalPredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientSetReplicatedEvent"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientSetReplicatedEvent", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientSetReplicatedEvent, AbilityOriginalPredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9443,7 +9443,7 @@ void UAbilitySystemComponent::ClientTryActivateAbility(const struct FGameplayAbi
 
 	Parms.AbilityToActivate = std::move(AbilityToActivate);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientTryActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ClientTryActivateAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ClientTryActivateAbility, AbilityToActivate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9469,7 +9469,7 @@ void UAbilitySystemComponent::GetAllAttributes(TArray<struct FGameplayAttribute>
 
 	Params::AbilitySystemComponent_GetAllAttributes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetAllAttributes"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetAllAttributes", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetAllAttributes, OutAttributes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9494,7 +9494,7 @@ void UAbilitySystemComponent::InputCancel()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "InputCancel");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "InputCancel"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "InputCancel", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9516,7 +9516,7 @@ void UAbilitySystemComponent::InputConfirm()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "InputConfirm");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "InputConfirm"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "InputConfirm", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9549,7 +9549,7 @@ struct FGameplayAbilitySpecHandle UAbilitySystemComponent::K2_GiveAbility(TSubcl
 	Parms.Level = Level;
 	Parms.InputID = InputID;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "K2_GiveAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "K2_GiveAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_K2_GiveAbility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9584,7 +9584,7 @@ struct FGameplayAbilitySpecHandle UAbilitySystemComponent::K2_GiveAbilityAndActi
 	Parms.Level = Level;
 	Parms.InputID = InputID;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "K2_GiveAbilityAndActivateOnce"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "K2_GiveAbilityAndActivateOnce", SDK_PARMS_SIZE(Params::AbilitySystemComponent_K2_GiveAbilityAndActivateOnce, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9616,7 +9616,7 @@ void UAbilitySystemComponent::K2_InitStats(TSubclassOf<class UAttributeSet> Attr
 	Parms.Attributes = Attributes;
 	Parms.DataTable = DataTable;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "K2_InitStats"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "K2_InitStats", SDK_PARMS_SIZE(Params::AbilitySystemComponent_K2_InitStats, DataTable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9648,7 +9648,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueAdded(const struct F
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAdded"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAdded", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueAdded, EffectContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9680,7 +9680,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueAdded_WithParams(con
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAdded_WithParams"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAdded_WithParams", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueAdded_WithParams, Parameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9710,7 +9710,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueAddedAndWhileActive_
 	Parms.Spec = std::move(Spec);
 	Parms.PredictionKey = std::move(PredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAddedAndWhileActive_FromSpec"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAddedAndWhileActive_FromSpec", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueAddedAndWhileActive_FromSpec, PredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9742,7 +9742,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueAddedAndWhileActive_
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.GameplayCueParameters = std::move(GameplayCueParameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAddedAndWhileActive_WithParams"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueAddedAndWhileActive_WithParams", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueAddedAndWhileActive_WithParams, GameplayCueParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9774,7 +9774,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueExecuted(const struc
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueExecuted"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueExecuted", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueExecuted, EffectContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9804,7 +9804,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueExecuted_FromSpec(co
 	Parms.Spec = std::move(Spec);
 	Parms.PredictionKey = std::move(PredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueExecuted_FromSpec"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueExecuted_FromSpec", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueExecuted_FromSpec, PredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9836,7 +9836,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCueExecuted_WithParams(
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.GameplayCueParameters = std::move(GameplayCueParameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueExecuted_WithParams"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCueExecuted_WithParams", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCueExecuted_WithParams, GameplayCueParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9868,7 +9868,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCuesAddedAndWhileActive
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.GameplayCueParameters = std::move(GameplayCueParameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCuesAddedAndWhileActive_WithParams"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCuesAddedAndWhileActive_WithParams", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCuesAddedAndWhileActive_WithParams, GameplayCueParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9900,7 +9900,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCuesExecuted(const stru
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.EffectContext = std::move(EffectContext);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCuesExecuted"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCuesExecuted", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCuesExecuted, EffectContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9932,7 +9932,7 @@ void UAbilitySystemComponent::NetMulticast_InvokeGameplayCuesExecuted_WithParams
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.GameplayCueParameters = std::move(GameplayCueParameters);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCuesExecuted_WithParams"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "NetMulticast_InvokeGameplayCuesExecuted_WithParams", SDK_PARMS_SIZE(Params::AbilitySystemComponent_NetMulticast_InvokeGameplayCuesExecuted_WithParams, GameplayCueParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9960,7 +9960,7 @@ void UAbilitySystemComponent::OnAvatarActorDestroyed(class AActor* InActor)
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnAvatarActorDestroyed"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnAvatarActorDestroyed", SDK_PARMS_SIZE(Params::AbilitySystemComponent_OnAvatarActorDestroyed, InActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9988,7 +9988,7 @@ void UAbilitySystemComponent::OnOwnerActorDestroyed(class AActor* InActor)
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnOwnerActorDestroyed"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnOwnerActorDestroyed", SDK_PARMS_SIZE(Params::AbilitySystemComponent_OnOwnerActorDestroyed, InActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10010,7 +10010,7 @@ void UAbilitySystemComponent::OnRep_ActivateAbilities()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "OnRep_ActivateAbilities");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ActivateAbilities"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ActivateAbilities", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10032,7 +10032,7 @@ void UAbilitySystemComponent::OnRep_ClientDebugString()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "OnRep_ClientDebugString");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ClientDebugString"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ClientDebugString", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10054,7 +10054,7 @@ void UAbilitySystemComponent::OnRep_OwningActor()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "OnRep_OwningActor");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_OwningActor"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_OwningActor", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10076,7 +10076,7 @@ void UAbilitySystemComponent::OnRep_ReplicatedAnimMontage()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "OnRep_ReplicatedAnimMontage");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ReplicatedAnimMontage"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ReplicatedAnimMontage", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10098,7 +10098,7 @@ void UAbilitySystemComponent::OnRep_ServerDebugString()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "OnRep_ServerDebugString");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ServerDebugString"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_ServerDebugString", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10126,7 +10126,7 @@ void UAbilitySystemComponent::OnRep_SpawnedAttributes(const TArray<class UAttrib
 
 	Parms.PreviousSpawnedAttributes = std::move(PreviousSpawnedAttributes);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_SpawnedAttributes"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnRep_SpawnedAttributes", SDK_PARMS_SIZE(Params::AbilitySystemComponent_OnRep_SpawnedAttributes, PreviousSpawnedAttributes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10156,7 +10156,7 @@ void UAbilitySystemComponent::OnSpawnedAttributesEndPlayed(class AActor* InActor
 	Parms.InActor = InActor;
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnSpawnedAttributesEndPlayed"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "OnSpawnedAttributesEndPlayed", SDK_PARMS_SIZE(Params::AbilitySystemComponent_OnSpawnedAttributesEndPlayed, EndPlayReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10184,7 +10184,7 @@ void UAbilitySystemComponent::PressInputID(int32 InputID)
 
 	Parms.InputID = InputID;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "PressInputID"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "PressInputID", SDK_PARMS_SIZE(Params::AbilitySystemComponent_PressInputID, InputID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10212,7 +10212,7 @@ void UAbilitySystemComponent::ReleaseInputID(int32 InputID)
 
 	Parms.InputID = InputID;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ReleaseInputID"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ReleaseInputID", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ReleaseInputID, InputID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10241,7 +10241,7 @@ int32 UAbilitySystemComponent::RemoveActiveEffectsWithAppliedTags(const struct F
 
 	Parms.Tags = std::move(Tags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithAppliedTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithAppliedTags", SDK_PARMS_SIZE(Params::AbilitySystemComponent_RemoveActiveEffectsWithAppliedTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10272,7 +10272,7 @@ int32 UAbilitySystemComponent::RemoveActiveEffectsWithGrantedTags(const struct F
 
 	Parms.Tags = std::move(Tags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithGrantedTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithGrantedTags", SDK_PARMS_SIZE(Params::AbilitySystemComponent_RemoveActiveEffectsWithGrantedTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10303,7 +10303,7 @@ int32 UAbilitySystemComponent::RemoveActiveEffectsWithSourceTags(const struct FG
 
 	Parms.Tags = std::move(Tags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithSourceTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithSourceTags", SDK_PARMS_SIZE(Params::AbilitySystemComponent_RemoveActiveEffectsWithSourceTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10334,7 +10334,7 @@ int32 UAbilitySystemComponent::RemoveActiveEffectsWithTags(const struct FGamepla
 
 	Parms.Tags = std::move(Tags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveEffectsWithTags", SDK_PARMS_SIZE(Params::AbilitySystemComponent_RemoveActiveEffectsWithTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10367,7 +10367,7 @@ bool UAbilitySystemComponent::RemoveActiveGameplayEffect(const struct FActiveGam
 	Parms.Handle = std::move(Handle);
 	Parms.StacksToRemove = StacksToRemove;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveGameplayEffect", SDK_PARMS_SIZE(Params::AbilitySystemComponent_RemoveActiveGameplayEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10401,7 +10401,7 @@ void UAbilitySystemComponent::RemoveActiveGameplayEffectBySourceEffect(TSubclass
 	Parms.InstigatorAbilitySystemComponent = InstigatorAbilitySystemComponent;
 	Parms.StacksToRemove = StacksToRemove;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveGameplayEffectBySourceEffect"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "RemoveActiveGameplayEffectBySourceEffect", SDK_PARMS_SIZE(Params::AbilitySystemComponent_RemoveActiveGameplayEffectBySourceEffect, StacksToRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10429,7 +10429,7 @@ void UAbilitySystemComponent::ServerAbilityRPCBatch(const struct GameplayAbiliti
 
 	Parms.BatchInfo = std::move(BatchInfo);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerAbilityRPCBatch"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerAbilityRPCBatch", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerAbilityRPCBatch, BatchInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10459,7 +10459,7 @@ void UAbilitySystemComponent::ServerCancelAbility(const struct FGameplayAbilityS
 	Parms.AbilityToCancel = std::move(AbilityToCancel);
 	Parms.ActivationInfo = std::move(ActivationInfo);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCancelAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCancelAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerCancelAbility, ActivationInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10489,7 +10489,7 @@ void UAbilitySystemComponent::ServerCurrentMontageJumpToSectionName(class UAnimS
 	Parms.ClientAnimation = ClientAnimation;
 	Parms.SectionName = SectionName;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCurrentMontageJumpToSectionName"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCurrentMontageJumpToSectionName", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerCurrentMontageJumpToSectionName, SectionName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10523,7 +10523,7 @@ void UAbilitySystemComponent::ServerCurrentMontageSetNextSectionName(class UAnim
 	Parms.SectionName = SectionName;
 	Parms.NextSectionName = NextSectionName;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCurrentMontageSetNextSectionName"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCurrentMontageSetNextSectionName", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerCurrentMontageSetNextSectionName, NextSectionName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10553,7 +10553,7 @@ void UAbilitySystemComponent::ServerCurrentMontageSetPlayRate(class UAnimSequenc
 	Parms.ClientAnimation = ClientAnimation;
 	Parms.InPlayRate = InPlayRate;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCurrentMontageSetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerCurrentMontageSetPlayRate", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerCurrentMontageSetPlayRate, InPlayRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10585,7 +10585,7 @@ void UAbilitySystemComponent::ServerEndAbility(const struct FGameplayAbilitySpec
 	Parms.ActivationInfo = std::move(ActivationInfo);
 	Parms.PredictionKey = std::move(PredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerEndAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerEndAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerEndAbility, PredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10607,7 +10607,7 @@ void UAbilitySystemComponent::ServerPrintDebug_Request()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "ServerPrintDebug_Request");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerPrintDebug_Request"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerPrintDebug_Request", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10635,7 +10635,7 @@ void UAbilitySystemComponent::ServerPrintDebug_RequestWithStrings(const TArray<c
 
 	Parms.Strings = std::move(Strings);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerPrintDebug_RequestWithStrings"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerPrintDebug_RequestWithStrings", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerPrintDebug_RequestWithStrings, Strings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10663,7 +10663,7 @@ void UAbilitySystemComponent::ServerSetInputPressed(const struct FGameplayAbilit
 
 	Parms.AbilityHandle = std::move(AbilityHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetInputPressed"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetInputPressed", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerSetInputPressed, AbilityHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10691,7 +10691,7 @@ void UAbilitySystemComponent::ServerSetInputReleased(const struct FGameplayAbili
 
 	Parms.AbilityHandle = std::move(AbilityHandle);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetInputReleased"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetInputReleased", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerSetInputReleased, AbilityHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10725,7 +10725,7 @@ void UAbilitySystemComponent::ServerSetReplicatedEvent(EAbilityGenericReplicated
 	Parms.AbilityOriginalPredictionKey = std::move(AbilityOriginalPredictionKey);
 	Parms.CurrentPredictionKey = std::move(CurrentPredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedEvent"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedEvent", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerSetReplicatedEvent, CurrentPredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10761,7 +10761,7 @@ void UAbilitySystemComponent::ServerSetReplicatedEventWithPayload(EAbilityGeneri
 	Parms.CurrentPredictionKey = std::move(CurrentPredictionKey);
 	Parms.VectorPayload = std::move(VectorPayload);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedEventWithPayload"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedEventWithPayload", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerSetReplicatedEventWithPayload, VectorPayload)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10797,7 +10797,7 @@ void UAbilitySystemComponent::ServerSetReplicatedTargetData(const struct FGamepl
 	Parms.ApplicationTag = std::move(ApplicationTag);
 	Parms.CurrentPredictionKey = std::move(CurrentPredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedTargetData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedTargetData", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerSetReplicatedTargetData, CurrentPredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10829,7 +10829,7 @@ void UAbilitySystemComponent::ServerSetReplicatedTargetDataCancelled(const struc
 	Parms.AbilityOriginalPredictionKey = std::move(AbilityOriginalPredictionKey);
 	Parms.CurrentPredictionKey = std::move(CurrentPredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedTargetDataCancelled"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerSetReplicatedTargetDataCancelled", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerSetReplicatedTargetDataCancelled, CurrentPredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10861,7 +10861,7 @@ void UAbilitySystemComponent::ServerTryActivateAbility(const struct FGameplayAbi
 	Parms.InputPressed = InputPressed;
 	Parms.PredictionKey = std::move(PredictionKey);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerTryActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerTryActivateAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerTryActivateAbility, PredictionKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10895,7 +10895,7 @@ void UAbilitySystemComponent::ServerTryActivateAbilityWithEventData(const struct
 	Parms.PredictionKey = std::move(PredictionKey);
 	Parms.TriggerEventData = std::move(TriggerEventData);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerTryActivateAbilityWithEventData"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "ServerTryActivateAbilityWithEventData", SDK_PARMS_SIZE(Params::AbilitySystemComponent_ServerTryActivateAbilityWithEventData, TriggerEventData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10925,7 +10925,7 @@ void UAbilitySystemComponent::SetActiveGameplayEffectLevel(const struct FActiveG
 	Parms.ActiveHandle = std::move(ActiveHandle);
 	Parms.NewLevel = NewLevel;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "SetActiveGameplayEffectLevel"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "SetActiveGameplayEffectLevel", SDK_PARMS_SIZE(Params::AbilitySystemComponent_SetActiveGameplayEffectLevel, NewLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10955,7 +10955,7 @@ void UAbilitySystemComponent::SetActiveGameplayEffectLevelUsingQuery(const struc
 	Parms.Query = std::move(Query);
 	Parms.NewLevel = NewLevel;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "SetActiveGameplayEffectLevelUsingQuery"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "SetActiveGameplayEffectLevelUsingQuery", SDK_PARMS_SIZE(Params::AbilitySystemComponent_SetActiveGameplayEffectLevelUsingQuery, NewLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10983,7 +10983,7 @@ void UAbilitySystemComponent::SetUserAbilityActivationInhibited(bool NewInhibit)
 
 	Parms.NewInhibit = NewInhibit;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "SetUserAbilityActivationInhibited"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "SetUserAbilityActivationInhibited", SDK_PARMS_SIZE(Params::AbilitySystemComponent_SetUserAbilityActivationInhibited, NewInhibit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11005,7 +11005,7 @@ void UAbilitySystemComponent::TargetCancel()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "TargetCancel");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TargetCancel"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TargetCancel", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11027,7 +11027,7 @@ void UAbilitySystemComponent::TargetConfirm()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AbilitySystemComponent", "TargetConfirm");
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TargetConfirm"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TargetConfirm", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11058,7 +11058,7 @@ bool UAbilitySystemComponent::TryActivateAbilitiesByTag(const struct FGameplayTa
 	Parms.GameplayTagContainer = std::move(GameplayTagContainer);
 	Parms.bAllowRemoteActivation = bAllowRemoteActivation;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TryActivateAbilitiesByTag"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TryActivateAbilitiesByTag", SDK_PARMS_SIZE(Params::AbilitySystemComponent_TryActivateAbilitiesByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11091,7 +11091,7 @@ bool UAbilitySystemComponent::TryActivateAbility(const struct FGameplayAbilitySp
 	Parms.AbilityToActivate = std::move(AbilityToActivate);
 	Parms.bAllowRemoteActivation = bAllowRemoteActivation;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TryActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TryActivateAbility", SDK_PARMS_SIZE(Params::AbilitySystemComponent_TryActivateAbility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11124,7 +11124,7 @@ bool UAbilitySystemComponent::TryActivateAbilityByClass(TSubclassOf<class UGamep
 	Parms.InAbilityToActivate = InAbilityToActivate;
 	Parms.bAllowRemoteActivation = bAllowRemoteActivation;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TryActivateAbilityByClass"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "TryActivateAbilityByClass", SDK_PARMS_SIZE(Params::AbilitySystemComponent_TryActivateAbilityByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11158,7 +11158,7 @@ void UAbilitySystemComponent::UpdateActiveGameplayEffectSetByCallerMagnitude(con
 	Parms.SetByCallerTag = std::move(SetByCallerTag);
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "UpdateActiveGameplayEffectSetByCallerMagnitude"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "UpdateActiveGameplayEffectSetByCallerMagnitude", SDK_PARMS_SIZE(Params::AbilitySystemComponent_UpdateActiveGameplayEffectSetByCallerMagnitude, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11188,7 +11188,7 @@ void UAbilitySystemComponent::UpdateActiveGameplayEffectSetByCallerMagnitudes(co
 	Parms.ActiveHandle = std::move(ActiveHandle);
 	Parms.NewSetByCallerValues = std::move(NewSetByCallerValues);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "UpdateActiveGameplayEffectSetByCallerMagnitudes"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "UpdateActiveGameplayEffectSetByCallerMagnitudes", SDK_PARMS_SIZE(Params::AbilitySystemComponent_UpdateActiveGameplayEffectSetByCallerMagnitudes, NewSetByCallerValues)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11217,7 +11217,7 @@ void UAbilitySystemComponent::FindAllAbilitiesMatchingQuery(TArray<struct FGamep
 
 	Parms.Query = std::move(Query);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "FindAllAbilitiesMatchingQuery"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "FindAllAbilitiesMatchingQuery", SDK_PARMS_SIZE(Params::AbilitySystemComponent_FindAllAbilitiesMatchingQuery, Query)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11249,7 +11249,7 @@ void UAbilitySystemComponent::FindAllAbilitiesWithInputID(TArray<struct FGamepla
 
 	Parms.InputID = InputID;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "FindAllAbilitiesWithInputID"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "FindAllAbilitiesWithInputID", SDK_PARMS_SIZE(Params::AbilitySystemComponent_FindAllAbilitiesWithInputID, InputID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11283,7 +11283,7 @@ void UAbilitySystemComponent::FindAllAbilitiesWithTags(TArray<struct FGameplayAb
 	Parms.Tags = std::move(Tags);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "FindAllAbilitiesWithTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "FindAllAbilitiesWithTags", SDK_PARMS_SIZE(Params::AbilitySystemComponent_FindAllAbilitiesWithTags, bExactMatch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11315,7 +11315,7 @@ TArray<struct FActiveGameplayEffectHandle> UAbilitySystemComponent::GetActiveEff
 
 	Parms.Query = std::move(Query);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetActiveEffects"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetActiveEffects", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetActiveEffects, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11346,7 +11346,7 @@ TArray<struct FActiveGameplayEffectHandle> UAbilitySystemComponent::GetActiveEff
 
 	Parms.Tags = std::move(Tags);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetActiveEffectsWithAllTags"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetActiveEffectsWithAllTags", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetActiveEffectsWithAllTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11374,7 +11374,7 @@ void UAbilitySystemComponent::GetAllAbilities(TArray<struct FGameplayAbilitySpec
 
 	Params::AbilitySystemComponent_GetAllAbilities Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetAllAbilities"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetAllAbilities", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetAllAbilities, OutAbilityHandles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11406,7 +11406,7 @@ const class UAttributeSet* UAbilitySystemComponent::GetAttributeSet(TSubclassOf<
 
 	Parms.AttributeSetClass = AttributeSetClass;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetAttributeSet"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetAttributeSet", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetAttributeSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11438,7 +11438,7 @@ float UAbilitySystemComponent::GetGameplayAttributeValue(const struct FGameplayA
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayAttributeValue"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayAttributeValue", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetGameplayAttributeValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11476,7 +11476,7 @@ int32 UAbilitySystemComponent::GetGameplayEffectCount(TSubclassOf<class UGamepla
 	Parms.OptionalInstigatorFilterComponent = OptionalInstigatorFilterComponent;
 	Parms.bEnforceOnGoingCheck = bEnforceOnGoingCheck;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayEffectCount"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayEffectCount", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetGameplayEffectCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11511,7 +11511,7 @@ int32 UAbilitySystemComponent::GetGameplayEffectCount_IfLoaded(TSoftClassPtr<cla
 	Parms.OptionalInstigatorFilterComponent = OptionalInstigatorFilterComponent;
 	Parms.bEnforceOnGoingCheck = bEnforceOnGoingCheck;
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayEffectCount_IfLoaded"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayEffectCount_IfLoaded", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetGameplayEffectCount_IfLoaded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11544,7 +11544,7 @@ float UAbilitySystemComponent::GetGameplayEffectMagnitude(const struct FActiveGa
 	Parms.Handle = std::move(Handle);
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayEffectMagnitude"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayEffectMagnitude", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetGameplayEffectMagnitude, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11575,7 +11575,7 @@ int32 UAbilitySystemComponent::GetGameplayTagCount(const struct FGameplayTag& Ga
 
 	Parms.GameplayTag = std::move(GameplayTag);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayTagCount"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetGameplayTagCount", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetGameplayTagCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11603,7 +11603,7 @@ bool UAbilitySystemComponent::GetUserAbilityActivationInhibited() const
 
 	Params::AbilitySystemComponent_GetUserAbilityActivationInhibited Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetUserAbilityActivationInhibited"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "GetUserAbilityActivationInhibited", SDK_PARMS_SIZE(Params::AbilitySystemComponent_GetUserAbilityActivationInhibited, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11634,7 +11634,7 @@ bool UAbilitySystemComponent::IsGameplayCueActive(const struct FGameplayTag& Gam
 
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "IsGameplayCueActive"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "IsGameplayCueActive", SDK_PARMS_SIZE(Params::AbilitySystemComponent_IsGameplayCueActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11662,7 +11662,7 @@ struct FGameplayEffectContextHandle UAbilitySystemComponent::MakeEffectContext()
 
 	Params::AbilitySystemComponent_MakeEffectContext Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "MakeEffectContext"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "MakeEffectContext", SDK_PARMS_SIZE(Params::AbilitySystemComponent_MakeEffectContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11697,7 +11697,7 @@ struct FGameplayEffectSpecHandle UAbilitySystemComponent::MakeOutgoingSpec(TSubc
 	Parms.Level = Level;
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "MakeOutgoingSpec"))
+	if (InSDKUtils::CanCall(Func, "AbilitySystemComponent", "MakeOutgoingSpec", SDK_PARMS_SIZE(Params::AbilitySystemComponent_MakeOutgoingSpec, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11723,7 +11723,7 @@ struct FGameplayTagContainer UAbilitySystemComponent::BP_GetOwnedGameplayTags() 
 
 	Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11752,7 +11752,7 @@ bool UAbilitySystemComponent::HasAllMatchingGameplayTags(const struct FGameplayT
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAllMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11781,7 +11781,7 @@ bool UAbilitySystemComponent::HasAnyMatchingGameplayTags(const struct FGameplayT
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAnyMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11810,7 +11810,7 @@ bool UAbilitySystemComponent::HasMatchingGameplayTag(const struct FGameplayTag& 
 
 	Parms.TagToCheck = std::move(TagToCheck);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasMatchingGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11840,7 +11840,7 @@ void IGameplayCueInterface::BlueprintCustomHandler(EGameplayCueEvent EventType, 
 	Parms.EventType = EventType;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "BlueprintCustomHandler"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "BlueprintCustomHandler", SDK_PARMS_SIZE(Params::GameplayCueInterface_BlueprintCustomHandler, Parameters)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -11855,7 +11855,7 @@ void IGameplayCueInterface::ForwardGameplayCueToParent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ForwardGameplayCueToParent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "ForwardGameplayCueToParent"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "ForwardGameplayCueToParent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11883,7 +11883,7 @@ void AAbilitySystemTestPawn::BlueprintCustomHandler(EGameplayCueEvent EventType,
 	Parms.EventType = EventType;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "BlueprintCustomHandler"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "BlueprintCustomHandler", SDK_PARMS_SIZE(Params::GameplayCueInterface_BlueprintCustomHandler, Parameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -11898,7 +11898,7 @@ void AAbilitySystemTestPawn::ForwardGameplayCueToParent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGameplayCueInterface::StaticClass(), GetStaticName(L"ForwardGameplayCueToParent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "ForwardGameplayCueToParent"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueInterface", "ForwardGameplayCueToParent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11930,7 +11930,7 @@ void UGameplayCueFunctionLibrary::AddGameplayCueOnActor(class AActor* Target, co
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "AddGameplayCueOnActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "AddGameplayCueOnActor", SDK_PARMS_SIZE(Params::GameplayCueFunctionLibrary_AddGameplayCueOnActor, Parameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11962,7 +11962,7 @@ void UGameplayCueFunctionLibrary::ExecuteGameplayCueOnActor(class AActor* Target
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "ExecuteGameplayCueOnActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "ExecuteGameplayCueOnActor", SDK_PARMS_SIZE(Params::GameplayCueFunctionLibrary_ExecuteGameplayCueOnActor, Parameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11991,7 +11991,7 @@ struct FGameplayCueParameters UGameplayCueFunctionLibrary::MakeGameplayCueParame
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "MakeGameplayCueParametersFromHitResult"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "MakeGameplayCueParametersFromHitResult", SDK_PARMS_SIZE(Params::GameplayCueFunctionLibrary_MakeGameplayCueParametersFromHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12025,7 +12025,7 @@ void UGameplayCueFunctionLibrary::RemoveGameplayCueOnActor(class AActor* Target,
 	Parms.GameplayCueTag = std::move(GameplayCueTag);
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "RemoveGameplayCueOnActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueFunctionLibrary", "RemoveGameplayCueOnActor", SDK_PARMS_SIZE(Params::GameplayCueFunctionLibrary_RemoveGameplayCueOnActor, Parameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12047,7 +12047,7 @@ void AGameplayCueNotify_Actor::K2_EndGameplayCue()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayCueNotify_Actor", "K2_EndGameplayCue");
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "K2_EndGameplayCue"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "K2_EndGameplayCue", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12077,7 +12077,7 @@ void AGameplayCueNotify_Actor::K2_HandleGameplayCue(class AActor* MyTarget, EGam
 	Parms.EventType = EventType;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "K2_HandleGameplayCue"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "K2_HandleGameplayCue", SDK_PARMS_SIZE(Params::GameplayCueNotify_Actor_K2_HandleGameplayCue, Parameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12101,7 +12101,7 @@ bool AGameplayCueNotify_Actor::OnActive(class AActor* MyTarget, const struct FGa
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnActive"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnActive", SDK_PARMS_SIZE(Params::GameplayCueNotify_Actor_OnActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12132,7 +12132,7 @@ bool AGameplayCueNotify_Actor::OnExecute(class AActor* MyTarget, const struct FG
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnExecute"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnExecute", SDK_PARMS_SIZE(Params::GameplayCueNotify_Actor_OnExecute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12162,7 +12162,7 @@ void AGameplayCueNotify_Actor::OnOwnerDestroyed(class AActor* DestroyedActor)
 
 	Parms.DestroyedActor = DestroyedActor;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnOwnerDestroyed"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnOwnerDestroyed", SDK_PARMS_SIZE(Params::GameplayCueNotify_Actor_OnOwnerDestroyed, DestroyedActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12191,7 +12191,7 @@ bool AGameplayCueNotify_Actor::OnRemove(class AActor* MyTarget, const struct FGa
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnRemove"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "OnRemove", SDK_PARMS_SIZE(Params::GameplayCueNotify_Actor_OnRemove, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12222,7 +12222,7 @@ bool AGameplayCueNotify_Actor::WhileActive(class AActor* MyTarget, const struct 
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "WhileActive"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Actor", "WhileActive", SDK_PARMS_SIZE(Params::GameplayCueNotify_Actor_WhileActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12254,7 +12254,7 @@ void UGameplayCueNotify_Burst::OnBurst(class AActor* Target, const struct FGamep
 	Parms.Parameters = std::move(Parameters);
 	Parms.SpawnResults = std::move(SpawnResults);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Burst", "OnBurst"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Burst", "OnBurst", SDK_PARMS_SIZE(Params::GameplayCueNotify_Burst_OnBurst, SpawnResults)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12279,7 +12279,7 @@ void AGameplayCueNotify_BurstLatent::OnBurst(class AActor* Target, const struct 
 	Parms.Parameters = std::move(Parameters);
 	Parms.SpawnResults = std::move(SpawnResults);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_BurstLatent", "OnBurst"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_BurstLatent", "OnBurst", SDK_PARMS_SIZE(Params::GameplayCueNotify_BurstLatent_OnBurst, SpawnResults)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12304,7 +12304,7 @@ void AGameplayCueNotify_Looping::OnApplication(class AActor* Target, const struc
 	Parms.Parameters = std::move(Parameters);
 	Parms.SpawnResults = std::move(SpawnResults);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnApplication"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnApplication", SDK_PARMS_SIZE(Params::GameplayCueNotify_Looping_OnApplication, SpawnResults)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12329,7 +12329,7 @@ void AGameplayCueNotify_Looping::OnLoopingStart(class AActor* Target, const stru
 	Parms.Parameters = std::move(Parameters);
 	Parms.SpawnResults = std::move(SpawnResults);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnLoopingStart"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnLoopingStart", SDK_PARMS_SIZE(Params::GameplayCueNotify_Looping_OnLoopingStart, SpawnResults)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12354,7 +12354,7 @@ void AGameplayCueNotify_Looping::OnRecurring(class AActor* Target, const struct 
 	Parms.Parameters = std::move(Parameters);
 	Parms.SpawnResults = std::move(SpawnResults);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnRecurring"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnRecurring", SDK_PARMS_SIZE(Params::GameplayCueNotify_Looping_OnRecurring, SpawnResults)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12379,7 +12379,7 @@ void AGameplayCueNotify_Looping::OnRemoval(class AActor* Target, const struct FG
 	Parms.Parameters = std::move(Parameters);
 	Parms.SpawnResults = std::move(SpawnResults);
 
-	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnRemoval"))
+	if (InSDKUtils::CanCall(Func, "GameplayCueNotify_Looping", "OnRemoval", SDK_PARMS_SIZE(Params::GameplayCueNotify_Looping_OnRemoval, SpawnResults)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -12405,7 +12405,7 @@ bool UGameplayEffectCustomApplicationRequirement::CanApplyGameplayEffect(const c
 	Parms.Spec = std::move(Spec);
 	Parms.ASC = ASC;
 
-	if (InSDKUtils::CanCall(Func, "GameplayEffectCustomApplicationRequirement", "CanApplyGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "GameplayEffectCustomApplicationRequirement", "CanApplyGameplayEffect", SDK_PARMS_SIZE(Params::GameplayEffectCustomApplicationRequirement_CanApplyGameplayEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12434,7 +12434,7 @@ void UGameplayEffectExecutionCalculation::Execute(const struct FGameplayEffectCu
 
 	Parms.ExecutionParams = std::move(ExecutionParams);
 
-	if (InSDKUtils::CanCall(Func, "GameplayEffectExecutionCalculation", "Execute"))
+	if (InSDKUtils::CanCall(Func, "GameplayEffectExecutionCalculation", "Execute", SDK_PARMS_SIZE(Params::GameplayEffectExecutionCalculation_Execute, OutExecutionOutput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12464,7 +12464,7 @@ float UGameplayModMagnitudeCalculation::CalculateBaseMagnitude(const struct FGam
 
 	Parms.Spec = std::move(Spec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "CalculateBaseMagnitude"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "CalculateBaseMagnitude", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_CalculateBaseMagnitude, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12497,7 +12497,7 @@ float UGameplayModMagnitudeCalculation::GetSetByCallerMagnitudeByName(const stru
 	Parms.EffectSpec = std::move(EffectSpec);
 	Parms.MagnitudeName = MagnitudeName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSetByCallerMagnitudeByName"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSetByCallerMagnitudeByName", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetSetByCallerMagnitudeByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12530,7 +12530,7 @@ float UGameplayModMagnitudeCalculation::GetSetByCallerMagnitudeByTag(const struc
 	Parms.EffectSpec = std::move(EffectSpec);
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSetByCallerMagnitudeByTag"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSetByCallerMagnitudeByTag", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetSetByCallerMagnitudeByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12561,7 +12561,7 @@ const struct FGameplayTagContainer UGameplayModMagnitudeCalculation::GetSourceAc
 
 	Parms.EffectSpec = std::move(EffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSourceActorTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSourceActorTags", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetSourceActorTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12592,7 +12592,7 @@ struct FGameplayTagContainer UGameplayModMagnitudeCalculation::GetSourceAggregat
 
 	Parms.EffectSpec = std::move(EffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSourceAggregatedTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSourceAggregatedTags", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetSourceAggregatedTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12623,7 +12623,7 @@ const struct FGameplayTagContainer UGameplayModMagnitudeCalculation::GetSourceSp
 
 	Parms.EffectSpec = std::move(EffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSourceSpecTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetSourceSpecTags", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetSourceSpecTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12654,7 +12654,7 @@ const struct FGameplayTagContainer UGameplayModMagnitudeCalculation::GetTargetAc
 
 	Parms.EffectSpec = std::move(EffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetTargetActorTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetTargetActorTags", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetTargetActorTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12685,7 +12685,7 @@ struct FGameplayTagContainer UGameplayModMagnitudeCalculation::GetTargetAggregat
 
 	Parms.EffectSpec = std::move(EffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetTargetAggregatedTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetTargetAggregatedTags", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetTargetAggregatedTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12716,7 +12716,7 @@ const struct FGameplayTagContainer UGameplayModMagnitudeCalculation::GetTargetSp
 
 	Parms.EffectSpec = std::move(EffectSpec);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetTargetSpecTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "GetTargetSpecTags", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_GetTargetSpecTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12753,7 +12753,7 @@ float UGameplayModMagnitudeCalculation::K2_GetCapturedAttributeMagnitude(const s
 	Parms.SourceTags = std::move(SourceTags);
 	Parms.TargetTags = std::move(TargetTags);
 
-	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "K2_GetCapturedAttributeMagnitude"))
+	if (InSDKUtils::CanCall(Func, "GameplayModMagnitudeCalculation", "K2_GetCapturedAttributeMagnitude", SDK_PARMS_SIZE(Params::GameplayModMagnitudeCalculation_K2_GetCapturedAttributeMagnitude, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12789,7 +12789,7 @@ void UGameplayTagReponseTable::TagResponseEvent(const struct FGameplayTag& Tag, 
 	Parms.ASC = ASC;
 	Parms.Idx = Idx;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagReponseTable", "TagResponseEvent"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagReponseTable", "TagResponseEvent", SDK_PARMS_SIZE(Params::GameplayTagReponseTable_TagResponseEvent, Idx)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12817,7 +12817,7 @@ void UMovieSceneGameplayCueTrack::SetSequencerTrackHandler(TDelegate<void(class 
 
 	Parms.InGameplayCueTrackHandler = InGameplayCueTrackHandler;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneGameplayCueTrack", "SetSequencerTrackHandler"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneGameplayCueTrack", "SetSequencerTrackHandler", SDK_PARMS_SIZE(Params::MovieSceneGameplayCueTrack_SetSequencerTrackHandler, InGameplayCueTrackHandler)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

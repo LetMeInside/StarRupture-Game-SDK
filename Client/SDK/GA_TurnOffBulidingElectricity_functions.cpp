@@ -30,7 +30,7 @@ void UGA_TurnOffBulidingElectricity_C::ExecuteUbergraph_GA_TurnOffBulidingElectr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "ExecuteUbergraph_GA_TurnOffBulidingElectricity"))
+	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "ExecuteUbergraph_GA_TurnOffBulidingElectricity", SDK_PARMS_SIZE(Params::GA_TurnOffBulidingElectricity_C_ExecuteUbergraph_GA_TurnOffBulidingElectricity, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -54,7 +54,7 @@ bool UGA_TurnOffBulidingElectricity_C::IsActivable(class AActor* Avatar, class A
 	Parms.Avatar = Avatar;
 	Parms.User = User;
 
-	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "IsActivable"))
+	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "IsActivable", SDK_PARMS_SIZE(Params::GA_TurnOffBulidingElectricity_C_IsActivable, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ bool UGA_TurnOffBulidingElectricity_C::IsVisible(class AActor* Avatar, class ACr
 	Parms.Avatar = Avatar;
 	Parms.User = User;
 
-	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "IsVisible"))
+	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "IsVisible", SDK_PARMS_SIZE(Params::GA_TurnOffBulidingElectricity_C_IsVisible, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -103,7 +103,7 @@ void UGA_TurnOffBulidingElectricity_C::K2_ActivateAbilityFromEvent(const struct 
 
 	Parms.EventData = std::move(EventData);
 
-	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "K2_ActivateAbilityFromEvent"))
+	if (InSDKUtils::CanCall(Func, "GA_TurnOffBulidingElectricity_C", "K2_ActivateAbilityFromEvent", SDK_PARMS_SIZE(Params::GA_TurnOffBulidingElectricity_C_K2_ActivateAbilityFromEvent, EventData)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

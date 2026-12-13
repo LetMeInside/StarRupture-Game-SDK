@@ -32,7 +32,7 @@ void UGameSettingHeader::RegisterTab(class FName TabCollection, const class FTex
 	Parms.TabCollection = TabCollection;
 	Parms.TabName = std::move(TabName);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingHeader", "RegisterTab"))
+	if (InSDKUtils::CanCall(Func, "GameSettingHeader", "RegisterTab", SDK_PARMS_SIZE(Params::GameSettingHeader_RegisterTab, TabName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UGameSettingHeader::SelectTabByID(class FName TabId)
 
 	Parms.TabId = TabId;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingHeader", "SelectTabByID"))
+	if (InSDKUtils::CanCall(Func, "GameSettingHeader", "SelectTabByID", SDK_PARMS_SIZE(Params::GameSettingHeader_SelectTabByID, TabId)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ class UWidget* UGameSettingListEntryBase::GetPrimaryGamepadFocusWidget()
 
 	Params::GameSettingListEntryBase_GetPrimaryGamepadFocusWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntryBase", "GetPrimaryGamepadFocusWidget"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntryBase", "GetPrimaryGamepadFocusWidget", SDK_PARMS_SIZE(Params::GameSettingListEntryBase_GetPrimaryGamepadFocusWidget, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ void UGameSettingListEntryBase::SetWidgetStyle(bool bIsFocused)
 
 	Parms.bIsFocused = bIsFocused;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntryBase", "SetWidgetStyle"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntryBase", "SetWidgetStyle", SDK_PARMS_SIZE(Params::GameSettingListEntryBase_SetWidgetStyle, bIsFocused)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -116,7 +116,7 @@ void UGameSettingListEntryBase::OnListItemObjectSet(class UObject* ListItemObjec
 
 	Parms.ListItemObject = ListItemObject;
 
-	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet", SDK_PARMS_SIZE(Params::UserObjectListEntry_OnListItemObjectSet, ListItemObject)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -131,7 +131,7 @@ void UGameSettingListEntryBase::BP_OnEntryReleased()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -152,7 +152,7 @@ void UGameSettingListEntryBase::BP_OnItemExpansionChanged(bool bIsExpanded)
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged", SDK_PARMS_SIZE(Params::UserListEntry_BP_OnItemExpansionChanged, bIsExpanded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -173,7 +173,7 @@ void UGameSettingListEntryBase::BP_OnItemSelectionChanged(bool bIsSelected)
 
 	Parms.bIsSelected = bIsSelected;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged", SDK_PARMS_SIZE(Params::UserListEntry_BP_OnItemSelectionChanged, bIsSelected)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -188,7 +188,7 @@ void UGameSettingListEntry_Setting::AddSlashToHeader()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSlashToHeader", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "AddSlashToHeader"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "AddSlashToHeader", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -203,7 +203,7 @@ void UGameSettingListEntry_Setting::EventPlaySound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventPlaySound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "EventPlaySound"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "EventPlaySound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -224,7 +224,7 @@ void UGameSettingListEntry_Setting::ForceSetText(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "ForceSetText"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "ForceSetText", SDK_PARMS_SIZE(Params::GameSettingListEntry_Setting_ForceSetText, Text)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -239,7 +239,7 @@ void UGameSettingListEntry_Setting::PlayHoverSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayHoverSound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "PlayHoverSound"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "PlayHoverSound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -260,7 +260,7 @@ void UGameSettingListEntrySetting_Action::OnSettingAssigned(const class FText& A
 
 	Parms.ActionText = std::move(ActionText);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Action", "OnSettingAssigned"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Action", "OnSettingAssigned", SDK_PARMS_SIZE(Params::GameSettingListEntrySetting_Action_OnSettingAssigned, ActionText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -283,7 +283,7 @@ void UGameSettingListEntrySetting_Discrete::SetUpButtonText(class UCommonButtonB
 	Parms.Button = Button;
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Discrete", "SetUpButtonText"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Discrete", "SetUpButtonText", SDK_PARMS_SIZE(Params::GameSettingListEntrySetting_Discrete_SetUpButtonText, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -304,7 +304,7 @@ void UGameSettingListEntrySetting_Navigation::OnSettingAssigned(const class FTex
 
 	Parms.ActionText = std::move(ActionText);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Navigation", "OnSettingAssigned"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Navigation", "OnSettingAssigned", SDK_PARMS_SIZE(Params::GameSettingListEntrySetting_Navigation_OnSettingAssigned, ActionText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -321,7 +321,7 @@ void UGameSettingListEntrySetting_Scalar::HandleSliderCaptureEnded()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingListEntrySetting_Scalar", "HandleSliderCaptureEnded");
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "HandleSliderCaptureEnded"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "HandleSliderCaptureEnded", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -349,7 +349,7 @@ void UGameSettingListEntrySetting_Scalar::HandleSliderValueChanged(float Value)
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "HandleSliderValueChanged"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "HandleSliderValueChanged", SDK_PARMS_SIZE(Params::GameSettingListEntrySetting_Scalar_HandleSliderValueChanged, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -375,7 +375,7 @@ void UGameSettingListEntrySetting_Scalar::OnDefaultValueChanged(float DefaultVal
 
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "OnDefaultValueChanged"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "OnDefaultValueChanged", SDK_PARMS_SIZE(Params::GameSettingListEntrySetting_Scalar_OnDefaultValueChanged, DefaultValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -396,7 +396,7 @@ void UGameSettingListEntrySetting_Scalar::OnValueChanged(float Value)
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "OnValueChanged"))
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "OnValueChanged", SDK_PARMS_SIZE(Params::GameSettingListEntrySetting_Scalar_OnValueChanged, Value)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -413,7 +413,7 @@ void UGameSettingPressAnyKey::InputCanceled()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingPressAnyKey", "InputCanceled");
 
-	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputCanceled"))
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputCanceled", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -435,7 +435,7 @@ void UGameSettingPressAnyKey::InputConfirm()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingPressAnyKey", "InputConfirm");
 
-	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputConfirm"))
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputConfirm", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -457,7 +457,7 @@ void UGameSettingPressAnyKey::InputDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingPressAnyKey", "InputDefault");
 
-	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputDefault"))
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputDefault", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -477,7 +477,7 @@ void UGameSettingPressAnyKey::SetNormalText()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNormalText", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "SetNormalText"))
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "SetNormalText", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -498,7 +498,7 @@ void UGameSettingPressAnyKey::SetWarningText(const class FText& InWarning)
 
 	Parms.InWarning = std::move(InWarning);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "SetWarningText"))
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "SetWarningText", SDK_PARMS_SIZE(Params::GameSettingPressAnyKey_SetWarningText, InWarning)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -519,7 +519,7 @@ ESlateVisibility UGameSetting::GetDisplayNameVisibility()
 
 	Params::GameSetting_GetDisplayNameVisibility Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDisplayNameVisibility"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDisplayNameVisibility", SDK_PARMS_SIZE(Params::GameSetting_GetDisplayNameVisibility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -547,7 +547,7 @@ class FText UGameSetting::GetDescriptionRichText() const
 
 	Params::GameSetting_GetDescriptionRichText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDescriptionRichText"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDescriptionRichText", SDK_PARMS_SIZE(Params::GameSetting_GetDescriptionRichText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -575,7 +575,7 @@ class FName UGameSetting::GetDevName() const
 
 	Params::GameSetting_GetDevName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDevName"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDevName", SDK_PARMS_SIZE(Params::GameSetting_GetDevName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -603,7 +603,7 @@ class FText UGameSetting::GetDisplayName() const
 
 	Params::GameSetting_GetDisplayName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDisplayName", SDK_PARMS_SIZE(Params::GameSetting_GetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -631,7 +631,7 @@ class FText UGameSetting::GetDynamicDetails() const
 
 	Params::GameSetting_GetDynamicDetails Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDynamicDetails"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDynamicDetails", SDK_PARMS_SIZE(Params::GameSetting_GetDynamicDetails, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -659,7 +659,7 @@ const struct FGameplayTagContainer UGameSetting::GetTags() const
 
 	Params::GameSetting_GetTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetTags"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetTags", SDK_PARMS_SIZE(Params::GameSetting_GetTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -687,7 +687,7 @@ class FText UGameSetting::GetWarningRichText() const
 
 	Params::GameSetting_GetWarningRichText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSetting", "GetWarningRichText"))
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetWarningRichText", SDK_PARMS_SIZE(Params::GameSetting_GetWarningRichText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -715,7 +715,7 @@ int32 UGameSettingValueDiscrete::GetDiscreteOptionDefaultIndex() const
 
 	Params::GameSettingValueDiscrete_GetDiscreteOptionDefaultIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptionDefaultIndex"))
+	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptionDefaultIndex", SDK_PARMS_SIZE(Params::GameSettingValueDiscrete_GetDiscreteOptionDefaultIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -743,7 +743,7 @@ int32 UGameSettingValueDiscrete::GetDiscreteOptionIndex() const
 
 	Params::GameSettingValueDiscrete_GetDiscreteOptionIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptionIndex"))
+	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptionIndex", SDK_PARMS_SIZE(Params::GameSettingValueDiscrete_GetDiscreteOptionIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ TArray<class FText> UGameSettingValueDiscrete::GetDiscreteOptions() const
 
 	Params::GameSettingValueDiscrete_GetDiscreteOptions Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptions"))
+	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptions", SDK_PARMS_SIZE(Params::GameSettingValueDiscrete_GetDiscreteOptions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -799,7 +799,7 @@ void UGameSettingDetailExtension::OnSettingAssigned(class UGameSetting* InSettin
 
 	Parms.InSetting = InSetting;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingDetailExtension", "OnSettingAssigned"))
+	if (InSDKUtils::CanCall(Func, "GameSettingDetailExtension", "OnSettingAssigned", SDK_PARMS_SIZE(Params::GameSettingDetailExtension_OnSettingAssigned, InSetting)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -820,7 +820,7 @@ void UGameSettingDetailExtension::OnSettingValueChanged(class UGameSetting* InSe
 
 	Parms.InSetting = InSetting;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingDetailExtension", "OnSettingValueChanged"))
+	if (InSDKUtils::CanCall(Func, "GameSettingDetailExtension", "OnSettingValueChanged", SDK_PARMS_SIZE(Params::GameSettingDetailExtension_OnSettingValueChanged, InSetting)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -837,7 +837,7 @@ void UGameSettingScreen::ApplyChanges()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingScreen", "ApplyChanges");
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "ApplyChanges"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "ApplyChanges", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -863,7 +863,7 @@ bool UGameSettingScreen::AttemptToPopNavigation()
 
 	Params::GameSettingScreen_AttemptToPopNavigation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "AttemptToPopNavigation"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "AttemptToPopNavigation", SDK_PARMS_SIZE(Params::GameSettingScreen_AttemptToPopNavigation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -887,7 +887,7 @@ void UGameSettingScreen::CancelChanges()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingScreen", "CancelChanges");
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "CancelChanges"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "CancelChanges", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -917,7 +917,7 @@ class UGameSettingCollection* UGameSettingScreen::GetSettingCollection(class FNa
 
 	Parms.SettingDevName = SettingDevName;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "GetSettingCollection"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "GetSettingCollection", SDK_PARMS_SIZE(Params::GameSettingScreen_GetSettingCollection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -950,7 +950,7 @@ void UGameSettingScreen::NavigateToSetting(class FName SettingDevName)
 
 	Parms.SettingDevName = SettingDevName;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "NavigateToSetting"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "NavigateToSetting", SDK_PARMS_SIZE(Params::GameSettingScreen_NavigateToSetting, SettingDevName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -978,7 +978,7 @@ void UGameSettingScreen::NavigateToSettings(const TArray<class FName>& SettingDe
 
 	Parms.SettingDevNames = std::move(SettingDevNames);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "NavigateToSettings"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "NavigateToSettings", SDK_PARMS_SIZE(Params::GameSettingScreen_NavigateToSettings, SettingDevNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1006,7 +1006,7 @@ void UGameSettingScreen::OnSelectedTabEvent(class FName TabId)
 
 	Parms.TabId = TabId;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "OnSelectedTabEvent"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "OnSelectedTabEvent", SDK_PARMS_SIZE(Params::GameSettingScreen_OnSelectedTabEvent, TabId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1032,7 +1032,7 @@ void UGameSettingScreen::OnSettingsDirtyStateChanged(bool bSettingsDirty)
 
 	Parms.bSettingsDirty = bSettingsDirty;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "OnSettingsDirtyStateChanged"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "OnSettingsDirtyStateChanged", SDK_PARMS_SIZE(Params::GameSettingScreen_OnSettingsDirtyStateChanged, bSettingsDirty)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1058,7 +1058,7 @@ bool UGameSettingScreen::HaveSettingsBeenChanged() const
 
 	Params::GameSettingScreen_HaveSettingsBeenChanged Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "HaveSettingsBeenChanged"))
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "HaveSettingsBeenChanged", SDK_PARMS_SIZE(Params::GameSettingScreen_HaveSettingsBeenChanged, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1089,7 +1089,7 @@ bool IGameSettingActionInterface::ExecuteActionForSetting(const struct FGameplay
 	Parms.ActionTag = std::move(ActionTag);
 	Parms.InSetting = InSetting;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingActionInterface", "ExecuteActionForSetting"))
+	if (InSDKUtils::CanCall(Func, "GameSettingActionInterface", "ExecuteActionForSetting", SDK_PARMS_SIZE(Params::GameSettingActionInterface_ExecuteActionForSetting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1117,7 +1117,7 @@ void UGameSettingRotator::BP_OnDefaultOptionSpecified(int32 DefaultOptionIndex)
 
 	Parms.DefaultOptionIndex = DefaultOptionIndex;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "BP_OnDefaultOptionSpecified"))
+	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "BP_OnDefaultOptionSpecified", SDK_PARMS_SIZE(Params::GameSettingRotator_BP_OnDefaultOptionSpecified, DefaultOptionIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1138,7 +1138,7 @@ void UGameSettingRotator::Init(int32 Num)
 
 	Parms.Num = Num;
 
-	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "Init"))
+	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "Init", SDK_PARMS_SIZE(Params::GameSettingRotator_Init, Num)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1159,7 +1159,7 @@ void UGameSettingRotator::SetSelectedColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "SetSelectedColor"))
+	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "SetSelectedColor", SDK_PARMS_SIZE(Params::GameSettingRotator_SetSelectedColor, InColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1183,7 +1183,7 @@ class UGameResponsivePanelSlot* UGameResponsivePanel::AddChildToGameResponsivePa
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "GameResponsivePanel", "AddChildToGameResponsivePanel"))
+	if (InSDKUtils::CanCall(Func, "GameResponsivePanel", "AddChildToGameResponsivePanel", SDK_PARMS_SIZE(Params::GameResponsivePanel_AddChildToGameResponsivePanel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

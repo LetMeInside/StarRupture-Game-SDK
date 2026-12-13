@@ -30,7 +30,7 @@ void ABP_Decoy_C::ExecuteUbergraph_BP_Decoy(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Decoy_C", "ExecuteUbergraph_BP_Decoy"))
+	if (InSDKUtils::CanCall(Func, "BP_Decoy_C", "ExecuteUbergraph_BP_Decoy", SDK_PARMS_SIZE(Params::BP_Decoy_C_ExecuteUbergraph_BP_Decoy, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Decoy_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Decoy_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Decoy_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Decoy_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

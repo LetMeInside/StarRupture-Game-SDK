@@ -24,7 +24,7 @@ void AGS_GameStateBase_C::TalkingFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkingFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "TalkingFinished"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "TalkingFinished", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void AGS_GameStateBase_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -62,7 +62,7 @@ void AGS_GameStateBase_C::PlayContextualDialogueResponseMulticast(const struct F
 	Parms.Response = std::move(Response);
 	Parms.Main_Rule_Name = Main_Rule_Name;
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "PlayContextualDialogueResponseMulticast"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "PlayContextualDialogueResponseMulticast", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_PlayContextualDialogueResponseMulticast, Main_Rule_Name)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -86,7 +86,7 @@ bool AGS_GameStateBase_C::OnResponseFinished(const struct FContextualResponsePay
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnResponseFinished"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnResponseFinished", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_OnResponseFinished, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -103,7 +103,7 @@ void AGS_GameStateBase_C::OnNoReplyDialogueRuleFound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNoReplyDialogueRuleFound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnNoReplyDialogueRuleFound"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnNoReplyDialogueRuleFound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -124,7 +124,7 @@ void AGS_GameStateBase_C::OnLoaded_A12FDB953A422BD9EAFD018D9BCB7500(class UObjec
 
 	Parms.Loaded = Loaded;
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnLoaded_A12FDB953A422BD9EAFD018D9BCB7500"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnLoaded_A12FDB953A422BD9EAFD018D9BCB7500", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_OnLoaded_A12FDB953A422BD9EAFD018D9BCB7500, Loaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -139,7 +139,7 @@ void AGS_GameStateBase_C::NoResponseRuleFound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NoResponseRuleFound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "NoResponseRuleFound"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "NoResponseRuleFound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -158,7 +158,7 @@ bool AGS_GameStateBase_C::IsCharacterTalking()
 
 	Params::GS_GameStateBase_C_IsCharacterTalking Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "IsCharacterTalking"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "IsCharacterTalking", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_IsCharacterTalking, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -175,7 +175,7 @@ void AGS_GameStateBase_C::InitAvailableWeaponMods()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitAvailableWeaponMods", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "InitAvailableWeaponMods"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "InitAvailableWeaponMods", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -196,7 +196,7 @@ void AGS_GameStateBase_C::ExecuteUbergraph_GS_GameStateBase(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ExecuteUbergraph_GS_GameStateBase"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ExecuteUbergraph_GS_GameStateBase", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_ExecuteUbergraph_GS_GameStateBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -220,7 +220,7 @@ bool AGS_GameStateBase_C::ExecuteContextualResponse(const struct FContextualResp
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ExecuteContextualResponse"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ExecuteContextualResponse", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_ExecuteContextualResponse, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -244,7 +244,7 @@ bool AGS_GameStateBase_C::CanExecuteAnyContextualResponse(bool bIsImportant)
 
 	Parms.bIsImportant = bIsImportant;
 
-	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "CanExecuteAnyContextualResponse"))
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "CanExecuteAnyContextualResponse", SDK_PARMS_SIZE(Params::GS_GameStateBase_C_CanExecuteAnyContextualResponse, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

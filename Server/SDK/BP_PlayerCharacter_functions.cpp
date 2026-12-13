@@ -30,7 +30,7 @@ void ABP_PlayerCharacter_C::AnyPlayerChangedDeconstructionModeChanged(bool IsAny
 
 	Parms.IsAnyPlayerDeconstructing = IsAnyPlayerDeconstructing;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "AnyPlayerChangedDeconstructionModeChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "AnyPlayerChangedDeconstructionModeChanged", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_AnyPlayerChangedDeconstructionModeChanged, IsAnyPlayerDeconstructing)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ bool ABP_PlayerCharacter_C::BlockEnergyLoweringDuringSprint()
 
 	Params::BP_PlayerCharacter_C_BlockEnergyLoweringDuringSprint Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BlockEnergyLoweringDuringSprint"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BlockEnergyLoweringDuringSprint", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_BlockEnergyLoweringDuringSprint, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void ABP_PlayerCharacter_C::BndEvt__BP_PlayerCharacter_CapsuleComponent_K2Node_C
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_CapsuleComponent_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_CapsuleComponent_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_BndEvt__BP_PlayerCharacter_CapsuleComponent_K2Node_ComponentBoundEvent_3_ComponentHitSignature__DelegateSignature, Hit)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ void ABP_PlayerCharacter_C::BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Nod
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_0_OnFlashlightActivated__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_0_OnFlashlightActivated__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_0_OnFlashlightActivated__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -110,7 +110,7 @@ void ABP_PlayerCharacter_C::BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Nod
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_1_OnFlashlightDeactivated__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_1_OnFlashlightDeactivated__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_1_OnFlashlightDeactivated__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -125,7 +125,7 @@ void ABP_PlayerCharacter_C::BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Nod
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_2_OnFlashlightModeChanged__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_2_OnFlashlightModeChanged__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BndEvt__BP_PlayerCharacter_FlashlightComponent_K2Node_ComponentBoundEvent_2_OnFlashlightModeChanged__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -140,7 +140,7 @@ void ABP_PlayerCharacter_C::BP_OnPlayerEnteredMovingWave()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPlayerEnteredMovingWave", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BP_OnPlayerEnteredMovingWave"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BP_OnPlayerEnteredMovingWave", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -155,7 +155,7 @@ void ABP_PlayerCharacter_C::BP_OnPossess()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPossess", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BP_OnPossess"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "BP_OnPossess", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -177,7 +177,7 @@ void ABP_PlayerCharacter_C::CanPlaceChestOnChest(const struct FHitResult& Hit_Re
 
 	Parms.Hit_Result = std::move(Hit_Result);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "CanPlaceChestOnChest"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "CanPlaceChestOnChest", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_CanPlaceChestOnChest, Return)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -195,7 +195,7 @@ void ABP_PlayerCharacter_C::DestroyEquippedWeaponActor()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyEquippedWeaponActor", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "DestroyEquippedWeaponActor"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "DestroyEquippedWeaponActor", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -218,7 +218,7 @@ void ABP_PlayerCharacter_C::EquipWeaponWithDelay(const struct FAuItemSlot& Slot,
 	Parms.Slot = std::move(Slot);
 	Parms.Delay = Delay;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "EquipWeaponWithDelay"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "EquipWeaponWithDelay", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_EquipWeaponWithDelay, Delay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -242,7 +242,7 @@ bool ABP_PlayerCharacter_C::ExecuteContextualResponse(const struct FContextualRe
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ExecuteContextualResponse"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ExecuteContextualResponse", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ExecuteContextualResponse, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -271,7 +271,7 @@ void ABP_PlayerCharacter_C::ExecuteContextualResponseMulticast(TSoftObjectPtr<cl
 	Parms.Response_Name = Response_Name;
 	Parms.Is_Local = Is_Local;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ExecuteContextualResponseMulticast"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ExecuteContextualResponseMulticast", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ExecuteContextualResponseMulticast, Is_Local)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -292,7 +292,7 @@ void ABP_PlayerCharacter_C::ExecuteUbergraph_BP_PlayerCharacter(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ExecuteUbergraph_BP_PlayerCharacter"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ExecuteUbergraph_BP_PlayerCharacter", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ExecuteUbergraph_BP_PlayerCharacter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -307,7 +307,7 @@ void ABP_PlayerCharacter_C::FixRoll()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FixRoll", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "FixRoll"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "FixRoll", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -322,7 +322,7 @@ void ABP_PlayerCharacter_C::FocusInteractionDirection__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FocusInteractionDirection__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "FocusInteractionDirection__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "FocusInteractionDirection__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -337,7 +337,7 @@ void ABP_PlayerCharacter_C::FocusInteractionDirection__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FocusInteractionDirection__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "FocusInteractionDirection__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "FocusInteractionDirection__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -352,7 +352,7 @@ void ABP_PlayerCharacter_C::ForceRemoveAllHitmarks()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ForceRemoveAllHitmarks", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ForceRemoveAllHitmarks"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ForceRemoveAllHitmarks", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -371,7 +371,7 @@ TArray<class AActor*> ABP_PlayerCharacter_C::GetAllIgnoreActorForLocalInteractio
 
 	Params::BP_PlayerCharacter_C_GetAllIgnoreActorForLocalInteractionTraces Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetAllIgnoreActorForLocalInteractionTraces"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetAllIgnoreActorForLocalInteractionTraces", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetAllIgnoreActorForLocalInteractionTraces, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -396,7 +396,7 @@ bool ABP_PlayerCharacter_C::GetCurrentWeaponCustomActionPayload(const struct FGa
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetCurrentWeaponCustomActionPayload"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetCurrentWeaponCustomActionPayload", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetCurrentWeaponCustomActionPayload, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -420,7 +420,7 @@ struct FVector ABP_PlayerCharacter_C::GetDropItemsLocation()
 
 	Params::BP_PlayerCharacter_C_GetDropItemsLocation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetDropItemsLocation"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetDropItemsLocation", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetDropItemsLocation, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -444,7 +444,7 @@ TArray<struct FVector> ABP_PlayerCharacter_C::GetDropItemsLocations(int32 Locati
 
 	Parms.LocationsAmount = LocationsAmount;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetDropItemsLocations"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetDropItemsLocations", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetDropItemsLocations, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -465,7 +465,7 @@ void ABP_PlayerCharacter_C::GetFppCameraHeight(double* Height)
 
 	Params::BP_PlayerCharacter_C_GetFppCameraHeight Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetFppCameraHeight"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetFppCameraHeight", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetFppCameraHeight, Height)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -488,7 +488,7 @@ void ABP_PlayerCharacter_C::GetProfessionBasedCharacterData(class UCrPlayerChara
 
 	Params::BP_PlayerCharacter_C_GetProfessionBasedCharacterData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetProfessionBasedCharacterData"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetProfessionBasedCharacterData", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetProfessionBasedCharacterData, Return)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -513,7 +513,7 @@ void ABP_PlayerCharacter_C::Getting_Current_State(EPlayerState* PlayerState_0)
 
 	Params::BP_PlayerCharacter_C_Getting_Current_State Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Getting Current State"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Getting Current State", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_Getting_Current_State, PlayerState_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -535,7 +535,7 @@ void ABP_PlayerCharacter_C::GetUnarmedAnimInstanceTPPForCurrentProfession(class 
 
 	Params::BP_PlayerCharacter_C_GetUnarmedAnimInstanceTPPForCurrentProfession Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetUnarmedAnimInstanceTPPForCurrentProfession"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GetUnarmedAnimInstanceTPPForCurrentProfession", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GetUnarmedAnimInstanceTPPForCurrentProfession, Anim_Instance)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -557,7 +557,7 @@ void ABP_PlayerCharacter_C::HasValidWeaponEquipped(bool* Return_Value)
 
 	Params::BP_PlayerCharacter_C_HasValidWeaponEquipped Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "HasValidWeaponEquipped"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "HasValidWeaponEquipped", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_HasValidWeaponEquipped, Return_Value)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -581,7 +581,7 @@ void ABP_PlayerCharacter_C::HeroComponentReady(const struct FActorInitStateChang
 
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "HeroComponentReady"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "HeroComponentReady", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_HeroComponentReady, Params_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -608,7 +608,7 @@ void ABP_PlayerCharacter_C::InpActEvt_CloseInGameMenu_K2Node_EnhancedInputAction
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_CloseInGameMenu_K2Node_EnhancedInputActionEvent_9"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_CloseInGameMenu_K2Node_EnhancedInputActionEvent_9", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_CloseInGameMenu_K2Node_EnhancedInputActionEvent_9, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -635,7 +635,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_0(c
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_0"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_0", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_0, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -662,7 +662,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_14(
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_14"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_14", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_14, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -689,7 +689,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_15(
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_15"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_15", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Crouch_K2Node_EnhancedInputActionEvent_15, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -716,7 +716,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Dash_K2Node_EnhancedInputActionEvent_8(con
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Dash_K2Node_EnhancedInputActionEvent_8"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Dash_K2Node_EnhancedInputActionEvent_8", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Dash_K2Node_EnhancedInputActionEvent_8, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -743,7 +743,7 @@ void ABP_PlayerCharacter_C::InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_10(
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_10"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_10", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_10, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -770,7 +770,7 @@ void ABP_PlayerCharacter_C::InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_11(
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_11"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_11", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_GiveUp_K2Node_EnhancedInputActionEvent_11, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -797,7 +797,7 @@ void ABP_PlayerCharacter_C::InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEv
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEvent_5"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEvent_5", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEvent_5, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -824,7 +824,7 @@ void ABP_PlayerCharacter_C::InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEv
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEvent_6"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEvent_6", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_HolsterWeapon_K2Node_EnhancedInputActionEvent_6, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -851,7 +851,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Interact_K2Node_EnhancedInputActionEvent_1
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Interact_K2Node_EnhancedInputActionEvent_13"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Interact_K2Node_EnhancedInputActionEvent_13", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Interact_K2Node_EnhancedInputActionEvent_13, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -878,7 +878,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Jump_K2Node_EnhancedInputActionEvent_12(co
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Jump_K2Node_EnhancedInputActionEvent_12"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Jump_K2Node_EnhancedInputActionEvent_12", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Jump_K2Node_EnhancedInputActionEvent_12, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -901,7 +901,7 @@ void ABP_PlayerCharacter_C::InpActEvt_L_K2Node_InputDebugKeyEvent_1(const struct
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_L_K2Node_InputDebugKeyEvent_1"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_L_K2Node_InputDebugKeyEvent_1", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_L_K2Node_InputDebugKeyEvent_1, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -928,7 +928,7 @@ void ABP_PlayerCharacter_C::InpActEvt_OpenEOSOverlay_K2Node_EnhancedInputActionE
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_OpenEOSOverlay_K2Node_EnhancedInputActionEvent_7"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_OpenEOSOverlay_K2Node_EnhancedInputActionEvent_7", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_OpenEOSOverlay_K2Node_EnhancedInputActionEvent_7, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -955,7 +955,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Reload_K2Node_EnhancedInputActionEvent_2(c
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Reload_K2Node_EnhancedInputActionEvent_2"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Reload_K2Node_EnhancedInputActionEvent_2", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Reload_K2Node_EnhancedInputActionEvent_2, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -982,7 +982,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Reload_K2Node_EnhancedInputActionEvent_3(c
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Reload_K2Node_EnhancedInputActionEvent_3"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Reload_K2Node_EnhancedInputActionEvent_3", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Reload_K2Node_EnhancedInputActionEvent_3, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1009,7 +1009,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Reload_K2Node_EnhancedInputActionEvent_4(c
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Reload_K2Node_EnhancedInputActionEvent_4"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Reload_K2Node_EnhancedInputActionEvent_4", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Reload_K2Node_EnhancedInputActionEvent_4, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1032,7 +1032,7 @@ void ABP_PlayerCharacter_C::InpActEvt_X_K2Node_InputDebugKeyEvent_0(const struct
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_X_K2Node_InputDebugKeyEvent_0"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_X_K2Node_InputDebugKeyEvent_0", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_X_K2Node_InputDebugKeyEvent_0, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1055,7 +1055,7 @@ void ABP_PlayerCharacter_C::InpActEvt_X_K2Node_InputDebugKeyEvent_3(const struct
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_X_K2Node_InputDebugKeyEvent_3"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_X_K2Node_InputDebugKeyEvent_3", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_X_K2Node_InputDebugKeyEvent_3, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1078,7 +1078,7 @@ void ABP_PlayerCharacter_C::InpActEvt_Z_K2Node_InputDebugKeyEvent_2(const struct
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Z_K2Node_InputDebugKeyEvent_2"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_Z_K2Node_InputDebugKeyEvent_2", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_Z_K2Node_InputDebugKeyEvent_2, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1105,7 +1105,7 @@ void ABP_PlayerCharacter_C::InpActEvt_ZiplineCancel_K2Node_EnhancedInputActionEv
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_ZiplineCancel_K2Node_EnhancedInputActionEvent_1"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "InpActEvt_ZiplineCancel_K2Node_EnhancedInputActionEvent_1", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_InpActEvt_ZiplineCancel_K2Node_EnhancedInputActionEvent_1, SourceAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1124,7 +1124,7 @@ void ABP_PlayerCharacter_C::IsAnyKillTypeHitmarkDisplayed(bool* Return)
 
 	Params::BP_PlayerCharacter_C_IsAnyKillTypeHitmarkDisplayed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "IsAnyKillTypeHitmarkDisplayed"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "IsAnyKillTypeHitmarkDisplayed", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_IsAnyKillTypeHitmarkDisplayed, Return)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1148,7 +1148,7 @@ void ABP_PlayerCharacter_C::K2_ClientOnInteractionEnded(class AActor* TargetActo
 
 	Parms.TargetActor = TargetActor;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_ClientOnInteractionEnded"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_ClientOnInteractionEnded", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_K2_ClientOnInteractionEnded, TargetActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1169,7 +1169,7 @@ void ABP_PlayerCharacter_C::K2_ClientOnInteractionStarted(class AActor* TargetAc
 
 	Parms.TargetActor = TargetActor;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_ClientOnInteractionStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_ClientOnInteractionStarted", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_K2_ClientOnInteractionStarted, TargetActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1190,7 +1190,7 @@ void ABP_PlayerCharacter_C::K2_OnBecomeViewTarget(class APlayerController* PC)
 
 	Parms.PC = PC;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnBecomeViewTarget"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnBecomeViewTarget", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_K2_OnBecomeViewTarget, PC)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1213,7 +1213,7 @@ void ABP_PlayerCharacter_C::K2_OnEndCrouch(float HalfHeightAdjust, float ScaledH
 	Parms.HalfHeightAdjust = HalfHeightAdjust;
 	Parms.ScaledHalfHeightAdjust = ScaledHalfHeightAdjust;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnEndCrouch"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnEndCrouch", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_K2_OnEndCrouch, ScaledHalfHeightAdjust)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1234,7 +1234,7 @@ void ABP_PlayerCharacter_C::K2_OnEndViewTarget(class APlayerController* PC)
 
 	Parms.PC = PC;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnEndViewTarget"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnEndViewTarget", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_K2_OnEndViewTarget, PC)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1257,7 +1257,7 @@ void ABP_PlayerCharacter_C::K2_OnStartCrouch(float HalfHeightAdjust, float Scale
 	Parms.HalfHeightAdjust = HalfHeightAdjust;
 	Parms.ScaledHalfHeightAdjust = ScaledHalfHeightAdjust;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnStartCrouch"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "K2_OnStartCrouch", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_K2_OnStartCrouch, ScaledHalfHeightAdjust)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1272,7 +1272,7 @@ void ABP_PlayerCharacter_C::LocalEquipFirstSlotWeapon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LocalEquipFirstSlotWeapon", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "LocalEquipFirstSlotWeapon"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "LocalEquipFirstSlotWeapon", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1291,7 +1291,7 @@ void ABP_PlayerCharacter_C::LowerEnergyForSecondJump(bool* Return_Value)
 
 	Params::BP_PlayerCharacter_C_LowerEnergyForSecondJump Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "LowerEnergyForSecondJump"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "LowerEnergyForSecondJump", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_LowerEnergyForSecondJump, Return_Value)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1317,7 +1317,7 @@ void ABP_PlayerCharacter_C::On_Sprinting_Changed(class ACharacter* Character, bo
 	Parms.Character = Character;
 	Parms.bIsNowSprinting = bIsNowSprinting;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "On Sprinting Changed"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "On Sprinting Changed", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_On_Sprinting_Changed, bIsNowSprinting)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1338,7 +1338,7 @@ void ABP_PlayerCharacter_C::OnBlendOut_3C917D864D3A56CADF569987ABEAC42F(class FN
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnBlendOut_3C917D864D3A56CADF569987ABEAC42F"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnBlendOut_3C917D864D3A56CADF569987ABEAC42F", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnBlendOut_3C917D864D3A56CADF569987ABEAC42F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1353,7 +1353,7 @@ void ABP_PlayerCharacter_C::OnBPStartOccupyingSpawnPoint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPStartOccupyingSpawnPoint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnBPStartOccupyingSpawnPoint"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnBPStartOccupyingSpawnPoint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1374,7 +1374,7 @@ void ABP_PlayerCharacter_C::OnCameraSwitched(bool bNewInFPP)
 
 	Parms.bNewInFPP = bNewInFPP;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnCameraSwitched"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnCameraSwitched", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnCameraSwitched, bNewInFPP)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1395,7 +1395,7 @@ void ABP_PlayerCharacter_C::OnCompleted_3C917D864D3A56CADF569987ABEAC42F(class F
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnCompleted_3C917D864D3A56CADF569987ABEAC42F"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnCompleted_3C917D864D3A56CADF569987ABEAC42F", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnCompleted_3C917D864D3A56CADF569987ABEAC42F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1416,7 +1416,7 @@ void ABP_PlayerCharacter_C::OnDashMovementModeChanged(bool bIsDoingDash)
 
 	Parms.bIsDoingDash = bIsDoingDash;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDashMovementModeChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDashMovementModeChanged", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnDashMovementModeChanged, bIsDoingDash)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1437,7 +1437,7 @@ void ABP_PlayerCharacter_C::OnDialogueWaveLoaded(class UDialogueWave* DialogueWa
 
 	Parms.DialogueWaveLoaded = DialogueWaveLoaded;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDialogueWaveLoaded"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDialogueWaveLoaded", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnDialogueWaveLoaded, DialogueWaveLoaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1452,7 +1452,7 @@ void ABP_PlayerCharacter_C::OnDied()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDied", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDied"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDied", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1467,7 +1467,7 @@ void ABP_PlayerCharacter_C::OnDoubleJumpFailedOfEnergyCost()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDoubleJumpFailedOfEnergyCost", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDoubleJumpFailedOfEnergyCost"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnDoubleJumpFailedOfEnergyCost", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1482,7 +1482,7 @@ void ABP_PlayerCharacter_C::OnEnterIncapacitatedState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterIncapacitatedState", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnEnterIncapacitatedState"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnEnterIncapacitatedState", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1497,7 +1497,7 @@ void ABP_PlayerCharacter_C::OnExitSpawnPointBP()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitSpawnPointBP", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnExitSpawnPointBP"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnExitSpawnPointBP", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1524,7 +1524,7 @@ void ABP_PlayerCharacter_C::OnGameplayEffectStackChange_12F7879349C7C8D4A64C7794
 	Parms.NewStackCount = NewStackCount;
 	Parms.OldStackCount = OldStackCount;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnGameplayEffectStackChange_12F7879349C7C8D4A64C77947458706C"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnGameplayEffectStackChange_12F7879349C7C8D4A64C77947458706C", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnGameplayEffectStackChange_12F7879349C7C8D4A64C77947458706C, OldStackCount)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1547,7 +1547,7 @@ void ABP_PlayerCharacter_C::OnHealingTargetsComfirmed(const struct FGameplayTag&
 	Parms.TraceTag = std::move(TraceTag);
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnHealingTargetsComfirmed"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnHealingTargetsComfirmed", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnHealingTargetsComfirmed, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1570,7 +1570,7 @@ void ABP_PlayerCharacter_C::OnHealingTargetsUnconfirmed(const struct FGameplayTa
 	Parms.TraceTag = std::move(TraceTag);
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnHealingTargetsUnconfirmed"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnHealingTargetsUnconfirmed", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnHealingTargetsUnconfirmed, Actor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1593,7 +1593,7 @@ void ABP_PlayerCharacter_C::OnIncapacitadedStateChanged(bool bNowIncapacitated, 
 	Parms.bNowIncapacitated = bNowIncapacitated;
 	Parms.Revived = Revived;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnIncapacitadedStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnIncapacitadedStateChanged", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnIncapacitadedStateChanged, Revived)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1614,7 +1614,7 @@ void ABP_PlayerCharacter_C::OnInterrupted_3C917D864D3A56CADF569987ABEAC42F(class
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnInterrupted_3C917D864D3A56CADF569987ABEAC42F"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnInterrupted_3C917D864D3A56CADF569987ABEAC42F", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnInterrupted_3C917D864D3A56CADF569987ABEAC42F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1629,7 +1629,7 @@ void ABP_PlayerCharacter_C::OnJumped()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnJumped", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnJumped"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnJumped", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1650,7 +1650,7 @@ void ABP_PlayerCharacter_C::OnJumpedMulticast(bool DoubleJump)
 
 	Parms.DoubleJump = DoubleJump;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnJumpedMulticast"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnJumpedMulticast", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnJumpedMulticast, DoubleJump)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1671,7 +1671,7 @@ void ABP_PlayerCharacter_C::OnLanded(const struct FHitResult& Hit)
 
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnLanded"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnLanded", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnLanded, Hit)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1692,7 +1692,7 @@ void ABP_PlayerCharacter_C::OnNotifyBegin_3C917D864D3A56CADF569987ABEAC42F(class
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnNotifyBegin_3C917D864D3A56CADF569987ABEAC42F"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnNotifyBegin_3C917D864D3A56CADF569987ABEAC42F", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnNotifyBegin_3C917D864D3A56CADF569987ABEAC42F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1713,7 +1713,7 @@ void ABP_PlayerCharacter_C::OnNotifyEnd_3C917D864D3A56CADF569987ABEAC42F(class F
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnNotifyEnd_3C917D864D3A56CADF569987ABEAC42F"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnNotifyEnd_3C917D864D3A56CADF569987ABEAC42F", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnNotifyEnd_3C917D864D3A56CADF569987ABEAC42F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1734,7 +1734,7 @@ void ABP_PlayerCharacter_C::OnReplicatedHeatStackCount(const struct FHarvesterRe
 
 	Parms.OutCurrentHarvesterHeatStack = std::move(OutCurrentHarvesterHeatStack);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnReplicatedHeatStackCount"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnReplicatedHeatStackCount", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnReplicatedHeatStackCount, OutCurrentHarvesterHeatStack)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1749,7 +1749,7 @@ void ABP_PlayerCharacter_C::OnRespawn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRespawn", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnRespawn"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnRespawn", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1773,7 +1773,7 @@ bool ABP_PlayerCharacter_C::OnResponseFinished(const struct FContextualResponseP
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnResponseFinished"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnResponseFinished", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnResponseFinished, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1796,7 +1796,7 @@ void ABP_PlayerCharacter_C::OnSlideMovementModeChanged(bool IsSliding)
 
 	Parms.IsSliding = IsSliding;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnSlideMovementModeChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnSlideMovementModeChanged", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnSlideMovementModeChanged, IsSliding)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1817,7 +1817,7 @@ void ABP_PlayerCharacter_C::OnTagAdded_1109671788423649D6346B9CDC564413(const st
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagAdded_1109671788423649D6346B9CDC564413"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagAdded_1109671788423649D6346B9CDC564413", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnTagAdded_1109671788423649D6346B9CDC564413, Tag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1838,7 +1838,7 @@ void ABP_PlayerCharacter_C::OnTagAdded_A6EB94DC44B2FF09F8430B98BC792FA8(const st
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagAdded_A6EB94DC44B2FF09F8430B98BC792FA8"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagAdded_A6EB94DC44B2FF09F8430B98BC792FA8", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnTagAdded_A6EB94DC44B2FF09F8430B98BC792FA8, Tag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1859,7 +1859,7 @@ void ABP_PlayerCharacter_C::OnTagRemoved_1109671788423649D6346B9CDC564413(const 
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagRemoved_1109671788423649D6346B9CDC564413"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagRemoved_1109671788423649D6346B9CDC564413", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnTagRemoved_1109671788423649D6346B9CDC564413, Tag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1880,7 +1880,7 @@ void ABP_PlayerCharacter_C::OnTagRemoved_A6EB94DC44B2FF09F8430B98BC792FA8(const 
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagRemoved_A6EB94DC44B2FF09F8430B98BC792FA8"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnTagRemoved_A6EB94DC44B2FF09F8430B98BC792FA8", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnTagRemoved_A6EB94DC44B2FF09F8430B98BC792FA8, Tag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1895,7 +1895,7 @@ void ABP_PlayerCharacter_C::OnZiplineModeEnded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineModeEnded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineModeEnded"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineModeEnded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1910,7 +1910,7 @@ void ABP_PlayerCharacter_C::OnZiplineModeStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineModeStarted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineModeStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineModeStarted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1931,7 +1931,7 @@ void ABP_PlayerCharacter_C::OnZipLineMovementModeChanged(bool OnZipline)
 
 	Parms.OnZipline = OnZipline;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZipLineMovementModeChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZipLineMovementModeChanged", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_OnZipLineMovementModeChanged, OnZipline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1946,7 +1946,7 @@ void ABP_PlayerCharacter_C::OnZiplineTravelCancelled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineTravelCancelled", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineTravelCancelled"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineTravelCancelled", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1961,7 +1961,7 @@ void ABP_PlayerCharacter_C::OnZiplineTravelEnded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineTravelEnded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineTravelEnded"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineTravelEnded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1976,7 +1976,7 @@ void ABP_PlayerCharacter_C::OnZiplineTravelStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineTravelStarted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineTravelStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "OnZiplineTravelStarted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1997,7 +1997,7 @@ void ABP_PlayerCharacter_C::PlayDropItemsSoundAtLocation(const struct FVector& L
 
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "PlayDropItemsSoundAtLocation"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "PlayDropItemsSoundAtLocation", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_PlayDropItemsSoundAtLocation, Location)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2012,7 +2012,7 @@ void ABP_PlayerCharacter_C::PostRespawn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostRespawn", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "PostRespawn"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "PostRespawn", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2027,7 +2027,7 @@ void ABP_PlayerCharacter_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2048,7 +2048,7 @@ void ABP_PlayerCharacter_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2069,7 +2069,7 @@ void ABP_PlayerCharacter_C::ReceivePossessed(class AController* NewController)
 
 	Parms.NewController = NewController;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceivePossessed"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceivePossessed", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ReceivePossessed, NewController)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2090,7 +2090,7 @@ void ABP_PlayerCharacter_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2111,7 +2111,7 @@ void ABP_PlayerCharacter_C::ResetFPPCameraTransform(bool Delay)
 
 	Parms.Delay = Delay;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ResetFPPCameraTransform"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ResetFPPCameraTransform", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ResetFPPCameraTransform, Delay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2132,7 +2132,7 @@ void ABP_PlayerCharacter_C::ResolveLandingOnAi(const struct FHitResult& Hit)
 
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ResolveLandingOnAi"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ResolveLandingOnAi", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ResolveLandingOnAi, Hit)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2153,7 +2153,7 @@ void ABP_PlayerCharacter_C::ServerSetCrouching(bool bIsCrouching)
 
 	Parms.bIsCrouching = bIsCrouching;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ServerSetCrouching"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ServerSetCrouching", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ServerSetCrouching, bIsCrouching)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2178,7 +2178,7 @@ void ABP_PlayerCharacter_C::Set_Zipline(bool Enable, const struct FVector& Pos1,
 	Parms.Pos1 = std::move(Pos1);
 	Parms.Pos2 = std::move(Pos2);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Set Zipline"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Set Zipline", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_Set_Zipline, Pos2)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2199,7 +2199,7 @@ void ABP_PlayerCharacter_C::SetDeconstruct(bool bInDeconstruct)
 
 	Parms.bInDeconstruct = bInDeconstruct;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SetDeconstruct"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SetDeconstruct", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_SetDeconstruct, bInDeconstruct)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2220,7 +2220,7 @@ void ABP_PlayerCharacter_C::SetFppLegsVisibility(bool NewVisible)
 
 	Parms.NewVisible = NewVisible;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SetFppLegsVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SetFppLegsVisibility", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_SetFppLegsVisibility, NewVisible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2243,7 +2243,7 @@ void ABP_PlayerCharacter_C::ShowHitmark(class AActor* TargetActor, ECrHitmarkTyp
 	Parms.TargetActor = TargetActor;
 	Parms.HitmarkToShow = HitmarkToShow;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ShowHitmark"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "ShowHitmark", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_ShowHitmark, HitmarkToShow)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2258,7 +2258,7 @@ void ABP_PlayerCharacter_C::SkipCurrentDialogueInternal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SkipCurrentDialogueInternal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SkipCurrentDialogueInternal"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SkipCurrentDialogueInternal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2279,7 +2279,7 @@ void ABP_PlayerCharacter_C::SpawnHitmarkWidget(ECrHitmarkType Hitmark)
 
 	Parms.Hitmark = Hitmark;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SpawnHitmarkWidget"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SpawnHitmarkWidget", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_SpawnHitmarkWidget, Hitmark)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2294,7 +2294,7 @@ void ABP_PlayerCharacter_C::SpawnZiplineArmHandle()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnZiplineArmHandle", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SpawnZiplineArmHandle"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SpawnZiplineArmHandle", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2309,7 +2309,7 @@ void ABP_PlayerCharacter_C::SwitchToAnimatedFppCamera()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToAnimatedFppCamera", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SwitchToAnimatedFppCamera"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SwitchToAnimatedFppCamera", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2324,7 +2324,7 @@ void ABP_PlayerCharacter_C::SwitchToNormalFppCamera()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToNormalFppCamera", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SwitchToNormalFppCamera"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "SwitchToNormalFppCamera", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2339,7 +2339,7 @@ void ABP_PlayerCharacter_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2354,7 +2354,7 @@ void ABP_PlayerCharacter_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2369,7 +2369,7 @@ void ABP_PlayerCharacter_C::UpdateCharacterCollisionBasedOnDeadStatus()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCharacterCollisionBasedOnDeadStatus", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateCharacterCollisionBasedOnDeadStatus"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateCharacterCollisionBasedOnDeadStatus", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2388,7 +2388,7 @@ bool ABP_PlayerCharacter_C::UpdateCharacterCosmeticsForCurrentProfession()
 
 	Params::BP_PlayerCharacter_C_UpdateCharacterCosmeticsForCurrentProfession Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateCharacterCosmeticsForCurrentProfession"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateCharacterCosmeticsForCurrentProfession", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_UpdateCharacterCosmeticsForCurrentProfession, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2405,7 +2405,7 @@ void ABP_PlayerCharacter_C::UpdateCurrentSlope()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCurrentSlope", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateCurrentSlope"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateCurrentSlope", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2428,7 +2428,7 @@ void ABP_PlayerCharacter_C::UpdateHitmarksSounds(ECrHitmarkType New_Hitmark_Type
 
 	Parms.New_Hitmark_Type = New_Hitmark_Type;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateHitmarksSounds"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UpdateHitmarksSounds", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_UpdateHitmarksSounds, Play_New_Hitmark_Sound)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2449,7 +2449,7 @@ void ABP_PlayerCharacter_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2468,7 +2468,7 @@ bool ABP_PlayerCharacter_C::CanJumpInternal() const
 
 	Params::BP_PlayerCharacter_C_CanJumpInternal Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "CanJumpInternal"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "CanJumpInternal", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_CanJumpInternal, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2489,7 +2489,7 @@ void ABP_PlayerCharacter_C::GatherAllIgnoredActors(TArray<class AActor*>* OutIgn
 
 	Params::BP_PlayerCharacter_C_GatherAllIgnoredActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GatherAllIgnoredActors"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "GatherAllIgnoredActors", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_GatherAllIgnoredActors, OutIgnoredActors)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2511,7 +2511,7 @@ bool ABP_PlayerCharacter_C::IsCharacterGameplayReady() const
 
 	Params::BP_PlayerCharacter_C_IsCharacterGameplayReady Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "IsCharacterGameplayReady"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "IsCharacterGameplayReady", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_IsCharacterGameplayReady, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2532,7 +2532,7 @@ bool ABP_PlayerCharacter_C::IsPlayingDialogue() const
 
 	Params::BP_PlayerCharacter_C_IsPlayingDialogue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "IsPlayingDialogue"))
+	if (InSDKUtils::CanCall(Func, "BP_PlayerCharacter_C", "IsPlayingDialogue", SDK_PARMS_SIZE(Params::BP_PlayerCharacter_C_IsPlayingDialogue, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

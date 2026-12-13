@@ -24,7 +24,7 @@ void UWBP_CraftingRoundProgressBar_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_CraftingRoundProgressBar_C::ExecuteUbergraph_WBP_CraftingRoundProgress
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "ExecuteUbergraph_WBP_CraftingRoundProgressBar"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "ExecuteUbergraph_WBP_CraftingRoundProgressBar", SDK_PARMS_SIZE(Params::WBP_CraftingRoundProgressBar_C_ExecuteUbergraph_WBP_CraftingRoundProgressBar, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_CraftingRoundProgressBar_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "PreConstruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "PreConstruct", SDK_PARMS_SIZE(Params::WBP_CraftingRoundProgressBar_C_PreConstruct, IsDesignTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_CraftingRoundProgressBar_C::SetBlackTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBlackTint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetBlackTint"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetBlackTint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void UWBP_CraftingRoundProgressBar_C::SetGreyTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGreyTint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetGreyTint"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetGreyTint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -117,7 +117,7 @@ void UWBP_CraftingRoundProgressBar_C::SetProgressBrush(const struct FLinearColor
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetProgressBrush"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetProgressBrush", SDK_PARMS_SIZE(Params::WBP_CraftingRoundProgressBar_C_SetProgressBrush, InColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -138,7 +138,7 @@ void UWBP_CraftingRoundProgressBar_C::SetProgressPercent(double ProgressPercenta
 
 	Parms.ProgressPercentage = ProgressPercentage;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetProgressPercent"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetProgressPercent", SDK_PARMS_SIZE(Params::WBP_CraftingRoundProgressBar_C_SetProgressPercent, ProgressPercentage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -153,7 +153,7 @@ void UWBP_CraftingRoundProgressBar_C::SetWhiteTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWhiteTint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetWhiteTint"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "SetWhiteTint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -176,7 +176,7 @@ void UWBP_CraftingRoundProgressBar_C::Tick(const struct FGeometry& MyGeometry, f
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InDeltaTime = InDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "Tick"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "Tick", SDK_PARMS_SIZE(Params::WBP_CraftingRoundProgressBar_C_Tick, InDeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -191,7 +191,7 @@ void UWBP_CraftingRoundProgressBar_C::UpdateProgress()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateProgress", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "UpdateProgress"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRoundProgressBar_C", "UpdateProgress", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

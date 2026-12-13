@@ -32,7 +32,7 @@ void IDataflowSimulationActor::PostDataflowSimulationTick(const float Simulation
 	Parms.SimulationTime = SimulationTime;
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "DataflowSimulationActor", "PostDataflowSimulationTick"))
+	if (InSDKUtils::CanCall(Func, "DataflowSimulationActor", "PostDataflowSimulationTick", SDK_PARMS_SIZE(Params::DataflowSimulationActor_PostDataflowSimulationTick, DeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void IDataflowSimulationActor::PreDataflowSimulationTick(const float SimulationT
 	Parms.SimulationTime = SimulationTime;
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "DataflowSimulationActor", "PreDataflowSimulationTick"))
+	if (InSDKUtils::CanCall(Func, "DataflowSimulationActor", "PreDataflowSimulationTick", SDK_PARMS_SIZE(Params::DataflowSimulationActor_PreDataflowSimulationTick, DeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

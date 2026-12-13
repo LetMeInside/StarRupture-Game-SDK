@@ -35,7 +35,7 @@ void IALI_ItemAnimLayers_C::FullBody_Aiming(const struct FPoseLink& PreAimPose, 
 	Parms.AimYaw = AimYaw;
 	Parms.AimPitch = AimPitch;
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_Aiming"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_Aiming", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_Aiming, FullBody_Aiming_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -57,7 +57,7 @@ void IALI_ItemAnimLayers_C::FullBody_CycleState(struct FPoseLink* FullBody_Cycle
 
 	Params::ALI_ItemAnimLayers_C_FullBody_CycleState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_CycleState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_CycleState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_CycleState, FullBody_CycleState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -79,7 +79,7 @@ void IALI_ItemAnimLayers_C::FullBody_Dash(struct FPoseLink* FullBody_Dash_0)
 
 	Params::ALI_ItemAnimLayers_C_FullBody_Dash Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_Dash"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_Dash", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_Dash, FullBody_Dash_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -101,7 +101,7 @@ void IALI_ItemAnimLayers_C::FullBody_DoubleJump(struct FPoseLink* FullBody_Doubl
 
 	Params::ALI_ItemAnimLayers_C_FullBody_DoubleJump Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_DoubleJump"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_DoubleJump", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_DoubleJump, FullBody_DoubleJump_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -123,7 +123,7 @@ void IALI_ItemAnimLayers_C::FullBody_EntryState(struct FPoseLink* FullBody_Entry
 
 	Params::ALI_ItemAnimLayers_C_FullBody_EntryState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_EntryState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_EntryState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_EntryState, FullBody_EntryState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -145,7 +145,7 @@ void IALI_ItemAnimLayers_C::FullBody_FallLandState(struct FPoseLink* FullBody_Fa
 
 	Params::ALI_ItemAnimLayers_C_FullBody_FallLandState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_FallLandState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_FallLandState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_FallLandState, FullBody_FallLandState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -167,7 +167,7 @@ void IALI_ItemAnimLayers_C::FullBody_FallLoopState(struct FPoseLink* FullBody_Fa
 
 	Params::ALI_ItemAnimLayers_C_FullBody_FallLoopState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_FallLoopState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_FallLoopState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_FallLoopState, FullBody_FallLoopState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -189,7 +189,7 @@ void IALI_ItemAnimLayers_C::FullBody_IdleState(struct FPoseLink* FullBody_IdleSt
 
 	Params::ALI_ItemAnimLayers_C_FullBody_IdleState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_IdleState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_IdleState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_IdleState, FullBody_IdleState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -211,7 +211,7 @@ void IALI_ItemAnimLayers_C::FullBody_JumpApexState(struct FPoseLink* FullBody_Ju
 
 	Params::ALI_ItemAnimLayers_C_FullBody_JumpApexState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpApexState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpApexState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_JumpApexState, FullBody_JumpApexState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -233,7 +233,7 @@ void IALI_ItemAnimLayers_C::FullBody_JumpStartLoopState(struct FPoseLink* FullBo
 
 	Params::ALI_ItemAnimLayers_C_FullBody_JumpStartLoopState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpStartLoopState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpStartLoopState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_JumpStartLoopState, FullBody_JumpStartLoopState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -255,7 +255,7 @@ void IALI_ItemAnimLayers_C::FullBody_JumpStartState(struct FPoseLink* FullBody_J
 
 	Params::ALI_ItemAnimLayers_C_FullBody_JumpStartState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpStartState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpStartState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_JumpStartState, FullBody_JumpStartState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -277,7 +277,7 @@ void IALI_ItemAnimLayers_C::FullBody_PivotState(struct FPoseLink* FullBody_Pivot
 
 	Params::ALI_ItemAnimLayers_C_FullBody_PivotState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_PivotState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_PivotState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_PivotState, FullBody_PivotState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -302,7 +302,7 @@ void IALI_ItemAnimLayers_C::FullBody_SkeletalControls(const struct FPoseLink& In
 
 	Parms.InPose = std::move(InPose);
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SkeletalControls"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SkeletalControls", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_SkeletalControls, FullBody_SkeletalControls_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -324,7 +324,7 @@ void IALI_ItemAnimLayers_C::FullBody_SlideInState(struct FPoseLink* FullBody_Sli
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SlideInState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideInState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideInState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_SlideInState, FullBody_SlideInState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -346,7 +346,7 @@ void IALI_ItemAnimLayers_C::FullBody_SlideLoopState(struct FPoseLink* FullBody_S
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SlideLoopState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideLoopState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideLoopState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_SlideLoopState, FullBody_SlideLoopState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -368,7 +368,7 @@ void IALI_ItemAnimLayers_C::FullBody_SlideOutState(struct FPoseLink* FullBody_Sl
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SlideOutState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideOutState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideOutState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_SlideOutState, FullBody_SlideOutState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -390,7 +390,7 @@ void IALI_ItemAnimLayers_C::FullBody_StartState(struct FPoseLink* FullBody_Start
 
 	Params::ALI_ItemAnimLayers_C_FullBody_StartState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_StartState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_StartState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_StartState, FullBody_StartState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -412,7 +412,7 @@ void IALI_ItemAnimLayers_C::FullBody_StopState(struct FPoseLink* FullBody_StopSt
 
 	Params::ALI_ItemAnimLayers_C_FullBody_StopState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_StopState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_StopState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_StopState, FullBody_StopState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -434,7 +434,7 @@ void IALI_ItemAnimLayers_C::FullBody_ZiplineLoop(struct FPoseLink* FullBody_Zipl
 
 	Params::ALI_ItemAnimLayers_C_FullBody_ZiplineLoop Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_ZiplineLoop"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_ZiplineLoop", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBody_ZiplineLoop, FullBody_ZiplineLoop_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -456,7 +456,7 @@ void IALI_ItemAnimLayers_C::FullBodyAdditives(struct FPoseLink* FullBodyAdditive
 
 	Params::ALI_ItemAnimLayers_C_FullBodyAdditives Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBodyAdditives"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBodyAdditives", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_FullBodyAdditives, FullBodyAdditives_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -478,7 +478,7 @@ void IALI_ItemAnimLayers_C::Head_FaceLayer(struct FPoseLink* Head_FaceLayer_0)
 
 	Params::ALI_ItemAnimLayers_C_Head_FaceLayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "Head_FaceLayer"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "Head_FaceLayer", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_Head_FaceLayer, Head_FaceLayer_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -503,7 +503,7 @@ void IALI_ItemAnimLayers_C::LeftHandPose_OverrideState(const struct FPoseLink& I
 
 	Parms.InputPose = std::move(InputPose);
 
-	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "LeftHandPose_OverrideState"))
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "LeftHandPose_OverrideState", SDK_PARMS_SIZE(Params::ALI_ItemAnimLayers_C_LeftHandPose_OverrideState, LeftHandPose_OverrideState_0)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}

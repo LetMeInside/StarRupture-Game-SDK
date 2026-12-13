@@ -36,7 +36,7 @@ void UAuWidget_AbilitySlot::OnAbilityInputPressed(class UGameplayAbility* Abilit
 	Parms.InSlot = std::move(InSlot);
 	Parms.bActivated = bActivated;
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AbilitySlot", "OnAbilityInputPressed"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AbilitySlot", "OnAbilityInputPressed", SDK_PARMS_SIZE(Params::AuWidget_AbilitySlot_OnAbilityInputPressed, bActivated)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ void UAuWidget_Attribute::BindWidget(const struct FAuGameplayAttribute& Attribut
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_Attribute", "BindWidget"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_Attribute", "BindWidget", SDK_PARMS_SIZE(Params::AuWidget_Attribute_BindWidget, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -90,7 +90,7 @@ void UAuWidget_Attribute::OnAttributeChanged(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_Attribute", "OnAttributeChanged"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_Attribute", "OnAttributeChanged", SDK_PARMS_SIZE(Params::AuWidget_Attribute_OnAttributeChanged, AttributeValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -113,7 +113,7 @@ void UAuWidget_Attribute::UnbindWidget(const struct FAuGameplayAttribute& Attrib
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_Attribute", "UnbindWidget"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_Attribute", "UnbindWidget", SDK_PARMS_SIZE(Params::AuWidget_Attribute_UnbindWidget, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -143,7 +143,7 @@ void UAuWidget_AttributeItem::BindWidget(const struct FAuItemSlot& ItemSlot, con
 	Parms.ItemSlot = std::move(ItemSlot);
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeItem", "BindWidget"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeItem", "BindWidget", SDK_PARMS_SIZE(Params::AuWidget_AttributeItem_BindWidget, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -169,7 +169,7 @@ void UAuWidget_AttributeItem::OnAttributeChanged(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeItem", "OnAttributeChanged"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeItem", "OnAttributeChanged", SDK_PARMS_SIZE(Params::AuWidget_AttributeItem_OnAttributeChanged, AttributeValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -194,7 +194,7 @@ void UAuWidget_AttributeItem::UnbindWidget(const struct FAuItemSlot& ItemSlot, c
 	Parms.ItemSlot = std::move(ItemSlot);
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeItem", "UnbindWidget"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeItem", "UnbindWidget", SDK_PARMS_SIZE(Params::AuWidget_AttributeItem_UnbindWidget, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -222,7 +222,7 @@ void UAuWidget_AttributeText::BindAttribute(const struct FAuGameplayAttribute& A
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeText", "BindAttribute"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeText", "BindAttribute", SDK_PARMS_SIZE(Params::AuWidget_AttributeText_BindAttribute, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -248,7 +248,7 @@ void UAuWidget_AttributeText::OnAttributeChanged(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeText", "OnAttributeChanged"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeText", "OnAttributeChanged", SDK_PARMS_SIZE(Params::AuWidget_AttributeText_OnAttributeChanged, AttributeValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -271,7 +271,7 @@ void UAuWidget_AttributeText::UnbindAttribute(const struct FAuGameplayAttribute&
 
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeText", "UnbindAttribute"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_AttributeText", "UnbindAttribute", SDK_PARMS_SIZE(Params::AuWidget_AttributeText_UnbindAttribute, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -301,7 +301,7 @@ void UAuWidget_ItemAttributeText::BindAttribute(const struct FAuItemSlot& ItemSl
 	Parms.ItemSlot = std::move(ItemSlot);
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemAttributeText", "BindAttribute"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemAttributeText", "BindAttribute", SDK_PARMS_SIZE(Params::AuWidget_ItemAttributeText_BindAttribute, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -327,7 +327,7 @@ void UAuWidget_ItemAttributeText::OnAttributeChanged(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemAttributeText", "OnAttributeChanged"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemAttributeText", "OnAttributeChanged", SDK_PARMS_SIZE(Params::AuWidget_ItemAttributeText_OnAttributeChanged, AttributeValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -352,7 +352,7 @@ void UAuWidget_ItemAttributeText::UnbindAttribute(const struct FAuItemSlot& Item
 	Parms.ItemSlot = std::move(ItemSlot);
 	Parms.Attribute = std::move(Attribute);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemAttributeText", "UnbindAttribute"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemAttributeText", "UnbindAttribute", SDK_PARMS_SIZE(Params::AuWidget_ItemAttributeText_UnbindAttribute, Attribute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -378,7 +378,7 @@ void UAuWidget_ItemContainerView::OnItemsChanged(const TArray<class UUserWidget*
 
 	Parms.OutWidgets = std::move(OutWidgets);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemContainerView", "OnItemsChanged"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemContainerView", "OnItemsChanged", SDK_PARMS_SIZE(Params::AuWidget_ItemContainerView_OnItemsChanged, OutWidgets)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -399,7 +399,7 @@ TArray<class UUserWidget*> UAuWidget_ItemContainerView::GetItemWidgets() const
 
 	Params::AuWidget_ItemContainerView_GetItemWidgets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemContainerView", "GetItemWidgets"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemContainerView", "GetItemWidgets", SDK_PARMS_SIZE(Params::AuWidget_ItemContainerView_GetItemWidgets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -421,7 +421,7 @@ void UAuWidget_ItemSlotView::OnItemAdded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemAdded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemAdded"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemAdded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -444,7 +444,7 @@ void UAuWidget_ItemSlotView::OnItemAddedToSlot(const class FText& ItemName, cons
 	Parms.ItemName = std::move(ItemName);
 	Parms.ItemIcon = std::move(ItemIcon);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemAddedToSlot"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemAddedToSlot", SDK_PARMS_SIZE(Params::AuWidget_ItemSlotView_OnItemAddedToSlot, ItemIcon)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -459,7 +459,7 @@ void UAuWidget_ItemSlotView::OnItemRemoved()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemRemoved", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemRemoved"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemRemoved", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -474,7 +474,7 @@ void UAuWidget_ItemSlotView::OnItemRemovedFromSlot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemRemovedFromSlot", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemRemovedFromSlot"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnItemRemovedFromSlot", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -489,7 +489,7 @@ void UAuWidget_ItemSlotView::OnSlotMouseEnter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSlotMouseEnter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotMouseEnter"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotMouseEnter", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -504,7 +504,7 @@ void UAuWidget_ItemSlotView::OnSlotMouseLeave()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSlotMouseLeave", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotMouseLeave"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotMouseLeave", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -519,7 +519,7 @@ void UAuWidget_ItemSlotView::OnSlotSelected()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSlotSelected", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotSelected"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotSelected", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -534,7 +534,7 @@ void UAuWidget_ItemSlotView::OnSlotUnselected()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSlotUnselected", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotUnselected"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemSlotView", "OnSlotUnselected", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -559,7 +559,7 @@ void UAuWidget_ItemView::OnItemAdded(const struct FSlateBrush& Icon, const class
 	Parms.Name_0 = std::move(Name_0);
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemView", "OnItemAdded"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemView", "OnItemAdded", SDK_PARMS_SIZE(Params::AuWidget_ItemView_OnItemAdded, Count)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -582,7 +582,7 @@ void UAuWidget_ItemView::OnViewMouseEnter(const struct FSlateBrush& Icon, const 
 	Parms.Icon = std::move(Icon);
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemView", "OnViewMouseEnter"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemView", "OnViewMouseEnter", SDK_PARMS_SIZE(Params::AuWidget_ItemView_OnViewMouseEnter, Name_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -605,7 +605,7 @@ void UAuWidget_ItemView::OnViewMouseLeave(const struct FSlateBrush& Icon, const 
 	Parms.Icon = std::move(Icon);
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_ItemView", "OnViewMouseLeave"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_ItemView", "OnViewMouseLeave", SDK_PARMS_SIZE(Params::AuWidget_ItemView_OnViewMouseLeave, Name_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -620,7 +620,7 @@ void UAuWidget_Notification::OnNotificationAdded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotificationAdded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_Notification", "OnNotificationAdded"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_Notification", "OnNotificationAdded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -635,7 +635,7 @@ void UAuWidget_Notification::OnNotificationPreRemove()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotificationPreRemove", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWidget_Notification", "OnNotificationPreRemove"))
+	if (InSDKUtils::CanCall(Func, "AuWidget_Notification", "OnNotificationPreRemove", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

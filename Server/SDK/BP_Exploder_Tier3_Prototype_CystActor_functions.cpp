@@ -24,7 +24,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::SpawnSpline()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnSpline", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "SpawnSpline"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "SpawnSpline", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::SetImmortalForDuration(double Dur
 
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "SetImmortalForDuration"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "SetImmortalForDuration", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_CystActor_C_SetImmortalForDuration, Duration)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::ReceiveTick(float DeltaSeconds_Re
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_CystActor_C_ReceiveTick, DeltaSeconds_ReceiveTick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::ReceiveEndPlay(EEndPlayReason End
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_CystActor_C_ReceiveEndPlay, EndPlayReason_ReceiveEndPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -117,7 +117,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::OnRep_IsImmortal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_IsImmortal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "OnRep_IsImmortal"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "OnRep_IsImmortal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -138,7 +138,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::ExecuteUbergraph_BP_Exploder_Tier
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ExecuteUbergraph_BP_Exploder_Tier3_Prototype_CystActor"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "ExecuteUbergraph_BP_Exploder_Tier3_Prototype_CystActor", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_CystActor_C_ExecuteUbergraph_BP_Exploder_Tier3_Prototype_CystActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -153,7 +153,7 @@ void ABP_Exploder_Tier3_Prototype_CystActor_C::DisableImmortal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DisableImmortal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "DisableImmortal"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystActor_C", "DisableImmortal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

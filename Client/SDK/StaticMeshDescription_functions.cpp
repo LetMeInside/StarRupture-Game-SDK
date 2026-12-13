@@ -42,7 +42,7 @@ void UStaticMeshDescription::CreateCube(const struct FVector& Center, const stru
 	Parms.HalfExtents = std::move(HalfExtents);
 	Parms.PolygonGroup = std::move(PolygonGroup);
 
-	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "CreateCube"))
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "CreateCube", SDK_PARMS_SIZE(Params::StaticMeshDescription_CreateCube, PolygonID_MinusZ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -90,7 +90,7 @@ void UStaticMeshDescription::SetPolygonGroupMaterialSlotName(const struct FPolyg
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 	Parms.SlotName = SlotName;
 
-	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "SetPolygonGroupMaterialSlotName"))
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "SetPolygonGroupMaterialSlotName", SDK_PARMS_SIZE(Params::StaticMeshDescription_SetPolygonGroupMaterialSlotName, SlotName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ void UStaticMeshDescription::SetVertexInstanceUV(const struct FVertexInstanceID&
 	Parms.UV = std::move(UV);
 	Parms.UVIndex = UVIndex;
 
-	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "SetVertexInstanceUV"))
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "SetVertexInstanceUV", SDK_PARMS_SIZE(Params::StaticMeshDescription_SetVertexInstanceUV, UVIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -153,7 +153,7 @@ struct FVector2D UStaticMeshDescription::GetVertexInstanceUV(const struct FVerte
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 	Parms.UVIndex = UVIndex;
 
-	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "GetVertexInstanceUV"))
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "GetVertexInstanceUV", SDK_PARMS_SIZE(Params::StaticMeshDescription_GetVertexInstanceUV, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -35,7 +35,7 @@ bool UBP_Exploder_Tier2_Actor_AnimNotify_StartExplosionWindUp_C::Received_Notify
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_AnimNotify_StartExplosionWindUp_C", "Received_Notify"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_AnimNotify_StartExplosionWindUp_C", "Received_Notify", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_AnimNotify_StartExplosionWindUp_C_Received_Notify, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

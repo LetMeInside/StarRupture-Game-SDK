@@ -33,7 +33,7 @@ int32 USharedImageConstRefBlueprintFns::GetHeight(const struct FSharedImageConst
 
 	Parms.Image = std::move(Image);
 
-	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetHeight"))
+	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetHeight", SDK_PARMS_SIZE(Params::SharedImageConstRefBlueprintFns_GetHeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -71,7 +71,7 @@ struct FLinearColor USharedImageConstRefBlueprintFns::GetPixelLinearColor(const 
 	Parms.Y = Y;
 	Parms.FailureColor = std::move(FailureColor);
 
-	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetPixelLinearColor"))
+	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetPixelLinearColor", SDK_PARMS_SIZE(Params::SharedImageConstRefBlueprintFns_GetPixelLinearColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ struct FVector4f USharedImageConstRefBlueprintFns::GetPixelValue(const struct FS
 	Parms.X = X;
 	Parms.Y = Y;
 
-	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetPixelValue"))
+	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetPixelValue", SDK_PARMS_SIZE(Params::SharedImageConstRefBlueprintFns_GetPixelValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ struct FVector2f USharedImageConstRefBlueprintFns::GetSize(const struct FSharedI
 
 	Parms.Image = std::move(Image);
 
-	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetSize"))
+	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetSize", SDK_PARMS_SIZE(Params::SharedImageConstRefBlueprintFns_GetSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ int32 USharedImageConstRefBlueprintFns::GetWidth(const struct FSharedImageConstR
 
 	Parms.Image = std::move(Image);
 
-	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetWidth"))
+	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "GetWidth", SDK_PARMS_SIZE(Params::SharedImageConstRefBlueprintFns_GetWidth, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -206,7 +206,7 @@ bool USharedImageConstRefBlueprintFns::IsValid(const struct FSharedImageConstRef
 
 	Parms.Image = std::move(Image);
 
-	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "SharedImageConstRefBlueprintFns", "IsValid", SDK_PARMS_SIZE(Params::SharedImageConstRefBlueprintFns_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

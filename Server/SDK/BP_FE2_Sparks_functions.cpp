@@ -24,7 +24,7 @@ void ABP_FE2_Sparks_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Sparks_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Sparks_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_FE2_Sparks_C::OnDestroyed_Event(class AActor* DestroyedActor)
 
 	Parms.DestroyedActor = DestroyedActor;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Sparks_C", "OnDestroyed_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Sparks_C", "OnDestroyed_Event", SDK_PARMS_SIZE(Params::BP_FE2_Sparks_C_OnDestroyed_Event, DestroyedActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_FE2_Sparks_C::ExecuteUbergraph_BP_FE2_Sparks(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Sparks_C", "ExecuteUbergraph_BP_FE2_Sparks"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Sparks_C", "ExecuteUbergraph_BP_FE2_Sparks", SDK_PARMS_SIZE(Params::BP_FE2_Sparks_C_ExecuteUbergraph_BP_FE2_Sparks, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

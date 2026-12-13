@@ -24,7 +24,7 @@ void ABP_Antena_C::Activation_progress__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activation_progress__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Activation_progress__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Activation_progress__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Antena_C::Activation_progress__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activation_progress__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Activation_progress__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Activation_progress__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_Antena_C::Attach_objects()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach objects", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Attach objects"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Attach objects", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_Antena_C::ExecuteUbergraph_BP_Antena(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "ExecuteUbergraph_BP_Antena"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "ExecuteUbergraph_BP_Antena", SDK_PARMS_SIZE(Params::BP_Antena_C_ExecuteUbergraph_BP_Antena, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -90,7 +90,7 @@ void ABP_Antena_C::Finalization_progress__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finalization_progress__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Finalization_progress__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Finalization_progress__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_Antena_C::Finalization_progress__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finalization_progress__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Finalization_progress__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Finalization_progress__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_Antena_C::OnActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnActivated"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void ABP_Antena_C::OnActivatedFromLoad()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivatedFromLoad", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnActivatedFromLoad"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnActivatedFromLoad", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -156,7 +156,7 @@ void ABP_Antena_C::OnChargingProgressUpdate(float Progress)
 
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnChargingProgressUpdate"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnChargingProgressUpdate", SDK_PARMS_SIZE(Params::BP_Antena_C_OnChargingProgressUpdate, Progress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -171,7 +171,7 @@ void ABP_Antena_C::OnInfectionTaken()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInfectionTaken", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnInfectionTaken"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnInfectionTaken", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -192,7 +192,7 @@ void ABP_Antena_C::OnStateChanged(ECrAntennaState NewState)
 
 	Parms.NewState = NewState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "OnStateChanged", SDK_PARMS_SIZE(Params::BP_Antena_C_OnStateChanged, NewState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -211,7 +211,7 @@ bool ABP_Antena_C::PlayInteractionSuccessfulSound()
 
 	Params::BP_Antena_C_PlayInteractionSuccessfulSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "PlayInteractionSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "PlayInteractionSuccessfulSound", SDK_PARMS_SIZE(Params::BP_Antena_C_PlayInteractionSuccessfulSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -232,7 +232,7 @@ bool ABP_Antena_C::PlayInteractionUnSuccessfulSound()
 
 	Params::BP_Antena_C_PlayInteractionUnSuccessfulSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "PlayInteractionUnSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "PlayInteractionUnSuccessfulSound", SDK_PARMS_SIZE(Params::BP_Antena_C_PlayInteractionUnSuccessfulSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -249,7 +249,7 @@ void ABP_Antena_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -270,7 +270,7 @@ void ABP_Antena_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Antena_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -293,7 +293,7 @@ void ABP_Antena_C::Set_Display_State(ECrAntennaState AntennaState, const struct 
 	Parms.AntennaState = AntennaState;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Set_Display_State"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "Set_Display_State", SDK_PARMS_SIZE(Params::BP_Antena_C_Set_Display_State, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -316,7 +316,7 @@ void ABP_Antena_C::SetUI(ECrAntennaState InState, const struct FLinearColor& InC
 	Parms.InState = InState;
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "SetUI"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "SetUI", SDK_PARMS_SIZE(Params::BP_Antena_C_SetUI, InColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -331,7 +331,7 @@ void ABP_Antena_C::StopLoopSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopLoopSound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "StopLoopSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Antena_C", "StopLoopSound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

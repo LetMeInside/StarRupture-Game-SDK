@@ -39,7 +39,7 @@ bool UOpenColorIOBlueprintLibrary::ApplyColorSpaceTransform(const class UObject*
 	Parms.InputTexture = InputTexture;
 	Parms.OutputRenderTarget = OutputRenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIOBlueprintLibrary", "ApplyColorSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIOBlueprintLibrary", "ApplyColorSpaceTransform", SDK_PARMS_SIZE(Params::OpenColorIOBlueprintLibrary_ApplyColorSpaceTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ void UOpenColorIOConfiguration::ReloadExistingColorspaces(bool bForce)
 
 	Parms.bForce = bForce;
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIOConfiguration", "ReloadExistingColorspaces"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIOConfiguration", "ReloadExistingColorspaces", SDK_PARMS_SIZE(Params::OpenColorIOConfiguration_ReloadExistingColorspaces, bForce)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ class UOpenColorIODisplayExtensionWrapper* UOpenColorIODisplayExtensionWrapper::
 
 	Parms.InDisplayConfiguration = std::move(InDisplayConfiguration);
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "CreateInGameOpenColorIODisplayExtension"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "CreateInGameOpenColorIODisplayExtension", SDK_PARMS_SIZE(Params::OpenColorIODisplayExtensionWrapper_CreateInGameOpenColorIODisplayExtension, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -131,7 +131,7 @@ class UOpenColorIODisplayExtensionWrapper* UOpenColorIODisplayExtensionWrapper::
 	Parms.InDisplayConfiguration = std::move(InDisplayConfiguration);
 	Parms.IsActiveFunction = std::move(IsActiveFunction);
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "CreateOpenColorIODisplayExtension"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "CreateOpenColorIODisplayExtension", SDK_PARMS_SIZE(Params::OpenColorIODisplayExtensionWrapper_CreateOpenColorIODisplayExtension, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -155,7 +155,7 @@ void UOpenColorIODisplayExtensionWrapper::RemoveSceneExtension()
 	if (Func == nullptr)
 		Func = Class->GetFunction("OpenColorIODisplayExtensionWrapper", "RemoveSceneExtension");
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "RemoveSceneExtension"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "RemoveSceneExtension", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -183,7 +183,7 @@ void UOpenColorIODisplayExtensionWrapper::SetOpenColorIOConfiguration(const stru
 
 	Parms.InDisplayConfiguration = std::move(InDisplayConfiguration);
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetOpenColorIOConfiguration"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetOpenColorIOConfiguration", SDK_PARMS_SIZE(Params::OpenColorIODisplayExtensionWrapper_SetOpenColorIOConfiguration, InDisplayConfiguration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -211,7 +211,7 @@ void UOpenColorIODisplayExtensionWrapper::SetSceneExtensionIsActiveFunction(cons
 
 	Parms.IsActiveFunction = std::move(IsActiveFunction);
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetSceneExtensionIsActiveFunction"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetSceneExtensionIsActiveFunction", SDK_PARMS_SIZE(Params::OpenColorIODisplayExtensionWrapper_SetSceneExtensionIsActiveFunction, IsActiveFunction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ void UOpenColorIODisplayExtensionWrapper::SetSceneExtensionIsActiveFunctions(con
 
 	Parms.IsActiveFunctions = std::move(IsActiveFunctions);
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetSceneExtensionIsActiveFunctions"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetSceneExtensionIsActiveFunctions", SDK_PARMS_SIZE(Params::OpenColorIODisplayExtensionWrapper_SetSceneExtensionIsActiveFunctions, IsActiveFunctions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -265,7 +265,7 @@ struct FOpenColorIODisplayConfiguration UOpenColorIODisplayExtensionWrapper::Get
 
 	Params::OpenColorIODisplayExtensionWrapper_GetOpenColorIOConfiguration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "GetOpenColorIOConfiguration"))
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "GetOpenColorIOConfiguration", SDK_PARMS_SIZE(Params::OpenColorIODisplayExtensionWrapper_GetOpenColorIOConfiguration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

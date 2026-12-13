@@ -30,7 +30,7 @@ void AMap_MainMenu_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::Map_MainMenu_C_ReceiveEndPlay, EndPlayReason_ReceiveEndPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void AMap_MainMenu_C::ReceiveDestroyed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveDestroyed", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ReceiveDestroyed"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ReceiveDestroyed", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void AMap_MainMenu_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void AMap_MainMenu_C::getLevelName()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getLevelName", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "getLevelName"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "getLevelName", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void AMap_MainMenu_C::getContinueButton()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getContinueButton", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "getContinueButton"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "getContinueButton", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void AMap_MainMenu_C::getCL()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"getCL", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "getCL"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "getCL", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -126,7 +126,7 @@ void AMap_MainMenu_C::ExecuteUbergraph_Map_MainMenu(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ExecuteUbergraph_Map_MainMenu"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "ExecuteUbergraph_Map_MainMenu", SDK_PARMS_SIZE(Params::Map_MainMenu_C_ExecuteUbergraph_Map_MainMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -141,7 +141,7 @@ void AMap_MainMenu_C::droneFPV()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"droneFPV", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "droneFPV"))
+	if (InSDKUtils::CanCall(Func, "Map_MainMenu_C", "droneFPV", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

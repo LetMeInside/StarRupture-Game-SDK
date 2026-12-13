@@ -31,7 +31,7 @@ class UObject* IMovieSceneBoundObjectProxy::BP_GetBoundObjectForSequencer(class 
 
 	Parms.ResolvedObject = ResolvedObject;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneBoundObjectProxy", "BP_GetBoundObjectForSequencer"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneBoundObjectProxy", "BP_GetBoundObjectForSequencer", SDK_PARMS_SIZE(Params::MovieSceneBoundObjectProxy_BP_GetBoundObjectForSequencer, ReturnValue)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -56,7 +56,7 @@ void IMovieSceneBindingEventReceiverInterface::OnObjectBoundBySequencer(class UM
 	Parms.Player = Player;
 	Parms.BindingID = std::move(BindingID);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneBindingEventReceiverInterface", "OnObjectBoundBySequencer"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneBindingEventReceiverInterface", "OnObjectBoundBySequencer", SDK_PARMS_SIZE(Params::MovieSceneBindingEventReceiverInterface_OnObjectBoundBySequencer, BindingID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -84,7 +84,7 @@ void IMovieSceneBindingEventReceiverInterface::OnObjectUnboundBySequencer(class 
 	Parms.Player = Player;
 	Parms.BindingID = std::move(BindingID);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneBindingEventReceiverInterface", "OnObjectUnboundBySequencer"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneBindingEventReceiverInterface", "OnObjectUnboundBySequencer", SDK_PARMS_SIZE(Params::MovieSceneBindingEventReceiverInterface_OnObjectUnboundBySequencer, BindingID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -111,7 +111,7 @@ bool UMovieSceneCondition::BP_EvaluateCondition(const struct FMovieSceneConditio
 
 	Parms.ConditionContext = std::move(ConditionContext);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCondition", "BP_EvaluateCondition"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCondition", "BP_EvaluateCondition", SDK_PARMS_SIZE(Params::MovieSceneCondition_BP_EvaluateCondition, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ EMovieSceneConditionCheckFrequency UMovieSceneCondition::BP_GetCheckFrequency() 
 
 	Params::MovieSceneCondition_BP_GetCheckFrequency Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCondition", "BP_GetCheckFrequency"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCondition", "BP_GetCheckFrequency", SDK_PARMS_SIZE(Params::MovieSceneCondition_BP_GetCheckFrequency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -158,7 +158,7 @@ EMovieSceneConditionScope UMovieSceneCondition::BP_GetScope() const
 
 	Params::MovieSceneCondition_BP_GetScope Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCondition", "BP_GetScope"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCondition", "BP_GetScope", SDK_PARMS_SIZE(Params::MovieSceneCondition_BP_GetScope, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ int32 UMovieSceneCustomBinding::GetBaseCustomPriority()
 
 	Params::MovieSceneCustomBinding_GetBaseCustomPriority Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCustomBinding", "GetBaseCustomPriority"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomBinding", "GetBaseCustomPriority", SDK_PARMS_SIZE(Params::MovieSceneCustomBinding_GetBaseCustomPriority, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -214,7 +214,7 @@ int32 UMovieSceneCustomBinding::GetBaseEnginePriority()
 
 	Params::MovieSceneCustomBinding_GetBaseEnginePriority Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCustomBinding", "GetBaseEnginePriority"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomBinding", "GetBaseEnginePriority", SDK_PARMS_SIZE(Params::MovieSceneCustomBinding_GetBaseEnginePriority, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -243,7 +243,7 @@ float IMovieSceneEasingFunction::OnEvaluate(float Interp) const
 
 	Parms.Interp = Interp;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneEasingFunction", "OnEvaluate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneEasingFunction", "OnEvaluate", SDK_PARMS_SIZE(Params::MovieSceneEasingFunction_OnEvaluate, ReturnValue)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -268,7 +268,7 @@ void UMovieSceneSection::SetBlendType(EMovieSceneBlendType InBlendType)
 
 	Parms.InBlendType = InBlendType;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetBlendType"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetBlendType", SDK_PARMS_SIZE(Params::MovieSceneSection_SetBlendType, InBlendType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -296,7 +296,7 @@ void UMovieSceneSection::SetColorTint(const struct FColor& InColorTint)
 
 	Parms.InColorTint = std::move(InColorTint);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetColorTint"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetColorTint", SDK_PARMS_SIZE(Params::MovieSceneSection_SetColorTint, InColorTint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -324,7 +324,7 @@ void UMovieSceneSection::SetCompletionMode(EMovieSceneCompletionMode InCompletio
 
 	Parms.InCompletionMode = InCompletionMode;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetCompletionMode"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetCompletionMode", SDK_PARMS_SIZE(Params::MovieSceneSection_SetCompletionMode, InCompletionMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -352,7 +352,7 @@ void UMovieSceneSection::SetIsActive(bool bInIsActive)
 
 	Parms.bInIsActive = bInIsActive;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetIsActive"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetIsActive", SDK_PARMS_SIZE(Params::MovieSceneSection_SetIsActive, bInIsActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -380,7 +380,7 @@ void UMovieSceneSection::SetIsLocked(bool bInIsLocked)
 
 	Parms.bInIsLocked = bInIsLocked;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetIsLocked"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetIsLocked", SDK_PARMS_SIZE(Params::MovieSceneSection_SetIsLocked, bInIsLocked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -408,7 +408,7 @@ void UMovieSceneSection::SetOverlapPriority(int32 NewPriority)
 
 	Parms.NewPriority = NewPriority;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetOverlapPriority"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetOverlapPriority", SDK_PARMS_SIZE(Params::MovieSceneSection_SetOverlapPriority, NewPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -436,7 +436,7 @@ void UMovieSceneSection::SetPostRollFrames(int32 InPostRollFrames)
 
 	Parms.InPostRollFrames = InPostRollFrames;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetPostRollFrames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetPostRollFrames", SDK_PARMS_SIZE(Params::MovieSceneSection_SetPostRollFrames, InPostRollFrames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -464,7 +464,7 @@ void UMovieSceneSection::SetPreRollFrames(int32 InPreRollFrames)
 
 	Parms.InPreRollFrames = InPreRollFrames;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetPreRollFrames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetPreRollFrames", SDK_PARMS_SIZE(Params::MovieSceneSection_SetPreRollFrames, InPreRollFrames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -492,7 +492,7 @@ void UMovieSceneSection::SetRowIndex(int32 NewRowIndex)
 
 	Parms.NewRowIndex = NewRowIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetRowIndex"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "SetRowIndex", SDK_PARMS_SIZE(Params::MovieSceneSection_SetRowIndex, NewRowIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -518,7 +518,7 @@ struct FOptionalMovieSceneBlendType UMovieSceneSection::GetBlendType() const
 
 	Params::MovieSceneSection_GetBlendType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetBlendType"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetBlendType", SDK_PARMS_SIZE(Params::MovieSceneSection_GetBlendType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -546,7 +546,7 @@ struct FColor UMovieSceneSection::GetColorTint() const
 
 	Params::MovieSceneSection_GetColorTint Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetColorTint"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetColorTint", SDK_PARMS_SIZE(Params::MovieSceneSection_GetColorTint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -574,7 +574,7 @@ EMovieSceneCompletionMode UMovieSceneSection::GetCompletionMode() const
 
 	Params::MovieSceneSection_GetCompletionMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetCompletionMode"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetCompletionMode", SDK_PARMS_SIZE(Params::MovieSceneSection_GetCompletionMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -602,7 +602,7 @@ int32 UMovieSceneSection::GetOverlapPriority() const
 
 	Params::MovieSceneSection_GetOverlapPriority Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetOverlapPriority"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetOverlapPriority", SDK_PARMS_SIZE(Params::MovieSceneSection_GetOverlapPriority, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -630,7 +630,7 @@ int32 UMovieSceneSection::GetPostRollFrames() const
 
 	Params::MovieSceneSection_GetPostRollFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetPostRollFrames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetPostRollFrames", SDK_PARMS_SIZE(Params::MovieSceneSection_GetPostRollFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -658,7 +658,7 @@ int32 UMovieSceneSection::GetPreRollFrames() const
 
 	Params::MovieSceneSection_GetPreRollFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetPreRollFrames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetPreRollFrames", SDK_PARMS_SIZE(Params::MovieSceneSection_GetPreRollFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -686,7 +686,7 @@ int32 UMovieSceneSection::GetRowIndex() const
 
 	Params::MovieSceneSection_GetRowIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetRowIndex"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "GetRowIndex", SDK_PARMS_SIZE(Params::MovieSceneSection_GetRowIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -714,7 +714,7 @@ bool UMovieSceneSection::IsActive() const
 
 	Params::MovieSceneSection_IsActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "IsActive"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "IsActive", SDK_PARMS_SIZE(Params::MovieSceneSection_IsActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -742,7 +742,7 @@ bool UMovieSceneSection::IsLocked() const
 
 	Params::MovieSceneSection_IsLocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "IsLocked"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSection", "IsLocked", SDK_PARMS_SIZE(Params::MovieSceneSection_IsLocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -773,7 +773,7 @@ struct FFrameTime IMovieSceneCustomClockSource::OnRequestCurrentTime(const struc
 	Parms.InCurrentTime = std::move(InCurrentTime);
 	Parms.InPlayRate = InPlayRate;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnRequestCurrentTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnRequestCurrentTime", SDK_PARMS_SIZE(Params::MovieSceneCustomClockSource_OnRequestCurrentTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -801,7 +801,7 @@ void IMovieSceneCustomClockSource::OnStartPlaying(const struct FQualifiedFrameTi
 
 	Parms.InStartTime = std::move(InStartTime);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnStartPlaying"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnStartPlaying", SDK_PARMS_SIZE(Params::MovieSceneCustomClockSource_OnStartPlaying, InStartTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -827,7 +827,7 @@ void IMovieSceneCustomClockSource::OnStopPlaying(const struct FQualifiedFrameTim
 
 	Parms.InStopTime = std::move(InStopTime);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnStopPlaying"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnStopPlaying", SDK_PARMS_SIZE(Params::MovieSceneCustomClockSource_OnStopPlaying, InStopTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -855,7 +855,7 @@ void IMovieSceneCustomClockSource::OnTick(float DeltaSeconds, float InPlayRate)
 	Parms.DeltaSeconds = DeltaSeconds;
 	Parms.InPlayRate = InPlayRate;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnTick"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnTick", SDK_PARMS_SIZE(Params::MovieSceneCustomClockSource_OnTick, InPlayRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -882,7 +882,7 @@ float UMovieSceneBuiltInEasingFunction::OnEvaluate(float Interp) const
 
 	Parms.Interp = Interp;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneEasingFunction", "OnEvaluate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneEasingFunction", "OnEvaluate", SDK_PARMS_SIZE(Params::MovieSceneEasingFunction_OnEvaluate, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -906,7 +906,7 @@ float UMovieSceneEasingExternalCurve::OnEvaluate(float Interp) const
 
 	Parms.Interp = Interp;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneEasingFunction", "OnEvaluate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneEasingFunction", "OnEvaluate", SDK_PARMS_SIZE(Params::MovieSceneEasingFunction_OnEvaluate, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -934,7 +934,7 @@ struct FMovieSceneDynamicBindingResolveResult UBuiltInDynamicBindingResolverLibr
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerControllerIndex = PlayerControllerIndex;
 
-	if (InSDKUtils::CanCall(Func, "BuiltInDynamicBindingResolverLibrary", "ResolveToPlayerPawn"))
+	if (InSDKUtils::CanCall(Func, "BuiltInDynamicBindingResolverLibrary", "ResolveToPlayerPawn", SDK_PARMS_SIZE(Params::BuiltInDynamicBindingResolverLibrary_ResolveToPlayerPawn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -964,7 +964,7 @@ void UMovieSceneMetaData::SetAuthor(const class FString& InAuthor)
 
 	Parms.InAuthor = std::move(InAuthor);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "SetAuthor"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "SetAuthor", SDK_PARMS_SIZE(Params::MovieSceneMetaData_SetAuthor, InAuthor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -992,7 +992,7 @@ void UMovieSceneMetaData::SetCreated(const struct FDateTime& InCreated)
 
 	Parms.InCreated = std::move(InCreated);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "SetCreated"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "SetCreated", SDK_PARMS_SIZE(Params::MovieSceneMetaData_SetCreated, InCreated)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1020,7 +1020,7 @@ void UMovieSceneMetaData::SetNotes(const class FString& InNotes)
 
 	Parms.InNotes = std::move(InNotes);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "SetNotes"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "SetNotes", SDK_PARMS_SIZE(Params::MovieSceneMetaData_SetNotes, InNotes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1046,7 +1046,7 @@ class FString UMovieSceneMetaData::GetAuthor() const
 
 	Params::MovieSceneMetaData_GetAuthor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "GetAuthor"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "GetAuthor", SDK_PARMS_SIZE(Params::MovieSceneMetaData_GetAuthor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1074,7 +1074,7 @@ struct FDateTime UMovieSceneMetaData::GetCreated() const
 
 	Params::MovieSceneMetaData_GetCreated Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "GetCreated"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "GetCreated", SDK_PARMS_SIZE(Params::MovieSceneMetaData_GetCreated, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1102,7 +1102,7 @@ class FString UMovieSceneMetaData::GetNotes() const
 
 	Params::MovieSceneMetaData_GetNotes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "GetNotes"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneMetaData", "GetNotes", SDK_PARMS_SIZE(Params::MovieSceneMetaData_GetNotes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1133,7 +1133,7 @@ struct FMovieSceneObjectBindingID UMovieSceneSequence::FindBindingByTag(class FN
 
 	Parms.InBindingName = InBindingName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequence", "FindBindingByTag"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequence", "FindBindingByTag", SDK_PARMS_SIZE(Params::MovieSceneSequence_FindBindingByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1164,7 +1164,7 @@ const TArray<struct FMovieSceneObjectBindingID> UMovieSceneSequence::FindBinding
 
 	Parms.InBindingName = InBindingName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequence", "FindBindingsByTag"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequence", "FindBindingsByTag", SDK_PARMS_SIZE(Params::MovieSceneSequence_FindBindingsByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1192,7 +1192,7 @@ struct FMovieSceneTimecodeSource UMovieSceneSequence::GetEarliestTimecodeSource(
 
 	Params::MovieSceneSequence_GetEarliestTimecodeSource Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequence", "GetEarliestTimecodeSource"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequence", "GetEarliestTimecodeSource", SDK_PARMS_SIZE(Params::MovieSceneSequence_GetEarliestTimecodeSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1216,7 +1216,7 @@ void UMovieSceneSequencePlayer::ChangePlaybackDirection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "ChangePlaybackDirection");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "ChangePlaybackDirection"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "ChangePlaybackDirection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1245,7 +1245,7 @@ TArray<class UObject*> UMovieSceneSequencePlayer::GetBoundObjects(const struct F
 
 	Parms.ObjectBinding = std::move(ObjectBinding);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetBoundObjects"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetBoundObjects", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetBoundObjects, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1273,7 +1273,7 @@ bool UMovieSceneSequencePlayer::GetDisableCameraCuts()
 
 	Params::MovieSceneSequencePlayer_GetDisableCameraCuts Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetDisableCameraCuts"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetDisableCameraCuts", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetDisableCameraCuts, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1304,7 +1304,7 @@ TArray<struct FMovieSceneObjectBindingID> UMovieSceneSequencePlayer::GetObjectBi
 
 	Parms.InObject = InObject;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetObjectBindings"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetObjectBindings", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetObjectBindings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1328,7 +1328,7 @@ void UMovieSceneSequencePlayer::GoToEndAndStop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "GoToEndAndStop");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GoToEndAndStop"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GoToEndAndStop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1350,7 +1350,7 @@ void UMovieSceneSequencePlayer::Pause()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "Pause");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Pause"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Pause", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1372,7 +1372,7 @@ void UMovieSceneSequencePlayer::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "Play");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Play"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Play", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1400,7 +1400,7 @@ void UMovieSceneSequencePlayer::PlayLooping(int32 NumLoops)
 
 	Parms.NumLoops = NumLoops;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "PlayLooping"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "PlayLooping", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_PlayLooping, NumLoops)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1422,7 +1422,7 @@ void UMovieSceneSequencePlayer::PlayReverse()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "PlayReverse");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "PlayReverse"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "PlayReverse", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1452,7 +1452,7 @@ void UMovieSceneSequencePlayer::PlayTo(const struct FMovieSceneSequencePlaybackP
 	Parms.PlaybackParams = std::move(PlaybackParams);
 	Parms.PlayToParams = std::move(PlayToParams);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "PlayTo"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "PlayTo", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_PlayTo, PlayToParams)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1474,7 +1474,7 @@ void UMovieSceneSequencePlayer::RemoveWeight()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "RemoveWeight");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RemoveWeight"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RemoveWeight", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1502,7 +1502,7 @@ void UMovieSceneSequencePlayer::RequestInvalidateBinding(const struct FMovieScen
 
 	Parms.ObjectBinding = std::move(ObjectBinding);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RequestInvalidateBinding"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RequestInvalidateBinding", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_RequestInvalidateBinding, ObjectBinding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1524,7 +1524,7 @@ void UMovieSceneSequencePlayer::RestoreState()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "RestoreState");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RestoreState"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RestoreState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1556,7 +1556,7 @@ void UMovieSceneSequencePlayer::RPC_ExplicitServerUpdateEvent(EUpdatePositionMet
 	Parms.RelevantTime = std::move(RelevantTime);
 	Parms.NewSerialNumber = NewSerialNumber;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RPC_ExplicitServerUpdateEvent"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RPC_ExplicitServerUpdateEvent", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_RPC_ExplicitServerUpdateEvent, NewSerialNumber)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1586,7 +1586,7 @@ void UMovieSceneSequencePlayer::RPC_OnFinishPlaybackEvent(const struct FFrameTim
 	Parms.StoppedTime = std::move(StoppedTime);
 	Parms.NewSerialNumber = NewSerialNumber;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RPC_OnFinishPlaybackEvent"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RPC_OnFinishPlaybackEvent", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_RPC_OnFinishPlaybackEvent, NewSerialNumber)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1616,7 +1616,7 @@ void UMovieSceneSequencePlayer::RPC_OnStopEvent(const struct FFrameTime& Stopped
 	Parms.StoppedTime = std::move(StoppedTime);
 	Parms.NewSerialNumber = NewSerialNumber;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RPC_OnStopEvent"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "RPC_OnStopEvent", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_RPC_OnStopEvent, NewSerialNumber)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1638,7 +1638,7 @@ void UMovieSceneSequencePlayer::Scrub()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "Scrub");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Scrub"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Scrub", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1666,7 +1666,7 @@ void UMovieSceneSequencePlayer::SetCompletionModeOverride(EMovieSceneCompletionM
 
 	Parms.CompletionModeOverride = CompletionModeOverride;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetCompletionModeOverride"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetCompletionModeOverride", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetCompletionModeOverride, CompletionModeOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1694,7 +1694,7 @@ void UMovieSceneSequencePlayer::SetDisableCameraCuts(bool bInDisableCameraCuts)
 
 	Parms.bInDisableCameraCuts = bInDisableCameraCuts;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetDisableCameraCuts"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetDisableCameraCuts", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetDisableCameraCuts, bInDisableCameraCuts)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1726,7 +1726,7 @@ void UMovieSceneSequencePlayer::SetFrameRange(int32 StartFrame, int32 Duration, 
 	Parms.Duration = Duration;
 	Parms.SubFrames = SubFrames;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetFrameRange"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetFrameRange", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetFrameRange, SubFrames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1754,7 +1754,7 @@ void UMovieSceneSequencePlayer::SetFrameRate(const struct FFrameRate& FrameRate)
 
 	Parms.FrameRate = std::move(FrameRate);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetFrameRate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetFrameRate", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetFrameRate, FrameRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1782,7 +1782,7 @@ void UMovieSceneSequencePlayer::SetHideHud(bool HideHud)
 
 	Parms.HideHud = HideHud;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetHideHud"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetHideHud", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetHideHud, HideHud)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1810,7 +1810,7 @@ void UMovieSceneSequencePlayer::SetPlaybackPosition(const struct FMovieSceneSequ
 
 	Parms.PlaybackParams = std::move(PlaybackParams);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetPlaybackPosition"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetPlaybackPosition", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetPlaybackPosition, PlaybackParams)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1838,7 +1838,7 @@ void UMovieSceneSequencePlayer::SetPlayRate(float Playrate)
 
 	Parms.Playrate = Playrate;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetPlayRate", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetPlayRate, Playrate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1868,7 +1868,7 @@ void UMovieSceneSequencePlayer::SetTimeRange(float StartTime_0, float Duration)
 	Parms.StartTime_0 = StartTime_0;
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetTimeRange"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetTimeRange", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetTimeRange, Duration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1896,7 +1896,7 @@ void UMovieSceneSequencePlayer::SetWeight(double InWeight)
 
 	Parms.InWeight = InWeight;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetWeight"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "SetWeight", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_SetWeight, InWeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1918,7 +1918,7 @@ void UMovieSceneSequencePlayer::Stop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "Stop");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Stop"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "Stop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1940,7 +1940,7 @@ void UMovieSceneSequencePlayer::StopAtCurrentTime()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieSceneSequencePlayer", "StopAtCurrentTime");
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "StopAtCurrentTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "StopAtCurrentTime", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1966,7 +1966,7 @@ EMovieSceneCompletionModeOverride UMovieSceneSequencePlayer::GetCompletionModeOv
 
 	Params::MovieSceneSequencePlayer_GetCompletionModeOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetCompletionModeOverride"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetCompletionModeOverride", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetCompletionModeOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1994,7 +1994,7 @@ struct FQualifiedFrameTime UMovieSceneSequencePlayer::GetCurrentTime() const
 
 	Params::MovieSceneSequencePlayer_GetCurrentTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetCurrentTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetCurrentTime", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetCurrentTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2022,7 +2022,7 @@ struct FQualifiedFrameTime UMovieSceneSequencePlayer::GetDuration() const
 
 	Params::MovieSceneSequencePlayer_GetDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetDuration"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetDuration", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2050,7 +2050,7 @@ struct FQualifiedFrameTime UMovieSceneSequencePlayer::GetEndTime() const
 
 	Params::MovieSceneSequencePlayer_GetEndTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetEndTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetEndTime", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetEndTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2078,7 +2078,7 @@ int32 UMovieSceneSequencePlayer::GetFrameDuration() const
 
 	Params::MovieSceneSequencePlayer_GetFrameDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetFrameDuration"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetFrameDuration", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetFrameDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2106,7 +2106,7 @@ struct FFrameRate UMovieSceneSequencePlayer::GetFrameRate() const
 
 	Params::MovieSceneSequencePlayer_GetFrameRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetFrameRate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetFrameRate", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2134,7 +2134,7 @@ bool UMovieSceneSequencePlayer::GetHideHud() const
 
 	Params::MovieSceneSequencePlayer_GetHideHud Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetHideHud"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetHideHud", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetHideHud, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2162,7 +2162,7 @@ float UMovieSceneSequencePlayer::GetPlayRate() const
 
 	Params::MovieSceneSequencePlayer_GetPlayRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetPlayRate", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetPlayRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2190,7 +2190,7 @@ class UMovieSceneSequence* UMovieSceneSequencePlayer::GetSequence() const
 
 	Params::MovieSceneSequencePlayer_GetSequence Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetSequence"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetSequence", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2221,7 +2221,7 @@ class FString UMovieSceneSequencePlayer::GetSequenceName(bool bAddClientInfo) co
 
 	Parms.bAddClientInfo = bAddClientInfo;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetSequenceName"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetSequenceName", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetSequenceName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2249,7 +2249,7 @@ struct FQualifiedFrameTime UMovieSceneSequencePlayer::GetStartTime() const
 
 	Params::MovieSceneSequencePlayer_GetStartTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetStartTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "GetStartTime", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_GetStartTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2277,7 +2277,7 @@ bool UMovieSceneSequencePlayer::IsPaused() const
 
 	Params::MovieSceneSequencePlayer_IsPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "IsPaused"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "IsPaused", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_IsPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2305,7 +2305,7 @@ bool UMovieSceneSequencePlayer::IsPlaying() const
 
 	Params::MovieSceneSequencePlayer_IsPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "IsPlaying"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "IsPlaying", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_IsPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2333,7 +2333,7 @@ bool UMovieSceneSequencePlayer::IsReversed() const
 
 	Params::MovieSceneSequencePlayer_IsReversed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "IsReversed"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSequencePlayer", "IsReversed", SDK_PARMS_SIZE(Params::MovieSceneSequencePlayer_IsReversed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2363,7 +2363,7 @@ void UMovieSceneSubSection::SetSequence(class UMovieSceneSequence* Sequence)
 
 	Parms.Sequence = Sequence;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSubSection", "SetSequence"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSubSection", "SetSequence", SDK_PARMS_SIZE(Params::MovieSceneSubSection_SetSequence, Sequence)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2389,7 +2389,7 @@ class UMovieSceneSequence* UMovieSceneSubSection::GetSequence() const
 
 	Params::MovieSceneSubSection_GetSequence Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSubSection", "GetSequence"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSubSection", "GetSequence", SDK_PARMS_SIZE(Params::MovieSceneSubSection_GetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

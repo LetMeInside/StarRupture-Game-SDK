@@ -26,7 +26,7 @@ void UElRtSplineStaticMeshComponent::MoveToSplineTransform()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtSplineStaticMeshComponent", "MoveToSplineTransform");
 
-	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "MoveToSplineTransform"))
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "MoveToSplineTransform", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ void UElRtSplineStaticMeshComponent::SetMeshMaterials(const TArray<class UMateri
 
 	Parms.InMaterials = std::move(InMaterials);
 
-	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "SetMeshMaterials"))
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "SetMeshMaterials", SDK_PARMS_SIZE(Params::ElRtSplineStaticMeshComponent_SetMeshMaterials, InMaterials)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UElRtSplineStaticMeshComponent::SetSplineComponent(const class USplineCompo
 
 	Parms.InSplineComponent = InSplineComponent;
 
-	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "SetSplineComponent"))
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "SetSplineComponent", SDK_PARMS_SIZE(Params::ElRtSplineStaticMeshComponent_SetSplineComponent, InSplineComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -112,7 +112,7 @@ void UElRtSplineStaticMeshComponent::UpdateSplineMesh(const bool bFastBuild, con
 	Parms.bFastBuild = bFastBuild;
 	Parms.bWaitUntilWorldInitializes = bWaitUntilWorldInitializes;
 
-	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "UpdateSplineMesh"))
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "UpdateSplineMesh", SDK_PARMS_SIZE(Params::ElRtSplineStaticMeshComponent_UpdateSplineMesh, bWaitUntilWorldInitializes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

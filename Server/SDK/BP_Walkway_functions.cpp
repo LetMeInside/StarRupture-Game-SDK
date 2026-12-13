@@ -24,7 +24,7 @@ void ABP_Walkway_C::PrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "PrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "PrepareForGame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Walkway_C::OnSplineReady(class USplineComponent* InSpline_OnSplineReady
 
 	Parms.InSpline_OnSplineReady = InSpline_OnSplineReady;
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "OnSplineReady"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "OnSplineReady", SDK_PARMS_SIZE(Params::BP_Walkway_C_OnSplineReady, InSpline_OnSplineReady)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -64,7 +64,7 @@ bool ABP_Walkway_C::IsRamp()
 
 	Params::BP_Walkway_C_IsRamp Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "IsRamp"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "IsRamp", SDK_PARMS_SIZE(Params::BP_Walkway_C_IsRamp, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -85,7 +85,7 @@ bool ABP_Walkway_C::IsLadder()
 
 	Params::BP_Walkway_C_IsLadder Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "IsLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "IsLadder", SDK_PARMS_SIZE(Params::BP_Walkway_C_IsLadder, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -106,7 +106,7 @@ double ABP_Walkway_C::GetRampAngle()
 
 	Params::BP_Walkway_C_GetRampAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "GetRampAngle"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "GetRampAngle", SDK_PARMS_SIZE(Params::BP_Walkway_C_GetRampAngle, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void ABP_Walkway_C::ExecuteUbergraph_BP_Walkway(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "ExecuteUbergraph_BP_Walkway"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "ExecuteUbergraph_BP_Walkway", SDK_PARMS_SIZE(Params::BP_Walkway_C_ExecuteUbergraph_BP_Walkway, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -148,7 +148,7 @@ bool ABP_Walkway_C::CanBePooled()
 
 	Params::BP_Walkway_C_CanBePooled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "CanBePooled"))
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "CanBePooled", SDK_PARMS_SIZE(Params::BP_Walkway_C_CanBePooled, ReturnValue_CanBePooled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void UWBP_ExporterCorporationLogo_C::ExecuteUbergraph_WBP_ExporterCorporationLog
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "ExecuteUbergraph_WBP_ExporterCorporationLogo"))
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "ExecuteUbergraph_WBP_ExporterCorporationLogo", SDK_PARMS_SIZE(Params::WBP_ExporterCorporationLogo_C_ExecuteUbergraph_WBP_ExporterCorporationLogo, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ class FText UWBP_ExporterCorporationLogo_C::GetText()
 
 	Params::WBP_ExporterCorporationLogo_C_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "GetText"))
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "GetText", SDK_PARMS_SIZE(Params::WBP_ExporterCorporationLogo_C_GetText, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -74,7 +74,7 @@ void UWBP_ExporterCorporationLogo_C::SetCorporationLogo(class UObject* Corporati
 	Parms.CorporationLogo_0 = CorporationLogo_0;
 	Parms.IsDefault = IsDefault;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "SetCorporationLogo"))
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "SetCorporationLogo", SDK_PARMS_SIZE(Params::WBP_ExporterCorporationLogo_C_SetCorporationLogo, IsDefault)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -96,7 +96,7 @@ class FText UWBP_ExporterCorporationLogo_C::UpdateName(class ACrBuildingActorBas
 
 	Parms.Owning_Building = Owning_Building;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "UpdateName"))
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "UpdateName", SDK_PARMS_SIZE(Params::WBP_ExporterCorporationLogo_C_UpdateName, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

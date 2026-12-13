@@ -32,7 +32,7 @@ void UBTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C::UpdateAfterSho
 	Parms.Pawn = Pawn;
 	Parms.Controller = Controller;
 
-	if (InSDKUtils::CanCall(Func, "BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C", "UpdateAfterShotFiredPosition"))
+	if (InSDKUtils::CanCall(Func, "BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C", "UpdateAfterShotFiredPosition", SDK_PARMS_SIZE(Params::BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C_UpdateAfterShotFiredPosition, Controller)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UBTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C::ReceiveActivat
 	Parms.OwnerController_ReceiveActivationAI = OwnerController_ReceiveActivationAI;
 	Parms.ControlledPawn_ReceiveActivationAI = ControlledPawn_ReceiveActivationAI;
 
-	if (InSDKUtils::CanCall(Func, "BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C", "ReceiveActivationAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C", "ReceiveActivationAI", SDK_PARMS_SIZE(Params::BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C_ReceiveActivationAI, ControlledPawn_ReceiveActivationAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -76,7 +76,7 @@ void UBTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C::ExecuteUbergra
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C", "ExecuteUbergraph_BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition"))
+	if (InSDKUtils::CanCall(Func, "BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C", "ExecuteUbergraph_BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition", SDK_PARMS_SIZE(Params::BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition_C_ExecuteUbergraph_BTService_Ranged_Tier1_LOD0_UpdateAfterShotFiredPosition, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -34,7 +34,7 @@ void AChaosCacheManager::EnablePlayback(int32 Index_0, bool bEnable)
 	Parms.Index_0 = Index_0;
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "EnablePlayback"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "EnablePlayback", SDK_PARMS_SIZE(Params::ChaosCacheManager_EnablePlayback, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ void AChaosCacheManager::EnablePlaybackByCache(class FName InCacheName, bool bEn
 	Parms.InCacheName = InCacheName;
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "EnablePlaybackByCache"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "EnablePlaybackByCache", SDK_PARMS_SIZE(Params::ChaosCacheManager_EnablePlaybackByCache, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ void AChaosCacheManager::ResetAllComponentTransforms()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosCacheManager", "ResetAllComponentTransforms");
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "ResetAllComponentTransforms"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "ResetAllComponentTransforms", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ void AChaosCacheManager::ResetSingleTransform(int32 InIndex)
 
 	Parms.InIndex = InIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "ResetSingleTransform"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "ResetSingleTransform", SDK_PARMS_SIZE(Params::ChaosCacheManager_ResetSingleTransform, InIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ void AChaosCacheManager::SetCacheCollection(class UChaosCacheCollection* InCache
 
 	Parms.InCacheCollection = InCacheCollection;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "SetCacheCollection"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "SetCacheCollection", SDK_PARMS_SIZE(Params::ChaosCacheManager_SetCacheCollection, InCacheCollection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ void AChaosCacheManager::SetCurrentTime(float CurrentTime)
 
 	Parms.CurrentTime = CurrentTime;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "SetCurrentTime"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "SetCurrentTime", SDK_PARMS_SIZE(Params::ChaosCacheManager_SetCurrentTime, CurrentTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ void AChaosCacheManager::SetStartTime(float InStartTime)
 
 	Parms.InStartTime = InStartTime;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "SetStartTime"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "SetStartTime", SDK_PARMS_SIZE(Params::ChaosCacheManager_SetStartTime, InStartTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ void AChaosCacheManager::TriggerAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosCacheManager", "TriggerAll");
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "TriggerAll"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "TriggerAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -248,7 +248,7 @@ void AChaosCacheManager::TriggerComponent(class UPrimitiveComponent* InComponent
 
 	Parms.InComponent = InComponent;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "TriggerComponent"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "TriggerComponent", SDK_PARMS_SIZE(Params::ChaosCacheManager_TriggerComponent, InComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -276,7 +276,7 @@ void AChaosCacheManager::TriggerComponentByCache(class FName InCacheName)
 
 	Parms.InCacheName = InCacheName;
 
-	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "TriggerComponentByCache"))
+	if (InSDKUtils::CanCall(Func, "ChaosCacheManager", "TriggerComponentByCache", SDK_PARMS_SIZE(Params::ChaosCacheManager_TriggerComponentByCache, InCacheName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

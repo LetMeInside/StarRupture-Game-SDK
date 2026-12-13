@@ -33,7 +33,7 @@ bool UAssetTagsSubsystem::CollectionExists(const class FName Name_0)
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "CollectionExists"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "CollectionExists", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_CollectionExists, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ TArray<struct FAssetData> UAssetTagsSubsystem::GetAssetsInCollection(const class
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetAssetsInCollection"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetAssetsInCollection", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_GetAssetsInCollection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ TArray<class FName> UAssetTagsSubsystem::GetCollections()
 
 	Params::AssetTagsSubsystem_GetCollections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollections"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollections", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_GetCollections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ TArray<class FName> UAssetTagsSubsystem::GetCollectionsContainingAsset(const cla
 
 	Parms.AssetPathName = AssetPathName;
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAsset"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAsset", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_GetCollectionsContainingAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ TArray<class FName> UAssetTagsSubsystem::GetCollectionsContainingAssetData(const
 
 	Parms.AssetData = std::move(AssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAssetData"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAssetData", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_GetCollectionsContainingAssetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -185,7 +185,7 @@ TArray<class FName> UAssetTagsSubsystem::GetCollectionsContainingAssetPtr(const 
 
 	Parms.AssetPtr = AssetPtr;
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAssetPtr"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAssetPtr", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_GetCollectionsContainingAssetPtr, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -216,7 +216,7 @@ TArray<class FName> UAssetTagsSubsystem::K2_GetCollectionsContainingAsset(const 
 
 	Parms.AssetPath = std::move(AssetPath);
 
-	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "K2_GetCollectionsContainingAsset"))
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "K2_GetCollectionsContainingAsset", SDK_PARMS_SIZE(Params::AssetTagsSubsystem_K2_GetCollectionsContainingAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

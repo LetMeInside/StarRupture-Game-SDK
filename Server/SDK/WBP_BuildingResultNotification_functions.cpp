@@ -30,7 +30,7 @@ void UWBP_BuildingResultNotification_C::OnPlacementResultNotif(EAuAPPlacementRes
 
 	Parms.PlacementResult_OnPlacementResultNotif = PlacementResult_OnPlacementResultNotif;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingResultNotification_C", "OnPlacementResultNotif"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingResultNotification_C", "OnPlacementResultNotif", SDK_PARMS_SIZE(Params::WBP_BuildingResultNotification_C_OnPlacementResultNotif, PlacementResult_OnPlacementResultNotif)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_BuildingResultNotification_C::ExecuteUbergraph_WBP_BuildingResultNotif
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingResultNotification_C", "ExecuteUbergraph_WBP_BuildingResultNotification"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingResultNotification_C", "ExecuteUbergraph_WBP_BuildingResultNotification", SDK_PARMS_SIZE(Params::WBP_BuildingResultNotification_C_ExecuteUbergraph_WBP_BuildingResultNotification, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

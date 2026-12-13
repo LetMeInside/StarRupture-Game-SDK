@@ -32,7 +32,7 @@ void UDLSSLibrary::EnableDLAA(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "EnableDLAA"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "EnableDLAA", SDK_PARMS_SIZE(Params::DLSSLibrary_EnableDLAA, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UDLSSLibrary::EnableDLSS(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "EnableDLSS"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "EnableDLSS", SDK_PARMS_SIZE(Params::DLSSLibrary_EnableDLSS, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UDLSSLibrary::EnableDLSSRR(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "EnableDLSSRR"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "EnableDLSSRR", SDK_PARMS_SIZE(Params::DLSSLibrary_EnableDLSSRR, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ EUDLSSMode UDLSSLibrary::GetDefaultDLSSMode()
 
 	Params::DLSSLibrary_GetDefaultDLSSMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDefaultDLSSMode"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDefaultDLSSMode", SDK_PARMS_SIZE(Params::DLSSLibrary_GetDefaultDLSSMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -143,7 +143,7 @@ void UDLSSLibrary::GetDLSSMinimumDriverVersion(int32* MinDriverVersionMajor, int
 
 	Params::DLSSLibrary_GetDLSSMinimumDriverVersion Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSMinimumDriverVersion"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSMinimumDriverVersion", SDK_PARMS_SIZE(Params::DLSSLibrary_GetDLSSMinimumDriverVersion, MinDriverVersionMinor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ EUDLSSMode UDLSSLibrary::GetDLSSMode()
 
 	Params::DLSSLibrary_GetDLSSMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSMode"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSMode", SDK_PARMS_SIZE(Params::DLSSLibrary_GetDLSSMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -213,7 +213,7 @@ void UDLSSLibrary::GetDLSSModeInformation(EUDLSSMode DLSSMode, const struct FVec
 	Parms.DLSSMode = DLSSMode;
 	Parms.ScreenResolution = std::move(ScreenResolution);
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSModeInformation"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSModeInformation", SDK_PARMS_SIZE(Params::DLSSLibrary_GetDLSSModeInformation, OptimalSharpness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -258,7 +258,7 @@ void UDLSSLibrary::GetDLSSRRMinimumDriverVersion(int32* MinDriverVersionMajor, i
 
 	Params::DLSSLibrary_GetDLSSRRMinimumDriverVersion Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSRRMinimumDriverVersion"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSRRMinimumDriverVersion", SDK_PARMS_SIZE(Params::DLSSLibrary_GetDLSSRRMinimumDriverVersion, MinDriverVersionMinor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -291,7 +291,7 @@ void UDLSSLibrary::GetDLSSScreenPercentageRange(float* MinScreenPercentage, floa
 
 	Params::DLSSLibrary_GetDLSSScreenPercentageRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSScreenPercentageRange"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetDLSSScreenPercentageRange", SDK_PARMS_SIZE(Params::DLSSLibrary_GetDLSSScreenPercentageRange, MaxScreenPercentage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -323,7 +323,7 @@ TArray<EUDLSSMode> UDLSSLibrary::GetSupportedDLSSModes()
 
 	Params::DLSSLibrary_GetSupportedDLSSModes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetSupportedDLSSModes"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "GetSupportedDLSSModes", SDK_PARMS_SIZE(Params::DLSSLibrary_GetSupportedDLSSModes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -351,7 +351,7 @@ bool UDLSSLibrary::IsDLAAEnabled()
 
 	Params::DLSSLibrary_IsDLAAEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLAAEnabled"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLAAEnabled", SDK_PARMS_SIZE(Params::DLSSLibrary_IsDLAAEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ bool UDLSSLibrary::IsDLSSEnabled()
 
 	Params::DLSSLibrary_IsDLSSEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSEnabled"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSEnabled", SDK_PARMS_SIZE(Params::DLSSLibrary_IsDLSSEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -410,7 +410,7 @@ bool UDLSSLibrary::IsDLSSModeSupported(EUDLSSMode DLSSMode)
 
 	Parms.DLSSMode = DLSSMode;
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSModeSupported"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSModeSupported", SDK_PARMS_SIZE(Params::DLSSLibrary_IsDLSSModeSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -438,7 +438,7 @@ bool UDLSSLibrary::IsDLSSRREnabled()
 
 	Params::DLSSLibrary_IsDLSSRREnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSRREnabled"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSRREnabled", SDK_PARMS_SIZE(Params::DLSSLibrary_IsDLSSRREnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -466,7 +466,7 @@ bool UDLSSLibrary::IsDLSSRRSupported()
 
 	Params::DLSSLibrary_IsDLSSRRSupported Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSRRSupported"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSRRSupported", SDK_PARMS_SIZE(Params::DLSSLibrary_IsDLSSRRSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -494,7 +494,7 @@ bool UDLSSLibrary::IsDLSSSupported()
 
 	Params::DLSSLibrary_IsDLSSSupported Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSSupported"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsDLSSSupported", SDK_PARMS_SIZE(Params::DLSSLibrary_IsDLSSSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -522,7 +522,7 @@ bool UDLSSLibrary::IsRayTracingAvailable()
 
 	Params::DLSSLibrary_IsRayTracingAvailable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsRayTracingAvailable"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "IsRayTracingAvailable", SDK_PARMS_SIZE(Params::DLSSLibrary_IsRayTracingAvailable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -550,7 +550,7 @@ EUDLSSSupport UDLSSLibrary::QueryDLSSRRSupport()
 
 	Params::DLSSLibrary_QueryDLSSRRSupport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "QueryDLSSRRSupport"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "QueryDLSSRRSupport", SDK_PARMS_SIZE(Params::DLSSLibrary_QueryDLSSRRSupport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -578,7 +578,7 @@ EUDLSSSupport UDLSSLibrary::QueryDLSSSupport()
 
 	Params::DLSSLibrary_QueryDLSSSupport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "QueryDLSSSupport"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "QueryDLSSSupport", SDK_PARMS_SIZE(Params::DLSSLibrary_QueryDLSSSupport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -610,7 +610,7 @@ void UDLSSLibrary::SetDLSSMode(class UObject* WorldContextObject, EUDLSSMode DLS
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.DLSSMode = DLSSMode;
 
-	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "SetDLSSMode"))
+	if (InSDKUtils::CanCall(Func, "DLSSLibrary", "SetDLSSMode", SDK_PARMS_SIZE(Params::DLSSLibrary_SetDLSSMode, DLSSMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

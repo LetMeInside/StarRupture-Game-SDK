@@ -33,7 +33,7 @@ bool UBTDecorator_IsEnemyInDeadState_C::PerformConditionCheckAI(class AAIControl
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_IsEnemyInDeadState_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_IsEnemyInDeadState_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_IsEnemyInDeadState_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

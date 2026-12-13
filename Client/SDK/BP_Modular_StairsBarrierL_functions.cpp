@@ -29,7 +29,7 @@ void ABP_Modular_StairsBarrierL_C::GetBuildingMeshes(class UMeshComponent** Main
 
 	Params::BP_Modular_StairsBarrierL_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsBarrierL_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsBarrierL_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Modular_StairsBarrierL_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -58,7 +58,7 @@ void ABP_Modular_StairsBarrierL_C::GetBuildingProgressMeshes(float BuildingProgr
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsBarrierL_C", "GetBuildingProgressMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsBarrierL_C", "GetBuildingProgressMeshes", SDK_PARMS_SIZE(Params::BP_Modular_StairsBarrierL_C_GetBuildingProgressMeshes, OutMeshesToShow)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

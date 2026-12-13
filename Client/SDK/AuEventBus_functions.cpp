@@ -32,7 +32,7 @@ void UAuEventBusBPF::PublishMessageSync(class UAuBlueprintMessageBase* InMessage
 
 	Parms.InMessage = InMessage;
 
-	if (InSDKUtils::CanCall(Func, "AuEventBusBPF", "PublishMessageSync"))
+	if (InSDKUtils::CanCall(Func, "AuEventBusBPF", "PublishMessageSync", SDK_PARMS_SIZE(Params::AuEventBusBPF_PublishMessageSync, InMessage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -63,7 +63,7 @@ class UAuEventBusSyncProxy* UAuEventBusSyncProxy::CreateProxyObjectForEventBusSy
 	Parms.WorldContext = WorldContext;
 	Parms.InEvent = InEvent;
 
-	if (InSDKUtils::CanCall(Func, "AuEventBusSyncProxy", "CreateProxyObjectForEventBusSync"))
+	if (InSDKUtils::CanCall(Func, "AuEventBusSyncProxy", "CreateProxyObjectForEventBusSync", SDK_PARMS_SIZE(Params::AuEventBusSyncProxy_CreateProxyObjectForEventBusSync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

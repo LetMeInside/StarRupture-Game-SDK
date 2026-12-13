@@ -30,7 +30,7 @@ void UGE_CamEffect_Calories_C::ExecuteUbergraph_GE_CamEffect_Calories(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Calories_C", "ExecuteUbergraph_GE_CamEffect_Calories"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Calories_C", "ExecuteUbergraph_GE_CamEffect_Calories", SDK_PARMS_SIZE(Params::GE_CamEffect_Calories_C_ExecuteUbergraph_GE_CamEffect_Calories, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Calories_C::OnAttributeChanged_63C6FFE94F8A07AD63EE01A1F8E105
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Calories_C", "OnAttributeChanged_63C6FFE94F8A07AD63EE01A1F8E105E7"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Calories_C", "OnAttributeChanged_63C6FFE94F8A07AD63EE01A1F8E105E7", SDK_PARMS_SIZE(Params::GE_CamEffect_Calories_C_OnAttributeChanged_63C6FFE94F8A07AD63EE01A1F8E105E7, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Calories_C::OnInitialized(class UAbilitySystemComponent* Abil
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Calories_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Calories_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Calories_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

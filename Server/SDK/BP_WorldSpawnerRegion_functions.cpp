@@ -24,7 +24,7 @@ void ABP_WorldSpawnerRegion_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_WorldSpawnerRegion_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_WorldSpawnerRegion_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_WorldSpawnerRegion_C::ReceiveActorBeginOverlap(class AActor* OtherActor
 
 	Parms.OtherActor_ReceiveActorBeginOverlap = OtherActor_ReceiveActorBeginOverlap;
 
-	if (InSDKUtils::CanCall(Func, "BP_WorldSpawnerRegion_C", "ReceiveActorBeginOverlap"))
+	if (InSDKUtils::CanCall(Func, "BP_WorldSpawnerRegion_C", "ReceiveActorBeginOverlap", SDK_PARMS_SIZE(Params::BP_WorldSpawnerRegion_C_ReceiveActorBeginOverlap, OtherActor_ReceiveActorBeginOverlap)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_WorldSpawnerRegion_C::ExecuteUbergraph_BP_WorldSpawnerRegion(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_WorldSpawnerRegion_C", "ExecuteUbergraph_BP_WorldSpawnerRegion"))
+	if (InSDKUtils::CanCall(Func, "BP_WorldSpawnerRegion_C", "ExecuteUbergraph_BP_WorldSpawnerRegion", SDK_PARMS_SIZE(Params::BP_WorldSpawnerRegion_C_ExecuteUbergraph_BP_WorldSpawnerRegion, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

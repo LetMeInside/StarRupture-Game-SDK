@@ -31,7 +31,7 @@ void UDynamicMeshProcessorBlueprint::ProcessDynamicMesh(class UDynamicMesh* Targ
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshProcessorBlueprint", "ProcessDynamicMesh"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshProcessorBlueprint", "ProcessDynamicMesh", SDK_PARMS_SIZE(Params::DynamicMeshProcessorBlueprint_ProcessDynamicMesh, bFailed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UBaseDynamicMeshComponent::ClearOverrideRenderMaterial()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseDynamicMeshComponent", "ClearOverrideRenderMaterial");
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearOverrideRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearOverrideRenderMaterial", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -73,7 +73,7 @@ void UBaseDynamicMeshComponent::ClearOverrideSecondaryWireframeRenderMaterial()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseDynamicMeshComponent", "ClearOverrideSecondaryWireframeRenderMaterial");
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearOverrideSecondaryWireframeRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearOverrideSecondaryWireframeRenderMaterial", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ void UBaseDynamicMeshComponent::ClearOverrideWireframeRenderMaterial()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseDynamicMeshComponent", "ClearOverrideWireframeRenderMaterial");
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearOverrideWireframeRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearOverrideWireframeRenderMaterial", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ void UBaseDynamicMeshComponent::ClearSecondaryRenderMaterial()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseDynamicMeshComponent", "ClearSecondaryRenderMaterial");
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearSecondaryRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "ClearSecondaryRenderMaterial", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -143,7 +143,7 @@ class UDynamicMesh* UBaseDynamicMeshComponent::GetDynamicMesh()
 
 	Params::BaseDynamicMeshComponent_GetDynamicMesh Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetDynamicMesh"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetDynamicMesh", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetDynamicMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ void UBaseDynamicMeshComponent::SetColorOverrideMode(EDynamicMeshComponentColorO
 
 	Parms.NewMode = NewMode;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetColorOverrideMode"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetColorOverrideMode", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetColorOverrideMode, NewMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ void UBaseDynamicMeshComponent::SetConstantOverrideColor(const struct FColor& Ne
 
 	Parms.NewColor = std::move(NewColor);
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetConstantOverrideColor"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetConstantOverrideColor", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetConstantOverrideColor, NewColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -229,7 +229,7 @@ void UBaseDynamicMeshComponent::SetDistanceFieldMode(EDynamicMeshComponentDistan
 
 	Parms.NewDistFieldMode = NewDistFieldMode;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetDistanceFieldMode"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetDistanceFieldMode", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetDistanceFieldMode, NewDistFieldMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -257,7 +257,7 @@ void UBaseDynamicMeshComponent::SetEnableFlatShading(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetEnableFlatShading"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetEnableFlatShading", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetEnableFlatShading, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -285,7 +285,7 @@ void UBaseDynamicMeshComponent::SetEnableRaytracing(bool bSetEnabled)
 
 	Parms.bSetEnabled = bSetEnabled;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetEnableRaytracing"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetEnableRaytracing", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetEnableRaytracing, bSetEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -313,7 +313,7 @@ void UBaseDynamicMeshComponent::SetEnableWireframeRenderPass(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetEnableWireframeRenderPass"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetEnableWireframeRenderPass", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetEnableWireframeRenderPass, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -341,7 +341,7 @@ void UBaseDynamicMeshComponent::SetMeshDrawPath(EDynamicMeshDrawPath NewDrawPath
 
 	Parms.NewDrawPath = NewDrawPath;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetMeshDrawPath"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetMeshDrawPath", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetMeshDrawPath, NewDrawPath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -369,7 +369,7 @@ void UBaseDynamicMeshComponent::SetOverrideRenderMaterial(class UMaterialInterfa
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetOverrideRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetOverrideRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetOverrideRenderMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -397,7 +397,7 @@ void UBaseDynamicMeshComponent::SetOverrideSecondaryWireframeRenderMaterial(clas
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetOverrideSecondaryWireframeRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetOverrideSecondaryWireframeRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetOverrideSecondaryWireframeRenderMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -425,7 +425,7 @@ void UBaseDynamicMeshComponent::SetOverrideWireframeRenderMaterial(class UMateri
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetOverrideWireframeRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetOverrideWireframeRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetOverrideWireframeRenderMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -453,7 +453,7 @@ void UBaseDynamicMeshComponent::SetSecondaryBuffersVisibility(bool bSetVisible)
 
 	Parms.bSetVisible = bSetVisible;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetSecondaryBuffersVisibility"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetSecondaryBuffersVisibility", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetSecondaryBuffersVisibility, bSetVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -481,7 +481,7 @@ void UBaseDynamicMeshComponent::SetSecondaryRenderMaterial(class UMaterialInterf
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetSecondaryRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetSecondaryRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetSecondaryRenderMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -509,7 +509,7 @@ void UBaseDynamicMeshComponent::SetShadowsEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetShadowsEnabled"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetShadowsEnabled", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetShadowsEnabled, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -537,7 +537,7 @@ void UBaseDynamicMeshComponent::SetVertexColorSpaceTransformMode(EDynamicMeshVer
 
 	Parms.NewMode = NewMode;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetVertexColorSpaceTransformMode"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetVertexColorSpaceTransformMode", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetVertexColorSpaceTransformMode, NewMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -565,7 +565,7 @@ void UBaseDynamicMeshComponent::SetViewModeOverridesEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetViewModeOverridesEnabled"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "SetViewModeOverridesEnabled", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_SetViewModeOverridesEnabled, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -591,7 +591,7 @@ EDynamicMeshComponentColorOverrideMode UBaseDynamicMeshComponent::GetColorOverri
 
 	Params::BaseDynamicMeshComponent_GetColorOverrideMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetColorOverrideMode"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetColorOverrideMode", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetColorOverrideMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -619,7 +619,7 @@ struct FColor UBaseDynamicMeshComponent::GetConstantOverrideColor() const
 
 	Params::BaseDynamicMeshComponent_GetConstantOverrideColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetConstantOverrideColor"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetConstantOverrideColor", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetConstantOverrideColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -647,7 +647,7 @@ EDynamicMeshComponentDistanceFieldMode UBaseDynamicMeshComponent::GetDistanceFie
 
 	Params::BaseDynamicMeshComponent_GetDistanceFieldMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetDistanceFieldMode"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetDistanceFieldMode", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetDistanceFieldMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -675,7 +675,7 @@ bool UBaseDynamicMeshComponent::GetEnableRaytracing() const
 
 	Params::BaseDynamicMeshComponent_GetEnableRaytracing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetEnableRaytracing"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetEnableRaytracing", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetEnableRaytracing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -703,7 +703,7 @@ bool UBaseDynamicMeshComponent::GetEnableWireframeRenderPass() const
 
 	Params::BaseDynamicMeshComponent_GetEnableWireframeRenderPass Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetEnableWireframeRenderPass"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetEnableWireframeRenderPass", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetEnableWireframeRenderPass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -731,7 +731,7 @@ bool UBaseDynamicMeshComponent::GetFlatShadingEnabled() const
 
 	Params::BaseDynamicMeshComponent_GetFlatShadingEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetFlatShadingEnabled"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetFlatShadingEnabled", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetFlatShadingEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -759,7 +759,7 @@ EDynamicMeshDrawPath UBaseDynamicMeshComponent::GetMeshDrawPath() const
 
 	Params::BaseDynamicMeshComponent_GetMeshDrawPath Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetMeshDrawPath"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetMeshDrawPath", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetMeshDrawPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -790,7 +790,7 @@ class UMaterialInterface* UBaseDynamicMeshComponent::GetOverrideRenderMaterial(i
 
 	Parms.MaterialIndex = MaterialIndex;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetOverrideRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetOverrideRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetOverrideRenderMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -818,7 +818,7 @@ class UMaterialInterface* UBaseDynamicMeshComponent::GetOverrideSecondaryWirefra
 
 	Params::BaseDynamicMeshComponent_GetOverrideSecondaryWireframeRenderMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetOverrideSecondaryWireframeRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetOverrideSecondaryWireframeRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetOverrideSecondaryWireframeRenderMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -846,7 +846,7 @@ class UMaterialInterface* UBaseDynamicMeshComponent::GetOverrideWireframeRenderM
 
 	Params::BaseDynamicMeshComponent_GetOverrideWireframeRenderMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetOverrideWireframeRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetOverrideWireframeRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetOverrideWireframeRenderMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -874,7 +874,7 @@ bool UBaseDynamicMeshComponent::GetSecondaryBuffersVisibility() const
 
 	Params::BaseDynamicMeshComponent_GetSecondaryBuffersVisibility Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetSecondaryBuffersVisibility"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetSecondaryBuffersVisibility", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetSecondaryBuffersVisibility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -902,7 +902,7 @@ class UMaterialInterface* UBaseDynamicMeshComponent::GetSecondaryRenderMaterial(
 
 	Params::BaseDynamicMeshComponent_GetSecondaryRenderMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetSecondaryRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetSecondaryRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetSecondaryRenderMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -930,7 +930,7 @@ bool UBaseDynamicMeshComponent::GetShadowsEnabled() const
 
 	Params::BaseDynamicMeshComponent_GetShadowsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetShadowsEnabled"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetShadowsEnabled", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetShadowsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -958,7 +958,7 @@ EDynamicMeshVertexColorTransformMode UBaseDynamicMeshComponent::GetVertexColorSp
 
 	Params::BaseDynamicMeshComponent_GetVertexColorSpaceTransformMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetVertexColorSpaceTransformMode"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetVertexColorSpaceTransformMode", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetVertexColorSpaceTransformMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -986,7 +986,7 @@ bool UBaseDynamicMeshComponent::GetViewModeOverridesEnabled() const
 
 	Params::BaseDynamicMeshComponent_GetViewModeOverridesEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetViewModeOverridesEnabled"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "GetViewModeOverridesEnabled", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_GetViewModeOverridesEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1017,7 +1017,7 @@ bool UBaseDynamicMeshComponent::HasOverrideRenderMaterial(int32 K) const
 
 	Parms.K = K;
 
-	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "HasOverrideRenderMaterial"))
+	if (InSDKUtils::CanCall(Func, "BaseDynamicMeshComponent", "HasOverrideRenderMaterial", SDK_PARMS_SIZE(Params::BaseDynamicMeshComponent_HasOverrideRenderMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1049,7 +1049,7 @@ void UDynamicMeshComponent::ConfigureMaterialSet(const TArray<class UMaterialInt
 	Parms.NewMaterialSet = std::move(NewMaterialSet);
 	Parms.bDeleteExtraSlots = bDeleteExtraSlots;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "ConfigureMaterialSet"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "ConfigureMaterialSet", SDK_PARMS_SIZE(Params::DynamicMeshComponent_ConfigureMaterialSet, bDeleteExtraSlots)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1071,7 +1071,7 @@ void UDynamicMeshComponent::EnableComplexAsSimpleCollision()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicMeshComponent", "EnableComplexAsSimpleCollision");
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "EnableComplexAsSimpleCollision"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "EnableComplexAsSimpleCollision", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1093,7 +1093,7 @@ void UDynamicMeshComponent::NotifyMeshModified()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicMeshComponent", "NotifyMeshModified");
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "NotifyMeshModified"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "NotifyMeshModified", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1127,7 +1127,7 @@ void UDynamicMeshComponent::NotifyMeshVertexAttributesModified(bool bPositions, 
 	Parms.bUVs = bUVs;
 	Parms.bColors = bColors;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "NotifyMeshVertexAttributesModified"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "NotifyMeshVertexAttributesModified", SDK_PARMS_SIZE(Params::DynamicMeshComponent_NotifyMeshVertexAttributesModified, bColors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1155,7 +1155,7 @@ void UDynamicMeshComponent::SetAllowsGeometrySelection(bool bInAllowsGeometrySel
 
 	Parms.bInAllowsGeometrySelection = bInAllowsGeometrySelection;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetAllowsGeometrySelection"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetAllowsGeometrySelection", SDK_PARMS_SIZE(Params::DynamicMeshComponent_SetAllowsGeometrySelection, bInAllowsGeometrySelection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1185,7 +1185,7 @@ void UDynamicMeshComponent::SetComplexAsSimpleCollisionEnabled(bool bEnabled, bo
 	Parms.bEnabled = bEnabled;
 	Parms.bImmediateUpdate = bImmediateUpdate;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetComplexAsSimpleCollisionEnabled"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetComplexAsSimpleCollisionEnabled", SDK_PARMS_SIZE(Params::DynamicMeshComponent_SetComplexAsSimpleCollisionEnabled, bImmediateUpdate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1215,7 +1215,7 @@ void UDynamicMeshComponent::SetDeferredCollisionUpdatesEnabled(bool bEnabled, bo
 	Parms.bEnabled = bEnabled;
 	Parms.bImmediateUpdate = bImmediateUpdate;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetDeferredCollisionUpdatesEnabled"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetDeferredCollisionUpdatesEnabled", SDK_PARMS_SIZE(Params::DynamicMeshComponent_SetDeferredCollisionUpdatesEnabled, bImmediateUpdate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1243,7 +1243,7 @@ void UDynamicMeshComponent::SetDynamicMesh(class UDynamicMesh* NewMesh)
 
 	Parms.NewMesh = NewMesh;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetDynamicMesh"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetDynamicMesh", SDK_PARMS_SIZE(Params::DynamicMeshComponent_SetDynamicMesh, NewMesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1271,7 +1271,7 @@ void UDynamicMeshComponent::SetTangentsType(EDynamicMeshComponentTangentsMode Ne
 
 	Parms.NewTangentsType = NewTangentsType;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetTangentsType"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "SetTangentsType", SDK_PARMS_SIZE(Params::DynamicMeshComponent_SetTangentsType, NewTangentsType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1299,7 +1299,7 @@ void UDynamicMeshComponent::UpdateCollision(bool bOnlyIfPending)
 
 	Parms.bOnlyIfPending = bOnlyIfPending;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "UpdateCollision"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "UpdateCollision", SDK_PARMS_SIZE(Params::DynamicMeshComponent_UpdateCollision, bOnlyIfPending)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1330,7 +1330,7 @@ bool UDynamicMeshComponent::ValidateMaterialSlots(bool bCreateIfMissing, bool bD
 	Parms.bCreateIfMissing = bCreateIfMissing;
 	Parms.bDeleteExtraSlots = bDeleteExtraSlots;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "ValidateMaterialSlots"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "ValidateMaterialSlots", SDK_PARMS_SIZE(Params::DynamicMeshComponent_ValidateMaterialSlots, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1358,7 +1358,7 @@ bool UDynamicMeshComponent::AllowsGeometrySelection() const
 
 	Params::DynamicMeshComponent_AllowsGeometrySelection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "AllowsGeometrySelection"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "AllowsGeometrySelection", SDK_PARMS_SIZE(Params::DynamicMeshComponent_AllowsGeometrySelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1386,7 +1386,7 @@ EDynamicMeshComponentTangentsMode UDynamicMeshComponent::GetTangentsType() const
 
 	Params::DynamicMeshComponent_GetTangentsType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "GetTangentsType"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "GetTangentsType", SDK_PARMS_SIZE(Params::DynamicMeshComponent_GetTangentsType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1414,7 +1414,7 @@ EDynamicMeshComponentTangentsMode UDynamicMeshComponent::GetTangentsTypePure() c
 
 	Params::DynamicMeshComponent_GetTangentsTypePure Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "GetTangentsTypePure"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshComponent", "GetTangentsTypePure", SDK_PARMS_SIZE(Params::DynamicMeshComponent_GetTangentsTypePure, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1442,7 +1442,7 @@ class UDynamicMesh* ADynamicMeshActor::AllocateComputeMesh()
 
 	Params::DynamicMeshActor_AllocateComputeMesh Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "AllocateComputeMesh"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "AllocateComputeMesh", SDK_PARMS_SIZE(Params::DynamicMeshActor_AllocateComputeMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1466,7 +1466,7 @@ void ADynamicMeshActor::FreeAllComputeMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicMeshActor", "FreeAllComputeMeshes");
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "FreeAllComputeMeshes"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "FreeAllComputeMeshes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1492,7 +1492,7 @@ class UDynamicMeshPool* ADynamicMeshActor::GetComputeMeshPool()
 
 	Params::DynamicMeshActor_GetComputeMeshPool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "GetComputeMeshPool"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "GetComputeMeshPool", SDK_PARMS_SIZE(Params::DynamicMeshActor_GetComputeMeshPool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1516,7 +1516,7 @@ void ADynamicMeshActor::ReleaseAllComputeMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicMeshActor", "ReleaseAllComputeMeshes");
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "ReleaseAllComputeMeshes"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "ReleaseAllComputeMeshes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1545,7 +1545,7 @@ bool ADynamicMeshActor::ReleaseComputeMesh(class UDynamicMesh* Mesh)
 
 	Parms.Mesh = Mesh;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "ReleaseComputeMesh"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "ReleaseComputeMesh", SDK_PARMS_SIZE(Params::DynamicMeshActor_ReleaseComputeMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1573,7 +1573,7 @@ class UDynamicMeshComponent* ADynamicMeshActor::GetDynamicMeshComponent() const
 
 	Params::DynamicMeshActor_GetDynamicMeshComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "GetDynamicMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshActor", "GetDynamicMeshComponent", SDK_PARMS_SIZE(Params::DynamicMeshActor_GetDynamicMeshComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1601,7 +1601,7 @@ class UDynamicMesh* UDynamicMesh::Reset()
 
 	Params::DynamicMesh_Reset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMesh", "Reset"))
+	if (InSDKUtils::CanCall(Func, "DynamicMesh", "Reset", SDK_PARMS_SIZE(Params::DynamicMesh_Reset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1629,7 +1629,7 @@ class UDynamicMesh* UDynamicMesh::ResetToCube()
 
 	Params::DynamicMesh_ResetToCube Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMesh", "ResetToCube"))
+	if (InSDKUtils::CanCall(Func, "DynamicMesh", "ResetToCube", SDK_PARMS_SIZE(Params::DynamicMesh_ResetToCube, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1657,7 +1657,7 @@ int32 UDynamicMesh::GetTriangleCount() const
 
 	Params::DynamicMesh_GetTriangleCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMesh", "GetTriangleCount"))
+	if (InSDKUtils::CanCall(Func, "DynamicMesh", "GetTriangleCount", SDK_PARMS_SIZE(Params::DynamicMesh_GetTriangleCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1685,7 +1685,7 @@ bool UDynamicMesh::IsEmpty() const
 
 	Params::DynamicMesh_IsEmpty Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMesh", "IsEmpty"))
+	if (InSDKUtils::CanCall(Func, "DynamicMesh", "IsEmpty", SDK_PARMS_SIZE(Params::DynamicMesh_IsEmpty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1709,7 +1709,7 @@ void UDynamicMeshPool::FreeAllMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicMeshPool", "FreeAllMeshes");
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "FreeAllMeshes"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "FreeAllMeshes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1735,7 +1735,7 @@ class UDynamicMesh* UDynamicMeshPool::RequestMesh()
 
 	Params::DynamicMeshPool_RequestMesh Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "RequestMesh"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "RequestMesh", SDK_PARMS_SIZE(Params::DynamicMeshPool_RequestMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1759,7 +1759,7 @@ void UDynamicMeshPool::ReturnAllMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicMeshPool", "ReturnAllMeshes");
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "ReturnAllMeshes"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "ReturnAllMeshes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1787,7 +1787,7 @@ void UDynamicMeshPool::ReturnMesh(class UDynamicMesh* Mesh)
 
 	Parms.Mesh = Mesh;
 
-	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "ReturnMesh"))
+	if (InSDKUtils::CanCall(Func, "DynamicMeshPool", "ReturnMesh", SDK_PARMS_SIZE(Params::DynamicMeshPool_ReturnMesh, Mesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

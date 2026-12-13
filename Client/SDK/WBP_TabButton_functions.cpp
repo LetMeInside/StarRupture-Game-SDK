@@ -24,7 +24,7 @@ void UWBP_TabButton_C::BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEven
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_TabButton_C::BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEven
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "BndEvt__WBP_TabButton_TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_TabButton_C::ExecuteUbergraph_WBP_TabButton(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "ExecuteUbergraph_WBP_TabButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "ExecuteUbergraph_WBP_TabButton", SDK_PARMS_SIZE(Params::WBP_TabButton_C_ExecuteUbergraph_WBP_TabButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_TabButton_C::SetSelected(bool Selected)
 
 	Parms.Selected = Selected;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "SetSelected"))
+	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "SetSelected", SDK_PARMS_SIZE(Params::WBP_TabButton_C_SetSelected, Selected)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UWBP_TabButton_C::ShowWarningIcon(bool Show)
 
 	Parms.Show = Show;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "ShowWarningIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_TabButton_C", "ShowWarningIcon", SDK_PARMS_SIZE(Params::WBP_TabButton_C_ShowWarningIcon, Show)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

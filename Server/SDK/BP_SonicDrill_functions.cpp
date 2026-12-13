@@ -30,7 +30,7 @@ void ABP_SonicDrill_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPla
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_SonicDrill_C_ReceiveEndPlay, EndPlayReason_ReceiveEndPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_SonicDrill_C::OnConstructionFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConstructionFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "OnConstructionFinished"))
+	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "OnConstructionFinished", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_SonicDrill_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildin
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_SonicDrill_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_SonicDrill_C::ExecuteUbergraph_BP_SonicDrill(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "ExecuteUbergraph_BP_SonicDrill"))
+	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "ExecuteUbergraph_BP_SonicDrill", SDK_PARMS_SIZE(Params::BP_SonicDrill_C_ExecuteUbergraph_BP_SonicDrill, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -107,7 +107,7 @@ void ABP_SonicDrill_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArray
 
 	Params::BP_SonicDrill_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_SonicDrill_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_SonicDrill_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -65,42 +65,72 @@ UFunction* InSDKUtils::FindInterfaceFunction(const UObject* Obj, const UClass* I
 	return Function ? Function : reinterpret_cast<UFunction*>(InertFunction);
 }
 
-// runtime-override: one warning per function, the first time it is not found.
-void InSDKUtils::WarnMissingFunction(const char* ClassName, const char* FuncName)
+// runtime-override: support for the warnings the wrappers log.
+namespace
 {
-	// A fixed table, so there is no lock to hold and nothing to destroy at unload.
-	// Once it is full, further functions are not logged.
-	static volatile LONG64 Warned[1024];
-	// FNV-1a of "Class.Function". Zero marks a free slot.
-	uint64 Hash = 0xCBF29CE484222325;
-	for (const char* Part : { ClassName, ".", FuncName })
+	// True the first time it sees a function. A fixed table, so there is no lock
+	// to hold and nothing to destroy at unload. Once it is full, further
+	// functions are not logged.
+	bool IsFirstWarning(volatile LONG64 (&Warned)[1024], const char* ClassName, const char* FuncName)
 	{
-		for (; *Part; ++Part)
-			Hash = (Hash ^ static_cast<unsigned char>(*Part)) * 0x100000001B3;
+		// FNV-1a of "Class.Function". Zero marks a free slot.
+		uint64 Hash = 0xCBF29CE484222325;
+		for (const char* Part : { ClassName, ".", FuncName })
+		{
+			for (; *Part; ++Part)
+				Hash = (Hash ^ static_cast<unsigned char>(*Part)) * 0x100000001B3;
+		}
+		const LONG64 Key = static_cast<LONG64>(Hash | 1);
+
+		for (volatile LONG64& Slot : Warned)
+		{
+			const LONG64 Held = InterlockedCompareExchange64(&Slot, Key, 0);
+			if (Held == 0)
+				return true;
+			if (Held == Key)
+				return false;
+		}
+		return false;
 	}
-	const LONG64 Key = static_cast<LONG64>(Hash | 1);
 
-	for (volatile LONG64& Slot : Warned)
+	// Goes to ModLoader.log when the loader exports ModLoaderSdkWarning. Looked up
+	// at run time, so this DLL also loads where it does not.
+	void LogWarning(const std::string& Message)
 	{
-		const LONG64 Held = InterlockedCompareExchange64(&Slot, Key, 0);
-		if (Held == Key)
-			return;
-		if (Held != 0)
-			continue;
-
-		const std::string Message = std::string("[SDK] Function ") + ClassName + "." + FuncName +
-			" not found, so the call does nothing.";
-
-		// Goes to ModLoader.log when the loader exports ModLoaderSdkWarning. Looked up
-		// at run time, so this DLL also loads where it does not.
 		const HMODULE Loader = GetModuleHandleW(L"StarRupture-ModLoader-Core.dll");
 		const auto Warn = reinterpret_cast<void (*)(const char*)>(Loader ? GetProcAddress(Loader, "ModLoaderSdkWarning") : nullptr);
 		if (Warn)
 			Warn(Message.c_str());
 		else
 			OutputDebugStringA((Message + "\n").c_str());
-		return;
 	}
+}
+
+// runtime-override: one warning per function, the first time it is not found.
+void InSDKUtils::WarnMissingFunction(const char* ClassName, const char* FuncName)
+{
+	static volatile LONG64 Warned[1024];
+	if (IsFirstWarning(Warned, ClassName, FuncName))
+		LogWarning(std::string("[SDK] Function ") + ClassName + "." + FuncName + " not found, so the call does nothing.");
+}
+
+// runtime-override: ProcessEvent copies as many bytes of parameters as the game's
+// function declares, which may not be what was compiled for.
+bool InSDKUtils::HasExpectedParmsSize(const UFunction* Function, size_t Expected, const char* ClassName, const char* FuncName)
+{
+	// UFunction::ParmsSize, which the dump leaves in padding.
+	const uint16 ParmsSize = *reinterpret_cast<const uint16*>(&Function->Pad_B4[2]);
+	if (ParmsSize == Expected)
+		return true;
+
+	static volatile LONG64 Warned[1024];
+	if (IsFirstWarning(Warned, ClassName, FuncName))
+	{
+		LogWarning(std::string("[SDK] Function ") + ClassName + "." + FuncName + " takes " +
+			std::to_string(ParmsSize) + " bytes of parameters in this game, not the " + std::to_string(Expected) +
+			" the SDK was built for.");
+	}
+	return false;
 }
 
 

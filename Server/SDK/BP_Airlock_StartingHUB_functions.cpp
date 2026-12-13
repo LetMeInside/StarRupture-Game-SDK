@@ -24,7 +24,7 @@ void ABP_Airlock_StartingHUB_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Airlock_StartingHUB_C::PostPlayBuildingEffect(bool bWasBuildingEffectPl
 
 	Parms.bWasBuildingEffectPlayed_PostPlayBuildingEffect = bWasBuildingEffectPlayed_PostPlayBuildingEffect;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_Airlock_StartingHUB_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed_PostPlayBuildingEffect)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Airlock_StartingHUB_C::OnOpenStateChanged(bool bInOpen_OnOpenStateChang
 
 	Parms.bInOpen_OnOpenStateChanged = bInOpen_OnOpenStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "OnOpenStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "OnOpenStateChanged", SDK_PARMS_SIZE(Params::BP_Airlock_StartingHUB_C_OnOpenStateChanged, bInOpen_OnOpenStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_Airlock_StartingHUB_C::ExecuteUbergraph_BP_Airlock_StartingHUB(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "ExecuteUbergraph_BP_Airlock_StartingHUB"))
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_StartingHUB_C", "ExecuteUbergraph_BP_Airlock_StartingHUB", SDK_PARMS_SIZE(Params::BP_Airlock_StartingHUB_C_ExecuteUbergraph_BP_Airlock_StartingHUB, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

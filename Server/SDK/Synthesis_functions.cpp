@@ -36,7 +36,7 @@ void UModularSynthLibrary::AddModularSynthPresetToBankAsset(class UModularSynthP
 	Parms.Preset = std::move(Preset);
 	Parms.PresetName = std::move(PresetName);
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthLibrary", "AddModularSynthPresetToBankAsset"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthLibrary", "AddModularSynthPresetToBankAsset", SDK_PARMS_SIZE(Params::ModularSynthLibrary_AddModularSynthPresetToBankAsset, PresetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ struct FPatchId UModularSynthComponent::CreatePatch(const ESynth1PatchSource Pat
 	Parms.PatchCables = std::move(PatchCables);
 	Parms.bEnableByDefault = bEnableByDefault;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "CreatePatch"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "CreatePatch", SDK_PARMS_SIZE(Params::ModularSynthComponent_CreatePatch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -103,7 +103,7 @@ void UModularSynthComponent::NoteOff(const float Note, const bool bAllNotesOff, 
 	Parms.bAllNotesOff = bAllNotesOff;
 	Parms.bKillAllNotes = bKillAllNotes;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "NoteOff"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "NoteOff", SDK_PARMS_SIZE(Params::ModularSynthComponent_NoteOff, bKillAllNotes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -135,7 +135,7 @@ void UModularSynthComponent::NoteOn(const float Note, const int32 Velocity, cons
 	Parms.Velocity = Velocity;
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "NoteOn"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "NoteOn", SDK_PARMS_SIZE(Params::ModularSynthComponent_NoteOn, Duration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -163,7 +163,7 @@ void UModularSynthComponent::SetAttackTime(float AttackTimeMsec)
 
 	Parms.AttackTimeMsec = AttackTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetAttackTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetAttackTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetAttackTime, AttackTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -191,7 +191,7 @@ void UModularSynthComponent::SetChorusDepth(float Depth)
 
 	Parms.Depth = Depth;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusDepth"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusDepth", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetChorusDepth, Depth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ void UModularSynthComponent::SetChorusEnabled(bool EnableChorus)
 
 	Parms.EnableChorus = EnableChorus;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusEnabled"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusEnabled", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetChorusEnabled, EnableChorus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -247,7 +247,7 @@ void UModularSynthComponent::SetChorusFeedback(float Feedback)
 
 	Parms.Feedback = Feedback;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusFeedback"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusFeedback", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetChorusFeedback, Feedback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -275,7 +275,7 @@ void UModularSynthComponent::SetChorusFrequency(float Frequency)
 
 	Parms.Frequency = Frequency;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusFrequency"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetChorusFrequency", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetChorusFrequency, Frequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -303,7 +303,7 @@ void UModularSynthComponent::SetDecayTime(float DecayTimeMsec)
 
 	Parms.DecayTimeMsec = DecayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetDecayTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetDecayTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetDecayTime, DecayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -331,7 +331,7 @@ void UModularSynthComponent::SetEnableLegato(bool LegatoEnabled)
 
 	Parms.LegatoEnabled = LegatoEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnableLegato"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnableLegato", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetEnableLegato, LegatoEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -362,7 +362,7 @@ bool UModularSynthComponent::SetEnablePatch(const struct FPatchId& PatchId, cons
 	Parms.PatchId = std::move(PatchId);
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnablePatch"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnablePatch", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetEnablePatch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -392,7 +392,7 @@ void UModularSynthComponent::SetEnablePolyphony(bool bEnablePolyphony)
 
 	Parms.bEnablePolyphony = bEnablePolyphony;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnablePolyphony"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnablePolyphony", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetEnablePolyphony, bEnablePolyphony)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -420,7 +420,7 @@ void UModularSynthComponent::SetEnableRetrigger(bool RetriggerEnabled)
 
 	Parms.RetriggerEnabled = RetriggerEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnableRetrigger"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnableRetrigger", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetEnableRetrigger, RetriggerEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -448,7 +448,7 @@ void UModularSynthComponent::SetEnableUnison(bool EnableUnison)
 
 	Parms.EnableUnison = EnableUnison;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnableUnison"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetEnableUnison", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetEnableUnison, EnableUnison)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -476,7 +476,7 @@ void UModularSynthComponent::SetFilterAlgorithm(ESynthFilterAlgorithm FilterAlgo
 
 	Parms.FilterAlgorithm = FilterAlgorithm;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterAlgorithm"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterAlgorithm", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetFilterAlgorithm, FilterAlgorithm)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -504,7 +504,7 @@ void UModularSynthComponent::SetFilterFrequency(float FilterFrequencyHz)
 
 	Parms.FilterFrequencyHz = FilterFrequencyHz;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterFrequency"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterFrequency", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetFilterFrequency, FilterFrequencyHz)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -532,7 +532,7 @@ void UModularSynthComponent::SetFilterFrequencyMod(float FilterFrequencyHz)
 
 	Parms.FilterFrequencyHz = FilterFrequencyHz;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterFrequencyMod"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterFrequencyMod", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetFilterFrequencyMod, FilterFrequencyHz)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -560,7 +560,7 @@ void UModularSynthComponent::SetFilterQ(float FilterQ)
 
 	Parms.FilterQ = FilterQ;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterQ"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterQ", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetFilterQ, FilterQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -588,7 +588,7 @@ void UModularSynthComponent::SetFilterQMod(float FilterQ)
 
 	Parms.FilterQ = FilterQ;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterQMod"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterQMod", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetFilterQMod, FilterQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -616,7 +616,7 @@ void UModularSynthComponent::SetFilterType(ESynthFilterType FilterType)
 
 	Parms.FilterType = FilterType;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterType"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetFilterType", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetFilterType, FilterType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -644,7 +644,7 @@ void UModularSynthComponent::SetGainDb(float GainDb)
 
 	Parms.GainDb = GainDb;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetGainDb"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetGainDb", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetGainDb, GainDb)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -674,7 +674,7 @@ void UModularSynthComponent::SetLFOFrequency(int32 LFOIndex, float FrequencyHz)
 	Parms.LFOIndex = LFOIndex;
 	Parms.FrequencyHz = FrequencyHz;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOFrequency"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOFrequency", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOFrequency, FrequencyHz)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -704,7 +704,7 @@ void UModularSynthComponent::SetLFOFrequencyMod(int32 LFOIndex, float FrequencyM
 	Parms.LFOIndex = LFOIndex;
 	Parms.FrequencyModHz = FrequencyModHz;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOFrequencyMod"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOFrequencyMod", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOFrequencyMod, FrequencyModHz)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -734,7 +734,7 @@ void UModularSynthComponent::SetLFOGain(int32 LFOIndex, float Gain)
 	Parms.LFOIndex = LFOIndex;
 	Parms.Gain = Gain;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOGain"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOGain", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOGain, Gain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -764,7 +764,7 @@ void UModularSynthComponent::SetLFOGainMod(int32 LFOIndex, float GainMod)
 	Parms.LFOIndex = LFOIndex;
 	Parms.GainMod = GainMod;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOGainMod"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOGainMod", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOGainMod, GainMod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -794,7 +794,7 @@ void UModularSynthComponent::SetLFOMode(int32 LFOIndex, ESynthLFOMode LFOMode)
 	Parms.LFOIndex = LFOIndex;
 	Parms.LFOMode = LFOMode;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOMode"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOMode", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOMode, LFOMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -824,7 +824,7 @@ void UModularSynthComponent::SetLFOPatch(int32 LFOIndex, ESynthLFOPatchType LFOP
 	Parms.LFOIndex = LFOIndex;
 	Parms.LFOPatchType = LFOPatchType;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOPatch"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOPatch", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOPatch, LFOPatchType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -854,7 +854,7 @@ void UModularSynthComponent::SetLFOType(int32 LFOIndex, ESynthLFOType LFOType)
 	Parms.LFOIndex = LFOIndex;
 	Parms.LFOType = LFOType;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOType"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetLFOType", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetLFOType, LFOType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -882,7 +882,7 @@ void UModularSynthComponent::SetModEnvAttackTime(const float AttackTimeMsec)
 
 	Parms.AttackTimeMsec = AttackTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvAttackTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvAttackTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvAttackTime, AttackTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -910,7 +910,7 @@ void UModularSynthComponent::SetModEnvBiasInvert(const bool bInvert)
 
 	Parms.bInvert = bInvert;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvBiasInvert"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvBiasInvert", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvBiasInvert, bInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -938,7 +938,7 @@ void UModularSynthComponent::SetModEnvBiasPatch(const ESynthModEnvBiasPatch InPa
 
 	Parms.InPatchType = InPatchType;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvBiasPatch"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvBiasPatch", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvBiasPatch, InPatchType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -966,7 +966,7 @@ void UModularSynthComponent::SetModEnvDecayTime(const float DecayTimeMsec)
 
 	Parms.DecayTimeMsec = DecayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvDecayTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvDecayTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvDecayTime, DecayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -994,7 +994,7 @@ void UModularSynthComponent::SetModEnvDepth(const float Depth)
 
 	Parms.Depth = Depth;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvDepth"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvDepth", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvDepth, Depth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1022,7 +1022,7 @@ void UModularSynthComponent::SetModEnvInvert(const bool bInvert)
 
 	Parms.bInvert = bInvert;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvInvert"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvInvert", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvInvert, bInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1050,7 +1050,7 @@ void UModularSynthComponent::SetModEnvPatch(const ESynthModEnvPatch InPatchType)
 
 	Parms.InPatchType = InPatchType;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvPatch"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvPatch", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvPatch, InPatchType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1078,7 +1078,7 @@ void UModularSynthComponent::SetModEnvReleaseTime(const float Release)
 
 	Parms.Release = Release;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvReleaseTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvReleaseTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvReleaseTime, Release)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1106,7 +1106,7 @@ void UModularSynthComponent::SetModEnvSustainGain(const float SustainGain)
 
 	Parms.SustainGain = SustainGain;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvSustainGain"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetModEnvSustainGain", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetModEnvSustainGain, SustainGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1136,7 +1136,7 @@ void UModularSynthComponent::SetOscCents(int32 OscIndex, float Cents)
 	Parms.OscIndex = OscIndex;
 	Parms.Cents = Cents;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscCents"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscCents", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscCents, Cents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1166,7 +1166,7 @@ void UModularSynthComponent::SetOscFrequencyMod(int32 OscIndex, float OscFreqMod
 	Parms.OscIndex = OscIndex;
 	Parms.OscFreqMod = OscFreqMod;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscFrequencyMod"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscFrequencyMod", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscFrequencyMod, OscFreqMod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1196,7 +1196,7 @@ void UModularSynthComponent::SetOscGain(int32 OscIndex, float OscGain)
 	Parms.OscIndex = OscIndex;
 	Parms.OscGain = OscGain;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscGain"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscGain", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscGain, OscGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1226,7 +1226,7 @@ void UModularSynthComponent::SetOscGainMod(int32 OscIndex, float OscGainMod)
 	Parms.OscIndex = OscIndex;
 	Parms.OscGainMod = OscGainMod;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscGainMod"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscGainMod", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscGainMod, OscGainMod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1256,7 +1256,7 @@ void UModularSynthComponent::SetOscOctave(int32 OscIndex, float Octave)
 	Parms.OscIndex = OscIndex;
 	Parms.Octave = Octave;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscOctave"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscOctave", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscOctave, Octave)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1286,7 +1286,7 @@ void UModularSynthComponent::SetOscPulsewidth(int32 OscIndex, float Pulsewidth)
 	Parms.OscIndex = OscIndex;
 	Parms.Pulsewidth = Pulsewidth;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscPulsewidth"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscPulsewidth", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscPulsewidth, Pulsewidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1316,7 +1316,7 @@ void UModularSynthComponent::SetOscSemitones(int32 OscIndex, float Semitones)
 	Parms.OscIndex = OscIndex;
 	Parms.Semitones = Semitones;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscSemitones"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscSemitones", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscSemitones, Semitones)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1344,7 +1344,7 @@ void UModularSynthComponent::SetOscSync(const bool bIsSynced)
 
 	Parms.bIsSynced = bIsSynced;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscSync"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscSync", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscSync, bIsSynced)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1374,7 +1374,7 @@ void UModularSynthComponent::SetOscType(int32 OscIndex, ESynth1OscType OscType)
 	Parms.OscIndex = OscIndex;
 	Parms.OscType = OscType;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscType"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetOscType", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetOscType, OscType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1402,7 +1402,7 @@ void UModularSynthComponent::SetPan(float Pan)
 
 	Parms.Pan = Pan;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetPan"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetPan", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetPan, Pan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1430,7 +1430,7 @@ void UModularSynthComponent::SetPitchBend(float PitchBend)
 
 	Parms.PitchBend = PitchBend;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetPitchBend"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetPitchBend", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetPitchBend, PitchBend)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1458,7 +1458,7 @@ void UModularSynthComponent::SetPortamento(float Portamento)
 
 	Parms.Portamento = Portamento;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetPortamento"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetPortamento", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetPortamento, Portamento)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1486,7 +1486,7 @@ void UModularSynthComponent::SetReleaseTime(float ReleaseTimeMsec)
 
 	Parms.ReleaseTimeMsec = ReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetReleaseTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetReleaseTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetReleaseTime, ReleaseTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1514,7 +1514,7 @@ void UModularSynthComponent::SetSpread(float Spread)
 
 	Parms.Spread = Spread;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetSpread"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetSpread", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetSpread, Spread)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1542,7 +1542,7 @@ void UModularSynthComponent::SetStereoDelayFeedback(float DelayFeedback)
 
 	Parms.DelayFeedback = DelayFeedback;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayFeedback"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayFeedback", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetStereoDelayFeedback, DelayFeedback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1570,7 +1570,7 @@ void UModularSynthComponent::SetStereoDelayIsEnabled(bool StereoDelayEnabled)
 
 	Parms.StereoDelayEnabled = StereoDelayEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayIsEnabled"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayIsEnabled", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetStereoDelayIsEnabled, StereoDelayEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1598,7 +1598,7 @@ void UModularSynthComponent::SetStereoDelayMode(ESynthStereoDelayMode StereoDela
 
 	Parms.StereoDelayMode = StereoDelayMode;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayMode"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayMode", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetStereoDelayMode, StereoDelayMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1626,7 +1626,7 @@ void UModularSynthComponent::SetStereoDelayRatio(float DelayRatio)
 
 	Parms.DelayRatio = DelayRatio;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayRatio"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayRatio", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetStereoDelayRatio, DelayRatio)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1654,7 +1654,7 @@ void UModularSynthComponent::SetStereoDelayTime(float DelayTimeMsec)
 
 	Parms.DelayTimeMsec = DelayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayTime"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayTime", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetStereoDelayTime, DelayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1682,7 +1682,7 @@ void UModularSynthComponent::SetStereoDelayWetlevel(float DelayWetlevel)
 
 	Parms.DelayWetlevel = DelayWetlevel;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayWetlevel"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetStereoDelayWetlevel", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetStereoDelayWetlevel, DelayWetlevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1710,7 +1710,7 @@ void UModularSynthComponent::SetSustainGain(float SustainGain)
 
 	Parms.SustainGain = SustainGain;
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetSustainGain"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetSustainGain", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetSustainGain, SustainGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1738,7 +1738,7 @@ void UModularSynthComponent::SetSynthPreset(const struct FModularSynthPreset& Sy
 
 	Parms.SynthPreset = std::move(SynthPreset);
 
-	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetSynthPreset"))
+	if (InSDKUtils::CanCall(Func, "ModularSynthComponent", "SetSynthPreset", SDK_PARMS_SIZE(Params::ModularSynthComponent_SetSynthPreset, SynthPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1766,7 +1766,7 @@ void USourceEffectBitCrusherPreset::SetBitModulator(const class USoundModulatorB
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetBitModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetBitModulator", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetBitModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1794,7 +1794,7 @@ void USourceEffectBitCrusherPreset::SetBitModulators(const TSet<class USoundModu
 
 	Parms.InModulators = std::move(InModulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetBitModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetBitModulators", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetBitModulators, InModulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1822,7 +1822,7 @@ void USourceEffectBitCrusherPreset::SetBits(float Bits)
 
 	Parms.Bits = Bits;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetBits"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetBits", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetBits, Bits)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1850,7 +1850,7 @@ void USourceEffectBitCrusherPreset::SetModulationSettings(const struct FSourceEf
 
 	Parms.ModulationSettings = std::move(ModulationSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetModulationSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetModulationSettings", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetModulationSettings, ModulationSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1878,7 +1878,7 @@ void USourceEffectBitCrusherPreset::SetSampleRate(float SampleRate)
 
 	Parms.SampleRate = SampleRate;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSampleRate"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSampleRate", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetSampleRate, SampleRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1906,7 +1906,7 @@ void USourceEffectBitCrusherPreset::SetSampleRateModulator(const class USoundMod
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSampleRateModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSampleRateModulator", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetSampleRateModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1934,7 +1934,7 @@ void USourceEffectBitCrusherPreset::SetSampleRateModulators(const TSet<class USo
 
 	Parms.InModulators = std::move(InModulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSampleRateModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSampleRateModulators", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetSampleRateModulators, InModulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1962,7 +1962,7 @@ void USourceEffectBitCrusherPreset::SetSettings(const struct FSourceEffectBitCru
 
 	Parms.Settings_0 = std::move(Settings_0);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectBitCrusherPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectBitCrusherPreset_SetSettings, Settings_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1990,7 +1990,7 @@ void USourceEffectChorusPreset::SetDepth(float Depth)
 
 	Parms.Depth = Depth;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDepth"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDepth", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetDepth, Depth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2018,7 +2018,7 @@ void USourceEffectChorusPreset::SetDepthModulator(const class USoundModulatorBas
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDepthModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDepthModulator", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetDepthModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2046,7 +2046,7 @@ void USourceEffectChorusPreset::SetDepthModulators(const TSet<class USoundModula
 
 	Parms.Modulators = std::move(Modulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDepthModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDepthModulators", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetDepthModulators, Modulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2074,7 +2074,7 @@ void USourceEffectChorusPreset::SetDry(float DryAmount)
 
 	Parms.DryAmount = DryAmount;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDry"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDry", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetDry, DryAmount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2102,7 +2102,7 @@ void USourceEffectChorusPreset::SetDryModulator(const class USoundModulatorBase*
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDryModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDryModulator", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetDryModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2130,7 +2130,7 @@ void USourceEffectChorusPreset::SetDryModulators(const TSet<class USoundModulato
 
 	Parms.Modulators = std::move(Modulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDryModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetDryModulators", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetDryModulators, Modulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2158,7 +2158,7 @@ void USourceEffectChorusPreset::SetFeedback(float Feedback)
 
 	Parms.Feedback = Feedback;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFeedback"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFeedback", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetFeedback, Feedback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2186,7 +2186,7 @@ void USourceEffectChorusPreset::SetFeedbackModulator(const class USoundModulator
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFeedbackModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFeedbackModulator", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetFeedbackModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2214,7 +2214,7 @@ void USourceEffectChorusPreset::SetFeedbackModulators(const TSet<class USoundMod
 
 	Parms.Modulators = std::move(Modulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFeedbackModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFeedbackModulators", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetFeedbackModulators, Modulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2242,7 +2242,7 @@ void USourceEffectChorusPreset::SetFrequency(float Frequency)
 
 	Parms.Frequency = Frequency;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFrequency"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFrequency", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetFrequency, Frequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2270,7 +2270,7 @@ void USourceEffectChorusPreset::SetFrequencyModulator(const class USoundModulato
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFrequencyModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFrequencyModulator", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetFrequencyModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2298,7 +2298,7 @@ void USourceEffectChorusPreset::SetFrequencyModulators(const TSet<class USoundMo
 
 	Parms.Modulators = std::move(Modulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFrequencyModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetFrequencyModulators", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetFrequencyModulators, Modulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2326,7 +2326,7 @@ void USourceEffectChorusPreset::SetModulationSettings(const struct FSourceEffect
 
 	Parms.ModulationSettings = std::move(ModulationSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetModulationSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetModulationSettings", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetModulationSettings, ModulationSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2354,7 +2354,7 @@ void USourceEffectChorusPreset::SetSettings(const struct FSourceEffectChorusBase
 
 	Parms.Settings_0 = std::move(Settings_0);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetSettings, Settings_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2382,7 +2382,7 @@ void USourceEffectChorusPreset::SetSpread(float Spread)
 
 	Parms.Spread = Spread;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSpread"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSpread", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetSpread, Spread)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2410,7 +2410,7 @@ void USourceEffectChorusPreset::SetSpreadModulator(const class USoundModulatorBa
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSpreadModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSpreadModulator", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetSpreadModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2438,7 +2438,7 @@ void USourceEffectChorusPreset::SetSpreadModulators(const TSet<class USoundModul
 
 	Parms.Modulators = std::move(Modulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSpreadModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetSpreadModulators", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetSpreadModulators, Modulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2466,7 +2466,7 @@ void USourceEffectChorusPreset::SetWet(float WetAmount)
 
 	Parms.WetAmount = WetAmount;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetWet"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetWet", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetWet, WetAmount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2494,7 +2494,7 @@ void USourceEffectChorusPreset::SetWetModulator(const class USoundModulatorBase*
 
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetWetModulator"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetWetModulator", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetWetModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2522,7 +2522,7 @@ void USourceEffectChorusPreset::SetWetModulators(const TSet<class USoundModulato
 
 	Parms.Modulators = std::move(Modulators);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetWetModulators"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectChorusPreset", "SetWetModulators", SDK_PARMS_SIZE(Params::SourceEffectChorusPreset_SetWetModulators, Modulators)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2550,7 +2550,7 @@ void USourceEffectConvolutionReverbPreset::SetImpulseResponse(class UAudioImpuls
 
 	Parms.InImpulseResponse = InImpulseResponse;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectConvolutionReverbPreset", "SetImpulseResponse"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectConvolutionReverbPreset", "SetImpulseResponse", SDK_PARMS_SIZE(Params::SourceEffectConvolutionReverbPreset_SetImpulseResponse, InImpulseResponse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2578,7 +2578,7 @@ void USourceEffectConvolutionReverbPreset::SetSettings(const struct FSourceEffec
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectConvolutionReverbPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectConvolutionReverbPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectConvolutionReverbPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2606,7 +2606,7 @@ void USourceEffectDynamicsProcessorPreset::SetSettings(const struct FSourceEffec
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectDynamicsProcessorPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectDynamicsProcessorPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectDynamicsProcessorPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2634,7 +2634,7 @@ void USourceEffectEnvelopeFollowerPreset::RegisterEnvelopeFollowerListener(class
 
 	Parms.EnvelopeFollowerListener = EnvelopeFollowerListener;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectEnvelopeFollowerPreset", "RegisterEnvelopeFollowerListener"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectEnvelopeFollowerPreset", "RegisterEnvelopeFollowerListener", SDK_PARMS_SIZE(Params::SourceEffectEnvelopeFollowerPreset_RegisterEnvelopeFollowerListener, EnvelopeFollowerListener)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2662,7 +2662,7 @@ void USourceEffectEnvelopeFollowerPreset::SetSettings(const struct FSourceEffect
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectEnvelopeFollowerPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectEnvelopeFollowerPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectEnvelopeFollowerPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2690,7 +2690,7 @@ void USourceEffectEnvelopeFollowerPreset::UnregisterEnvelopeFollowerListener(cla
 
 	Parms.EnvelopeFollowerListener = EnvelopeFollowerListener;
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectEnvelopeFollowerPreset", "UnregisterEnvelopeFollowerListener"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectEnvelopeFollowerPreset", "UnregisterEnvelopeFollowerListener", SDK_PARMS_SIZE(Params::SourceEffectEnvelopeFollowerPreset_UnregisterEnvelopeFollowerListener, EnvelopeFollowerListener)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2718,7 +2718,7 @@ void USourceEffectEQPreset::SetSettings(const struct FSourceEffectEQSettings& In
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectEQPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectEQPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectEQPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2746,7 +2746,7 @@ void USourceEffectFilterPreset::SetSettings(const struct FSourceEffectFilterSett
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectFilterPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectFilterPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectFilterPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2774,7 +2774,7 @@ void USourceEffectFoldbackDistortionPreset::SetSettings(const struct FSourceEffe
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectFoldbackDistortionPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectFoldbackDistortionPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectFoldbackDistortionPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2802,7 +2802,7 @@ void USourceEffectMidSideSpreaderPreset::SetSettings(const struct FSourceEffectM
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectMidSideSpreaderPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectMidSideSpreaderPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectMidSideSpreaderPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2830,7 +2830,7 @@ void USourceEffectMotionFilterPreset::SetSettings(const struct FSourceEffectMoti
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectMotionFilterPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectMotionFilterPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectMotionFilterPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2858,7 +2858,7 @@ void USourceEffectPannerPreset::SetSettings(const struct FSourceEffectPannerSett
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectPannerPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectPannerPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectPannerPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2886,7 +2886,7 @@ void USourceEffectPhaserPreset::SetSettings(const struct FSourceEffectPhaserSett
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectPhaserPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectPhaserPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectPhaserPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2914,7 +2914,7 @@ void USourceEffectRingModulationPreset::SetSettings(const struct FSourceEffectRi
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectRingModulationPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectRingModulationPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectRingModulationPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2942,7 +2942,7 @@ void USourceEffectSimpleDelayPreset::SetSettings(const struct FSourceEffectSimpl
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectSimpleDelayPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectSimpleDelayPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectSimpleDelayPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2970,7 +2970,7 @@ void USourceEffectStereoDelayPreset::SetSettings(const struct FSourceEffectStere
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectStereoDelayPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectStereoDelayPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectStereoDelayPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2998,7 +2998,7 @@ void USourceEffectWaveShaperPreset::SetSettings(const struct FSourceEffectWaveSh
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SourceEffectWaveShaperPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SourceEffectWaveShaperPreset", "SetSettings", SDK_PARMS_SIZE(Params::SourceEffectWaveShaperPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3026,7 +3026,7 @@ void USubmixEffectConvolutionReverbPreset::SetImpulseResponse(class UAudioImpuls
 
 	Parms.InImpulseResponse = InImpulseResponse;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectConvolutionReverbPreset", "SetImpulseResponse"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectConvolutionReverbPreset", "SetImpulseResponse", SDK_PARMS_SIZE(Params::SubmixEffectConvolutionReverbPreset_SetImpulseResponse, InImpulseResponse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3054,7 +3054,7 @@ void USubmixEffectConvolutionReverbPreset::SetSettings(const struct FSubmixEffec
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectConvolutionReverbPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectConvolutionReverbPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectConvolutionReverbPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3085,7 +3085,7 @@ struct FSubmixEffectDelaySettings USubmixEffectDelayStatics::SetDelayLength(stru
 	Parms.DelaySettings = std::move(DelaySettings);
 	Parms.DelayLength = DelayLength;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayStatics", "SetDelayLength"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayStatics", "SetDelayLength", SDK_PARMS_SIZE(Params::SubmixEffectDelayStatics_SetDelayLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3120,7 +3120,7 @@ struct FSubmixEffectDelaySettings USubmixEffectDelayStatics::SetInterpolationTim
 	Parms.DelaySettings = std::move(DelaySettings);
 	Parms.InterpolationTime = InterpolationTime;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayStatics", "SetInterpolationTime"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayStatics", "SetInterpolationTime", SDK_PARMS_SIZE(Params::SubmixEffectDelayStatics_SetInterpolationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3155,7 +3155,7 @@ struct FSubmixEffectDelaySettings USubmixEffectDelayStatics::SetMaximumDelayLeng
 	Parms.DelaySettings = std::move(DelaySettings);
 	Parms.MaximumDelayLength = MaximumDelayLength;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayStatics", "SetMaximumDelayLength"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayStatics", "SetMaximumDelayLength", SDK_PARMS_SIZE(Params::SubmixEffectDelayStatics_SetMaximumDelayLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3187,7 +3187,7 @@ void USubmixEffectDelayPreset::SetDefaultSettings(const struct FSubmixEffectDela
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetDefaultSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetDefaultSettings", SDK_PARMS_SIZE(Params::SubmixEffectDelayPreset_SetDefaultSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3215,7 +3215,7 @@ void USubmixEffectDelayPreset::SetDelay(float Length)
 
 	Parms.Length = Length;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetDelay"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetDelay", SDK_PARMS_SIZE(Params::SubmixEffectDelayPreset_SetDelay, Length)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3243,7 +3243,7 @@ void USubmixEffectDelayPreset::SetInterpolationTime(float Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetInterpolationTime"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetInterpolationTime", SDK_PARMS_SIZE(Params::SubmixEffectDelayPreset_SetInterpolationTime, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3271,7 +3271,7 @@ void USubmixEffectDelayPreset::SetSettings(const struct FSubmixEffectDelaySettin
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectDelayPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3297,7 +3297,7 @@ float USubmixEffectDelayPreset::GetMaxDelayInMilliseconds() const
 
 	Params::SubmixEffectDelayPreset_GetMaxDelayInMilliseconds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "GetMaxDelayInMilliseconds"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDelayPreset", "GetMaxDelayInMilliseconds", SDK_PARMS_SIZE(Params::SubmixEffectDelayPreset_GetMaxDelayInMilliseconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3327,7 +3327,7 @@ void USubmixEffectFilterPreset::SetFilterAlgorithm(ESubmixFilterAlgorithm InAlgo
 
 	Parms.InAlgorithm = InAlgorithm;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterAlgorithm"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterAlgorithm", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetFilterAlgorithm, InAlgorithm)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3355,7 +3355,7 @@ void USubmixEffectFilterPreset::SetFilterCutoffFrequency(float InFrequency)
 
 	Parms.InFrequency = InFrequency;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterCutoffFrequency"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterCutoffFrequency", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetFilterCutoffFrequency, InFrequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3383,7 +3383,7 @@ void USubmixEffectFilterPreset::SetFilterCutoffFrequencyMod(float InFrequency)
 
 	Parms.InFrequency = InFrequency;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterCutoffFrequencyMod"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterCutoffFrequencyMod", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetFilterCutoffFrequencyMod, InFrequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3411,7 +3411,7 @@ void USubmixEffectFilterPreset::SetFilterQ(float InQ)
 
 	Parms.InQ = InQ;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterQ"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterQ", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetFilterQ, InQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3439,7 +3439,7 @@ void USubmixEffectFilterPreset::SetFilterQMod(float InQ)
 
 	Parms.InQ = InQ;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterQMod"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterQMod", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetFilterQMod, InQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3467,7 +3467,7 @@ void USubmixEffectFilterPreset::SetFilterType(ESubmixFilterType InType)
 
 	Parms.InType = InType;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterType"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetFilterType", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetFilterType, InType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3495,7 +3495,7 @@ void USubmixEffectFilterPreset::SetSettings(const struct FSubmixEffectFilterSett
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFilterPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectFilterPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3523,7 +3523,7 @@ void USubmixEffectFlexiverbPreset::SetSettings(const struct FSubmixEffectFlexive
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectFlexiverbPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectFlexiverbPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectFlexiverbPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3545,7 +3545,7 @@ void USubmixEffectMultibandCompressorPreset::ResetKey()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SubmixEffectMultibandCompressorPreset", "ResetKey");
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "ResetKey"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "ResetKey", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3573,7 +3573,7 @@ void USubmixEffectMultibandCompressorPreset::SetAudioBus(class UAudioBus* AudioB
 
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "SetAudioBus"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "SetAudioBus", SDK_PARMS_SIZE(Params::SubmixEffectMultibandCompressorPreset_SetAudioBus, AudioBus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3601,7 +3601,7 @@ void USubmixEffectMultibandCompressorPreset::SetExternalSubmix(class USoundSubmi
 
 	Parms.Submix = Submix;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "SetExternalSubmix"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "SetExternalSubmix", SDK_PARMS_SIZE(Params::SubmixEffectMultibandCompressorPreset_SetExternalSubmix, Submix)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3629,7 +3629,7 @@ void USubmixEffectMultibandCompressorPreset::SetSettings(const struct FSubmixEff
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectMultibandCompressorPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectMultibandCompressorPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3657,7 +3657,7 @@ void USubmixEffectStereoDelayPreset::SetSettings(const struct FSubmixEffectStere
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectStereoDelayPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectStereoDelayPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectStereoDelayPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3685,7 +3685,7 @@ void USubmixEffectStereoToQuadPreset::SetSettings(const struct FSubmixEffectSter
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectStereoToQuadPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectStereoToQuadPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectStereoToQuadPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3711,7 +3711,7 @@ void USubmixEffectTapDelayPreset::AddTap(int32* TapId)
 
 	Params::SubmixEffectTapDelayPreset_AddTap Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "AddTap"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "AddTap", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_AddTap, TapId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3740,7 +3740,7 @@ float USubmixEffectTapDelayPreset::GetMaxDelayInMilliseconds()
 
 	Params::SubmixEffectTapDelayPreset_GetMaxDelayInMilliseconds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "GetMaxDelayInMilliseconds"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "GetMaxDelayInMilliseconds", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_GetMaxDelayInMilliseconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3771,7 +3771,7 @@ void USubmixEffectTapDelayPreset::GetTap(int32 TapId, struct FTapDelayInfo* TapI
 
 	Parms.TapId = TapId;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "GetTap"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "GetTap", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_GetTap, TapInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3800,7 +3800,7 @@ void USubmixEffectTapDelayPreset::GetTapIds(TArray<int32>* TapIds)
 
 	Params::SubmixEffectTapDelayPreset_GetTapIds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "GetTapIds"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "GetTapIds", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_GetTapIds, TapIds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3831,7 +3831,7 @@ void USubmixEffectTapDelayPreset::RemoveTap(int32 TapId)
 
 	Parms.TapId = TapId;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "RemoveTap"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "RemoveTap", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_RemoveTap, TapId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3859,7 +3859,7 @@ void USubmixEffectTapDelayPreset::SetInterpolationTime(float Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "SetInterpolationTime"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "SetInterpolationTime", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_SetInterpolationTime, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3887,7 +3887,7 @@ void USubmixEffectTapDelayPreset::SetSettings(const struct FSubmixEffectTapDelay
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3917,7 +3917,7 @@ void USubmixEffectTapDelayPreset::SetTap(int32 TapId, const struct FTapDelayInfo
 	Parms.TapId = TapId;
 	Parms.TapInfo = std::move(TapInfo);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "SetTap"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectTapDelayPreset", "SetTap", SDK_PARMS_SIZE(Params::SubmixEffectTapDelayPreset_SetTap, TapInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3947,7 +3947,7 @@ void UGranularSynth::NoteOff(const float Note, const bool bKill)
 	Parms.Note = Note;
 	Parms.bKill = bKill;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "NoteOff"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "NoteOff", SDK_PARMS_SIZE(Params::GranularSynth_NoteOff, bKill)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3979,7 +3979,7 @@ void UGranularSynth::NoteOn(const float Note, const int32 Velocity, const float 
 	Parms.Velocity = Velocity;
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "NoteOn"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "NoteOn", SDK_PARMS_SIZE(Params::GranularSynth_NoteOn, Duration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4007,7 +4007,7 @@ void UGranularSynth::SetAttackTime(const float AttackTimeMsec)
 
 	Parms.AttackTimeMsec = AttackTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetAttackTime"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetAttackTime", SDK_PARMS_SIZE(Params::GranularSynth_SetAttackTime, AttackTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4035,7 +4035,7 @@ void UGranularSynth::SetDecayTime(const float DecayTimeMsec)
 
 	Parms.DecayTimeMsec = DecayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetDecayTime"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetDecayTime", SDK_PARMS_SIZE(Params::GranularSynth_SetDecayTime, DecayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4065,7 +4065,7 @@ void UGranularSynth::SetGrainDuration(const float BaseDurationMsec, const struct
 	Parms.BaseDurationMsec = BaseDurationMsec;
 	Parms.DurationRange = std::move(DurationRange);
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainDuration"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainDuration", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainDuration, DurationRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4093,7 +4093,7 @@ void UGranularSynth::SetGrainEnvelopeType(const EGranularSynthEnvelopeType Envel
 
 	Parms.EnvelopeType = EnvelopeType;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainEnvelopeType"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainEnvelopeType", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainEnvelopeType, EnvelopeType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4123,7 +4123,7 @@ void UGranularSynth::SetGrainPan(const float BasePan, const struct FVector2D& Pa
 	Parms.BasePan = BasePan;
 	Parms.PanRange = std::move(PanRange);
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainPan"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainPan", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainPan, PanRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4153,7 +4153,7 @@ void UGranularSynth::SetGrainPitch(const float BasePitch, const struct FVector2D
 	Parms.BasePitch = BasePitch;
 	Parms.PitchRange = std::move(PitchRange);
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainPitch"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainPitch", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainPitch, PitchRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4181,7 +4181,7 @@ void UGranularSynth::SetGrainProbability(const float InGrainProbability)
 
 	Parms.InGrainProbability = InGrainProbability;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainProbability"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainProbability", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainProbability, InGrainProbability)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4209,7 +4209,7 @@ void UGranularSynth::SetGrainsPerSecond(const float InGrainsPerSecond)
 
 	Parms.InGrainsPerSecond = InGrainsPerSecond;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainsPerSecond"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainsPerSecond", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainsPerSecond, InGrainsPerSecond)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4239,7 +4239,7 @@ void UGranularSynth::SetGrainVolume(const float BaseVolume, const struct FVector
 	Parms.BaseVolume = BaseVolume;
 	Parms.VolumeRange = std::move(VolumeRange);
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainVolume"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetGrainVolume", SDK_PARMS_SIZE(Params::GranularSynth_SetGrainVolume, VolumeRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4267,7 +4267,7 @@ void UGranularSynth::SetPlaybackSpeed(const float InPlayheadRate)
 
 	Parms.InPlayheadRate = InPlayheadRate;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetPlaybackSpeed"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetPlaybackSpeed", SDK_PARMS_SIZE(Params::GranularSynth_SetPlaybackSpeed, InPlayheadRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4299,7 +4299,7 @@ void UGranularSynth::SetPlayheadTime(const float InPositionSec, const float Lerp
 	Parms.LerpTimeSec = LerpTimeSec;
 	Parms.SeekType = SeekType;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetPlayheadTime"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetPlayheadTime", SDK_PARMS_SIZE(Params::GranularSynth_SetPlayheadTime, SeekType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4327,7 +4327,7 @@ void UGranularSynth::SetReleaseTimeMsec(const float ReleaseTimeMsec)
 
 	Parms.ReleaseTimeMsec = ReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetReleaseTimeMsec"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetReleaseTimeMsec", SDK_PARMS_SIZE(Params::GranularSynth_SetReleaseTimeMsec, ReleaseTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4355,7 +4355,7 @@ void UGranularSynth::SetScrubMode(const bool bScrubMode)
 
 	Parms.bScrubMode = bScrubMode;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetScrubMode"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetScrubMode", SDK_PARMS_SIZE(Params::GranularSynth_SetScrubMode, bScrubMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4383,7 +4383,7 @@ void UGranularSynth::SetSoundWave(class USoundWave* InSoundWave)
 
 	Parms.InSoundWave = InSoundWave;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetSoundWave"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetSoundWave", SDK_PARMS_SIZE(Params::GranularSynth_SetSoundWave, InSoundWave)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4411,7 +4411,7 @@ void UGranularSynth::SetSustainGain(const float SustainGain)
 
 	Parms.SustainGain = SustainGain;
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetSustainGain"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "SetSustainGain", SDK_PARMS_SIZE(Params::GranularSynth_SetSustainGain, SustainGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4437,7 +4437,7 @@ float UGranularSynth::GetCurrentPlayheadTime() const
 
 	Params::GranularSynth_GetCurrentPlayheadTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "GetCurrentPlayheadTime"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "GetCurrentPlayheadTime", SDK_PARMS_SIZE(Params::GranularSynth_GetCurrentPlayheadTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4465,7 +4465,7 @@ float UGranularSynth::GetSampleDuration() const
 
 	Params::GranularSynth_GetSampleDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "GetSampleDuration"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "GetSampleDuration", SDK_PARMS_SIZE(Params::GranularSynth_GetSampleDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4493,7 +4493,7 @@ bool UGranularSynth::IsLoaded() const
 
 	Params::GranularSynth_IsLoaded Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GranularSynth", "IsLoaded"))
+	if (InSDKUtils::CanCall(Func, "GranularSynth", "IsLoaded", SDK_PARMS_SIZE(Params::GranularSynth_IsLoaded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4524,7 +4524,7 @@ float USynthComponentMonoWaveTable::GetCurveTangent(int32 TableIndex)
 
 	Parms.TableIndex = TableIndex;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetCurveTangent"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetCurveTangent", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_GetCurveTangent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4552,7 +4552,7 @@ int32 USynthComponentMonoWaveTable::GetNumTableEntries()
 
 	Params::SynthComponentMonoWaveTable_GetNumTableEntries Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetNumTableEntries"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetNumTableEntries", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_GetNumTableEntries, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4582,7 +4582,7 @@ void USynthComponentMonoWaveTable::NoteOff(const float InMidiNote)
 
 	Parms.InMidiNote = InMidiNote;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "NoteOff"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "NoteOff", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_NoteOff, InMidiNote)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4612,7 +4612,7 @@ void USynthComponentMonoWaveTable::NoteOn(const float InMidiNote, const float In
 	Parms.InMidiNote = InMidiNote;
 	Parms.InVelocity = InVelocity;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "NoteOn"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "NoteOn", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_NoteOn, InVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4634,7 +4634,7 @@ void USynthComponentMonoWaveTable::RefreshAllWaveTables()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SynthComponentMonoWaveTable", "RefreshAllWaveTables");
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "RefreshAllWaveTables"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "RefreshAllWaveTables", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4662,7 +4662,7 @@ void USynthComponentMonoWaveTable::RefreshWaveTable(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "RefreshWaveTable"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "RefreshWaveTable", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_RefreshWaveTable, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4690,7 +4690,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeAttackTime(const float InAttack
 
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeAttackTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeAttackTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeAttackTime, InAttackTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4718,7 +4718,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeBiasDepth(const float InDepth)
 
 	Parms.InDepth = InDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeBiasDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeBiasDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeBiasDepth, InDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4746,7 +4746,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeBiasInvert(const bool bInBiasIn
 
 	Parms.bInBiasInvert = bInBiasInvert;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeBiasInvert"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeBiasInvert", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeBiasInvert, bInBiasInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4774,7 +4774,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeDecayTime(const float InDecayTi
 
 	Parms.InDecayTimeMsec = InDecayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeDecayTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeDecayTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeDecayTime, InDecayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4802,7 +4802,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeDepth(const float InDepth)
 
 	Parms.InDepth = InDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeDepth, InDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4830,7 +4830,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeInvert(const bool bInInvert)
 
 	Parms.bInInvert = bInInvert;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeInvert"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeInvert", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeInvert, bInInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4858,7 +4858,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeReleaseTime(const float InRelea
 
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeReleaseTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeReleaseTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeReleaseTime, InReleaseTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4886,7 +4886,7 @@ void USynthComponentMonoWaveTable::SetAmpEnvelopeSustainGain(const float InSusta
 
 	Parms.InSustainGain = InSustainGain;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeSustainGain"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetAmpEnvelopeSustainGain", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetAmpEnvelopeSustainGain, InSustainGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4917,7 +4917,7 @@ bool USynthComponentMonoWaveTable::SetCurveInterpolationType(ECurveInterpolation
 	Parms.InterpolationType = InterpolationType;
 	Parms.TableIndex = TableIndex;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetCurveInterpolationType"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetCurveInterpolationType", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetCurveInterpolationType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4950,7 +4950,7 @@ bool USynthComponentMonoWaveTable::SetCurveTangent(int32 TableIndex, float InNew
 	Parms.TableIndex = TableIndex;
 	Parms.InNewTangent = InNewTangent;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetCurveTangent"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetCurveTangent", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetCurveTangent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4985,7 +4985,7 @@ bool USynthComponentMonoWaveTable::SetCurveValue(int32 TableIndex, int32 Keyfram
 	Parms.KeyframeIndex = KeyframeIndex;
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetCurveValue"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetCurveValue", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetCurveValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5015,7 +5015,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeAttackTime(const float InAtt
 
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeAttackTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeAttackTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeAttackTime, InAttackTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5043,7 +5043,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeBiasDepth(const float InDept
 
 	Parms.InDepth = InDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeBiasDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeBiasDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeBiasDepth, InDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5071,7 +5071,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeBiasInvert(const bool bInBia
 
 	Parms.bInBiasInvert = bInBiasInvert;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeBiasInvert"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeBiasInvert", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeBiasInvert, bInBiasInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5099,7 +5099,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeDepth(const float InDepth)
 
 	Parms.InDepth = InDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeDepth, InDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5127,7 +5127,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeInvert(const bool bInInvert)
 
 	Parms.bInInvert = bInInvert;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeInvert"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeInvert", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeInvert, bInInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5155,7 +5155,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopenDecayTime(const float InDec
 
 	Parms.InDecayTimeMsec = InDecayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopenDecayTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopenDecayTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopenDecayTime, InDecayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5183,7 +5183,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeReleaseTime(const float InRe
 
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeReleaseTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeReleaseTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeReleaseTime, InReleaseTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5211,7 +5211,7 @@ void USynthComponentMonoWaveTable::SetFilterEnvelopeSustainGain(const float InSu
 
 	Parms.InSustainGain = InSustainGain;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeSustainGain"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFilterEnvelopeSustainGain", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFilterEnvelopeSustainGain, InSustainGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5239,7 +5239,7 @@ void USynthComponentMonoWaveTable::SetFrequency(const float FrequencyHz)
 
 	Parms.FrequencyHz = FrequencyHz;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFrequency"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFrequency", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFrequency, FrequencyHz)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5267,7 +5267,7 @@ void USynthComponentMonoWaveTable::SetFrequencyPitchBend(const float FrequencyOf
 
 	Parms.FrequencyOffsetCents = FrequencyOffsetCents;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFrequencyPitchBend"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFrequencyPitchBend", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFrequencyPitchBend, FrequencyOffsetCents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5295,7 +5295,7 @@ void USynthComponentMonoWaveTable::SetFrequencyWithMidiNote(const float InMidiNo
 
 	Parms.InMidiNote = InMidiNote;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFrequencyWithMidiNote"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetFrequencyWithMidiNote", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetFrequencyWithMidiNote, InMidiNote)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5323,7 +5323,7 @@ void USynthComponentMonoWaveTable::SetLowPassFilterResonance(float InNewQ)
 
 	Parms.InNewQ = InNewQ;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetLowPassFilterResonance"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetLowPassFilterResonance", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetLowPassFilterResonance, InNewQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5351,7 +5351,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeAttackTime(const float InA
 
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeAttackTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeAttackTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeAttackTime, InAttackTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5379,7 +5379,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeBiasDepth(const float InDe
 
 	Parms.InDepth = InDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeBiasDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeBiasDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeBiasDepth, InDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5407,7 +5407,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeBiasInvert(const bool bInB
 
 	Parms.bInBiasInvert = bInBiasInvert;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeBiasInvert"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeBiasInvert", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeBiasInvert, bInBiasInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5435,7 +5435,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeDecayTime(const float InDe
 
 	Parms.InDecayTimeMsec = InDecayTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeDecayTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeDecayTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeDecayTime, InDecayTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5463,7 +5463,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeDepth(const float InDepth)
 
 	Parms.InDepth = InDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeDepth, InDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5491,7 +5491,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeInvert(const bool bInInver
 
 	Parms.bInInvert = bInInvert;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeInvert"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeInvert", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeInvert, bInInvert)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5519,7 +5519,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeReleaseTime(const float In
 
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeReleaseTime"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeReleaseTime", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeReleaseTime, InReleaseTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5547,7 +5547,7 @@ void USynthComponentMonoWaveTable::SetPositionEnvelopeSustainGain(const float In
 
 	Parms.InSustainGain = InSustainGain;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeSustainGain"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPositionEnvelopeSustainGain", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPositionEnvelopeSustainGain, InSustainGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5575,7 +5575,7 @@ void USynthComponentMonoWaveTable::SetPosLfoDepth(const float InLfoDepth)
 
 	Parms.InLfoDepth = InLfoDepth;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPosLfoDepth"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPosLfoDepth", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPosLfoDepth, InLfoDepth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5603,7 +5603,7 @@ void USynthComponentMonoWaveTable::SetPosLfoFrequency(const float InLfoFrequency
 
 	Parms.InLfoFrequency = InLfoFrequency;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPosLfoFrequency"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPosLfoFrequency", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPosLfoFrequency, InLfoFrequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5631,7 +5631,7 @@ void USynthComponentMonoWaveTable::SetPosLfoType(const ESynthLFOType InLfoType)
 
 	Parms.InLfoType = InLfoType;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPosLfoType"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetPosLfoType", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetPosLfoType, InLfoType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5659,7 +5659,7 @@ void USynthComponentMonoWaveTable::SetSustainPedalState(bool InSustainPedalState
 
 	Parms.InSustainPedalState = InSustainPedalState;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetSustainPedalState"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetSustainPedalState", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetSustainPedalState, InSustainPedalState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5687,7 +5687,7 @@ void USynthComponentMonoWaveTable::SetWaveTablePosition(float InPosition)
 
 	Parms.InPosition = InPosition;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetWaveTablePosition"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "SetWaveTablePosition", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_SetWaveTablePosition, InPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5716,7 +5716,7 @@ TArray<float> USynthComponentMonoWaveTable::GetKeyFrameValuesForTable(float Tabl
 
 	Parms.TableIndex = TableIndex;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetKeyFrameValuesForTable"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetKeyFrameValuesForTable", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_GetKeyFrameValuesForTable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5744,7 +5744,7 @@ int32 USynthComponentMonoWaveTable::GetMaxTableIndex() const
 
 	Params::SynthComponentMonoWaveTable_GetMaxTableIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetMaxTableIndex"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentMonoWaveTable", "GetMaxTableIndex", SDK_PARMS_SIZE(Params::SynthComponentMonoWaveTable_GetMaxTableIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5774,7 +5774,7 @@ void USynthComponentToneGenerator::SetFrequency(float InFrequency)
 
 	Parms.InFrequency = InFrequency;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentToneGenerator", "SetFrequency"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentToneGenerator", "SetFrequency", SDK_PARMS_SIZE(Params::SynthComponentToneGenerator_SetFrequency, InFrequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5802,7 +5802,7 @@ void USynthComponentToneGenerator::SetVolume(float InVolume)
 
 	Parms.InVolume = InVolume;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponentToneGenerator", "SetVolume"))
+	if (InSDKUtils::CanCall(Func, "SynthComponentToneGenerator", "SetVolume", SDK_PARMS_SIZE(Params::SynthComponentToneGenerator_SetVolume, InVolume)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5834,7 +5834,7 @@ void USynthSamplePlayer::SeekToTime(float TimeSec, ESamplePlayerSeekType SeekTyp
 	Parms.SeekType = SeekType;
 	Parms.bWrap = bWrap;
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SeekToTime"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SeekToTime", SDK_PARMS_SIZE(Params::SynthSamplePlayer_SeekToTime, bWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5864,7 +5864,7 @@ void USynthSamplePlayer::SetPitch(float InPitch, float TimeSec)
 	Parms.InPitch = InPitch;
 	Parms.TimeSec = TimeSec;
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetPitch"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetPitch", SDK_PARMS_SIZE(Params::SynthSamplePlayer_SetPitch, TimeSec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5892,7 +5892,7 @@ void USynthSamplePlayer::SetScrubMode(bool bScrubMode)
 
 	Parms.bScrubMode = bScrubMode;
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetScrubMode"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetScrubMode", SDK_PARMS_SIZE(Params::SynthSamplePlayer_SetScrubMode, bScrubMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5920,7 +5920,7 @@ void USynthSamplePlayer::SetScrubTimeWidth(float InScrubTimeWidthSec)
 
 	Parms.InScrubTimeWidthSec = InScrubTimeWidthSec;
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetScrubTimeWidth"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetScrubTimeWidth", SDK_PARMS_SIZE(Params::SynthSamplePlayer_SetScrubTimeWidth, InScrubTimeWidthSec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5948,7 +5948,7 @@ void USynthSamplePlayer::SetSoundWave(class USoundWave* InSoundWave)
 
 	Parms.InSoundWave = InSoundWave;
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetSoundWave"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "SetSoundWave", SDK_PARMS_SIZE(Params::SynthSamplePlayer_SetSoundWave, InSoundWave)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5974,7 +5974,7 @@ float USynthSamplePlayer::GetCurrentPlaybackProgressPercent() const
 
 	Params::SynthSamplePlayer_GetCurrentPlaybackProgressPercent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "GetCurrentPlaybackProgressPercent"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "GetCurrentPlaybackProgressPercent", SDK_PARMS_SIZE(Params::SynthSamplePlayer_GetCurrentPlaybackProgressPercent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6002,7 +6002,7 @@ float USynthSamplePlayer::GetCurrentPlaybackProgressTime() const
 
 	Params::SynthSamplePlayer_GetCurrentPlaybackProgressTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "GetCurrentPlaybackProgressTime"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "GetCurrentPlaybackProgressTime", SDK_PARMS_SIZE(Params::SynthSamplePlayer_GetCurrentPlaybackProgressTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6030,7 +6030,7 @@ float USynthSamplePlayer::GetSampleDuration() const
 
 	Params::SynthSamplePlayer_GetSampleDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "GetSampleDuration"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "GetSampleDuration", SDK_PARMS_SIZE(Params::SynthSamplePlayer_GetSampleDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6058,7 +6058,7 @@ bool USynthSamplePlayer::IsLoaded() const
 
 	Params::SynthSamplePlayer_IsLoaded Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "IsLoaded"))
+	if (InSDKUtils::CanCall(Func, "SynthSamplePlayer", "IsLoaded", SDK_PARMS_SIZE(Params::SynthSamplePlayer_IsLoaded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6097,7 +6097,7 @@ float USynthesisUtilitiesBlueprintFunctionLibrary::GetLinearFrequency(float InLo
 	Parms.InRangeMin = InRangeMin;
 	Parms.InRangeMax = InRangeMax;
 
-	if (InSDKUtils::CanCall(Func, "SynthesisUtilitiesBlueprintFunctionLibrary", "GetLinearFrequency"))
+	if (InSDKUtils::CanCall(Func, "SynthesisUtilitiesBlueprintFunctionLibrary", "GetLinearFrequency", SDK_PARMS_SIZE(Params::SynthesisUtilitiesBlueprintFunctionLibrary_GetLinearFrequency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6136,7 +6136,7 @@ float USynthesisUtilitiesBlueprintFunctionLibrary::GetLogFrequency(float InLinea
 	Parms.InRangeMin = InRangeMin;
 	Parms.InRangeMax = InRangeMax;
 
-	if (InSDKUtils::CanCall(Func, "SynthesisUtilitiesBlueprintFunctionLibrary", "GetLogFrequency"))
+	if (InSDKUtils::CanCall(Func, "SynthesisUtilitiesBlueprintFunctionLibrary", "GetLogFrequency", SDK_PARMS_SIZE(Params::SynthesisUtilitiesBlueprintFunctionLibrary_GetLogFrequency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6166,7 +6166,7 @@ void USynth2DSlider::SetIndentHandle(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetIndentHandle"))
+	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetIndentHandle", SDK_PARMS_SIZE(Params::Synth2DSlider_SetIndentHandle, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6194,7 +6194,7 @@ void USynth2DSlider::SetLocked(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetLocked"))
+	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetLocked", SDK_PARMS_SIZE(Params::Synth2DSlider_SetLocked, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6222,7 +6222,7 @@ void USynth2DSlider::SetSliderHandleColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetSliderHandleColor"))
+	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetSliderHandleColor", SDK_PARMS_SIZE(Params::Synth2DSlider_SetSliderHandleColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6250,7 +6250,7 @@ void USynth2DSlider::SetStepSize(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetStepSize"))
+	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetStepSize", SDK_PARMS_SIZE(Params::Synth2DSlider_SetStepSize, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6278,7 +6278,7 @@ void USynth2DSlider::SetValue(const struct FVector2D& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "SetValue", SDK_PARMS_SIZE(Params::Synth2DSlider_SetValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6304,7 +6304,7 @@ struct FVector2D USynth2DSlider::GetValue() const
 
 	Params::Synth2DSlider_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "Synth2DSlider", "GetValue", SDK_PARMS_SIZE(Params::Synth2DSlider_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6334,7 +6334,7 @@ void USynthKnob::SetLocked(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "SynthKnob", "SetLocked"))
+	if (InSDKUtils::CanCall(Func, "SynthKnob", "SetLocked", SDK_PARMS_SIZE(Params::SynthKnob_SetLocked, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6362,7 +6362,7 @@ void USynthKnob::SetStepSize(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "SynthKnob", "SetStepSize"))
+	if (InSDKUtils::CanCall(Func, "SynthKnob", "SetStepSize", SDK_PARMS_SIZE(Params::SynthKnob_SetStepSize, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6390,7 +6390,7 @@ void USynthKnob::SetValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "SynthKnob", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "SynthKnob", "SetValue", SDK_PARMS_SIZE(Params::SynthKnob_SetValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6416,7 +6416,7 @@ float USynthKnob::GetValue() const
 
 	Params::SynthKnob_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthKnob", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "SynthKnob", "GetValue", SDK_PARMS_SIZE(Params::SynthKnob_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void UWBP_InventoryOutSlot_C::ExecuteUbergraph_WBP_InventoryOutSlot(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "ExecuteUbergraph_WBP_InventoryOutSlot"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "ExecuteUbergraph_WBP_InventoryOutSlot", SDK_PARMS_SIZE(Params::WBP_InventoryOutSlot_C_ExecuteUbergraph_WBP_InventoryOutSlot, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_InventoryOutSlot_C::HideFullStackIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideFullStackIcon", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "HideFullStackIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "HideFullStackIcon", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UWBP_InventoryOutSlot_C::SetBackgroundColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "SetBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "SetBackgroundColor", SDK_PARMS_SIZE(Params::WBP_InventoryOutSlot_C_SetBackgroundColor, InColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_InventoryOutSlot_C::SetDefaultBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultBrush", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "SetDefaultBrush"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "SetDefaultBrush", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void UWBP_InventoryOutSlot_C::SetSlotSize(const struct FVector2D& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "SetSlotSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "SetSlotSize", SDK_PARMS_SIZE(Params::WBP_InventoryOutSlot_C_SetSlotSize, InSize)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -125,7 +125,7 @@ void UWBP_InventoryOutSlot_C::ShowItemNameInIcon(const class FText& InText, bool
 	Parms.InText = std::move(InText);
 	Parms.Show = Show;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "ShowItemNameInIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryOutSlot_C", "ShowItemNameInIcon", SDK_PARMS_SIZE(Params::WBP_InventoryOutSlot_C_ShowItemNameInIcon, Show)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

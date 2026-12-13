@@ -24,7 +24,7 @@ void ABP_MiniExporter_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_MiniExporter_C::Play_whole_sequence()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Play_whole_sequence", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Play_whole_sequence"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Play_whole_sequence", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_MiniExporter_C::Open()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Open"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Open", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_MiniExporter_C::Fire()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Fire", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Fire"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Fire", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_MiniExporter_C::ExecuteUbergraph_BP_MiniExporter(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "ExecuteUbergraph_BP_MiniExporter"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "ExecuteUbergraph_BP_MiniExporter", SDK_PARMS_SIZE(Params::BP_MiniExporter_C_ExecuteUbergraph_BP_MiniExporter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void ABP_MiniExporter_C::Close()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Close", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Close"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Close", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_MiniExporter_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -140,7 +140,7 @@ void ABP_MiniExporter_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArr
 
 	Params::BP_MiniExporter_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_MiniExporter_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_MiniExporter_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

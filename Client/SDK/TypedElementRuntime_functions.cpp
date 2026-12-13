@@ -37,7 +37,7 @@ bool UTypedElementSelectionSetLibrary::DeselectElementsFromList(class UTypedElem
 	Parms.ElementList = std::move(ElementList);
 	Parms.SelectionOptions = std::move(SelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "DeselectElementsFromList"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "DeselectElementsFromList", SDK_PARMS_SIZE(Params::TypedElementSelectionSetLibrary_DeselectElementsFromList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -72,7 +72,7 @@ struct FScriptTypedElementListProxy UTypedElementSelectionSetLibrary::GetNormali
 	Parms.ElementList = std::move(ElementList);
 	Parms.NormalizationOptions = std::move(NormalizationOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "GetNormalizedElementList"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "GetNormalizedElementList", SDK_PARMS_SIZE(Params::TypedElementSelectionSetLibrary_GetNormalizedElementList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -105,7 +105,7 @@ struct FScriptTypedElementListProxy UTypedElementSelectionSetLibrary::GetNormali
 	Parms.SelectionSet = SelectionSet;
 	Parms.NormalizationOptions = std::move(NormalizationOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "GetNormalizedSelection"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "GetNormalizedSelection", SDK_PARMS_SIZE(Params::TypedElementSelectionSetLibrary_GetNormalizedSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -140,7 +140,7 @@ bool UTypedElementSelectionSetLibrary::SelectElementsFromList(class UTypedElemen
 	Parms.ElementList = std::move(ElementList);
 	Parms.SelectionOptions = std::move(SelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "SelectElementsFromList"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "SelectElementsFromList", SDK_PARMS_SIZE(Params::TypedElementSelectionSetLibrary_SelectElementsFromList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ bool UTypedElementSelectionSetLibrary::SetSelectionFromList(class UTypedElementS
 	Parms.ElementList = std::move(ElementList);
 	Parms.SelectionOptions = std::move(SelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "SetSelectionFromList"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "SetSelectionFromList", SDK_PARMS_SIZE(Params::TypedElementSelectionSetLibrary_SetSelectionFromList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -206,7 +206,7 @@ bool UTypedElementSelectionSet::ClearSelection(const struct FTypedElementSelecti
 
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "ClearSelection"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "ClearSelection", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_ClearSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ bool UTypedElementSelectionSet::DeselectElement(const struct FScriptTypedElement
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "DeselectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "DeselectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_DeselectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -272,7 +272,7 @@ bool UTypedElementSelectionSet::DeselectElements(const TArray<struct FScriptType
 	Parms.InElementHandles = std::move(InElementHandles);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "DeselectElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "DeselectElements", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_DeselectElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -302,7 +302,7 @@ void UTypedElementSelectionSet::RestoreSelectionState(const struct FTypedElement
 
 	Parms.InSelectionState = std::move(InSelectionState);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "RestoreSelectionState"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "RestoreSelectionState", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_RestoreSelectionState, InSelectionState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -333,7 +333,7 @@ bool UTypedElementSelectionSet::SelectElement(const struct FScriptTypedElementHa
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SelectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SelectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_SelectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -366,7 +366,7 @@ bool UTypedElementSelectionSet::SelectElements(const TArray<struct FScriptTypedE
 	Parms.InElementHandles = std::move(InElementHandles);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SelectElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SelectElements", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_SelectElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -399,7 +399,7 @@ bool UTypedElementSelectionSet::SetSelection(const TArray<struct FScriptTypedEle
 	Parms.InElementHandles = std::move(InElementHandles);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SetSelection"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SetSelection", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_SetSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -430,7 +430,7 @@ bool UTypedElementSelectionSet::AllowSelectionModifiers(const struct FScriptType
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "AllowSelectionModifiers"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "AllowSelectionModifiers", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_AllowSelectionModifiers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -463,7 +463,7 @@ bool UTypedElementSelectionSet::CanDeselectElement(const struct FScriptTypedElem
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CanDeselectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CanDeselectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_CanDeselectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -496,7 +496,7 @@ bool UTypedElementSelectionSet::CanSelectElement(const struct FScriptTypedElemen
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CanSelectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CanSelectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_CanSelectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -527,7 +527,7 @@ int32 UTypedElementSelectionSet::CountSelectedElements(const TSubclassOf<class I
 
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CountSelectedElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CountSelectedElements", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_CountSelectedElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -558,7 +558,7 @@ int32 UTypedElementSelectionSet::CountSelectedObjects(const class UClass* InRequ
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CountSelectedObjects"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CountSelectedObjects", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_CountSelectedObjects, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -589,7 +589,7 @@ class UObject* UTypedElementSelectionSet::GetBottomSelectedObject(const class UC
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetBottomSelectedObject"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetBottomSelectedObject", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_GetBottomSelectedObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -617,7 +617,7 @@ struct FTypedElementSelectionSetState UTypedElementSelectionSet::GetCurrentSelec
 
 	Params::TypedElementSelectionSet_GetCurrentSelectionState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetCurrentSelectionState"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetCurrentSelectionState", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_GetCurrentSelectionState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -645,7 +645,7 @@ int32 UTypedElementSelectionSet::GetNumSelectedElements() const
 
 	Params::TypedElementSelectionSet_GetNumSelectedElements Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetNumSelectedElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetNumSelectedElements", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_GetNumSelectedElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -676,7 +676,7 @@ TArray<class UObject*> UTypedElementSelectionSet::GetSelectedObjects(const class
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetSelectedObjects"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetSelectedObjects", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_GetSelectedObjects, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -709,7 +709,7 @@ struct FScriptTypedElementHandle UTypedElementSelectionSet::GetSelectionElement(
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionMethod = InSelectionMethod;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetSelectionElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetSelectionElement", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_GetSelectionElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -740,7 +740,7 @@ class UObject* UTypedElementSelectionSet::GetTopSelectedObject(const class UClas
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetTopSelectedObject"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetTopSelectedObject", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_GetTopSelectedObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ bool UTypedElementSelectionSet::HasSelectedElements(const TSubclassOf<class IInt
 
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "HasSelectedElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "HasSelectedElements", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_HasSelectedElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -802,7 +802,7 @@ bool UTypedElementSelectionSet::HasSelectedObjects(const class UClass* InRequire
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "HasSelectedObjects"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "HasSelectedObjects", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_HasSelectedObjects, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -835,7 +835,7 @@ bool UTypedElementSelectionSet::IsElementSelected(const struct FScriptTypedEleme
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "IsElementSelected"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "IsElementSelected", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_IsElementSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -866,7 +866,7 @@ TArray<struct FScriptTypedElementHandle> UTypedElementSelectionSet::K2_GetSelect
 
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "K2_GetSelectedElementHandles"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "K2_GetSelectedElementHandles", SDK_PARMS_SIZE(Params::TypedElementSelectionSet_K2_GetSelectedElementHandles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -897,7 +897,7 @@ void ITypedElementHierarchyInterface::GetChildElements(const struct FScriptTyped
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.bAllowCreate = bAllowCreate;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementHierarchyInterface", "GetChildElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementHierarchyInterface", "GetChildElements", SDK_PARMS_SIZE(Params::TypedElementHierarchyInterface_GetChildElements, bAllowCreate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -929,7 +929,7 @@ struct FScriptTypedElementHandle ITypedElementHierarchyInterface::GetParentEleme
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.bAllowCreate = bAllowCreate;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementHierarchyInterface", "GetParentElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementHierarchyInterface", "GetParentElement", SDK_PARMS_SIZE(Params::TypedElementHierarchyInterface_GetParentElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -958,7 +958,7 @@ TArray<struct FAssetData> ITypedElementAssetDataInterface::GetAllReferencedAsset
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementAssetDataInterface", "GetAllReferencedAssetDatas"))
+	if (InSDKUtils::CanCall(Func, "TypedElementAssetDataInterface", "GetAllReferencedAssetDatas", SDK_PARMS_SIZE(Params::TypedElementAssetDataInterface_GetAllReferencedAssetDatas, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -987,7 +987,7 @@ struct FAssetData ITypedElementAssetDataInterface::GetAssetData(const struct FSc
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementAssetDataInterface", "GetAssetData"))
+	if (InSDKUtils::CanCall(Func, "TypedElementAssetDataInterface", "GetAssetData", SDK_PARMS_SIZE(Params::TypedElementAssetDataInterface_GetAssetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1016,7 +1016,7 @@ class UObject* ITypedElementObjectInterface::GetObject(const struct FScriptTyped
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementObjectInterface", "GetObject"))
+	if (InSDKUtils::CanCall(Func, "TypedElementObjectInterface", "GetObject", SDK_PARMS_SIZE(Params::TypedElementObjectInterface_GetObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1045,7 +1045,7 @@ class UClass* ITypedElementObjectInterface::GetObjectClass(const struct FScriptT
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementObjectInterface", "GetObjectClass"))
+	if (InSDKUtils::CanCall(Func, "TypedElementObjectInterface", "GetObjectClass", SDK_PARMS_SIZE(Params::TypedElementObjectInterface_GetObjectClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1077,7 +1077,7 @@ void ITypedElementPrimitiveCustomDataInterface::SetCustomData(const struct FScri
 	Parms.CustomDataFloats = std::move(CustomDataFloats);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementPrimitiveCustomDataInterface", "SetCustomData"))
+	if (InSDKUtils::CanCall(Func, "TypedElementPrimitiveCustomDataInterface", "SetCustomData", SDK_PARMS_SIZE(Params::TypedElementPrimitiveCustomDataInterface_SetCustomData, bMarkRenderStateDirty)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1109,7 +1109,7 @@ void ITypedElementPrimitiveCustomDataInterface::SetCustomDataValue(const struct 
 	Parms.CustomDataValue = CustomDataValue;
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementPrimitiveCustomDataInterface", "SetCustomDataValue"))
+	if (InSDKUtils::CanCall(Func, "TypedElementPrimitiveCustomDataInterface", "SetCustomDataValue", SDK_PARMS_SIZE(Params::TypedElementPrimitiveCustomDataInterface_SetCustomDataValue, bMarkRenderStateDirty)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1138,7 +1138,7 @@ bool ITypedElementSelectionInterface::AllowSelectionModifiers(const struct FScri
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionSet = std::move(InSelectionSet);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "AllowSelectionModifiers"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "AllowSelectionModifiers", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_AllowSelectionModifiers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1169,7 +1169,7 @@ bool ITypedElementSelectionInterface::CanDeselectElement(const struct FScriptTyp
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "CanDeselectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "CanDeselectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_CanDeselectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1200,7 +1200,7 @@ bool ITypedElementSelectionInterface::CanSelectElement(const struct FScriptTyped
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "CanSelectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "CanSelectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_CanSelectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1233,7 +1233,7 @@ bool ITypedElementSelectionInterface::DeselectElement(const struct FScriptTypedE
 	Parms.InSelectionSet = std::move(InSelectionSet);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "DeselectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "DeselectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_DeselectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1266,7 +1266,7 @@ struct FScriptTypedElementHandle ITypedElementSelectionInterface::GetSelectionEl
 	Parms.InCurrentSelection = std::move(InCurrentSelection);
 	Parms.InSelectionMethod = InSelectionMethod;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "GetSelectionElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "GetSelectionElement", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_GetSelectionElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1299,7 +1299,7 @@ bool ITypedElementSelectionInterface::IsElementSelected(const struct FScriptType
 	Parms.InSelectionSet = std::move(InSelectionSet);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "IsElementSelected"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "IsElementSelected", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_IsElementSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1332,7 +1332,7 @@ bool ITypedElementSelectionInterface::SelectElement(const struct FScriptTypedEle
 	Parms.InSelectionSet = std::move(InSelectionSet);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "SelectElement"))
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "SelectElement", SDK_PARMS_SIZE(Params::TypedElementSelectionInterface_SelectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

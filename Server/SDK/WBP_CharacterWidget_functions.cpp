@@ -24,7 +24,7 @@ void UWBP_CharacterWidget_C::SetupProfession()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupProfession", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetupProfession"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetupProfession", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_CharacterWidget_C::SetSelectedStyles(bool bSelected_SetSelectedStyles)
 
 	Parms.bSelected_SetSelectedStyles = bSelected_SetSelectedStyles;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetSelectedStyles"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetSelectedStyles", SDK_PARMS_SIZE(Params::WBP_CharacterWidget_C_SetSelectedStyles, bSelected_SetSelectedStyles)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -68,7 +68,7 @@ void UWBP_CharacterWidget_C::SetSelectedRemote(bool bSelected_SetSelectedRemote,
 	Parms.bSelected_SetSelectedRemote = bSelected_SetSelectedRemote;
 	Parms.Name_SetSelectedRemote = std::move(Name_SetSelectedRemote);
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetSelectedRemote"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetSelectedRemote", SDK_PARMS_SIZE(Params::WBP_CharacterWidget_C_SetSelectedRemote, Name_SetSelectedRemote)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -89,7 +89,7 @@ void UWBP_CharacterWidget_C::SetHighlightStyles(bool bHighlight_SetHighlightStyl
 
 	Parms.bHighlight_SetHighlightStyles = bHighlight_SetHighlightStyles;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetHighlightStyles"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetHighlightStyles", SDK_PARMS_SIZE(Params::WBP_CharacterWidget_C_SetHighlightStyles, bHighlight_SetHighlightStyles)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -104,7 +104,7 @@ void UWBP_CharacterWidget_C::SetColorsInternal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColorsInternal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetColorsInternal"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetColorsInternal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -119,7 +119,7 @@ void UWBP_CharacterWidget_C::OnShowBioButtonPressed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowBioButtonPressed", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "OnShowBioButtonPressed"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "OnShowBioButtonPressed", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -140,7 +140,7 @@ void UWBP_CharacterWidget_C::ExecuteUbergraph_WBP_CharacterWidget(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "ExecuteUbergraph_WBP_CharacterWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "ExecuteUbergraph_WBP_CharacterWidget", SDK_PARMS_SIZE(Params::WBP_CharacterWidget_C_ExecuteUbergraph_WBP_CharacterWidget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -155,7 +155,7 @@ void UWBP_CharacterWidget_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -170,7 +170,7 @@ void UWBP_CharacterWidget_C::BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_Co
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_ComponentBoundEvent_0_OnButtonPressedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_ComponentBoundEvent_0_OnButtonPressedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_ComponentBoundEvent_0_OnButtonPressedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

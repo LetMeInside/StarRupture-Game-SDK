@@ -30,7 +30,7 @@ void UABP_Exploder_Tier3_Prototype_Actor_C::ExecuteUbergraph_ABP_Exploder_Tier3_
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor"))
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor", SDK_PARMS_SIZE(Params::ABP_Exploder_Tier3_Prototype_Actor_C_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UABP_Exploder_Tier3_Prototype_Actor_C::EvaluateGraphExposedInputs_ExecuteUb
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor_AnimGraphNode_BlendListByBool_A5846897452E5C73BAFFEF871CC1DD2A", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor_AnimGraphNode_BlendListByBool_A5846897452E5C73BAFFEF871CC1DD2A"))
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor_AnimGraphNode_BlendListByBool_A5846897452E5C73BAFFEF871CC1DD2A", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UABP_Exploder_Tier3_Prototype_Actor_C::EvaluateGraphExposedInputs_ExecuteUb
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor_AnimGraphNode_BlendListByBool_3DA41B154F0CEEF45F1690911F953BF7", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor_AnimGraphNode_BlendListByBool_3DA41B154F0CEEF45F1690911F953BF7"))
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier3_Prototype_Actor_AnimGraphNode_BlendListByBool_3DA41B154F0CEEF45F1690911F953BF7", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UABP_Exploder_Tier3_Prototype_Actor_C::BlueprintInitializeAnimation()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintInitializeAnimation", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "BlueprintInitializeAnimation"))
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "BlueprintInitializeAnimation", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -94,7 +94,7 @@ void UABP_Exploder_Tier3_Prototype_Actor_C::AnimGraph(struct FPoseLink* AnimGrap
 
 	Params::ABP_Exploder_Tier3_Prototype_Actor_C_AnimGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "AnimGraph"))
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier3_Prototype_Actor_C", "AnimGraph", SDK_PARMS_SIZE(Params::ABP_Exploder_Tier3_Prototype_Actor_C_AnimGraph, AnimGraph)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

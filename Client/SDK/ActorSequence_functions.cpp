@@ -25,7 +25,7 @@ void UActorSequenceComponent::PauseSequence()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ActorSequenceComponent", "PauseSequence");
 
-	if (InSDKUtils::CanCall(Func, "ActorSequenceComponent", "PauseSequence"))
+	if (InSDKUtils::CanCall(Func, "ActorSequenceComponent", "PauseSequence", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -47,7 +47,7 @@ void UActorSequenceComponent::PlaySequence()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ActorSequenceComponent", "PlaySequence");
 
-	if (InSDKUtils::CanCall(Func, "ActorSequenceComponent", "PlaySequence"))
+	if (InSDKUtils::CanCall(Func, "ActorSequenceComponent", "PlaySequence", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ void UActorSequenceComponent::StopSequence()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ActorSequenceComponent", "StopSequence");
 
-	if (InSDKUtils::CanCall(Func, "ActorSequenceComponent", "StopSequence"))
+	if (InSDKUtils::CanCall(Func, "ActorSequenceComponent", "StopSequence", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

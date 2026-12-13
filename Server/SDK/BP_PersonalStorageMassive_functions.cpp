@@ -24,7 +24,7 @@ void ABP_PersonalStorageMassive_C::UpdateDisplayedPersonalStorageName()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDisplayedPersonalStorageName", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "UpdateDisplayedPersonalStorageName"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "UpdateDisplayedPersonalStorageName", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_PersonalStorageMassive_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_PersonalStorageMassive_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_PersonalStorageMassive_C_OnUIOpened, bOpened_OnUIOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_PersonalStorageMassive_C::OnNameChanged(const class FString& NewName)
 
 	Parms.NewName = std::move(NewName);
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "OnNameChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "OnNameChanged", SDK_PARMS_SIZE(Params::BP_PersonalStorageMassive_C_OnNameChanged, NewName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_PersonalStorageMassive_C::ExecuteUbergraph_BP_PersonalStorageMassive(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "ExecuteUbergraph_BP_PersonalStorageMassive"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageMassive_C", "ExecuteUbergraph_BP_PersonalStorageMassive", SDK_PARMS_SIZE(Params::BP_PersonalStorageMassive_C_ExecuteUbergraph_BP_PersonalStorageMassive, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

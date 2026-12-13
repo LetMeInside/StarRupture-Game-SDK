@@ -33,7 +33,7 @@ void UCreatePointsGrid_C::ExecuteWithContext(struct FPCGContext& InContext, cons
 	Parms.InContext = std::move(InContext);
 	Parms.Input = std::move(Input);
 
-	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "ExecuteWithContext"))
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "ExecuteWithContext", SDK_PARMS_SIZE(Params::CreatePointsGrid_C_ExecuteWithContext, Output)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -57,7 +57,7 @@ bool UCreatePointsGrid_C::IsCacheableOverride() const
 
 	Params::CreatePointsGrid_C_IsCacheableOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "IsCacheableOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "IsCacheableOverride", SDK_PARMS_SIZE(Params::CreatePointsGrid_C_IsCacheableOverride, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -90,7 +90,7 @@ bool UCreatePointsGrid_C::IterationLoopBody(const struct FPCGContext& InContext,
 	Parms.InB = InB;
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "IterationLoopBody"))
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "IterationLoopBody", SDK_PARMS_SIZE(Params::CreatePointsGrid_C_IterationLoopBody, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ struct FLinearColor UCreatePointsGrid_C::NodeColorOverride() const
 
 	Params::CreatePointsGrid_C_NodeColorOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "NodeColorOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "NodeColorOverride", SDK_PARMS_SIZE(Params::CreatePointsGrid_C_NodeColorOverride, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ class FName UCreatePointsGrid_C::NodeTitleOverride() const
 
 	Params::CreatePointsGrid_C_NodeTitleOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "NodeTitleOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "NodeTitleOverride", SDK_PARMS_SIZE(Params::CreatePointsGrid_C_NodeTitleOverride, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

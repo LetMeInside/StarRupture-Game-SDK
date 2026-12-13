@@ -35,7 +35,7 @@ void UAuGameplayBPF::ActorMassLessThan(class AActor* InActor, float LessThan, EN
 	Parms.InActor = InActor;
 	Parms.LessThan = LessThan;
 
-	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "ActorMassLessThan"))
+	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "ActorMassLessThan", SDK_PARMS_SIZE(Params::AuGameplayBPF_ActorMassLessThan, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -67,7 +67,7 @@ float UAuGameplayBPF::GetMass(class AActor* InActor)
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "GetMass"))
+	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "GetMass", SDK_PARMS_SIZE(Params::AuGameplayBPF_GetMass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ class UStaticMesh* UAuGameplayBPF::GetStaticMesh(class AActor* InActor)
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "GetStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "GetStaticMesh", SDK_PARMS_SIZE(Params::AuGameplayBPF_GetStaticMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -129,7 +129,7 @@ class UStaticMeshComponent* UAuGameplayBPF::GetStaticMeshComponent(class AActor*
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "GetStaticMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "GetStaticMeshComponent", SDK_PARMS_SIZE(Params::AuGameplayBPF_GetStaticMeshComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -161,7 +161,7 @@ void UAuGameplayBPF::MoveStaticMesh(class UStaticMeshComponent* From, class USta
 	Parms.From = From;
 	Parms.To = To;
 
-	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "MoveStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "MoveStaticMesh", SDK_PARMS_SIZE(Params::AuGameplayBPF_MoveStaticMesh, To)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -191,7 +191,7 @@ void UAuGameplayBPF::MoveStaticMeshActor(class AActor* From, class AActor* To)
 	Parms.From = From;
 	Parms.To = To;
 
-	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "MoveStaticMeshActor"))
+	if (InSDKUtils::CanCall(Func, "AuGameplayBPF", "MoveStaticMeshActor", SDK_PARMS_SIZE(Params::AuGameplayBPF_MoveStaticMeshActor, To)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

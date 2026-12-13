@@ -30,7 +30,7 @@ void UWBP_SkillsTab_C::ExecuteUbergraph_WBP_SkillsTab(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_SkillsTab_C", "ExecuteUbergraph_WBP_SkillsTab"))
+	if (InSDKUtils::CanCall(Func, "WBP_SkillsTab_C", "ExecuteUbergraph_WBP_SkillsTab", SDK_PARMS_SIZE(Params::WBP_SkillsTab_C_ExecuteUbergraph_WBP_SkillsTab, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_SkillsTab_C::SetWarningIconColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_SkillsTab_C", "SetWarningIconColor"))
+	if (InSDKUtils::CanCall(Func, "WBP_SkillsTab_C", "SetWarningIconColor", SDK_PARMS_SIZE(Params::WBP_SkillsTab_C_SetWarningIconColor, InColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

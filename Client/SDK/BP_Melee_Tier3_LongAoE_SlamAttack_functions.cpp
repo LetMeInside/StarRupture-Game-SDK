@@ -24,7 +24,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::DecalDarkTimeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DecalDarkTimeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalDarkTimeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalDarkTimeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::DecalDarkTimeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DecalDarkTimeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalDarkTimeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalDarkTimeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::DecalLightTimeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DecalLightTimeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalLightTimeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalLightTimeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::DecalLightTimeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DecalLightTimeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalLightTimeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "DecalLightTimeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::ExecuteUbergraph_BP_Melee_Tier3_LongA
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "ExecuteUbergraph_BP_Melee_Tier3_LongAoE_SlamAttack"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "ExecuteUbergraph_BP_Melee_Tier3_LongAoE_SlamAttack", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_LongAoE_SlamAttack_C_ExecuteUbergraph_BP_Melee_Tier3_LongAoE_SlamAttack, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::FadeTimeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeTimeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "FadeTimeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "FadeTimeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::FadeTimeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FadeTimeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "FadeTimeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "FadeTimeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::LightFadeTimeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LightFadeTimeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "LightFadeTimeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "LightFadeTimeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -150,7 +150,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::LightFadeTimeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LightFadeTimeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "LightFadeTimeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "LightFadeTimeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void ABP_Melee_Tier3_LongAoE_SlamAttack_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_LongAoE_SlamAttack_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

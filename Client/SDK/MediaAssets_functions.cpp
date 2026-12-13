@@ -34,7 +34,7 @@ void UMediaSource::SetMediaOptionBool(const class FName& Key, bool Value)
 	Parms.Key = Key;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionBool"))
+	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionBool", SDK_PARMS_SIZE(Params::MediaSource_SetMediaOptionBool, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ void UMediaSource::SetMediaOptionFloat(const class FName& Key, float Value)
 	Parms.Key = Key;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionFloat"))
+	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionFloat", SDK_PARMS_SIZE(Params::MediaSource_SetMediaOptionFloat, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -94,7 +94,7 @@ void UMediaSource::SetMediaOptionInt64(const class FName& Key, int64 Value)
 	Parms.Key = Key;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionInt64"))
+	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionInt64", SDK_PARMS_SIZE(Params::MediaSource_SetMediaOptionInt64, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -124,7 +124,7 @@ void UMediaSource::SetMediaOptionString(const class FName& Key, const class FStr
 	Parms.Key = Key;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionString"))
+	if (InSDKUtils::CanCall(Func, "MediaSource", "SetMediaOptionString", SDK_PARMS_SIZE(Params::MediaSource_SetMediaOptionString, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -150,7 +150,7 @@ class FString UMediaSource::GetUrl() const
 
 	Params::MediaSource_GetUrl Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSource", "GetUrl"))
+	if (InSDKUtils::CanCall(Func, "MediaSource", "GetUrl", SDK_PARMS_SIZE(Params::MediaSource_GetUrl, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -178,7 +178,7 @@ bool UMediaSource::Validate() const
 
 	Params::MediaSource_Validate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSource", "Validate"))
+	if (InSDKUtils::CanCall(Func, "MediaSource", "Validate", SDK_PARMS_SIZE(Params::MediaSource_Validate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -208,7 +208,7 @@ void UMediaTexture::SetMediaPlayer(class UMediaPlayer* NewMediaPlayer)
 
 	Parms.NewMediaPlayer = NewMediaPlayer;
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "SetMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "SetMediaPlayer", SDK_PARMS_SIZE(Params::MediaTexture_SetMediaPlayer, NewMediaPlayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -230,7 +230,7 @@ void UMediaTexture::UpdateResource()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaTexture", "UpdateResource");
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "UpdateResource"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "UpdateResource", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ float UMediaTexture::GetAspectRatio() const
 
 	Params::MediaTexture_GetAspectRatio Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetAspectRatio", SDK_PARMS_SIZE(Params::MediaTexture_GetAspectRatio, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ int32 UMediaTexture::GetHeight() const
 
 	Params::MediaTexture_GetHeight Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetHeight"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetHeight", SDK_PARMS_SIZE(Params::MediaTexture_GetHeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ class UMediaPlayer* UMediaTexture::GetMediaPlayer() const
 
 	Params::MediaTexture_GetMediaPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetMediaPlayer", SDK_PARMS_SIZE(Params::MediaTexture_GetMediaPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -340,7 +340,7 @@ int32 UMediaTexture::GetTextureNumMips() const
 
 	Params::MediaTexture_GetTextureNumMips Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetTextureNumMips"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetTextureNumMips", SDK_PARMS_SIZE(Params::MediaTexture_GetTextureNumMips, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -368,7 +368,7 @@ int32 UMediaTexture::GetWidth() const
 
 	Params::MediaTexture_GetWidth Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetWidth"))
+	if (InSDKUtils::CanCall(Func, "MediaTexture", "GetWidth", SDK_PARMS_SIZE(Params::MediaTexture_GetWidth, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -398,7 +398,7 @@ void UFileMediaSource::SetFilePath(const class FString& Path)
 
 	Parms.Path = std::move(Path);
 
-	if (InSDKUtils::CanCall(Func, "FileMediaSource", "SetFilePath"))
+	if (InSDKUtils::CanCall(Func, "FileMediaSource", "SetFilePath", SDK_PARMS_SIZE(Params::FileMediaSource_SetFilePath, Path)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -424,7 +424,7 @@ class UMediaPlayer* UMediaComponent::GetMediaPlayer() const
 
 	Params::MediaComponent_GetMediaPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaComponent", "GetMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaComponent", "GetMediaPlayer", SDK_PARMS_SIZE(Params::MediaComponent_GetMediaPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -452,7 +452,7 @@ class UMediaTexture* UMediaComponent::GetMediaTexture() const
 
 	Params::MediaComponent_GetMediaTexture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaComponent", "GetMediaTexture"))
+	if (InSDKUtils::CanCall(Func, "MediaComponent", "GetMediaTexture", SDK_PARMS_SIZE(Params::MediaComponent_GetMediaTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -483,7 +483,7 @@ bool UMediaPlayer::CanPlaySource(class UMediaSource* MediaSource)
 
 	Parms.MediaSource = MediaSource;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "CanPlaySource"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "CanPlaySource", SDK_PARMS_SIZE(Params::MediaPlayer_CanPlaySource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -514,7 +514,7 @@ bool UMediaPlayer::CanPlayUrl(const class FString& URL)
 
 	Parms.URL = std::move(URL);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "CanPlayUrl"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "CanPlayUrl", SDK_PARMS_SIZE(Params::MediaPlayer_CanPlayUrl, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -538,7 +538,7 @@ void UMediaPlayer::Close()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlayer", "Close");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Close"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Close", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -567,7 +567,7 @@ struct FFloatInterval UMediaPlayer::GetPlaybackTimeRange(EMediaTimeRangeBPType I
 
 	Parms.InRangeToGet = InRangeToGet;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlaybackTimeRange"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlaybackTimeRange", SDK_PARMS_SIZE(Params::MediaPlayer_GetPlaybackTimeRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -595,7 +595,7 @@ bool UMediaPlayer::Next()
 
 	Params::MediaPlayer_Next Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Next"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Next", SDK_PARMS_SIZE(Params::MediaPlayer_Next, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -626,7 +626,7 @@ bool UMediaPlayer::OpenFile(const class FString& FilePath)
 
 	Parms.FilePath = std::move(FilePath);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenFile"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenFile", SDK_PARMS_SIZE(Params::MediaPlayer_OpenFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -657,7 +657,7 @@ bool UMediaPlayer::OpenPlaylist(class UMediaPlaylist* InPlaylist)
 
 	Parms.InPlaylist = InPlaylist;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenPlaylist"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenPlaylist", SDK_PARMS_SIZE(Params::MediaPlayer_OpenPlaylist, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -690,7 +690,7 @@ bool UMediaPlayer::OpenPlaylistIndex(class UMediaPlaylist* InPlaylist, int32 Ind
 	Parms.InPlaylist = InPlaylist;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenPlaylistIndex"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenPlaylistIndex", SDK_PARMS_SIZE(Params::MediaPlayer_OpenPlaylistIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -721,7 +721,7 @@ bool UMediaPlayer::OpenSource(class UMediaSource* MediaSource)
 
 	Parms.MediaSource = MediaSource;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenSource"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenSource", SDK_PARMS_SIZE(Params::MediaPlayer_OpenSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -758,7 +758,7 @@ void UMediaPlayer::OpenSourceLatent(const class UObject* WorldContextObject, con
 	Parms.MediaSource = MediaSource;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenSourceLatent"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenSourceLatent", SDK_PARMS_SIZE(Params::MediaPlayer_OpenSourceLatent, bSuccess)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -792,7 +792,7 @@ bool UMediaPlayer::OpenSourceWithOptions(class UMediaSource* MediaSource, const 
 	Parms.MediaSource = MediaSource;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenSourceWithOptions"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenSourceWithOptions", SDK_PARMS_SIZE(Params::MediaPlayer_OpenSourceWithOptions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -823,7 +823,7 @@ bool UMediaPlayer::OpenUrl(const class FString& URL)
 
 	Parms.URL = std::move(URL);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenUrl"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "OpenUrl", SDK_PARMS_SIZE(Params::MediaPlayer_OpenUrl, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -851,7 +851,7 @@ bool UMediaPlayer::Pause()
 
 	Params::MediaPlayer_Pause Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Pause"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Pause", SDK_PARMS_SIZE(Params::MediaPlayer_Pause, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -879,7 +879,7 @@ bool UMediaPlayer::Play()
 
 	Params::MediaPlayer_Play Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Play"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Play", SDK_PARMS_SIZE(Params::MediaPlayer_Play, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -903,7 +903,7 @@ void UMediaPlayer::PlayAndSeek()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MediaPlayer", "PlayAndSeek");
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "PlayAndSeek"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "PlayAndSeek", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -929,7 +929,7 @@ bool UMediaPlayer::Previous()
 
 	Params::MediaPlayer_Previous Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Previous"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Previous", SDK_PARMS_SIZE(Params::MediaPlayer_Previous, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -957,7 +957,7 @@ bool UMediaPlayer::Reopen()
 
 	Params::MediaPlayer_Reopen Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Reopen"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Reopen", SDK_PARMS_SIZE(Params::MediaPlayer_Reopen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -985,7 +985,7 @@ bool UMediaPlayer::Rewind()
 
 	Params::MediaPlayer_Rewind Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Rewind"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Rewind", SDK_PARMS_SIZE(Params::MediaPlayer_Rewind, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1016,7 +1016,7 @@ bool UMediaPlayer::Scrub(const struct FTimespan& Time)
 
 	Parms.Time = std::move(Time);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Scrub"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Scrub", SDK_PARMS_SIZE(Params::MediaPlayer_Scrub, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1047,7 +1047,7 @@ bool UMediaPlayer::Seek(const struct FTimespan& Time)
 
 	Parms.Time = std::move(Time);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Seek"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "Seek", SDK_PARMS_SIZE(Params::MediaPlayer_Seek, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1080,7 +1080,7 @@ bool UMediaPlayer::SelectTrack(EMediaPlayerTrack TrackType, int32 TrackIndex)
 	Parms.TrackType = TrackType;
 	Parms.TrackIndex = TrackIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SelectTrack"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SelectTrack", SDK_PARMS_SIZE(Params::MediaPlayer_SelectTrack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1110,7 +1110,7 @@ void UMediaPlayer::SetBlockOnTime(const struct FTimespan& Time)
 
 	Parms.Time = std::move(Time);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetBlockOnTime"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetBlockOnTime", SDK_PARMS_SIZE(Params::MediaPlayer_SetBlockOnTime, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1138,7 +1138,7 @@ void UMediaPlayer::SetDesiredPlayerName(class FName PlayerName)
 
 	Parms.PlayerName = PlayerName;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetDesiredPlayerName"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetDesiredPlayerName", SDK_PARMS_SIZE(Params::MediaPlayer_SetDesiredPlayerName, PlayerName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1167,7 +1167,7 @@ bool UMediaPlayer::SetLooping(bool Looping)
 
 	Parms.Looping = Looping;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetLooping"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetLooping", SDK_PARMS_SIZE(Params::MediaPlayer_SetLooping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1197,7 +1197,7 @@ void UMediaPlayer::SetMediaOptions(const class UMediaSource* OPTIONS)
 
 	Parms.OPTIONS = OPTIONS;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetMediaOptions"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetMediaOptions", SDK_PARMS_SIZE(Params::MediaPlayer_SetMediaOptions, OPTIONS)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1226,7 +1226,7 @@ bool UMediaPlayer::SetNativeVolume(float Volume)
 
 	Parms.Volume = Volume;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetNativeVolume"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetNativeVolume", SDK_PARMS_SIZE(Params::MediaPlayer_SetNativeVolume, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1257,7 +1257,7 @@ bool UMediaPlayer::SetPlaybackTimeRange(const struct FFloatInterval& InTimeRange
 
 	Parms.InTimeRange = std::move(InTimeRange);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetPlaybackTimeRange"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetPlaybackTimeRange", SDK_PARMS_SIZE(Params::MediaPlayer_SetPlaybackTimeRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1288,7 +1288,7 @@ bool UMediaPlayer::SetRate(float Rate)
 
 	Parms.Rate = Rate;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetRate"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetRate", SDK_PARMS_SIZE(Params::MediaPlayer_SetRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1318,7 +1318,7 @@ void UMediaPlayer::SetTimeDelay(const struct FTimespan& TimeDelay_0)
 
 	Parms.TimeDelay_0 = std::move(TimeDelay_0);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetTimeDelay"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetTimeDelay", SDK_PARMS_SIZE(Params::MediaPlayer_SetTimeDelay, TimeDelay_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1351,7 +1351,7 @@ bool UMediaPlayer::SetTrackFormat(EMediaPlayerTrack TrackType, int32 TrackIndex,
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetTrackFormat"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetTrackFormat", SDK_PARMS_SIZE(Params::MediaPlayer_SetTrackFormat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1386,7 +1386,7 @@ bool UMediaPlayer::SetVideoTrackFrameRate(int32 TrackIndex, int32 FormatIndex, f
 	Parms.FormatIndex = FormatIndex;
 	Parms.FrameRate = FrameRate;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetVideoTrackFrameRate"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetVideoTrackFrameRate", SDK_PARMS_SIZE(Params::MediaPlayer_SetVideoTrackFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1421,7 +1421,7 @@ bool UMediaPlayer::SetViewField(float Horizontal, float Vertical, bool Absolute)
 	Parms.Vertical = Vertical;
 	Parms.Absolute = Absolute;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetViewField"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetViewField", SDK_PARMS_SIZE(Params::MediaPlayer_SetViewField, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1454,7 +1454,7 @@ bool UMediaPlayer::SetViewRotation(const struct FRotator& Rotation, bool Absolut
 	Parms.Rotation = std::move(Rotation);
 	Parms.Absolute = Absolute;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetViewRotation"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SetViewRotation", SDK_PARMS_SIZE(Params::MediaPlayer_SetViewRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1482,7 +1482,7 @@ bool UMediaPlayer::CanPause() const
 
 	Params::MediaPlayer_CanPause Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "CanPause"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "CanPause", SDK_PARMS_SIZE(Params::MediaPlayer_CanPause, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1515,7 +1515,7 @@ int32 UMediaPlayer::GetAudioTrackChannels(int32 TrackIndex, int32 FormatIndex) c
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetAudioTrackChannels"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetAudioTrackChannels", SDK_PARMS_SIZE(Params::MediaPlayer_GetAudioTrackChannels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1548,7 +1548,7 @@ int32 UMediaPlayer::GetAudioTrackSampleRate(int32 TrackIndex, int32 FormatIndex)
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetAudioTrackSampleRate"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetAudioTrackSampleRate", SDK_PARMS_SIZE(Params::MediaPlayer_GetAudioTrackSampleRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1581,7 +1581,7 @@ class FString UMediaPlayer::GetAudioTrackType(int32 TrackIndex, int32 FormatInde
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetAudioTrackType"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetAudioTrackType", SDK_PARMS_SIZE(Params::MediaPlayer_GetAudioTrackType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1609,7 +1609,7 @@ class FName UMediaPlayer::GetDesiredPlayerName() const
 
 	Params::MediaPlayer_GetDesiredPlayerName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDesiredPlayerName"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDesiredPlayerName", SDK_PARMS_SIZE(Params::MediaPlayer_GetDesiredPlayerName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1637,7 +1637,7 @@ struct FTimespan UMediaPlayer::GetDisplayTime() const
 
 	Params::MediaPlayer_GetDisplayTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDisplayTime"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDisplayTime", SDK_PARMS_SIZE(Params::MediaPlayer_GetDisplayTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1665,7 +1665,7 @@ class UMediaTimeStampInfo* UMediaPlayer::GetDisplayTimeStamp() const
 
 	Params::MediaPlayer_GetDisplayTimeStamp Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDisplayTimeStamp"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDisplayTimeStamp", SDK_PARMS_SIZE(Params::MediaPlayer_GetDisplayTimeStamp, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1693,7 +1693,7 @@ struct FTimespan UMediaPlayer::GetDuration() const
 
 	Params::MediaPlayer_GetDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDuration"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetDuration", SDK_PARMS_SIZE(Params::MediaPlayer_GetDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1721,7 +1721,7 @@ float UMediaPlayer::GetHorizontalFieldOfView() const
 
 	Params::MediaPlayer_GetHorizontalFieldOfView Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetHorizontalFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetHorizontalFieldOfView", SDK_PARMS_SIZE(Params::MediaPlayer_GetHorizontalFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1749,7 +1749,7 @@ TMap<class FString, struct FMediaMetadataItemsBPT> UMediaPlayer::GetMediaMetadat
 
 	Params::MediaPlayer_GetMediaMetadataItems Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetMediaMetadataItems"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetMediaMetadataItems", SDK_PARMS_SIZE(Params::MediaPlayer_GetMediaMetadataItems, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1777,7 +1777,7 @@ class FText UMediaPlayer::GetMediaName() const
 
 	Params::MediaPlayer_GetMediaName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetMediaName"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetMediaName", SDK_PARMS_SIZE(Params::MediaPlayer_GetMediaName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1810,7 +1810,7 @@ int32 UMediaPlayer::GetNumTrackFormats(EMediaPlayerTrack TrackType, int32 TrackI
 	Parms.TrackType = TrackType;
 	Parms.TrackIndex = TrackIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetNumTrackFormats"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetNumTrackFormats", SDK_PARMS_SIZE(Params::MediaPlayer_GetNumTrackFormats, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1841,7 +1841,7 @@ int32 UMediaPlayer::GetNumTracks(EMediaPlayerTrack TrackType) const
 
 	Parms.TrackType = TrackType;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetNumTracks"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetNumTracks", SDK_PARMS_SIZE(Params::MediaPlayer_GetNumTracks, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1869,7 +1869,7 @@ class FName UMediaPlayer::GetPlayerName() const
 
 	Params::MediaPlayer_GetPlayerName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlayerName"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlayerName", SDK_PARMS_SIZE(Params::MediaPlayer_GetPlayerName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1897,7 +1897,7 @@ class UMediaPlaylist* UMediaPlayer::GetPlaylist() const
 
 	Params::MediaPlayer_GetPlaylist Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlaylist"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlaylist", SDK_PARMS_SIZE(Params::MediaPlayer_GetPlaylist, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1925,7 +1925,7 @@ int32 UMediaPlayer::GetPlaylistIndex() const
 
 	Params::MediaPlayer_GetPlaylistIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlaylistIndex"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetPlaylistIndex", SDK_PARMS_SIZE(Params::MediaPlayer_GetPlaylistIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1953,7 +1953,7 @@ float UMediaPlayer::GetRate() const
 
 	Params::MediaPlayer_GetRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetRate"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetRate", SDK_PARMS_SIZE(Params::MediaPlayer_GetRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1984,7 +1984,7 @@ int32 UMediaPlayer::GetSelectedTrack(EMediaPlayerTrack TrackType) const
 
 	Parms.TrackType = TrackType;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetSelectedTrack"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetSelectedTrack", SDK_PARMS_SIZE(Params::MediaPlayer_GetSelectedTrack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2015,7 +2015,7 @@ void UMediaPlayer::GetSupportedRates(TArray<struct FFloatRange>* OutRates, bool 
 
 	Parms.Unthinned = Unthinned;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetSupportedRates"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetSupportedRates", SDK_PARMS_SIZE(Params::MediaPlayer_GetSupportedRates, Unthinned)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2044,7 +2044,7 @@ struct FTimespan UMediaPlayer::GetTime() const
 
 	Params::MediaPlayer_GetTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTime"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTime", SDK_PARMS_SIZE(Params::MediaPlayer_GetTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2072,7 +2072,7 @@ struct FTimespan UMediaPlayer::GetTimeDelay() const
 
 	Params::MediaPlayer_GetTimeDelay Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTimeDelay"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTimeDelay", SDK_PARMS_SIZE(Params::MediaPlayer_GetTimeDelay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2100,7 +2100,7 @@ class UMediaTimeStampInfo* UMediaPlayer::GetTimeStamp() const
 
 	Params::MediaPlayer_GetTimeStamp Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTimeStamp"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTimeStamp", SDK_PARMS_SIZE(Params::MediaPlayer_GetTimeStamp, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2133,7 +2133,7 @@ class FText UMediaPlayer::GetTrackDisplayName(EMediaPlayerTrack TrackType, int32
 	Parms.TrackType = TrackType;
 	Parms.TrackIndex = TrackIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTrackDisplayName"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTrackDisplayName", SDK_PARMS_SIZE(Params::MediaPlayer_GetTrackDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2166,7 +2166,7 @@ int32 UMediaPlayer::GetTrackFormat(EMediaPlayerTrack TrackType, int32 TrackIndex
 	Parms.TrackType = TrackType;
 	Parms.TrackIndex = TrackIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTrackFormat"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTrackFormat", SDK_PARMS_SIZE(Params::MediaPlayer_GetTrackFormat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2199,7 +2199,7 @@ class FString UMediaPlayer::GetTrackLanguage(EMediaPlayerTrack TrackType, int32 
 	Parms.TrackType = TrackType;
 	Parms.TrackIndex = TrackIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTrackLanguage"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetTrackLanguage", SDK_PARMS_SIZE(Params::MediaPlayer_GetTrackLanguage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2227,7 +2227,7 @@ class FString UMediaPlayer::GetUrl() const
 
 	Params::MediaPlayer_GetUrl Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetUrl"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetUrl", SDK_PARMS_SIZE(Params::MediaPlayer_GetUrl, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2255,7 +2255,7 @@ float UMediaPlayer::GetVerticalFieldOfView() const
 
 	Params::MediaPlayer_GetVerticalFieldOfView Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVerticalFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVerticalFieldOfView", SDK_PARMS_SIZE(Params::MediaPlayer_GetVerticalFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2288,7 +2288,7 @@ float UMediaPlayer::GetVideoTrackAspectRatio(int32 TrackIndex, int32 FormatIndex
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackAspectRatio", SDK_PARMS_SIZE(Params::MediaPlayer_GetVideoTrackAspectRatio, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2321,7 +2321,7 @@ struct FIntPoint UMediaPlayer::GetVideoTrackDimensions(int32 TrackIndex, int32 F
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackDimensions"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackDimensions", SDK_PARMS_SIZE(Params::MediaPlayer_GetVideoTrackDimensions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2354,7 +2354,7 @@ float UMediaPlayer::GetVideoTrackFrameRate(int32 TrackIndex, int32 FormatIndex) 
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackFrameRate"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackFrameRate", SDK_PARMS_SIZE(Params::MediaPlayer_GetVideoTrackFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2387,7 +2387,7 @@ struct FFloatRange UMediaPlayer::GetVideoTrackFrameRates(int32 TrackIndex, int32
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackFrameRates"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackFrameRates", SDK_PARMS_SIZE(Params::MediaPlayer_GetVideoTrackFrameRates, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2420,7 +2420,7 @@ class FString UMediaPlayer::GetVideoTrackType(int32 TrackIndex, int32 FormatInde
 	Parms.TrackIndex = TrackIndex;
 	Parms.FormatIndex = FormatIndex;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackType"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetVideoTrackType", SDK_PARMS_SIZE(Params::MediaPlayer_GetVideoTrackType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2448,7 +2448,7 @@ struct FRotator UMediaPlayer::GetViewRotation() const
 
 	Params::MediaPlayer_GetViewRotation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetViewRotation"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "GetViewRotation", SDK_PARMS_SIZE(Params::MediaPlayer_GetViewRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2476,7 +2476,7 @@ bool UMediaPlayer::HasError() const
 
 	Params::MediaPlayer_HasError Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "HasError"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "HasError", SDK_PARMS_SIZE(Params::MediaPlayer_HasError, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2504,7 +2504,7 @@ bool UMediaPlayer::IsBuffering() const
 
 	Params::MediaPlayer_IsBuffering Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsBuffering"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsBuffering", SDK_PARMS_SIZE(Params::MediaPlayer_IsBuffering, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2532,7 +2532,7 @@ bool UMediaPlayer::IsClosed() const
 
 	Params::MediaPlayer_IsClosed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsClosed"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsClosed", SDK_PARMS_SIZE(Params::MediaPlayer_IsClosed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2560,7 +2560,7 @@ bool UMediaPlayer::IsConnecting() const
 
 	Params::MediaPlayer_IsConnecting Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsConnecting"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsConnecting", SDK_PARMS_SIZE(Params::MediaPlayer_IsConnecting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2588,7 +2588,7 @@ bool UMediaPlayer::IsLooping() const
 
 	Params::MediaPlayer_IsLooping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsLooping"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsLooping", SDK_PARMS_SIZE(Params::MediaPlayer_IsLooping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2616,7 +2616,7 @@ bool UMediaPlayer::IsPaused() const
 
 	Params::MediaPlayer_IsPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsPaused"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsPaused", SDK_PARMS_SIZE(Params::MediaPlayer_IsPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2644,7 +2644,7 @@ bool UMediaPlayer::IsPlaying() const
 
 	Params::MediaPlayer_IsPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsPlaying"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsPlaying", SDK_PARMS_SIZE(Params::MediaPlayer_IsPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2672,7 +2672,7 @@ bool UMediaPlayer::IsPreparing() const
 
 	Params::MediaPlayer_IsPreparing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsPreparing"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsPreparing", SDK_PARMS_SIZE(Params::MediaPlayer_IsPreparing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2700,7 +2700,7 @@ bool UMediaPlayer::IsReady() const
 
 	Params::MediaPlayer_IsReady Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsReady"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "IsReady", SDK_PARMS_SIZE(Params::MediaPlayer_IsReady, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2728,7 +2728,7 @@ bool UMediaPlayer::SupportsPlaybackTimeRange() const
 
 	Params::MediaPlayer_SupportsPlaybackTimeRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsPlaybackTimeRange"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsPlaybackTimeRange", SDK_PARMS_SIZE(Params::MediaPlayer_SupportsPlaybackTimeRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2761,7 +2761,7 @@ bool UMediaPlayer::SupportsRate(float Rate, bool Unthinned) const
 	Parms.Rate = Rate;
 	Parms.Unthinned = Unthinned;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsRate"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsRate", SDK_PARMS_SIZE(Params::MediaPlayer_SupportsRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2789,7 +2789,7 @@ bool UMediaPlayer::SupportsScrubbing() const
 
 	Params::MediaPlayer_SupportsScrubbing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsScrubbing"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsScrubbing", SDK_PARMS_SIZE(Params::MediaPlayer_SupportsScrubbing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2817,7 +2817,7 @@ bool UMediaPlayer::SupportsSeeking() const
 
 	Params::MediaPlayer_SupportsSeeking Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsSeeking"))
+	if (InSDKUtils::CanCall(Func, "MediaPlayer", "SupportsSeeking", SDK_PARMS_SIZE(Params::MediaPlayer_SupportsSeeking, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2848,7 +2848,7 @@ bool UMediaPlaylist::Add(class UMediaSource* MediaSource)
 
 	Parms.MediaSource = MediaSource;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Add"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Add", SDK_PARMS_SIZE(Params::MediaPlaylist_Add, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2879,7 +2879,7 @@ bool UMediaPlaylist::AddFile(const class FString& FilePath)
 
 	Parms.FilePath = std::move(FilePath);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "AddFile"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "AddFile", SDK_PARMS_SIZE(Params::MediaPlaylist_AddFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2910,7 +2910,7 @@ bool UMediaPlaylist::AddUrl(const class FString& URL)
 
 	Parms.URL = std::move(URL);
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "AddUrl"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "AddUrl", SDK_PARMS_SIZE(Params::MediaPlaylist_AddUrl, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2941,7 +2941,7 @@ class UMediaSource* UMediaPlaylist::Get(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Get"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Get", SDK_PARMS_SIZE(Params::MediaPlaylist_Get, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2970,7 +2970,7 @@ class UMediaSource* UMediaPlaylist::GetNext(int32* InOutIndex)
 
 	Params::MediaPlaylist_GetNext Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "GetNext"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "GetNext", SDK_PARMS_SIZE(Params::MediaPlaylist_GetNext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3002,7 +3002,7 @@ class UMediaSource* UMediaPlaylist::GetPrevious(int32* InOutIndex)
 
 	Params::MediaPlaylist_GetPrevious Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "GetPrevious"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "GetPrevious", SDK_PARMS_SIZE(Params::MediaPlaylist_GetPrevious, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3034,7 +3034,7 @@ class UMediaSource* UMediaPlaylist::GetRandom(int32* OutIndex)
 
 	Params::MediaPlaylist_GetRandom Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "GetRandom"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "GetRandom", SDK_PARMS_SIZE(Params::MediaPlaylist_GetRandom, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3069,7 +3069,7 @@ void UMediaPlaylist::Insert(class UMediaSource* MediaSource, int32 Index_0)
 	Parms.MediaSource = MediaSource;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Insert"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Insert", SDK_PARMS_SIZE(Params::MediaPlaylist_Insert, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3095,7 +3095,7 @@ int32 UMediaPlaylist::Num()
 
 	Params::MediaPlaylist_Num Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Num"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Num", SDK_PARMS_SIZE(Params::MediaPlaylist_Num, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3126,7 +3126,7 @@ bool UMediaPlaylist::Remove(class UMediaSource* MediaSource)
 
 	Parms.MediaSource = MediaSource;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Remove"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Remove", SDK_PARMS_SIZE(Params::MediaPlaylist_Remove, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3157,7 +3157,7 @@ bool UMediaPlaylist::RemoveAt(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "RemoveAt"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "RemoveAt", SDK_PARMS_SIZE(Params::MediaPlaylist_RemoveAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3190,7 +3190,7 @@ bool UMediaPlaylist::Replace(int32 Index_0, class UMediaSource* Replacement)
 	Parms.Index_0 = Index_0;
 	Parms.Replacement = Replacement;
 
-	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Replace"))
+	if (InSDKUtils::CanCall(Func, "MediaPlaylist", "Replace", SDK_PARMS_SIZE(Params::MediaPlaylist_Replace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3219,7 +3219,7 @@ bool UMediaSoundComponent::BP_GetAttenuationSettingsToApply(struct FSoundAttenua
 
 	Params::MediaSoundComponent_BP_GetAttenuationSettingsToApply Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "BP_GetAttenuationSettingsToApply"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "BP_GetAttenuationSettingsToApply", SDK_PARMS_SIZE(Params::MediaSoundComponent_BP_GetAttenuationSettingsToApply, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3250,7 +3250,7 @@ TArray<struct FMediaSoundComponentSpectralData> UMediaSoundComponent::GetNormali
 
 	Params::MediaSoundComponent_GetNormalizedSpectralData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetNormalizedSpectralData"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetNormalizedSpectralData", SDK_PARMS_SIZE(Params::MediaSoundComponent_GetNormalizedSpectralData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3278,7 +3278,7 @@ TArray<struct FMediaSoundComponentSpectralData> UMediaSoundComponent::GetSpectra
 
 	Params::MediaSoundComponent_GetSpectralData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetSpectralData"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetSpectralData", SDK_PARMS_SIZE(Params::MediaSoundComponent_GetSpectralData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3308,7 +3308,7 @@ void UMediaSoundComponent::SetEnableEnvelopeFollowing(bool bInEnvelopeFollowing)
 
 	Parms.bInEnvelopeFollowing = bInEnvelopeFollowing;
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetEnableEnvelopeFollowing"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetEnableEnvelopeFollowing", SDK_PARMS_SIZE(Params::MediaSoundComponent_SetEnableEnvelopeFollowing, bInEnvelopeFollowing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3336,7 +3336,7 @@ void UMediaSoundComponent::SetEnableSpectralAnalysis(bool bInSpectralAnalysisEna
 
 	Parms.bInSpectralAnalysisEnabled = bInSpectralAnalysisEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetEnableSpectralAnalysis"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetEnableSpectralAnalysis", SDK_PARMS_SIZE(Params::MediaSoundComponent_SetEnableSpectralAnalysis, bInSpectralAnalysisEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3366,7 +3366,7 @@ void UMediaSoundComponent::SetEnvelopeFollowingsettings(int32 AttackTimeMsec, in
 	Parms.AttackTimeMsec = AttackTimeMsec;
 	Parms.ReleaseTimeMsec = ReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetEnvelopeFollowingsettings"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetEnvelopeFollowingsettings", SDK_PARMS_SIZE(Params::MediaSoundComponent_SetEnvelopeFollowingsettings, ReleaseTimeMsec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3394,7 +3394,7 @@ void UMediaSoundComponent::SetMediaPlayer(class UMediaPlayer* NewMediaPlayer)
 
 	Parms.NewMediaPlayer = NewMediaPlayer;
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetMediaPlayer", SDK_PARMS_SIZE(Params::MediaSoundComponent_SetMediaPlayer, NewMediaPlayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3424,7 +3424,7 @@ void UMediaSoundComponent::SetSpectralAnalysisSettings(const TArray<float>& InFr
 	Parms.InFrequenciesToAnalyze = std::move(InFrequenciesToAnalyze);
 	Parms.InFFTSize = InFFTSize;
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetSpectralAnalysisSettings"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "SetSpectralAnalysisSettings", SDK_PARMS_SIZE(Params::MediaSoundComponent_SetSpectralAnalysisSettings, InFFTSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3450,7 +3450,7 @@ float UMediaSoundComponent::GetEnvelopeValue() const
 
 	Params::MediaSoundComponent_GetEnvelopeValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetEnvelopeValue"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetEnvelopeValue", SDK_PARMS_SIZE(Params::MediaSoundComponent_GetEnvelopeValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3478,7 +3478,7 @@ class UMediaPlayer* UMediaSoundComponent::GetMediaPlayer() const
 
 	Params::MediaSoundComponent_GetMediaPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetMediaPlayer"))
+	if (InSDKUtils::CanCall(Func, "MediaSoundComponent", "GetMediaPlayer", SDK_PARMS_SIZE(Params::MediaSoundComponent_GetMediaPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3509,7 +3509,7 @@ void UMediaBlueprintFunctionLibrary::EnumerateAudioCaptureDevices(TArray<struct 
 
 	Parms.Filter = Filter;
 
-	if (InSDKUtils::CanCall(Func, "MediaBlueprintFunctionLibrary", "EnumerateAudioCaptureDevices"))
+	if (InSDKUtils::CanCall(Func, "MediaBlueprintFunctionLibrary", "EnumerateAudioCaptureDevices", SDK_PARMS_SIZE(Params::MediaBlueprintFunctionLibrary_EnumerateAudioCaptureDevices, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3541,7 +3541,7 @@ void UMediaBlueprintFunctionLibrary::EnumerateVideoCaptureDevices(TArray<struct 
 
 	Parms.Filter = Filter;
 
-	if (InSDKUtils::CanCall(Func, "MediaBlueprintFunctionLibrary", "EnumerateVideoCaptureDevices"))
+	if (InSDKUtils::CanCall(Func, "MediaBlueprintFunctionLibrary", "EnumerateVideoCaptureDevices", SDK_PARMS_SIZE(Params::MediaBlueprintFunctionLibrary_EnumerateVideoCaptureDevices, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3573,7 +3573,7 @@ void UMediaBlueprintFunctionLibrary::EnumerateWebcamCaptureDevices(TArray<struct
 
 	Parms.Filter = Filter;
 
-	if (InSDKUtils::CanCall(Func, "MediaBlueprintFunctionLibrary", "EnumerateWebcamCaptureDevices"))
+	if (InSDKUtils::CanCall(Func, "MediaBlueprintFunctionLibrary", "EnumerateWebcamCaptureDevices", SDK_PARMS_SIZE(Params::MediaBlueprintFunctionLibrary_EnumerateWebcamCaptureDevices, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

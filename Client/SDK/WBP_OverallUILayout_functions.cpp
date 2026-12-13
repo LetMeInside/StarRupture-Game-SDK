@@ -30,7 +30,7 @@ void UWBP_OverallUILayout_C::ExecuteUbergraph_WBP_OverallUILayout(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_OverallUILayout_C", "ExecuteUbergraph_WBP_OverallUILayout"))
+	if (InSDKUtils::CanCall(Func, "WBP_OverallUILayout_C", "ExecuteUbergraph_WBP_OverallUILayout", SDK_PARMS_SIZE(Params::WBP_OverallUILayout_C_ExecuteUbergraph_WBP_OverallUILayout, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_OverallUILayout_C::OnInitialized()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_OverallUILayout_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "WBP_OverallUILayout_C", "OnInitialized", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

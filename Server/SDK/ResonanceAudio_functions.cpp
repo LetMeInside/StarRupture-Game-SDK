@@ -30,7 +30,7 @@ class UResonanceAudioReverbPluginPreset* UResonanceAudioBlueprintFunctionLibrary
 
 	Params::ResonanceAudioBlueprintFunctionLibrary_GetGlobalReverbPreset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioBlueprintFunctionLibrary", "GetGlobalReverbPreset"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioBlueprintFunctionLibrary", "GetGlobalReverbPreset", SDK_PARMS_SIZE(Params::ResonanceAudioBlueprintFunctionLibrary_GetGlobalReverbPreset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UResonanceAudioBlueprintFunctionLibrary::SetGlobalReverbPreset(class UReson
 
 	Parms.InPreset = InPreset;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioBlueprintFunctionLibrary", "SetGlobalReverbPreset"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioBlueprintFunctionLibrary", "SetGlobalReverbPreset", SDK_PARMS_SIZE(Params::ResonanceAudioBlueprintFunctionLibrary_SetGlobalReverbPreset, InPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UResonanceAudioReverbPluginPreset::SetEnableRoomEffects(bool bInEnableRoomE
 
 	Parms.bInEnableRoomEffects = bInEnableRoomEffects;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetEnableRoomEffects"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetEnableRoomEffects", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetEnableRoomEffects, bInEnableRoomEffects)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UResonanceAudioReverbPluginPreset::SetReflectionScalar(float InReflectionSc
 
 	Parms.InReflectionScalar = InReflectionScalar;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReflectionScalar"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReflectionScalar", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetReflectionScalar, InReflectionScalar)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ void UResonanceAudioReverbPluginPreset::SetReverbBrightness(float InReverbBright
 
 	Parms.InReverbBrightness = InReverbBrightness;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReverbBrightness"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReverbBrightness", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetReverbBrightness, InReverbBrightness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UResonanceAudioReverbPluginPreset::SetReverbGain(float InReverbGain)
 
 	Parms.InReverbGain = InReverbGain;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReverbGain"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReverbGain", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetReverbGain, InReverbGain)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ void UResonanceAudioReverbPluginPreset::SetReverbTimeModifier(float InReverbTime
 
 	Parms.InReverbTimeModifier = InReverbTimeModifier;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReverbTimeModifier"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetReverbTimeModifier", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetReverbTimeModifier, InReverbTimeModifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ void UResonanceAudioReverbPluginPreset::SetRoomDimensions(const struct FVector& 
 
 	Parms.InDimensions = std::move(InDimensions);
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomDimensions"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomDimensions", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetRoomDimensions, InDimensions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ void UResonanceAudioReverbPluginPreset::SetRoomMaterials(const TArray<ERaMateria
 
 	Parms.InMaterials = std::move(InMaterials);
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomMaterials"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomMaterials", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetRoomMaterials, InMaterials)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ void UResonanceAudioReverbPluginPreset::SetRoomPosition(const struct FVector& In
 
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomPosition"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomPosition", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetRoomPosition, InPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ void UResonanceAudioReverbPluginPreset::SetRoomRotation(const struct FQuat& InRo
 
 	Parms.InRotation = std::move(InRotation);
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomRotation"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioReverbPluginPreset", "SetRoomRotation", SDK_PARMS_SIZE(Params::ResonanceAudioReverbPluginPreset_SetRoomRotation, InRotation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -342,7 +342,7 @@ void UResonanceAudioSpatializationSourceSettings::SetSoundSourceDirectivity(floa
 	Parms.InPattern = InPattern;
 	Parms.InSharpness = InSharpness;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioSpatializationSourceSettings", "SetSoundSourceDirectivity"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioSpatializationSourceSettings", "SetSoundSourceDirectivity", SDK_PARMS_SIZE(Params::ResonanceAudioSpatializationSourceSettings_SetSoundSourceDirectivity, InSharpness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ void UResonanceAudioSpatializationSourceSettings::SetSoundSourceSpread(float InS
 
 	Parms.InSpread = InSpread;
 
-	if (InSDKUtils::CanCall(Func, "ResonanceAudioSpatializationSourceSettings", "SetSoundSourceSpread"))
+	if (InSDKUtils::CanCall(Func, "ResonanceAudioSpatializationSourceSettings", "SetSoundSourceSpread", SDK_PARMS_SIZE(Params::ResonanceAudioSpatializationSourceSettings_SetSoundSourceSpread, InSpread)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

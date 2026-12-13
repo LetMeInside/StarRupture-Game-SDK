@@ -32,7 +32,7 @@ void UWBP_WeaponsToolsTab_C::AddModIcon(class UCrWeaponModDataAsset* ModDA, int3
 	Parms.ModDA = ModDA;
 	Parms.WeaponIndex = WeaponIndex;
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "AddModIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "AddModIcon", SDK_PARMS_SIZE(Params::WBP_WeaponsToolsTab_C_AddModIcon, WeaponIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -47,7 +47,7 @@ void UWBP_WeaponsToolsTab_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -68,7 +68,7 @@ void UWBP_WeaponsToolsTab_C::ExecuteUbergraph_WBP_WeaponsToolsTab(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "ExecuteUbergraph_WBP_WeaponsToolsTab"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "ExecuteUbergraph_WBP_WeaponsToolsTab", SDK_PARMS_SIZE(Params::WBP_WeaponsToolsTab_C_ExecuteUbergraph_WBP_WeaponsToolsTab, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void UBTT_FindRandomShootingLocationFromTarget_C::ExecuteUbergraph_BTT_FindRando
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_FindRandomShootingLocationFromTarget_C", "ExecuteUbergraph_BTT_FindRandomShootingLocationFromTarget"))
+	if (InSDKUtils::CanCall(Func, "BTT_FindRandomShootingLocationFromTarget_C", "ExecuteUbergraph_BTT_FindRandomShootingLocationFromTarget", SDK_PARMS_SIZE(Params::BTT_FindRandomShootingLocationFromTarget_C_ExecuteUbergraph_BTT_FindRandomShootingLocationFromTarget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_FindRandomShootingLocationFromTarget_C::ReceiveExecuteAI(class AAICont
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_FindRandomShootingLocationFromTarget_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_FindRandomShootingLocationFromTarget_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_FindRandomShootingLocationFromTarget_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

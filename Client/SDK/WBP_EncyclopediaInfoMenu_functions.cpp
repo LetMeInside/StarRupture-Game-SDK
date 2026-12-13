@@ -24,7 +24,7 @@ void UWBP_EncyclopediaInfoMenu_C::ClearEntryAuthorBP()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearEntryAuthorBP", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "ClearEntryAuthorBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "ClearEntryAuthorBP", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_EncyclopediaInfoMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_EncyclopediaInfoMenu_C::ExecuteUbergraph_WBP_EncyclopediaInfoMenu(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaInfoMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaInfoMenu", SDK_PARMS_SIZE(Params::WBP_EncyclopediaInfoMenu_C_ExecuteUbergraph_WBP_EncyclopediaInfoMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_EncyclopediaInfoMenu_C::SetEntryAuthorBP(const struct FEncyclopediaEnt
 
 	Parms.AuthorData = std::move(AuthorData);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "SetEntryAuthorBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "SetEntryAuthorBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaInfoMenu_C_SetEntryAuthorBP, AuthorData)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UWBP_EncyclopediaInfoMenu_C::SetEntryTitleBP(const class FText& Title)
 
 	Parms.Title = std::move(Title);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "SetEntryTitleBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "SetEntryTitleBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaInfoMenu_C_SetEntryTitleBP, Title)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

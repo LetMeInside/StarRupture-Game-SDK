@@ -32,7 +32,7 @@ void UBTTask_MoveAwayFromActor_C::ReceiveExecuteAI(class AAIController* OwnerCon
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_MoveAwayFromActor_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_MoveAwayFromActor_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_MoveAwayFromActor_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_MoveAwayFromActor_C::ExecuteUbergraph_BTTask_MoveAwayFromActor(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_MoveAwayFromActor_C", "ExecuteUbergraph_BTTask_MoveAwayFromActor"))
+	if (InSDKUtils::CanCall(Func, "BTTask_MoveAwayFromActor_C", "ExecuteUbergraph_BTTask_MoveAwayFromActor", SDK_PARMS_SIZE(Params::BTTask_MoveAwayFromActor_C_ExecuteUbergraph_BTTask_MoveAwayFromActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

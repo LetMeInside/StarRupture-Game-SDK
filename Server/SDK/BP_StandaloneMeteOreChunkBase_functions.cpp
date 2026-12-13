@@ -24,7 +24,7 @@ void ABP_StandaloneMeteOreChunkBase_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_StandaloneMeteOreChunkBase_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_StandaloneMeteOreChunkBase_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_StandaloneMeteOreChunkBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "OnResourceDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "OnResourceDepletedCosmeticsStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -88,7 +88,7 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentGrowbackSubstage(EEnviroWaveGro
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentGrowbackSubstage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentGrowbackSubstage"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentGrowbackSubstage", SDK_PARMS_SIZE(Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentGrowbackSubstage, GrowbackSubstage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -110,7 +110,7 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentFadeoutSubstage(EEnviroWaveFade
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentFadeoutSubstage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentFadeoutSubstage"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentFadeoutSubstage", SDK_PARMS_SIZE(Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentFadeoutSubstage, GrowbackSubstage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentEnvironmentalWaveType(EEnviroWa
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentEnvironmentalWaveType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentEnvironmentalWaveType"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentEnvironmentalWaveType", SDK_PARMS_SIZE(Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentEnvironmentalWaveType, CurrentEnviroWaveType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -154,7 +154,7 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentEnvironmentalWaveStage(EEnviroW
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentEnvironmentalWaveStage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentEnvironmentalWaveStage"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentEnvironmentalWaveStage", SDK_PARMS_SIZE(Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentEnvironmentalWaveStage, CurrentEnviroWaveStage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -178,7 +178,7 @@ void ABP_StandaloneMeteOreChunkBase_C::ExecuteUbergraph_BP_StandaloneMeteOreChun
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "ExecuteUbergraph_BP_StandaloneMeteOreChunkBase"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "ExecuteUbergraph_BP_StandaloneMeteOreChunkBase", SDK_PARMS_SIZE(Params::BP_StandaloneMeteOreChunkBase_C_ExecuteUbergraph_BP_StandaloneMeteOreChunkBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -193,7 +193,7 @@ void ABP_StandaloneMeteOreChunkBase_C::BP_OnSpawnedWithResourceDepleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSpawnedWithResourceDepleted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "BP_OnSpawnedWithResourceDepleted"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "BP_OnSpawnedWithResourceDepleted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -220,7 +220,7 @@ void ABP_StandaloneMeteOreChunkBase_C::BP_OnEnviroWaveStarted(EEnviroWave InWave
 	Parms.InWaveSettings = std::move(InWaveSettings);
 	Parms.InWaveProgress = InWaveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "BP_OnEnviroWaveStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "BP_OnEnviroWaveStarted", SDK_PARMS_SIZE(Params::BP_StandaloneMeteOreChunkBase_C_BP_OnEnviroWaveStarted, InWaveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void ABP_FE2_ball_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE2_ball_C::BallDrop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BallDrop", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "BallDrop"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "BallDrop", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE2_ball_C::BallLiftUp()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BallLiftUp", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "BallLiftUp"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "BallLiftUp", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE2_ball_C::BallOpen()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BallOpen", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "BallOpen"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "BallOpen", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_FE2_ball_C::ExecuteUbergraph_BP_FE2_ball(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ExecuteUbergraph_BP_FE2_ball"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ExecuteUbergraph_BP_FE2_ball", SDK_PARMS_SIZE(Params::BP_FE2_ball_C_ExecuteUbergraph_BP_FE2_ball, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void ABP_FE2_ball_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -126,7 +126,7 @@ void ABP_FE2_ball_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_FE2_ball_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -141,7 +141,7 @@ void ABP_FE2_ball_C::RingsStartRotate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingsStartRotate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "RingsStartRotate"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "RingsStartRotate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -156,7 +156,7 @@ void ABP_FE2_ball_C::SetupMI()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupMI", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "SetupMI"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "SetupMI", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -171,7 +171,7 @@ void ABP_FE2_ball_C::ShieldInnerAppear__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShieldInnerAppear__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ShieldInnerAppear__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ShieldInnerAppear__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -186,7 +186,7 @@ void ABP_FE2_ball_C::ShieldInnerAppear__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShieldInnerAppear__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ShieldInnerAppear__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "ShieldInnerAppear__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -201,7 +201,7 @@ void ABP_FE2_ball_C::Timeline_0__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_0__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_0__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -216,7 +216,7 @@ void ABP_FE2_ball_C::Timeline_0__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_0__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_0__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -231,7 +231,7 @@ void ABP_FE2_ball_C::Timeline_1__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_1__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_1__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -246,7 +246,7 @@ void ABP_FE2_ball_C::Timeline_1__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_1__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline_1__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -261,7 +261,7 @@ void ABP_FE2_ball_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -276,7 +276,7 @@ void ABP_FE2_ball_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -291,7 +291,7 @@ void ABP_FE2_ball_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_ball_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

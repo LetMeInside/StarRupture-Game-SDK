@@ -24,7 +24,7 @@ void ABP_DroneRailHelperT1_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -49,7 +49,7 @@ void ABP_DroneRailHelperT1_C::SetSplineSegment(class USplineMeshComponent* Splin
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "SetSplineSegment"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "SetSplineSegment", SDK_PARMS_SIZE(Params::BP_DroneRailHelperT1_C_SetSplineSegment, SecondPointIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ void ABP_DroneRailHelperT1_C::SetMeshColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_DroneRailHelperT1_C_SetMeshColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ void ABP_DroneRailHelperT1_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_DroneRailHelperT1_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -112,7 +112,7 @@ void ABP_DroneRailHelperT1_C::OnSetReplacingExistingActor(bool bSet)
 
 	Parms.bSet = bSet;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "OnSetReplacingExistingActor"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "OnSetReplacingExistingActor", SDK_PARMS_SIZE(Params::BP_DroneRailHelperT1_C_OnSetReplacingExistingActor, bSet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -133,7 +133,7 @@ void ABP_DroneRailHelperT1_C::OnConfirmedPoint(const struct FAuAPConfirmPointDat
 
 	Parms.NewPoint = std::move(NewPoint);
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "OnConfirmedPoint"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "OnConfirmedPoint", SDK_PARMS_SIZE(Params::BP_DroneRailHelperT1_C_OnConfirmedPoint, NewPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -154,7 +154,7 @@ void ABP_DroneRailHelperT1_C::ExecuteUbergraph_BP_DroneRailHelperT1(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "ExecuteUbergraph_BP_DroneRailHelperT1"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "ExecuteUbergraph_BP_DroneRailHelperT1", SDK_PARMS_SIZE(Params::BP_DroneRailHelperT1_C_ExecuteUbergraph_BP_DroneRailHelperT1, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -169,7 +169,7 @@ void ABP_DroneRailHelperT1_C::BP_OnCollisionHitsChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCollisionHitsChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "BP_OnCollisionHitsChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "BP_OnCollisionHitsChanged", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

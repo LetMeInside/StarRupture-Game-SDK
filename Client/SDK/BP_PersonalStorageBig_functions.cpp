@@ -30,7 +30,7 @@ void ABP_PersonalStorageBig_C::ExecuteUbergraph_BP_PersonalStorageBig(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "ExecuteUbergraph_BP_PersonalStorageBig"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "ExecuteUbergraph_BP_PersonalStorageBig", SDK_PARMS_SIZE(Params::BP_PersonalStorageBig_C_ExecuteUbergraph_BP_PersonalStorageBig, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_PersonalStorageBig_C::OnNameChanged(const class FString& NewName)
 
 	Parms.NewName = std::move(NewName);
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "OnNameChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "OnNameChanged", SDK_PARMS_SIZE(Params::BP_PersonalStorageBig_C_OnNameChanged, NewName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_PersonalStorageBig_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_PersonalStorageBig_C_OnUIOpened, bOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_PersonalStorageBig_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void ABP_PersonalStorageBig_C::UpdateDisplayedPersonalStorageName()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDisplayedPersonalStorageName", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "UpdateDisplayedPersonalStorageName"))
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorageBig_C", "UpdateDisplayedPersonalStorageName", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

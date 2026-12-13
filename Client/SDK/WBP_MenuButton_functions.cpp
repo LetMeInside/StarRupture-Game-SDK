@@ -24,7 +24,7 @@ void UWBP_MenuButton_C::BP_OnClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "BP_OnClicked"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "BP_OnClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_MenuButton_C::BP_OnHovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHovered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "BP_OnHovered"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "BP_OnHovered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void UWBP_MenuButton_C::BP_OnUnhovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnUnhovered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "BP_OnUnhovered"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "BP_OnUnhovered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UWBP_MenuButton_C::ExecuteUbergraph_WBP_MenuButton(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "ExecuteUbergraph_WBP_MenuButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "ExecuteUbergraph_WBP_MenuButton", SDK_PARMS_SIZE(Params::WBP_MenuButton_C_ExecuteUbergraph_WBP_MenuButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -96,7 +96,7 @@ void UWBP_MenuButton_C::UpdateButton(ECommonMessagingResult Action)
 
 	Parms.Action = Action;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "UpdateButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuButton_C", "UpdateButton", SDK_PARMS_SIZE(Params::WBP_MenuButton_C_UpdateButton, Action)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

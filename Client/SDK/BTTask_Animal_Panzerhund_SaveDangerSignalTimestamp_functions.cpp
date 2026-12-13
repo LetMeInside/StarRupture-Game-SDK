@@ -30,7 +30,7 @@ void UBTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C::ExecuteUbergraph_BTT
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp", SDK_PARMS_SIZE(Params::BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C_ExecuteUbergraph_BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C::ReceiveExecuteAI(cla
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Animal_Panzerhund_SaveDangerSignalTimestamp_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

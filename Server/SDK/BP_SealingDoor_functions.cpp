@@ -24,7 +24,7 @@ void ABP_SealingDoor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_SealingDoor_C::ExecuteUbergraph_BP_SealingDoor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "ExecuteUbergraph_BP_SealingDoor"))
+	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "ExecuteUbergraph_BP_SealingDoor", SDK_PARMS_SIZE(Params::BP_SealingDoor_C_ExecuteUbergraph_BP_SealingDoor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void ABP_SealingDoor_C::Door_Movement_out__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Door_Movement_out__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "Door_Movement_out__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "Door_Movement_out__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_SealingDoor_C::Door_Movement_out__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Door_Movement_out__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "Door_Movement_out__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "Door_Movement_out__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void ABP_SealingDoor_C::BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBound
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_SealingDoor_C_BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -133,7 +133,7 @@ void ABP_SealingDoor_C::BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBound
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_SealingDoor_C", "BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_SealingDoor_C_BndEvt__BP_SealingDoor_DoorTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

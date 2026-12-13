@@ -24,7 +24,7 @@ void ABP_FE2_MainEntrance_Console_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE2_MainEntrance_Console_C::StateUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StateUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "StateUpdate"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "StateUpdate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE2_MainEntrance_Console_C::SetupLights()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupLights", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "SetupLights"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "SetupLights", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE2_MainEntrance_Console_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_FE2_MainEntrance_Console_C::OnItemEnteredDelegate_Event()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemEnteredDelegate_Event", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "OnItemEnteredDelegate_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "OnItemEnteredDelegate_Event", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_FE2_MainEntrance_Console_C::K2_OnInteract(class APlayerController* InPc
 
 	Parms.InPc_K2_OnInteract = InPc_K2_OnInteract;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "K2_OnInteract"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "K2_OnInteract", SDK_PARMS_SIZE(Params::BP_FE2_MainEntrance_Console_C_K2_OnInteract, InPc_K2_OnInteract)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -126,7 +126,7 @@ void ABP_FE2_MainEntrance_Console_C::ExecuteUbergraph_BP_FE2_MainEntrance_Consol
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ExecuteUbergraph_BP_FE2_MainEntrance_Console"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ExecuteUbergraph_BP_FE2_MainEntrance_Console", SDK_PARMS_SIZE(Params::BP_FE2_MainEntrance_Console_C_ExecuteUbergraph_BP_FE2_MainEntrance_Console, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -141,7 +141,7 @@ void ABP_FE2_MainEntrance_Console_C::ConsoleOpening()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsoleOpening", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleOpening"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleOpening", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -156,7 +156,7 @@ void ABP_FE2_MainEntrance_Console_C::ConsoleOpened()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsoleOpened", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleOpened", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -171,7 +171,7 @@ void ABP_FE2_MainEntrance_Console_C::ConsoleClosing()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsoleClosing", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleClosing"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleClosing", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -186,7 +186,7 @@ void ABP_FE2_MainEntrance_Console_C::ConsoleClosed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ConsoleClosed", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleClosed"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "ConsoleClosed", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -201,7 +201,7 @@ void ABP_FE2_MainEntrance_Console_C::BP_FE2_MainEntrance_Validation_OLD()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_FE2_MainEntrance_Validation_OLD", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "BP_FE2_MainEntrance_Validation_OLD"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "BP_FE2_MainEntrance_Validation_OLD", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -216,7 +216,7 @@ void ABP_FE2_MainEntrance_Console_C::BP_FE2_Main_Validation_OLD()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_FE2_Main_Validation_OLD", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "BP_FE2_Main_Validation_OLD"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_Console_C", "BP_FE2_Main_Validation_OLD", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

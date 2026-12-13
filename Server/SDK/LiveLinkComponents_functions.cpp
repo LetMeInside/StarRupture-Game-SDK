@@ -34,7 +34,7 @@ void ULiveLinkComponentController::SetControlledComponent(TSubclassOf<class ULiv
 	Parms.InRoleClass = InRoleClass;
 	Parms.InComponent = InComponent;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "SetControlledComponent"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "SetControlledComponent", SDK_PARMS_SIZE(Params::LiveLinkComponentController_SetControlledComponent, InComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void ULiveLinkComponentController::SetSubjectRepresentation(const struct FLiveLi
 
 	Parms.InSubjectRepresentation = std::move(InSubjectRepresentation);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "SetSubjectRepresentation"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "SetSubjectRepresentation", SDK_PARMS_SIZE(Params::LiveLinkComponentController_SetSubjectRepresentation, InSubjectRepresentation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -91,7 +91,7 @@ class UActorComponent* ULiveLinkComponentController::GetControlledComponent(TSub
 
 	Parms.InRoleClass = InRoleClass;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "GetControlledComponent"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "GetControlledComponent", SDK_PARMS_SIZE(Params::LiveLinkComponentController_GetControlledComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -119,7 +119,7 @@ struct FLiveLinkSubjectRepresentation ULiveLinkComponentController::GetSubjectRe
 
 	Params::LiveLinkComponentController_GetSubjectRepresentation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "GetSubjectRepresentation"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkComponentController", "GetSubjectRepresentation", SDK_PARMS_SIZE(Params::LiveLinkComponentController_GetSubjectRepresentation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

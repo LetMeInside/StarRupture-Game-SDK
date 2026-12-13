@@ -33,7 +33,7 @@ float USkyCreatorFunctionLibrary::CentimetersToKilometers(const float Value)
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "CentimetersToKilometers"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "CentimetersToKilometers", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_CentimetersToKilometers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -72,7 +72,7 @@ bool USkyCreatorFunctionLibrary::CheckCloudDensityAtPosition(class UObject* Worl
 	Parms.Material = Material;
 	Parms.RenderTarget = RenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "CheckCloudDensityAtPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "CheckCloudDensityAtPosition", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_CheckCloudDensityAtPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -103,7 +103,7 @@ void USkyCreatorFunctionLibrary::ConvertRenderTargetToTexture2D(class UTextureRe
 
 	Parms.RenderTarget = RenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "ConvertRenderTargetToTexture2D"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "ConvertRenderTargetToTexture2D", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_ConvertRenderTargetToTexture2D, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -137,7 +137,7 @@ void USkyCreatorFunctionLibrary::CreateAndAssignMID(class UObject* WorldContextO
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "CreateAndAssignMID"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "CreateAndAssignMID", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_CreateAndAssignMID, InMID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -169,7 +169,7 @@ double USkyCreatorFunctionLibrary::ElevationRefraction(double F)
 
 	Parms.F = F;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "ElevationRefraction"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "ElevationRefraction", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_ElevationRefraction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -223,7 +223,7 @@ bool USkyCreatorFunctionLibrary::FindLightningPosition(class UObject* WorldConte
 	Parms.MaxHeight = MaxHeight;
 	Parms.DensityThreshold = DensityThreshold;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "FindLightningPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "FindLightningPosition", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_FindLightningPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -265,7 +265,7 @@ float USkyCreatorFunctionLibrary::GetCloudDensityAtPosition(class UObject* World
 	Parms.Material = Material;
 	Parms.RenderTarget = RenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "GetCloudDensityAtPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "GetCloudDensityAtPosition", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_GetCloudDensityAtPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -304,7 +304,7 @@ struct FCelestialPositionData USkyCreatorFunctionLibrary::GetRealMoonPosition(co
 	Parms.bIsDaylightSavingTime = bIsDaylightSavingTime;
 	Parms.DateTime = std::move(DateTime);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "GetRealMoonPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "GetRealMoonPosition", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_GetRealMoonPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -343,7 +343,7 @@ struct FCelestialPositionData USkyCreatorFunctionLibrary::GetRealSunPosition(con
 	Parms.bIsDaylightSavingTime = bIsDaylightSavingTime;
 	Parms.DateTime = std::move(DateTime);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "GetRealSunPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "GetRealSunPosition", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_GetRealSunPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -371,7 +371,7 @@ bool USkyCreatorFunctionLibrary::IsApplicationForegroundNow()
 
 	Params::SkyCreatorFunctionLibrary_IsApplicationForegroundNow Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "IsApplicationForegroundNow"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "IsApplicationForegroundNow", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_IsApplicationForegroundNow, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -402,7 +402,7 @@ float USkyCreatorFunctionLibrary::KilometersToCentimeters(const float Value)
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "KilometersToCentimeters"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "KilometersToCentimeters", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_KilometersToCentimeters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -433,7 +433,7 @@ class UTexture2D* USkyCreatorFunctionLibrary::DynamicConvertRenderTargetToTextur
 
 	Parms.RenderTarget = RenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "DynamicConvertRenderTargetToTexture2D"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorFunctionLibrary", "DynamicConvertRenderTargetToTexture2D", SDK_PARMS_SIZE(Params::SkyCreatorFunctionLibrary_DynamicConvertRenderTargetToTexture2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -461,7 +461,7 @@ struct FSkyCreatorWeatherSettings USkyCreatorWeatherPreset::GetWeatherPresetSett
 
 	Params::SkyCreatorWeatherPreset_GetWeatherPresetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreatorWeatherPreset", "GetWeatherPresetSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreatorWeatherPreset", "GetWeatherPresetSettings", SDK_PARMS_SIZE(Params::SkyCreatorWeatherPreset_GetWeatherPresetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -493,7 +493,7 @@ bool ASkyCreator::FindLightningPosition(const struct FVector& Position, struct F
 
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "FindLightningPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "FindLightningPosition", SDK_PARMS_SIZE(Params::SkyCreator_FindLightningPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -527,7 +527,7 @@ float ASkyCreator::GetCloudDensityAtPosition(const struct FVector& Position)
 
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetCloudDensityAtPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetCloudDensityAtPosition", SDK_PARMS_SIZE(Params::SkyCreator_GetCloudDensityAtPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -555,7 +555,7 @@ struct FVector ASkyCreator::GetLastLightningPosition()
 
 	Params::SkyCreator_GetLastLightningPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetLastLightningPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetLastLightningPosition", SDK_PARMS_SIZE(Params::SkyCreator_GetLastLightningPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -586,7 +586,7 @@ struct FRotator ASkyCreator::GetMoonPosition(float Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetMoonPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetMoonPosition", SDK_PARMS_SIZE(Params::SkyCreator_GetMoonPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -617,7 +617,7 @@ struct FRotator ASkyCreator::GetSunPosition(float Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSunPosition"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSunPosition", SDK_PARMS_SIZE(Params::SkyCreator_GetSunPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -651,7 +651,7 @@ void ASkyCreator::LerpBackgroundCloudSettings(const struct FSkyCreatorBackground
 	Parms.InBackgroundCloudSettingsB = std::move(InBackgroundCloudSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpBackgroundCloudSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpBackgroundCloudSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpBackgroundCloudSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -683,7 +683,7 @@ void ASkyCreator::LerpExponentialHeightFogSettings(const struct FSkyCreatorExpon
 	Parms.InExponentialHeightFogSettingsB = std::move(InExponentialHeightFogSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpExponentialHeightFogSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpExponentialHeightFogSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpExponentialHeightFogSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -715,7 +715,7 @@ void ASkyCreator::LerpMaterialFXSettings(const struct FSkyCreatorMaterialFXSetti
 	Parms.InMaterialFXSettingsB = std::move(InMaterialFXSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpMaterialFXSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpMaterialFXSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpMaterialFXSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -747,7 +747,7 @@ void ASkyCreator::LerpMoonLightSettings(const struct FSkyCreatorMoonLightSetting
 	Parms.InMoonLightSettingsB = std::move(InMoonLightSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpMoonLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpMoonLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpMoonLightSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -779,7 +779,7 @@ void ASkyCreator::LerpPostProcessSettings(const struct FSkyCreatorPostProcessSet
 	Parms.InPostProcessSettingsB = std::move(InPostProcessSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpPostProcessSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpPostProcessSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpPostProcessSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -811,7 +811,7 @@ void ASkyCreator::LerpPuddlesAmount(float PuddlesAmountA, float PuddlesAmountB, 
 	Parms.PuddlesAmountB = PuddlesAmountB;
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpPuddlesAmount"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpPuddlesAmount", SDK_PARMS_SIZE(Params::SkyCreator_LerpPuddlesAmount, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -843,7 +843,7 @@ void ASkyCreator::LerpSkyAtmosphereSettings(const struct FSkyCreatorSkyAtmospher
 	Parms.InSkyAtmosphereSettingsB = std::move(InSkyAtmosphereSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSkyAtmosphereSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSkyAtmosphereSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpSkyAtmosphereSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -875,7 +875,7 @@ void ASkyCreator::LerpSkyLightSettings(const struct FSkyCreatorSkyLightSettings&
 	Parms.InSkyLightSettingsB = std::move(InSkyLightSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSkyLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSkyLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpSkyLightSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -907,7 +907,7 @@ void ASkyCreator::LerpSnowAmount(float SnowAmountA, float SnowAmountB, float Alp
 	Parms.SnowAmountB = SnowAmountB;
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSnowAmount"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSnowAmount", SDK_PARMS_SIZE(Params::SkyCreator_LerpSnowAmount, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -939,7 +939,7 @@ void ASkyCreator::LerpStarMapSettings(const struct FSkyCreatorStarMapSettings& I
 	Parms.InStarMapSettingsB = std::move(InStarMapSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpStarMapSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpStarMapSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpStarMapSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -971,7 +971,7 @@ void ASkyCreator::LerpSunLightSettings(const struct FSkyCreatorSunLightSettings&
 	Parms.InSunLightSettingsB = std::move(InSunLightSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSunLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpSunLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpSunLightSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1003,7 +1003,7 @@ void ASkyCreator::LerpVolumetricCloudSettings(const struct FSkyCreatorVolumetric
 	Parms.InVolumetricCloudSettingsB = std::move(InVolumetricCloudSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpVolumetricCloudSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpVolumetricCloudSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpVolumetricCloudSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1035,7 +1035,7 @@ void ASkyCreator::LerpWeatherFXSettings(const struct FSkyCreatorWeatherFXSetting
 	Parms.InWeatherFXSettingsB = std::move(InWeatherFXSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWeatherFXSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWeatherFXSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpWeatherFXSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1067,7 +1067,7 @@ void ASkyCreator::LerpWeatherSettings(const struct FSkyCreatorWeatherSettings& I
 	Parms.InWeatherSettingsB = std::move(InWeatherSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWeatherSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWeatherSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpWeatherSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1099,7 +1099,7 @@ void ASkyCreator::LerpWetnessAmount(float WetnessAmountA, float WetnessAmountB, 
 	Parms.WetnessAmountB = WetnessAmountB;
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWetnessAmount"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWetnessAmount", SDK_PARMS_SIZE(Params::SkyCreator_LerpWetnessAmount, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1131,7 +1131,7 @@ void ASkyCreator::LerpWindIndependentSettings(const struct FSkyCreatorWindSettin
 	Parms.InWindSettingsB = std::move(InWindSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWindIndependentSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWindIndependentSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpWindIndependentSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1163,7 +1163,7 @@ void ASkyCreator::LerpWindSettings(const struct FSkyCreatorWindSettings& InWindS
 	Parms.InWindSettingsB = std::move(InWindSettingsB);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWindSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "LerpWindSettings", SDK_PARMS_SIZE(Params::SkyCreator_LerpWindSettings, Alpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1185,7 +1185,7 @@ void ASkyCreator::OnRep_UpdateTime()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SkyCreator", "OnRep_UpdateTime");
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "OnRep_UpdateTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "OnRep_UpdateTime", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1207,7 +1207,7 @@ void ASkyCreator::OnRep_UpdateWeather()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SkyCreator", "OnRep_UpdateWeather");
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "OnRep_UpdateWeather"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "OnRep_UpdateWeather", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1237,7 +1237,7 @@ void ASkyCreator::RealtimeTimeOfDay(float DeltaSeconds, float DayCycleDuration)
 	Parms.DeltaSeconds = DeltaSeconds;
 	Parms.DayCycleDuration = DayCycleDuration;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "RealtimeTimeOfDay"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "RealtimeTimeOfDay", SDK_PARMS_SIZE(Params::SkyCreator_RealtimeTimeOfDay, DayCycleDuration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1265,7 +1265,7 @@ void ASkyCreator::SetBackgroundCloudSettings(const struct FSkyCreatorBackgroundC
 
 	Parms.InBackgroundCloudSettings = std::move(InBackgroundCloudSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetBackgroundCloudSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetBackgroundCloudSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetBackgroundCloudSettings, InBackgroundCloudSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1293,7 +1293,7 @@ void ASkyCreator::SetbDaylightSavingTime(bool NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetbDaylightSavingTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetbDaylightSavingTime", SDK_PARMS_SIZE(Params::SkyCreator_SetbDaylightSavingTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1321,7 +1321,7 @@ void ASkyCreator::SetCloudMapOffset(const struct FVector2D& NewValue)
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetCloudMapOffset"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetCloudMapOffset", SDK_PARMS_SIZE(Params::SkyCreator_SetCloudMapOffset, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1349,7 +1349,7 @@ void ASkyCreator::SetDay(int32 NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetDay"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetDay", SDK_PARMS_SIZE(Params::SkyCreator_SetDay, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1377,7 +1377,7 @@ void ASkyCreator::SetEditorTimeOfDay(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetEditorTimeOfDay"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetEditorTimeOfDay", SDK_PARMS_SIZE(Params::SkyCreator_SetEditorTimeOfDay, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1405,7 +1405,7 @@ void ASkyCreator::SetEditorWeatherPreset(class USkyCreatorWeatherPreset* NewValu
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetEditorWeatherPreset"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetEditorWeatherPreset", SDK_PARMS_SIZE(Params::SkyCreator_SetEditorWeatherPreset, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1433,7 +1433,7 @@ void ASkyCreator::SetEditorWeatherSettings(const struct FSkyCreatorWeatherSettin
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetEditorWeatherSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetEditorWeatherSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetEditorWeatherSettings, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1461,7 +1461,7 @@ void ASkyCreator::SetExponentialHeightFogSettings(const struct FSkyCreatorExpone
 
 	Parms.InExponentialHeightFogSettings = std::move(InExponentialHeightFogSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetExponentialHeightFogSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetExponentialHeightFogSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetExponentialHeightFogSettings, InExponentialHeightFogSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1489,7 +1489,7 @@ void ASkyCreator::SetLatitude(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLatitude"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLatitude", SDK_PARMS_SIZE(Params::SkyCreator_SetLatitude, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1517,7 +1517,7 @@ void ASkyCreator::SetLayerBottomAltitude(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLayerBottomAltitude"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLayerBottomAltitude", SDK_PARMS_SIZE(Params::SkyCreator_SetLayerBottomAltitude, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1545,7 +1545,7 @@ void ASkyCreator::SetLayerHeight(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLayerHeight"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLayerHeight", SDK_PARMS_SIZE(Params::SkyCreator_SetLayerHeight, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1573,7 +1573,7 @@ void ASkyCreator::SetLongitude(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLongitude"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetLongitude", SDK_PARMS_SIZE(Params::SkyCreator_SetLongitude, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1601,7 +1601,7 @@ void ASkyCreator::SetMaterialFXSettings(const struct FSkyCreatorMaterialFXSettin
 
 	Parms.InMaterialFXSettings = std::move(InMaterialFXSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMaterialFXSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMaterialFXSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetMaterialFXSettings, InMaterialFXSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1629,7 +1629,7 @@ void ASkyCreator::SetMonth(int32 NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMonth"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMonth", SDK_PARMS_SIZE(Params::SkyCreator_SetMonth, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1657,7 +1657,7 @@ void ASkyCreator::SetMoonAtmosphereDiskColorScale(const struct FLinearColor& New
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonAtmosphereDiskColorScale"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonAtmosphereDiskColorScale", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonAtmosphereDiskColorScale, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1685,7 +1685,7 @@ void ASkyCreator::SetMoonAzimuth(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonAzimuth"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonAzimuth", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonAzimuth, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1713,7 +1713,7 @@ void ASkyCreator::SetMoonDiskSize(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonDiskSize"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonDiskSize", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonDiskSize, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1741,7 +1741,7 @@ void ASkyCreator::SetMoonElevation(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonElevation"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonElevation", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonElevation, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1769,7 +1769,7 @@ void ASkyCreator::SetMoonIntensity(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonIntensity"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonIntensity", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonIntensity, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1797,7 +1797,7 @@ void ASkyCreator::SetMoonLightSettings(const struct FSkyCreatorMoonLightSettings
 
 	Parms.InMoonLightSettings = std::move(InMoonLightSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonLightSettings, InMoonLightSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1825,7 +1825,7 @@ void ASkyCreator::SetMoonPhase(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonPhase"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonPhase", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonPhase, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1853,7 +1853,7 @@ void ASkyCreator::SetMoonriseTime(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonriseTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonriseTime", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonriseTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1881,7 +1881,7 @@ void ASkyCreator::SetMoonRotation(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonRotation"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonRotation", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonRotation, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1909,7 +1909,7 @@ void ASkyCreator::SetMoonsetTime(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonsetTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonsetTime", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonsetTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1943,7 +1943,7 @@ void ASkyCreator::SetMoonSimplePositionSettings(const float InMoonriseTime, cons
 	Parms.InMoonElevation = InMoonElevation;
 	Parms.InMoonAzimuth = InMoonAzimuth;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonSimplePositionSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetMoonSimplePositionSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetMoonSimplePositionSettings, InMoonAzimuth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1971,7 +1971,7 @@ void ASkyCreator::SetPostProcessSettings(const struct FSkyCreatorPostProcessSett
 
 	Parms.InPostProcessSettings = std::move(InPostProcessSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetPostProcessSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetPostProcessSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetPostProcessSettings, InPostProcessSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2011,7 +2011,7 @@ void ASkyCreator::SetRealPositionSettings(const float InLatitude, const float In
 	Parms.InMonth = InMonth;
 	Parms.InDay = InDay;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetRealPositionSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetRealPositionSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetRealPositionSettings, InDay)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2039,7 +2039,7 @@ void ASkyCreator::SetSkyAtmosphereSettings(const struct FSkyCreatorSkyAtmosphere
 
 	Parms.InSkyAtmosphereSettings = std::move(InSkyAtmosphereSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSkyAtmosphereSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSkyAtmosphereSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetSkyAtmosphereSettings, InSkyAtmosphereSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2067,7 +2067,7 @@ void ASkyCreator::SetSkyLightSettings(const struct FSkyCreatorSkyLightSettings& 
 
 	Parms.InSkyLightSettings = std::move(InSkyLightSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSkyLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSkyLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetSkyLightSettings, InSkyLightSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2095,7 +2095,7 @@ void ASkyCreator::SetStarMapAdditionalRotation(const struct FVector& NewValue)
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetStarMapAdditionalRotation"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetStarMapAdditionalRotation", SDK_PARMS_SIZE(Params::SkyCreator_SetStarMapAdditionalRotation, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2123,7 +2123,7 @@ void ASkyCreator::SetStarMapSettings(const struct FSkyCreatorStarMapSettings& In
 
 	Parms.InStarMapSettings = std::move(InStarMapSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetStarMapSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetStarMapSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetStarMapSettings, InStarMapSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2151,7 +2151,7 @@ void ASkyCreator::SetSunAtmosphereDiskColorScale(const struct FLinearColor& NewV
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunAtmosphereDiskColorScale"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunAtmosphereDiskColorScale", SDK_PARMS_SIZE(Params::SkyCreator_SetSunAtmosphereDiskColorScale, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2179,7 +2179,7 @@ void ASkyCreator::SetSunAzimuth(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunAzimuth"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunAzimuth", SDK_PARMS_SIZE(Params::SkyCreator_SetSunAzimuth, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2207,7 +2207,7 @@ void ASkyCreator::SetSunDawnOffsetTime(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunDawnOffsetTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunDawnOffsetTime", SDK_PARMS_SIZE(Params::SkyCreator_SetSunDawnOffsetTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2235,7 +2235,7 @@ void ASkyCreator::SetSunDiskSize(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunDiskSize"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunDiskSize", SDK_PARMS_SIZE(Params::SkyCreator_SetSunDiskSize, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2263,7 +2263,7 @@ void ASkyCreator::SetSunDuskOffsetTime(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunDuskOffsetTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunDuskOffsetTime", SDK_PARMS_SIZE(Params::SkyCreator_SetSunDuskOffsetTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2291,7 +2291,7 @@ void ASkyCreator::SetSunElevation(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunElevation"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunElevation", SDK_PARMS_SIZE(Params::SkyCreator_SetSunElevation, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2319,7 +2319,7 @@ void ASkyCreator::SetSunIntensity(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunIntensity"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunIntensity", SDK_PARMS_SIZE(Params::SkyCreator_SetSunIntensity, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2347,7 +2347,7 @@ void ASkyCreator::SetSunLightSettings(const struct FSkyCreatorSunLightSettings& 
 
 	Parms.InSunLightSettings = std::move(InSunLightSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetSunLightSettings, InSunLightSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2375,7 +2375,7 @@ void ASkyCreator::SetSunMinAngleAtDawnDusk(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunMinAngleAtDawnDusk"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunMinAngleAtDawnDusk", SDK_PARMS_SIZE(Params::SkyCreator_SetSunMinAngleAtDawnDusk, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2403,7 +2403,7 @@ void ASkyCreator::SetSunriseTime(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunriseTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunriseTime", SDK_PARMS_SIZE(Params::SkyCreator_SetSunriseTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2431,7 +2431,7 @@ void ASkyCreator::SetSunsetTime(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunsetTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunsetTime", SDK_PARMS_SIZE(Params::SkyCreator_SetSunsetTime, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2465,7 +2465,7 @@ void ASkyCreator::SetSunSimplePositionSettings(const float InSunriseTime, const 
 	Parms.InSunElevation = InSunElevation;
 	Parms.InSunAzimuth = InSunAzimuth;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunSimplePositionSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetSunSimplePositionSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetSunSimplePositionSettings, InSunAzimuth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2493,7 +2493,7 @@ void ASkyCreator::SetTime(float InTime)
 
 	Parms.InTime = InTime;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetTime", SDK_PARMS_SIZE(Params::SkyCreator_SetTime, InTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2521,7 +2521,7 @@ void ASkyCreator::SetTimeZone(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetTimeZone"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetTimeZone", SDK_PARMS_SIZE(Params::SkyCreator_SetTimeZone, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2549,7 +2549,7 @@ void ASkyCreator::SetVolumetricCloudSettings(const struct FSkyCreatorVolumetricC
 
 	Parms.InVolumetricCloudSettings = std::move(InVolumetricCloudSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetVolumetricCloudSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetVolumetricCloudSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetVolumetricCloudSettings, InVolumetricCloudSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2577,7 +2577,7 @@ void ASkyCreator::SetWeatherFXSettings(const struct FSkyCreatorWeatherFXSettings
 
 	Parms.InWeatherFXSettings = std::move(InWeatherFXSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWeatherFXSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWeatherFXSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetWeatherFXSettings, InWeatherFXSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2605,7 +2605,7 @@ void ASkyCreator::SetWeatherSettings(const struct FSkyCreatorWeatherSettings& In
 
 	Parms.InWeatherSettings = std::move(InWeatherSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWeatherSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWeatherSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetWeatherSettings, InWeatherSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2633,7 +2633,7 @@ void ASkyCreator::SetWindIndependentSettings(const struct FSkyCreatorWindSetting
 
 	Parms.InWindSettings = std::move(InWindSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWindIndependentSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWindIndependentSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetWindIndependentSettings, InWindSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2661,7 +2661,7 @@ void ASkyCreator::SetWindSettings(const struct FSkyCreatorWindSettings& InWindSe
 
 	Parms.InWindSettings = std::move(InWindSettings);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWindSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetWindSettings", SDK_PARMS_SIZE(Params::SkyCreator_SetWindSettings, InWindSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2689,7 +2689,7 @@ void ASkyCreator::SetYear(int32 NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetYear"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SetYear", SDK_PARMS_SIZE(Params::SkyCreator_SetYear, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2717,7 +2717,7 @@ void ASkyCreator::SpawnLightningStrike(const struct FVector& LightningPosition)
 
 	Parms.LightningPosition = std::move(LightningPosition);
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "SpawnLightningStrike"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "SpawnLightningStrike", SDK_PARMS_SIZE(Params::SkyCreator_SpawnLightningStrike, LightningPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2739,7 +2739,7 @@ void ASkyCreator::UpdateSettingsSequencer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SkyCreator", "UpdateSettingsSequencer");
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "UpdateSettingsSequencer"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "UpdateSettingsSequencer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2765,7 +2765,7 @@ struct FSkyCreatorBackgroundCloudSettings ASkyCreator::GetBackgroundCloudSetting
 
 	Params::SkyCreator_GetBackgroundCloudSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetBackgroundCloudSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetBackgroundCloudSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetBackgroundCloudSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2793,7 +2793,7 @@ struct FSkyCreatorExponentialHeightFogSettings ASkyCreator::GetExponentialHeight
 
 	Params::SkyCreator_GetExponentialHeightFogSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetExponentialHeightFogSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetExponentialHeightFogSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetExponentialHeightFogSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2821,7 +2821,7 @@ struct FSkyCreatorMoonLightSettings ASkyCreator::GetMoonLightSettings() const
 
 	Params::SkyCreator_GetMoonLightSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetMoonLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetMoonLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetMoonLightSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2849,7 +2849,7 @@ float ASkyCreator::GetMoonPhase() const
 
 	Params::SkyCreator_GetMoonPhase Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetMoonPhase"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetMoonPhase", SDK_PARMS_SIZE(Params::SkyCreator_GetMoonPhase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2877,7 +2877,7 @@ struct FSkyCreatorPostProcessSettings ASkyCreator::GetPostProcessSettings() cons
 
 	Params::SkyCreator_GetPostProcessSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetPostProcessSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetPostProcessSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetPostProcessSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2905,7 +2905,7 @@ struct FSkyCreatorSkyAtmosphereSettings ASkyCreator::GetSkyAtmosphereSettings() 
 
 	Params::SkyCreator_GetSkyAtmosphereSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSkyAtmosphereSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSkyAtmosphereSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetSkyAtmosphereSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2933,7 +2933,7 @@ struct FSkyCreatorSkyLightSettings ASkyCreator::GetSkyLightSettings() const
 
 	Params::SkyCreator_GetSkyLightSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSkyLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSkyLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetSkyLightSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2961,7 +2961,7 @@ struct FRotator ASkyCreator::GetStarMapRotation() const
 
 	Params::SkyCreator_GetStarMapRotation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetStarMapRotation"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetStarMapRotation", SDK_PARMS_SIZE(Params::SkyCreator_GetStarMapRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2989,7 +2989,7 @@ struct FSkyCreatorStarMapSettings ASkyCreator::GetStarMapSettings() const
 
 	Params::SkyCreator_GetStarMapSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetStarMapSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetStarMapSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetStarMapSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3017,7 +3017,7 @@ struct FSkyCreatorSunLightSettings ASkyCreator::GetSunLightSettings() const
 
 	Params::SkyCreator_GetSunLightSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSunLightSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetSunLightSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetSunLightSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3045,7 +3045,7 @@ float ASkyCreator::GetTime() const
 
 	Params::SkyCreator_GetTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetTime"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetTime", SDK_PARMS_SIZE(Params::SkyCreator_GetTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3073,7 +3073,7 @@ struct FSkyCreatorVolumetricCloudSettings ASkyCreator::GetVolumetricCloudSetting
 
 	Params::SkyCreator_GetVolumetricCloudSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetVolumetricCloudSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetVolumetricCloudSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetVolumetricCloudSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3101,7 +3101,7 @@ struct FSkyCreatorWeatherFXSettings ASkyCreator::GetWeatherFXSettings() const
 
 	Params::SkyCreator_GetWeatherFXSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWeatherFXSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWeatherFXSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetWeatherFXSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3129,7 +3129,7 @@ struct FSkyCreatorMaterialFXSettings ASkyCreator::GetWeatherMaterialFXSettings()
 
 	Params::SkyCreator_GetWeatherMaterialFXSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWeatherMaterialFXSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWeatherMaterialFXSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetWeatherMaterialFXSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3157,7 +3157,7 @@ struct FSkyCreatorWeatherSettings ASkyCreator::GetWeatherSettings() const
 
 	Params::SkyCreator_GetWeatherSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWeatherSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWeatherSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetWeatherSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3185,7 +3185,7 @@ struct FSkyCreatorWindSettings ASkyCreator::GetWindSettings() const
 
 	Params::SkyCreator_GetWindSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWindSettings"))
+	if (InSDKUtils::CanCall(Func, "SkyCreator", "GetWindSettings", SDK_PARMS_SIZE(Params::SkyCreator_GetWindSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

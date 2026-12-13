@@ -30,7 +30,7 @@ void UWBP_EncyclopediaAudiologInfoMenu_C::ExecuteUbergraph_WBP_EncyclopediaAudio
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaAudiologInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaAudiologInfoMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaAudiologInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaAudiologInfoMenu", SDK_PARMS_SIZE(Params::WBP_EncyclopediaAudiologInfoMenu_C_ExecuteUbergraph_WBP_EncyclopediaAudiologInfoMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_EncyclopediaAudiologInfoMenu_C::SetEntryTitleBP(const class FText& Tit
 
 	Parms.Title = std::move(Title);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaAudiologInfoMenu_C", "SetEntryTitleBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaAudiologInfoMenu_C", "SetEntryTitleBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaAudiologInfoMenu_C_SetEntryTitleBP, Title)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

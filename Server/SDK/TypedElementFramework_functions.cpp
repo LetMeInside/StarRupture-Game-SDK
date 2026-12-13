@@ -35,7 +35,7 @@ bool UTypedElementHandleLibrary::Equal(const struct FScriptTypedElementHandle& L
 	Parms.LHS = std::move(LHS);
 	Parms.RHS = std::move(RHS);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "Equal"))
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "Equal", SDK_PARMS_SIZE(Params::TypedElementHandleLibrary_Equal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ bool UTypedElementHandleLibrary::IsSet(const struct FScriptTypedElementHandle& E
 
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "IsSet"))
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "IsSet", SDK_PARMS_SIZE(Params::TypedElementHandleLibrary_IsSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -99,7 +99,7 @@ bool UTypedElementHandleLibrary::NotEqual(const struct FScriptTypedElementHandle
 	Parms.LHS = std::move(LHS);
 	Parms.RHS = std::move(RHS);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "NotEqual"))
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "NotEqual", SDK_PARMS_SIZE(Params::TypedElementHandleLibrary_NotEqual, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -129,7 +129,7 @@ void UTypedElementHandleLibrary::Release(struct FScriptTypedElementHandle& Eleme
 
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "Release"))
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "Release", SDK_PARMS_SIZE(Params::TypedElementHandleLibrary_Release, ElementHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -162,7 +162,7 @@ bool UTypedElementListLibrary::Add(const struct FScriptTypedElementListProxy& El
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Add"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Add", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Add, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ void UTypedElementListLibrary::Append(const struct FScriptTypedElementListProxy&
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandles = std::move(ElementHandles);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Append"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Append", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Append, ElementHandles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -224,7 +224,7 @@ void UTypedElementListLibrary::AppendList(const struct FScriptTypedElementListPr
 	Parms.ElementList = std::move(ElementList);
 	Parms.OtherElementList = std::move(OtherElementList);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "AppendList"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "AppendList", SDK_PARMS_SIZE(Params::TypedElementListLibrary_AppendList, OtherElementList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -253,7 +253,7 @@ struct FScriptTypedElementListProxy UTypedElementListLibrary::Clone(const struct
 
 	Parms.ElementList = std::move(ElementList);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Clone"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Clone", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Clone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -286,7 +286,7 @@ bool UTypedElementListLibrary::Contains(const struct FScriptTypedElementListProx
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Contains"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Contains", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Contains, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -319,7 +319,7 @@ int32 UTypedElementListLibrary::CountElements(const struct FScriptTypedElementLi
 	Parms.ElementList = std::move(ElementList);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CountElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CountElements", SDK_PARMS_SIZE(Params::TypedElementListLibrary_CountElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -352,7 +352,7 @@ int32 UTypedElementListLibrary::CountElementsOfType(const struct FScriptTypedEle
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementTypeName = ElementTypeName;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CountElementsOfType"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CountElementsOfType", SDK_PARMS_SIZE(Params::TypedElementListLibrary_CountElementsOfType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -383,7 +383,7 @@ struct FScriptTypedElementListProxy UTypedElementListLibrary::CreateScriptElemen
 
 	Parms.Registry = Registry;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CreateScriptElementList"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CreateScriptElementList", SDK_PARMS_SIZE(Params::TypedElementListLibrary_CreateScriptElementList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -415,7 +415,7 @@ void UTypedElementListLibrary::Empty(const struct FScriptTypedElementListProxy& 
 	Parms.ElementList = std::move(ElementList);
 	Parms.Slack = Slack;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Empty"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Empty", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Empty, Slack)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -446,7 +446,7 @@ struct FScriptTypedElementHandle UTypedElementListLibrary::GetElementHandleAt(co
 	Parms.ElementList = std::move(ElementList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementHandleAt"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementHandleAt", SDK_PARMS_SIZE(Params::TypedElementListLibrary_GetElementHandleAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -479,7 +479,7 @@ TArray<struct FScriptTypedElementHandle> UTypedElementListLibrary::GetElementHan
 	Parms.ElementList = std::move(ElementList);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementHandles"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementHandles", SDK_PARMS_SIZE(Params::TypedElementListLibrary_GetElementHandles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -514,7 +514,7 @@ class UObject* UTypedElementListLibrary::GetElementInterface(const struct FScrip
 	Parms.ElementHandle = std::move(ElementHandle);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementInterface"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementInterface", SDK_PARMS_SIZE(Params::TypedElementListLibrary_GetElementInterface, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -547,7 +547,7 @@ bool UTypedElementListLibrary::HasElements(const struct FScriptTypedElementListP
 	Parms.ElementList = std::move(ElementList);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "HasElements"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "HasElements", SDK_PARMS_SIZE(Params::TypedElementListLibrary_HasElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -580,7 +580,7 @@ bool UTypedElementListLibrary::HasElementsOfType(const struct FScriptTypedElemen
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementTypeName = ElementTypeName;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "HasElementsOfType"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "HasElementsOfType", SDK_PARMS_SIZE(Params::TypedElementListLibrary_HasElementsOfType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -613,7 +613,7 @@ bool UTypedElementListLibrary::IsValidIndex(const struct FScriptTypedElementList
 	Parms.ElementList = std::move(ElementList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "IsValidIndex"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "IsValidIndex", SDK_PARMS_SIZE(Params::TypedElementListLibrary_IsValidIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -644,7 +644,7 @@ int32 UTypedElementListLibrary::Num(const struct FScriptTypedElementListProxy& E
 
 	Parms.ElementList = std::move(ElementList);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Num"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Num", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Num, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -677,7 +677,7 @@ bool UTypedElementListLibrary::Remove(const struct FScriptTypedElementListProxy&
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Remove"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Remove", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Remove, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -709,7 +709,7 @@ void UTypedElementListLibrary::Reserve(const struct FScriptTypedElementListProxy
 	Parms.ElementList = std::move(ElementList);
 	Parms.Size = Size;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Reserve"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Reserve", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Reserve, Size)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -737,7 +737,7 @@ void UTypedElementListLibrary::Reset(const struct FScriptTypedElementListProxy& 
 
 	Parms.ElementList = std::move(ElementList);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Reset"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Reset", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Reset, ElementList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -765,7 +765,7 @@ void UTypedElementListLibrary::Shrink(const struct FScriptTypedElementListProxy&
 
 	Parms.ElementList = std::move(ElementList);
 
-	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Shrink"))
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Shrink", SDK_PARMS_SIZE(Params::TypedElementListLibrary_Shrink, ElementList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -791,7 +791,7 @@ class UTypedElementRegistry* UTypedElementRegistry::GetInstance()
 
 	Params::TypedElementRegistry_GetInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TypedElementRegistry", "GetInstance"))
+	if (InSDKUtils::CanCall(Func, "TypedElementRegistry", "GetInstance", SDK_PARMS_SIZE(Params::TypedElementRegistry_GetInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -824,7 +824,7 @@ class UObject* UTypedElementRegistry::GetElementInterface(const struct FScriptTy
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	if (InSDKUtils::CanCall(Func, "TypedElementRegistry", "GetElementInterface"))
+	if (InSDKUtils::CanCall(Func, "TypedElementRegistry", "GetElementInterface", SDK_PARMS_SIZE(Params::TypedElementRegistry_GetElementInterface, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -853,7 +853,7 @@ class FText ITestTypedElementInterfaceA::GetDisplayName(const struct FScriptType
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceA_GetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -886,7 +886,7 @@ bool ITestTypedElementInterfaceA::SetDisplayName(const struct FScriptTypedElemen
 	Parms.InNewName = std::move(InNewName);
 	Parms.bNotify = bNotify;
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceA_SetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -915,7 +915,7 @@ bool ITestTypedElementInterfaceB::MarkAsTested(const struct FScriptTypedElementH
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceB", "MarkAsTested"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceB", "MarkAsTested", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceB_MarkAsTested, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -944,7 +944,7 @@ bool ITestTypedElementInterfaceC::GetIsTested(const struct FScriptTypedElementHa
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceC", "GetIsTested"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceC", "GetIsTested", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceC_GetIsTested, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -973,7 +973,7 @@ class FText UTestTypedElementInterfaceA_ImplTyped::GetDisplayName(const struct F
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceA_GetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1006,7 +1006,7 @@ bool UTestTypedElementInterfaceA_ImplTyped::SetDisplayName(const struct FScriptT
 	Parms.InNewName = std::move(InNewName);
 	Parms.bNotify = bNotify;
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceA_SetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1035,7 +1035,7 @@ class FText UTestTypedElementInterfaceA_ImplUntyped::GetDisplayName(const struct
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceA_GetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1068,7 +1068,7 @@ bool UTestTypedElementInterfaceA_ImplUntyped::SetDisplayName(const struct FScrip
 	Parms.InNewName = std::move(InNewName);
 	Parms.bNotify = bNotify;
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceA_SetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1097,7 +1097,7 @@ bool UTestTypedElementInterfaceBAndC_Typed::MarkAsTested(const struct FScriptTyp
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceB", "MarkAsTested"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceB", "MarkAsTested", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceB_MarkAsTested, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1126,7 +1126,7 @@ bool UTestTypedElementInterfaceBAndC_Typed::GetIsTested(const struct FScriptType
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceC", "GetIsTested"))
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceC", "GetIsTested", SDK_PARMS_SIZE(Params::TestTypedElementInterfaceC_GetIsTested, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

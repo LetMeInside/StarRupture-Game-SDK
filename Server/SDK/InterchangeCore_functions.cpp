@@ -30,7 +30,7 @@ EInterchangeFactoryAssetType UInterchangeFactoryBase::GetFactoryAssetType()
 
 	Params::InterchangeFactoryBase_GetFactoryAssetType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "GetFactoryAssetType"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "GetFactoryAssetType", SDK_PARMS_SIZE(Params::InterchangeFactoryBase_GetFactoryAssetType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ class UClass* UInterchangeFactoryBase::GetFactoryClass() const
 
 	Params::InterchangeFactoryBase_GetFactoryClass Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "GetFactoryClass"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "GetFactoryClass", SDK_PARMS_SIZE(Params::InterchangeFactoryBase_GetFactoryClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -90,7 +90,7 @@ bool UInterchangeFactoryBase::GetSourceFilenames(const class UObject* Object, TA
 
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "GetSourceFilenames"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "GetSourceFilenames", SDK_PARMS_SIZE(Params::InterchangeFactoryBase_GetSourceFilenames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -128,7 +128,7 @@ bool UInterchangeFactoryBase::SetSourceFilename(const class UObject* Object, con
 	Parms.SourceFilename = std::move(SourceFilename);
 	Parms.SourceIndex = SourceIndex;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "SetSourceFilename"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBase", "SetSourceFilename", SDK_PARMS_SIZE(Params::InterchangeFactoryBase_SetSourceFilename, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -159,7 +159,7 @@ struct FInterchangePipelinePropertyStates UInterchangePipelineBase::FindOrAddPro
 
 	Parms.PropertyPath = PropertyPath;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "FindOrAddPropertyStates"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "FindOrAddPropertyStates", SDK_PARMS_SIZE(Params::InterchangePipelineBase_FindOrAddPropertyStates, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -187,7 +187,7 @@ bool UInterchangePipelineBase::IsReimportContext()
 
 	Params::InterchangePipelineBase_IsReimportContext Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "IsReimportContext"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "IsReimportContext", SDK_PARMS_SIZE(Params::InterchangePipelineBase_IsReimportContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -215,7 +215,7 @@ void UInterchangePipelineBase::ScriptedExecuteExportPipeline(class UInterchangeB
 
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecuteExportPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecuteExportPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedExecuteExportPipeline, BaseNodeContainer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -245,7 +245,7 @@ void UInterchangePipelineBase::ScriptedExecutePipeline(class UInterchangeBaseNod
 	Parms.SourceDatas = std::move(SourceDatas);
 	Parms.ContentBasePath = std::move(ContentBasePath);
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePipeline", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedExecutePipeline, ContentBasePath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -277,7 +277,7 @@ void UInterchangePipelineBase::ScriptedExecutePostBroadcastPipeline(const class 
 	Parms.CreatedAsset = CreatedAsset;
 	Parms.bIsAReimport = bIsAReimport;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePostBroadcastPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePostBroadcastPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedExecutePostBroadcastPipeline, bIsAReimport)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -309,7 +309,7 @@ void UInterchangePipelineBase::ScriptedExecutePostFactoryPipeline(const class UI
 	Parms.CreatedAsset = CreatedAsset;
 	Parms.bIsAReimport = bIsAReimport;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePostFactoryPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePostFactoryPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedExecutePostFactoryPipeline, bIsAReimport)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -341,7 +341,7 @@ void UInterchangePipelineBase::ScriptedExecutePostImportPipeline(const class UIn
 	Parms.CreatedAsset = CreatedAsset;
 	Parms.bIsAReimport = bIsAReimport;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePostImportPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedExecutePostImportPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedExecutePostImportPipeline, bIsAReimport)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -369,7 +369,7 @@ void UInterchangePipelineBase::ScriptedSetReimportSourceIndex(class UClass* Reim
 	Parms.ReimportObjectClass = ReimportObjectClass;
 	Parms.SourceFileIndex = SourceFileIndex;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedSetReimportSourceIndex"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedSetReimportSourceIndex", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedSetReimportSourceIndex, SourceFileIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -398,7 +398,7 @@ bool UInterchangePipelineBase::DoesPropertyStatesExist(const class FName Propert
 
 	Parms.PropertyPath = PropertyPath;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "DoesPropertyStatesExist"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "DoesPropertyStatesExist", SDK_PARMS_SIZE(Params::InterchangePipelineBase_DoesPropertyStatesExist, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -424,7 +424,7 @@ class FString UInterchangePipelineBase::ScriptedGetPipelineDisplayName() const
 
 	Params::InterchangePipelineBase_ScriptedGetPipelineDisplayName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedGetPipelineDisplayName"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "ScriptedGetPipelineDisplayName", SDK_PARMS_SIZE(Params::InterchangePipelineBase_ScriptedGetPipelineDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -452,7 +452,7 @@ bool UInterchangePipelineBase::SupportReimport() const
 
 	Params::InterchangePipelineBase_SupportReimport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "SupportReimport"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineBase", "SupportReimport", SDK_PARMS_SIZE(Params::InterchangePipelineBase_SupportReimport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -483,7 +483,7 @@ bool UInterchangeSourceData::SetFilename(const class FString& InFilename)
 
 	Parms.InFilename = std::move(InFilename);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "SetFilename"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "SetFilename", SDK_PARMS_SIZE(Params::InterchangeSourceData_SetFilename, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -511,7 +511,7 @@ TArray<class FString> UInterchangeSourceData::GetAllContextObjectTags() const
 
 	Params::InterchangeSourceData_GetAllContextObjectTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "GetAllContextObjectTags"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "GetAllContextObjectTags", SDK_PARMS_SIZE(Params::InterchangeSourceData_GetAllContextObjectTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -542,7 +542,7 @@ class UObject* UInterchangeSourceData::GetContextObjectByTag(const class FString
 
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "GetContextObjectByTag"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "GetContextObjectByTag", SDK_PARMS_SIZE(Params::InterchangeSourceData_GetContextObjectByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -570,7 +570,7 @@ class FString UInterchangeSourceData::GetFilename() const
 
 	Params::InterchangeSourceData_GetFilename Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "GetFilename"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "GetFilename", SDK_PARMS_SIZE(Params::InterchangeSourceData_GetFilename, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -594,7 +594,7 @@ void UInterchangeSourceData::RemoveAllContextObjects() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeSourceData", "RemoveAllContextObjects");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "RemoveAllContextObjects"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "RemoveAllContextObjects", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -624,7 +624,7 @@ void UInterchangeSourceData::SetContextObjectByTag(const class FString& Tag, cla
 	Parms.Tag = std::move(Tag);
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "SetContextObjectByTag"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceData", "SetContextObjectByTag", SDK_PARMS_SIZE(Params::InterchangeSourceData_SetContextObjectByTag, Object)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -646,7 +646,7 @@ void UInterchangeTranslatorSettings::LoadSettings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeTranslatorSettings", "LoadSettings");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorSettings", "LoadSettings"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorSettings", "LoadSettings", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -668,7 +668,7 @@ void UInterchangeTranslatorSettings::SaveSettings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeTranslatorSettings", "SaveSettings");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorSettings", "SaveSettings"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorSettings", "SaveSettings", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -696,7 +696,7 @@ void UInterchangeTranslatorBase::SetSettings(const class UInterchangeTranslatorS
 
 	Parms.InterchangeTranslatorSettings = InterchangeTranslatorSettings;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "SetSettings", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_SetSettings, InterchangeTranslatorSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -725,7 +725,7 @@ bool UInterchangeTranslatorBase::CanImportSourceData(const class UInterchangeSou
 
 	Parms.InSourceData = InSourceData;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "CanImportSourceData"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "CanImportSourceData", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_CanImportSourceData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -753,7 +753,7 @@ class UInterchangeTranslatorSettings* UInterchangeTranslatorBase::GetSettings() 
 
 	Params::InterchangeTranslatorBase_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSettings", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -781,7 +781,7 @@ const class UInterchangeSourceData* UInterchangeTranslatorBase::GetSourceData() 
 
 	Params::InterchangeTranslatorBase_GetSourceData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSourceData"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSourceData", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_GetSourceData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -809,7 +809,7 @@ EInterchangeTranslatorAssetType UInterchangeTranslatorBase::GetSupportedAssetTyp
 
 	Params::InterchangeTranslatorBase_GetSupportedAssetTypes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSupportedAssetTypes"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSupportedAssetTypes", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_GetSupportedAssetTypes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -837,7 +837,7 @@ TArray<class FString> UInterchangeTranslatorBase::GetSupportedFormats() const
 
 	Params::InterchangeTranslatorBase_GetSupportedFormats Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSupportedFormats"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetSupportedFormats", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_GetSupportedFormats, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -865,7 +865,7 @@ EInterchangeTranslatorType UInterchangeTranslatorBase::GetTranslatorType() const
 
 	Params::InterchangeTranslatorBase_GetTranslatorType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetTranslatorType"))
+	if (InSDKUtils::CanCall(Func, "InterchangeTranslatorBase", "GetTranslatorType", SDK_PARMS_SIZE(Params::InterchangeTranslatorBase_GetTranslatorType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -898,7 +898,7 @@ bool UInterchangeBaseNode::AddBooleanAttribute(const class FString& NodeAttribut
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddBooleanAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddBooleanAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddBooleanAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -931,7 +931,7 @@ bool UInterchangeBaseNode::AddDoubleAttribute(const class FString& NodeAttribute
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddDoubleAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddDoubleAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddDoubleAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -964,7 +964,7 @@ bool UInterchangeBaseNode::AddFloatAttribute(const class FString& NodeAttributeK
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddFloatAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddFloatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -997,7 +997,7 @@ bool UInterchangeBaseNode::AddGuidAttribute(const class FString& NodeAttributeKe
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddGuidAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddGuidAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddGuidAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1030,7 +1030,7 @@ bool UInterchangeBaseNode::AddInt32Attribute(const class FString& NodeAttributeK
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddInt32Attribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddInt32Attribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddInt32Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1063,7 +1063,7 @@ bool UInterchangeBaseNode::AddLinearColorAttribute(const class FString& NodeAttr
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddLinearColorAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddLinearColorAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddLinearColorAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1096,7 +1096,7 @@ bool UInterchangeBaseNode::AddStringAttribute(const class FString& NodeAttribute
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddStringAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddStringAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddStringAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1129,7 +1129,7 @@ bool UInterchangeBaseNode::AddVector2Attribute(const class FString& NodeAttribut
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddVector2Attribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddVector2Attribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddVector2Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1163,7 +1163,7 @@ void UInterchangeBaseNode::InitializeNode(const class FString& UniqueID, const c
 	Parms.DisplayLabel = std::move(DisplayLabel);
 	Parms.NodeContainerType = NodeContainerType;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "InitializeNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "InitializeNode", SDK_PARMS_SIZE(Params::InterchangeBaseNode_InitializeNode, NodeContainerType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1192,7 +1192,7 @@ bool UInterchangeBaseNode::RemoveAttribute(const class FString& NodeAttributeKey
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "RemoveAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "RemoveAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_RemoveAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1223,7 +1223,7 @@ bool UInterchangeBaseNode::SetAssetName(const class FString& AssetName)
 
 	Parms.AssetName = std::move(AssetName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "SetAssetName"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "SetAssetName", SDK_PARMS_SIZE(Params::InterchangeBaseNode_SetAssetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1254,7 +1254,7 @@ bool UInterchangeBaseNode::SetDisplayLabel(const class FString& DisplayName)
 
 	Parms.DisplayName = std::move(DisplayName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "SetDisplayLabel"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "SetDisplayLabel", SDK_PARMS_SIZE(Params::InterchangeBaseNode_SetDisplayLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1285,7 +1285,7 @@ bool UInterchangeBaseNode::SetEnabled(const bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "SetEnabled"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "SetEnabled", SDK_PARMS_SIZE(Params::InterchangeBaseNode_SetEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1316,7 +1316,7 @@ bool UInterchangeBaseNode::AddTargetNodeUid(const class FString& AssetUid) const
 
 	Parms.AssetUid = std::move(AssetUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddTargetNodeUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "AddTargetNodeUid", SDK_PARMS_SIZE(Params::InterchangeBaseNode_AddTargetNodeUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1344,7 +1344,7 @@ class FString UInterchangeBaseNode::GetAssetName() const
 
 	Params::InterchangeBaseNode_GetAssetName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetAssetName"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetAssetName", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetAssetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1376,7 +1376,7 @@ bool UInterchangeBaseNode::GetBooleanAttribute(const class FString& NodeAttribut
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetBooleanAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetBooleanAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetBooleanAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1407,7 +1407,7 @@ int32 UInterchangeBaseNode::GetDesiredChildIndex() const
 
 	Params::InterchangeBaseNode_GetDesiredChildIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetDesiredChildIndex"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetDesiredChildIndex", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetDesiredChildIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1435,7 +1435,7 @@ class FString UInterchangeBaseNode::GetDisplayLabel() const
 
 	Params::InterchangeBaseNode_GetDisplayLabel Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetDisplayLabel"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetDisplayLabel", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetDisplayLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1467,7 +1467,7 @@ bool UInterchangeBaseNode::GetDoubleAttribute(const class FString& NodeAttribute
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetDoubleAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetDoubleAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetDoubleAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1502,7 +1502,7 @@ bool UInterchangeBaseNode::GetFloatAttribute(const class FString& NodeAttributeK
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetFloatAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetFloatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1537,7 +1537,7 @@ bool UInterchangeBaseNode::GetGuidAttribute(const class FString& NodeAttributeKe
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetGuidAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetGuidAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetGuidAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1568,7 +1568,7 @@ class FName UInterchangeBaseNode::GetIconName() const
 
 	Params::InterchangeBaseNode_GetIconName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetIconName"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetIconName", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetIconName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1600,7 +1600,7 @@ bool UInterchangeBaseNode::GetInt32Attribute(const class FString& NodeAttributeK
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetInt32Attribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetInt32Attribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetInt32Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1635,7 +1635,7 @@ bool UInterchangeBaseNode::GetLinearColorAttribute(const class FString& NodeAttr
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetLinearColorAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetLinearColorAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetLinearColorAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1667,7 +1667,7 @@ bool UInterchangeBaseNode::GetNameSpace(class FString* Namespace) const
 
 	Params::InterchangeBaseNode_GetNameSpace Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetNameSpace"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetNameSpace", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetNameSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1698,7 +1698,7 @@ EInterchangeNodeContainerType UInterchangeBaseNode::GetNodeContainerType() const
 
 	Params::InterchangeBaseNode_GetNodeContainerType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetNodeContainerType"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetNodeContainerType", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetNodeContainerType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1726,7 +1726,7 @@ class FString UInterchangeBaseNode::GetParentUid() const
 
 	Params::InterchangeBaseNode_GetParentUid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetParentUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetParentUid", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetParentUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1758,7 +1758,7 @@ bool UInterchangeBaseNode::GetStringAttribute(const class FString& NodeAttribute
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetStringAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetStringAttribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetStringAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1789,7 +1789,7 @@ int32 UInterchangeBaseNode::GetTargetNodeCount() const
 
 	Params::InterchangeBaseNode_GetTargetNodeCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetTargetNodeCount"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetTargetNodeCount", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetTargetNodeCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1817,7 +1817,7 @@ void UInterchangeBaseNode::GetTargetNodeUids(TArray<class FString>* OutTargetAss
 
 	Params::InterchangeBaseNode_GetTargetNodeUids Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetTargetNodeUids"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetTargetNodeUids", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetTargetNodeUids, OutTargetAssets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1846,7 +1846,7 @@ class FString UInterchangeBaseNode::GetTypeName() const
 
 	Params::InterchangeBaseNode_GetTypeName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetTypeName"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetTypeName", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetTypeName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1874,7 +1874,7 @@ class FString UInterchangeBaseNode::GetUniqueID() const
 
 	Params::InterchangeBaseNode_GetUniqueID Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetUniqueID"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetUniqueID", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetUniqueID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1906,7 +1906,7 @@ bool UInterchangeBaseNode::GetVector2Attribute(const class FString& NodeAttribut
 
 	Parms.NodeAttributeKey = std::move(NodeAttributeKey);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetVector2Attribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "GetVector2Attribute", SDK_PARMS_SIZE(Params::InterchangeBaseNode_GetVector2Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1937,7 +1937,7 @@ bool UInterchangeBaseNode::IsEnabled() const
 
 	Params::InterchangeBaseNode_IsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "IsEnabled"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "IsEnabled", SDK_PARMS_SIZE(Params::InterchangeBaseNode_IsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1968,7 +1968,7 @@ bool UInterchangeBaseNode::RemoveTargetNodeUid(const class FString& AssetUid) co
 
 	Parms.AssetUid = std::move(AssetUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "RemoveTargetNodeUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNode", "RemoveTargetNodeUid", SDK_PARMS_SIZE(Params::InterchangeBaseNode_RemoveTargetNodeUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1999,7 +1999,7 @@ class FString UInterchangeBaseNodeContainer::AddNode(class UInterchangeBaseNode*
 
 	Parms.Node = Node;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "AddNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "AddNode", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_AddNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2030,7 +2030,7 @@ bool UInterchangeBaseNodeContainer::ClearNodeParentUid(const class FString& Node
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ClearNodeParentUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ClearNodeParentUid", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_ClearNodeParentUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2054,7 +2054,7 @@ void UInterchangeBaseNodeContainer::ComputeChildrenCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeBaseNodeContainer", "ComputeChildrenCache");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ComputeChildrenCache"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ComputeChildrenCache", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2085,7 +2085,7 @@ class UInterchangeBaseNode* UInterchangeBaseNodeContainer::GetNodeChildren(const
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 	Parms.ChildIndex = ChildIndex;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodeChildren"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodeChildren", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetNodeChildren, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2115,7 +2115,7 @@ void UInterchangeBaseNodeContainer::LoadFromFile(const class FString& Filename)
 
 	Parms.Filename = std::move(Filename);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "LoadFromFile"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "LoadFromFile", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_LoadFromFile, Filename)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2143,7 +2143,7 @@ void UInterchangeBaseNodeContainer::RemoveNode(const class FString& NodeUniqueID
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "RemoveNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "RemoveNode", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_RemoveNode, NodeUniqueID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2173,7 +2173,7 @@ void UInterchangeBaseNodeContainer::ReplaceNode(const class FString& NodeUniqueI
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 	Parms.NewNode = NewNode;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ReplaceNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ReplaceNode", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_ReplaceNode, NewNode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2195,7 +2195,7 @@ void UInterchangeBaseNodeContainer::Reset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeBaseNodeContainer", "Reset");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "Reset"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "Reset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2217,7 +2217,7 @@ void UInterchangeBaseNodeContainer::ResetChildrenCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeBaseNodeContainer", "ResetChildrenCache");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ResetChildrenCache"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "ResetChildrenCache", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2245,7 +2245,7 @@ void UInterchangeBaseNodeContainer::SaveToFile(const class FString& Filename)
 
 	Parms.Filename = std::move(Filename);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SaveToFile"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SaveToFile", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_SaveToFile, Filename)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2275,7 +2275,7 @@ void UInterchangeBaseNodeContainer::SetNamespace(const class FString& Namespace,
 	Parms.Namespace = std::move(Namespace);
 	Parms.TargetClass = TargetClass;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SetNamespace"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SetNamespace", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_SetNamespace, TargetClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2306,7 +2306,7 @@ bool UInterchangeBaseNodeContainer::SetNodeDesiredChildIndex(const class FString
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 	Parms.NewNodeDesiredChildIndex = NewNodeDesiredChildIndex;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SetNodeDesiredChildIndex"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SetNodeDesiredChildIndex", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_SetNodeDesiredChildIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2339,7 +2339,7 @@ bool UInterchangeBaseNodeContainer::SetNodeParentUid(const class FString& NodeUn
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 	Parms.NewParentNodeUid = std::move(NewParentNodeUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SetNodeParentUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "SetNodeParentUid", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_SetNodeParentUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2370,7 +2370,7 @@ class UInterchangeFactoryBaseNode* UInterchangeBaseNodeContainer::GetFactoryNode
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetFactoryNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetFactoryNode", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetFactoryNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2403,7 +2403,7 @@ bool UInterchangeBaseNodeContainer::GetIsAncestor(const class FString& NodeUniqu
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 	Parms.AncestorUID = std::move(AncestorUID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetIsAncestor"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetIsAncestor", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetIsAncestor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2434,7 +2434,7 @@ const class UInterchangeBaseNode* UInterchangeBaseNodeContainer::GetNode(const c
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNode", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2465,7 +2465,7 @@ int32 UInterchangeBaseNodeContainer::GetNodeChildrenCount(const class FString& N
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodeChildrenCount"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodeChildrenCount", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetNodeChildrenCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2496,7 +2496,7 @@ TArray<class FString> UInterchangeBaseNodeContainer::GetNodeChildrenUids(const c
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodeChildrenUids"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodeChildrenUids", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetNodeChildrenUids, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2527,7 +2527,7 @@ void UInterchangeBaseNodeContainer::GetNodes(const class UClass* ClassNode, TArr
 
 	Parms.ClassNode = ClassNode;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodes"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetNodes", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetNodes, OutNodes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2556,7 +2556,7 @@ void UInterchangeBaseNodeContainer::GetRoots(TArray<class FString>* RootNodes) c
 
 	Params::InterchangeBaseNodeContainer_GetRoots Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetRoots"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "GetRoots", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_GetRoots, RootNodes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2588,7 +2588,7 @@ bool UInterchangeBaseNodeContainer::IsNodeUidValid(const class FString& NodeUniq
 
 	Parms.NodeUniqueID = std::move(NodeUniqueID);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "IsNodeUidValid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseNodeContainer", "IsNodeUidValid", SDK_PARMS_SIZE(Params::InterchangeBaseNodeContainer_IsNodeUidValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2619,7 +2619,7 @@ bool UInterchangeFactoryBaseNode::AddFactoryDependencyUid(const class FString& D
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "AddFactoryDependencyUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "AddFactoryDependencyUid", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_AddFactoryDependencyUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2650,7 +2650,7 @@ bool UInterchangeFactoryBaseNode::RemoveFactoryDependencyUid(const class FString
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "RemoveFactoryDependencyUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "RemoveFactoryDependencyUid", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_RemoveFactoryDependencyUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2681,7 +2681,7 @@ bool UInterchangeFactoryBaseNode::SetCustomLevelUid(const class FString& Attribu
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetCustomLevelUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetCustomLevelUid", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_SetCustomLevelUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2712,7 +2712,7 @@ bool UInterchangeFactoryBaseNode::SetCustomReferenceObject(const struct FSoftObj
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetCustomReferenceObject"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetCustomReferenceObject", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_SetCustomReferenceObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2743,7 +2743,7 @@ bool UInterchangeFactoryBaseNode::SetCustomSubPath(const class FString& Attribut
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetCustomSubPath"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetCustomSubPath", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_SetCustomSubPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2771,7 +2771,7 @@ bool UInterchangeFactoryBaseNode::SetForceNodeReimport()
 
 	Params::InterchangeFactoryBaseNode_SetForceNodeReimport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetForceNodeReimport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetForceNodeReimport", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_SetForceNodeReimport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2802,7 +2802,7 @@ bool UInterchangeFactoryBaseNode::SetReimportStrategyFlags(const EReimportStrate
 
 	Parms.ReimportStrategyFlags = ReimportStrategyFlags;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetReimportStrategyFlags"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetReimportStrategyFlags", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_SetReimportStrategyFlags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2830,7 +2830,7 @@ bool UInterchangeFactoryBaseNode::SetSkipNodeImport()
 
 	Params::InterchangeFactoryBaseNode_SetSkipNodeImport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetSkipNodeImport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "SetSkipNodeImport", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_SetSkipNodeImport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2858,7 +2858,7 @@ bool UInterchangeFactoryBaseNode::UnsetForceNodeReimport()
 
 	Params::InterchangeFactoryBaseNode_UnsetForceNodeReimport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "UnsetForceNodeReimport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "UnsetForceNodeReimport", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_UnsetForceNodeReimport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2886,7 +2886,7 @@ bool UInterchangeFactoryBaseNode::UnsetSkipNodeImport()
 
 	Params::InterchangeFactoryBaseNode_UnsetSkipNodeImport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "UnsetSkipNodeImport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "UnsetSkipNodeImport", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_UnsetSkipNodeImport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2915,7 +2915,7 @@ bool UInterchangeFactoryBaseNode::GetCustomLevelUid(class FString* AttributeValu
 
 	Params::InterchangeFactoryBaseNode_GetCustomLevelUid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetCustomLevelUid"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetCustomLevelUid", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetCustomLevelUid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2947,7 +2947,7 @@ bool UInterchangeFactoryBaseNode::GetCustomReferenceObject(struct FSoftObjectPat
 
 	Params::InterchangeFactoryBaseNode_GetCustomReferenceObject Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetCustomReferenceObject"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetCustomReferenceObject", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetCustomReferenceObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2979,7 +2979,7 @@ bool UInterchangeFactoryBaseNode::GetCustomSubPath(class FString* AttributeValue
 
 	Params::InterchangeFactoryBaseNode_GetCustomSubPath Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetCustomSubPath"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetCustomSubPath", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetCustomSubPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3010,7 +3010,7 @@ void UInterchangeFactoryBaseNode::GetFactoryDependencies(TArray<class FString>* 
 
 	Params::InterchangeFactoryBaseNode_GetFactoryDependencies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetFactoryDependencies"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetFactoryDependencies", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetFactoryDependencies, OutDependencies)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3039,7 +3039,7 @@ int32 UInterchangeFactoryBaseNode::GetFactoryDependenciesCount() const
 
 	Params::InterchangeFactoryBaseNode_GetFactoryDependenciesCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetFactoryDependenciesCount"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetFactoryDependenciesCount", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetFactoryDependenciesCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3070,7 +3070,7 @@ void UInterchangeFactoryBaseNode::GetFactoryDependency(const int32 Index_0, clas
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetFactoryDependency"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetFactoryDependency", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetFactoryDependency, OutDependency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3099,7 +3099,7 @@ class UClass* UInterchangeFactoryBaseNode::GetObjectClass() const
 
 	Params::InterchangeFactoryBaseNode_GetObjectClass Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetObjectClass"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetObjectClass", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetObjectClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3127,7 +3127,7 @@ EReimportStrategyFlags UInterchangeFactoryBaseNode::GetReimportStrategyFlags() c
 
 	Params::InterchangeFactoryBaseNode_GetReimportStrategyFlags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetReimportStrategyFlags"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "GetReimportStrategyFlags", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_GetReimportStrategyFlags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3155,7 +3155,7 @@ bool UInterchangeFactoryBaseNode::IsRuntimeImportAllowed() const
 
 	Params::InterchangeFactoryBaseNode_IsRuntimeImportAllowed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "IsRuntimeImportAllowed"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "IsRuntimeImportAllowed", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_IsRuntimeImportAllowed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3183,7 +3183,7 @@ bool UInterchangeFactoryBaseNode::ShouldForceNodeReimport() const
 
 	Params::InterchangeFactoryBaseNode_ShouldForceNodeReimport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "ShouldForceNodeReimport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "ShouldForceNodeReimport", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_ShouldForceNodeReimport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3211,7 +3211,7 @@ bool UInterchangeFactoryBaseNode::ShouldSkipNodeImport() const
 
 	Params::InterchangeFactoryBaseNode_ShouldSkipNodeImport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "ShouldSkipNodeImport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFactoryBaseNode", "ShouldSkipNodeImport", SDK_PARMS_SIZE(Params::InterchangeFactoryBaseNode_ShouldSkipNodeImport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3242,7 +3242,7 @@ const class UInterchangeSourceNode* UInterchangeSourceNode::GetUniqueInstance(co
 
 	Parms.NodeContainer = NodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetUniqueInstance"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetUniqueInstance", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetUniqueInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3276,7 +3276,7 @@ void UInterchangeSourceNode::InitializeSourceNode(const class FString& UniqueID,
 	Parms.DisplayLabel = std::move(DisplayLabel);
 	Parms.NodeContainer = NodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "InitializeSourceNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "InitializeSourceNode", SDK_PARMS_SIZE(Params::InterchangeSourceNode_InitializeSourceNode, NodeContainer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3305,7 +3305,7 @@ bool UInterchangeSourceNode::RemoveExtraInformation(const class FString& Name_0)
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "RemoveExtraInformation"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "RemoveExtraInformation", SDK_PARMS_SIZE(Params::InterchangeSourceNode_RemoveExtraInformation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3336,7 +3336,7 @@ bool UInterchangeSourceNode::SetCustomAnimatedTimeEnd(const double& AttributeVal
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomAnimatedTimeEnd"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomAnimatedTimeEnd", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomAnimatedTimeEnd, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3367,7 +3367,7 @@ bool UInterchangeSourceNode::SetCustomAnimatedTimeStart(const double& AttributeV
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomAnimatedTimeStart"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomAnimatedTimeStart", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomAnimatedTimeStart, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3398,7 +3398,7 @@ bool UInterchangeSourceNode::SetCustomAxisConversionInverseTransform(const struc
 
 	Parms.AxisConversionInverseTransform = std::move(AxisConversionInverseTransform);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomAxisConversionInverseTransform"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomAxisConversionInverseTransform", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomAxisConversionInverseTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3429,7 +3429,7 @@ bool UInterchangeSourceNode::SetCustomImportUnusedMaterial(const bool& Attribute
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomImportUnusedMaterial"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomImportUnusedMaterial", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomImportUnusedMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3460,7 +3460,7 @@ bool UInterchangeSourceNode::SetCustomReimportStrategyFlags(uint8 StrategyFlag)
 
 	Parms.StrategyFlag = StrategyFlag;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomReimportStrategyFlags"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomReimportStrategyFlags", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomReimportStrategyFlags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3491,7 +3491,7 @@ bool UInterchangeSourceNode::SetCustomSourceFrameRateDenominator(const int32& At
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceFrameRateDenominator"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceFrameRateDenominator", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomSourceFrameRateDenominator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3522,7 +3522,7 @@ bool UInterchangeSourceNode::SetCustomSourceFrameRateNumerator(const int32& Attr
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceFrameRateNumerator"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceFrameRateNumerator", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomSourceFrameRateNumerator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3553,7 +3553,7 @@ bool UInterchangeSourceNode::SetCustomSourceTimelineEnd(const double& AttributeV
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceTimelineEnd"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceTimelineEnd", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomSourceTimelineEnd, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3584,7 +3584,7 @@ bool UInterchangeSourceNode::SetCustomSourceTimelineStart(const double& Attribut
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceTimelineStart"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSourceTimelineStart", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomSourceTimelineStart, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3615,7 +3615,7 @@ bool UInterchangeSourceNode::SetCustomSubPathPrefix(const class FString& Prefix)
 
 	Parms.Prefix = std::move(Prefix);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSubPathPrefix"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomSubPathPrefix", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomSubPathPrefix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3646,7 +3646,7 @@ bool UInterchangeSourceNode::SetCustomUseAssetTypeSubPathSuffix(const bool& Suff
 
 	Parms.Suffix = Suffix;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomUseAssetTypeSubPathSuffix"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomUseAssetTypeSubPathSuffix", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomUseAssetTypeSubPathSuffix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3677,7 +3677,7 @@ bool UInterchangeSourceNode::SetCustomUseLegacySkeletalMeshBakeTransform(const b
 
 	Parms.AttributeValue = AttributeValue;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomUseLegacySkeletalMeshBakeTransform"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetCustomUseLegacySkeletalMeshBakeTransform", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetCustomUseLegacySkeletalMeshBakeTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3710,7 +3710,7 @@ bool UInterchangeSourceNode::SetExtraInformation(const class FString& Name_0, co
 	Parms.Name_0 = std::move(Name_0);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetExtraInformation"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "SetExtraInformation", SDK_PARMS_SIZE(Params::InterchangeSourceNode_SetExtraInformation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3739,7 +3739,7 @@ bool UInterchangeSourceNode::GetCustomAnimatedTimeEnd(double* AttributeValue) co
 
 	Params::InterchangeSourceNode_GetCustomAnimatedTimeEnd Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomAnimatedTimeEnd"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomAnimatedTimeEnd", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomAnimatedTimeEnd, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3771,7 +3771,7 @@ bool UInterchangeSourceNode::GetCustomAnimatedTimeStart(double* AttributeValue) 
 
 	Params::InterchangeSourceNode_GetCustomAnimatedTimeStart Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomAnimatedTimeStart"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomAnimatedTimeStart", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomAnimatedTimeStart, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3803,7 +3803,7 @@ bool UInterchangeSourceNode::GetCustomAxisConversionInverseTransform(struct FTra
 
 	Params::InterchangeSourceNode_GetCustomAxisConversionInverseTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomAxisConversionInverseTransform"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomAxisConversionInverseTransform", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomAxisConversionInverseTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3835,7 +3835,7 @@ bool UInterchangeSourceNode::GetCustomImportUnusedMaterial(bool* AttributeValue)
 
 	Params::InterchangeSourceNode_GetCustomImportUnusedMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomImportUnusedMaterial"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomImportUnusedMaterial", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomImportUnusedMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3867,7 +3867,7 @@ bool UInterchangeSourceNode::GetCustomReimportStrategyFlags(uint8* StrategyFlag)
 
 	Params::InterchangeSourceNode_GetCustomReimportStrategyFlags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomReimportStrategyFlags"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomReimportStrategyFlags", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomReimportStrategyFlags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3899,7 +3899,7 @@ bool UInterchangeSourceNode::GetCustomSourceFrameRateDenominator(int32* Attribut
 
 	Params::InterchangeSourceNode_GetCustomSourceFrameRateDenominator Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceFrameRateDenominator"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceFrameRateDenominator", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomSourceFrameRateDenominator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3931,7 +3931,7 @@ bool UInterchangeSourceNode::GetCustomSourceFrameRateNumerator(int32* AttributeV
 
 	Params::InterchangeSourceNode_GetCustomSourceFrameRateNumerator Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceFrameRateNumerator"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceFrameRateNumerator", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomSourceFrameRateNumerator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3963,7 +3963,7 @@ bool UInterchangeSourceNode::GetCustomSourceTimelineEnd(double* AttributeValue) 
 
 	Params::InterchangeSourceNode_GetCustomSourceTimelineEnd Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceTimelineEnd"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceTimelineEnd", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomSourceTimelineEnd, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3995,7 +3995,7 @@ bool UInterchangeSourceNode::GetCustomSourceTimelineStart(double* AttributeValue
 
 	Params::InterchangeSourceNode_GetCustomSourceTimelineStart Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceTimelineStart"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSourceTimelineStart", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomSourceTimelineStart, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4027,7 +4027,7 @@ bool UInterchangeSourceNode::GetCustomSubPathPrefix(class FString* Prefix) const
 
 	Params::InterchangeSourceNode_GetCustomSubPathPrefix Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSubPathPrefix"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomSubPathPrefix", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomSubPathPrefix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4059,7 +4059,7 @@ bool UInterchangeSourceNode::GetCustomUseAssetTypeSubPathSuffix(bool* Suffix) co
 
 	Params::InterchangeSourceNode_GetCustomUseAssetTypeSubPathSuffix Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomUseAssetTypeSubPathSuffix"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomUseAssetTypeSubPathSuffix", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomUseAssetTypeSubPathSuffix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4091,7 +4091,7 @@ bool UInterchangeSourceNode::GetCustomUseLegacySkeletalMeshBakeTransform(bool* A
 
 	Params::InterchangeSourceNode_GetCustomUseLegacySkeletalMeshBakeTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomUseLegacySkeletalMeshBakeTransform"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetCustomUseLegacySkeletalMeshBakeTransform", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetCustomUseLegacySkeletalMeshBakeTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4122,7 +4122,7 @@ void UInterchangeSourceNode::GetExtraInformation(TMap<class FString, class FStri
 
 	Params::InterchangeSourceNode_GetExtraInformation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetExtraInformation"))
+	if (InSDKUtils::CanCall(Func, "InterchangeSourceNode", "GetExtraInformation", SDK_PARMS_SIZE(Params::InterchangeSourceNode_GetExtraInformation, OutExtraInformation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4162,7 +4162,7 @@ bool UInterchangeUserDefinedAttributesAPI::CreateUserDefinedAttribute_Boolean(cl
 	Parms.PayloadKey = std::move(PayloadKey);
 	Parms.RequiresDelegate = RequiresDelegate;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Boolean"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Boolean", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_CreateUserDefinedAttribute_Boolean, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4201,7 +4201,7 @@ bool UInterchangeUserDefinedAttributesAPI::CreateUserDefinedAttribute_Double(cla
 	Parms.PayloadKey = std::move(PayloadKey);
 	Parms.RequiresDelegate = RequiresDelegate;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Double"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Double", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_CreateUserDefinedAttribute_Double, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4240,7 +4240,7 @@ bool UInterchangeUserDefinedAttributesAPI::CreateUserDefinedAttribute_Float(clas
 	Parms.PayloadKey = std::move(PayloadKey);
 	Parms.RequiresDelegate = RequiresDelegate;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Float"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Float", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_CreateUserDefinedAttribute_Float, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4279,7 +4279,7 @@ bool UInterchangeUserDefinedAttributesAPI::CreateUserDefinedAttribute_FString(cl
 	Parms.PayloadKey = std::move(PayloadKey);
 	Parms.RequiresDelegate = RequiresDelegate;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_FString"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_FString", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_CreateUserDefinedAttribute_FString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4318,7 +4318,7 @@ bool UInterchangeUserDefinedAttributesAPI::CreateUserDefinedAttribute_Int32(clas
 	Parms.PayloadKey = std::move(PayloadKey);
 	Parms.RequiresDelegate = RequiresDelegate;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Int32"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "CreateUserDefinedAttribute_Int32", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_CreateUserDefinedAttribute_Int32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4352,7 +4352,7 @@ void UInterchangeUserDefinedAttributesAPI::DuplicateAllUserDefinedAttribute(cons
 	Parms.InterchangeDestinationNode = InterchangeDestinationNode;
 	Parms.bAddSourceNodeName = bAddSourceNodeName;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "DuplicateAllUserDefinedAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "DuplicateAllUserDefinedAttribute", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_DuplicateAllUserDefinedAttribute, bAddSourceNodeName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4385,7 +4385,7 @@ bool UInterchangeUserDefinedAttributesAPI::GetUserDefinedAttribute_Boolean(const
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.UserDefinedAttributeName = std::move(UserDefinedAttributeName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Boolean"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Boolean", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_GetUserDefinedAttribute_Boolean, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4426,7 +4426,7 @@ bool UInterchangeUserDefinedAttributesAPI::GetUserDefinedAttribute_Double(const 
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.UserDefinedAttributeName = std::move(UserDefinedAttributeName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Double"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Double", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_GetUserDefinedAttribute_Double, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4467,7 +4467,7 @@ bool UInterchangeUserDefinedAttributesAPI::GetUserDefinedAttribute_Float(const c
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.UserDefinedAttributeName = std::move(UserDefinedAttributeName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Float"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Float", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_GetUserDefinedAttribute_Float, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4508,7 +4508,7 @@ bool UInterchangeUserDefinedAttributesAPI::GetUserDefinedAttribute_FString(const
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.UserDefinedAttributeName = std::move(UserDefinedAttributeName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_FString"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_FString", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_GetUserDefinedAttribute_FString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4549,7 +4549,7 @@ bool UInterchangeUserDefinedAttributesAPI::GetUserDefinedAttribute_Int32(const c
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.UserDefinedAttributeName = std::move(UserDefinedAttributeName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Int32"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttribute_Int32", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_GetUserDefinedAttribute_Int32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4586,7 +4586,7 @@ void UInterchangeUserDefinedAttributesAPI::GetUserDefinedAttributeInfos(const cl
 
 	Parms.InterchangeNode = InterchangeNode;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttributeInfos"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "GetUserDefinedAttributeInfos", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_GetUserDefinedAttributeInfos, UserDefinedAttributeInfos)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4620,7 +4620,7 @@ bool UInterchangeUserDefinedAttributesAPI::RemoveUserDefinedAttribute(class UInt
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.UserDefinedAttributeName = std::move(UserDefinedAttributeName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "RemoveUserDefinedAttribute"))
+	if (InSDKUtils::CanCall(Func, "InterchangeUserDefinedAttributesAPI", "RemoveUserDefinedAttribute", SDK_PARMS_SIZE(Params::InterchangeUserDefinedAttributesAPI_RemoveUserDefinedAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

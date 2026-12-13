@@ -34,7 +34,7 @@ void UISMPoolSubSystem::OnActorEndPlay(class AActor* InSource, EEndPlayReason Re
 	Parms.InSource = InSource;
 	Parms.Reason = Reason;
 
-	if (InSDKUtils::CanCall(Func, "ISMPoolSubSystem", "OnActorEndPlay"))
+	if (InSDKUtils::CanCall(Func, "ISMPoolSubSystem", "OnActorEndPlay", SDK_PARMS_SIZE(Params::ISMPoolSubSystem_OnActorEndPlay, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

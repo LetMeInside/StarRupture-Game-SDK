@@ -33,7 +33,7 @@ bool UInterchangeFilePickerBase::ScriptedFilePickerForTranslatorAssetType(const 
 
 	Parms.TranslatorAssetType = TranslatorAssetType;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFilePickerBase", "ScriptedFilePickerForTranslatorAssetType"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFilePickerBase", "ScriptedFilePickerForTranslatorAssetType", SDK_PARMS_SIZE(Params::InterchangeFilePickerBase_ScriptedFilePickerForTranslatorAssetType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ bool UInterchangeFilePickerBase::ScriptedFilePickerForTranslatorType(const EInte
 
 	Parms.TranslatorType = TranslatorType;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeFilePickerBase", "ScriptedFilePickerForTranslatorType"))
+	if (InSDKUtils::CanCall(Func, "InterchangeFilePickerBase", "ScriptedFilePickerForTranslatorType", SDK_PARMS_SIZE(Params::InterchangeFilePickerBase_ScriptedFilePickerForTranslatorType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -111,7 +111,7 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.Translator = Translator;
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowPipelineConfigurationDialog"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowPipelineConfigurationDialog", SDK_PARMS_SIZE(Params::InterchangePipelineConfigurationBase_ScriptedShowPipelineConfigurationDialog, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -156,7 +156,7 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.ReimportAsset = ReimportAsset;
 	Parms.bSceneImport = bSceneImport;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowReimportPipelineConfigurationDialog"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowReimportPipelineConfigurationDialog", SDK_PARMS_SIZE(Params::InterchangePipelineConfigurationBase_ScriptedShowReimportPipelineConfigurationDialog, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -197,7 +197,7 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.Translator = Translator;
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowScenePipelineConfigurationDialog"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowScenePipelineConfigurationDialog", SDK_PARMS_SIZE(Params::InterchangePipelineConfigurationBase_ScriptedShowScenePipelineConfigurationDialog, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -244,7 +244,7 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.bSceneImport = bSceneImport;
 	Parms.bReimport = bReimport;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowTestPlanConfigurationDialog"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowTestPlanConfigurationDialog", SDK_PARMS_SIZE(Params::InterchangePipelineConfigurationBase_ScriptedShowTestPlanConfigurationDialog, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -280,7 +280,7 @@ void UInterchangeEditorSettings::SetUsedGroupName(const class FName& InUsedGroup
 
 	Parms.InUsedGroupName = InUsedGroupName;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "SetUsedGroupName"))
+	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "SetUsedGroupName", SDK_PARMS_SIZE(Params::InterchangeEditorSettings_SetUsedGroupName, InUsedGroupName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -306,7 +306,7 @@ TArray<class FName> UInterchangeEditorSettings::GetSelectableItems() const
 
 	Params::InterchangeEditorSettings_GetSelectableItems Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "GetSelectableItems"))
+	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "GetSelectableItems", SDK_PARMS_SIZE(Params::InterchangeEditorSettings_GetSelectableItems, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -334,7 +334,7 @@ const class FName UInterchangeEditorSettings::GetUsedGroupName() const
 
 	Params::InterchangeEditorSettings_GetUsedGroupName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "GetUsedGroupName"))
+	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "GetUsedGroupName", SDK_PARMS_SIZE(Params::InterchangeEditorSettings_GetUsedGroupName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -363,7 +363,7 @@ bool UInterchangeSceneImportAsset::AddAssetUserDataOfClass(TSubclassOf<class UAs
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_AddAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -392,7 +392,7 @@ class UAssetUserData* UInterchangeSceneImportAsset::GetAssetUserDataOfClass(TSub
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_GetAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -421,7 +421,7 @@ bool UInterchangeSceneImportAsset::HasAssetUserDataOfClass(TSubclassOf<class UAs
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_HasAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -451,7 +451,7 @@ void UInterchangeAssetImportData::SetPipelines(const TArray<class UObject*>& InP
 
 	Parms.InPipelines = std::move(InPipelines);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetPipelines"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetPipelines", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_SetPipelines, InPipelines)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -477,7 +477,7 @@ class UInterchangeBaseNodeContainer* UInterchangeAssetImportData::GetNodeContain
 
 	Params::InterchangeAssetImportData_GetNodeContainer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetNodeContainer"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetNodeContainer", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_GetNodeContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -505,7 +505,7 @@ int32 UInterchangeAssetImportData::GetNumberOfPipelines() const
 
 	Params::InterchangeAssetImportData_GetNumberOfPipelines Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetNumberOfPipelines"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetNumberOfPipelines", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_GetNumberOfPipelines, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -533,7 +533,7 @@ TArray<class UObject*> UInterchangeAssetImportData::GetPipelines() const
 
 	Params::InterchangeAssetImportData_GetPipelines Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetPipelines"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetPipelines", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_GetPipelines, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -564,7 +564,7 @@ class UInterchangeFactoryBaseNode* UInterchangeAssetImportData::GetStoredFactory
 
 	Parms.InNodeUniqueId = std::move(InNodeUniqueId);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetStoredFactoryNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetStoredFactoryNode", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_GetStoredFactoryNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -595,7 +595,7 @@ const class UInterchangeBaseNode* UInterchangeAssetImportData::GetStoredNode(con
 
 	Parms.InNodeUniqueId = std::move(InNodeUniqueId);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetStoredNode"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetStoredNode", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_GetStoredNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -623,7 +623,7 @@ const class UInterchangeTranslatorSettings* UInterchangeAssetImportData::GetTran
 
 	Params::InterchangeAssetImportData_GetTranslatorSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetTranslatorSettings"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetTranslatorSettings", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_GetTranslatorSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -651,7 +651,7 @@ TArray<class FString> UInterchangeAssetImportData::ScriptExtractDisplayLabels() 
 
 	Params::InterchangeAssetImportData_ScriptExtractDisplayLabels Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptExtractDisplayLabels"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptExtractDisplayLabels", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_ScriptExtractDisplayLabels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -679,7 +679,7 @@ TArray<class FString> UInterchangeAssetImportData::ScriptExtractFilenames() cons
 
 	Params::InterchangeAssetImportData_ScriptExtractFilenames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptExtractFilenames"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptExtractFilenames", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_ScriptExtractFilenames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -707,7 +707,7 @@ class FString UInterchangeAssetImportData::ScriptGetFirstFilename() const
 
 	Params::InterchangeAssetImportData_ScriptGetFirstFilename Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptGetFirstFilename"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptGetFirstFilename", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_ScriptGetFirstFilename, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -737,7 +737,7 @@ void UInterchangeAssetImportData::SetNodeContainer(class UInterchangeBaseNodeCon
 
 	Parms.InNodeContainer = InNodeContainer;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetNodeContainer"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetNodeContainer", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_SetNodeContainer, InNodeContainer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -765,7 +765,7 @@ void UInterchangeAssetImportData::SetTranslatorSettings(class UInterchangeTransl
 
 	Parms.TranslatorSettings = TranslatorSettings;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetTranslatorSettings"))
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetTranslatorSettings", SDK_PARMS_SIZE(Params::InterchangeAssetImportData_SetTranslatorSettings, TranslatorSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -793,7 +793,7 @@ void UInterchangePipelineStackOverride::AddBlueprintPipeline(class UInterchangeB
 
 	Parms.PipelineBase = PipelineBase;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddBlueprintPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddBlueprintPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineStackOverride_AddBlueprintPipeline, PipelineBase)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -821,7 +821,7 @@ void UInterchangePipelineStackOverride::AddPipeline(class UInterchangePipelineBa
 
 	Parms.PipelineBase = PipelineBase;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineStackOverride_AddPipeline, PipelineBase)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -849,7 +849,7 @@ void UInterchangePipelineStackOverride::AddPythonPipeline(class UInterchangePyth
 
 	Parms.PipelineBase = PipelineBase;
 
-	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddPythonPipeline"))
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddPythonPipeline", SDK_PARMS_SIZE(Params::InterchangePipelineStackOverride_AddPythonPipeline, PipelineBase)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -878,7 +878,7 @@ class UInterchangeSourceData* UInterchangeManager::CreateSourceData(const class 
 
 	Parms.InFilename = std::move(InFilename);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CreateSourceData"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CreateSourceData", SDK_PARMS_SIZE(Params::InterchangeManager_CreateSourceData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -906,7 +906,7 @@ class UInterchangeManager* UInterchangeManager::GetInterchangeManagerScripted()
 
 	Params::InterchangeManager_GetInterchangeManagerScripted Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetInterchangeManagerScripted"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetInterchangeManagerScripted", SDK_PARMS_SIZE(Params::InterchangeManager_GetInterchangeManagerScripted, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -930,7 +930,7 @@ void UInterchangeManager::CancelAllTasks()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeManager", "CancelAllTasks");
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CancelAllTasks"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CancelAllTasks", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -961,7 +961,7 @@ bool UInterchangeManager::ExportAsset(const class UObject* Asset, bool bIsAutoma
 	Parms.Asset = Asset;
 	Parms.bIsAutomated = bIsAutomated;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ExportAsset"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ExportAsset", SDK_PARMS_SIZE(Params::InterchangeManager_ExportAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -994,7 +994,7 @@ bool UInterchangeManager::ExportScene(const class UObject* World, bool bIsAutoma
 	Parms.World = World;
 	Parms.bIsAutomated = bIsAutomated;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ExportScene"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ExportScene", SDK_PARMS_SIZE(Params::InterchangeManager_ExportScene, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1030,7 +1030,7 @@ bool UInterchangeManager::ImportAsset(const class FString& ContentPath, const cl
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ImportAsset"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ImportAsset", SDK_PARMS_SIZE(Params::InterchangeManager_ImportAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1068,7 +1068,7 @@ bool UInterchangeManager::ImportScene(const class FString& ContentPath, const cl
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ImportScene"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ImportScene", SDK_PARMS_SIZE(Params::InterchangeManager_ImportScene, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1096,7 +1096,7 @@ bool UInterchangeManager::IsInterchangeActive()
 
 	Params::InterchangeManager_IsInterchangeActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "IsInterchangeActive"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "IsInterchangeActive", SDK_PARMS_SIZE(Params::InterchangeManager_IsInterchangeActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1130,7 +1130,7 @@ bool UInterchangeManager::ReimportAsset(class UObject* ObjectToReimport, const s
 	Parms.ObjectToReimport = ObjectToReimport;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ReimportAsset"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ReimportAsset", SDK_PARMS_SIZE(Params::InterchangeManager_ReimportAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1168,7 +1168,7 @@ bool UInterchangeManager::ScriptedImportAssetAsync(const class FString& ContentP
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedImportAssetAsync"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedImportAssetAsync", SDK_PARMS_SIZE(Params::InterchangeManager_ScriptedImportAssetAsync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1203,7 +1203,7 @@ bool UInterchangeManager::ScriptedImportSceneAsync(const class FString& ContentP
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedImportSceneAsync"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedImportSceneAsync", SDK_PARMS_SIZE(Params::InterchangeManager_ScriptedImportSceneAsync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1236,7 +1236,7 @@ bool UInterchangeManager::ScriptedReimportAssetAsync(class UObject* ObjectToReim
 	Parms.ObjectToReimport = ObjectToReimport;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedReimportAssetAsync"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedReimportAssetAsync", SDK_PARMS_SIZE(Params::InterchangeManager_ScriptedReimportAssetAsync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1266,7 +1266,7 @@ void UInterchangeManager::WaitUntilAllTasksDone(bool bCancel)
 
 	Parms.bCancel = bCancel;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "WaitUntilAllTasksDone"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "WaitUntilAllTasksDone", SDK_PARMS_SIZE(Params::InterchangeManager_WaitUntilAllTasksDone, bCancel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1292,7 +1292,7 @@ bool UInterchangeManager::WarnIfInterchangeIsActive()
 
 	Params::InterchangeManager_WarnIfInterchangeIsActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "WarnIfInterchangeIsActive"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "WarnIfInterchangeIsActive", SDK_PARMS_SIZE(Params::InterchangeManager_WarnIfInterchangeIsActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1324,7 +1324,7 @@ bool UInterchangeManager::CanReimport(const class UObject* Object, TArray<class 
 
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CanReimport"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CanReimport", SDK_PARMS_SIZE(Params::InterchangeManager_CanReimport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1360,7 +1360,7 @@ bool UInterchangeManager::CanTranslateSourceData(const class UInterchangeSourceD
 	Parms.SourceData = SourceData;
 	Parms.bSceneImportOnly = bSceneImportOnly;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CanTranslateSourceData"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CanTranslateSourceData", SDK_PARMS_SIZE(Params::InterchangeManager_CanTranslateSourceData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1391,7 +1391,7 @@ class UInterchangeAssetImportData* UInterchangeManager::GetAssetImportData(class
 
 	Parms.Asset = Asset;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetAssetImportData"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetAssetImportData", SDK_PARMS_SIZE(Params::InterchangeManager_GetAssetImportData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1422,7 +1422,7 @@ const class UClass* UInterchangeManager::GetRegisteredFactoryClass(const class U
 
 	Parms.ClassToMake = ClassToMake;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetRegisteredFactoryClass"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetRegisteredFactoryClass", SDK_PARMS_SIZE(Params::InterchangeManager_GetRegisteredFactoryClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1457,7 +1457,7 @@ TArray<class FString> UInterchangeManager::GetSupportedAssetTypeFormats(const EI
 	Parms.ForTranslatorType = ForTranslatorType;
 	Parms.bStrictMatchTranslatorType = bStrictMatchTranslatorType;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedAssetTypeFormats"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedAssetTypeFormats", SDK_PARMS_SIZE(Params::InterchangeManager_GetSupportedAssetTypeFormats, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1488,7 +1488,7 @@ TArray<class FString> UInterchangeManager::GetSupportedFormats(const EInterchang
 
 	Parms.ForTranslatorType = ForTranslatorType;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedFormats"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedFormats", SDK_PARMS_SIZE(Params::InterchangeManager_GetSupportedFormats, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1521,7 +1521,7 @@ TArray<class FString> UInterchangeManager::GetSupportedFormatsForObject(const cl
 	Parms.Object = Object;
 	Parms.SourceFileIndex = SourceFileIndex;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedFormatsForObject"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedFormatsForObject", SDK_PARMS_SIZE(Params::InterchangeManager_GetSupportedFormatsForObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1552,7 +1552,7 @@ class UInterchangeTranslatorBase* UInterchangeManager::GetTranslatorForSourceDat
 
 	Parms.SourceData = SourceData;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetTranslatorForSourceData"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetTranslatorForSourceData", SDK_PARMS_SIZE(Params::InterchangeManager_GetTranslatorForSourceData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1583,7 +1583,7 @@ bool UInterchangeManager::IsObjectBeingImported(class UObject* Object) const
 
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "InterchangeManager", "IsObjectBeingImported"))
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "IsObjectBeingImported", SDK_PARMS_SIZE(Params::InterchangeManager_IsObjectBeingImported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1620,7 +1620,7 @@ bool UInterchangeMeshUtilities::ScriptedImportMorphTarget(class USkeletalMesh* S
 	Parms.SourceData = SourceData;
 	Parms.MorphTargetName = std::move(MorphTargetName);
 
-	if (InSDKUtils::CanCall(Func, "InterchangeMeshUtilities", "ScriptedImportMorphTarget"))
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshUtilities", "ScriptedImportMorphTarget", SDK_PARMS_SIZE(Params::InterchangeMeshUtilities_ScriptedImportMorphTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

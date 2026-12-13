@@ -30,7 +30,7 @@ EUNISMode UNISLibrary::GetDefaultNISMode()
 
 	Params::NISLibrary_GetDefaultNISMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetDefaultNISMode"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetDefaultNISMode", SDK_PARMS_SIZE(Params::NISLibrary_GetDefaultNISMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -61,7 +61,7 @@ float UNISLibrary::GetNISRecommendedScreenPercentage(EUNISMode NISMode)
 
 	Parms.NISMode = NISMode;
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetNISRecommendedScreenPercentage"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetNISRecommendedScreenPercentage", SDK_PARMS_SIZE(Params::NISLibrary_GetNISRecommendedScreenPercentage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -90,7 +90,7 @@ void UNISLibrary::GetNISScreenPercentageRange(float* MinScreenPercentage, float*
 
 	Params::NISLibrary_GetNISScreenPercentageRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetNISScreenPercentageRange"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetNISScreenPercentageRange", SDK_PARMS_SIZE(Params::NISLibrary_GetNISScreenPercentageRange, MaxScreenPercentage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ TArray<EUNISMode> UNISLibrary::GetSupportedNISModes()
 
 	Params::NISLibrary_GetSupportedNISModes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetSupportedNISModes"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "GetSupportedNISModes", SDK_PARMS_SIZE(Params::NISLibrary_GetSupportedNISModes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -153,7 +153,7 @@ bool UNISLibrary::IsNISModeSupported(EUNISMode NISMode)
 
 	Parms.NISMode = NISMode;
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "IsNISModeSupported"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "IsNISModeSupported", SDK_PARMS_SIZE(Params::NISLibrary_IsNISModeSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -181,7 +181,7 @@ bool UNISLibrary::IsNISSupported()
 
 	Params::NISLibrary_IsNISSupported Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "IsNISSupported"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "IsNISSupported", SDK_PARMS_SIZE(Params::NISLibrary_IsNISSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -211,7 +211,7 @@ void UNISLibrary::SetNISCustomScreenPercentage(float CustomScreenPercentage)
 
 	Parms.CustomScreenPercentage = CustomScreenPercentage;
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "SetNISCustomScreenPercentage"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "SetNISCustomScreenPercentage", SDK_PARMS_SIZE(Params::NISLibrary_SetNISCustomScreenPercentage, CustomScreenPercentage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ void UNISLibrary::SetNISMode(EUNISMode NISMode)
 
 	Parms.NISMode = NISMode;
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "SetNISMode"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "SetNISMode", SDK_PARMS_SIZE(Params::NISLibrary_SetNISMode, NISMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -267,7 +267,7 @@ void UNISLibrary::SetNISSharpness(float Sharpness)
 
 	Parms.Sharpness = Sharpness;
 
-	if (InSDKUtils::CanCall(Func, "NISLibrary", "SetNISSharpness"))
+	if (InSDKUtils::CanCall(Func, "NISLibrary", "SetNISSharpness", SDK_PARMS_SIZE(Params::NISLibrary_SetNISSharpness, Sharpness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

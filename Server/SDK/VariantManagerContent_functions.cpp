@@ -30,7 +30,7 @@ int32 ULevelVariantSets::GetNumVariantSets()
 
 	Params::LevelVariantSets_GetNumVariantSets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSets", "GetNumVariantSets"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSets", "GetNumVariantSets", SDK_PARMS_SIZE(Params::LevelVariantSets_GetNumVariantSets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -61,7 +61,7 @@ class UVariantSet* ULevelVariantSets::GetVariantSet(int32 VariantSetIndex)
 
 	Parms.VariantSetIndex = VariantSetIndex;
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSets", "GetVariantSet"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSets", "GetVariantSet", SDK_PARMS_SIZE(Params::LevelVariantSets_GetVariantSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ class UVariantSet* ULevelVariantSets::GetVariantSetByName(const class FString& V
 
 	Parms.VariantSetName = std::move(VariantSetName);
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSets", "GetVariantSetByName"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSets", "GetVariantSetByName", SDK_PARMS_SIZE(Params::LevelVariantSets_GetVariantSetByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ class ULevelVariantSets* ALevelVariantSetsActor::GetLevelVariantSets(bool bLoad)
 
 	Parms.bLoad = bLoad;
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "GetLevelVariantSets"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "GetLevelVariantSets", SDK_PARMS_SIZE(Params::LevelVariantSetsActor_GetLevelVariantSets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -153,7 +153,7 @@ void ALevelVariantSetsActor::SetLevelVariantSets(class ULevelVariantSets* InVari
 
 	Parms.InVariantSets = InVariantSets;
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "SetLevelVariantSets"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "SetLevelVariantSets", SDK_PARMS_SIZE(Params::LevelVariantSetsActor_SetLevelVariantSets, InVariantSets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -184,7 +184,7 @@ bool ALevelVariantSetsActor::SwitchOnVariantByIndex(int32 VariantSetIndex, int32
 	Parms.VariantSetIndex = VariantSetIndex;
 	Parms.VariantIndex = VariantIndex;
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "SwitchOnVariantByIndex"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "SwitchOnVariantByIndex", SDK_PARMS_SIZE(Params::LevelVariantSetsActor_SwitchOnVariantByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -217,7 +217,7 @@ bool ALevelVariantSetsActor::SwitchOnVariantByName(const class FString& VariantS
 	Parms.VariantSetName = std::move(VariantSetName);
 	Parms.VariantName = std::move(VariantName);
 
-	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "SwitchOnVariantByName"))
+	if (InSDKUtils::CanCall(Func, "LevelVariantSetsActor", "SwitchOnVariantByName", SDK_PARMS_SIZE(Params::LevelVariantSetsActor_SwitchOnVariantByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -245,7 +245,7 @@ class FString UPropertyValue::GetFullDisplayString() const
 
 	Params::PropertyValue_GetFullDisplayString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyValue", "GetFullDisplayString"))
+	if (InSDKUtils::CanCall(Func, "PropertyValue", "GetFullDisplayString", SDK_PARMS_SIZE(Params::PropertyValue_GetFullDisplayString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -273,7 +273,7 @@ class FText UPropertyValue::GetPropertyTooltip() const
 
 	Params::PropertyValue_GetPropertyTooltip Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyValue", "GetPropertyTooltip"))
+	if (InSDKUtils::CanCall(Func, "PropertyValue", "GetPropertyTooltip", SDK_PARMS_SIZE(Params::PropertyValue_GetPropertyTooltip, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -301,7 +301,7 @@ bool UPropertyValue::HasRecordedData() const
 
 	Params::PropertyValue_HasRecordedData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyValue", "HasRecordedData"))
+	if (InSDKUtils::CanCall(Func, "PropertyValue", "HasRecordedData", SDK_PARMS_SIZE(Params::PropertyValue_HasRecordedData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -331,7 +331,7 @@ void ASwitchActor::SelectOption(int32 OptionIndex)
 
 	Parms.OptionIndex = OptionIndex;
 
-	if (InSDKUtils::CanCall(Func, "SwitchActor", "SelectOption"))
+	if (InSDKUtils::CanCall(Func, "SwitchActor", "SelectOption", SDK_PARMS_SIZE(Params::SwitchActor_SelectOption, OptionIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -357,7 +357,7 @@ TArray<class AActor*> ASwitchActor::GetOptions() const
 
 	Params::SwitchActor_GetOptions Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SwitchActor", "GetOptions"))
+	if (InSDKUtils::CanCall(Func, "SwitchActor", "GetOptions", SDK_PARMS_SIZE(Params::SwitchActor_GetOptions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -385,7 +385,7 @@ int32 ASwitchActor::GetSelectedOption() const
 
 	Params::SwitchActor_GetSelectedOption Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SwitchActor", "GetSelectedOption"))
+	if (InSDKUtils::CanCall(Func, "SwitchActor", "GetSelectedOption", SDK_PARMS_SIZE(Params::SwitchActor_GetSelectedOption, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -414,7 +414,7 @@ int32 UVariant::AddDependency(struct FVariantDependency* Dependency)
 
 	Params::Variant_AddDependency Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "AddDependency"))
+	if (InSDKUtils::CanCall(Func, "Variant", "AddDependency", SDK_PARMS_SIZE(Params::Variant_AddDependency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -447,7 +447,7 @@ void UVariant::DeleteDependency(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "DeleteDependency"))
+	if (InSDKUtils::CanCall(Func, "Variant", "DeleteDependency", SDK_PARMS_SIZE(Params::Variant_DeleteDependency, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -476,7 +476,7 @@ class AActor* UVariant::GetActor(int32 ActorIndex)
 
 	Parms.ActorIndex = ActorIndex;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetActor"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetActor", SDK_PARMS_SIZE(Params::Variant_GetActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -507,7 +507,7 @@ struct FVariantDependency UVariant::GetDependency(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetDependency"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetDependency", SDK_PARMS_SIZE(Params::Variant_GetDependency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -540,7 +540,7 @@ TArray<class UVariant*> UVariant::GetDependents(class ULevelVariantSets* LevelVa
 	Parms.LevelVariantSets = LevelVariantSets;
 	Parms.bOnlyEnabledDependencies = bOnlyEnabledDependencies;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetDependents"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetDependents", SDK_PARMS_SIZE(Params::Variant_GetDependents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -568,7 +568,7 @@ int32 UVariant::GetNumActors()
 
 	Params::Variant_GetNumActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetNumActors"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetNumActors", SDK_PARMS_SIZE(Params::Variant_GetNumActors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -596,7 +596,7 @@ int32 UVariant::GetNumDependencies()
 
 	Params::Variant_GetNumDependencies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetNumDependencies"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetNumDependencies", SDK_PARMS_SIZE(Params::Variant_GetNumDependencies, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -624,7 +624,7 @@ class UVariantSet* UVariant::GetParent()
 
 	Params::Variant_GetParent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetParent"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetParent", SDK_PARMS_SIZE(Params::Variant_GetParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -652,7 +652,7 @@ class UTexture2D* UVariant::GetThumbnail()
 
 	Params::Variant_GetThumbnail Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetThumbnail"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetThumbnail", SDK_PARMS_SIZE(Params::Variant_GetThumbnail, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -680,7 +680,7 @@ bool UVariant::IsActive()
 
 	Params::Variant_IsActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "IsActive"))
+	if (InSDKUtils::CanCall(Func, "Variant", "IsActive", SDK_PARMS_SIZE(Params::Variant_IsActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -711,7 +711,7 @@ void UVariant::SetDependency(int32 Index_0, struct FVariantDependency* Dependenc
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SetDependency"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SetDependency", SDK_PARMS_SIZE(Params::Variant_SetDependency, Dependency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -742,7 +742,7 @@ void UVariant::SetDisplayText(const class FText& NewDisplayText)
 
 	Parms.NewDisplayText = std::move(NewDisplayText);
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SetDisplayText"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SetDisplayText", SDK_PARMS_SIZE(Params::Variant_SetDisplayText, NewDisplayText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -778,7 +778,7 @@ void UVariant::SetThumbnailFromCamera(class UObject* WorldContextObject, const s
 	Parms.MinZ = MinZ;
 	Parms.Gamma = Gamma;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromCamera"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromCamera", SDK_PARMS_SIZE(Params::Variant_SetThumbnailFromCamera, Gamma)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -800,7 +800,7 @@ void UVariant::SetThumbnailFromEditorViewport()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Variant", "SetThumbnailFromEditorViewport");
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromEditorViewport"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromEditorViewport", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -828,7 +828,7 @@ void UVariant::SetThumbnailFromFile(const class FString& FilePath)
 
 	Parms.FilePath = std::move(FilePath);
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromFile"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromFile", SDK_PARMS_SIZE(Params::Variant_SetThumbnailFromFile, FilePath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -856,7 +856,7 @@ void UVariant::SetThumbnailFromTexture(class UTexture2D* NewThumbnail)
 
 	Parms.NewThumbnail = NewThumbnail;
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromTexture"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SetThumbnailFromTexture", SDK_PARMS_SIZE(Params::Variant_SetThumbnailFromTexture, NewThumbnail)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -878,7 +878,7 @@ void UVariant::SwitchOn()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Variant", "SwitchOn");
 
-	if (InSDKUtils::CanCall(Func, "Variant", "SwitchOn"))
+	if (InSDKUtils::CanCall(Func, "Variant", "SwitchOn", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -904,7 +904,7 @@ class FText UVariant::GetDisplayText() const
 
 	Params::Variant_GetDisplayText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Variant", "GetDisplayText"))
+	if (InSDKUtils::CanCall(Func, "Variant", "GetDisplayText", SDK_PARMS_SIZE(Params::Variant_GetDisplayText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -932,7 +932,7 @@ class ULevelVariantSets* UVariantSet::GetParent()
 
 	Params::VariantSet_GetParent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "GetParent"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "GetParent", SDK_PARMS_SIZE(Params::VariantSet_GetParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -960,7 +960,7 @@ class UTexture2D* UVariantSet::GetThumbnail()
 
 	Params::VariantSet_GetThumbnail Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "GetThumbnail"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "GetThumbnail", SDK_PARMS_SIZE(Params::VariantSet_GetThumbnail, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -991,7 +991,7 @@ class UVariant* UVariantSet::GetVariant(int32 VariantIndex)
 
 	Parms.VariantIndex = VariantIndex;
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "GetVariant"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "GetVariant", SDK_PARMS_SIZE(Params::VariantSet_GetVariant, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1022,7 +1022,7 @@ class UVariant* UVariantSet::GetVariantByName(const class FString& VariantName)
 
 	Parms.VariantName = std::move(VariantName);
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "GetVariantByName"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "GetVariantByName", SDK_PARMS_SIZE(Params::VariantSet_GetVariantByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1052,7 +1052,7 @@ void UVariantSet::SetDisplayText(const class FText& NewDisplayText)
 
 	Parms.NewDisplayText = std::move(NewDisplayText);
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "SetDisplayText"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "SetDisplayText", SDK_PARMS_SIZE(Params::VariantSet_SetDisplayText, NewDisplayText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1088,7 +1088,7 @@ void UVariantSet::SetThumbnailFromCamera(class UObject* WorldContextObject, cons
 	Parms.MinZ = MinZ;
 	Parms.Gamma = Gamma;
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromCamera"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromCamera", SDK_PARMS_SIZE(Params::VariantSet_SetThumbnailFromCamera, Gamma)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1110,7 +1110,7 @@ void UVariantSet::SetThumbnailFromEditorViewport()
 	if (Func == nullptr)
 		Func = Class->GetFunction("VariantSet", "SetThumbnailFromEditorViewport");
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromEditorViewport"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromEditorViewport", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1138,7 +1138,7 @@ void UVariantSet::SetThumbnailFromFile(const class FString& FilePath)
 
 	Parms.FilePath = std::move(FilePath);
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromFile"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromFile", SDK_PARMS_SIZE(Params::VariantSet_SetThumbnailFromFile, FilePath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1166,7 +1166,7 @@ void UVariantSet::SetThumbnailFromTexture(class UTexture2D* NewThumbnail)
 
 	Parms.NewThumbnail = NewThumbnail;
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromTexture"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "SetThumbnailFromTexture", SDK_PARMS_SIZE(Params::VariantSet_SetThumbnailFromTexture, NewThumbnail)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1192,7 +1192,7 @@ class FText UVariantSet::GetDisplayText() const
 
 	Params::VariantSet_GetDisplayText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "GetDisplayText"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "GetDisplayText", SDK_PARMS_SIZE(Params::VariantSet_GetDisplayText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1220,7 +1220,7 @@ int32 UVariantSet::GetNumVariants() const
 
 	Params::VariantSet_GetNumVariants Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VariantSet", "GetNumVariants"))
+	if (InSDKUtils::CanCall(Func, "VariantSet", "GetNumVariants", SDK_PARMS_SIZE(Params::VariantSet_GetNumVariants, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

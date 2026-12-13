@@ -30,7 +30,7 @@ void ABP_Analyzer_C::ExecuteUbergraph_BP_Analyzer(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Analyzer_C", "ExecuteUbergraph_BP_Analyzer"))
+	if (InSDKUtils::CanCall(Func, "BP_Analyzer_C", "ExecuteUbergraph_BP_Analyzer", SDK_PARMS_SIZE(Params::BP_Analyzer_C_ExecuteUbergraph_BP_Analyzer, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Analyzer_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_Analyzer_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_Analyzer_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_Analyzer_C_OnUIOpened, bOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

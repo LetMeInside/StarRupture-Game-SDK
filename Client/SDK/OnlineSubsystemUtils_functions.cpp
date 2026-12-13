@@ -41,7 +41,7 @@ void UAchievementBlueprintLibrary::GetCachedAchievementDescription(class UObject
 	Parms.PlayerController = PlayerController;
 	Parms.AchievementID = AchievementID;
 
-	if (InSDKUtils::CanCall(Func, "AchievementBlueprintLibrary", "GetCachedAchievementDescription"))
+	if (InSDKUtils::CanCall(Func, "AchievementBlueprintLibrary", "GetCachedAchievementDescription", SDK_PARMS_SIZE(Params::AchievementBlueprintLibrary_GetCachedAchievementDescription, bHidden)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -90,7 +90,7 @@ void UAchievementBlueprintLibrary::GetCachedAchievementProgress(class UObject* W
 	Parms.PlayerController = PlayerController;
 	Parms.AchievementID = AchievementID;
 
-	if (InSDKUtils::CanCall(Func, "AchievementBlueprintLibrary", "GetCachedAchievementProgress"))
+	if (InSDKUtils::CanCall(Func, "AchievementBlueprintLibrary", "GetCachedAchievementProgress", SDK_PARMS_SIZE(Params::AchievementBlueprintLibrary_GetCachedAchievementProgress, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -127,7 +127,7 @@ class UAchievementQueryCallbackProxy* UAchievementQueryCallbackProxy::CacheAchie
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "AchievementQueryCallbackProxy", "CacheAchievementDescriptions"))
+	if (InSDKUtils::CanCall(Func, "AchievementQueryCallbackProxy", "CacheAchievementDescriptions", SDK_PARMS_SIZE(Params::AchievementQueryCallbackProxy_CacheAchievementDescriptions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -160,7 +160,7 @@ class UAchievementQueryCallbackProxy* UAchievementQueryCallbackProxy::CacheAchie
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "AchievementQueryCallbackProxy", "CacheAchievements"))
+	if (InSDKUtils::CanCall(Func, "AchievementQueryCallbackProxy", "CacheAchievements", SDK_PARMS_SIZE(Params::AchievementQueryCallbackProxy_CacheAchievements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -199,7 +199,7 @@ class UAchievementWriteCallbackProxy* UAchievementWriteCallbackProxy::WriteAchie
 	Parms.Progress = Progress;
 	Parms.UserTag = UserTag;
 
-	if (InSDKUtils::CanCall(Func, "AchievementWriteCallbackProxy", "WriteAchievementProgress"))
+	if (InSDKUtils::CanCall(Func, "AchievementWriteCallbackProxy", "WriteAchievementProgress", SDK_PARMS_SIZE(Params::AchievementWriteCallbackProxy_WriteAchievementProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -238,7 +238,7 @@ class UAchievementWriteCallbackProxy* UAchievementWriteCallbackProxy::WriteProgr
 	Parms.Progress = Progress;
 	Parms.UserTag = UserTag;
 
-	if (InSDKUtils::CanCall(Func, "AchievementWriteCallbackProxy", "WriteProgress"))
+	if (InSDKUtils::CanCall(Func, "AchievementWriteCallbackProxy", "WriteProgress", SDK_PARMS_SIZE(Params::AchievementWriteCallbackProxy_WriteProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -271,7 +271,7 @@ class UConnectionCallbackProxy* UConnectionCallbackProxy::ConnectToService(class
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "ConnectionCallbackProxy", "ConnectToService"))
+	if (InSDKUtils::CanCall(Func, "ConnectionCallbackProxy", "ConnectToService", SDK_PARMS_SIZE(Params::ConnectionCallbackProxy_ConnectToService, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ class UCreateSessionCallbackProxy* UCreateSessionCallbackProxy::CreateSession(cl
 	Parms.bUseLAN = bUseLAN;
 	Parms.bUseLobbiesIfAvailable = bUseLobbiesIfAvailable;
 
-	if (InSDKUtils::CanCall(Func, "CreateSessionCallbackProxy", "CreateSession"))
+	if (InSDKUtils::CanCall(Func, "CreateSessionCallbackProxy", "CreateSession", SDK_PARMS_SIZE(Params::CreateSessionCallbackProxy_CreateSession, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -343,7 +343,7 @@ class UDestroySessionCallbackProxy* UDestroySessionCallbackProxy::DestroySession
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "DestroySessionCallbackProxy", "DestroySession"))
+	if (InSDKUtils::CanCall(Func, "DestroySessionCallbackProxy", "DestroySession", SDK_PARMS_SIZE(Params::DestroySessionCallbackProxy_DestroySession, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -384,7 +384,7 @@ class UEndMatchCallbackProxy* UEndMatchCallbackProxy::EndMatch(class UObject* Wo
 	Parms.LocalPlayerOutcome = LocalPlayerOutcome;
 	Parms.OtherPlayersOutcome = OtherPlayersOutcome;
 
-	if (InSDKUtils::CanCall(Func, "EndMatchCallbackProxy", "EndMatch"))
+	if (InSDKUtils::CanCall(Func, "EndMatchCallbackProxy", "EndMatch", SDK_PARMS_SIZE(Params::EndMatchCallbackProxy_EndMatch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -421,7 +421,7 @@ class UEndTurnCallbackProxy* UEndTurnCallbackProxy::EndTurn(class UObject* World
 	Parms.MatchID = std::move(MatchID);
 	Parms.TurnBasedMatchInterface = TurnBasedMatchInterface;
 
-	if (InSDKUtils::CanCall(Func, "EndTurnCallbackProxy", "EndTurn"))
+	if (InSDKUtils::CanCall(Func, "EndTurnCallbackProxy", "EndTurn", SDK_PARMS_SIZE(Params::EndTurnCallbackProxy_EndTurn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -460,7 +460,7 @@ class UFindSessionsCallbackProxy* UFindSessionsCallbackProxy::FindSessions(class
 	Parms.bUseLAN = bUseLAN;
 	Parms.bUseLobbies = bUseLobbies;
 
-	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "FindSessions"))
+	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "FindSessions", SDK_PARMS_SIZE(Params::FindSessionsCallbackProxy_FindSessions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -491,7 +491,7 @@ int32 UFindSessionsCallbackProxy::GetCurrentPlayers(const struct FBlueprintSessi
 
 	Parms.Result = std::move(Result);
 
-	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetCurrentPlayers"))
+	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetCurrentPlayers", SDK_PARMS_SIZE(Params::FindSessionsCallbackProxy_GetCurrentPlayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -522,7 +522,7 @@ int32 UFindSessionsCallbackProxy::GetMaxPlayers(const struct FBlueprintSessionRe
 
 	Parms.Result = std::move(Result);
 
-	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetMaxPlayers"))
+	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetMaxPlayers", SDK_PARMS_SIZE(Params::FindSessionsCallbackProxy_GetMaxPlayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -553,7 +553,7 @@ int32 UFindSessionsCallbackProxy::GetPingInMs(const struct FBlueprintSessionResu
 
 	Parms.Result = std::move(Result);
 
-	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetPingInMs"))
+	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetPingInMs", SDK_PARMS_SIZE(Params::FindSessionsCallbackProxy_GetPingInMs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -584,7 +584,7 @@ class FString UFindSessionsCallbackProxy::GetServerName(const struct FBlueprintS
 
 	Parms.Result = std::move(Result);
 
-	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetServerName"))
+	if (InSDKUtils::CanCall(Func, "FindSessionsCallbackProxy", "GetServerName", SDK_PARMS_SIZE(Params::FindSessionsCallbackProxy_GetServerName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -627,7 +627,7 @@ class UFindTurnBasedMatchCallbackProxy* UFindTurnBasedMatchCallbackProxy::FindTu
 	Parms.PlayerGroup = PlayerGroup;
 	Parms.ShowExistingMatches = ShowExistingMatches;
 
-	if (InSDKUtils::CanCall(Func, "FindTurnBasedMatchCallbackProxy", "FindTurnBasedMatch"))
+	if (InSDKUtils::CanCall(Func, "FindTurnBasedMatchCallbackProxy", "FindTurnBasedMatch", SDK_PARMS_SIZE(Params::FindTurnBasedMatchCallbackProxy_FindTurnBasedMatch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -660,7 +660,7 @@ class UInAppPurchaseCallbackProxy2* UInAppPurchaseCallbackProxy2::CreateProxyObj
 	Parms.PlayerController = PlayerController;
 	Parms.ProductRequest = std::move(ProductRequest);
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseCallbackProxy2", "CreateProxyObjectForInAppPurchase"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseCallbackProxy2", "CreateProxyObjectForInAppPurchase", SDK_PARMS_SIZE(Params::InAppPurchaseCallbackProxy2_CreateProxyObjectForInAppPurchase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -691,7 +691,7 @@ class UInAppPurchaseCallbackProxy2* UInAppPurchaseCallbackProxy2::CreateProxyObj
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseCallbackProxy2", "CreateProxyObjectForInAppPurchaseQueryOwned"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseCallbackProxy2", "CreateProxyObjectForInAppPurchaseQueryOwned", SDK_PARMS_SIZE(Params::InAppPurchaseCallbackProxy2_CreateProxyObjectForInAppPurchaseQueryOwned, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -722,7 +722,7 @@ class UInAppPurchaseCallbackProxy2* UInAppPurchaseCallbackProxy2::CreateProxyObj
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseCallbackProxy2", "CreateProxyObjectForInAppPurchaseUnprocessedPurchases"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseCallbackProxy2", "CreateProxyObjectForInAppPurchaseUnprocessedPurchases", SDK_PARMS_SIZE(Params::InAppPurchaseCallbackProxy2_CreateProxyObjectForInAppPurchaseUnprocessedPurchases, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -755,7 +755,7 @@ class UInAppPurchaseCheckoutCallbackProxy* UInAppPurchaseCheckoutCallbackProxy::
 	Parms.PlayerController = PlayerController;
 	Parms.ProductRequest = std::move(ProductRequest);
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseCheckoutCallbackProxy", "CreateProxyObjectForInAppPurchaseCheckout"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseCheckoutCallbackProxy", "CreateProxyObjectForInAppPurchaseCheckout", SDK_PARMS_SIZE(Params::InAppPurchaseCheckoutCallbackProxy_CreateProxyObjectForInAppPurchaseCheckout, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -788,7 +788,7 @@ class UInAppPurchaseFinalizeProxy* UInAppPurchaseFinalizeProxy::CreateProxyObjec
 	Parms.InAppPurchaseReceipt = std::move(InAppPurchaseReceipt);
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseFinalizeProxy", "CreateProxyObjectForInAppPurchaseFinalize"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseFinalizeProxy", "CreateProxyObjectForInAppPurchaseFinalize", SDK_PARMS_SIZE(Params::InAppPurchaseFinalizeProxy_CreateProxyObjectForInAppPurchaseFinalize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -821,7 +821,7 @@ class UInAppPurchaseQueryCallbackProxy2* UInAppPurchaseQueryCallbackProxy2::Crea
 	Parms.PlayerController = PlayerController;
 	Parms.ProductIdentifiers = std::move(ProductIdentifiers);
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseQueryCallbackProxy2", "CreateProxyObjectForInAppPurchaseQuery"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseQueryCallbackProxy2", "CreateProxyObjectForInAppPurchaseQuery", SDK_PARMS_SIZE(Params::InAppPurchaseQueryCallbackProxy2_CreateProxyObjectForInAppPurchaseQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -852,7 +852,7 @@ class UInAppPurchaseReceiptsCallbackProxy* UInAppPurchaseReceiptsCallbackProxy::
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseReceiptsCallbackProxy", "CreateProxyObjectForInAppPurchaseGetKnownReceipts"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseReceiptsCallbackProxy", "CreateProxyObjectForInAppPurchaseGetKnownReceipts", SDK_PARMS_SIZE(Params::InAppPurchaseReceiptsCallbackProxy_CreateProxyObjectForInAppPurchaseGetKnownReceipts, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -883,7 +883,7 @@ class UInAppPurchaseReceiptsCallbackProxy* UInAppPurchaseReceiptsCallbackProxy::
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseReceiptsCallbackProxy", "CreateProxyObjectForInAppPurchaseQueryOwnedProducts"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseReceiptsCallbackProxy", "CreateProxyObjectForInAppPurchaseQueryOwnedProducts", SDK_PARMS_SIZE(Params::InAppPurchaseReceiptsCallbackProxy_CreateProxyObjectForInAppPurchaseQueryOwnedProducts, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -914,7 +914,7 @@ class UInAppPurchaseReceiptsCallbackProxy* UInAppPurchaseReceiptsCallbackProxy::
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseReceiptsCallbackProxy", "CreateProxyObjectForInAppPurchaseRestoreOwnedProducts"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseReceiptsCallbackProxy", "CreateProxyObjectForInAppPurchaseRestoreOwnedProducts", SDK_PARMS_SIZE(Params::InAppPurchaseReceiptsCallbackProxy_CreateProxyObjectForInAppPurchaseRestoreOwnedProducts, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -947,7 +947,7 @@ class UInAppPurchaseRestoreCallbackProxy2* UInAppPurchaseRestoreCallbackProxy2::
 	Parms.ConsumableProductFlags = std::move(ConsumableProductFlags);
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "InAppPurchaseRestoreCallbackProxy2", "CreateProxyObjectForInAppPurchaseRestore"))
+	if (InSDKUtils::CanCall(Func, "InAppPurchaseRestoreCallbackProxy2", "CreateProxyObjectForInAppPurchaseRestore", SDK_PARMS_SIZE(Params::InAppPurchaseRestoreCallbackProxy2_CreateProxyObjectForInAppPurchaseRestore, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -982,7 +982,7 @@ class UJoinSessionCallbackProxy* UJoinSessionCallbackProxy::JoinSession(class UO
 	Parms.PlayerController = PlayerController;
 	Parms.SearchResult = std::move(SearchResult);
 
-	if (InSDKUtils::CanCall(Func, "JoinSessionCallbackProxy", "JoinSession"))
+	if (InSDKUtils::CanCall(Func, "JoinSessionCallbackProxy", "JoinSession", SDK_PARMS_SIZE(Params::JoinSessionCallbackProxy_JoinSession, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1017,7 +1017,7 @@ bool ULeaderboardBlueprintLibrary::WriteLeaderboardInteger(class APlayerControll
 	Parms.StatName = StatName;
 	Parms.StatValue = StatValue;
 
-	if (InSDKUtils::CanCall(Func, "LeaderboardBlueprintLibrary", "WriteLeaderboardInteger"))
+	if (InSDKUtils::CanCall(Func, "LeaderboardBlueprintLibrary", "WriteLeaderboardInteger", SDK_PARMS_SIZE(Params::LeaderboardBlueprintLibrary_WriteLeaderboardInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1050,7 +1050,7 @@ class ULeaderboardFlushCallbackProxy* ULeaderboardFlushCallbackProxy::CreateProx
 	Parms.PlayerController = PlayerController;
 	Parms.SessionName = SessionName;
 
-	if (InSDKUtils::CanCall(Func, "LeaderboardFlushCallbackProxy", "CreateProxyObjectForFlush"))
+	if (InSDKUtils::CanCall(Func, "LeaderboardFlushCallbackProxy", "CreateProxyObjectForFlush", SDK_PARMS_SIZE(Params::LeaderboardFlushCallbackProxy_CreateProxyObjectForFlush, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1083,7 +1083,7 @@ class ULeaderboardQueryCallbackProxy* ULeaderboardQueryCallbackProxy::CreateProx
 	Parms.PlayerController = PlayerController;
 	Parms.StatName = std::move(StatName);
 
-	if (InSDKUtils::CanCall(Func, "LeaderboardQueryCallbackProxy", "CreateProxyObjectForIntQuery"))
+	if (InSDKUtils::CanCall(Func, "LeaderboardQueryCallbackProxy", "CreateProxyObjectForIntQuery", SDK_PARMS_SIZE(Params::LeaderboardQueryCallbackProxy_CreateProxyObjectForIntQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1116,7 +1116,7 @@ class ULogoutCallbackProxy* ULogoutCallbackProxy::Logout(class UObject* WorldCon
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "LogoutCallbackProxy", "Logout"))
+	if (InSDKUtils::CanCall(Func, "LogoutCallbackProxy", "Logout", SDK_PARMS_SIZE(Params::LogoutCallbackProxy_Logout, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1140,7 +1140,7 @@ void AOnlineBeaconClient::ClientOnConnected()
 	if (Func == nullptr)
 		Func = Class->GetFunction("OnlineBeaconClient", "ClientOnConnected");
 
-	if (InSDKUtils::CanCall(Func, "OnlineBeaconClient", "ClientOnConnected"))
+	if (InSDKUtils::CanCall(Func, "OnlineBeaconClient", "ClientOnConnected", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1168,7 +1168,7 @@ void APartyBeaconClient::ClientCancelReservationResponse(EPartyReservationResult
 
 	Parms.ReservationResponse = ReservationResponse;
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientCancelReservationResponse"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientCancelReservationResponse", SDK_PARMS_SIZE(Params::PartyBeaconClient_ClientCancelReservationResponse, ReservationResponse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1196,7 +1196,7 @@ void APartyBeaconClient::ClientReservationResponse(EPartyReservationResult Reser
 
 	Parms.ReservationResponse = ReservationResponse;
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientReservationResponse"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientReservationResponse", SDK_PARMS_SIZE(Params::PartyBeaconClient_ClientReservationResponse, ReservationResponse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1218,7 +1218,7 @@ void APartyBeaconClient::ClientSendReservationFull()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PartyBeaconClient", "ClientSendReservationFull");
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientSendReservationFull"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientSendReservationFull", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1246,7 +1246,7 @@ void APartyBeaconClient::ClientSendReservationUpdates(int32 NumRemainingReservat
 
 	Parms.NumRemainingReservations = NumRemainingReservations;
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientSendReservationUpdates"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ClientSendReservationUpdates", SDK_PARMS_SIZE(Params::PartyBeaconClient_ClientSendReservationUpdates, NumRemainingReservations)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1276,7 +1276,7 @@ void APartyBeaconClient::ServerAddOrUpdateReservationRequest(const class FString
 	Parms.SessionId = std::move(SessionId);
 	Parms.Reservation = std::move(Reservation);
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerAddOrUpdateReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerAddOrUpdateReservationRequest", SDK_PARMS_SIZE(Params::PartyBeaconClient_ServerAddOrUpdateReservationRequest, Reservation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1304,7 +1304,7 @@ void APartyBeaconClient::ServerCancelReservationRequest(const struct FUniqueNetI
 
 	Parms.PartyLeader = std::move(PartyLeader);
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerCancelReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerCancelReservationRequest", SDK_PARMS_SIZE(Params::PartyBeaconClient_ServerCancelReservationRequest, PartyLeader)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1334,7 +1334,7 @@ void APartyBeaconClient::ServerRemoveMemberFromReservationRequest(const class FS
 	Parms.SessionId = std::move(SessionId);
 	Parms.ReservationUpdate = std::move(ReservationUpdate);
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerRemoveMemberFromReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerRemoveMemberFromReservationRequest", SDK_PARMS_SIZE(Params::PartyBeaconClient_ServerRemoveMemberFromReservationRequest, ReservationUpdate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1364,7 +1364,7 @@ void APartyBeaconClient::ServerReservationRequest(const class FString& SessionId
 	Parms.SessionId = std::move(SessionId);
 	Parms.Reservation = std::move(Reservation);
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerReservationRequest", SDK_PARMS_SIZE(Params::PartyBeaconClient_ServerReservationRequest, Reservation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1394,7 +1394,7 @@ void APartyBeaconClient::ServerUpdateReservationRequest(const class FString& Ses
 	Parms.SessionId = std::move(SessionId);
 	Parms.ReservationUpdate = std::move(ReservationUpdate);
 
-	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerUpdateReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "PartyBeaconClient", "ServerUpdateReservationRequest", SDK_PARMS_SIZE(Params::PartyBeaconClient_ServerUpdateReservationRequest, ReservationUpdate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1431,7 +1431,7 @@ class UQuitMatchCallbackProxy* UQuitMatchCallbackProxy::QuitMatch(class UObject*
 	Parms.Outcome = Outcome;
 	Parms.TurnTimeoutInSeconds = TurnTimeoutInSeconds;
 
-	if (InSDKUtils::CanCall(Func, "QuitMatchCallbackProxy", "QuitMatch"))
+	if (InSDKUtils::CanCall(Func, "QuitMatchCallbackProxy", "QuitMatch", SDK_PARMS_SIZE(Params::QuitMatchCallbackProxy_QuitMatch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1464,7 +1464,7 @@ class UShowLoginUICallbackProxy* UShowLoginUICallbackProxy::ShowExternalLoginUI(
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InPlayerController = InPlayerController;
 
-	if (InSDKUtils::CanCall(Func, "ShowLoginUICallbackProxy", "ShowExternalLoginUI"))
+	if (InSDKUtils::CanCall(Func, "ShowLoginUICallbackProxy", "ShowExternalLoginUI", SDK_PARMS_SIZE(Params::ShowLoginUICallbackProxy_ShowExternalLoginUI, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1494,7 +1494,7 @@ void ASpectatorBeaconClient::ClientCancelReservationResponse(ESpectatorReservati
 
 	Parms.ReservationResponse = ReservationResponse;
 
-	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientCancelReservationResponse"))
+	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientCancelReservationResponse", SDK_PARMS_SIZE(Params::SpectatorBeaconClient_ClientCancelReservationResponse, ReservationResponse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1522,7 +1522,7 @@ void ASpectatorBeaconClient::ClientReservationResponse(ESpectatorReservationResu
 
 	Parms.ReservationResponse = ReservationResponse;
 
-	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientReservationResponse"))
+	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientReservationResponse", SDK_PARMS_SIZE(Params::SpectatorBeaconClient_ClientReservationResponse, ReservationResponse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1544,7 +1544,7 @@ void ASpectatorBeaconClient::ClientSendReservationFull()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SpectatorBeaconClient", "ClientSendReservationFull");
 
-	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientSendReservationFull"))
+	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientSendReservationFull", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1572,7 +1572,7 @@ void ASpectatorBeaconClient::ClientSendReservationUpdates(int32 NumRemainingRese
 
 	Parms.NumRemainingReservations = NumRemainingReservations;
 
-	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientSendReservationUpdates"))
+	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ClientSendReservationUpdates", SDK_PARMS_SIZE(Params::SpectatorBeaconClient_ClientSendReservationUpdates, NumRemainingReservations)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1600,7 +1600,7 @@ void ASpectatorBeaconClient::ServerCancelReservationRequest(const struct FUnique
 
 	Parms.Spectator = std::move(Spectator);
 
-	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ServerCancelReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ServerCancelReservationRequest", SDK_PARMS_SIZE(Params::SpectatorBeaconClient_ServerCancelReservationRequest, Spectator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1630,7 +1630,7 @@ void ASpectatorBeaconClient::ServerReservationRequest(const class FString& Sessi
 	Parms.SessionId = std::move(SessionId);
 	Parms.Reservation = std::move(Reservation);
 
-	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ServerReservationRequest"))
+	if (InSDKUtils::CanCall(Func, "SpectatorBeaconClient", "ServerReservationRequest", SDK_PARMS_SIZE(Params::SpectatorBeaconClient_ServerReservationRequest, Reservation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1652,7 +1652,7 @@ void ATestBeaconClient::ClientPing()
 	if (Func == nullptr)
 		Func = Class->GetFunction("TestBeaconClient", "ClientPing");
 
-	if (InSDKUtils::CanCall(Func, "TestBeaconClient", "ClientPing"))
+	if (InSDKUtils::CanCall(Func, "TestBeaconClient", "ClientPing", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1674,7 +1674,7 @@ void ATestBeaconClient::ServerPong()
 	if (Func == nullptr)
 		Func = Class->GetFunction("TestBeaconClient", "ServerPong");
 
-	if (InSDKUtils::CanCall(Func, "TestBeaconClient", "ServerPong"))
+	if (InSDKUtils::CanCall(Func, "TestBeaconClient", "ServerPong", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1707,7 +1707,7 @@ void UTurnBasedBlueprintLibrary::GetIsMyTurn(class UObject* WorldContextObject, 
 	Parms.PlayerController = PlayerController;
 	Parms.MatchID = std::move(MatchID);
 
-	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "GetIsMyTurn"))
+	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "GetIsMyTurn", SDK_PARMS_SIZE(Params::TurnBasedBlueprintLibrary_GetIsMyTurn, bIsMyTurn)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1743,7 +1743,7 @@ void UTurnBasedBlueprintLibrary::GetMyPlayerIndex(class UObject* WorldContextObj
 	Parms.PlayerController = PlayerController;
 	Parms.MatchID = std::move(MatchID);
 
-	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "GetMyPlayerIndex"))
+	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "GetMyPlayerIndex", SDK_PARMS_SIZE(Params::TurnBasedBlueprintLibrary_GetMyPlayerIndex, PlayerIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1781,7 +1781,7 @@ void UTurnBasedBlueprintLibrary::GetPlayerDisplayName(class UObject* WorldContex
 	Parms.MatchID = std::move(MatchID);
 	Parms.PlayerIndex = PlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "GetPlayerDisplayName"))
+	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "GetPlayerDisplayName", SDK_PARMS_SIZE(Params::TurnBasedBlueprintLibrary_GetPlayerDisplayName, PlayerDisplayName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1816,7 +1816,7 @@ void UTurnBasedBlueprintLibrary::RegisterTurnBasedMatchInterfaceObject(class UOb
 	Parms.PlayerController = PlayerController;
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "RegisterTurnBasedMatchInterfaceObject"))
+	if (InSDKUtils::CanCall(Func, "TurnBasedBlueprintLibrary", "RegisterTurnBasedMatchInterfaceObject", SDK_PARMS_SIZE(Params::TurnBasedBlueprintLibrary_RegisterTurnBasedMatchInterfaceObject, Object)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1842,7 +1842,7 @@ bool UVoipListenerSynthComponent::IsIdling()
 
 	Params::VoipListenerSynthComponent_IsIdling Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VoipListenerSynthComponent", "IsIdling"))
+	if (InSDKUtils::CanCall(Func, "VoipListenerSynthComponent", "IsIdling", SDK_PARMS_SIZE(Params::VoipListenerSynthComponent_IsIdling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

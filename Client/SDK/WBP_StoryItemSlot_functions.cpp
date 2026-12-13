@@ -30,7 +30,7 @@ void UWBP_StoryItemSlot_C::ExecuteUbergraph_WBP_StoryItemSlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StoryItemSlot_C", "ExecuteUbergraph_WBP_StoryItemSlot"))
+	if (InSDKUtils::CanCall(Func, "WBP_StoryItemSlot_C", "ExecuteUbergraph_WBP_StoryItemSlot", SDK_PARMS_SIZE(Params::WBP_StoryItemSlot_C_ExecuteUbergraph_WBP_StoryItemSlot, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_StoryItemSlot_C::SetAmount(int32 InAmount)
 
 	Parms.InAmount = InAmount;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StoryItemSlot_C", "SetAmount"))
+	if (InSDKUtils::CanCall(Func, "WBP_StoryItemSlot_C", "SetAmount", SDK_PARMS_SIZE(Params::WBP_StoryItemSlot_C_SetAmount, InAmount)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

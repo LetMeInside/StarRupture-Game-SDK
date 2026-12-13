@@ -32,7 +32,7 @@ void AAbstractMassEnemySpawner::ActivateSpawner(bool bDisableAggroLock)
 
 	Parms.bDisableAggroLock = bDisableAggroLock;
 
-	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "ActivateSpawner"))
+	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "ActivateSpawner", SDK_PARMS_SIZE(Params::AbstractMassEnemySpawner_ActivateSpawner, bDisableAggroLock)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void AAbstractMassEnemySpawner::ActivateTrigger(bool Active)
 
 	Parms.Active = Active;
 
-	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "ActivateTrigger"))
+	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "ActivateTrigger", SDK_PARMS_SIZE(Params::AbstractMassEnemySpawner_ActivateTrigger, Active)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void AAbstractMassEnemySpawner::DeactivateSpawner(bool bPermanently)
 
 	Parms.bPermanently = bPermanently;
 
-	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "DeactivateSpawner"))
+	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "DeactivateSpawner", SDK_PARMS_SIZE(Params::AbstractMassEnemySpawner_DeactivateSpawner, bPermanently)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void AAbstractMassEnemySpawner::SetState(EMassEnemySpawnerState NewState)
 
 	Parms.NewState = NewState;
 
-	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "SetState"))
+	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "SetState", SDK_PARMS_SIZE(Params::AbstractMassEnemySpawner_SetState, NewState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ bool AAbstractMassEnemySpawner::IsDebugEnabled() const
 
 	Params::AbstractMassEnemySpawner_IsDebugEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "IsDebugEnabled"))
+	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "IsDebugEnabled", SDK_PARMS_SIZE(Params::AbstractMassEnemySpawner_IsDebugEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ bool AAbstractMassEnemySpawner::IsTriggerActive() const
 
 	Params::AbstractMassEnemySpawner_IsTriggerActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "IsTriggerActive"))
+	if (InSDKUtils::CanCall(Func, "AbstractMassEnemySpawner", "IsTriggerActive", SDK_PARMS_SIZE(Params::AbstractMassEnemySpawner_IsTriggerActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -192,7 +192,7 @@ void ABaseAttackSpawnIndicator::BP_OnActivateVisuals()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnActivateVisuals", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "BP_OnActivateVisuals"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "BP_OnActivateVisuals", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -207,7 +207,7 @@ void ABaseAttackSpawnIndicator::BP_OnDelayedDestroyRequested()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDelayedDestroyRequested", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "BP_OnDelayedDestroyRequested"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "BP_OnDelayedDestroyRequested", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -222,7 +222,7 @@ void ABaseAttackSpawnIndicator::BP_OnDied()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDied", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "BP_OnDied"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "BP_OnDied", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -239,7 +239,7 @@ void ABaseAttackSpawnIndicator::OnRep_Activated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseAttackSpawnIndicator", "OnRep_Activated");
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "OnRep_Activated"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "OnRep_Activated", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -261,7 +261,7 @@ void ABaseAttackSpawnIndicator::OnRep_Died()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseAttackSpawnIndicator", "OnRep_Died");
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "OnRep_Died"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackSpawnIndicator", "OnRep_Died", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -281,7 +281,7 @@ void IBaseAttackVisualizationInterface::OnActivateDonut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnActivateDonut", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnActivateDonut"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnActivateDonut", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -307,7 +307,7 @@ void IBaseAttackVisualizationInterface::OnAttackIndicatorSpawned(const struct FV
 
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnAttackIndicatorSpawned"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnAttackIndicatorSpawned", SDK_PARMS_SIZE(Params::BaseAttackVisualizationInterface_OnAttackIndicatorSpawned, Location)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -327,7 +327,7 @@ void IBaseAttackVisualizationInterface::OnDeactivateDonut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnDeactivateDonut", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnDeactivateDonut"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnDeactivateDonut", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -353,7 +353,7 @@ void IBaseAttackVisualizationInterface::SetFloatingTrailObjectCount(int32 Count)
 
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "SetFloatingTrailObjectCount"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "SetFloatingTrailObjectCount", SDK_PARMS_SIZE(Params::BaseAttackVisualizationInterface_SetFloatingTrailObjectCount, Count)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -383,7 +383,7 @@ void ADonutVisualizationActor::ClearArrayByIndex(TArray<class UNiagaraComponent*
 	Parms.Array = std::move(Array);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "ClearArrayByIndex"))
+	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "ClearArrayByIndex", SDK_PARMS_SIZE(Params::DonutVisualizationActor_ClearArrayByIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -407,7 +407,7 @@ void ADonutVisualizationActor::OnRep_FloatingTrails()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DonutVisualizationActor", "OnRep_FloatingTrails");
 
-	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "OnRep_FloatingTrails"))
+	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "OnRep_FloatingTrails", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -433,7 +433,7 @@ void ADonutVisualizationActor::SetFloatingTrailObjectCount(int32 Count)
 
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "SetFloatingTrailObjectCount"))
+	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "SetFloatingTrailObjectCount", SDK_PARMS_SIZE(Params::DonutVisualizationActor_SetFloatingTrailObjectCount, Count)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -461,7 +461,7 @@ void ADonutVisualizationActor::StartFallingRandomFloatingTrail(const struct FVec
 
 	Parms.TargetLocation = std::move(TargetLocation);
 
-	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "StartFallingRandomFloatingTrail"))
+	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "StartFallingRandomFloatingTrail", SDK_PARMS_SIZE(Params::DonutVisualizationActor_StartFallingRandomFloatingTrail, TargetLocation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -489,7 +489,7 @@ void ADonutVisualizationActor::UpdateFallingTrails(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "UpdateFallingTrails"))
+	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "UpdateFallingTrails", SDK_PARMS_SIZE(Params::DonutVisualizationActor_UpdateFallingTrails, DeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -511,7 +511,7 @@ void ADonutVisualizationActor::UpdateFloatingTrails()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DonutVisualizationActor", "UpdateFloatingTrails");
 
-	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "UpdateFloatingTrails"))
+	if (InSDKUtils::CanCall(Func, "DonutVisualizationActor", "UpdateFloatingTrails", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -531,7 +531,7 @@ void ADonutVisualizationActor::OnActivateDonut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IBaseAttackVisualizationInterface::StaticClass(), GetStaticName(L"OnActivateDonut", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnActivateDonut"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnActivateDonut", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -557,7 +557,7 @@ void ADonutVisualizationActor::OnAttackIndicatorSpawned(const struct FVector& Lo
 
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnAttackIndicatorSpawned"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnAttackIndicatorSpawned", SDK_PARMS_SIZE(Params::BaseAttackVisualizationInterface_OnAttackIndicatorSpawned, Location)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -577,7 +577,7 @@ void ADonutVisualizationActor::OnDeactivateDonut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IBaseAttackVisualizationInterface::StaticClass(), GetStaticName(L"OnDeactivateDonut", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnDeactivateDonut"))
+	if (InSDKUtils::CanCall(Func, "BaseAttackVisualizationInterface", "OnDeactivateDonut", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -597,7 +597,7 @@ void AMovingTowardsBaseActor::OnDespawnScheduled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDespawnScheduled", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MovingTowardsBaseActor", "OnDespawnScheduled"))
+	if (InSDKUtils::CanCall(Func, "MovingTowardsBaseActor", "OnDespawnScheduled", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -614,7 +614,7 @@ void AMovingTowardsBaseActor::ScheduleDespawnMulticast()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovingTowardsBaseActor", "ScheduleDespawnMulticast");
 
-	if (InSDKUtils::CanCall(Func, "MovingTowardsBaseActor", "ScheduleDespawnMulticast"))
+	if (InSDKUtils::CanCall(Func, "MovingTowardsBaseActor", "ScheduleDespawnMulticast", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -636,7 +636,7 @@ void UBaseSiteAttackSubsystem::DebugKillAllEnemies()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseSiteAttackSubsystem", "DebugKillAllEnemies");
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "DebugKillAllEnemies"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "DebugKillAllEnemies", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -664,7 +664,7 @@ void UBaseSiteAttackSubsystem::OnBaseCoreInfected(const struct FMassEntityHandle
 
 	Parms.Core = std::move(Core);
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnBaseCoreInfected"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnBaseCoreInfected", SDK_PARMS_SIZE(Params::BaseSiteAttackSubsystem_OnBaseCoreInfected, Core)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -694,7 +694,7 @@ void UBaseSiteAttackSubsystem::OnBaseCoreInfectionActorDestroyed(const struct FM
 	Parms.BaseCore = std::move(BaseCore);
 	Parms.LaseActor = LaseActor;
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnBaseCoreInfectionActorDestroyed"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnBaseCoreInfectionActorDestroyed", SDK_PARMS_SIZE(Params::BaseSiteAttackSubsystem_OnBaseCoreInfectionActorDestroyed, LaseActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -722,7 +722,7 @@ void UBaseSiteAttackSubsystem::OnBaseCoreInfectionCleanedUp(const struct FMassEn
 
 	Parms.Core = std::move(Core);
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnBaseCoreInfectionCleanedUp"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnBaseCoreInfectionCleanedUp", SDK_PARMS_SIZE(Params::BaseSiteAttackSubsystem_OnBaseCoreInfectionCleanedUp, Core)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -750,7 +750,7 @@ void UBaseSiteAttackSubsystem::OnCoreInfectionActorDestroyed(const struct FMassE
 
 	Parms.Core = std::move(Core);
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnCoreInfectionActorDestroyed"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnCoreInfectionActorDestroyed", SDK_PARMS_SIZE(Params::BaseSiteAttackSubsystem_OnCoreInfectionActorDestroyed, Core)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -772,7 +772,7 @@ void UBaseSiteAttackSubsystem::OnPreSaveStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseSiteAttackSubsystem", "OnPreSaveStart");
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnPreSaveStart"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnPreSaveStart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -794,7 +794,7 @@ void UBaseSiteAttackSubsystem::OnSaveLoaded()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BaseSiteAttackSubsystem", "OnSaveLoaded");
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnSaveLoaded"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnSaveLoaded", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -826,7 +826,7 @@ void UBaseSiteAttackSubsystem::OnWavePositionChanged(EEnviroWave Wave, const str
 	Parms.Settings = std::move(Settings);
 	Parms.Position = Position;
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnWavePositionChanged"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnWavePositionChanged", SDK_PARMS_SIZE(Params::BaseSiteAttackSubsystem_OnWavePositionChanged, Position)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -860,7 +860,7 @@ void UBaseSiteAttackSubsystem::OnWaveStarted(EEnviroWave Wave, EEnviroWaveStage 
 	Parms.Settings = std::move(Settings);
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnWaveStarted"))
+	if (InSDKUtils::CanCall(Func, "BaseSiteAttackSubsystem", "OnWaveStarted", SDK_PARMS_SIZE(Params::BaseSiteAttackSubsystem_OnWaveStarted, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -911,7 +911,7 @@ class UCrAiActionAttack* UCrAiActionAttack::Create_CrAiActionAttack(TSubclassOf<
 	Parms.TargetPosition_0 = std::move(TargetPosition_0);
 	Parms.bNewAttackWithTurnInPlace = bNewAttackWithTurnInPlace;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionAttack", "Create_CrAiActionAttack"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionAttack", "Create_CrAiActionAttack", SDK_PARMS_SIZE(Params::CrAiActionAttack_Create_CrAiActionAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -962,7 +962,7 @@ class UCrAiActionDealAoeDamage* UCrAiActionDealAoeDamage::Create_CrAiDealAoeDama
 	Parms.EnemyActorPushVelocity_0 = EnemyActorPushVelocity_0;
 	Parms.EnemyEntityPushVelocity_0 = EnemyEntityPushVelocity_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionDealAoeDamage", "Create_CrAiDealAoeDamage"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionDealAoeDamage", "Create_CrAiDealAoeDamage", SDK_PARMS_SIZE(Params::CrAiActionDealAoeDamage_Create_CrAiDealAoeDamage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1007,7 +1007,7 @@ class UCrAiActionDealDamage* UCrAiActionDealDamage::Create_CrAiDealDamage(TSubcl
 	Parms.NewAllowedBuildingAttackDistance = NewAllowedBuildingAttackDistance;
 	Parms.NewAllowedAttackConeHalfAngle = NewAllowedAttackConeHalfAngle;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionDealDamage", "Create_CrAiDealDamage"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionDealDamage", "Create_CrAiDealDamage", SDK_PARMS_SIZE(Params::CrAiActionDealDamage_Create_CrAiDealDamage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1060,7 +1060,7 @@ class UCrAiActionDealLongAoeDamage* UCrAiActionDealLongAoeDamage::Create_CrAiDea
 	Parms.EnemyActorPushVelocity_0 = EnemyActorPushVelocity_0;
 	Parms.EnemyEntityPushVelocity_0 = EnemyEntityPushVelocity_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionDealLongAoeDamage", "Create_CrAiDealLongAoeDamage"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionDealLongAoeDamage", "Create_CrAiDealLongAoeDamage", SDK_PARMS_SIZE(Params::CrAiActionDealLongAoeDamage_Create_CrAiDealLongAoeDamage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1093,7 +1093,7 @@ class UCrAiActionDissolve* UCrAiActionDissolve::Create_CrAiActionDissolve(TSubcl
 	Parms.ActionType = ActionType;
 	Parms.NewMaxLifetimeS = NewMaxLifetimeS;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionDissolve", "Create_CrAiActionDissolve"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionDissolve", "Create_CrAiActionDissolve", SDK_PARMS_SIZE(Params::CrAiActionDissolve_Create_CrAiActionDissolve, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1132,7 +1132,7 @@ class UCrAiActionFinishMassAnim* UCrAiActionFinishMassAnim::Create_CrAiActionFin
 	Parms.bNewFinishImmediately = bNewFinishImmediately;
 	Parms.bKeepRotatedToMovement_0 = bKeepRotatedToMovement_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionFinishMassAnim", "Create_CrAiActionFinishMassAnim"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionFinishMassAnim", "Create_CrAiActionFinishMassAnim", SDK_PARMS_SIZE(Params::CrAiActionFinishMassAnim_Create_CrAiActionFinishMassAnim, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1168,7 +1168,7 @@ void UCrAiActionFinishMassAnim::OnAnimFinished(class AActor* AiActor, ECrEnemyLo
 	Parms.NewAttackType = NewAttackType;
 	Parms.NewJumpState = NewJumpState;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionFinishMassAnim", "OnAnimFinished"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionFinishMassAnim", "OnAnimFinished", SDK_PARMS_SIZE(Params::CrAiActionFinishMassAnim_OnAnimFinished, NewJumpState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1205,7 +1205,7 @@ class UCrAiActionHitReaction* UCrAiActionHitReaction::Create_CrAiActionHitReacti
 	Parms.NewHitDirection = std::move(NewHitDirection);
 	Parms.bNewIsWeakpointDamage = bNewIsWeakpointDamage;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionHitReaction", "Create_CrAiActionHitReaction"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionHitReaction", "Create_CrAiActionHitReaction", SDK_PARMS_SIZE(Params::CrAiActionHitReaction_Create_CrAiActionHitReaction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1266,7 +1266,7 @@ class UCrAiActionJumpAttack* UCrAiActionJumpAttack::Create_CrAiActionJumpAttack(
 	Parms.NewMaxPushDistance = NewMaxPushDistance;
 	Parms.NewPushDuration = NewPushDuration;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "Create_CrAiActionJumpAttack"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "Create_CrAiActionJumpAttack", SDK_PARMS_SIZE(Params::CrAiActionJumpAttack_Create_CrAiActionJumpAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1298,7 +1298,7 @@ void UCrAiActionJumpAttack::OnCharacterMovementLanded(class AActor* AiActor, con
 	Parms.AiActor = AiActor;
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "OnCharacterMovementLanded"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "OnCharacterMovementLanded", SDK_PARMS_SIZE(Params::CrAiActionJumpAttack_OnCharacterMovementLanded, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1326,7 +1326,7 @@ void UCrAiActionJumpAttack::OnCharacterMovementLanded_Client(class AActor* AiAct
 
 	Parms.AiActor = AiActor;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "OnCharacterMovementLanded_Client"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "OnCharacterMovementLanded_Client", SDK_PARMS_SIZE(Params::CrAiActionJumpAttack_OnCharacterMovementLanded_Client, AiActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1360,7 +1360,7 @@ void UCrAiActionJumpAttack::OnOwnerHit(class AActor* AiActor, class AActor* Othe
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "OnOwnerHit"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionJumpAttack", "OnOwnerHit", SDK_PARMS_SIZE(Params::CrAiActionJumpAttack_OnOwnerHit, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1384,7 +1384,7 @@ EMovementAttackStage ICrAiMovementAttackInstigator::GetMovementAttackStage()
 
 	Params::CrAiMovementAttackInstigator_GetMovementAttackStage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiMovementAttackInstigator", "GetMovementAttackStage"))
+	if (InSDKUtils::CanCall(Func, "CrAiMovementAttackInstigator", "GetMovementAttackStage", SDK_PARMS_SIZE(Params::CrAiMovementAttackInstigator_GetMovementAttackStage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1412,7 +1412,7 @@ void ICrAiMovementAttackInstigator::SetMovementAttackStage(EMovementAttackStage 
 
 	Parms.MovementAttackStage = MovementAttackStage;
 
-	if (InSDKUtils::CanCall(Func, "CrAiMovementAttackInstigator", "SetMovementAttackStage"))
+	if (InSDKUtils::CanCall(Func, "CrAiMovementAttackInstigator", "SetMovementAttackStage", SDK_PARMS_SIZE(Params::CrAiMovementAttackInstigator_SetMovementAttackStage, MovementAttackStage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1461,7 +1461,7 @@ class UCrAiActionMovementAttack* UCrAiActionMovementAttack::Create_CrAiActionMov
 	Parms.NewMovementSpeed = NewMovementSpeed;
 	Parms.NewMidAnimLoopsNum = NewMidAnimLoopsNum;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionMovementAttack", "Create_CrAiActionMovementAttack"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionMovementAttack", "Create_CrAiActionMovementAttack", SDK_PARMS_SIZE(Params::CrAiActionMovementAttack_Create_CrAiActionMovementAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1498,7 +1498,7 @@ class UCrAiActionMoveTo* UCrAiActionMoveTo::Create_CrAiActionMoveTo(TSubclassOf<
 	Parms.NewMovementActionData = std::move(NewMovementActionData);
 	Parms.LocomotionType = LocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionMoveTo", "Create_CrAiActionMoveTo"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionMoveTo", "Create_CrAiActionMoveTo", SDK_PARMS_SIZE(Params::CrAiActionMoveTo_Create_CrAiActionMoveTo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1532,7 +1532,7 @@ void UCrAiActionMoveTo::OnEnterNavlink(class AActor* AiActor, const struct FVect
 	Parms.Start = std::move(Start);
 	Parms.End = std::move(End);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionMoveTo", "OnEnterNavlink"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionMoveTo", "OnEnterNavlink", SDK_PARMS_SIZE(Params::CrAiActionMoveTo_OnEnterNavlink, End)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1560,7 +1560,7 @@ void UCrAiActionMoveTo::OnNavlikJumpEnded(class UCrAiAction* Action)
 
 	Parms.Action = Action;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionMoveTo", "OnNavlikJumpEnded"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionMoveTo", "OnNavlikJumpEnded", SDK_PARMS_SIZE(Params::CrAiActionMoveTo_OnNavlikJumpEnded, Action)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1599,7 +1599,7 @@ class UCrAiActionPlayAnimation* UCrAiActionPlayAnimation::Create_CrAiActionPlayA
 	Parms.bNewFinishImmediately = bNewFinishImmediately;
 	Parms.bKeepRotatedToMovement_0 = bKeepRotatedToMovement_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionPlayAnimation", "Create_CrAiActionPlayAnimation"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionPlayAnimation", "Create_CrAiActionPlayAnimation", SDK_PARMS_SIZE(Params::CrAiActionPlayAnimation_Create_CrAiActionPlayAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1634,7 +1634,7 @@ class UCrAiActionRotateToFocus* UCrAiActionRotateToFocus::Create_CrAiActionRotat
 	Parms.NewMaxLifetimeS = NewMaxLifetimeS;
 	Parms.NewThresholdAngleDeg = NewThresholdAngleDeg;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionRotateToFocus", "Create_CrAiActionRotateToFocus"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionRotateToFocus", "Create_CrAiActionRotateToFocus", SDK_PARMS_SIZE(Params::CrAiActionRotateToFocus_Create_CrAiActionRotateToFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1683,7 +1683,7 @@ class UCrAiActionSetEyeState* UCrAiActionSetEyeState::Create_CrAiActionSetEyeSta
 	Parms.bIsAggroFlare_0 = bIsAggroFlare_0;
 	Parms.bIsBoostFlare_0 = bIsBoostFlare_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSetEyeState", "Create_CrAiActionSetEyeState"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSetEyeState", "Create_CrAiActionSetEyeState", SDK_PARMS_SIZE(Params::CrAiActionSetEyeState_Create_CrAiActionSetEyeState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1724,7 +1724,7 @@ class UCrAiActionSetFocus* UCrAiActionSetFocus::Create_CrAiActionSetFocus(TSubcl
 	Parms.NewFocusPosition = std::move(NewFocusPosition);
 	Parms.NewFocusPriority = NewFocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSetFocus", "Create_CrAiActionSetFocus"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSetFocus", "Create_CrAiActionSetFocus", SDK_PARMS_SIZE(Params::CrAiActionSetFocus_Create_CrAiActionSetFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1759,7 +1759,7 @@ class UCrAiActionSetHasAggroTarget* UCrAiActionSetHasAggroTarget::Create_CrAiAct
 	Parms.NewMaxLifetimeS = NewMaxLifetimeS;
 	Parms.bHasAggroTarget_0 = bHasAggroTarget_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSetHasAggroTarget", "Create_CrAiActionSetHasAggroTarget"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSetHasAggroTarget", "Create_CrAiActionSetHasAggroTarget", SDK_PARMS_SIZE(Params::CrAiActionSetHasAggroTarget_Create_CrAiActionSetHasAggroTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1826,7 +1826,7 @@ class UCrAiActionShoot* UCrAiActionShoot::Create_CrAiActionShoot(TSubclassOf<cla
 	Parms.bUseActualTargetActorLocation_0 = bUseActualTargetActorLocation_0;
 	Parms.TargetActor_0 = TargetActor_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShoot", "Create_CrAiActionShoot"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShoot", "Create_CrAiActionShoot", SDK_PARMS_SIZE(Params::CrAiActionShoot_Create_CrAiActionShoot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1858,7 +1858,7 @@ void UCrAiActionShoot::OnShootAnimEvent(class AActor* AiActor, const class FStri
 	Parms.AiActor = AiActor;
 	Parms.OverrideSocketName = std::move(OverrideSocketName);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShoot", "OnShootAnimEvent"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShoot", "OnShootAnimEvent", SDK_PARMS_SIZE(Params::CrAiActionShoot_OnShootAnimEvent, OverrideSocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1888,7 +1888,7 @@ void UCrAiActionShoot::OnShootAnimEventOnClient(class AActor* AiActor, const cla
 	Parms.AiActor = AiActor;
 	Parms.OverrideSocketName = std::move(OverrideSocketName);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShoot", "OnShootAnimEventOnClient"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShoot", "OnShootAnimEventOnClient", SDK_PARMS_SIZE(Params::CrAiActionShoot_OnShootAnimEventOnClient, OverrideSocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1919,7 +1919,7 @@ class UCrAiActionShowMesh* UCrAiActionShowMesh::Create_CrAiActionShowMesh(TSubcl
 	Parms.ActionType = ActionType;
 	Parms.NewMaxLifetimeS = NewMaxLifetimeS;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShowMesh", "Create_CrAiActionShowMesh"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShowMesh", "Create_CrAiActionShowMesh", SDK_PARMS_SIZE(Params::CrAiActionShowMesh_Create_CrAiActionShowMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1958,7 +1958,7 @@ class UCrAiActionSignalEntity* UCrAiActionSignalEntity::Create_CrAiActionSignalE
 	Parms.EntityHandle_0 = std::move(EntityHandle_0);
 	Parms.SignalName_0 = SignalName_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSignalEntity", "Create_CrAiActionSignalEntity"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSignalEntity", "Create_CrAiActionSignalEntity", SDK_PARMS_SIZE(Params::CrAiActionSignalEntity_Create_CrAiActionSignalEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2001,7 +2001,7 @@ class UCrAiActionSpawnAnimation* UCrAiActionSpawnAnimation::Create_CrAiActionSpa
 	Parms.bNewKeepRotatedToMovement = bNewKeepRotatedToMovement;
 	Parms.InSpawnType = InSpawnType;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSpawnAnimation", "Create_CrAiActionSpawnAnimation"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSpawnAnimation", "Create_CrAiActionSpawnAnimation", SDK_PARMS_SIZE(Params::CrAiActionSpawnAnimation_Create_CrAiActionSpawnAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2042,7 +2042,7 @@ class UCrAiActionSpawnEnemyEntity* UCrAiActionSpawnEnemyEntity::Create_CrAiActio
 	Parms.bInstantSpawn_0 = bInstantSpawn_0;
 	Parms.ForcedTarget_0 = std::move(ForcedTarget_0);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSpawnEnemyEntity", "Create_CrAiActionSpawnEnemyEntity"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSpawnEnemyEntity", "Create_CrAiActionSpawnEnemyEntity", SDK_PARMS_SIZE(Params::CrAiActionSpawnEnemyEntity_Create_CrAiActionSpawnEnemyEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2083,7 +2083,7 @@ class UCrAiActionSpawnEntity* UCrAiActionSpawnEntity::Create_CrAiActionSpawnEnti
 	Parms.bSaveSpawnedEntity_0 = bSaveSpawnedEntity_0;
 	Parms.SpawnedEntityBBKey_0 = std::move(SpawnedEntityBBKey_0);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionSpawnEntity", "Create_CrAiActionSpawnEntity"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionSpawnEntity", "Create_CrAiActionSpawnEntity", SDK_PARMS_SIZE(Params::CrAiActionSpawnEntity_Create_CrAiActionSpawnEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2126,7 +2126,7 @@ class UCrAiActionTaunt* UCrAiActionTaunt::Create_CrAiActionTaunt(TSubclassOf<cla
 	Parms.bNewKeepRotatedToMovement = bNewKeepRotatedToMovement;
 	Parms.NewAvailableTauntTypes = std::move(NewAvailableTauntTypes);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionTaunt", "Create_CrAiActionTaunt"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionTaunt", "Create_CrAiActionTaunt", SDK_PARMS_SIZE(Params::CrAiActionTaunt_Create_CrAiActionTaunt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2171,7 +2171,7 @@ class UCrAiActionUseNavlink* UCrAiActionUseNavlink::Create_CrAiActionUseNavlink(
 	Parms.bPerformJumpEvenIfLocationNotFree_0 = bPerformJumpEvenIfLocationNotFree_0;
 	Parms.bTeleport_0 = bTeleport_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "Create_CrAiActionUseNavlink"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "Create_CrAiActionUseNavlink", SDK_PARMS_SIZE(Params::CrAiActionUseNavlink_Create_CrAiActionUseNavlink, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2195,7 +2195,7 @@ void UCrAiActionUseNavlink::OnBeforeLand()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiActionUseNavlink", "OnBeforeLand");
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnBeforeLand"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnBeforeLand", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2225,7 +2225,7 @@ void UCrAiActionUseNavlink::OnCharacterMovementLanded(class AActor* AiActor, con
 	Parms.AiActor = AiActor;
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnCharacterMovementLanded"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnCharacterMovementLanded", SDK_PARMS_SIZE(Params::CrAiActionUseNavlink_OnCharacterMovementLanded, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2253,7 +2253,7 @@ void UCrAiActionUseNavlink::OnJumpAnimationEvent(class AActor* AiActor)
 
 	Parms.AiActor = AiActor;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnJumpAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnJumpAnimationEvent", SDK_PARMS_SIZE(Params::CrAiActionUseNavlink_OnJumpAnimationEvent, AiActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2275,7 +2275,7 @@ void UCrAiActionUseNavlink::OnLandAnimationEnded()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiActionUseNavlink", "OnLandAnimationEnded");
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnLandAnimationEnded"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnLandAnimationEnded", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2297,7 +2297,7 @@ void UCrAiActionUseNavlink::OnLandAnimationEnded_Client()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiActionUseNavlink", "OnLandAnimationEnded_Client");
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnLandAnimationEnded_Client"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnLandAnimationEnded_Client", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2319,7 +2319,7 @@ void UCrAiActionUseNavlink::OnRep_CalculatedJumpVelocity()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiActionUseNavlink", "OnRep_CalculatedJumpVelocity");
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnRep_CalculatedJumpVelocity"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnRep_CalculatedJumpVelocity", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2347,7 +2347,7 @@ void UCrAiActionUseNavlink::OnServerLanded(class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnServerLanded"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionUseNavlink", "OnServerLanded", SDK_PARMS_SIZE(Params::CrAiActionUseNavlink_OnServerLanded, Actor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2369,7 +2369,7 @@ void UCrAiPcgNavlinkSubsystem::InitNavlinkSubsystem()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiPcgNavlinkSubsystem", "InitNavlinkSubsystem");
 
-	if (InSDKUtils::CanCall(Func, "CrAiPcgNavlinkSubsystem", "InitNavlinkSubsystem"))
+	if (InSDKUtils::CanCall(Func, "CrAiPcgNavlinkSubsystem", "InitNavlinkSubsystem", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2401,7 +2401,7 @@ void UCrAiPcgNavlinkSubsystem::OnTileGenerated(int32 X, int32 Y, ETileGeneration
 	Parms.Y = Y;
 	Parms.TileGenerationType = TileGenerationType;
 
-	if (InSDKUtils::CanCall(Func, "CrAiPcgNavlinkSubsystem", "OnTileGenerated"))
+	if (InSDKUtils::CanCall(Func, "CrAiPcgNavlinkSubsystem", "OnTileGenerated", SDK_PARMS_SIZE(Params::CrAiPcgNavlinkSubsystem_OnTileGenerated, TileGenerationType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2439,7 +2439,7 @@ void UCrAiPcgNavlinkSubsystem::GetNavmeshEdgeData(float MaxMoveInsideNavmeshOffs
 	Parms.PosX = PosX;
 	Parms.PosY = PosY;
 
-	if (InSDKUtils::CanCall(Func, "CrAiPcgNavlinkSubsystem", "GetNavmeshEdgeData"))
+	if (InSDKUtils::CanCall(Func, "CrAiPcgNavlinkSubsystem", "GetNavmeshEdgeData", SDK_PARMS_SIZE(Params::CrAiPcgNavlinkSubsystem_GetNavmeshEdgeData, Directions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2472,7 +2472,7 @@ class UCrAiAction* UCrAnimNotify_RunAiAction::CreateAiAction(class AActor* Actor
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "CrAnimNotify_RunAiAction", "CreateAiAction"))
+	if (InSDKUtils::CanCall(Func, "CrAnimNotify_RunAiAction", "CreateAiAction", SDK_PARMS_SIZE(Params::CrAnimNotify_RunAiAction_CreateAiAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2494,7 +2494,7 @@ void IMassEnemyActor::BanCurrentTarget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BanCurrentTarget", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "BanCurrentTarget"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "BanCurrentTarget", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2520,7 +2520,7 @@ void IMassEnemyActor::ClearFocus(int32 FocusPriority)
 
 	Parms.FocusPriority = FocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearFocus"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearFocus", SDK_PARMS_SIZE(Params::MassEnemyActor_ClearFocus, FocusPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2546,7 +2546,7 @@ void IMassEnemyActor::ClearYawRotationRatePriority(uint8 Priority)
 
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearYawRotationRatePriority"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearYawRotationRatePriority", SDK_PARMS_SIZE(Params::MassEnemyActor_ClearYawRotationRatePriority, Priority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2570,7 +2570,7 @@ float IMassEnemyActor::GetArcParamOverride()
 
 	Params::MassEnemyActor_GetArcParamOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetArcParamOverride"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetArcParamOverride", SDK_PARMS_SIZE(Params::MassEnemyActor_GetArcParamOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2596,7 +2596,7 @@ struct FVector IMassEnemyActor::GetFocusPosition()
 
 	Params::MassEnemyActor_GetFocusPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetFocusPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetFocusPosition", SDK_PARMS_SIZE(Params::MassEnemyActor_GetFocusPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2622,7 +2622,7 @@ EMassEnemyInitializationState IMassEnemyActor::GetMassEnemyInitializationState()
 
 	Params::MassEnemyActor_GetMassEnemyInitializationState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetMassEnemyInitializationState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetMassEnemyInitializationState", SDK_PARMS_SIZE(Params::MassEnemyActor_GetMassEnemyInitializationState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2648,7 +2648,7 @@ bool IMassEnemyActor::IsMovementBlocked()
 
 	Params::MassEnemyActor_IsMovementBlocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsMovementBlocked"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsMovementBlocked", SDK_PARMS_SIZE(Params::MassEnemyActor_IsMovementBlocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2674,7 +2674,7 @@ bool IMassEnemyActor::IsRotationBlocked()
 
 	Params::MassEnemyActor_IsRotationBlocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsRotationBlocked"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsRotationBlocked", SDK_PARMS_SIZE(Params::MassEnemyActor_IsRotationBlocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2696,7 +2696,7 @@ void IMassEnemyActor::NotifyAnimationFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"NotifyAnimationFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "NotifyAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "NotifyAnimationFinished", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2726,7 +2726,7 @@ void IMassEnemyActor::OnAnimationFinished(ECrEnemyLocomotionType LocomotionType,
 	Parms.AttackType = AttackType;
 	Parms.JumpState = JumpState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAnimationFinished", SDK_PARMS_SIZE(Params::MassEnemyActor_OnAnimationFinished, JumpState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2752,7 +2752,7 @@ void IMassEnemyActor::OnAttackAnimationFinished(ECrEnemyAttackType AttackType)
 
 	Parms.AttackType = AttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAttackAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAttackAnimationFinished", SDK_PARMS_SIZE(Params::MassEnemyActor_OnAttackAnimationFinished, AttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2772,7 +2772,7 @@ void IMassEnemyActor::OnBeforeRepresentationChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnBeforeRepresentationChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnBeforeRepresentationChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnBeforeRepresentationChanged", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2802,7 +2802,7 @@ void IMassEnemyActor::OnDamageReceived(const struct FVector& HitWorldPosition, c
 	Parms.HitDirection = std::move(HitDirection);
 	Parms.bIsWeakpointDamage = bIsWeakpointDamage;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDamageReceived"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDamageReceived", SDK_PARMS_SIZE(Params::MassEnemyActor_OnDamageReceived, bIsWeakpointDamage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2828,7 +2828,7 @@ void IMassEnemyActor::OnDealDamageAnimationEvent(ECrEnemyAttackType AttackType)
 
 	Parms.AttackType = AttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDealDamageAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDealDamageAnimationEvent", SDK_PARMS_SIZE(Params::MassEnemyActor_OnDealDamageAnimationEvent, AttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2848,7 +2848,7 @@ void IMassEnemyActor::OnJumpedAnimationEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnJumpedAnimationEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnJumpedAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnJumpedAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2868,7 +2868,7 @@ void IMassEnemyActor::OnLandedAnimationEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnLandedAnimationEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnLandedAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnLandedAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2894,7 +2894,7 @@ void IMassEnemyActor::OnShootAnimationEvent(const class FString& OverrideSocketN
 
 	Parms.OverrideSocketName = std::move(OverrideSocketName);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnShootAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnShootAnimationEvent", SDK_PARMS_SIZE(Params::MassEnemyActor_OnShootAnimationEvent, OverrideSocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2920,7 +2920,7 @@ void IMassEnemyActor::SetActorSyncData(const struct FMassEnemyAnimationSyncData&
 
 	Parms.ActorSyncData = std::move(ActorSyncData);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetActorSyncData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetActorSyncData", SDK_PARMS_SIZE(Params::MassEnemyActor_SetActorSyncData, ActorSyncData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2940,7 +2940,7 @@ void IMassEnemyActor::SetAggroFlare()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetAggroFlare", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAggroFlare"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAggroFlare", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2966,7 +2966,7 @@ void IMassEnemyActor::SetArcParamOverride(float NewForcedArcParam)
 
 	Parms.NewForcedArcParam = NewForcedArcParam;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetArcParamOverride"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetArcParamOverride", SDK_PARMS_SIZE(Params::MassEnemyActor_SetArcParamOverride, NewForcedArcParam)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2992,7 +2992,7 @@ void IMassEnemyActor::SetAttackType(ECrEnemyAttackType AttackType)
 
 	Parms.AttackType = AttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAttackType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAttackType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetAttackType, AttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3012,7 +3012,7 @@ void IMassEnemyActor::SetBoostFlare()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetBoostFlare", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetBoostFlare"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetBoostFlare", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3038,7 +3038,7 @@ void IMassEnemyActor::SetDissolveProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetDissolveProgress"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetDissolveProgress", SDK_PARMS_SIZE(Params::MassEnemyActor_SetDissolveProgress, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3066,7 +3066,7 @@ void IMassEnemyActor::SetFocusActor(class AActor* NewFocusActor, int32 FocusPrio
 	Parms.NewFocusActor = NewFocusActor;
 	Parms.FocusPriority = FocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusActor", SDK_PARMS_SIZE(Params::MassEnemyActor_SetFocusActor, FocusPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3094,7 +3094,7 @@ void IMassEnemyActor::SetFocusPosition(const struct FVector& NewFocusPosition, i
 	Parms.NewFocusPosition = std::move(NewFocusPosition);
 	Parms.FocusPriority = FocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusPosition", SDK_PARMS_SIZE(Params::MassEnemyActor_SetFocusPosition, FocusPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3120,7 +3120,7 @@ void IMassEnemyActor::SetGroundHitResult(const struct FHitResult& HitResult)
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetGroundHitResult"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetGroundHitResult", SDK_PARMS_SIZE(Params::MassEnemyActor_SetGroundHitResult, HitResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3146,7 +3146,7 @@ void IMassEnemyActor::SetHasAggroTarget(bool bNewHasAggroTarget)
 
 	Parms.bNewHasAggroTarget = bNewHasAggroTarget;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetHasAggroTarget"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetHasAggroTarget", SDK_PARMS_SIZE(Params::MassEnemyActor_SetHasAggroTarget, bNewHasAggroTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3172,7 +3172,7 @@ void IMassEnemyActor::SetIsAggroEyeColor(bool NewIsAggro)
 
 	Parms.NewIsAggro = NewIsAggro;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsAggroEyeColor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsAggroEyeColor", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsAggroEyeColor, NewIsAggro)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3198,7 +3198,7 @@ void IMassEnemyActor::SetIsBoostedEyeColor(bool NewIsBoosted)
 
 	Parms.NewIsBoosted = NewIsBoosted;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsBoostedEyeColor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsBoostedEyeColor", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsBoostedEyeColor, NewIsBoosted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3224,7 +3224,7 @@ void IMassEnemyActor::SetIsJumpEyeBehaviour(bool NewIsJumpEyeBehaviour)
 
 	Parms.NewIsJumpEyeBehaviour = NewIsJumpEyeBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsJumpEyeBehaviour"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsJumpEyeBehaviour", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsJumpEyeBehaviour, NewIsJumpEyeBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3250,7 +3250,7 @@ void IMassEnemyActor::SetIsTurnInPlaceActive(bool NewIsTurnInPlaceActive)
 
 	Parms.NewIsTurnInPlaceActive = NewIsTurnInPlaceActive;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsTurnInPlaceActive"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsTurnInPlaceActive", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsTurnInPlaceActive, NewIsTurnInPlaceActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3276,7 +3276,7 @@ void IMassEnemyActor::SetJumpLandAnimPlayRation(const float& Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandAnimPlayRation"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandAnimPlayRation", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpLandAnimPlayRation, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3302,7 +3302,7 @@ void IMassEnemyActor::SetJumpLandVelocity(const struct FVector& LandVelocity)
 
 	Parms.LandVelocity = std::move(LandVelocity);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandVelocity"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandVelocity", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpLandVelocity, LandVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3328,7 +3328,7 @@ void IMassEnemyActor::SetJumpLaunchVelocity(const struct FVector& LaunchVelocity
 
 	Parms.LaunchVelocity = std::move(LaunchVelocity);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLaunchVelocity"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLaunchVelocity", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpLaunchVelocity, LaunchVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3354,7 +3354,7 @@ void IMassEnemyActor::SetJumpState(ECrEnemyJumpState NewJumpState)
 
 	Parms.NewJumpState = NewJumpState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpState", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpState, NewJumpState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3380,7 +3380,7 @@ void IMassEnemyActor::SetJumpTime(const float& Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpTime"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpTime", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpTime, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3407,7 +3407,7 @@ ECrEnemyLocomotionType IMassEnemyActor::SetLocomotionType(ECrEnemyLocomotionType
 
 	Parms.NewLocomotionType = NewLocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetLocomotionType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetLocomotionType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetLocomotionType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3435,7 +3435,7 @@ void IMassEnemyActor::SetMassEnemyInitializationState(EMassEnemyInitializationSt
 
 	Parms.InitializationState = InitializationState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassEnemyInitializationState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassEnemyInitializationState", SDK_PARMS_SIZE(Params::MassEnemyActor_SetMassEnemyInitializationState, InitializationState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3463,7 +3463,7 @@ void IMassEnemyActor::SetMassSpawnerFenceData(ECrSpawnFenceType FenceType, const
 	Parms.FenceType = FenceType;
 	Parms.FenceBox = std::move(FenceBox);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassSpawnerFenceData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassSpawnerFenceData", SDK_PARMS_SIZE(Params::MassEnemyActor_SetMassSpawnerFenceData, FenceBox)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3492,7 +3492,7 @@ float IMassEnemyActor::SetMaxSpeed(float NewMaxSpeed, bool bUpdateAnimGraphMaxSp
 	Parms.NewMaxSpeed = NewMaxSpeed;
 	Parms.bUpdateAnimGraphMaxSpeed = bUpdateAnimGraphMaxSpeed;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMaxSpeed"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMaxSpeed", SDK_PARMS_SIZE(Params::MassEnemyActor_SetMaxSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3520,7 +3520,7 @@ void IMassEnemyActor::SetOrientRotationToMovement(bool NewOrientRotationToMoveme
 
 	Parms.NewOrientRotationToMovement = NewOrientRotationToMovement;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetOrientRotationToMovement"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetOrientRotationToMovement", SDK_PARMS_SIZE(Params::MassEnemyActor_SetOrientRotationToMovement, NewOrientRotationToMovement)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3546,7 +3546,7 @@ void IMassEnemyActor::SetSpawnType(ECrEnemySpawnType SpawnType)
 
 	Parms.SpawnType = SpawnType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetSpawnType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetSpawnType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetSpawnType, SpawnType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3572,7 +3572,7 @@ void IMassEnemyActor::SetTauntType(ECrEnemyTauntType TauntType)
 
 	Parms.TauntType = TauntType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetTauntType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetTauntType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetTauntType, TauntType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3598,7 +3598,7 @@ void IMassEnemyActor::SetVisibilityBasedAnimTickOption(EVisibilityBasedAnimTickO
 
 	Parms.NewVisiblityBvBasedAnimTickOption = NewVisiblityBvBasedAnimTickOption;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetVisibilityBasedAnimTickOption"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetVisibilityBasedAnimTickOption", SDK_PARMS_SIZE(Params::MassEnemyActor_SetVisibilityBasedAnimTickOption, NewVisiblityBvBasedAnimTickOption)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3630,7 +3630,7 @@ void IMassEnemyActor::SetYawRotationRate(float NewYawRotationRate, uint8 Priorit
 	Parms.Lifetime = Lifetime;
 	Parms.DebugName = DebugName;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetYawRotationRate"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetYawRotationRate", SDK_PARMS_SIZE(Params::MassEnemyActor_SetYawRotationRate, DebugName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3654,7 +3654,7 @@ struct FColor IMassEnemyActor::GetIdleEyeColor() const
 
 	Params::MassEnemyActor_GetIdleEyeColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetIdleEyeColor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetIdleEyeColor", SDK_PARMS_SIZE(Params::MassEnemyActor_GetIdleEyeColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3682,7 +3682,7 @@ struct FVector AMassEnemyAiController::GetNavAgentQueryExtent() const
 
 	Params::MassEnemyAiController_GetNavAgentQueryExtent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAiController", "GetNavAgentQueryExtent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAiController", "GetNavAgentQueryExtent", SDK_PARMS_SIZE(Params::MassEnemyAiController_GetNavAgentQueryExtent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3706,7 +3706,7 @@ void AMassEnemyAiSpawner::DespawnAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAiSpawner", "DespawnAll");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "DespawnAll"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "DespawnAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3728,7 +3728,7 @@ void AMassEnemyAiSpawner::DisableActivationTrigger()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAiSpawner", "DisableActivationTrigger");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "DisableActivationTrigger"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "DisableActivationTrigger", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3756,7 +3756,7 @@ void AMassEnemyAiSpawner::DisableSpawning(bool bPermanently)
 
 	Parms.bPermanently = bPermanently;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "DisableSpawning"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "DisableSpawning", SDK_PARMS_SIZE(Params::MassEnemyAiSpawner_DisableSpawning, bPermanently)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3778,7 +3778,7 @@ void AMassEnemyAiSpawner::EnableActivationTrigger()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAiSpawner", "EnableActivationTrigger");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "EnableActivationTrigger"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "EnableActivationTrigger", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3800,7 +3800,7 @@ void AMassEnemyAiSpawner::EnableSpawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAiSpawner", "EnableSpawning");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "EnableSpawning"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAiSpawner", "EnableSpawning", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3832,7 +3832,7 @@ void UMassEnemyAnimationInstance::AddAnimDebugData(int32 Channel, class FName Da
 	Parms.Data = Data;
 	Parms.Lifetime = Lifetime;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "AddAnimDebugData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "AddAnimDebugData", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_AddAnimDebugData, Lifetime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3860,7 +3860,7 @@ void UMassEnemyAnimationInstance::BPOnAttackTypeChanged(ECrEnemyAttackType OldAt
 	Parms.OldAttackType = OldAttackType;
 	Parms.NewAttackType = NewAttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "BPOnAttackTypeChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "BPOnAttackTypeChanged", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_BPOnAttackTypeChanged, NewAttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3880,7 +3880,7 @@ void UMassEnemyAnimationInstance::BPOnDamageReceived()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BPOnDamageReceived", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "BPOnDamageReceived"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "BPOnDamageReceived", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3908,7 +3908,7 @@ void UMassEnemyAnimationInstance::BPOnLocomotionTypeChanged(ECrEnemyLocomotionTy
 	Parms.OldLocomotionType = OldLocomotionType;
 	Parms.NewLocomotionType = NewLocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "BPOnLocomotionTypeChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "BPOnLocomotionTypeChanged", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_BPOnLocomotionTypeChanged, NewLocomotionType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3936,7 +3936,7 @@ void UMassEnemyAnimationInstance::ClearAnimDebugDataChannel(int32 Channel)
 
 	Parms.Channel = Channel;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "ClearAnimDebugDataChannel"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "ClearAnimDebugDataChannel", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_ClearAnimDebugDataChannel, Channel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3962,7 +3962,7 @@ const struct FMassEnemyAnimationSyncData UMassEnemyAnimationInstance::GetAnimati
 
 	Params::MassEnemyAnimationInstance_GetAnimationSyncData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "GetAnimationSyncData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "GetAnimationSyncData", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_GetAnimationSyncData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3992,7 +3992,7 @@ void UMassEnemyAnimationInstance::InitWithAnimSyncData(const struct FMassEnemyAn
 
 	Parms.NewMassEnemyAnimationSyncData = std::move(NewMassEnemyAnimationSyncData);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "InitWithAnimSyncData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "InitWithAnimSyncData", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_InitWithAnimSyncData, NewMassEnemyAnimationSyncData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4014,7 +4014,7 @@ void UMassEnemyAnimationInstance::NotifyAnimationFinished()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAnimationInstance", "NotifyAnimationFinished");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyAnimationFinished", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4036,7 +4036,7 @@ void UMassEnemyAnimationInstance::NotifyAttackAnimationFinishedAnimEvent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAnimationInstance", "NotifyAttackAnimationFinishedAnimEvent");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyAttackAnimationFinishedAnimEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyAttackAnimationFinishedAnimEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4058,7 +4058,7 @@ void UMassEnemyAnimationInstance::NotifyDealDamageAnimationEvent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAnimationInstance", "NotifyDealDamageAnimationEvent");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyDealDamageAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyDealDamageAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4080,7 +4080,7 @@ void UMassEnemyAnimationInstance::NotifyJumpedAnimationEvent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAnimationInstance", "NotifyJumpedAnimationEvent");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyJumpedAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyJumpedAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4102,7 +4102,7 @@ void UMassEnemyAnimationInstance::NotifyLandedAnimationEvent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyAnimationInstance", "NotifyLandedAnimationEvent");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyLandedAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "NotifyLandedAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4128,7 +4128,7 @@ void UMassEnemyAnimationInstance::OnJumpTimeSet(float Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "OnJumpTimeSet"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "OnJumpTimeSet", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_OnJumpTimeSet, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4148,7 +4148,7 @@ void UMassEnemyAnimationInstance::OnOwnerHit()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwnerHit", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "OnOwnerHit"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "OnOwnerHit", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4168,7 +4168,7 @@ void UMassEnemyAnimationInstance::ResetVertexAnimSyncData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetVertexAnimSyncData", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "ResetVertexAnimSyncData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "ResetVertexAnimSyncData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4196,7 +4196,7 @@ void UMassEnemyAnimationInstance::SetVertexAnimationState(EMassEnemyVertexAnimSt
 
 	Parms.VertexAnimState = VertexAnimState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "SetVertexAnimationState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "SetVertexAnimationState", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_SetVertexAnimationState, VertexAnimState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4224,7 +4224,7 @@ void UMassEnemyAnimationInstance::UpdateYawRotationRateForAttackType(ECrEnemyAtt
 	Parms.OldAttackType = OldAttackType;
 	Parms.NewAttackType = NewAttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "UpdateYawRotationRateForAttackType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "UpdateYawRotationRateForAttackType", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_UpdateYawRotationRateForAttackType, NewAttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4252,7 +4252,7 @@ void UMassEnemyAnimationInstance::UpdateYawRotationRateForLocomotionState(ECrEne
 	Parms.OldLocomotionType = OldLocomotionType;
 	Parms.NewLocomotionType = NewLocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "UpdateYawRotationRateForLocomotionState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyAnimationInstance", "UpdateYawRotationRateForLocomotionState", SDK_PARMS_SIZE(Params::MassEnemyAnimationInstance_UpdateYawRotationRateForLocomotionState, NewLocomotionType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4282,7 +4282,7 @@ void UAiFunctionLibrary::AddLooseGameplayTagToEnemyCharacter(class AMassEnemyCha
 	Parms.Character = Character;
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "AddLooseGameplayTagToEnemyCharacter"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "AddLooseGameplayTagToEnemyCharacter", SDK_PARMS_SIZE(Params::AiFunctionLibrary_AddLooseGameplayTagToEnemyCharacter, Tag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4333,7 +4333,7 @@ bool UAiFunctionLibrary::AoEAttack(const class AActor* Attacker, const TArray<cl
 	Parms.EnemyEntityPushVelocity = EnemyEntityPushVelocity;
 	Parms.bResetPushZAxis = bResetPushZAxis;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "AoEAttack"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "AoEAttack", SDK_PARMS_SIZE(Params::AiFunctionLibrary_AoEAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4371,7 +4371,7 @@ bool UAiFunctionLibrary::BPFindClosestPointOnNavmesh(class UObject* WorldContext
 	Parms.Extents = std::move(Extents);
 	Parms.AgentName = AgentName;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPFindClosestPointOnNavmesh"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPFindClosestPointOnNavmesh", SDK_PARMS_SIZE(Params::AiFunctionLibrary_BPFindClosestPointOnNavmesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4418,7 +4418,7 @@ bool UAiFunctionLibrary::BPGetManagedRandomPointOnNavmesh(class AMassEnemyCharac
 	Parms.AIController = AIController;
 	Parms.NavFilter = NavFilter;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPGetManagedRandomPointOnNavmesh"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPGetManagedRandomPointOnNavmesh", SDK_PARMS_SIZE(Params::AiFunctionLibrary_BPGetManagedRandomPointOnNavmesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4457,7 +4457,7 @@ bool UAiFunctionLibrary::BPGetManagedTargetLocation(const class AMassEnemyCharac
 	Parms.TargetActor = TargetActor;
 	Parms.AgentName = AgentName;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPGetManagedTargetLocation"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPGetManagedTargetLocation", SDK_PARMS_SIZE(Params::AiFunctionLibrary_BPGetManagedTargetLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4504,7 +4504,7 @@ bool UAiFunctionLibrary::BPGetRandomPointOnNavmesh(class UObject* WorldContextOb
 	Parms.AIController = AIController;
 	Parms.NavFilter = NavFilter;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPGetRandomPointOnNavmesh"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "BPGetRandomPointOnNavmesh", SDK_PARMS_SIZE(Params::AiFunctionLibrary_BPGetRandomPointOnNavmesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4542,7 +4542,7 @@ struct FVector UAiFunctionLibrary::CalculateJumpParabolaParameters(const struct 
 	Parms.Middle = std::move(Middle);
 	Parms.End = std::move(End);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CalculateJumpParabolaParameters"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CalculateJumpParabolaParameters", SDK_PARMS_SIZE(Params::AiFunctionLibrary_CalculateJumpParabolaParameters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4573,7 +4573,7 @@ bool UAiFunctionLibrary::CanActorRunAway(const class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CanActorRunAway"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CanActorRunAway", SDK_PARMS_SIZE(Params::AiFunctionLibrary_CanActorRunAway, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4604,7 +4604,7 @@ bool UAiFunctionLibrary::CanEnemyPlaySpawnAnim(class AMassEnemyCharacterBase* En
 
 	Parms.EnemyCharacterBase = EnemyCharacterBase;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CanEnemyPlaySpawnAnim"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CanEnemyPlaySpawnAnim", SDK_PARMS_SIZE(Params::AiFunctionLibrary_CanEnemyPlaySpawnAnim, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4637,7 +4637,7 @@ bool UAiFunctionLibrary::CanPerformMovementAttack(class AMassEnemyCharacterBase*
 	Parms.Enemy = Enemy;
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CanPerformMovementAttack"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CanPerformMovementAttack", SDK_PARMS_SIZE(Params::AiFunctionLibrary_CanPerformMovementAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4680,7 +4680,7 @@ struct FCrAiDeathSequenceParameters UAiFunctionLibrary::CreateDeathSequenceParam
 	Parms.VisualVariationSeed = std::move(VisualVariationSeed);
 	Parms.MassEnemyConfiguration = std::move(MassEnemyConfiguration);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CreateDeathSequenceParameters"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "CreateDeathSequenceParameters", SDK_PARMS_SIZE(Params::AiFunctionLibrary_CreateDeathSequenceParameters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4725,7 +4725,7 @@ bool UAiFunctionLibrary::DealDamageToActor(const class AActor* CallingCActor, cl
 	Parms.MaxDistance = MaxDistance;
 	Parms.ConeHalfAngle = ConeHalfAngle;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DealDamageToActor"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DealDamageToActor", SDK_PARMS_SIZE(Params::AiFunctionLibrary_DealDamageToActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4768,7 +4768,7 @@ bool UAiFunctionLibrary::DealDamageToEntityAtProjectileHitLocation(const class A
 	Parms.EntitySearchExtents = EntitySearchExtents;
 	Parms.BuildingSearchExtents = BuildingSearchExtents;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DealDamageToEntityAtProjectileHitLocation"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DealDamageToEntityAtProjectileHitLocation", SDK_PARMS_SIZE(Params::AiFunctionLibrary_DealDamageToEntityAtProjectileHitLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4798,7 +4798,7 @@ void UAiFunctionLibrary::DebugSetZeroHPForAllAI(class UObject* WorldContext)
 
 	Parms.WorldContext = WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DebugSetZeroHPForAllAI"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DebugSetZeroHPForAllAI", SDK_PARMS_SIZE(Params::AiFunctionLibrary_DebugSetZeroHPForAllAI, WorldContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4826,7 +4826,7 @@ void UAiFunctionLibrary::DebugSetZeroHPForAllEnemies(class UObject* WorldContext
 
 	Parms.WorldContext = WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DebugSetZeroHPForAllEnemies"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DebugSetZeroHPForAllEnemies", SDK_PARMS_SIZE(Params::AiFunctionLibrary_DebugSetZeroHPForAllEnemies, WorldContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4854,7 +4854,7 @@ void UAiFunctionLibrary::DebugSwitchBetweenDefaultAndBigNavmeshVisibility(class 
 
 	Parms.WorldContext = WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DebugSwitchBetweenDefaultAndBigNavmeshVisibility"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DebugSwitchBetweenDefaultAndBigNavmeshVisibility", SDK_PARMS_SIZE(Params::AiFunctionLibrary_DebugSwitchBetweenDefaultAndBigNavmeshVisibility, WorldContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4884,7 +4884,7 @@ void UAiFunctionLibrary::DestroyEntity_BP(class AActor* CallingActor, const stru
 	Parms.CallingActor = CallingActor;
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DestroyEntity_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "DestroyEntity_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_DestroyEntity_BP, Handle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4919,7 +4919,7 @@ TArray<struct FVector> UAiFunctionLibrary::FindPointsForLongAoeAttack(class AAct
 	Parms.StepsNum = StepsNum;
 	Parms.StartAdditionalDistance = StartAdditionalDistance;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "FindPointsForLongAoeAttack"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "FindPointsForLongAoeAttack", SDK_PARMS_SIZE(Params::AiFunctionLibrary_FindPointsForLongAoeAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4955,7 +4955,7 @@ bool UAiFunctionLibrary::FindSpawnPosition(const class UWorld* World, const stru
 	Parms.Bounds = std::move(Bounds);
 	Parms.AgentName = AgentName;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "FindSpawnPosition"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "FindSpawnPosition", SDK_PARMS_SIZE(Params::AiFunctionLibrary_FindSpawnPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4999,7 +4999,7 @@ struct FVector UAiFunctionLibrary::GetClosestPointOnBounds(class UObject* WorldC
 	Parms.SourcePoint = std::move(SourcePoint);
 	Parms.PreserveSourceZ = PreserveSourceZ;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetClosestPointOnBounds"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetClosestPointOnBounds", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetClosestPointOnBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5030,7 +5030,7 @@ ECrEnemySpawnType UAiFunctionLibrary::GetCrMassEnemySpawnType(class AMassEnemyCh
 
 	Parms.EnemyCharacterBase = EnemyCharacterBase;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetCrMassEnemySpawnType"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetCrMassEnemySpawnType", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetCrMassEnemySpawnType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5061,7 +5061,7 @@ ECrEnemyType UAiFunctionLibrary::GetCrMassEnemyType(class AMassEnemyCharacterBas
 
 	Parms.EnemyCharacterBase = EnemyCharacterBase;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetCrMassEnemyType"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetCrMassEnemyType", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetCrMassEnemyType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5092,7 +5092,7 @@ TMap<int32, struct FCrDebugEnemyData> UAiFunctionLibrary::GetDebugMassEnemiesDat
 
 	Parms.WorldContext = WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetDebugMassEnemiesData"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetDebugMassEnemiesData", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetDebugMassEnemiesData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5125,7 +5125,7 @@ float UAiFunctionLibrary::GetJumpParabolaY(const struct FVector& ParabolaParamet
 	Parms.ParabolaParameters = std::move(ParabolaParameters);
 	Parms.X = X;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetJumpParabolaY"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetJumpParabolaY", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetJumpParabolaY, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5156,7 +5156,7 @@ struct FVector UAiFunctionLibrary::GetLootEndLocation(class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetLootEndLocation"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetLootEndLocation", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetLootEndLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5187,7 +5187,7 @@ struct FVector UAiFunctionLibrary::GetLootStartLocation(class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetLootStartLocation"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetLootStartLocation", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetLootStartLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5218,7 +5218,7 @@ EMassEnemyInitializationState UAiFunctionLibrary::GetMassEnemyState(class AMassE
 
 	Parms.EnemyCharacterBase = EnemyCharacterBase;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetMassEnemyState"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetMassEnemyState", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetMassEnemyState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5251,7 +5251,7 @@ struct FCrMassEnemyBPMassNetworkID UAiFunctionLibrary::GetMassNetworkIDFromEntit
 	Parms.CallingActor = CallingActor;
 	Parms.EntityHandle = std::move(EntityHandle);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetMassNetworkIDFromEntityHandle_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetMassNetworkIDFromEntityHandle_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetMassNetworkIDFromEntityHandle_BP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5284,7 +5284,7 @@ class ANavigationData* UAiFunctionLibrary::GetNavDataForActor(const class UNavig
 	Parms.NavSys = NavSys;
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetNavDataForActor"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetNavDataForActor", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetNavDataForActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5317,7 +5317,7 @@ class ANavigationData* UAiFunctionLibrary::GetNavigationData(const class UNaviga
 	Parms.NavSys = NavSys;
 	Parms.AgentName = AgentName;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetNavigationData"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetNavigationData", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetNavigationData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5350,7 +5350,7 @@ float UAiFunctionLibrary::GetPitchAngleFromForwardToPosition(const struct FTrans
 	Parms.SelfTransform = std::move(SelfTransform);
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetPitchAngleFromForwardToPosition"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetPitchAngleFromForwardToPosition", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetPitchAngleFromForwardToPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5385,7 +5385,7 @@ TArray<class ACrCharacterPlayerBase*> UAiFunctionLibrary::GetPlayersInRadius(con
 	Parms.Radius = Radius;
 	Parms.WorldContext = WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetPlayersInRadius"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetPlayersInRadius", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetPlayersInRadius, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5418,7 +5418,7 @@ float UAiFunctionLibrary::GetYawAngleFromForwardToPosition(const struct FTransfo
 	Parms.SelfTransform = std::move(SelfTransform);
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetYawAngleFromForwardToPosition"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetYawAngleFromForwardToPosition", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetYawAngleFromForwardToPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5451,7 +5451,7 @@ float UAiFunctionLibrary::GetYawAngleFromForwardToVelocity(const struct FTransfo
 	Parms.SelfTransform = std::move(SelfTransform);
 	Parms.VelocityVector = std::move(VelocityVector);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetYawAngleFromForwardToVelocity"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "GetYawAngleFromForwardToVelocity", SDK_PARMS_SIZE(Params::AiFunctionLibrary_GetYawAngleFromForwardToVelocity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5492,7 +5492,7 @@ bool UAiFunctionLibrary::HasLineOfSightToLocation(class UWorld* World, const cla
 	Parms.IgnoreOtherAiCollision = IgnoreOtherAiCollision;
 	Parms.DebugDrawTime = DebugDrawTime;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "HasLineOfSightToLocation"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "HasLineOfSightToLocation", SDK_PARMS_SIZE(Params::AiFunctionLibrary_HasLineOfSightToLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5533,7 +5533,7 @@ bool UAiFunctionLibrary::HasLineOfSightToTarget(class UWorld* World, const class
 	Parms.IgnoreOtherAiCollision = IgnoreOtherAiCollision;
 	Parms.DebugDrawTime = DebugDrawTime;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "HasLineOfSightToTarget"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "HasLineOfSightToTarget", SDK_PARMS_SIZE(Params::AiFunctionLibrary_HasLineOfSightToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5564,7 +5564,7 @@ bool UAiFunctionLibrary::IsActorInFence(const class AMassEnemyCharacterBase* Mas
 
 	Parms.MassEnemyCharacterBase = MassEnemyCharacterBase;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsActorInFence"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsActorInFence", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsActorInFence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5597,7 +5597,7 @@ bool UAiFunctionLibrary::IsEntityValid_BP(class AActor* CallingActor, const stru
 	Parms.CallingActor = CallingActor;
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsEntityValid_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsEntityValid_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsEntityValid_BP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5628,7 +5628,7 @@ bool UAiFunctionLibrary::IsFenceForcedForActor(const class AMassEnemyCharacterBa
 
 	Parms.MassEnemyCharacterBase = MassEnemyCharacterBase;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsFenceForcedForActor"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsFenceForcedForActor", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsFenceForcedForActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5664,7 +5664,7 @@ bool UAiFunctionLibrary::IsLocalPlayerIsInsideBox(class UWorld* World, const str
 	Parms.BoxLocation = std::move(BoxLocation);
 	Parms.ScaledBoxExtent = std::move(ScaledBoxExtent);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsLocalPlayerIsInsideBox"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsLocalPlayerIsInsideBox", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsLocalPlayerIsInsideBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5703,7 +5703,7 @@ bool UAiFunctionLibrary::IsLocalPlayerIsInsideSphere(const class UWorld* World, 
 	Parms.SphereLocation = std::move(SphereLocation);
 	Parms.SphereRadius = SphereRadius;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsLocalPlayerIsInsideSphere"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsLocalPlayerIsInsideSphere", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsLocalPlayerIsInsideSphere, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5737,7 +5737,7 @@ bool UAiFunctionLibrary::IsLootTriggered(class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsLootTriggered"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsLootTriggered", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsLootTriggered, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5772,7 +5772,7 @@ bool UAiFunctionLibrary::IsNavmeshGenerated(const class UWorld* World, const str
 	Parms.BoundsToCheck = std::move(BoundsToCheck);
 	Parms.AgentName = AgentName;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsNavmeshGenerated"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsNavmeshGenerated", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsNavmeshGenerated, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5803,7 +5803,7 @@ bool UAiFunctionLibrary::IsNeutralAI(const class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsNeutralAI"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "IsNeutralAI", SDK_PARMS_SIZE(Params::AiFunctionLibrary_IsNeutralAI, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5856,7 +5856,7 @@ bool UAiFunctionLibrary::LongAoEAttack(const class AActor* Attacker, const TArra
 	Parms.EnemyActorPushVelocity = EnemyActorPushVelocity;
 	Parms.EnemyEntityPushVelocity = EnemyEntityPushVelocity;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "LongAoEAttack"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "LongAoEAttack", SDK_PARMS_SIZE(Params::AiFunctionLibrary_LongAoEAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5893,7 +5893,7 @@ bool UAiFunctionLibrary::PushBackEnemyActorFromAttack(const class AActor* Attack
 	Parms.PushSpeed = PushSpeed;
 	Parms.bResetZAxis = bResetZAxis;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushBackEnemyActorFromAttack"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushBackEnemyActorFromAttack", SDK_PARMS_SIZE(Params::AiFunctionLibrary_PushBackEnemyActorFromAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5932,7 +5932,7 @@ bool UAiFunctionLibrary::PushBackPlayerFromAttack(const class AActor* Attacker, 
 	Parms.PushDuration = PushDuration;
 	Parms.bResetZAxis = bResetZAxis;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushBackPlayerFromAttack"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushBackPlayerFromAttack", SDK_PARMS_SIZE(Params::AiFunctionLibrary_PushBackPlayerFromAttack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5965,7 +5965,7 @@ bool UAiFunctionLibrary::PushEnemyActorInDirection(const class AActor* TargetAct
 	Parms.TargetActor = TargetActor;
 	Parms.PushVelocity = std::move(PushVelocity);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushEnemyActorInDirection"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushEnemyActorInDirection", SDK_PARMS_SIZE(Params::AiFunctionLibrary_PushEnemyActorInDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6002,7 +6002,7 @@ bool UAiFunctionLibrary::PushPlayerInDirection(const class AActor* TargetActor, 
 	Parms.MaxPushDistance = MaxPushDistance;
 	Parms.PushDuration = PushDuration;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushPlayerInDirection"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "PushPlayerInDirection", SDK_PARMS_SIZE(Params::AiFunctionLibrary_PushPlayerInDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6034,7 +6034,7 @@ void UAiFunctionLibrary::RemoveLooseGameplayTagFromEnemyCharacter(class AMassEne
 	Parms.Character = Character;
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "RemoveLooseGameplayTagFromEnemyCharacter"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "RemoveLooseGameplayTagFromEnemyCharacter", SDK_PARMS_SIZE(Params::AiFunctionLibrary_RemoveLooseGameplayTagFromEnemyCharacter, Tag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6066,7 +6066,7 @@ void UAiFunctionLibrary::SetEntityLocation_BP(class AActor* CallingActor, const 
 	Parms.Handle = std::move(Handle);
 	Parms.NewLocation = std::move(NewLocation);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetEntityLocation_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetEntityLocation_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SetEntityLocation_BP, NewLocation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6096,7 +6096,7 @@ void UAiFunctionLibrary::SetIsLootTriggered(class AActor* Actor, bool bNew)
 	Parms.Actor = Actor;
 	Parms.bNew = bNew;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetIsLootTriggered"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetIsLootTriggered", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SetIsLootTriggered, bNew)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6126,7 +6126,7 @@ void UAiFunctionLibrary::SetIsStuckForActorEnemy(class AActor* ActorEnemy, bool 
 	Parms.ActorEnemy = ActorEnemy;
 	Parms.bIsStuck = bIsStuck;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetIsStuckForActorEnemy"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetIsStuckForActorEnemy", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SetIsStuckForActorEnemy, bIsStuck)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6156,7 +6156,7 @@ void UAiFunctionLibrary::SetMassEnemyState(class AMassEnemyCharacterBase* EnemyC
 	Parms.EnemyCharacterBase = EnemyCharacterBase;
 	Parms.NewState = NewState;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetMassEnemyState"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetMassEnemyState", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SetMassEnemyState, NewState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6186,7 +6186,7 @@ void UAiFunctionLibrary::SetVisualVariationForEnemy(const class AMassEnemyCharac
 	Parms.EnemyCharacter = EnemyCharacter;
 	Parms.NewSeed = std::move(NewSeed);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetVisualVariationForEnemy"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SetVisualVariationForEnemy", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SetVisualVariationForEnemy, NewSeed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6218,7 +6218,7 @@ void UAiFunctionLibrary::SignalEntity_BP(class AActor* CallingActor, const struc
 	Parms.Handle = std::move(Handle);
 	Parms.Signal = Signal;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SignalEntity_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SignalEntity_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SignalEntity_BP, Signal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6251,7 +6251,7 @@ bool UAiFunctionLibrary::SignalEntityByNetworkID_BP(class AActor* CallingActor, 
 	Parms.NetworkID = std::move(NetworkID);
 	Parms.Signal = Signal;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SignalEntityByNetworkID_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SignalEntityByNetworkID_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SignalEntityByNetworkID_BP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6292,7 +6292,7 @@ bool UAiFunctionLibrary::SpawnEnemyEntity(class AActor* CallingActor, class AAct
 	Parms.bInstantSpawn = bInstantSpawn;
 	Parms.bSetForcedTargetFromInstigator = bSetForcedTargetFromInstigator;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEnemyEntity"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEnemyEntity", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SpawnEnemyEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6329,7 +6329,7 @@ bool UAiFunctionLibrary::SpawnEntityAtLocation(class AActor* CallingActor, const
 	Parms.Location = std::move(Location);
 	Parms.Scale = std::move(Scale);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEntityAtLocation"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEntityAtLocation", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SpawnEntityAtLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6364,7 +6364,7 @@ struct FCrMassEnemyBPEntityHandle UAiFunctionLibrary::SpawnEntityAtLocationGetHa
 	Parms.EntityType = std::move(EntityType);
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEntityAtLocationGetHandle_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEntityAtLocationGetHandle_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SpawnEntityAtLocationGetHandle_BP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6402,7 +6402,7 @@ void UAiFunctionLibrary::SpawnEntityAtLocationWithInitialization_BP(class AActor
 	Parms.Scale = std::move(Scale);
 	Parms.OptionalSignal = OptionalSignal;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEntityAtLocationWithInitialization_BP"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "SpawnEntityAtLocationWithInitialization_BP", SDK_PARMS_SIZE(Params::AiFunctionLibrary_SpawnEntityAtLocationWithInitialization_BP, OptionalSignal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6433,7 +6433,7 @@ bool UAiFunctionLibrary::StartRagdollForMassEnemy(class UCrAiDeathSequenceSubsys
 	Parms.DeathSequenceSubsystem = DeathSequenceSubsystem;
 	Parms.DeathSequenceParams = std::move(DeathSequenceParams);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "StartRagdollForMassEnemy"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "StartRagdollForMassEnemy", SDK_PARMS_SIZE(Params::AiFunctionLibrary_StartRagdollForMassEnemy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6465,7 +6465,7 @@ void UAiFunctionLibrary::TrySetForcedTargetForEnemy(class AActor* Enemy, class A
 	Parms.Enemy = Enemy;
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "TrySetForcedTargetForEnemy"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "TrySetForcedTargetForEnemy", SDK_PARMS_SIZE(Params::AiFunctionLibrary_TrySetForcedTargetForEnemy, Target)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6499,7 +6499,7 @@ bool UAiFunctionLibrary::TryStartRagdollForMassEnemy(class UMassEnemyEventQueueS
 	Parms.DeathSequenceParams = std::move(DeathSequenceParams);
 	Parms.MassEntityHandle = std::move(MassEntityHandle);
 
-	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "TryStartRagdollForMassEnemy"))
+	if (InSDKUtils::CanCall(Func, "AiFunctionLibrary", "TryStartRagdollForMassEnemy", SDK_PARMS_SIZE(Params::AiFunctionLibrary_TryStartRagdollForMassEnemy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6530,7 +6530,7 @@ void IMassEnemyDamageInterface::SetAllowedAttackConeHalfAngle(float NewAttackCon
 
 	Parms.NewAttackConeHalfAngle = NewAttackConeHalfAngle;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackConeHalfAngle"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackConeHalfAngle", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAllowedAttackConeHalfAngle, NewAttackConeHalfAngle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6556,7 +6556,7 @@ void IMassEnemyDamageInterface::SetAllowedAttackDistance(float NewAttackDistance
 
 	Parms.NewAttackDistance = NewAttackDistance;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAllowedAttackDistance, NewAttackDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6582,7 +6582,7 @@ void IMassEnemyDamageInterface::SetAllowedBuildingAttackDistance(float NewAttack
 
 	Parms.NewAttackDistance = NewAttackDistance;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedBuildingAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedBuildingAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAllowedBuildingAttackDistance, NewAttackDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6608,7 +6608,7 @@ void IMassEnemyDamageInterface::SetAttackTargetPosition(const struct FVector& Ne
 
 	Parms.NewAttackTargetPosition = std::move(NewAttackTargetPosition);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAttackTargetPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAttackTargetPosition", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAttackTargetPosition, NewAttackTargetPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6634,7 +6634,7 @@ void IMassEnemyDamageInterface::SetBuildingInfectionDamage(float NewBuildingInfe
 
 	Parms.NewBuildingInfectionDamage = NewBuildingInfectionDamage;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetBuildingInfectionDamage"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetBuildingInfectionDamage", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetBuildingInfectionDamage, NewBuildingInfectionDamage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6660,7 +6660,7 @@ void IMassEnemyDamageInterface::SetDamageGameplayEffect(TSubclassOf<class UGamep
 
 	Parms.DamageEffect = DamageEffect;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetDamageGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetDamageGameplayEffect", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetDamageGameplayEffect, DamageEffect)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6684,7 +6684,7 @@ class AActor* IMassEnemyDamageInterface::GetAggroTargetActor() const
 
 	Params::MassEnemyDamageInterface_GetAggroTargetActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAggroTargetActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAggroTargetActor", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAggroTargetActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6710,7 +6710,7 @@ float IMassEnemyDamageInterface::GetAllowedAttackConeHalfAngle() const
 
 	Params::MassEnemyDamageInterface_GetAllowedAttackConeHalfAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackConeHalfAngle"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackConeHalfAngle", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAllowedAttackConeHalfAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6736,7 +6736,7 @@ float IMassEnemyDamageInterface::GetAllowedAttackDistance() const
 
 	Params::MassEnemyDamageInterface_GetAllowedAttackDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAllowedAttackDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6762,7 +6762,7 @@ float IMassEnemyDamageInterface::GetAllowedBuildingAttackDistance() const
 
 	Params::MassEnemyDamageInterface_GetAllowedBuildingAttackDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedBuildingAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedBuildingAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAllowedBuildingAttackDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6788,7 +6788,7 @@ struct FVector IMassEnemyDamageInterface::GetAttackTargetPosition() const
 
 	Params::MassEnemyDamageInterface_GetAttackTargetPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAttackTargetPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAttackTargetPosition", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAttackTargetPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6814,7 +6814,7 @@ float IMassEnemyDamageInterface::GetBuildingInfectionDamage() const
 
 	Params::MassEnemyDamageInterface_GetBuildingInfectionDamage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetBuildingInfectionDamage"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetBuildingInfectionDamage", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetBuildingInfectionDamage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6840,7 +6840,7 @@ TSubclassOf<class UGameplayEffect> IMassEnemyDamageInterface::GetDamageGameplayE
 
 	Params::MassEnemyDamageInterface_GetDamageGameplayEffect Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetDamageGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetDamageGameplayEffect", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetDamageGameplayEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6864,7 +6864,7 @@ void AMassEnemyCharacterBase::BanCurrentTarget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "BanCurrentTarget");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "BanCurrentTarget"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "BanCurrentTarget", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6890,7 +6890,7 @@ EMassEnemyInitializationState AMassEnemyCharacterBase::GetMassEnemyInitializatio
 
 	Params::MassEnemyCharacterBase_GetMassEnemyInitializationState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetMassEnemyInitializationState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetMassEnemyInitializationState", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_GetMassEnemyInitializationState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6922,7 +6922,7 @@ void AMassEnemyCharacterBase::Multicast_OnAiDied(const struct FHitResult& HitRes
 	Parms.HitResult = std::move(HitResult);
 	Parms.KillingDamageTag = std::move(KillingDamageTag);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "Multicast_OnAiDied"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "Multicast_OnAiDied", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_Multicast_OnAiDied, KillingDamageTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6950,7 +6950,7 @@ void AMassEnemyCharacterBase::Multicast_StartDeathSequence(const struct FCrAiDea
 
 	Parms.DeathSequenceParameters = std::move(DeathSequenceParameters);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "Multicast_StartDeathSequence"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "Multicast_StartDeathSequence", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_Multicast_StartDeathSequence, DeathSequenceParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6978,7 +6978,7 @@ void AMassEnemyCharacterBase::NotifyAggroTargetChanged(bool bHasAggroTarget, boo
 	Parms.bHasAggroTarget = bHasAggroTarget;
 	Parms.bSetAggroFlare = bSetAggroFlare;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "NotifyAggroTargetChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "NotifyAggroTargetChanged", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_NotifyAggroTargetChanged, bSetAggroFlare)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7002,7 +7002,7 @@ bool AMassEnemyCharacterBase::NotifyNearbyPlayerCharactersAboutSpawn()
 
 	Params::MassEnemyCharacterBase_NotifyNearbyPlayerCharactersAboutSpawn Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "NotifyNearbyPlayerCharactersAboutSpawn"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "NotifyNearbyPlayerCharactersAboutSpawn", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_NotifyNearbyPlayerCharactersAboutSpawn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7032,7 +7032,7 @@ void AMassEnemyCharacterBase::OnAggroTargetChange(bool bHasAggroTarget)
 
 	Parms.bHasAggroTarget = bHasAggroTarget;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnAggroTargetChange"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnAggroTargetChange", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnAggroTargetChange, bHasAggroTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7060,7 +7060,7 @@ void AMassEnemyCharacterBase::OnAiDied(const struct FHitResult& HitResult, const
 	Parms.HitResult = std::move(HitResult);
 	Parms.KillingDamageTag = std::move(KillingDamageTag);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnAiDied"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnAiDied", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnAiDied, KillingDamageTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7082,7 +7082,7 @@ void AMassEnemyCharacterBase::OnBeforeRepresentationChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnBeforeRepresentationChanged");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnBeforeRepresentationChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnBeforeRepresentationChanged", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7108,7 +7108,7 @@ void AMassEnemyCharacterBase::OnBlackboardConfigured(class UMassEnemyDataAsset* 
 
 	Parms.Config = Config;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnBlackboardConfigured"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnBlackboardConfigured", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnBlackboardConfigured, Config)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7138,7 +7138,7 @@ void AMassEnemyCharacterBase::OnDamage(class AActor* Actor, const struct FHitRes
 	Parms.HitResult = std::move(HitResult);
 	Parms.InDamage = InDamage;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnDamage"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnDamage", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnDamage, InDamage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7166,7 +7166,7 @@ void AMassEnemyCharacterBase::OnDiedFromGas(const struct FHitResult& LastHit, co
 	Parms.LastHit = std::move(LastHit);
 	Parms.KillingDamageTag = std::move(KillingDamageTag);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnDiedFromGas"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnDiedFromGas", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnDiedFromGas, KillingDamageTag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -7187,7 +7187,7 @@ void AMassEnemyCharacterBase::OnDissolveValueSet(float NewDissolveProgress)
 
 	Parms.NewDissolveProgress = NewDissolveProgress;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnDissolveValueSet"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnDissolveValueSet", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnDissolveValueSet, NewDissolveProgress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7213,7 +7213,7 @@ void AMassEnemyCharacterBase::OnEyeStateColorGradientChanged(float NewGetEyeStat
 
 	Parms.NewGetEyeStateColorGradientCoord = NewGetEyeStateColorGradientCoord;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnEyeStateColorGradientChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnEyeStateColorGradientChanged", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnEyeStateColorGradientChanged, NewGetEyeStateColorGradientCoord)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7233,7 +7233,7 @@ void AMassEnemyCharacterBase::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnPrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnPrepareForGame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -7248,7 +7248,7 @@ void AMassEnemyCharacterBase::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnPrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnPrepareForPooling", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -7265,7 +7265,7 @@ void AMassEnemyCharacterBase::OnRep_Dissolve()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_Dissolve");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_Dissolve"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_Dissolve", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7287,7 +7287,7 @@ void AMassEnemyCharacterBase::OnRep_EyeStateColorGradientCoord()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_EyeStateColorGradientCoord");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_EyeStateColorGradientCoord"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_EyeStateColorGradientCoord", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7309,7 +7309,7 @@ void AMassEnemyCharacterBase::OnRep_InitializationState()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_InitializationState");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_InitializationState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_InitializationState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7331,7 +7331,7 @@ void AMassEnemyCharacterBase::OnRep_IsInPool()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_IsInPool");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_IsInPool"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_IsInPool", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7353,7 +7353,7 @@ void AMassEnemyCharacterBase::OnRep_UniformScale()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_UniformScale");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_UniformScale"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_UniformScale", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7375,7 +7375,7 @@ void AMassEnemyCharacterBase::OnRep_VisualVariation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_VisualVariation");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_VisualVariation"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_VisualVariation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7401,7 +7401,7 @@ void AMassEnemyCharacterBase::OnStartDeathSequence(const struct FCrAiDeathSequen
 
 	Parms.DeathSequenceParameters = std::move(DeathSequenceParameters);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnStartDeathSequence"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnStartDeathSequence", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnStartDeathSequence, DeathSequenceParameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7427,7 +7427,7 @@ void AMassEnemyCharacterBase::OnVisualVariationChanged(const struct FVector& New
 
 	Parms.NewVisualVariationSeed = std::move(NewVisualVariationSeed);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnVisualVariationChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnVisualVariationChanged", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnVisualVariationChanged, NewVisualVariationSeed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7453,7 +7453,7 @@ void AMassEnemyCharacterBase::PostSetupPooledActorData(bool bNewIsInPool)
 
 	Parms.bNewIsInPool = bNewIsInPool;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "PostSetupPooledActorData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "PostSetupPooledActorData", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_PostSetupPooledActorData, bNewIsInPool)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -7470,7 +7470,7 @@ void AMassEnemyCharacterBase::ServerOnLanded_Multicast()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "ServerOnLanded_Multicast");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "ServerOnLanded_Multicast"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "ServerOnLanded_Multicast", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7500,7 +7500,7 @@ void AMassEnemyCharacterBase::SetDynamicMaterial(int32 MeshMaterialIndex, class 
 	Parms.MeshMaterialIndex = MeshMaterialIndex;
 	Parms.NewMaterial = NewMaterial;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "SetDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "SetDynamicMaterial", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_SetDynamicMaterial, NewMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7533,7 +7533,7 @@ bool AMassEnemyCharacterBase::SetMaterialParameterFloatValue(int32 MeshMaterialI
 	Parms.ParameterName = ParameterName;
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "SetMaterialParameterFloatValue"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "SetMaterialParameterFloatValue", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_SetMaterialParameterFloatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7561,7 +7561,7 @@ bool AMassEnemyCharacterBase::DealDamageToCurrentAggroTarget() const
 
 	Params::MassEnemyCharacterBase_DealDamageToCurrentAggroTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "DealDamageToCurrentAggroTarget"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "DealDamageToCurrentAggroTarget", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_DealDamageToCurrentAggroTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7589,7 +7589,7 @@ struct FBox AMassEnemyCharacterBase::GetActiveFenceBox() const
 
 	Params::MassEnemyCharacterBase_GetActiveFenceBox Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetActiveFenceBox"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetActiveFenceBox", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_GetActiveFenceBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7617,7 +7617,7 @@ struct FGameplayTag AMassEnemyCharacterBase::GetAiTag() const
 
 	Params::MassEnemyCharacterBase_GetAiTag Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetAiTag"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetAiTag", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_GetAiTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7645,7 +7645,7 @@ TSubclassOf<class UGameplayEffect> AMassEnemyCharacterBase::GetBaseDamageEffectF
 
 	Params::MassEnemyCharacterBase_GetBaseDamageEffectFromConfig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetBaseDamageEffectFromConfig"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetBaseDamageEffectFromConfig", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_GetBaseDamageEffectFromConfig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7676,7 +7676,7 @@ float AMassEnemyCharacterBase::GetDamageReceivedInTime(float Times) const
 
 	Parms.Times = Times;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetDamageReceivedInTime"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetDamageReceivedInTime", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_GetDamageReceivedInTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7704,7 +7704,7 @@ struct FMassEntityHandle AMassEnemyCharacterBase::GetTargetEntity() const
 
 	Params::MassEnemyCharacterBase_GetTargetEntity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetTargetEntity"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "GetTargetEntity", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_GetTargetEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7739,7 +7739,7 @@ bool AMassEnemyCharacterBase::HasAttackSlotForActor(class AActor* Target, ECrAtt
 	Parms.AttackSlotType = AttackSlotType;
 	Parms.RequestLifetime = RequestLifetime;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "HasAttackSlotForActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "HasAttackSlotForActor", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_HasAttackSlotForActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7770,7 +7770,7 @@ bool AMassEnemyCharacterBase::IsAnyDamageRegisteredInTime(float Times) const
 
 	Parms.Times = Times;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "IsAnyDamageRegisteredInTime"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "IsAnyDamageRegisteredInTime", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_IsAnyDamageRegisteredInTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7798,7 +7798,7 @@ bool AMassEnemyCharacterBase::IsInActiveFence() const
 
 	Params::MassEnemyCharacterBase_IsInActiveFence Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "IsInActiveFence"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "IsInActiveFence", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_IsInActiveFence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7826,7 +7826,7 @@ void AMassEnemyCharacterBase::OnMeshVisibilityUpdated(bool bIsMeshHidden) const
 
 	Parms.bIsMeshHidden = bIsMeshHidden;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnMeshVisibilityUpdated"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnMeshVisibilityUpdated", SDK_PARMS_SIZE(Params::MassEnemyCharacterBase_OnMeshVisibilityUpdated, bIsMeshHidden)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7848,7 +7848,7 @@ void AMassEnemyCharacterBase::OnRep_SpawnType() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCharacterBase", "OnRep_SpawnType");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_SpawnType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCharacterBase", "OnRep_SpawnType", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7874,7 +7874,7 @@ void AMassEnemyCharacterBase::ClearFocus(int32 FocusPriority)
 
 	Parms.FocusPriority = FocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearFocus"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearFocus", SDK_PARMS_SIZE(Params::MassEnemyActor_ClearFocus, FocusPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7900,7 +7900,7 @@ void AMassEnemyCharacterBase::ClearYawRotationRatePriority(uint8 Priority)
 
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearYawRotationRatePriority"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "ClearYawRotationRatePriority", SDK_PARMS_SIZE(Params::MassEnemyActor_ClearYawRotationRatePriority, Priority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7924,7 +7924,7 @@ float AMassEnemyCharacterBase::GetArcParamOverride()
 
 	Params::MassEnemyActor_GetArcParamOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetArcParamOverride"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetArcParamOverride", SDK_PARMS_SIZE(Params::MassEnemyActor_GetArcParamOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7950,7 +7950,7 @@ struct FVector AMassEnemyCharacterBase::GetFocusPosition()
 
 	Params::MassEnemyActor_GetFocusPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetFocusPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetFocusPosition", SDK_PARMS_SIZE(Params::MassEnemyActor_GetFocusPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7976,7 +7976,7 @@ bool AMassEnemyCharacterBase::IsMovementBlocked()
 
 	Params::MassEnemyActor_IsMovementBlocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsMovementBlocked"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsMovementBlocked", SDK_PARMS_SIZE(Params::MassEnemyActor_IsMovementBlocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8002,7 +8002,7 @@ bool AMassEnemyCharacterBase::IsRotationBlocked()
 
 	Params::MassEnemyActor_IsRotationBlocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsRotationBlocked"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "IsRotationBlocked", SDK_PARMS_SIZE(Params::MassEnemyActor_IsRotationBlocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8024,7 +8024,7 @@ void AMassEnemyCharacterBase::NotifyAnimationFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyActor::StaticClass(), GetStaticName(L"NotifyAnimationFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "NotifyAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "NotifyAnimationFinished", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8054,7 +8054,7 @@ void AMassEnemyCharacterBase::OnAnimationFinished(ECrEnemyLocomotionType Locomot
 	Parms.AttackType = AttackType;
 	Parms.JumpState = JumpState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAnimationFinished", SDK_PARMS_SIZE(Params::MassEnemyActor_OnAnimationFinished, JumpState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8080,7 +8080,7 @@ void AMassEnemyCharacterBase::OnAttackAnimationFinished(ECrEnemyAttackType Attac
 
 	Parms.AttackType = AttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAttackAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnAttackAnimationFinished", SDK_PARMS_SIZE(Params::MassEnemyActor_OnAttackAnimationFinished, AttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8110,7 +8110,7 @@ void AMassEnemyCharacterBase::OnDamageReceived(const struct FVector& HitWorldPos
 	Parms.HitDirection = std::move(HitDirection);
 	Parms.bIsWeakpointDamage = bIsWeakpointDamage;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDamageReceived"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDamageReceived", SDK_PARMS_SIZE(Params::MassEnemyActor_OnDamageReceived, bIsWeakpointDamage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8136,7 +8136,7 @@ void AMassEnemyCharacterBase::OnDealDamageAnimationEvent(ECrEnemyAttackType Atta
 
 	Parms.AttackType = AttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDealDamageAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnDealDamageAnimationEvent", SDK_PARMS_SIZE(Params::MassEnemyActor_OnDealDamageAnimationEvent, AttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8156,7 +8156,7 @@ void AMassEnemyCharacterBase::OnJumpedAnimationEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyActor::StaticClass(), GetStaticName(L"OnJumpedAnimationEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnJumpedAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnJumpedAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8176,7 +8176,7 @@ void AMassEnemyCharacterBase::OnLandedAnimationEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyActor::StaticClass(), GetStaticName(L"OnLandedAnimationEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnLandedAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnLandedAnimationEvent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8202,7 +8202,7 @@ void AMassEnemyCharacterBase::OnShootAnimationEvent(const class FString& Overrid
 
 	Parms.OverrideSocketName = std::move(OverrideSocketName);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnShootAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "OnShootAnimationEvent", SDK_PARMS_SIZE(Params::MassEnemyActor_OnShootAnimationEvent, OverrideSocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8228,7 +8228,7 @@ void AMassEnemyCharacterBase::SetActorSyncData(const struct FMassEnemyAnimationS
 
 	Parms.ActorSyncData = std::move(ActorSyncData);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetActorSyncData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetActorSyncData", SDK_PARMS_SIZE(Params::MassEnemyActor_SetActorSyncData, ActorSyncData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8248,7 +8248,7 @@ void AMassEnemyCharacterBase::SetAggroFlare()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyActor::StaticClass(), GetStaticName(L"SetAggroFlare", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAggroFlare"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAggroFlare", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8274,7 +8274,7 @@ void AMassEnemyCharacterBase::SetArcParamOverride(float NewForcedArcParam)
 
 	Parms.NewForcedArcParam = NewForcedArcParam;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetArcParamOverride"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetArcParamOverride", SDK_PARMS_SIZE(Params::MassEnemyActor_SetArcParamOverride, NewForcedArcParam)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8300,7 +8300,7 @@ void AMassEnemyCharacterBase::SetAttackType(ECrEnemyAttackType AttackType)
 
 	Parms.AttackType = AttackType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAttackType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetAttackType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetAttackType, AttackType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8320,7 +8320,7 @@ void AMassEnemyCharacterBase::SetBoostFlare()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyActor::StaticClass(), GetStaticName(L"SetBoostFlare", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetBoostFlare"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetBoostFlare", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8346,7 +8346,7 @@ void AMassEnemyCharacterBase::SetDissolveProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetDissolveProgress"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetDissolveProgress", SDK_PARMS_SIZE(Params::MassEnemyActor_SetDissolveProgress, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8374,7 +8374,7 @@ void AMassEnemyCharacterBase::SetFocusActor(class AActor* NewFocusActor, int32 F
 	Parms.NewFocusActor = NewFocusActor;
 	Parms.FocusPriority = FocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusActor", SDK_PARMS_SIZE(Params::MassEnemyActor_SetFocusActor, FocusPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8402,7 +8402,7 @@ void AMassEnemyCharacterBase::SetFocusPosition(const struct FVector& NewFocusPos
 	Parms.NewFocusPosition = std::move(NewFocusPosition);
 	Parms.FocusPriority = FocusPriority;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetFocusPosition", SDK_PARMS_SIZE(Params::MassEnemyActor_SetFocusPosition, FocusPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8428,7 +8428,7 @@ void AMassEnemyCharacterBase::SetGroundHitResult(const struct FHitResult& HitRes
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetGroundHitResult"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetGroundHitResult", SDK_PARMS_SIZE(Params::MassEnemyActor_SetGroundHitResult, HitResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8454,7 +8454,7 @@ void AMassEnemyCharacterBase::SetHasAggroTarget(bool bNewHasAggroTarget)
 
 	Parms.bNewHasAggroTarget = bNewHasAggroTarget;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetHasAggroTarget"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetHasAggroTarget", SDK_PARMS_SIZE(Params::MassEnemyActor_SetHasAggroTarget, bNewHasAggroTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8480,7 +8480,7 @@ void AMassEnemyCharacterBase::SetIsAggroEyeColor(bool NewIsAggro)
 
 	Parms.NewIsAggro = NewIsAggro;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsAggroEyeColor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsAggroEyeColor", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsAggroEyeColor, NewIsAggro)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8506,7 +8506,7 @@ void AMassEnemyCharacterBase::SetIsBoostedEyeColor(bool NewIsBoosted)
 
 	Parms.NewIsBoosted = NewIsBoosted;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsBoostedEyeColor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsBoostedEyeColor", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsBoostedEyeColor, NewIsBoosted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8532,7 +8532,7 @@ void AMassEnemyCharacterBase::SetIsJumpEyeBehaviour(bool NewIsJumpEyeBehaviour)
 
 	Parms.NewIsJumpEyeBehaviour = NewIsJumpEyeBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsJumpEyeBehaviour"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsJumpEyeBehaviour", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsJumpEyeBehaviour, NewIsJumpEyeBehaviour)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8558,7 +8558,7 @@ void AMassEnemyCharacterBase::SetIsTurnInPlaceActive(bool NewIsTurnInPlaceActive
 
 	Parms.NewIsTurnInPlaceActive = NewIsTurnInPlaceActive;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsTurnInPlaceActive"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetIsTurnInPlaceActive", SDK_PARMS_SIZE(Params::MassEnemyActor_SetIsTurnInPlaceActive, NewIsTurnInPlaceActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8584,7 +8584,7 @@ void AMassEnemyCharacterBase::SetJumpLandAnimPlayRation(const float& Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandAnimPlayRation"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandAnimPlayRation", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpLandAnimPlayRation, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8610,7 +8610,7 @@ void AMassEnemyCharacterBase::SetJumpLandVelocity(const struct FVector& LandVelo
 
 	Parms.LandVelocity = std::move(LandVelocity);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandVelocity"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLandVelocity", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpLandVelocity, LandVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8636,7 +8636,7 @@ void AMassEnemyCharacterBase::SetJumpLaunchVelocity(const struct FVector& Launch
 
 	Parms.LaunchVelocity = std::move(LaunchVelocity);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLaunchVelocity"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpLaunchVelocity", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpLaunchVelocity, LaunchVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8662,7 +8662,7 @@ void AMassEnemyCharacterBase::SetJumpState(ECrEnemyJumpState NewJumpState)
 
 	Parms.NewJumpState = NewJumpState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpState", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpState, NewJumpState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8688,7 +8688,7 @@ void AMassEnemyCharacterBase::SetJumpTime(const float& Time)
 
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpTime"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetJumpTime", SDK_PARMS_SIZE(Params::MassEnemyActor_SetJumpTime, Time)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8715,7 +8715,7 @@ ECrEnemyLocomotionType AMassEnemyCharacterBase::SetLocomotionType(ECrEnemyLocomo
 
 	Parms.NewLocomotionType = NewLocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetLocomotionType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetLocomotionType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetLocomotionType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8743,7 +8743,7 @@ void AMassEnemyCharacterBase::SetMassEnemyInitializationState(EMassEnemyInitiali
 
 	Parms.InitializationState = InitializationState;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassEnemyInitializationState"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassEnemyInitializationState", SDK_PARMS_SIZE(Params::MassEnemyActor_SetMassEnemyInitializationState, InitializationState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8771,7 +8771,7 @@ void AMassEnemyCharacterBase::SetMassSpawnerFenceData(ECrSpawnFenceType FenceTyp
 	Parms.FenceType = FenceType;
 	Parms.FenceBox = std::move(FenceBox);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassSpawnerFenceData"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMassSpawnerFenceData", SDK_PARMS_SIZE(Params::MassEnemyActor_SetMassSpawnerFenceData, FenceBox)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8800,7 +8800,7 @@ float AMassEnemyCharacterBase::SetMaxSpeed(float NewMaxSpeed, bool bUpdateAnimGr
 	Parms.NewMaxSpeed = NewMaxSpeed;
 	Parms.bUpdateAnimGraphMaxSpeed = bUpdateAnimGraphMaxSpeed;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMaxSpeed"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetMaxSpeed", SDK_PARMS_SIZE(Params::MassEnemyActor_SetMaxSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8828,7 +8828,7 @@ void AMassEnemyCharacterBase::SetOrientRotationToMovement(bool NewOrientRotation
 
 	Parms.NewOrientRotationToMovement = NewOrientRotationToMovement;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetOrientRotationToMovement"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetOrientRotationToMovement", SDK_PARMS_SIZE(Params::MassEnemyActor_SetOrientRotationToMovement, NewOrientRotationToMovement)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8854,7 +8854,7 @@ void AMassEnemyCharacterBase::SetSpawnType(ECrEnemySpawnType SpawnType)
 
 	Parms.SpawnType = SpawnType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetSpawnType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetSpawnType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetSpawnType, SpawnType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8880,7 +8880,7 @@ void AMassEnemyCharacterBase::SetTauntType(ECrEnemyTauntType TauntType)
 
 	Parms.TauntType = TauntType;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetTauntType"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetTauntType", SDK_PARMS_SIZE(Params::MassEnemyActor_SetTauntType, TauntType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8906,7 +8906,7 @@ void AMassEnemyCharacterBase::SetVisibilityBasedAnimTickOption(EVisibilityBasedA
 
 	Parms.NewVisiblityBvBasedAnimTickOption = NewVisiblityBvBasedAnimTickOption;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetVisibilityBasedAnimTickOption"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetVisibilityBasedAnimTickOption", SDK_PARMS_SIZE(Params::MassEnemyActor_SetVisibilityBasedAnimTickOption, NewVisiblityBvBasedAnimTickOption)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8938,7 +8938,7 @@ void AMassEnemyCharacterBase::SetYawRotationRate(float NewYawRotationRate, uint8
 	Parms.Lifetime = Lifetime;
 	Parms.DebugName = DebugName;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetYawRotationRate"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "SetYawRotationRate", SDK_PARMS_SIZE(Params::MassEnemyActor_SetYawRotationRate, DebugName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8962,7 +8962,7 @@ struct FColor AMassEnemyCharacterBase::GetIdleEyeColor() const
 
 	Params::MassEnemyActor_GetIdleEyeColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetIdleEyeColor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyActor", "GetIdleEyeColor", SDK_PARMS_SIZE(Params::MassEnemyActor_GetIdleEyeColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8990,7 +8990,7 @@ void AMassEnemyCharacterBase::SetAllowedAttackConeHalfAngle(float NewAttackConeH
 
 	Parms.NewAttackConeHalfAngle = NewAttackConeHalfAngle;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackConeHalfAngle"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackConeHalfAngle", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAllowedAttackConeHalfAngle, NewAttackConeHalfAngle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9016,7 +9016,7 @@ void AMassEnemyCharacterBase::SetAllowedAttackDistance(float NewAttackDistance)
 
 	Parms.NewAttackDistance = NewAttackDistance;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAllowedAttackDistance, NewAttackDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9042,7 +9042,7 @@ void AMassEnemyCharacterBase::SetAllowedBuildingAttackDistance(float NewAttackDi
 
 	Parms.NewAttackDistance = NewAttackDistance;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedBuildingAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAllowedBuildingAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAllowedBuildingAttackDistance, NewAttackDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9068,7 +9068,7 @@ void AMassEnemyCharacterBase::SetAttackTargetPosition(const struct FVector& NewA
 
 	Parms.NewAttackTargetPosition = std::move(NewAttackTargetPosition);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAttackTargetPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetAttackTargetPosition", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetAttackTargetPosition, NewAttackTargetPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9094,7 +9094,7 @@ void AMassEnemyCharacterBase::SetBuildingInfectionDamage(float NewBuildingInfect
 
 	Parms.NewBuildingInfectionDamage = NewBuildingInfectionDamage;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetBuildingInfectionDamage"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetBuildingInfectionDamage", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetBuildingInfectionDamage, NewBuildingInfectionDamage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9120,7 +9120,7 @@ void AMassEnemyCharacterBase::SetDamageGameplayEffect(TSubclassOf<class UGamepla
 
 	Parms.DamageEffect = DamageEffect;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetDamageGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "SetDamageGameplayEffect", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_SetDamageGameplayEffect, DamageEffect)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9144,7 +9144,7 @@ class AActor* AMassEnemyCharacterBase::GetAggroTargetActor() const
 
 	Params::MassEnemyDamageInterface_GetAggroTargetActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAggroTargetActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAggroTargetActor", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAggroTargetActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9170,7 +9170,7 @@ float AMassEnemyCharacterBase::GetAllowedAttackConeHalfAngle() const
 
 	Params::MassEnemyDamageInterface_GetAllowedAttackConeHalfAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackConeHalfAngle"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackConeHalfAngle", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAllowedAttackConeHalfAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9196,7 +9196,7 @@ float AMassEnemyCharacterBase::GetAllowedAttackDistance() const
 
 	Params::MassEnemyDamageInterface_GetAllowedAttackDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAllowedAttackDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9222,7 +9222,7 @@ float AMassEnemyCharacterBase::GetAllowedBuildingAttackDistance() const
 
 	Params::MassEnemyDamageInterface_GetAllowedBuildingAttackDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedBuildingAttackDistance"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAllowedBuildingAttackDistance", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAllowedBuildingAttackDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9248,7 +9248,7 @@ struct FVector AMassEnemyCharacterBase::GetAttackTargetPosition() const
 
 	Params::MassEnemyDamageInterface_GetAttackTargetPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAttackTargetPosition"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetAttackTargetPosition", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetAttackTargetPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9274,7 +9274,7 @@ float AMassEnemyCharacterBase::GetBuildingInfectionDamage() const
 
 	Params::MassEnemyDamageInterface_GetBuildingInfectionDamage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetBuildingInfectionDamage"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetBuildingInfectionDamage", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetBuildingInfectionDamage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9300,7 +9300,7 @@ TSubclassOf<class UGameplayEffect> AMassEnemyCharacterBase::GetDamageGameplayEff
 
 	Params::MassEnemyDamageInterface_GetDamageGameplayEffect Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetDamageGameplayEffect"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyDamageInterface", "GetDamageGameplayEffect", SDK_PARMS_SIZE(Params::MassEnemyDamageInterface_GetDamageGameplayEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9326,7 +9326,7 @@ bool AMassEnemyCharacterBase::CanBePooled()
 
 	Params::MassActorPoolableInterface_CanBePooled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "CanBePooled"))
+	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "CanBePooled", SDK_PARMS_SIZE(Params::MassActorPoolableInterface_CanBePooled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9348,7 +9348,7 @@ void AMassEnemyCharacterBase::PrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassActorPoolableInterface::StaticClass(), GetStaticName(L"PrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForGame", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9368,7 +9368,7 @@ void AMassEnemyCharacterBase::PrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassActorPoolableInterface::StaticClass(), GetStaticName(L"PrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForPooling", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9390,7 +9390,7 @@ void UMassEnemyCheatManagerExtension::killemAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCheatManagerExtension", "killemAll");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCheatManagerExtension", "killemAll"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCheatManagerExtension", "killemAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9418,7 +9418,7 @@ void UMassEnemyCheatManagerExtension::killemAllInRange(float Range)
 
 	Parms.Range = Range;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCheatManagerExtension", "killemAllInRange"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCheatManagerExtension", "killemAllInRange", SDK_PARMS_SIZE(Params::MassEnemyCheatManagerExtension_killemAllInRange, Range)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9440,7 +9440,7 @@ void UMassEnemyCheatManagerExtension::killemClosest()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemyCheatManagerExtension", "killemClosest");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyCheatManagerExtension", "killemClosest"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyCheatManagerExtension", "killemClosest", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9471,7 +9471,7 @@ class AMassEnemyEntityCollisionIsmWrapperActor* UMassEnemyEntityCollisionIsmWrap
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.CollisionSM = CollisionSM;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyEntityCollisionIsmWrapperSubsystem", "GetOrCreateEntityCollisionIsmWrapperActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyEntityCollisionIsmWrapperSubsystem", "GetOrCreateEntityCollisionIsmWrapperActor", SDK_PARMS_SIZE(Params::MassEnemyEntityCollisionIsmWrapperSubsystem_GetOrCreateEntityCollisionIsmWrapperActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9505,7 +9505,7 @@ void UMassEnemyEventQueueSubsystem::DealDamageToAiActor(TSubclassOf<class UGamep
 	Parms.AttackerActor = AttackerActor;
 	Parms.TargetActor = TargetActor;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "DealDamageToAiActor"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "DealDamageToAiActor", SDK_PARMS_SIZE(Params::MassEnemyEventQueueSubsystem_DealDamageToAiActor, TargetActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9537,7 +9537,7 @@ void UMassEnemyEventQueueSubsystem::DealDamageToAiASC(const struct FGameplayEffe
 	Parms.InstigatorASC = InstigatorASC;
 	Parms.TargetASC = TargetASC;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "DealDamageToAiASC"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "DealDamageToAiASC", SDK_PARMS_SIZE(Params::MassEnemyEventQueueSubsystem_DealDamageToAiASC, TargetASC)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9565,7 +9565,7 @@ void UMassEnemyEventQueueSubsystem::NotifyAiSpawn(class ACrAIBase* SpawnedAiActo
 
 	Parms.SpawnedAiActor = SpawnedAiActor;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "NotifyAiSpawn"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "NotifyAiSpawn", SDK_PARMS_SIZE(Params::MassEnemyEventQueueSubsystem_NotifyAiSpawn, SpawnedAiActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9593,7 +9593,7 @@ void UMassEnemyEventQueueSubsystem::OnEntitiesMarkedForKillByPanicButton(const T
 
 	Parms.Entities = std::move(Entities);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "OnEntitiesMarkedForKillByPanicButton"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyEventQueueSubsystem", "OnEntitiesMarkedForKillByPanicButton", SDK_PARMS_SIZE(Params::MassEnemyEventQueueSubsystem_OnEntitiesMarkedForKillByPanicButton, Entities)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9623,7 +9623,7 @@ void UMassEnemyFXEventSubsystem::RegisterEvent(const class AMassEnemyCharacterBa
 	Parms.Character = Character;
 	Parms.EventTag = std::move(EventTag);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyFXEventSubsystem", "RegisterEvent"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyFXEventSubsystem", "RegisterEvent", SDK_PARMS_SIZE(Params::MassEnemyFXEventSubsystem_RegisterEvent, EventTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9649,7 +9649,7 @@ void IMassEnemyPooledActorComponentInterface::OnPooledOwnerActivityChanged(bool 
 
 	Parms.bNewEnabled = bNewEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged", SDK_PARMS_SIZE(Params::MassEnemyPooledActorComponentInterface_OnPooledOwnerActivityChanged, bNewEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9687,7 +9687,7 @@ void UMassEnemySpawnerTriggerSphere::OnSphereBeginOverlap(class UPrimitiveCompon
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerSphere", "OnSphereBeginOverlap"))
+	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerSphere", "OnSphereBeginOverlap", SDK_PARMS_SIZE(Params::MassEnemySpawnerTriggerSphere_OnSphereBeginOverlap, SweepResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9721,7 +9721,7 @@ void UMassEnemySpawnerTriggerSphere::OnSphereEndOverlap(class UPrimitiveComponen
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerSphere", "OnSphereEndOverlap"))
+	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerSphere", "OnSphereEndOverlap", SDK_PARMS_SIZE(Params::MassEnemySpawnerTriggerSphere_OnSphereEndOverlap, OtherBodyIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9747,7 +9747,7 @@ void UMassEnemySpawnerTriggerSphere::OnPlayerEnter(class ACrPlayerControllerBase
 
 	Parms.Player = Player;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerEnter"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerEnter", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_OnPlayerEnter, Player)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9773,7 +9773,7 @@ void UMassEnemySpawnerTriggerSphere::OnPlayerExit(class ACrPlayerControllerBase*
 
 	Parms.Player = Player;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerExit"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerExit", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_OnPlayerExit, Player)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9797,7 +9797,7 @@ bool UMassEnemySpawnerTriggerSphere::GetActivateAiAggroOnEnter() const
 
 	Params::CrAISpawnerTriggerInterface_GetActivateAiAggroOnEnter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetActivateAiAggroOnEnter"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetActivateAiAggroOnEnter", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetActivateAiAggroOnEnter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9823,7 +9823,7 @@ struct FBox UMassEnemySpawnerTriggerSphere::GetAsBox() const
 
 	Params::CrAISpawnerTriggerInterface_GetAsBox Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsBox"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsBox", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetAsBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9849,7 +9849,7 @@ struct FSphere UMassEnemySpawnerTriggerSphere::GetAsSphere() const
 
 	Params::CrAISpawnerTriggerInterface_GetAsSphere Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsSphere"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsSphere", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetAsSphere, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9875,7 +9875,7 @@ EMassEnemySpawnerTriggerType UMassEnemySpawnerTriggerSphere::GetTriggerType() co
 
 	Params::CrAISpawnerTriggerInterface_GetTriggerType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetTriggerType"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetTriggerType", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetTriggerType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9901,7 +9901,7 @@ bool UMassEnemySpawnerTriggerSphere::IsSphereShape() const
 
 	Params::CrAISpawnerTriggerInterface_IsSphereShape Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "IsSphereShape"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "IsSphereShape", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_IsSphereShape, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9929,7 +9929,7 @@ void UMassEnemySpawnerTriggerSphere::SetEditorVisibility(bool bIsVisible)
 
 	Parms.bIsVisible = bIsVisible;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerEditorVisibilityInterface", "SetEditorVisibility"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerEditorVisibilityInterface", "SetEditorVisibility", SDK_PARMS_SIZE(Params::CrAISpawnerEditorVisibilityInterface_SetEditorVisibility, bIsVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9967,7 +9967,7 @@ void UMassEnemySpawnerTriggerBox::OnBoxBeginOverlap(class UPrimitiveComponent* O
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerBox", "OnBoxBeginOverlap"))
+	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerBox", "OnBoxBeginOverlap", SDK_PARMS_SIZE(Params::MassEnemySpawnerTriggerBox_OnBoxBeginOverlap, SweepResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10001,7 +10001,7 @@ void UMassEnemySpawnerTriggerBox::OnBoxEndOverlap(class UPrimitiveComponent* Ove
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerBox", "OnBoxEndOverlap"))
+	if (InSDKUtils::CanCall(Func, "MassEnemySpawnerTriggerBox", "OnBoxEndOverlap", SDK_PARMS_SIZE(Params::MassEnemySpawnerTriggerBox_OnBoxEndOverlap, OtherBodyIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10027,7 +10027,7 @@ void UMassEnemySpawnerTriggerBox::OnPlayerEnter(class ACrPlayerControllerBase* P
 
 	Parms.Player = Player;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerEnter"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerEnter", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_OnPlayerEnter, Player)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10053,7 +10053,7 @@ void UMassEnemySpawnerTriggerBox::OnPlayerExit(class ACrPlayerControllerBase* Pl
 
 	Parms.Player = Player;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerExit"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "OnPlayerExit", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_OnPlayerExit, Player)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10077,7 +10077,7 @@ bool UMassEnemySpawnerTriggerBox::GetActivateAiAggroOnEnter() const
 
 	Params::CrAISpawnerTriggerInterface_GetActivateAiAggroOnEnter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetActivateAiAggroOnEnter"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetActivateAiAggroOnEnter", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetActivateAiAggroOnEnter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10103,7 +10103,7 @@ struct FBox UMassEnemySpawnerTriggerBox::GetAsBox() const
 
 	Params::CrAISpawnerTriggerInterface_GetAsBox Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsBox"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsBox", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetAsBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10129,7 +10129,7 @@ struct FSphere UMassEnemySpawnerTriggerBox::GetAsSphere() const
 
 	Params::CrAISpawnerTriggerInterface_GetAsSphere Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsSphere"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetAsSphere", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetAsSphere, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10155,7 +10155,7 @@ EMassEnemySpawnerTriggerType UMassEnemySpawnerTriggerBox::GetTriggerType() const
 
 	Params::CrAISpawnerTriggerInterface_GetTriggerType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetTriggerType"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "GetTriggerType", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_GetTriggerType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10181,7 +10181,7 @@ bool UMassEnemySpawnerTriggerBox::IsSphereShape() const
 
 	Params::CrAISpawnerTriggerInterface_IsSphereShape Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "IsSphereShape"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerTriggerInterface", "IsSphereShape", SDK_PARMS_SIZE(Params::CrAISpawnerTriggerInterface_IsSphereShape, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10209,7 +10209,7 @@ void UMassEnemySpawnerTriggerBox::SetEditorVisibility(bool bIsVisible)
 
 	Parms.bIsVisible = bIsVisible;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerEditorVisibilityInterface", "SetEditorVisibility"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerEditorVisibilityInterface", "SetEditorVisibility", SDK_PARMS_SIZE(Params::CrAISpawnerEditorVisibilityInterface_SetEditorVisibility, bIsVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10235,7 +10235,7 @@ void UMassEnemySpawnPositionComponent::SetEditorVisibility(bool bIsVisible)
 
 	Parms.bIsVisible = bIsVisible;
 
-	if (InSDKUtils::CanCall(Func, "CrAISpawnerEditorVisibilityInterface", "SetEditorVisibility"))
+	if (InSDKUtils::CanCall(Func, "CrAISpawnerEditorVisibilityInterface", "SetEditorVisibility", SDK_PARMS_SIZE(Params::CrAISpawnerEditorVisibilityInterface_SetEditorVisibility, bIsVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10257,7 +10257,7 @@ void UMassEnemySpawnSubsystem::ClearDebugSpawnPreset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemySpawnSubsystem", "ClearDebugSpawnPreset");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemySpawnSubsystem", "ClearDebugSpawnPreset"))
+	if (InSDKUtils::CanCall(Func, "MassEnemySpawnSubsystem", "ClearDebugSpawnPreset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10279,7 +10279,7 @@ void UMassEnemySpawnSubsystem::OnPreSaveStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassEnemySpawnSubsystem", "OnPreSaveStart");
 
-	if (InSDKUtils::CanCall(Func, "MassEnemySpawnSubsystem", "OnPreSaveStart"))
+	if (InSDKUtils::CanCall(Func, "MassEnemySpawnSubsystem", "OnPreSaveStart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10307,7 +10307,7 @@ void ANavLinkGeneratorBox::QueuePcgGeneration(const struct FIntPoint& Request)
 
 	Parms.Request = std::move(Request);
 
-	if (InSDKUtils::CanCall(Func, "NavLinkGeneratorBox", "QueuePcgGeneration"))
+	if (InSDKUtils::CanCall(Func, "NavLinkGeneratorBox", "QueuePcgGeneration", SDK_PARMS_SIZE(Params::NavLinkGeneratorBox_QueuePcgGeneration, Request)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10329,7 +10329,7 @@ void ANavLinkGeneratorBox::StartPcgGeneration()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NavLinkGeneratorBox", "StartPcgGeneration");
 
-	if (InSDKUtils::CanCall(Func, "NavLinkGeneratorBox", "StartPcgGeneration"))
+	if (InSDKUtils::CanCall(Func, "NavLinkGeneratorBox", "StartPcgGeneration", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10355,7 +10355,7 @@ bool ANavLinkGeneratorBox::IsGenerating() const
 
 	Params::NavLinkGeneratorBox_IsGenerating Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavLinkGeneratorBox", "IsGenerating"))
+	if (InSDKUtils::CanCall(Func, "NavLinkGeneratorBox", "IsGenerating", SDK_PARMS_SIZE(Params::NavLinkGeneratorBox_IsGenerating, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

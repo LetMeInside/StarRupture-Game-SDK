@@ -30,7 +30,7 @@ void UCrRichTextBlockHyperlinkDecorator::RichTextBlockClickHyperlinkBP(const cla
 
 	Parms.ID = std::move(ID);
 
-	if (InSDKUtils::CanCall(Func, "CrRichTextBlockHyperlinkDecorator", "RichTextBlockClickHyperlinkBP"))
+	if (InSDKUtils::CanCall(Func, "CrRichTextBlockHyperlinkDecorator", "RichTextBlockClickHyperlinkBP", SDK_PARMS_SIZE(Params::CrRichTextBlockHyperlinkDecorator_RichTextBlockClickHyperlinkBP, ID)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

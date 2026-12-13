@@ -30,7 +30,7 @@ void UGE_CamEffect_Hydration_C::ExecuteUbergraph_GE_CamEffect_Hydration(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Hydration_C", "ExecuteUbergraph_GE_CamEffect_Hydration"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Hydration_C", "ExecuteUbergraph_GE_CamEffect_Hydration", SDK_PARMS_SIZE(Params::GE_CamEffect_Hydration_C_ExecuteUbergraph_GE_CamEffect_Hydration, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Hydration_C::OnAttributeChanged_568A4A4E4958CE7805D8C7A847202
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Hydration_C", "OnAttributeChanged_568A4A4E4958CE7805D8C7A847202D3C"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Hydration_C", "OnAttributeChanged_568A4A4E4958CE7805D8C7A847202D3C", SDK_PARMS_SIZE(Params::GE_CamEffect_Hydration_C_OnAttributeChanged_568A4A4E4958CE7805D8C7A847202D3C, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Hydration_C::OnInitialized(class UAbilitySystemComponent* Abi
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Hydration_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Hydration_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Hydration_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

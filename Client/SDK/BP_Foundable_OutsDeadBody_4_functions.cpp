@@ -28,7 +28,7 @@ bool ABP_Foundable_OutsDeadBody_4_C::OnStorageEmptied()
 
 	Params::BP_Foundable_OutsDeadBody_4_C_OnStorageEmptied Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_4_C", "OnStorageEmptied"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_4_C", "OnStorageEmptied", SDK_PARMS_SIZE(Params::BP_Foundable_OutsDeadBody_4_C_OnStorageEmptied, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Foundable_OutsDeadBody_4_C::UpdateFoundableVisibilityForStorageState(bo
 
 	Parms.BeginPlay = BeginPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_4_C", "UpdateFoundableVisibilityForStorageState"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_4_C", "UpdateFoundableVisibilityForStorageState", SDK_PARMS_SIZE(Params::BP_Foundable_OutsDeadBody_4_C_UpdateFoundableVisibilityForStorageState, BeginPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

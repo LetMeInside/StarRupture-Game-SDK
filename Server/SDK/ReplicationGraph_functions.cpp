@@ -36,7 +36,7 @@ void AReplicationGraphDebugActor::ClientCellInfo(const struct FVector& CellLocat
 	Parms.CellExtent = std::move(CellExtent);
 	Parms.Actors = std::move(Actors);
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ClientCellInfo"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ClientCellInfo", SDK_PARMS_SIZE(Params::ReplicationGraphDebugActor_ClientCellInfo, Actors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ void AReplicationGraphDebugActor::ServerCellInfo()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerCellInfo");
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerCellInfo"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerCellInfo", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ void AReplicationGraphDebugActor::ServerPrintAllActorInfo(const class FString& S
 
 	Parms.Str = std::move(Str);
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerPrintAllActorInfo"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerPrintAllActorInfo", SDK_PARMS_SIZE(Params::ReplicationGraphDebugActor_ServerPrintAllActorInfo, Str)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -108,7 +108,7 @@ void AReplicationGraphDebugActor::ServerPrintCullDistances()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerPrintCullDistances");
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerPrintCullDistances"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerPrintCullDistances", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -136,7 +136,7 @@ void AReplicationGraphDebugActor::ServerSetConditionalActorBreakpoint(class AAct
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetConditionalActorBreakpoint"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetConditionalActorBreakpoint", SDK_PARMS_SIZE(Params::ReplicationGraphDebugActor_ServerSetConditionalActorBreakpoint, Actor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -166,7 +166,7 @@ void AReplicationGraphDebugActor::ServerSetCullDistanceForClass(class UClass* Cl
 	Parms.Class_0 = Class_0;
 	Parms.CullDistance = CullDistance;
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetCullDistanceForClass"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetCullDistanceForClass", SDK_PARMS_SIZE(Params::ReplicationGraphDebugActor_ServerSetCullDistanceForClass, CullDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -196,7 +196,7 @@ void AReplicationGraphDebugActor::ServerSetPeriodFrameForClass(class UClass* Cla
 	Parms.Class_0 = Class_0;
 	Parms.PeriodFrame = PeriodFrame;
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetPeriodFrameForClass"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetPeriodFrameForClass", SDK_PARMS_SIZE(Params::ReplicationGraphDebugActor_ServerSetPeriodFrameForClass, PeriodFrame)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -218,7 +218,7 @@ void AReplicationGraphDebugActor::ServerStartDebugging()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerStartDebugging");
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerStartDebugging"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerStartDebugging", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -240,7 +240,7 @@ void AReplicationGraphDebugActor::ServerStopDebugging()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerStopDebugging");
 
-	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerStopDebugging"))
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerStopDebugging", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

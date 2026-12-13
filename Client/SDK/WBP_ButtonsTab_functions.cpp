@@ -24,7 +24,7 @@ void UWBP_ButtonsTab_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_ButtonsTab_C::ExecuteUbergraph_WBP_ButtonsTab(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "ExecuteUbergraph_WBP_ButtonsTab"))
+	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "ExecuteUbergraph_WBP_ButtonsTab", SDK_PARMS_SIZE(Params::WBP_ButtonsTab_C_ExecuteUbergraph_WBP_ButtonsTab, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void UWBP_ButtonsTab_C::IndexToButton(int32 InButton, class UButton** OutButton)
 
 	Parms.InButton = InButton;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "IndexToButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "IndexToButton", SDK_PARMS_SIZE(Params::WBP_ButtonsTab_C_IndexToButton, OutButton)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ void UWBP_ButtonsTab_C::Set_Alignment(EHorizontalAlignment InAlignment)
 
 	Parms.InAlignment = InAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "Set Alignment"))
+	if (InSDKUtils::CanCall(Func, "WBP_ButtonsTab_C", "Set Alignment", SDK_PARMS_SIZE(Params::WBP_ButtonsTab_C_Set_Alignment, InAlignment)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

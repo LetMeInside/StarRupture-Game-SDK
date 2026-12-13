@@ -24,7 +24,7 @@ void UWBP_MiningBoost_Counter_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_MiningBoost_Counter_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "Destruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "Destruct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_MiningBoost_Counter_C::ExecuteUbergraph_WBP_MiningBoost_Counter(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "ExecuteUbergraph_WBP_MiningBoost_Counter"))
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "ExecuteUbergraph_WBP_MiningBoost_Counter", SDK_PARMS_SIZE(Params::WBP_MiningBoost_Counter_C_ExecuteUbergraph_WBP_MiningBoost_Counter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -75,7 +75,7 @@ void UWBP_MiningBoost_Counter_C::SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counte
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counter"))
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counter", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void UWBP_MiningBoost_Counter_C::UpdateBoostDurationProgressBarRound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBoostDurationProgressBarRound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "UpdateBoostDurationProgressBarRound"))
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "UpdateBoostDurationProgressBarRound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

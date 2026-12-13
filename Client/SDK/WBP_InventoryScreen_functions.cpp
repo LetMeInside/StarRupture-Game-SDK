@@ -30,7 +30,7 @@ void UWBP_InventoryScreen_C::AddAdditionalWidget(class UCrUW_ActivatableWidget* 
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "AddAdditionalWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "AddAdditionalWidget", SDK_PARMS_SIZE(Params::WBP_InventoryScreen_C_AddAdditionalWidget, Widget)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_InventoryScreen_C::AddWidgetToHBox(class UCrUW_ActivatableWidget* Widg
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "AddWidgetToHBox"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "AddWidgetToHBox", SDK_PARMS_SIZE(Params::WBP_InventoryScreen_C_AddWidgetToHBox, Widget)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_InventoryScreen_C::BP_OnDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDeactivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "BP_OnDeactivated"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "BP_OnDeactivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void UWBP_InventoryScreen_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void UWBP_InventoryScreen_C::ExecuteUbergraph_WBP_InventoryScreen(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ExecuteUbergraph_WBP_InventoryScreen"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ExecuteUbergraph_WBP_InventoryScreen", SDK_PARMS_SIZE(Params::WBP_InventoryScreen_C_ExecuteUbergraph_WBP_InventoryScreen, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -125,7 +125,7 @@ void UWBP_InventoryScreen_C::HideInventoryAndReplaceRightWidgets(class UCrUW_Act
 	Parms.Widget = Widget;
 	Parms.Align = Align;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "HideInventoryAndReplaceRightWidgets"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "HideInventoryAndReplaceRightWidgets", SDK_PARMS_SIZE(Params::WBP_InventoryScreen_C_HideInventoryAndReplaceRightWidgets, Align)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -140,7 +140,7 @@ void UWBP_InventoryScreen_C::RemoveLastAddedAdditionalWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveLastAddedAdditionalWidget", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "RemoveLastAddedAdditionalWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "RemoveLastAddedAdditionalWidget", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -163,7 +163,7 @@ void UWBP_InventoryScreen_C::ReplaceInventory(class UCrUW_ActivatableWidget* Wid
 	Parms.Widget = Widget;
 	Parms.Align = Align;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ReplaceInventory"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ReplaceInventory", SDK_PARMS_SIZE(Params::WBP_InventoryScreen_C_ReplaceInventory, Align)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -178,7 +178,7 @@ void UWBP_InventoryScreen_C::ShowInventory()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowInventory", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ShowInventory"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ShowInventory", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -193,7 +193,7 @@ void UWBP_InventoryScreen_C::ShowInventoryAndRemoveRightWidgets()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowInventoryAndRemoveRightWidgets", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ShowInventoryAndRemoveRightWidgets"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryScreen_C", "ShowInventoryAndRemoveRightWidgets", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

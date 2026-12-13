@@ -26,7 +26,7 @@ void AZoneGraphAnnotationTestingActor::Trigger()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphAnnotationTestingActor", "Trigger");
 
-	if (InSDKUtils::CanCall(Func, "ZoneGraphAnnotationTestingActor", "Trigger"))
+	if (InSDKUtils::CanCall(Func, "ZoneGraphAnnotationTestingActor", "Trigger", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void UZoneGraphDisturbanceAnnotationBPLibrary::TriggerDanger(class UObject* Worl
 	Parms.Radius = Radius;
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "ZoneGraphDisturbanceAnnotationBPLibrary", "TriggerDanger"))
+	if (InSDKUtils::CanCall(Func, "ZoneGraphDisturbanceAnnotationBPLibrary", "TriggerDanger", SDK_PARMS_SIZE(Params::ZoneGraphDisturbanceAnnotationBPLibrary_TriggerDanger, Duration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

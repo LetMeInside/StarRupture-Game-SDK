@@ -30,7 +30,7 @@ void UGA_UnequipWeaponForceImmediate_C::ExecuteUbergraph_GA_UnequipWeaponForceIm
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_UnequipWeaponForceImmediate_C", "ExecuteUbergraph_GA_UnequipWeaponForceImmediate"))
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeaponForceImmediate_C", "ExecuteUbergraph_GA_UnequipWeaponForceImmediate", SDK_PARMS_SIZE(Params::GA_UnequipWeaponForceImmediate_C_ExecuteUbergraph_GA_UnequipWeaponForceImmediate, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_UnequipWeaponForceImmediate_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_UnequipWeaponForceImmediate_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeaponForceImmediate_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

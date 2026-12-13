@@ -30,7 +30,7 @@ void ABP_Connector_C::ExecuteUbergraph_BP_Connector(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "ExecuteUbergraph_BP_Connector"))
+	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "ExecuteUbergraph_BP_Connector", SDK_PARMS_SIZE(Params::BP_Connector_C_ExecuteUbergraph_BP_Connector, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ double ABP_Connector_C::GetRampAngle()
 
 	Params::BP_Connector_C_GetRampAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "GetRampAngle"))
+	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "GetRampAngle", SDK_PARMS_SIZE(Params::BP_Connector_C_GetRampAngle, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ bool ABP_Connector_C::IsLadder()
 
 	Params::BP_Connector_C_IsLadder Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "IsLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "IsLadder", SDK_PARMS_SIZE(Params::BP_Connector_C_IsLadder, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ bool ABP_Connector_C::IsRamp()
 
 	Params::BP_Connector_C_IsRamp Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "IsRamp"))
+	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "IsRamp", SDK_PARMS_SIZE(Params::BP_Connector_C_IsRamp, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void ABP_Connector_C::OnSplineReady(class USplineComponent* InSpline)
 
 	Parms.InSpline = InSpline;
 
-	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "OnSplineReady"))
+	if (InSDKUtils::CanCall(Func, "BP_Connector_C", "OnSplineReady", SDK_PARMS_SIZE(Params::BP_Connector_C_OnSplineReady, InSpline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

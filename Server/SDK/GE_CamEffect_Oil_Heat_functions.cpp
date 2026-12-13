@@ -30,7 +30,7 @@ void UGE_CamEffect_Oil_Heat_C::ExecuteUbergraph_GE_CamEffect_Oil_Heat(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Oil_Heat_C", "ExecuteUbergraph_GE_CamEffect_Oil_Heat"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Oil_Heat_C", "ExecuteUbergraph_GE_CamEffect_Oil_Heat", SDK_PARMS_SIZE(Params::GE_CamEffect_Oil_Heat_C_ExecuteUbergraph_GE_CamEffect_Oil_Heat, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Oil_Heat_C::OnAttributeChanged_6285D4F0460E0CE66EC59FBF0D9F2E
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Oil_Heat_C", "OnAttributeChanged_6285D4F0460E0CE66EC59FBF0D9F2E01"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Oil_Heat_C", "OnAttributeChanged_6285D4F0460E0CE66EC59FBF0D9F2E01", SDK_PARMS_SIZE(Params::GE_CamEffect_Oil_Heat_C_OnAttributeChanged_6285D4F0460E0CE66EC59FBF0D9F2E01, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Oil_Heat_C::OnInitialized(class UAbilitySystemComponent* Abil
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Oil_Heat_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Oil_Heat_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Oil_Heat_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

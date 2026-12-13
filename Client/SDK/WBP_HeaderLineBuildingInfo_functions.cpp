@@ -32,7 +32,7 @@ void UWBP_HeaderLineBuildingInfo_C::SetColors(const struct FLinearColor& Highlig
 	Parms.Highlight = std::move(Highlight);
 	Parms.Default = std::move(Default);
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetColors", SDK_PARMS_SIZE(Params::WBP_HeaderLineBuildingInfo_C_SetColors, Default)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UWBP_HeaderLineBuildingInfo_C::SetLinesEnabled(bool Enabled)
 
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetLinesEnabled"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetLinesEnabled", SDK_PARMS_SIZE(Params::WBP_HeaderLineBuildingInfo_C_SetLinesEnabled, Enabled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -68,7 +68,7 @@ void UWBP_HeaderLineBuildingInfo_C::SetNoTransformPolicy()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNoTransformPolicy", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetNoTransformPolicy"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetNoTransformPolicy", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -89,7 +89,7 @@ void UWBP_HeaderLineBuildingInfo_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetTextStyle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetTextStyle", SDK_PARMS_SIZE(Params::WBP_HeaderLineBuildingInfo_C_SetTextStyle, isHighlight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -110,7 +110,7 @@ void UWBP_HeaderLineBuildingInfo_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetTitle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetTitle", SDK_PARMS_SIZE(Params::WBP_HeaderLineBuildingInfo_C_SetTitle, InTitle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -131,7 +131,7 @@ void UWBP_HeaderLineBuildingInfo_C::SetTitleFieldSize(int32 Size)
 
 	Parms.Size = Size;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetTitleFieldSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineBuildingInfo_C", "SetTitleFieldSize", SDK_PARMS_SIZE(Params::WBP_HeaderLineBuildingInfo_C_SetTitleFieldSize, Size)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

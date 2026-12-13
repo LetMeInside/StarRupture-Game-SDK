@@ -30,7 +30,7 @@ bool UMeshConstraintProperties::IsPreventNormalFlipsEnabled() const
 
 	Params::MeshConstraintProperties_IsPreventNormalFlipsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshConstraintProperties", "IsPreventNormalFlipsEnabled"))
+	if (InSDKUtils::CanCall(Func, "MeshConstraintProperties", "IsPreventNormalFlipsEnabled", SDK_PARMS_SIZE(Params::MeshConstraintProperties_IsPreventNormalFlipsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ bool UMeshConstraintProperties::IsPreventTinyTrianglesEnabled() const
 
 	Params::MeshConstraintProperties_IsPreventTinyTrianglesEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshConstraintProperties", "IsPreventTinyTrianglesEnabled"))
+	if (InSDKUtils::CanCall(Func, "MeshConstraintProperties", "IsPreventTinyTrianglesEnabled", SDK_PARMS_SIZE(Params::MeshConstraintProperties_IsPreventTinyTrianglesEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ TArray<class FString> UConvertToPolygonsToolProperties::GetGroupOptionsList()
 
 	Params::ConvertToPolygonsToolProperties_GetGroupOptionsList Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ConvertToPolygonsToolProperties", "GetGroupOptionsList"))
+	if (InSDKUtils::CanCall(Func, "ConvertToPolygonsToolProperties", "GetGroupOptionsList", SDK_PARMS_SIZE(Params::ConvertToPolygonsToolProperties_GetGroupOptionsList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UMeshSculptLayerProperties::AddLayer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSculptLayerProperties", "AddLayer");
 
-	if (InSDKUtils::CanCall(Func, "MeshSculptLayerProperties", "AddLayer"))
+	if (InSDKUtils::CanCall(Func, "MeshSculptLayerProperties", "AddLayer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -132,7 +132,7 @@ void UMeshSculptLayerProperties::RemoveLayer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSculptLayerProperties", "RemoveLayer");
 
-	if (InSDKUtils::CanCall(Func, "MeshSculptLayerProperties", "RemoveLayer"))
+	if (InSDKUtils::CanCall(Func, "MeshSculptLayerProperties", "RemoveLayer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -158,7 +158,7 @@ TArray<class FString> UDisplaceMeshCommonProperties::GetWeightMapsFunc()
 
 	Params::DisplaceMeshCommonProperties_GetWeightMapsFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DisplaceMeshCommonProperties", "GetWeightMapsFunc"))
+	if (InSDKUtils::CanCall(Func, "DisplaceMeshCommonProperties", "GetWeightMapsFunc", SDK_PARMS_SIZE(Params::DisplaceMeshCommonProperties_GetWeightMapsFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ TArray<class FString> USelectiveTessellationProperties::GetMaterialIDsFunc()
 
 	Params::SelectiveTessellationProperties_GetMaterialIDsFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SelectiveTessellationProperties", "GetMaterialIDsFunc"))
+	if (InSDKUtils::CanCall(Func, "SelectiveTessellationProperties", "GetMaterialIDsFunc", SDK_PARMS_SIZE(Params::SelectiveTessellationProperties_GetMaterialIDsFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -214,7 +214,7 @@ const TArray<class FString> UExistingMeshMaterialProperties::GetUVChannelNamesFu
 
 	Params::ExistingMeshMaterialProperties_GetUVChannelNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ExistingMeshMaterialProperties", "GetUVChannelNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "ExistingMeshMaterialProperties", "GetUVChannelNamesFunc", SDK_PARMS_SIZE(Params::ExistingMeshMaterialProperties_GetUVChannelNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -238,7 +238,7 @@ void UDynamicSculptToolActions::DiscardAttributes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("DynamicSculptToolActions", "DiscardAttributes");
 
-	if (InSDKUtils::CanCall(Func, "DynamicSculptToolActions", "DiscardAttributes"))
+	if (InSDKUtils::CanCall(Func, "DynamicSculptToolActions", "DiscardAttributes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -260,7 +260,7 @@ void UPolyEditTopologyProperties::RegenerateExtraCorners()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PolyEditTopologyProperties", "RegenerateExtraCorners");
 
-	if (InSDKUtils::CanCall(Func, "PolyEditTopologyProperties", "RegenerateExtraCorners"))
+	if (InSDKUtils::CanCall(Func, "PolyEditTopologyProperties", "RegenerateExtraCorners", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -282,7 +282,7 @@ void UEditMeshPolygonsToolActions::Bevel()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Bevel");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Bevel"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Bevel", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -304,7 +304,7 @@ void UEditMeshPolygonsToolActions::CutFaces()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "CutFaces");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "CutFaces"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "CutFaces", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ void UEditMeshPolygonsToolActions::Decompose()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Decompose");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Decompose"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Decompose", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -348,7 +348,7 @@ void UEditMeshPolygonsToolActions::Delete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Delete");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Delete"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Delete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ void UEditMeshPolygonsToolActions::Disconnect()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Disconnect");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Disconnect"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Disconnect", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -392,7 +392,7 @@ void UEditMeshPolygonsToolActions::Duplicate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Duplicate");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Duplicate"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Duplicate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -414,7 +414,7 @@ void UEditMeshPolygonsToolActions::Extrude()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Extrude");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Extrude"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Extrude", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -436,7 +436,7 @@ void UEditMeshPolygonsToolActions::Flip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Flip");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Flip"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Flip", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -458,7 +458,7 @@ void UEditMeshPolygonsToolActions::InsertEdge()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "InsertEdge");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "InsertEdge"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "InsertEdge", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -480,7 +480,7 @@ void UEditMeshPolygonsToolActions::InsertEdgeLoop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "InsertEdgeLoop");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "InsertEdgeLoop"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "InsertEdgeLoop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -502,7 +502,7 @@ void UEditMeshPolygonsToolActions::Inset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Inset");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Inset"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Inset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -524,7 +524,7 @@ void UEditMeshPolygonsToolActions::Merge()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Merge");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Merge"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Merge", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -546,7 +546,7 @@ void UEditMeshPolygonsToolActions::Offset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Offset");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Offset"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Offset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -568,7 +568,7 @@ void UEditMeshPolygonsToolActions::Outset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Outset");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Outset"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Outset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -590,7 +590,7 @@ void UEditMeshPolygonsToolActions::PushPull()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "PushPull");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "PushPull"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "PushPull", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -612,7 +612,7 @@ void UEditMeshPolygonsToolActions::RecalcNormals()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "RecalcNormals");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "RecalcNormals"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "RecalcNormals", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -634,7 +634,7 @@ void UEditMeshPolygonsToolActions::Retriangulate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "Retriangulate");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Retriangulate"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "Retriangulate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -656,7 +656,7 @@ void UEditMeshPolygonsToolActions::SimplifyByGroups()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions", "SimplifyByGroups");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "SimplifyByGroups"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions", "SimplifyByGroups", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -678,7 +678,7 @@ void UEditMeshPolygonsToolActions_Triangles::CutFaces()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "CutFaces");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "CutFaces"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "CutFaces", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -700,7 +700,7 @@ void UEditMeshPolygonsToolActions_Triangles::Delete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Delete");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Delete"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Delete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -722,7 +722,7 @@ void UEditMeshPolygonsToolActions_Triangles::Disconnect()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Disconnect");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Disconnect"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Disconnect", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -744,7 +744,7 @@ void UEditMeshPolygonsToolActions_Triangles::Duplicate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Duplicate");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Duplicate"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Duplicate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -766,7 +766,7 @@ void UEditMeshPolygonsToolActions_Triangles::Extrude()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Extrude");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Extrude"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Extrude", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -788,7 +788,7 @@ void UEditMeshPolygonsToolActions_Triangles::Flip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Flip");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Flip"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Flip", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -810,7 +810,7 @@ void UEditMeshPolygonsToolActions_Triangles::Inset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Inset");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Inset"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Inset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -832,7 +832,7 @@ void UEditMeshPolygonsToolActions_Triangles::Offset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Offset");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Offset"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Offset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -854,7 +854,7 @@ void UEditMeshPolygonsToolActions_Triangles::Outset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Outset");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Outset"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Outset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -876,7 +876,7 @@ void UEditMeshPolygonsToolActions_Triangles::Poke()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "Poke");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Poke"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "Poke", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -898,7 +898,7 @@ void UEditMeshPolygonsToolActions_Triangles::PushPull()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "PushPull");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "PushPull"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "PushPull", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -920,7 +920,7 @@ void UEditMeshPolygonsToolActions_Triangles::RecalcNormals()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolActions_Triangles", "RecalcNormals");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "RecalcNormals"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolActions_Triangles", "RecalcNormals", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -942,7 +942,7 @@ void UEditMeshPolygonsToolUVActions::PlanarProjection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolUVActions", "PlanarProjection");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolUVActions", "PlanarProjection"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolUVActions", "PlanarProjection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -964,7 +964,7 @@ void UEditMeshPolygonsToolEdgeActions::Bevel()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Bevel");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Bevel"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Bevel", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -986,7 +986,7 @@ void UEditMeshPolygonsToolEdgeActions::Bridge()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Bridge");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Bridge"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Bridge", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1008,7 +1008,7 @@ void UEditMeshPolygonsToolEdgeActions::Collapse()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Collapse");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Collapse"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Collapse", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1030,7 +1030,7 @@ void UEditMeshPolygonsToolEdgeActions::DeleteEdge()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "DeleteEdge");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "DeleteEdge"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "DeleteEdge", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1052,7 +1052,7 @@ void UEditMeshPolygonsToolEdgeActions::Extrude()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Extrude");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Extrude"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Extrude", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1074,7 +1074,7 @@ void UEditMeshPolygonsToolEdgeActions::FillHole()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "FillHole");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "FillHole"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "FillHole", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1096,7 +1096,7 @@ void UEditMeshPolygonsToolEdgeActions::Simplify()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Simplify");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Simplify"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Simplify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1118,7 +1118,7 @@ void UEditMeshPolygonsToolEdgeActions::Straighten()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Straighten");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Straighten"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Straighten", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1140,7 +1140,7 @@ void UEditMeshPolygonsToolEdgeActions::Weld()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "Weld");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Weld"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "Weld", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1162,7 +1162,7 @@ void UEditMeshPolygonsToolEdgeActions::WeldCentered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions", "WeldCentered");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "WeldCentered"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions", "WeldCentered", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1184,7 +1184,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::Bridge()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "Bridge");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Bridge"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Bridge", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1206,7 +1206,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::Collapse()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "Collapse");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Collapse"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Collapse", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1228,7 +1228,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::Extrude()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "Extrude");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Extrude"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Extrude", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1250,7 +1250,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::FillHole()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "FillHole");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "FillHole"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "FillHole", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1272,7 +1272,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::Flip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "Flip");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Flip"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Flip", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1294,7 +1294,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::Split()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "Split");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Split"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Split", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1316,7 +1316,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::Weld()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "Weld");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Weld"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "Weld", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1338,7 +1338,7 @@ void UEditMeshPolygonsToolEdgeActions_Triangles::WeldCentered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditMeshPolygonsToolEdgeActions_Triangles", "WeldCentered");
 
-	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "WeldCentered"))
+	if (InSDKUtils::CanCall(Func, "EditMeshPolygonsToolEdgeActions_Triangles", "WeldCentered", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1360,7 +1360,7 @@ void UHoleFillToolActions::Clear()
 	if (Func == nullptr)
 		Func = Class->GetFunction("HoleFillToolActions", "Clear");
 
-	if (InSDKUtils::CanCall(Func, "HoleFillToolActions", "Clear"))
+	if (InSDKUtils::CanCall(Func, "HoleFillToolActions", "Clear", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1382,7 +1382,7 @@ void UHoleFillToolActions::SelectAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("HoleFillToolActions", "SelectAll");
 
-	if (InSDKUtils::CanCall(Func, "HoleFillToolActions", "SelectAll"))
+	if (InSDKUtils::CanCall(Func, "HoleFillToolActions", "SelectAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1404,7 +1404,7 @@ void ULatticeDeformerToolProperties::ClearConstraints()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LatticeDeformerToolProperties", "ClearConstraints");
 
-	if (InSDKUtils::CanCall(Func, "LatticeDeformerToolProperties", "ClearConstraints"))
+	if (InSDKUtils::CanCall(Func, "LatticeDeformerToolProperties", "ClearConstraints", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1426,7 +1426,7 @@ void ULatticeDeformerToolProperties::Constrain()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LatticeDeformerToolProperties", "Constrain");
 
-	if (InSDKUtils::CanCall(Func, "LatticeDeformerToolProperties", "Constrain"))
+	if (InSDKUtils::CanCall(Func, "LatticeDeformerToolProperties", "Constrain", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1452,7 +1452,7 @@ const TArray<class FString> UMeshAttributePaintToolProperties::GetAttributeNames
 
 	Params::MeshAttributePaintToolProperties_GetAttributeNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshAttributePaintToolProperties", "GetAttributeNames"))
+	if (InSDKUtils::CanCall(Func, "MeshAttributePaintToolProperties", "GetAttributeNames", SDK_PARMS_SIZE(Params::MeshAttributePaintToolProperties_GetAttributeNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1480,7 +1480,7 @@ const TArray<class FString> UMeshUVChannelProperties::GetUVChannelNamesFunc() co
 
 	Params::MeshUVChannelProperties_GetUVChannelNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshUVChannelProperties", "GetUVChannelNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "MeshUVChannelProperties", "GetUVChannelNamesFunc", SDK_PARMS_SIZE(Params::MeshUVChannelProperties_GetUVChannelNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1504,7 +1504,7 @@ void UMeshGroupPaintToolFreezeActions::ClearAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "ClearAll");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "ClearAll"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "ClearAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1526,7 +1526,7 @@ void UMeshGroupPaintToolFreezeActions::ClearCurrent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "ClearCurrent");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "ClearCurrent"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "ClearCurrent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1548,7 +1548,7 @@ void UMeshGroupPaintToolFreezeActions::FloodFillCurrent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "FloodFillCurrent");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "FloodFillCurrent"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "FloodFillCurrent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1570,7 +1570,7 @@ void UMeshGroupPaintToolFreezeActions::FreezeCurrent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "FreezeCurrent");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "FreezeCurrent"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "FreezeCurrent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1592,7 +1592,7 @@ void UMeshGroupPaintToolFreezeActions::FreezeOthers()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "FreezeOthers");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "FreezeOthers"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "FreezeOthers", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1614,7 +1614,7 @@ void UMeshGroupPaintToolFreezeActions::GrowCurrent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "GrowCurrent");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "GrowCurrent"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "GrowCurrent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1636,7 +1636,7 @@ void UMeshGroupPaintToolFreezeActions::ShrinkCurrent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "ShrinkCurrent");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "ShrinkCurrent"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "ShrinkCurrent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1658,7 +1658,7 @@ void UMeshGroupPaintToolFreezeActions::UnfreezeAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshGroupPaintToolFreezeActions", "UnfreezeAll");
 
-	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "UnfreezeAll"))
+	if (InSDKUtils::CanCall(Func, "MeshGroupPaintToolFreezeActions", "UnfreezeAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1680,7 +1680,7 @@ void UMeshSpaceDeformerToolActionPropertySet::ShiftToCenter()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshSpaceDeformerToolActionPropertySet", "ShiftToCenter");
 
-	if (InSDKUtils::CanCall(Func, "MeshSpaceDeformerToolActionPropertySet", "ShiftToCenter"))
+	if (InSDKUtils::CanCall(Func, "MeshSpaceDeformerToolActionPropertySet", "ShiftToCenter", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1702,7 +1702,7 @@ void UMeshVertexPaintToolQuickActions::EraseAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshVertexPaintToolQuickActions", "EraseAll");
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "EraseAll"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "EraseAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1724,7 +1724,7 @@ void UMeshVertexPaintToolQuickActions::FillBlack()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshVertexPaintToolQuickActions", "FillBlack");
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "FillBlack"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "FillBlack", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1746,7 +1746,7 @@ void UMeshVertexPaintToolQuickActions::FillWhite()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshVertexPaintToolQuickActions", "FillWhite");
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "FillWhite"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "FillWhite", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1768,7 +1768,7 @@ void UMeshVertexPaintToolQuickActions::PaintAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshVertexPaintToolQuickActions", "PaintAll");
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "PaintAll"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolQuickActions", "PaintAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1790,7 +1790,7 @@ void UMeshVertexPaintToolUtilityActions::ApplySelectedOperation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshVertexPaintToolUtilityActions", "ApplySelectedOperation");
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolUtilityActions", "ApplySelectedOperation"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolUtilityActions", "ApplySelectedOperation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1816,7 +1816,7 @@ TArray<class FString> UMeshVertexPaintToolUtilityActions::GetWeightMapsFunc()
 
 	Params::MeshVertexPaintToolUtilityActions_GetWeightMapsFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolUtilityActions", "GetWeightMapsFunc"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolUtilityActions", "GetWeightMapsFunc", SDK_PARMS_SIZE(Params::MeshVertexPaintToolUtilityActions_GetWeightMapsFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1844,7 +1844,7 @@ const TArray<class FString> UMeshVertexPaintToolUtilityActions::GetLODNamesFunc(
 
 	Params::MeshVertexPaintToolUtilityActions_GetLODNamesFunc Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolUtilityActions", "GetLODNamesFunc"))
+	if (InSDKUtils::CanCall(Func, "MeshVertexPaintToolUtilityActions", "GetLODNamesFunc", SDK_PARMS_SIZE(Params::MeshVertexPaintToolUtilityActions_GetLODNamesFunc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1868,7 +1868,7 @@ void UUVProjectionToolEditActions::AutoFit()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UVProjectionToolEditActions", "AutoFit");
 
-	if (InSDKUtils::CanCall(Func, "UVProjectionToolEditActions", "AutoFit"))
+	if (InSDKUtils::CanCall(Func, "UVProjectionToolEditActions", "AutoFit", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1890,7 +1890,7 @@ void UUVProjectionToolEditActions::AutoFitAlign()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UVProjectionToolEditActions", "AutoFitAlign");
 
-	if (InSDKUtils::CanCall(Func, "UVProjectionToolEditActions", "AutoFitAlign"))
+	if (InSDKUtils::CanCall(Func, "UVProjectionToolEditActions", "AutoFitAlign", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1912,7 +1912,7 @@ void UUVProjectionToolEditActions::Reset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UVProjectionToolEditActions", "Reset");
 
-	if (InSDKUtils::CanCall(Func, "UVProjectionToolEditActions", "Reset"))
+	if (InSDKUtils::CanCall(Func, "UVProjectionToolEditActions", "Reset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

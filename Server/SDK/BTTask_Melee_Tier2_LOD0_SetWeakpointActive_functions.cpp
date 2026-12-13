@@ -32,7 +32,7 @@ void UBTTask_Melee_Tier2_LOD0_SetWeakpointActive_C::ReceiveExecuteAI(class AAICo
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier2_LOD0_SetWeakpointActive_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier2_LOD0_SetWeakpointActive_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Melee_Tier2_LOD0_SetWeakpointActive_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Melee_Tier2_LOD0_SetWeakpointActive_C::ExecuteUbergraph_BTTask_Mele
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier2_LOD0_SetWeakpointActive_C", "ExecuteUbergraph_BTTask_Melee_Tier2_LOD0_SetWeakpointActive"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier2_LOD0_SetWeakpointActive_C", "ExecuteUbergraph_BTTask_Melee_Tier2_LOD0_SetWeakpointActive", SDK_PARMS_SIZE(Params::BTTask_Melee_Tier2_LOD0_SetWeakpointActive_C_ExecuteUbergraph_BTTask_Melee_Tier2_LOD0_SetWeakpointActive, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

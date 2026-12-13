@@ -28,7 +28,7 @@ struct FTransform IMovieSceneTransformOrigin::BP_GetTransformOrigin() const
 
 	Params::MovieSceneTransformOrigin_BP_GetTransformOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneTransformOrigin", "BP_GetTransformOrigin"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneTransformOrigin", "BP_GetTransformOrigin", SDK_PARMS_SIZE(Params::MovieSceneTransformOrigin_BP_GetTransformOrigin, ReturnValue)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -54,7 +54,7 @@ float UMovieSceneFadeTrackTestLibrary::GetManualFadeAmount(class APlayerCameraMa
 
 	Parms.PlayerCameraManager = PlayerCameraManager;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneFadeTrackTestLibrary", "GetManualFadeAmount"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneFadeTrackTestLibrary", "GetManualFadeAmount", SDK_PARMS_SIZE(Params::MovieSceneFadeTrackTestLibrary_GetManualFadeAmount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -84,7 +84,7 @@ void UMovieSceneReplaceableActorBinding_BPBase::BP_InitReplaceableBinding(class 
 	Parms.SourceObject = SourceObject;
 	Parms.OwnerMovieScene = OwnerMovieScene;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneReplaceableActorBinding_BPBase", "BP_InitReplaceableBinding"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneReplaceableActorBinding_BPBase", "BP_InitReplaceableBinding", SDK_PARMS_SIZE(Params::MovieSceneReplaceableActorBinding_BPBase_BP_InitReplaceableBinding, OwnerMovieScene)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -111,7 +111,7 @@ struct FMovieSceneBindingResolveResult UMovieSceneReplaceableActorBinding_BPBase
 
 	Parms.ResolveContext = std::move(ResolveContext);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneReplaceableActorBinding_BPBase", "BP_ResolveRuntimeBinding"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneReplaceableActorBinding_BPBase", "BP_ResolveRuntimeBinding", SDK_PARMS_SIZE(Params::MovieSceneReplaceableActorBinding_BPBase_BP_ResolveRuntimeBinding, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ bool UMovieSceneReplaceableActorBinding_BPBase::BP_SupportsBindingCreationFromOb
 
 	Parms.SourceObject = SourceObject;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneReplaceableActorBinding_BPBase", "BP_SupportsBindingCreationFromObject"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneReplaceableActorBinding_BPBase", "BP_SupportsBindingCreationFromObject", SDK_PARMS_SIZE(Params::MovieSceneReplaceableActorBinding_BPBase_BP_SupportsBindingCreationFromObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -165,7 +165,7 @@ void UMovieScene3DConstraintSection::SetConstraintBindingID(const struct FMovieS
 
 	Parms.InConstraintBindingID = std::move(InConstraintBindingID);
 
-	if (InSDKUtils::CanCall(Func, "MovieScene3DConstraintSection", "SetConstraintBindingID"))
+	if (InSDKUtils::CanCall(Func, "MovieScene3DConstraintSection", "SetConstraintBindingID", SDK_PARMS_SIZE(Params::MovieScene3DConstraintSection_SetConstraintBindingID, InConstraintBindingID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -191,7 +191,7 @@ const struct FMovieSceneObjectBindingID UMovieScene3DConstraintSection::GetConst
 
 	Params::MovieScene3DConstraintSection_GetConstraintBindingID Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieScene3DConstraintSection", "GetConstraintBindingID"))
+	if (InSDKUtils::CanCall(Func, "MovieScene3DConstraintSection", "GetConstraintBindingID", SDK_PARMS_SIZE(Params::MovieScene3DConstraintSection_GetConstraintBindingID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -221,7 +221,7 @@ void UMovieSceneAudioSection::SetAttenuationSettings(class USoundAttenuation* In
 
 	Parms.InAttenuationSettings = InAttenuationSettings;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetAttenuationSettings"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetAttenuationSettings", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_SetAttenuationSettings, InAttenuationSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -249,7 +249,7 @@ void UMovieSceneAudioSection::SetLooping(bool bInLooping)
 
 	Parms.bInLooping = bInLooping;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetLooping"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetLooping", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_SetLooping, bInLooping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -277,7 +277,7 @@ void UMovieSceneAudioSection::SetOverrideAttenuation(bool bInOverrideAttenuation
 
 	Parms.bInOverrideAttenuation = bInOverrideAttenuation;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetOverrideAttenuation"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetOverrideAttenuation", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_SetOverrideAttenuation, bInOverrideAttenuation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -305,7 +305,7 @@ void UMovieSceneAudioSection::SetSound(class USoundBase* InSound)
 
 	Parms.InSound = InSound;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetSound"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetSound", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_SetSound, InSound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -333,7 +333,7 @@ void UMovieSceneAudioSection::SetStartOffset(const struct FFrameNumber& InStartO
 
 	Parms.InStartOffset = std::move(InStartOffset);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetStartOffset"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetStartOffset", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_SetStartOffset, InStartOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -361,7 +361,7 @@ void UMovieSceneAudioSection::SetSuppressSubtitles(bool bInSuppressSubtitles)
 
 	Parms.bInSuppressSubtitles = bInSuppressSubtitles;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetSuppressSubtitles"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "SetSuppressSubtitles", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_SetSuppressSubtitles, bInSuppressSubtitles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -387,7 +387,7 @@ class USoundAttenuation* UMovieSceneAudioSection::GetAttenuationSettings() const
 
 	Params::MovieSceneAudioSection_GetAttenuationSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetAttenuationSettings"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetAttenuationSettings", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetAttenuationSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -415,7 +415,7 @@ bool UMovieSceneAudioSection::GetLooping() const
 
 	Params::MovieSceneAudioSection_GetLooping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetLooping"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetLooping", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetLooping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -443,7 +443,7 @@ bool UMovieSceneAudioSection::GetOverrideAttenuation() const
 
 	Params::MovieSceneAudioSection_GetOverrideAttenuation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetOverrideAttenuation"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetOverrideAttenuation", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetOverrideAttenuation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -471,7 +471,7 @@ class USoundBase* UMovieSceneAudioSection::GetPlaybackSound() const
 
 	Params::MovieSceneAudioSection_GetPlaybackSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetPlaybackSound"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetPlaybackSound", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetPlaybackSound, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -499,7 +499,7 @@ class USoundBase* UMovieSceneAudioSection::GetSound() const
 
 	Params::MovieSceneAudioSection_GetSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetSound"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetSound", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetSound, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -527,7 +527,7 @@ struct FFrameNumber UMovieSceneAudioSection::GetStartOffset() const
 
 	Params::MovieSceneAudioSection_GetStartOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetStartOffset"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetStartOffset", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetStartOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -555,7 +555,7 @@ bool UMovieSceneAudioSection::GetSuppressSubtitles() const
 
 	Params::MovieSceneAudioSection_GetSuppressSubtitles Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetSuppressSubtitles"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAudioSection", "GetSuppressSubtitles", SDK_PARMS_SIZE(Params::MovieSceneAudioSection_GetSuppressSubtitles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -585,7 +585,7 @@ void UMovieSceneCameraCutSection::SetCameraBindingID(const struct FMovieSceneObj
 
 	Parms.InCameraBindingID = std::move(InCameraBindingID);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCameraCutSection", "SetCameraBindingID"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCameraCutSection", "SetCameraBindingID", SDK_PARMS_SIZE(Params::MovieSceneCameraCutSection_SetCameraBindingID, InCameraBindingID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -611,7 +611,7 @@ const struct FMovieSceneObjectBindingID UMovieSceneCameraCutSection::GetCameraBi
 
 	Params::MovieSceneCameraCutSection_GetCameraBindingID Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCameraCutSection", "GetCameraBindingID"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCameraCutSection", "GetCameraBindingID", SDK_PARMS_SIZE(Params::MovieSceneCameraCutSection_GetCameraBindingID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -641,7 +641,7 @@ void UMovieSceneSkeletalAnimationTrack::SetSwapRootBone(ESwapRootBone InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSkeletalAnimationTrack", "SetSwapRootBone"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSkeletalAnimationTrack", "SetSwapRootBone", SDK_PARMS_SIZE(Params::MovieSceneSkeletalAnimationTrack_SetSwapRootBone, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -667,7 +667,7 @@ ESwapRootBone UMovieSceneSkeletalAnimationTrack::GetSwapRootBone() const
 
 	Params::MovieSceneSkeletalAnimationTrack_GetSwapRootBone Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneSkeletalAnimationTrack", "GetSwapRootBone"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneSkeletalAnimationTrack", "GetSwapRootBone", SDK_PARMS_SIZE(Params::MovieSceneSkeletalAnimationTrack_GetSwapRootBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -697,7 +697,7 @@ void UMovieSceneCinematicShotSection::SetShotDisplayName(const class FString& In
 
 	Parms.InShotDisplayName = std::move(InShotDisplayName);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCinematicShotSection", "SetShotDisplayName"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCinematicShotSection", "SetShotDisplayName", SDK_PARMS_SIZE(Params::MovieSceneCinematicShotSection_SetShotDisplayName, InShotDisplayName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -723,7 +723,7 @@ class FString UMovieSceneCinematicShotSection::GetShotDisplayName() const
 
 	Params::MovieSceneCinematicShotSection_GetShotDisplayName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCinematicShotSection", "GetShotDisplayName"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCinematicShotSection", "GetShotDisplayName", SDK_PARMS_SIZE(Params::MovieSceneCinematicShotSection_GetShotDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -763,7 +763,7 @@ void UMovieSceneComponentMaterialParameterSection::AddColorParameterKey(const st
 	Parms.InAssetName = std::move(InAssetName);
 	Parms.InChannelNames = std::move(InChannelNames);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "AddColorParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "AddColorParameterKey", SDK_PARMS_SIZE(Params::MovieSceneComponentMaterialParameterSection_AddColorParameterKey, InChannelNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -799,7 +799,7 @@ void UMovieSceneComponentMaterialParameterSection::AddScalarParameterKey(const s
 	Parms.InLayerName = std::move(InLayerName);
 	Parms.InAssetName = std::move(InAssetName);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "AddScalarParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "AddScalarParameterKey", SDK_PARMS_SIZE(Params::MovieSceneComponentMaterialParameterSection_AddScalarParameterKey, InAssetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -828,7 +828,7 @@ bool UMovieSceneComponentMaterialParameterSection::RemoveColorParameter(const st
 
 	Parms.InParameterInfo = std::move(InParameterInfo);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "RemoveColorParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "RemoveColorParameter", SDK_PARMS_SIZE(Params::MovieSceneComponentMaterialParameterSection_RemoveColorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -859,7 +859,7 @@ bool UMovieSceneComponentMaterialParameterSection::RemoveScalarParameter(const s
 
 	Parms.InParameterInfo = std::move(InParameterInfo);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "RemoveScalarParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneComponentMaterialParameterSection", "RemoveScalarParameter", SDK_PARMS_SIZE(Params::MovieSceneComponentMaterialParameterSection_RemoveScalarParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -893,7 +893,7 @@ void UMovieSceneParameterSection::AddBoolParameterKey(class FName InParameterNam
 	Parms.InTime = std::move(InTime);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddBoolParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddBoolParameterKey", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_AddBoolParameterKey, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -925,7 +925,7 @@ void UMovieSceneParameterSection::AddColorParameterKey(class FName InParameterNa
 	Parms.InTime = std::move(InTime);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddColorParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddColorParameterKey", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_AddColorParameterKey, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -957,7 +957,7 @@ void UMovieSceneParameterSection::AddScalarParameterKey(class FName InParameterN
 	Parms.InTime = std::move(InTime);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddScalarParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddScalarParameterKey", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_AddScalarParameterKey, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -989,7 +989,7 @@ void UMovieSceneParameterSection::AddTransformParameterKey(class FName InParamet
 	Parms.InTime = std::move(InTime);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddTransformParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddTransformParameterKey", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_AddTransformParameterKey, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1021,7 +1021,7 @@ void UMovieSceneParameterSection::AddVector2DParameterKey(class FName InParamete
 	Parms.InTime = std::move(InTime);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddVector2DParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddVector2DParameterKey", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_AddVector2DParameterKey, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1053,7 +1053,7 @@ void UMovieSceneParameterSection::AddVectorParameterKey(class FName InParameterN
 	Parms.InTime = std::move(InTime);
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddVectorParameterKey"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "AddVectorParameterKey", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_AddVectorParameterKey, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1082,7 +1082,7 @@ bool UMovieSceneParameterSection::RemoveBoolParameter(class FName InParameterNam
 
 	Parms.InParameterName = InParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveBoolParameter", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_RemoveBoolParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1113,7 +1113,7 @@ bool UMovieSceneParameterSection::RemoveColorParameter(class FName InParameterNa
 
 	Parms.InParameterName = InParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveColorParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveColorParameter", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_RemoveColorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1144,7 +1144,7 @@ bool UMovieSceneParameterSection::RemoveScalarParameter(class FName InParameterN
 
 	Parms.InParameterName = InParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveScalarParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveScalarParameter", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_RemoveScalarParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1175,7 +1175,7 @@ bool UMovieSceneParameterSection::RemoveTransformParameter(class FName InParamet
 
 	Parms.InParameterName = InParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveTransformParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveTransformParameter", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_RemoveTransformParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1206,7 +1206,7 @@ bool UMovieSceneParameterSection::RemoveVector2DParameter(class FName InParamete
 
 	Parms.InParameterName = InParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveVector2DParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveVector2DParameter", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_RemoveVector2DParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1237,7 +1237,7 @@ bool UMovieSceneParameterSection::RemoveVectorParameter(class FName InParameterN
 
 	Parms.InParameterName = InParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveVectorParameter"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "RemoveVectorParameter", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_RemoveVectorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1265,7 +1265,7 @@ void UMovieSceneParameterSection::GetParameterNames(TSet<class FName>* Parameter
 
 	Params::MovieSceneParameterSection_GetParameterNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "GetParameterNames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneParameterSection", "GetParameterNames", SDK_PARMS_SIZE(Params::MovieSceneParameterSection_GetParameterNames, ParameterNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1296,7 +1296,7 @@ void UMovieSceneCVarSection::SetFromString(const class FString& InString)
 
 	Parms.InString = std::move(InString);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCVarSection", "SetFromString"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCVarSection", "SetFromString", SDK_PARMS_SIZE(Params::MovieSceneCVarSection_SetFromString, InString)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1322,7 +1322,7 @@ class FString UMovieSceneCVarSection::GetString() const
 
 	Params::MovieSceneCVarSection_GetString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneCVarSection", "GetString"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneCVarSection", "GetString", SDK_PARMS_SIZE(Params::MovieSceneCVarSection_GetString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1352,7 +1352,7 @@ void UMovieSceneDataLayerSection::SetDataLayerAssets(const TArray<class UDataLay
 
 	Parms.InDataLayerAssets = std::move(InDataLayerAssets);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetDataLayerAssets"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetDataLayerAssets", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_SetDataLayerAssets, InDataLayerAssets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1380,7 +1380,7 @@ void UMovieSceneDataLayerSection::SetDesiredState(EDataLayerRuntimeState InDesir
 
 	Parms.InDesiredState = InDesiredState;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetDesiredState"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetDesiredState", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_SetDesiredState, InDesiredState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1408,7 +1408,7 @@ void UMovieSceneDataLayerSection::SetFlushOnActivated(bool bFlushOnActivated_0)
 
 	Parms.bFlushOnActivated_0 = bFlushOnActivated_0;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetFlushOnActivated"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetFlushOnActivated", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_SetFlushOnActivated, bFlushOnActivated_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1436,7 +1436,7 @@ void UMovieSceneDataLayerSection::SetFlushOnUnload(bool bFlushOnUnload_0)
 
 	Parms.bFlushOnUnload_0 = bFlushOnUnload_0;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetFlushOnUnload"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetFlushOnUnload", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_SetFlushOnUnload, bFlushOnUnload_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1464,7 +1464,7 @@ void UMovieSceneDataLayerSection::SetPrerollState(EDataLayerRuntimeState InPrero
 
 	Parms.InPrerollState = InPrerollState;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetPrerollState"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "SetPrerollState", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_SetPrerollState, InPrerollState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1490,7 +1490,7 @@ const TArray<class UDataLayerAsset*> UMovieSceneDataLayerSection::GetDataLayerAs
 
 	Params::MovieSceneDataLayerSection_GetDataLayerAssets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetDataLayerAssets"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetDataLayerAssets", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_GetDataLayerAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1518,7 +1518,7 @@ EDataLayerRuntimeState UMovieSceneDataLayerSection::GetDesiredState() const
 
 	Params::MovieSceneDataLayerSection_GetDesiredState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetDesiredState"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetDesiredState", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_GetDesiredState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1546,7 +1546,7 @@ bool UMovieSceneDataLayerSection::GetFlushOnActivated() const
 
 	Params::MovieSceneDataLayerSection_GetFlushOnActivated Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetFlushOnActivated"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetFlushOnActivated", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_GetFlushOnActivated, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1574,7 +1574,7 @@ bool UMovieSceneDataLayerSection::GetFlushOnUnload() const
 
 	Params::MovieSceneDataLayerSection_GetFlushOnUnload Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetFlushOnUnload"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetFlushOnUnload", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_GetFlushOnUnload, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1602,7 +1602,7 @@ EDataLayerRuntimeState UMovieSceneDataLayerSection::GetPrerollState() const
 
 	Params::MovieSceneDataLayerSection_GetPrerollState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetPrerollState"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "GetPrerollState", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_GetPrerollState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1630,7 +1630,7 @@ bool UMovieSceneDataLayerSection::HasPreRoll() const
 
 	Params::MovieSceneDataLayerSection_HasPreRoll Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "HasPreRoll"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneDataLayerSection", "HasPreRoll", SDK_PARMS_SIZE(Params::MovieSceneDataLayerSection_HasPreRoll, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1660,7 +1660,7 @@ void UMovieSceneLevelVisibilitySection::SetLevelNames(const TArray<class FName>&
 
 	Parms.InLevelNames = std::move(InLevelNames);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "SetLevelNames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "SetLevelNames", SDK_PARMS_SIZE(Params::MovieSceneLevelVisibilitySection_SetLevelNames, InLevelNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1688,7 +1688,7 @@ void UMovieSceneLevelVisibilitySection::SetVisibility(ELevelVisibility InVisibil
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "SetVisibility"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "SetVisibility", SDK_PARMS_SIZE(Params::MovieSceneLevelVisibilitySection_SetVisibility, InVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1714,7 +1714,7 @@ const TArray<class FName> UMovieSceneLevelVisibilitySection::GetLevelNames() con
 
 	Params::MovieSceneLevelVisibilitySection_GetLevelNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "GetLevelNames"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "GetLevelNames", SDK_PARMS_SIZE(Params::MovieSceneLevelVisibilitySection_GetLevelNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1742,7 +1742,7 @@ ELevelVisibility UMovieSceneLevelVisibilitySection::GetVisibility() const
 
 	Params::MovieSceneLevelVisibilitySection_GetVisibility Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "GetVisibility"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneLevelVisibilitySection", "GetVisibility", SDK_PARMS_SIZE(Params::MovieSceneLevelVisibilitySection_GetVisibility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1777,7 +1777,7 @@ class UMovieSceneAsyncAction_SequencePrediction* UMovieSceneAsyncAction_Sequence
 	Parms.TargetComponent = TargetComponent;
 	Parms.FrameTime = std::move(FrameTime);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictLocalTransformAtFrame"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictLocalTransformAtFrame", SDK_PARMS_SIZE(Params::MovieSceneAsyncAction_SequencePrediction_PredictLocalTransformAtFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1812,7 +1812,7 @@ class UMovieSceneAsyncAction_SequencePrediction* UMovieSceneAsyncAction_Sequence
 	Parms.TargetComponent = TargetComponent;
 	Parms.TimeInSeconds = TimeInSeconds;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictLocalTransformAtTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictLocalTransformAtTime", SDK_PARMS_SIZE(Params::MovieSceneAsyncAction_SequencePrediction_PredictLocalTransformAtTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1847,7 +1847,7 @@ class UMovieSceneAsyncAction_SequencePrediction* UMovieSceneAsyncAction_Sequence
 	Parms.TargetComponent = TargetComponent;
 	Parms.FrameTime = std::move(FrameTime);
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictWorldTransformAtFrame"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictWorldTransformAtFrame", SDK_PARMS_SIZE(Params::MovieSceneAsyncAction_SequencePrediction_PredictWorldTransformAtFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1882,7 +1882,7 @@ class UMovieSceneAsyncAction_SequencePrediction* UMovieSceneAsyncAction_Sequence
 	Parms.TargetComponent = TargetComponent;
 	Parms.TimeInSeconds = TimeInSeconds;
 
-	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictWorldTransformAtTime"))
+	if (InSDKUtils::CanCall(Func, "MovieSceneAsyncAction_SequencePrediction", "PredictWorldTransformAtTime", SDK_PARMS_SIZE(Params::MovieSceneAsyncAction_SequencePrediction_PredictWorldTransformAtTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

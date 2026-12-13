@@ -30,7 +30,7 @@ void IAudioLinkBlueprintInterface::PlayLink(float StartTime)
 
 	Parms.StartTime = StartTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "PlayLink"))
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "PlayLink", SDK_PARMS_SIZE(Params::AudioLinkBlueprintInterface_PlayLink, StartTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -56,7 +56,7 @@ void IAudioLinkBlueprintInterface::SetLinkSound(class USoundBase* NewSound)
 
 	Parms.NewSound = NewSound;
 
-	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "SetLinkSound"))
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "SetLinkSound", SDK_PARMS_SIZE(Params::AudioLinkBlueprintInterface_SetLinkSound, NewSound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -76,7 +76,7 @@ void IAudioLinkBlueprintInterface::StopLink()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StopLink", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "StopLink"))
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "StopLink", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -100,7 +100,7 @@ bool IAudioLinkBlueprintInterface::IsLinkPlaying() const
 
 	Params::AudioLinkBlueprintInterface_IsLinkPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "IsLinkPlaying"))
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "IsLinkPlaying", SDK_PARMS_SIZE(Params::AudioLinkBlueprintInterface_IsLinkPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

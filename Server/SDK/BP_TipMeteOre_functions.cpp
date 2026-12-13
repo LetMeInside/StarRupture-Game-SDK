@@ -24,7 +24,7 @@ void ABP_TipMeteOre_C::TurnOffWalkableCollision()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOffWalkableCollision", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "TurnOffWalkableCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "TurnOffWalkableCollision", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_TipMeteOre_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_TipMeteOre_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_TipMeteOre_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_TipMeteOre_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "OnResourceDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "OnResourceDepletedCosmeticsStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void ABP_TipMeteOre_C::OnBeginPlayDepletedStateStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBeginPlayDepletedStateStarted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "OnBeginPlayDepletedStateStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "OnBeginPlayDepletedStateStarted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_TipMeteOre_C::ExecuteUbergraph_BP_TipMeteOre(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "ExecuteUbergraph_BP_TipMeteOre"))
+	if (InSDKUtils::CanCall(Func, "BP_TipMeteOre_C", "ExecuteUbergraph_BP_TipMeteOre", SDK_PARMS_SIZE(Params::BP_TipMeteOre_C_ExecuteUbergraph_BP_TipMeteOre, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

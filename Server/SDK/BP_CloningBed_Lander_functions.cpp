@@ -24,7 +24,7 @@ void ABP_CloningBed_Lander_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_Lander_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_Lander_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -43,7 +43,7 @@ class FText ABP_CloningBed_Lander_C::K2_GetInteractionActionText()
 
 	Params::BP_CloningBed_Lander_C_K2_GetInteractionActionText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_Lander_C", "K2_GetInteractionActionText"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_Lander_C", "K2_GetInteractionActionText", SDK_PARMS_SIZE(Params::BP_CloningBed_Lander_C_K2_GetInteractionActionText, ReturnValue_K2_GetInteractionActionText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_CloningBed_Lander_C::ExecuteUbergraph_BP_CloningBed_Lander(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_CloningBed_Lander_C", "ExecuteUbergraph_BP_CloningBed_Lander"))
+	if (InSDKUtils::CanCall(Func, "BP_CloningBed_Lander_C", "ExecuteUbergraph_BP_CloningBed_Lander", SDK_PARMS_SIZE(Params::BP_CloningBed_Lander_C_ExecuteUbergraph_BP_CloningBed_Lander, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void UWBP_MenuPopupWarning_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_MenuPopupWarning_C::ExecuteUbergraph_WBP_MenuPopupWarning(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "ExecuteUbergraph_WBP_MenuPopupWarning"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "ExecuteUbergraph_WBP_MenuPopupWarning", SDK_PARMS_SIZE(Params::WBP_MenuPopupWarning_C_ExecuteUbergraph_WBP_MenuPopupWarning, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -69,7 +69,7 @@ struct FEventReply UWBP_MenuPopupWarning_C::OnMouseButtonDown_0(const struct FGe
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "OnMouseButtonDown_0"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "OnMouseButtonDown_0", SDK_PARMS_SIZE(Params::WBP_MenuPopupWarning_C_OnMouseButtonDown_0, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -92,7 +92,7 @@ void UWBP_MenuPopupWarning_C::SetColors(const struct FLinearColor& Orange)
 
 	Parms.Orange = std::move(Orange);
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "SetColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupWarning_C", "SetColors", SDK_PARMS_SIZE(Params::WBP_MenuPopupWarning_C_SetColors, Orange)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

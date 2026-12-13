@@ -30,7 +30,7 @@ void UWBP_BuildingLogisticsInfo_C::BndEvt__WBP_BuildingLogisticsInfo_High_K2Node
 
 	Parms.Button = Button;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_High_K2Node_ComponentBoundEvent_2_CommonButtonBaseClicked__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_High_K2Node_ComponentBoundEvent_2_CommonButtonBaseClicked__DelegateSignature", SDK_PARMS_SIZE(Params::WBP_BuildingLogisticsInfo_C_BndEvt__WBP_BuildingLogisticsInfo_High_K2Node_ComponentBoundEvent_2_CommonButtonBaseClicked__DelegateSignature, Button)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_BuildingLogisticsInfo_C::BndEvt__WBP_BuildingLogisticsInfo_Low_K2Node_
 
 	Parms.Button = Button;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_Low_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_Low_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature", SDK_PARMS_SIZE(Params::WBP_BuildingLogisticsInfo_C_BndEvt__WBP_BuildingLogisticsInfo_Low_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature, Button)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void UWBP_BuildingLogisticsInfo_C::BndEvt__WBP_BuildingLogisticsInfo_Medium_K2No
 
 	Parms.Button = Button;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_Medium_K2Node_ComponentBoundEvent_1_CommonButtonBaseClicked__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_Medium_K2Node_ComponentBoundEvent_1_CommonButtonBaseClicked__DelegateSignature", SDK_PARMS_SIZE(Params::WBP_BuildingLogisticsInfo_C_BndEvt__WBP_BuildingLogisticsInfo_Medium_K2Node_ComponentBoundEvent_1_CommonButtonBaseClicked__DelegateSignature, Button)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void UWBP_BuildingLogisticsInfo_C::ExecuteUbergraph_WBP_BuildingLogisticsInfo(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "ExecuteUbergraph_WBP_BuildingLogisticsInfo"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "ExecuteUbergraph_WBP_BuildingLogisticsInfo", SDK_PARMS_SIZE(Params::WBP_BuildingLogisticsInfo_C_ExecuteUbergraph_WBP_BuildingLogisticsInfo, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

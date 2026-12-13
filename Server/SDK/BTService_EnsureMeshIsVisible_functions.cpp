@@ -30,7 +30,7 @@ void UBTService_EnsureMeshIsVisible_C::ExecuteUbergraph_BTService_EnsureMeshIsVi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTService_EnsureMeshIsVisible_C", "ExecuteUbergraph_BTService_EnsureMeshIsVisible"))
+	if (InSDKUtils::CanCall(Func, "BTService_EnsureMeshIsVisible_C", "ExecuteUbergraph_BTService_EnsureMeshIsVisible", SDK_PARMS_SIZE(Params::BTService_EnsureMeshIsVisible_C_ExecuteUbergraph_BTService_EnsureMeshIsVisible, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UBTService_EnsureMeshIsVisible_C::ReceiveTickAI(class AAIController* OwnerC
 	Parms.ControlledPawn = ControlledPawn;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTService_EnsureMeshIsVisible_C", "ReceiveTickAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_EnsureMeshIsVisible_C", "ReceiveTickAI", SDK_PARMS_SIZE(Params::BTService_EnsureMeshIsVisible_C_ReceiveTickAI, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

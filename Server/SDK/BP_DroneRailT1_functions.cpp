@@ -24,7 +24,7 @@ void ABP_DroneRailT1_C::UpdateMaterialForSelectedFilter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMaterialForSelectedFilter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "UpdateMaterialForSelectedFilter"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "UpdateMaterialForSelectedFilter", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -47,7 +47,7 @@ void ABP_DroneRailT1_C::SetColorTint(const int32 Color, int32 PrimitiveDataIndex
 	Parms.Color = Color;
 	Parms.PrimitiveDataIndex = PrimitiveDataIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "SetColorTint"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "SetColorTint", SDK_PARMS_SIZE(Params::BP_DroneRailT1_C_SetColorTint, PrimitiveDataIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -62,7 +62,7 @@ void ABP_DroneRailT1_C::OnSetItemFilter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSetItemFilter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "OnSetItemFilter"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "OnSetItemFilter", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -83,7 +83,7 @@ void ABP_DroneRailT1_C::ExecuteUbergraph_BP_DroneRailT1(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "ExecuteUbergraph_BP_DroneRailT1"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_C", "ExecuteUbergraph_BP_DroneRailT1", SDK_PARMS_SIZE(Params::BP_DroneRailT1_C_ExecuteUbergraph_BP_DroneRailT1, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

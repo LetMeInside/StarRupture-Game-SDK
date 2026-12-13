@@ -30,7 +30,7 @@ void ABP_MassAILocalSpawnerWithPCG_Placeable_C::ExecuteUbergraph_BP_MassAILocalS
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "ExecuteUbergraph_BP_MassAILocalSpawnerWithPCG_Placeable"))
+	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "ExecuteUbergraph_BP_MassAILocalSpawnerWithPCG_Placeable", SDK_PARMS_SIZE(Params::BP_MassAILocalSpawnerWithPCG_Placeable_C_ExecuteUbergraph_BP_MassAILocalSpawnerWithPCG_Placeable, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_MassAILocalSpawnerWithPCG_Placeable_C::NotifyShowDebugVariableChanged(b
 
 	Parms.ShouldShowDebug = ShouldShowDebug;
 
-	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "NotifyShowDebugVariableChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "NotifyShowDebugVariableChanged", SDK_PARMS_SIZE(Params::BP_MassAILocalSpawnerWithPCG_Placeable_C_NotifyShowDebugVariableChanged, ShouldShowDebug)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_MassAILocalSpawnerWithPCG_Placeable_C::OnDebugTick()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDebugTick", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "OnDebugTick"))
+	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "OnDebugTick", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_MassAILocalSpawnerWithPCG_Placeable_C::RotateStatusTextTowardsPlayer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RotateStatusTextTowardsPlayer", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "RotateStatusTextTowardsPlayer"))
+	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "RotateStatusTextTowardsPlayer", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_MassAILocalSpawnerWithPCG_Placeable_C::UpdateStatusText()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateStatusText", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "UpdateStatusText"))
+	if (InSDKUtils::CanCall(Func, "BP_MassAILocalSpawnerWithPCG_Placeable_C", "UpdateStatusText", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

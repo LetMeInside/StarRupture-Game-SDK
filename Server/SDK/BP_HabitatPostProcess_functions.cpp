@@ -24,7 +24,7 @@ void ABP_HabitatPostProcess_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -51,7 +51,7 @@ void ABP_HabitatPostProcess_C::OnEnviroWaveTick(EEnviroWave WaveType_OnEnviroWav
 	Parms.WaveSettings_OnEnviroWaveTick = std::move(WaveSettings_OnEnviroWaveTick);
 	Parms.WaveProgress_OnEnviroWaveTick = WaveProgress_OnEnviroWaveTick;
 
-	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_C", "OnEnviroWaveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_C", "OnEnviroWaveTick", SDK_PARMS_SIZE(Params::BP_HabitatPostProcess_C_OnEnviroWaveTick, WaveProgress_OnEnviroWaveTick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_HabitatPostProcess_C::ExecuteUbergraph_BP_HabitatPostProcess(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_C", "ExecuteUbergraph_BP_HabitatPostProcess"))
+	if (InSDKUtils::CanCall(Func, "BP_HabitatPostProcess_C", "ExecuteUbergraph_BP_HabitatPostProcess", SDK_PARMS_SIZE(Params::BP_HabitatPostProcess_C_ExecuteUbergraph_BP_HabitatPostProcess, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

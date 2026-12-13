@@ -24,7 +24,7 @@ void UWBP_CrafterItemContainer_C::SetAllSlotsEmptyBackground()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAllSlotsEmptyBackground", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CrafterItemContainer_C", "SetAllSlotsEmptyBackground"))
+	if (InSDKUtils::CanCall(Func, "WBP_CrafterItemContainer_C", "SetAllSlotsEmptyBackground", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

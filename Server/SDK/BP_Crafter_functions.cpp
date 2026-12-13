@@ -24,7 +24,7 @@ void ABP_Crafter_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Crafter_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Crafter_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildingSt
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Crafter_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -84,7 +84,7 @@ void ABP_Crafter_C::Get_Meshes(class USceneComponent* Static, class USceneCompon
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_Crafter_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_Crafter_C::ExecuteUbergraph_BP_Crafter(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "ExecuteUbergraph_BP_Crafter"))
+	if (InSDKUtils::CanCall(Func, "BP_Crafter_C", "ExecuteUbergraph_BP_Crafter", SDK_PARMS_SIZE(Params::BP_Crafter_C_ExecuteUbergraph_BP_Crafter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

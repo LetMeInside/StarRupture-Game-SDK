@@ -32,7 +32,7 @@ void UAuEquipmentItemBarComponent::BP_SelectBar(const struct FAuBarID& BarID)
 
 	Parms.BarID = std::move(BarID);
 
-	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "BP_SelectBar"))
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "BP_SelectBar", SDK_PARMS_SIZE(Params::AuEquipmentItemBarComponent_BP_SelectBar, BarID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UAuEquipmentItemBarComponent::OnRep_CurrentBarID(const struct FAuBarID& Old
 
 	Parms.OldBar = std::move(OldBar);
 
-	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "OnRep_CurrentBarID"))
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "OnRep_CurrentBarID", SDK_PARMS_SIZE(Params::AuEquipmentItemBarComponent_OnRep_CurrentBarID, OldBar)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -94,7 +94,7 @@ void UAuEquipmentItemBarComponent::ServerAddItemOnBar(const struct FAuBarID& Bar
 	Parms.Item = std::move(Item);
 	Parms.FromInventory = FromInventory;
 
-	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "ServerAddItemOnBar"))
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "ServerAddItemOnBar", SDK_PARMS_SIZE(Params::AuEquipmentItemBarComponent_ServerAddItemOnBar, FromInventory)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ void UAuEquipmentItemBarComponent::ServerSelectBar(const struct FAuBarID& BarID)
 
 	Parms.BarID = std::move(BarID);
 
-	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "ServerSelectBar"))
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "ServerSelectBar", SDK_PARMS_SIZE(Params::AuEquipmentItemBarComponent_ServerSelectBar, BarID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -148,7 +148,7 @@ TArray<struct FAuItemSlot> UAuEquipmentItemBarComponent::GetBarsItemSlots() cons
 
 	Params::AuEquipmentItemBarComponent_GetBarsItemSlots Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "GetBarsItemSlots"))
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "GetBarsItemSlots", SDK_PARMS_SIZE(Params::AuEquipmentItemBarComponent_GetBarsItemSlots, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -179,7 +179,7 @@ class USoundBase* UAuItemDataBase::GetOnUseSound_FPP(uint8 InProfession) const
 
 	Parms.InProfession = InProfession;
 
-	if (InSDKUtils::CanCall(Func, "AuItemDataBase", "GetOnUseSound_FPP"))
+	if (InSDKUtils::CanCall(Func, "AuItemDataBase", "GetOnUseSound_FPP", SDK_PARMS_SIZE(Params::AuItemDataBase_GetOnUseSound_FPP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -210,7 +210,7 @@ class USoundBase* UAuItemDataBase::GetOnUseSound_TPP(uint8 InProfession) const
 
 	Parms.InProfession = InProfession;
 
-	if (InSDKUtils::CanCall(Func, "AuItemDataBase", "GetOnUseSound_TPP"))
+	if (InSDKUtils::CanCall(Func, "AuItemDataBase", "GetOnUseSound_TPP", SDK_PARMS_SIZE(Params::AuItemDataBase_GetOnUseSound_TPP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -240,7 +240,7 @@ void AAuItemPickupBase::AddItem(class UAuItemsComponent* Inventory)
 
 	Parms.Inventory = Inventory;
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "AddItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "AddItem", SDK_PARMS_SIZE(Params::AuItemPickupBase_AddItem, Inventory)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -268,7 +268,7 @@ void AAuItemPickupBase::MulticastPlayOnItemPickedEffects(class AActor* PickingAc
 
 	Parms.PickingActor = PickingActor;
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "MulticastPlayOnItemPickedEffects"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "MulticastPlayOnItemPickedEffects", SDK_PARMS_SIZE(Params::AuItemPickupBase_MulticastPlayOnItemPickedEffects, PickingActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -294,7 +294,7 @@ void AAuItemPickupBase::OnFound(class APlayerController* FoundBy)
 
 	Parms.FoundBy = FoundBy;
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "OnFound"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "OnFound", SDK_PARMS_SIZE(Params::AuItemPickupBase_OnFound, FoundBy)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -315,7 +315,7 @@ void AAuItemPickupBase::OnItemPicked(class AActor* PickingActor)
 
 	Parms.PickingActor = PickingActor;
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "OnItemPicked"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "OnItemPicked", SDK_PARMS_SIZE(Params::AuItemPickupBase_OnItemPicked, PickingActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -337,7 +337,7 @@ void AAuItemPickupBase::ResetGuid()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemPickupBase", "ResetGuid");
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "ResetGuid"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "ResetGuid", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -363,7 +363,7 @@ struct FGuid AAuItemPickupBase::GetGuid() const
 
 	Params::AuItemPickupBase_GetGuid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "GetGuid"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "GetGuid", SDK_PARMS_SIZE(Params::AuItemPickupBase_GetGuid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -391,7 +391,7 @@ TArray<class FText> AAuItemPickupBase::GetItemNames() const
 
 	Params::AuItemPickupBase_GetItemNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "GetItemNames"))
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "GetItemNames", SDK_PARMS_SIZE(Params::AuItemPickupBase_GetItemNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -424,7 +424,7 @@ const bool UAuItemsBPF::EqualId(const struct FAuItemId& A, const struct FAuItemI
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "EqualId"))
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "EqualId", SDK_PARMS_SIZE(Params::AuItemsBPF_EqualId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -453,7 +453,7 @@ struct FSlateBrush UAuItemsBPF::GetIcon(struct FAuItemEntry* Item)
 
 	Params::AuItemsBPF_GetIcon Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetIcon"))
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetIcon", SDK_PARMS_SIZE(Params::AuItemsBPF_GetIcon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -487,7 +487,7 @@ const class FText UAuItemsBPF::GetItemName(const struct FAuItemEntry& Item)
 
 	Parms.Item = std::move(Item);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetItemName"))
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetItemName", SDK_PARMS_SIZE(Params::AuItemsBPF_GetItemName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -518,7 +518,7 @@ const struct FGameplayTagContainer UAuItemsBPF::GetTags(const struct FAuItemEntr
 
 	Parms.Item = std::move(Item);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetTags"))
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetTags", SDK_PARMS_SIZE(Params::AuItemsBPF_GetTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -549,7 +549,7 @@ struct FAuItemId UAuItemsComponent::GetItemId(const struct FGameplayEventData& E
 
 	Parms.EventData = std::move(EventData);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemId"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemId", SDK_PARMS_SIZE(Params::AuItemsComponent_GetItemId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -580,7 +580,7 @@ class AActor* UAuItemsComponent::GetItemOwner(const struct FGameplayEventData& E
 
 	Parms.EventData = std::move(EventData);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemOwner"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemOwner", SDK_PARMS_SIZE(Params::AuItemsComponent_GetItemOwner, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -611,7 +611,7 @@ const class UAuItemDataBase* UAuItemsComponent::GetItemType(const struct FGamepl
 
 	Parms.EventData = std::move(EventData);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemType"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemType", SDK_PARMS_SIZE(Params::AuItemsComponent_GetItemType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -635,7 +635,7 @@ void UAuItemsComponent::AddCheatSlotsItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "AddCheatSlotsItems");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "AddCheatSlotsItems"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "AddCheatSlotsItems", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -657,7 +657,7 @@ void UAuItemsComponent::AddDefaultSlotsItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "AddDefaultSlotsItems");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "AddDefaultSlotsItems"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "AddDefaultSlotsItems", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -690,7 +690,7 @@ struct FAuItemId UAuItemsComponent::BP_AddComponentToItemHandle(const struct FAu
 	Parms.InComponentSlot = std::move(InComponentSlot);
 	Parms.InComponentData = InComponentData;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_AddComponentToItemHandle"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_AddComponentToItemHandle", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_AddComponentToItemHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -728,7 +728,7 @@ void UAuItemsComponent::BP_MoveComponentToItemHandle(const struct FAuItemId& Mod
 	Parms.From = From;
 	Parms.bRemove = bRemove;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItemHandle"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItemHandle", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_MoveComponentToItemHandle, bRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -760,7 +760,7 @@ void UAuItemsComponent::BP_MoveComponentToItems(const struct FAuItemId& Componen
 	Parms.FromId = std::move(FromId);
 	Parms.To = To;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItems"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItems", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_MoveComponentToItems, To)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -792,7 +792,7 @@ void UAuItemsComponent::BP_MoveComponentToItemsFromItem(const struct FAuItemId& 
 	Parms.InSlot = std::move(InSlot);
 	Parms.To = To;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItemsFromItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItemsFromItem", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_MoveComponentToItemsFromItem, To)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -824,7 +824,7 @@ void UAuItemsComponent::BP_MoveItem(const struct FAuItemId& Item, class UAuItems
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveItem", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_MoveItem, bRemoveFrom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -858,7 +858,7 @@ void UAuItemsComponent::BP_MoveItemToSlot(const struct FAuItemSlot& Slot, const 
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveItemToSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveItemToSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_MoveItemToSlot, bRemoveFrom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -888,7 +888,7 @@ void UAuItemsComponent::BP_RemoveComponentFromItemHandle(const struct FAuItemId&
 	Parms.InItem = std::move(InItem);
 	Parms.InComponentSlot = std::move(InComponentSlot);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_RemoveComponentFromItemHandle"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_RemoveComponentFromItemHandle", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_RemoveComponentFromItemHandle, InComponentSlot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -918,7 +918,7 @@ void UAuItemsComponent::BP_SetItemOnSlot(const struct FAuItemId& Handle, const s
 	Parms.Handle = std::move(Handle);
 	Parms.TargetSlot = std::move(TargetSlot);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_SetItemOnSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_SetItemOnSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_BP_SetItemOnSlot, TargetSlot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -948,7 +948,7 @@ void UAuItemsComponent::ClientOnNewItemAddedToSlot(const class UAuItemData* NewI
 	Parms.NewItem = NewItem;
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ClientOnNewItemAddedToSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ClientOnNewItemAddedToSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_ClientOnNewItemAddedToSlot, Slot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -974,7 +974,7 @@ TMulticastInlineDelegate<void(const class UAuItemData* NewItem, const struct FAu
 
 	Params::AuItemsComponent_GetOnWeaponItemAssignedToSlot Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetOnWeaponItemAssignedToSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetOnWeaponItemAssignedToSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_GetOnWeaponItemAssignedToSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1008,7 +1008,7 @@ void UAuItemsComponent::K2_ServerAddNewItemToSlot(const class UAuItemData* NewIt
 	Parms.Slot = std::move(Slot);
 	Parms.bRemoveIfExists = bRemoveIfExists;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "K2_ServerAddNewItemToSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "K2_ServerAddNewItemToSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_K2_ServerAddNewItemToSlot, bRemoveIfExists)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1036,7 +1036,7 @@ void UAuItemsComponent::MulticastResetSlot(const struct FAuItemSlot& SlotToReset
 
 	Parms.SlotToReset = std::move(SlotToReset);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "MulticastResetSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "MulticastResetSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_MulticastResetSlot, SlotToReset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1058,7 +1058,7 @@ void UAuItemsComponent::OnRep_ItemsComponentId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_ItemsComponentId");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_ItemsComponentId"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_ItemsComponentId", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1080,7 +1080,7 @@ void UAuItemsComponent::OnRep_ItemsDataArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_ItemsDataArray");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_ItemsDataArray"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_ItemsDataArray", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1102,7 +1102,7 @@ void UAuItemsComponent::OnRep_OwnedItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_OwnedItems");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_OwnedItems"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_OwnedItems", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1124,7 +1124,7 @@ void UAuItemsComponent::OnRep_SlottedItemsArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_SlottedItemsArray");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_SlottedItemsArray"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_SlottedItemsArray", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1146,7 +1146,7 @@ void UAuItemsComponent::ServerAckComponentId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "ServerAckComponentId");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAckComponentId"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAckComponentId", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1178,7 +1178,7 @@ void UAuItemsComponent::ServerAddComponentToItemHandle(const struct FAuItemId& I
 	Parms.InComponentSlot = std::move(InComponentSlot);
 	Parms.InComponentData = InComponentData;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAddComponentToItemHandle"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAddComponentToItemHandle", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerAddComponentToItemHandle, InComponentData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1206,7 +1206,7 @@ void UAuItemsComponent::ServerAddNewItemBatch(const TArray<struct FAuSimpleItem>
 
 	Parms.ItemBatch = std::move(ItemBatch);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAddNewItemBatch"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAddNewItemBatch", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerAddNewItemBatch, ItemBatch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1234,7 +1234,7 @@ void UAuItemsComponent::ServerDestroyItem(const struct FAuItemId& Item)
 
 	Parms.Item = std::move(Item);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerDestroyItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerDestroyItem", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerDestroyItem, Item)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1266,7 +1266,7 @@ void UAuItemsComponent::ServerDropItem(const struct FAuItemId& InItemId, bool bR
 	Parms.bRemove = bRemove;
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerDropItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerDropItem", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerDropItem, Count)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1298,7 +1298,7 @@ void UAuItemsComponent::ServerMergeStack(const struct FAuItemId& FromItemId, con
 	Parms.ToItemId = std::move(ToItemId);
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMergeStack"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMergeStack", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMergeStack, Amount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1328,7 +1328,7 @@ void UAuItemsComponent::ServerMoveBetweenSlots(const struct FAuItemSlot& Slot, c
 	Parms.Slot = std::move(Slot);
 	Parms.FromSlot = std::move(FromSlot);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveBetweenSlots"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveBetweenSlots", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMoveBetweenSlots, FromSlot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1364,7 +1364,7 @@ void UAuItemsComponent::ServerMoveComponentToItemHandle(const struct FAuItemId& 
 	Parms.From = From;
 	Parms.bRemove = bRemove;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItemHandle"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItemHandle", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMoveComponentToItemHandle, bRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1396,7 +1396,7 @@ void UAuItemsComponent::ServerMoveComponentToItems(const struct FAuItemId& Compo
 	Parms.FromId = std::move(FromId);
 	Parms.To = To;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItems"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItems", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMoveComponentToItems, To)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1428,7 +1428,7 @@ void UAuItemsComponent::ServerMoveComponentToItemsFromItem(const struct FAuItemI
 	Parms.InSlot = std::move(InSlot);
 	Parms.To = To;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItemsFromItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItemsFromItem", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMoveComponentToItemsFromItem, To)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1460,7 +1460,7 @@ void UAuItemsComponent::ServerMoveItem(const struct FAuItemId& Handle, class UAu
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveItem", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMoveItem, bRemoveFrom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1494,7 +1494,7 @@ void UAuItemsComponent::ServerMoveItemToSlot(const struct FAuItemSlot& Slot, con
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveItemToSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveItemToSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerMoveItemToSlot, bRemoveFrom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1524,7 +1524,7 @@ void UAuItemsComponent::ServerRemoveComponentFromItemHandle(const struct FAuItem
 	Parms.InItem = std::move(InItem);
 	Parms.InComponentSlot = std::move(InComponentSlot);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveComponentFromItemHandle"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveComponentFromItemHandle", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerRemoveComponentFromItemHandle, InComponentSlot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1556,7 +1556,7 @@ void UAuItemsComponent::ServerRemoveItem(const struct FAuItemId& Item, int32 Amo
 	Parms.Amount = Amount;
 	Parms.bRemoveFromStore = bRemoveFromStore;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveItem"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveItem", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerRemoveItem, bRemoveFromStore)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1588,7 +1588,7 @@ void UAuItemsComponent::ServerRemoveItemByType(const class UAuItemDataBase* InIt
 	Parms.Amount = Amount;
 	Parms.bRemoveFromStore = bRemoveFromStore;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveItemByType"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveItemByType", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerRemoveItemByType, bRemoveFromStore)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1618,7 +1618,7 @@ void UAuItemsComponent::ServerSetItemOnSlot(const struct FAuItemId& Handle, cons
 	Parms.Handle = std::move(Handle);
 	Parms.TargetSlot = std::move(TargetSlot);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerSetItemOnSlot"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerSetItemOnSlot", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerSetItemOnSlot, TargetSlot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1648,7 +1648,7 @@ void UAuItemsComponent::ServerSplitStack(const struct FAuItemId& ItemId, float A
 	Parms.ItemId = std::move(ItemId);
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerSplitStack"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerSplitStack", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerSplitStack, Amount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1682,7 +1682,7 @@ void UAuItemsComponent::ServerUseSystemAbilitOnOwnery(class UObject* InOwner, co
 	Parms.ItemType = ItemType;
 	Parms.InAbilityTag = std::move(InAbilityTag);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerUseSystemAbilitOnOwnery"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerUseSystemAbilitOnOwnery", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerUseSystemAbilitOnOwnery, InAbilityTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1712,7 +1712,7 @@ void UAuItemsComponent::ServerUseSystemAbility(const struct FAuItemId& InItemId,
 	Parms.InItemId = std::move(InItemId);
 	Parms.InAbilityTag = std::move(InAbilityTag);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerUseSystemAbility"))
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerUseSystemAbility", SDK_PARMS_SIZE(Params::AuItemsComponent_ServerUseSystemAbility, InAbilityTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1742,7 +1742,7 @@ void UAuItemsStoreComponent::ClientOnItemAdded(const class UAuItemDataBase* NewI
 	Parms.NewItem = NewItem;
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "ClientOnItemAdded"))
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "ClientOnItemAdded", SDK_PARMS_SIZE(Params::AuItemsStoreComponent_ClientOnItemAdded, Amount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1774,7 +1774,7 @@ void UAuItemsStoreComponent::ClientOnItemMerged(const class UAuItemDataBase* New
 	Parms.Amount = Amount;
 	Parms.AddedAmount = AddedAmount;
 
-	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "ClientOnItemMerged"))
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "ClientOnItemMerged", SDK_PARMS_SIZE(Params::AuItemsStoreComponent_ClientOnItemMerged, AddedAmount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1796,7 +1796,7 @@ void UAuItemsStoreComponent::OnRep_ItemsArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsStoreComponent", "OnRep_ItemsArray");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsArray"))
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsArray", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1818,7 +1818,7 @@ void UAuItemsStoreComponent::OnRep_ItemsComponentId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsStoreComponent", "OnRep_ItemsComponentId");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsComponentId"))
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsComponentId", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1840,7 +1840,7 @@ void UAuItemsStoreComponent::OnRep_ItemsDataArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsStoreComponent", "OnRep_ItemsDataArray");
 
-	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsDataArray"))
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsDataArray", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1869,7 +1869,7 @@ struct FAuItemEntry UAuItemsStoreComponent::GetItemCopy(const struct FAuItemId& 
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "GetItemCopy"))
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "GetItemCopy", SDK_PARMS_SIZE(Params::AuItemsStoreComponent_GetItemCopy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1899,7 +1899,7 @@ void IAuUseableItemOwnerInterface::AddItem(const class UAuItemDataBase* InItem, 
 	Parms.InItem = InItem;
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "AddItem"))
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "AddItem", SDK_PARMS_SIZE(Params::AuUseableItemOwnerInterface_AddItem, Count)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1927,7 +1927,7 @@ void IAuUseableItemOwnerInterface::RemoveItem(const struct FAuItemId& InItemId, 
 	Parms.InItemId = std::move(InItemId);
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "RemoveItem"))
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "RemoveItem", SDK_PARMS_SIZE(Params::AuUseableItemOwnerInterface_RemoveItem, Count)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1955,7 +1955,7 @@ void IAuUseableItemOwnerInterface::RemoveItemType(const class UAuItemDataBase* I
 	Parms.InItem = InItem;
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "RemoveItemType"))
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "RemoveItemType", SDK_PARMS_SIZE(Params::AuUseableItemOwnerInterface_RemoveItemType, Count)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1982,7 +1982,7 @@ int32 IAuUseableItemOwnerInterface::GetItemCount(const class UAuItemDataBase* In
 
 	Parms.InItemType = InItemType;
 
-	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "GetItemCount"))
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "GetItemCount", SDK_PARMS_SIZE(Params::AuUseableItemOwnerInterface_GetItemCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2013,7 +2013,7 @@ bool IAuUseableItemOwnerInterface::HaveSpace(const class UAuItemDataBase* InItem
 	Parms.InItem = InItem;
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "HaveSpace"))
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "HaveSpace", SDK_PARMS_SIZE(Params::AuUseableItemOwnerInterface_HaveSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

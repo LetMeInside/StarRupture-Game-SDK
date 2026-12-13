@@ -34,7 +34,7 @@ void UComputeGraphComponent::CreateDataProviders(int32 InBindingIndex, class UOb
 	Parms.InBindingIndex = InBindingIndex;
 	Parms.InBindingObject = InBindingObject;
 
-	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "CreateDataProviders"))
+	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "CreateDataProviders", SDK_PARMS_SIZE(Params::ComputeGraphComponent_CreateDataProviders, InBindingObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -56,7 +56,7 @@ void UComputeGraphComponent::DestroyDataProviders()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComputeGraphComponent", "DestroyDataProviders");
 
-	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "DestroyDataProviders"))
+	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "DestroyDataProviders", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -78,7 +78,7 @@ void UComputeGraphComponent::QueueExecute()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComputeGraphComponent", "QueueExecute");
 
-	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "QueueExecute"))
+	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "QueueExecute", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void UWBP_ActionButtonWithMod_C::ExecuteUbergraph_WBP_ActionButtonWithMod(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "ExecuteUbergraph_WBP_ActionButtonWithMod"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "ExecuteUbergraph_WBP_ActionButtonWithMod", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_ExecuteUbergraph_WBP_ActionButtonWithMod, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ void UWBP_ActionButtonWithMod_C::GetHeightSize(double* Height)
 
 	Params::WBP_ActionButtonWithMod_C_GetHeightSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "GetHeightSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "GetHeightSize", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_GetHeightSize, Height)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -73,7 +73,7 @@ void UWBP_ActionButtonWithMod_C::SetActionImageVisibility(ESlateVisibility InVis
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetActionImageVisibility"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetActionImageVisibility", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_SetActionImageVisibility, InVisibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -94,7 +94,7 @@ void UWBP_ActionButtonWithMod_C::SetButtonImageVisibility(ESlateVisibility InVis
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetButtonImageVisibility"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetButtonImageVisibility", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_SetButtonImageVisibility, InVisibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -115,7 +115,7 @@ void UWBP_ActionButtonWithMod_C::SetLongIconText(bool bLong)
 
 	Parms.bLong = bLong;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetLongIconText"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetLongIconText", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_SetLongIconText, bLong)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -138,7 +138,7 @@ void UWBP_ActionButtonWithMod_C::SetModIconData(bool bLong, const class FText& I
 	Parms.bLong = bLong;
 	Parms.InName = std::move(InName);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetModIconData"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetModIconData", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_SetModIconData, InName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -159,7 +159,7 @@ void UWBP_ActionButtonWithMod_C::SetTemporaryIconKey(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetTemporaryIconKey"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetTemporaryIconKey", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_SetTemporaryIconKey, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -180,7 +180,7 @@ void UWBP_ActionButtonWithMod_C::SetTemporaryIconVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetTemporaryIconVisibility"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetTemporaryIconVisibility", SDK_PARMS_SIZE(Params::WBP_ActionButtonWithMod_C_SetTemporaryIconVisibility, bVisible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

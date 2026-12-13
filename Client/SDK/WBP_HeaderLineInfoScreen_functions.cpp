@@ -24,7 +24,7 @@ void UWBP_HeaderLineInfoScreen_C::BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_HeaderLineInfoScreen_C::ExecuteUbergraph_WBP_HeaderLineInfoScreen(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "ExecuteUbergraph_WBP_HeaderLineInfoScreen"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "ExecuteUbergraph_WBP_HeaderLineInfoScreen", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_ExecuteUbergraph_WBP_HeaderLineInfoScreen, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_HeaderLineInfoScreen_C::Set_Text_Size(class UClass* InStyle)
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "Set Text Size"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "Set Text Size", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_Set_Text_Size, InStyle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ void UWBP_HeaderLineInfoScreen_C::SetRenameButtonStyle(const struct FLinearColor
 	Parms.Hovered = std::move(Hovered);
 	Parms.Pressed = std::move(Pressed);
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetRenameButtonStyle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetRenameButtonStyle", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_SetRenameButtonStyle, Pressed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -112,7 +112,7 @@ void UWBP_HeaderLineInfoScreen_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTextStyle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTextStyle", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_SetTextStyle, isHighlight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -133,7 +133,7 @@ void UWBP_HeaderLineInfoScreen_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTitle"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTitle", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_SetTitle, InTitle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -154,7 +154,7 @@ void UWBP_HeaderLineInfoScreen_C::SetTitleMaxWidth(int32 Size)
 
 	Parms.Size = Size;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTitleMaxWidth"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTitleMaxWidth", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_SetTitleMaxWidth, Size)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -175,7 +175,7 @@ void UWBP_HeaderLineInfoScreen_C::SetTransformPolicy(bool ToUpper)
 
 	Parms.ToUpper = ToUpper;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTransformPolicy"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTransformPolicy", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_SetTransformPolicy, ToUpper)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -196,7 +196,7 @@ void UWBP_HeaderLineInfoScreen_C::ShowRenameButton(bool ShowButton)
 
 	Parms.ShowButton = ShowButton;
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "ShowRenameButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "ShowRenameButton", SDK_PARMS_SIZE(Params::WBP_HeaderLineInfoScreen_C_ShowRenameButton, ShowButton)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

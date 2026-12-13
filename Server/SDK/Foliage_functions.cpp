@@ -37,7 +37,7 @@ int32 UFoliageStatistics::FoliageOverlappingBoxCount(class UObject* WorldContext
 	Parms.StaticMesh = StaticMesh;
 	Parms.Box = std::move(Box);
 
-	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingBoxCount"))
+	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingBoxCount", SDK_PARMS_SIZE(Params::FoliageStatistics_FoliageOverlappingBoxCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -72,7 +72,7 @@ void UFoliageStatistics::FoliageOverlappingBoxTransforms(class UObject* WorldCon
 	Parms.StaticMesh = StaticMesh;
 	Parms.Box = std::move(Box);
 
-	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingBoxTransforms"))
+	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingBoxTransforms", SDK_PARMS_SIZE(Params::FoliageStatistics_FoliageOverlappingBoxTransforms, OutTransforms)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ int32 UFoliageStatistics::FoliageOverlappingSphereCount(class UObject* WorldCont
 	Parms.CenterPosition = std::move(CenterPosition);
 	Parms.Radius = Radius;
 
-	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingSphereCount"))
+	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingSphereCount", SDK_PARMS_SIZE(Params::FoliageStatistics_FoliageOverlappingSphereCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -150,7 +150,7 @@ void AInteractiveFoliageActor::CapsuleTouched(class UPrimitiveComponent* Overlap
 	Parms.bFromSweep = bFromSweep;
 	Parms.OverlapInfo = std::move(OverlapInfo);
 
-	if (InSDKUtils::CanCall(Func, "InteractiveFoliageActor", "CapsuleTouched"))
+	if (InSDKUtils::CanCall(Func, "InteractiveFoliageActor", "CapsuleTouched", SDK_PARMS_SIZE(Params::InteractiveFoliageActor_CapsuleTouched, OverlapInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -178,7 +178,7 @@ void UProceduralFoliageSpawner::Simulate(int32 NumSteps)
 
 	Parms.NumSteps = NumSteps;
 
-	if (InSDKUtils::CanCall(Func, "ProceduralFoliageSpawner", "Simulate"))
+	if (InSDKUtils::CanCall(Func, "ProceduralFoliageSpawner", "Simulate", SDK_PARMS_SIZE(Params::ProceduralFoliageSpawner_Simulate, NumSteps)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -33,7 +33,7 @@ void UCreatePoints_C::ExecuteWithContext(struct FPCGContext& InContext, const st
 	Parms.InContext = std::move(InContext);
 	Parms.Input = std::move(Input);
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "ExecuteWithContext"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "ExecuteWithContext", SDK_PARMS_SIZE(Params::CreatePoints_C_ExecuteWithContext, Output)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -57,7 +57,7 @@ bool UCreatePoints_C::IsCacheableOverride() const
 
 	Params::CreatePoints_C_IsCacheableOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IsCacheableOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IsCacheableOverride", SDK_PARMS_SIZE(Params::CreatePoints_C_IsCacheableOverride, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -90,7 +90,7 @@ bool UCreatePoints_C::IterationLoopBody(const struct FPCGContext& InContext, int
 	Parms.InB = InB;
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IterationLoopBody"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "IterationLoopBody", SDK_PARMS_SIZE(Params::CreatePoints_C_IterationLoopBody, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ struct FLinearColor UCreatePoints_C::NodeColorOverride() const
 
 	Params::CreatePoints_C_NodeColorOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeColorOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeColorOverride", SDK_PARMS_SIZE(Params::CreatePoints_C_NodeColorOverride, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ class FName UCreatePoints_C::NodeTitleOverride() const
 
 	Params::CreatePoints_C_NodeTitleOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeTitleOverride"))
+	if (InSDKUtils::CanCall(Func, "CreatePoints_C", "NodeTitleOverride", SDK_PARMS_SIZE(Params::CreatePoints_C_NodeTitleOverride, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

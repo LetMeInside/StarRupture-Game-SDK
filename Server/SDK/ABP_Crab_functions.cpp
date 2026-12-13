@@ -30,7 +30,7 @@ void UABP_Crab_C::ExecuteUbergraph_ABP_Crab(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "ExecuteUbergraph_ABP_Crab"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "ExecuteUbergraph_ABP_Crab", SDK_PARMS_SIZE(Params::ABP_Crab_C_ExecuteUbergraph_ABP_Crab, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_F0852B29432567011AA1F48ECBC2C008", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_F0852B29432567011AA1F48ECBC2C008"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_F0852B29432567011AA1F48ECBC2C008", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_D6FE547C421C0BA5A4047297F8FFBFBB", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_D6FE547C421C0BA5A4047297F8FFBFBB"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_D6FE547C421C0BA5A4047297F8FFBFBB", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_D67F807E4D33B7DFAE83C6A19BB2CED7", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_D67F807E4D33B7DFAE83C6A19BB2CED7"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_D67F807E4D33B7DFAE83C6A19BB2CED7", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_B2351E1A43B9D50EFC128D913BB8394F", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_B2351E1A43B9D50EFC128D913BB8394F"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_B2351E1A43B9D50EFC128D913BB8394F", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_8458F6C544DBBA59ED07DA9D15FB85AC", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_8458F6C544DBBA59ED07DA9D15FB85AC"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_8458F6C544DBBA59ED07DA9D15FB85AC", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_7E2D042C4E7C7DB1048695B879644912", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_7E2D042C4E7C7DB1048695B879644912"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_7E2D042C4E7C7DB1048695B879644912", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_72B162C84ECE46E70D9FE588B6A895FC", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_72B162C84ECE46E70D9FE588B6A895FC"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_72B162C84ECE46E70D9FE588B6A895FC", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -150,7 +150,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_4A5AC1544A98FB586DBB42A51278C2C7", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_4A5AC1544A98FB586DBB42A51278C2C7"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_4A5AC1544A98FB586DBB42A51278C2C7", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_2698D1E144DB7D6840F34883A3156DEC", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_2698D1E144DB7D6840F34883A3156DEC"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_2698D1E144DB7D6840F34883A3156DEC", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -180,7 +180,7 @@ void UABP_Crab_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraph
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_2495E587484B66035345C7AC5EAA4F74", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_2495E587484B66035345C7AC5EAA4F74"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Crab_AnimGraphNode_TransitionResult_2495E587484B66035345C7AC5EAA4F74", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -199,7 +199,7 @@ void UABP_Crab_C::AnimGraph(struct FPoseLink* AnimGraph)
 
 	Params::ABP_Crab_C_AnimGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "AnimGraph"))
+	if (InSDKUtils::CanCall(Func, "ABP_Crab_C", "AnimGraph", SDK_PARMS_SIZE(Params::ABP_Crab_C_AnimGraph, AnimGraph)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

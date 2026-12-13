@@ -39,7 +39,7 @@ class UAsyncAction_CreateWidgetAsync* UAsyncAction_CreateWidgetAsync::CreateWidg
 	Parms.OwningPlayer = OwningPlayer;
 	Parms.bSuspendInputUntilComplete = bSuspendInputUntilComplete;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_CreateWidgetAsync", "CreateWidgetAsync"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_CreateWidgetAsync", "CreateWidgetAsync", SDK_PARMS_SIZE(Params::AsyncAction_CreateWidgetAsync_CreateWidgetAsync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -76,7 +76,7 @@ class UAsyncAction_PushContentToLayerForPlayer* UAsyncAction_PushContentToLayerF
 	Parms.LayerName = std::move(LayerName);
 	Parms.bSuspendInputUntilComplete = bSuspendInputUntilComplete;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_PushContentToLayerForPlayer", "PushContentToLayerForPlayer"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_PushContentToLayerForPlayer", "PushContentToLayerForPlayer", SDK_PARMS_SIZE(Params::AsyncAction_PushContentToLayerForPlayer_PushContentToLayerForPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -109,7 +109,7 @@ class UAsyncAction_ShowConfirmation* UAsyncAction_ShowConfirmation::ShowConfirma
 	Parms.InWorldContextObject = InWorldContextObject;
 	Parms.Descriptor_0 = Descriptor_0;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationCustom"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationCustom", SDK_PARMS_SIZE(Params::AsyncAction_ShowConfirmation_ShowConfirmationCustom, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ class UAsyncAction_ShowConfirmation* UAsyncAction_ShowConfirmation::ShowConfirma
 	Parms.Title = std::move(Title);
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationOkCancel"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationOkCancel", SDK_PARMS_SIZE(Params::AsyncAction_ShowConfirmation_ShowConfirmationOkCancel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -179,7 +179,7 @@ class UAsyncAction_ShowConfirmation* UAsyncAction_ShowConfirmation::ShowConfirma
 	Parms.Title = std::move(Title);
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationYesNo"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationYesNo", SDK_PARMS_SIZE(Params::AsyncAction_ShowConfirmation_ShowConfirmationYesNo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -215,7 +215,7 @@ void UCommonGameInstance::HandlePrivilegeChanged(const class UCommonUserInfo* Us
 	Parms.OldAvailability = OldAvailability;
 	Parms.NewAvailability = NewAvailability;
 
-	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandlePrivilegeChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandlePrivilegeChanged", SDK_PARMS_SIZE(Params::CommonGameInstance_HandlePrivilegeChanged, NewAvailability)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -251,7 +251,7 @@ void UCommonGameInstance::HandlerUserInitialized(const class UCommonUserInfo* Us
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandlerUserInitialized"))
+	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandlerUserInitialized", SDK_PARMS_SIZE(Params::CommonGameInstance_HandlerUserInitialized, OnlineContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -283,7 +283,7 @@ void UCommonGameInstance::HandleSystemMessage(const struct FGameplayTag& Message
 	Parms.Title = std::move(Title);
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandleSystemMessage"))
+	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandleSystemMessage", SDK_PARMS_SIZE(Params::CommonGameInstance_HandleSystemMessage, Message)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -311,7 +311,7 @@ void UCommonPlayerInputKey::SetAxisScale(const float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetAxisScale"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetAxisScale", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetAxisScale, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -339,7 +339,7 @@ void UCommonPlayerInputKey::SetBoundAction(class FName NewBoundAction)
 
 	Parms.NewBoundAction = NewBoundAction;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetBoundAction"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetBoundAction", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetBoundAction, NewBoundAction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -367,7 +367,7 @@ void UCommonPlayerInputKey::SetBoundKey(const struct FKey& NewBoundAction)
 
 	Parms.NewBoundAction = std::move(NewBoundAction);
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetBoundKey"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetBoundKey", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetBoundKey, NewBoundAction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -395,7 +395,7 @@ void UCommonPlayerInputKey::SetForcedHoldKeybind(bool InForcedHoldKeybind)
 
 	Parms.InForcedHoldKeybind = InForcedHoldKeybind;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetForcedHoldKeybind"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetForcedHoldKeybind", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetForcedHoldKeybind, InForcedHoldKeybind)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -423,7 +423,7 @@ void UCommonPlayerInputKey::SetForcedHoldKeybindStatus(ECommonKeybindForcedHoldS
 
 	Parms.InForcedHoldKeybindStatus = InForcedHoldKeybindStatus;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetForcedHoldKeybindStatus"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetForcedHoldKeybindStatus", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetForcedHoldKeybindStatus, InForcedHoldKeybindStatus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -451,7 +451,7 @@ void UCommonPlayerInputKey::SetPresetNameOverride(const class FName NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetPresetNameOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetPresetNameOverride", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetPresetNameOverride, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -479,7 +479,7 @@ void UCommonPlayerInputKey::SetShowProgressCountDown(bool bShow)
 
 	Parms.bShow = bShow;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetShowProgressCountDown"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetShowProgressCountDown", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_SetShowProgressCountDown, bShow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -509,7 +509,7 @@ void UCommonPlayerInputKey::StartHoldProgress(class FName HoldActionName, float 
 	Parms.HoldActionName = HoldActionName;
 	Parms.HoldDuration = HoldDuration;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "StartHoldProgress"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "StartHoldProgress", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_StartHoldProgress, HoldDuration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -539,7 +539,7 @@ void UCommonPlayerInputKey::StopHoldProgress(class FName HoldActionName, bool bC
 	Parms.HoldActionName = HoldActionName;
 	Parms.bCompletedSuccessfully = bCompletedSuccessfully;
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "StopHoldProgress"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "StopHoldProgress", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_StopHoldProgress, bCompletedSuccessfully)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -561,7 +561,7 @@ void UCommonPlayerInputKey::UpdateKeybindWidget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonPlayerInputKey", "UpdateKeybindWidget");
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "UpdateKeybindWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "UpdateKeybindWidget", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -587,7 +587,7 @@ bool UCommonPlayerInputKey::IsBoundKeyValid() const
 
 	Params::CommonPlayerInputKey_IsBoundKeyValid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "IsBoundKeyValid"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "IsBoundKeyValid", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_IsBoundKeyValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -615,7 +615,7 @@ bool UCommonPlayerInputKey::IsHoldKeybind() const
 
 	Params::CommonPlayerInputKey_IsHoldKeybind Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "IsHoldKeybind"))
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "IsHoldKeybind", SDK_PARMS_SIZE(Params::CommonPlayerInputKey_IsHoldKeybind, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -646,7 +646,7 @@ class ULocalPlayer* UCommonUIExtensions::GetLocalPlayerFromController(class APla
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "GetLocalPlayerFromController"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "GetLocalPlayerFromController", SDK_PARMS_SIZE(Params::CommonUIExtensions_GetLocalPlayerFromController, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -677,7 +677,7 @@ ECommonInputType UCommonUIExtensions::GetOwningPlayerInputType(const class UUser
 
 	Parms.WidgetContextObject = WidgetContextObject;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "GetOwningPlayerInputType"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "GetOwningPlayerInputType", SDK_PARMS_SIZE(Params::CommonUIExtensions_GetOwningPlayerInputType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -708,7 +708,7 @@ bool UCommonUIExtensions::IsOwningPlayerUsingGamepad(const class UUserWidget* Wi
 
 	Parms.WidgetContextObject = WidgetContextObject;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "IsOwningPlayerUsingGamepad"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "IsOwningPlayerUsingGamepad", SDK_PARMS_SIZE(Params::CommonUIExtensions_IsOwningPlayerUsingGamepad, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -739,7 +739,7 @@ bool UCommonUIExtensions::IsOwningPlayerUsingTouch(const class UUserWidget* Widg
 
 	Parms.WidgetContextObject = WidgetContextObject;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "IsOwningPlayerUsingTouch"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "IsOwningPlayerUsingTouch", SDK_PARMS_SIZE(Params::CommonUIExtensions_IsOwningPlayerUsingTouch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -769,7 +769,7 @@ void UCommonUIExtensions::PopContentFromLayer(class UCommonActivatableWidget* Ac
 
 	Parms.ActivatableWidget = ActivatableWidget;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PopContentFromLayer"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PopContentFromLayer", SDK_PARMS_SIZE(Params::CommonUIExtensions_PopContentFromLayer, ActivatableWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -802,7 +802,7 @@ class UCommonActivatableWidget* UCommonUIExtensions::PushContentToLayer_ForPlaye
 	Parms.LayerName = std::move(LayerName);
 	Parms.WidgetClass = WidgetClass;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PushContentToLayer_ForPlayer"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PushContentToLayer_ForPlayer", SDK_PARMS_SIZE(Params::CommonUIExtensions_PushContentToLayer_ForPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -836,7 +836,7 @@ void UCommonUIExtensions::PushStreamedContentToLayer_ForPlayer(const class ULoca
 	Parms.LayerName = std::move(LayerName);
 	Parms.WidgetClass = WidgetClass;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PushStreamedContentToLayer_ForPlayer"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PushStreamedContentToLayer_ForPlayer", SDK_PARMS_SIZE(Params::CommonUIExtensions_PushStreamedContentToLayer_ForPlayer, WidgetClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -866,7 +866,7 @@ void UCommonUIExtensions::ResumeInputForPlayer(class APlayerController* PlayerCo
 	Parms.PlayerController = PlayerController;
 	Parms.SuspendToken = SuspendToken;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "ResumeInputForPlayer"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "ResumeInputForPlayer", SDK_PARMS_SIZE(Params::CommonUIExtensions_ResumeInputForPlayer, SuspendToken)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -897,7 +897,7 @@ class FName UCommonUIExtensions::SuspendInputForPlayer(class APlayerController* 
 	Parms.PlayerController = PlayerController;
 	Parms.SuspendReason = SuspendReason;
 
-	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "SuspendInputForPlayer"))
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "SuspendInputForPlayer", SDK_PARMS_SIZE(Params::CommonUIExtensions_SuspendInputForPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -929,7 +929,7 @@ void UPrimaryGameLayout::RegisterLayer(const struct FGameplayTag& LayerTag, clas
 	Parms.LayerTag = std::move(LayerTag);
 	Parms.LayerWidget = LayerWidget;
 
-	if (InSDKUtils::CanCall(Func, "PrimaryGameLayout", "RegisterLayer"))
+	if (InSDKUtils::CanCall(Func, "PrimaryGameLayout", "RegisterLayer", SDK_PARMS_SIZE(Params::PrimaryGameLayout_RegisterLayer, LayerWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

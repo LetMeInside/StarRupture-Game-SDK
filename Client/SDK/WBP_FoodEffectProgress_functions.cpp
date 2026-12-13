@@ -30,7 +30,7 @@ void UWBP_FoodEffectProgress_C::ExecuteUbergraph_WBP_FoodEffectProgress(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "ExecuteUbergraph_WBP_FoodEffectProgress"))
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "ExecuteUbergraph_WBP_FoodEffectProgress", SDK_PARMS_SIZE(Params::WBP_FoodEffectProgress_C_ExecuteUbergraph_WBP_FoodEffectProgress, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_FoodEffectProgress_C::SetBlackTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBlackTint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetBlackTint"))
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetBlackTint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_FoodEffectProgress_C::SetGreyTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGreyTint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetGreyTint"))
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetGreyTint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void UWBP_FoodEffectProgress_C::SetProgress(float Value)
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetProgress"))
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetProgress", SDK_PARMS_SIZE(Params::WBP_FoodEffectProgress_C_SetProgress, Value)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UWBP_FoodEffectProgress_C::SetProgressPercent(double ProgressPercentage)
 
 	Parms.ProgressPercentage = ProgressPercentage;
 
-	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetProgressPercent"))
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetProgressPercent", SDK_PARMS_SIZE(Params::WBP_FoodEffectProgress_C_SetProgressPercent, ProgressPercentage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void UWBP_FoodEffectProgress_C::SetWhiteTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWhiteTint", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetWhiteTint"))
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetWhiteTint", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -30,7 +30,7 @@ void UWBP_BuildingCopyMessagePopup_C::ExecuteUbergraph_WBP_BuildingCopyMessagePo
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "ExecuteUbergraph_WBP_BuildingCopyMessagePopup"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "ExecuteUbergraph_WBP_BuildingCopyMessagePopup", SDK_PARMS_SIZE(Params::WBP_BuildingCopyMessagePopup_C_ExecuteUbergraph_WBP_BuildingCopyMessagePopup, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_BuildingCopyMessagePopup_C::Finished_32BEF69B45A552882AB8F0B7BE757B6F(
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finished_32BEF69B45A552882AB8F0B7BE757B6F", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "Finished_32BEF69B45A552882AB8F0B7BE757B6F"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "Finished_32BEF69B45A552882AB8F0B7BE757B6F", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UWBP_BuildingCopyMessagePopup_C::SetupMessage(ECrHUDMessage MessageType)
 
 	Parms.MessageType = MessageType;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "SetupMessage"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "SetupMessage", SDK_PARMS_SIZE(Params::WBP_BuildingCopyMessagePopup_C_SetupMessage, MessageType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_BuildingCopyMessagePopup_C::TriggerFadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOut", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "TriggerFadeOut"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingCopyMessagePopup_C", "TriggerFadeOut", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

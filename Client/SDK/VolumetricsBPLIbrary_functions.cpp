@@ -35,7 +35,7 @@ void UVolumetricsBPLIbrary_C::RT_Size_Compare(class UTextureRenderTarget2D*& A, 
 	Parms.B = B;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "RT Size Compare"))
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "RT Size Compare", SDK_PARMS_SIZE(Params::VolumetricsBPLIbrary_C_RT_Size_Compare, Match)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void UVolumetricsBPLIbrary_C::PseudoVolume_Dimensions(EVolumeTextureDimensions D
 	Parms.Dimensions = Dimensions;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "PseudoVolume Dimensions"))
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "PseudoVolume Dimensions", SDK_PARMS_SIZE(Params::VolumetricsBPLIbrary_C_PseudoVolume_Dimensions, Volume_Size)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UVolumetricsBPLIbrary_C::GetFirstActorOfClass(class UObject* WorldContent, 
 	Parms.Class_0 = Class_0;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "GetFirstActorOfClass"))
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "GetFirstActorOfClass", SDK_PARMS_SIZE(Params::VolumetricsBPLIbrary_C_GetFirstActorOfClass, Actor)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void UVolumetricsBPLIbrary_C::Get_Texture_Size(class UTexture* Texture, class UO
 	Parms.Texture = Texture;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Get Texture Size"))
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Get Texture Size", SDK_PARMS_SIZE(Params::VolumetricsBPLIbrary_C_Get_Texture_Size, Size)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -159,7 +159,7 @@ void UVolumetricsBPLIbrary_C::Create_and_Assign_RT(class UTextureRenderTarget2D*
 	Parms.Format = Format;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Create and Assign RT"))
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Create and Assign RT", SDK_PARMS_SIZE(Params::VolumetricsBPLIbrary_C_Create_and_Assign_RT, __WorldContext)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}
@@ -186,7 +186,7 @@ void UVolumetricsBPLIbrary_C::Create_and_Assign_MID(class UMaterialInstanceDynam
 	Parms.Parent = Parent;
 	Parms.__WorldContext = __WorldContext;
 
-	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Create and Assign MID"))
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Create and Assign MID", SDK_PARMS_SIZE(Params::VolumetricsBPLIbrary_C_Create_and_Assign_MID, __WorldContext)))
 	{
 		GetDefaultObj()->ProcessEvent(Func, &Parms);
 	}

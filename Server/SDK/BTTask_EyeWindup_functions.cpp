@@ -30,7 +30,7 @@ void UBTTask_EyeWindup_C::ExecuteUbergraph_BTTask_EyeWindup(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_EyeWindup_C", "ExecuteUbergraph_BTTask_EyeWindup"))
+	if (InSDKUtils::CanCall(Func, "BTTask_EyeWindup_C", "ExecuteUbergraph_BTTask_EyeWindup", SDK_PARMS_SIZE(Params::BTTask_EyeWindup_C_ExecuteUbergraph_BTTask_EyeWindup, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_EyeWindup_C::ReceiveExecuteAI(class AAIController* OwnerController,
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_EyeWindup_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_EyeWindup_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_EyeWindup_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -33,7 +33,7 @@ class FString UMetasoundFrontendLiteralBlueprintAccess::Conv_MetaSoundLiteralToS
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "Conv_MetaSoundLiteralToString"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "Conv_MetaSoundLiteralToString", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_Conv_MetaSoundLiteralToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateBoolArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateBoolArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateBoolArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateBoolMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateBoolMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateBoolMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateFloatArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateFloatArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateFloatArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -157,7 +157,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateFloatMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateFloatMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateFloatMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -188,7 +188,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateIntArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateIntArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateIntArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateIntMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateIntMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateIntMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -250,7 +250,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Param = std::move(Param);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateMetaSoundLiteralFromParam"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateMetaSoundLiteralFromParam", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateMetaSoundLiteralFromParam, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -281,7 +281,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateObjectArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateObjectArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateObjectArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateObjectMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateObjectMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateObjectMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -343,7 +343,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateStringArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateStringArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateStringArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -374,7 +374,7 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateStringMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateStringMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_CreateStringMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -406,7 +406,7 @@ TArray<bool> UMetasoundFrontendLiteralBlueprintAccess::GetBoolArrayValueFromLite
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetBoolArrayValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetBoolArrayValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetBoolArrayValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -441,7 +441,7 @@ bool UMetasoundFrontendLiteralBlueprintAccess::GetBoolValueFromLiteral(const str
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetBoolValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetBoolValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetBoolValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -476,7 +476,7 @@ TArray<float> UMetasoundFrontendLiteralBlueprintAccess::GetFloatArrayValueFromLi
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetFloatArrayValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetFloatArrayValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetFloatArrayValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -511,7 +511,7 @@ float UMetasoundFrontendLiteralBlueprintAccess::GetFloatValueFromLiteral(const s
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetFloatValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetFloatValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetFloatValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -546,7 +546,7 @@ TArray<int32> UMetasoundFrontendLiteralBlueprintAccess::GetIntArrayValueFromLite
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetIntArrayValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetIntArrayValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetIntArrayValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -581,7 +581,7 @@ int32 UMetasoundFrontendLiteralBlueprintAccess::GetIntValueFromLiteral(const str
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetIntValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetIntValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetIntValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -616,7 +616,7 @@ TArray<class UObject*> UMetasoundFrontendLiteralBlueprintAccess::GetObjectArrayV
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetObjectArrayValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetObjectArrayValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetObjectArrayValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -651,7 +651,7 @@ class UObject* UMetasoundFrontendLiteralBlueprintAccess::GetObjectValueFromLiter
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetObjectValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetObjectValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetObjectValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -686,7 +686,7 @@ TArray<class FString> UMetasoundFrontendLiteralBlueprintAccess::GetStringArrayVa
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetStringArrayValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetStringArrayValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetStringArrayValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -721,7 +721,7 @@ class FString UMetasoundFrontendLiteralBlueprintAccess::GetStringValueFromLitera
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetStringValueFromLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetStringValueFromLiteral", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetStringValueFromLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -755,7 +755,7 @@ EMetasoundFrontendLiteralType UMetasoundFrontendLiteralBlueprintAccess::GetType(
 
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetType"))
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetType", SDK_PARMS_SIZE(Params::MetasoundFrontendLiteralBlueprintAccess_GetType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -786,7 +786,7 @@ class UMetasoundGeneratorHandle* UMetasoundGeneratorHandle::CreateMetaSoundGener
 
 	Parms.OnComponent = OnComponent;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "CreateMetaSoundGeneratorHandle"))
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "CreateMetaSoundGeneratorHandle", SDK_PARMS_SIZE(Params::MetasoundGeneratorHandle_CreateMetaSoundGeneratorHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -817,7 +817,7 @@ bool UMetasoundGeneratorHandle::ApplyParameterPack(class UMetasoundParameterPack
 
 	Parms.Pack = Pack;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "ApplyParameterPack"))
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "ApplyParameterPack", SDK_PARMS_SIZE(Params::MetasoundGeneratorHandle_ApplyParameterPack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -854,7 +854,7 @@ bool UMetasoundGeneratorHandle::WatchOutput(class FName OutputName, const TDeleg
 	Parms.AnalyzerName = AnalyzerName;
 	Parms.AnalyzerOutputName = AnalyzerOutputName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "WatchOutput"))
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "WatchOutput", SDK_PARMS_SIZE(Params::MetasoundGeneratorHandle_WatchOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -884,7 +884,7 @@ void UMetasoundGeneratorHandle::EnableRuntimeRenderTiming(bool Enable) const
 
 	Parms.Enable = Enable;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "EnableRuntimeRenderTiming"))
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "EnableRuntimeRenderTiming", SDK_PARMS_SIZE(Params::MetasoundGeneratorHandle_EnableRuntimeRenderTiming, Enable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -910,7 +910,7 @@ double UMetasoundGeneratorHandle::GetCPUCoreUtilization() const
 
 	Params::MetasoundGeneratorHandle_GetCPUCoreUtilization Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "GetCPUCoreUtilization"))
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "GetCPUCoreUtilization", SDK_PARMS_SIZE(Params::MetasoundGeneratorHandle_GetCPUCoreUtilization, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -934,7 +934,7 @@ void UMetasoundGeneratorHandle::UpdateWatchers() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("MetasoundGeneratorHandle", "UpdateWatchers");
 
-	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "UpdateWatchers"))
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "UpdateWatchers", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -964,7 +964,7 @@ void UMetaSoundCacheSubsystem::PrecacheMetaSound(class UMetaSoundSource* InMetaS
 	Parms.InMetaSound = InMetaSound;
 	Parms.InNumInstances = InNumInstances;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "PrecacheMetaSound"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "PrecacheMetaSound", SDK_PARMS_SIZE(Params::MetaSoundCacheSubsystem_PrecacheMetaSound, InNumInstances)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -992,7 +992,7 @@ void UMetaSoundCacheSubsystem::RemoveCachedOperatorsForMetaSound(class UMetaSoun
 
 	Parms.InMetaSound = InMetaSound;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "RemoveCachedOperatorsForMetaSound"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "RemoveCachedOperatorsForMetaSound", SDK_PARMS_SIZE(Params::MetaSoundCacheSubsystem_RemoveCachedOperatorsForMetaSound, InMetaSound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1022,7 +1022,7 @@ void UMetaSoundCacheSubsystem::TouchOrPrecacheMetaSound(class UMetaSoundSource* 
 	Parms.InMetaSound = InMetaSound;
 	Parms.InNumInstances = InNumInstances;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "TouchOrPrecacheMetaSound"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "TouchOrPrecacheMetaSound", SDK_PARMS_SIZE(Params::MetaSoundCacheSubsystem_TouchOrPrecacheMetaSound, InNumInstances)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1052,7 +1052,7 @@ bool UMetasoundOutputBlueprintAccess::GetBool(const struct FMetaSoundOutput& Out
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetBool"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetBool", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_GetBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1087,7 +1087,7 @@ float UMetasoundOutputBlueprintAccess::GetFloat(const struct FMetaSoundOutput& O
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetFloat"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetFloat", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_GetFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1122,7 +1122,7 @@ int32 UMetasoundOutputBlueprintAccess::GetInt32(const struct FMetaSoundOutput& O
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetInt32"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetInt32", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_GetInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1157,7 +1157,7 @@ class FString UMetasoundOutputBlueprintAccess::GetString(const struct FMetaSound
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetString"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetString", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_GetString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1192,7 +1192,7 @@ double UMetasoundOutputBlueprintAccess::GetTimeSeconds(const struct FMetaSoundOu
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetTimeSeconds"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetTimeSeconds", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_GetTimeSeconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1226,7 +1226,7 @@ bool UMetasoundOutputBlueprintAccess::IsBool(const struct FMetaSoundOutput& Outp
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsBool"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsBool", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_IsBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1257,7 +1257,7 @@ bool UMetasoundOutputBlueprintAccess::IsFloat(const struct FMetaSoundOutput& Out
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsFloat"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsFloat", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_IsFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1288,7 +1288,7 @@ bool UMetasoundOutputBlueprintAccess::IsInt32(const struct FMetaSoundOutput& Out
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsInt32"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsInt32", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_IsInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1319,7 +1319,7 @@ bool UMetasoundOutputBlueprintAccess::IsString(const struct FMetaSoundOutput& Ou
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsString"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsString", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_IsString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1350,7 +1350,7 @@ bool UMetasoundOutputBlueprintAccess::IsTime(const struct FMetaSoundOutput& Outp
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsTime"))
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsTime", SDK_PARMS_SIZE(Params::MetasoundOutputBlueprintAccess_IsTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1389,7 +1389,7 @@ bool UMetaSoundOutputSubsystem::UnwatchOutput(class UAudioComponent* AudioCompon
 	Parms.AnalyzerName = AnalyzerName;
 	Parms.AnalyzerOutputName = AnalyzerOutputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundOutputSubsystem", "UnwatchOutput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundOutputSubsystem", "UnwatchOutput", SDK_PARMS_SIZE(Params::MetaSoundOutputSubsystem_UnwatchOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1428,7 +1428,7 @@ bool UMetaSoundOutputSubsystem::WatchOutput(class UAudioComponent* AudioComponen
 	Parms.AnalyzerName = AnalyzerName;
 	Parms.AnalyzerOutputName = AnalyzerOutputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundOutputSubsystem", "WatchOutput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundOutputSubsystem", "WatchOutput", SDK_PARMS_SIZE(Params::MetaSoundOutputSubsystem_WatchOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1456,7 +1456,7 @@ TArray<class FName> UMetaSoundQualityHelper::GetQualityNames()
 
 	Params::MetaSoundQualityHelper_GetQualityNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundQualityHelper", "GetQualityNames"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundQualityHelper", "GetQualityNames", SDK_PARMS_SIZE(Params::MetaSoundQualityHelper_GetQualityNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1486,7 +1486,7 @@ void UMetaSoundAssetSubsystem::RegisterAssetClassesInDirectories(const TArray<st
 
 	Parms.Directories = std::move(Directories);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundAssetSubsystem", "RegisterAssetClassesInDirectories"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundAssetSubsystem", "RegisterAssetClassesInDirectories", SDK_PARMS_SIZE(Params::MetaSoundAssetSubsystem_RegisterAssetClassesInDirectories, Directories)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1514,7 +1514,7 @@ void UMetaSoundAssetSubsystem::UnregisterAssetClassesInDirectories(const TArray<
 
 	Parms.Directories = std::move(Directories);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundAssetSubsystem", "UnregisterAssetClassesInDirectories"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundAssetSubsystem", "UnregisterAssetClassesInDirectories", SDK_PARMS_SIZE(Params::MetaSoundAssetSubsystem_UnregisterAssetClassesInDirectories, Directories)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1550,7 +1550,7 @@ struct FMetaSoundBuilderNodeOutputHandle UMetaSoundBuilderBase::AddGraphInputNod
 	Parms.DefaultValue = std::move(DefaultValue);
 	Parms.bIsConstructorInput = bIsConstructorInput;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphInputNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphInputNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddGraphInputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1591,7 +1591,7 @@ struct FMetaSoundBuilderNodeInputHandle UMetaSoundBuilderBase::AddGraphOutputNod
 	Parms.DefaultValue = std::move(DefaultValue);
 	Parms.bIsConstructorOutput = bIsConstructorOutput;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphOutputNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphOutputNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddGraphOutputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1629,7 +1629,7 @@ void UMetaSoundBuilderBase::AddGraphVariable(class FName Name_0, class FName Dat
 	Parms.DataType = DataType;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariable"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariable", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddGraphVariable, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1662,7 +1662,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddGraphVariableGetDelayedNod
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableGetDelayedNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableGetDelayedNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddGraphVariableGetDelayedNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1697,7 +1697,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddGraphVariableGetNode(class
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableGetNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableGetNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddGraphVariableGetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1732,7 +1732,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddGraphVariableSetNode(class
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableSetNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableSetNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddGraphVariableSetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1766,7 +1766,7 @@ void UMetaSoundBuilderBase::AddInterface(class FName InterfaceName, EMetaSoundBu
 
 	Parms.InterfaceName = InterfaceName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddInterface"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddInterface", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddInterface, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1799,7 +1799,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddNode(const TScriptInterfac
 
 	Parms.NodeClass = NodeClass;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1836,7 +1836,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddNodeByClassName(const stru
 	Parms.ClassName = std::move(ClassName);
 	Parms.MajorVersion = MajorVersion;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddNodeByClassName"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddNodeByClassName", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_AddNodeByClassName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1871,7 +1871,7 @@ void UMetaSoundBuilderBase::BuildAndOverwriteMetaSound(TScriptInterface<class IM
 	Parms.ExistingMetaSound = ExistingMetaSound;
 	Parms.bForceUniqueClassName = bForceUniqueClassName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "BuildAndOverwriteMetaSound"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "BuildAndOverwriteMetaSound", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_BuildAndOverwriteMetaSound, bForceUniqueClassName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1901,7 +1901,7 @@ TArray<struct FMetaSoundBuilderNodeOutputHandle> UMetaSoundBuilderBase::ConnectN
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeInputsToMatchingGraphInterfaceInputs"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeInputsToMatchingGraphInterfaceInputs", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConnectNodeInputsToMatchingGraphInterfaceInputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1937,7 +1937,7 @@ void UMetaSoundBuilderBase::ConnectNodeInputToGraphInput(class FName GraphInputN
 	Parms.GraphInputName = GraphInputName;
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeInputToGraphInput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeInputToGraphInput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConnectNodeInputToGraphInput, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1970,7 +1970,7 @@ TArray<struct FMetaSoundBuilderNodeInputHandle> UMetaSoundBuilderBase::ConnectNo
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeOutputsToMatchingGraphInterfaceOutputs"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeOutputsToMatchingGraphInterfaceOutputs", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConnectNodeOutputsToMatchingGraphInterfaceOutputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2006,7 +2006,7 @@ void UMetaSoundBuilderBase::ConnectNodeOutputToGraphOutput(class FName GraphOutp
 	Parms.GraphOutputName = GraphOutputName;
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeOutputToGraphOutput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeOutputToGraphOutput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConnectNodeOutputToGraphOutput, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2040,7 +2040,7 @@ void UMetaSoundBuilderBase::ConnectNodes(const struct FMetaSoundBuilderNodeOutpu
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodes"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodes", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConnectNodes, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2074,7 +2074,7 @@ void UMetaSoundBuilderBase::ConnectNodesByInterfaceBindings(const struct FMetaSo
 	Parms.FromNodeHandle = std::move(FromNodeHandle);
 	Parms.ToNodeHandle = std::move(ToNodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodesByInterfaceBindings"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodesByInterfaceBindings", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConnectNodesByInterfaceBindings, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2103,7 +2103,7 @@ void UMetaSoundBuilderBase::ConvertFromPreset(EMetaSoundBuilderResult* OutResult
 
 	Params::MetaSoundBuilderBase_ConvertFromPreset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConvertFromPreset"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConvertFromPreset", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConvertFromPreset, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2135,7 +2135,7 @@ void UMetaSoundBuilderBase::ConvertToPreset(const TScriptInterface<class IMetaSo
 
 	Parms.ReferencedNodeClass = ReferencedNodeClass;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConvertToPreset"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConvertToPreset", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ConvertToPreset, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2167,7 +2167,7 @@ void UMetaSoundBuilderBase::DisconnectNodeInput(const struct FMetaSoundBuilderNo
 
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodeInput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodeInput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_DisconnectNodeInput, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2199,7 +2199,7 @@ void UMetaSoundBuilderBase::DisconnectNodeOutput(const struct FMetaSoundBuilderN
 
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodeOutput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodeOutput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_DisconnectNodeOutput, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2233,7 +2233,7 @@ void UMetaSoundBuilderBase::DisconnectNodes(const struct FMetaSoundBuilderNodeOu
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodes"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodes", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_DisconnectNodes, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2267,7 +2267,7 @@ void UMetaSoundBuilderBase::DisconnectNodesByInterfaceBindings(const struct FMet
 	Parms.FromNodeHandle = std::move(FromNodeHandle);
 	Parms.ToNodeHandle = std::move(ToNodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodesByInterfaceBindings"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodesByInterfaceBindings", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_DisconnectNodesByInterfaceBindings, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2302,7 +2302,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindGraphInputNode(class FNam
 
 	Parms.InputName = InputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindGraphInputNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindGraphInputNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindGraphInputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2345,7 +2345,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindGraphOutputNode(class FNa
 
 	Parms.OutputName = OutputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindGraphOutputNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindGraphOutputNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindGraphOutputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2386,7 +2386,7 @@ TArray<struct FMetaSoundNodeHandle> UMetaSoundBuilderBase::FindInterfaceInputNod
 
 	Parms.InterfaceName = InterfaceName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindInterfaceInputNodes"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindInterfaceInputNodes", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindInterfaceInputNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2421,7 +2421,7 @@ TArray<struct FMetaSoundNodeHandle> UMetaSoundBuilderBase::FindInterfaceOutputNo
 
 	Parms.InterfaceName = InterfaceName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindInterfaceOutputNodes"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindInterfaceOutputNodes", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindInterfaceOutputNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2456,7 +2456,7 @@ struct FMetasoundFrontendVersion UMetaSoundBuilderBase::FindNodeClassVersion(con
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeClassVersion"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeClassVersion", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeClassVersion, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2493,7 +2493,7 @@ struct FMetaSoundBuilderNodeInputHandle UMetaSoundBuilderBase::FindNodeInputByNa
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.InputName = InputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputByName"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputByName", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeInputByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2528,7 +2528,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindNodeInputParent(const str
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputParent"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputParent", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeInputParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2563,7 +2563,7 @@ TArray<struct FMetaSoundBuilderNodeInputHandle> UMetaSoundBuilderBase::FindNodeI
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputs"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputs", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeInputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2600,7 +2600,7 @@ TArray<struct FMetaSoundBuilderNodeInputHandle> UMetaSoundBuilderBase::FindNodeI
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.DataType = DataType;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputsByDataType"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputsByDataType", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeInputsByDataType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2637,7 +2637,7 @@ struct FMetaSoundBuilderNodeOutputHandle UMetaSoundBuilderBase::FindNodeOutputBy
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.OutputName = OutputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputByName"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputByName", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeOutputByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2672,7 +2672,7 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindNodeOutputParent(const st
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputParent"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputParent", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeOutputParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2707,7 +2707,7 @@ TArray<struct FMetaSoundBuilderNodeOutputHandle> UMetaSoundBuilderBase::FindNode
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputs"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputs", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeOutputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2744,7 +2744,7 @@ TArray<struct FMetaSoundBuilderNodeOutputHandle> UMetaSoundBuilderBase::FindNode
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.DataType = DataType;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputsByDataType"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputsByDataType", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_FindNodeOutputsByDataType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2779,7 +2779,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetNodeInputClassDefault
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputClassDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputClassDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetNodeInputClassDefault, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2815,7 +2815,7 @@ void UMetaSoundBuilderBase::GetNodeInputData(const struct FMetaSoundBuilderNodeI
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputData"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputData", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetNodeInputData, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2854,7 +2854,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetNodeInputDefault(cons
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetNodeInputDefault, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2890,7 +2890,7 @@ void UMetaSoundBuilderBase::GetNodeOutputData(const struct FMetaSoundBuilderNode
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeOutputData"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeOutputData", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetNodeOutputData, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2928,7 +2928,7 @@ void UMetaSoundBuilderBase::RemoveGraphInput(class FName Name_0, EMetaSoundBuild
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphInput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphInput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_RemoveGraphInput, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2960,7 +2960,7 @@ void UMetaSoundBuilderBase::RemoveGraphOutput(class FName Name_0, EMetaSoundBuil
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphOutput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphOutput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_RemoveGraphOutput, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2992,7 +2992,7 @@ void UMetaSoundBuilderBase::RemoveGraphVariable(class FName Name_0, EMetaSoundBu
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphVariable"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphVariable", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_RemoveGraphVariable, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3024,7 +3024,7 @@ void UMetaSoundBuilderBase::RemoveInterface(class FName InterfaceName, EMetaSoun
 
 	Parms.InterfaceName = InterfaceName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveInterface"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveInterface", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_RemoveInterface, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3058,7 +3058,7 @@ void UMetaSoundBuilderBase::RemoveNode(const struct FMetaSoundNodeHandle& NodeHa
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.bRemoveUnusedDependencies = bRemoveUnusedDependencies;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_RemoveNode, bRemoveUnusedDependencies)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3090,7 +3090,7 @@ void UMetaSoundBuilderBase::RemoveNodeInputDefault(const struct FMetaSoundBuilde
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveNodeInputDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveNodeInputDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_RemoveNodeInputDefault, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3115,7 +3115,7 @@ void UMetaSoundBuilderBase::RemoveUnusedDependencies()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MetaSoundBuilderBase", "RemoveUnusedDependencies");
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveUnusedDependencies"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveUnusedDependencies", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3146,7 +3146,7 @@ void UMetaSoundBuilderBase::SetGraphInputAccessType(class FName InputName, EMeta
 	Parms.InputName = InputName;
 	Parms.AccessType = AccessType;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputAccessType"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputAccessType", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphInputAccessType, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3180,7 +3180,7 @@ void UMetaSoundBuilderBase::SetGraphInputDataType(class FName InputName, class F
 	Parms.InputName = InputName;
 	Parms.DataType = DataType;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputDataType"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputDataType", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphInputDataType, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3214,7 +3214,7 @@ void UMetaSoundBuilderBase::SetGraphInputDefault(class FName InputName, const st
 	Parms.InputName = InputName;
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphInputDefault, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3248,7 +3248,7 @@ void UMetaSoundBuilderBase::SetGraphInputName(class FName InputName, class FName
 	Parms.InputName = InputName;
 	Parms.NewName = NewName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputName"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputName", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphInputName, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3282,7 +3282,7 @@ void UMetaSoundBuilderBase::SetGraphOutputAccessType(class FName OutputName, EMe
 	Parms.OutputName = OutputName;
 	Parms.AccessType = AccessType;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputAccessType"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputAccessType", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphOutputAccessType, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3316,7 +3316,7 @@ void UMetaSoundBuilderBase::SetGraphOutputDataType(class FName OutputName, class
 	Parms.OutputName = OutputName;
 	Parms.DataType = DataType;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputDataType"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputDataType", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphOutputDataType, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3350,7 +3350,7 @@ void UMetaSoundBuilderBase::SetGraphOutputName(class FName OutputName, class FNa
 	Parms.OutputName = OutputName;
 	Parms.NewName = NewName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputName"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputName", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetGraphOutputName, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3384,7 +3384,7 @@ void UMetaSoundBuilderBase::SetNodeInputDefault(const struct FMetaSoundBuilderNo
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 	Parms.Literal = std::move(Literal);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetNodeInputDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetNodeInputDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_SetNodeInputDefault, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3418,7 +3418,7 @@ TScriptInterface<class IMetaSoundDocumentInterface> UMetaSoundBuilderBase::Build
 	Parms.Parent = Parent;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "Build"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "Build", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_Build, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3449,7 +3449,7 @@ TScriptInterface<class IMetaSoundDocumentInterface> UMetaSoundBuilderBase::Build
 
 	Parms.NameBase = NameBase;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "BuildNewMetaSound"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "BuildNewMetaSound", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_BuildNewMetaSound, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3480,7 +3480,7 @@ bool UMetaSoundBuilderBase::ContainsNode(const struct FMetaSoundNodeHandle& Node
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNode"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNode", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ContainsNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3511,7 +3511,7 @@ bool UMetaSoundBuilderBase::ContainsNodeInput(const struct FMetaSoundBuilderNode
 
 	Parms.Input = std::move(Input);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNodeInput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNodeInput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ContainsNodeInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3542,7 +3542,7 @@ bool UMetaSoundBuilderBase::ContainsNodeOutput(const struct FMetaSoundBuilderNod
 
 	Parms.Output = std::move(Output);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNodeOutput"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNodeOutput", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_ContainsNodeOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3574,7 +3574,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetGraphInputDefault(cla
 
 	Parms.InputName = InputName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphInputDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphInputDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetGraphInputDefault, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3606,7 +3606,7 @@ TArray<class FName> UMetaSoundBuilderBase::GetGraphInputNames(EMetaSoundBuilderR
 
 	Params::MetaSoundBuilderBase_GetGraphInputNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphInputNames"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphInputNames", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetGraphInputNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3638,7 +3638,7 @@ TArray<class FName> UMetaSoundBuilderBase::GetGraphOutputNames(EMetaSoundBuilder
 
 	Params::MetaSoundBuilderBase_GetGraphOutputNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphOutputNames"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphOutputNames", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetGraphOutputNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3673,7 +3673,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetGraphVariableDefault(
 
 	Parms.VariableName = VariableName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphVariableDefault"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphVariableDefault", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetGraphVariableDefault, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3707,7 +3707,7 @@ bool UMetaSoundBuilderBase::GetNodeInputIsConstructorPin(const struct FMetaSound
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputIsConstructorPin"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputIsConstructorPin", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetNodeInputIsConstructorPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3738,7 +3738,7 @@ bool UMetaSoundBuilderBase::GetNodeOutputIsConstructorPin(const struct FMetaSoun
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeOutputIsConstructorPin"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeOutputIsConstructorPin", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetNodeOutputIsConstructorPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3766,7 +3766,7 @@ class UObject* UMetaSoundBuilderBase::GetReferencedPresetAsset() const
 
 	Params::MetaSoundBuilderBase_GetReferencedPresetAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetReferencedPresetAsset"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetReferencedPresetAsset", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetReferencedPresetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3794,7 +3794,7 @@ struct FMetasoundFrontendClassName UMetaSoundBuilderBase::GetRootGraphClassName(
 
 	Params::MetaSoundBuilderBase_GetRootGraphClassName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetRootGraphClassName"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetRootGraphClassName", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_GetRootGraphClassName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3825,7 +3825,7 @@ bool UMetaSoundBuilderBase::InterfaceIsDeclared(class FName InterfaceName) const
 
 	Parms.InterfaceName = InterfaceName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "InterfaceIsDeclared"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "InterfaceIsDeclared", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_InterfaceIsDeclared, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3853,7 +3853,7 @@ bool UMetaSoundBuilderBase::IsPreset() const
 
 	Params::MetaSoundBuilderBase_IsPreset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "IsPreset"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "IsPreset", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_IsPreset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3884,7 +3884,7 @@ bool UMetaSoundBuilderBase::NodeInputIsConnected(const struct FMetaSoundBuilderN
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodeInputIsConnected"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodeInputIsConnected", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_NodeInputIsConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3915,7 +3915,7 @@ bool UMetaSoundBuilderBase::NodeOutputIsConnected(const struct FMetaSoundBuilder
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodeOutputIsConnected"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodeOutputIsConnected", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_NodeOutputIsConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3948,7 +3948,7 @@ bool UMetaSoundBuilderBase::NodesAreConnected(const struct FMetaSoundBuilderNode
 	Parms.OutputHandle = std::move(OutputHandle);
 	Parms.InputHandle = std::move(InputHandle);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodesAreConnected"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodesAreConnected", SDK_PARMS_SIZE(Params::MetaSoundBuilderBase_NodesAreConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3984,7 +3984,7 @@ void UMetaSoundSourceBuilder::Audition(class UObject* Parent, class UAudioCompon
 	Parms.OnCreateGenerator = OnCreateGenerator;
 	Parms.bLiveUpdatesEnabled = bLiveUpdatesEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "Audition"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "Audition", SDK_PARMS_SIZE(Params::MetaSoundSourceBuilder_Audition, bLiveUpdatesEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4012,7 +4012,7 @@ void UMetaSoundSourceBuilder::SetBlockRateOverride(float BlockRate)
 
 	Parms.BlockRate = BlockRate;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetBlockRateOverride"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetBlockRateOverride", SDK_PARMS_SIZE(Params::MetaSoundSourceBuilder_SetBlockRateOverride, BlockRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4041,7 +4041,7 @@ void UMetaSoundSourceBuilder::SetFormat(EMetaSoundOutputAudioFormat OutputFormat
 
 	Parms.OutputFormat = OutputFormat;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetFormat"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetFormat", SDK_PARMS_SIZE(Params::MetaSoundSourceBuilder_SetFormat, OutResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4072,7 +4072,7 @@ void UMetaSoundSourceBuilder::SetQuality(class FName Quality)
 
 	Parms.Quality = Quality;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetQuality"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetQuality", SDK_PARMS_SIZE(Params::MetaSoundSourceBuilder_SetQuality, Quality)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4100,7 +4100,7 @@ void UMetaSoundSourceBuilder::SetSampleRateOverride(int32 SampleRate)
 
 	Parms.SampleRate = SampleRate;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetSampleRateOverride"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetSampleRateOverride", SDK_PARMS_SIZE(Params::MetaSoundSourceBuilder_SetSampleRateOverride, SampleRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4126,7 +4126,7 @@ bool UMetaSoundSourceBuilder::GetLiveUpdatesEnabled() const
 
 	Params::MetaSoundSourceBuilder_GetLiveUpdatesEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "GetLiveUpdatesEnabled"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "GetLiveUpdatesEnabled", SDK_PARMS_SIZE(Params::MetaSoundSourceBuilder_GetLiveUpdatesEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4158,7 +4158,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateBoolArrayMeta
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateBoolArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateBoolArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateBoolArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4193,7 +4193,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateBoolMetaSound
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateBoolMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateBoolMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateBoolMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4228,7 +4228,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateFloatArrayMet
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateFloatArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateFloatArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateFloatArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4263,7 +4263,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateFloatMetaSoun
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateFloatMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateFloatMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateFloatMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4298,7 +4298,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateIntArrayMetaS
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateIntArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateIntArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateIntArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4333,7 +4333,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateIntMetaSoundL
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateIntMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateIntMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateIntMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4367,7 +4367,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateMetaSoundLite
 
 	Parms.Param = std::move(Param);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateMetaSoundLiteralFromParam"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateMetaSoundLiteralFromParam", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateMetaSoundLiteralFromParam, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4398,7 +4398,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateObjectArrayMe
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateObjectArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateObjectArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateObjectArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4429,7 +4429,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateObjectMetaSou
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateObjectMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateObjectMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateObjectMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4461,7 +4461,7 @@ class UMetaSoundPatchBuilder* UMetaSoundBuilderSubsystem::CreatePatchBuilder(cla
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreatePatchBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreatePatchBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreatePatchBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4498,7 +4498,7 @@ class UMetaSoundPatchBuilder* UMetaSoundBuilderSubsystem::CreatePatchPresetBuild
 	Parms.BuilderName = BuilderName;
 	Parms.ReferencedPatchClass = ReferencedPatchClass;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreatePatchPresetBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreatePatchPresetBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreatePatchPresetBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4540,7 +4540,7 @@ class UMetaSoundSourceBuilder* UMetaSoundBuilderSubsystem::CreateSourceBuilder(c
 	Parms.OutputFormat = OutputFormat;
 	Parms.bIsOneShot = bIsOneShot;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateSourceBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateSourceBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateSourceBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4586,7 +4586,7 @@ class UMetaSoundSourceBuilder* UMetaSoundBuilderSubsystem::CreateSourcePresetBui
 	Parms.BuilderName = BuilderName;
 	Parms.ReferencedSourceClass = ReferencedSourceClass;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateSourcePresetBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateSourcePresetBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateSourcePresetBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4621,7 +4621,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateStringArrayMe
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateStringArrayMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateStringArrayMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateStringArrayMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4656,7 +4656,7 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateStringMetaSou
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateStringMetaSoundLiteral"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateStringMetaSoundLiteral", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_CreateStringMetaSoundLiteral, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4690,7 +4690,7 @@ class UMetaSoundBuilderBase* UMetaSoundBuilderSubsystem::FindBuilder(class FName
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_FindBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4721,7 +4721,7 @@ class UMetaSoundPatchBuilder* UMetaSoundBuilderSubsystem::FindPatchBuilder(class
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindPatchBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindPatchBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_FindPatchBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4752,7 +4752,7 @@ class UMetaSoundSourceBuilder* UMetaSoundBuilderSubsystem::FindSourceBuilder(cla
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindSourceBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindSourceBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_FindSourceBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4784,7 +4784,7 @@ void UMetaSoundBuilderSubsystem::RegisterBuilder(class FName BuilderName, class 
 	Parms.BuilderName = BuilderName;
 	Parms.Builder = Builder;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_RegisterBuilder, Builder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4814,7 +4814,7 @@ void UMetaSoundBuilderSubsystem::RegisterPatchBuilder(class FName BuilderName, c
 	Parms.BuilderName = BuilderName;
 	Parms.Builder = Builder;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterPatchBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterPatchBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_RegisterPatchBuilder, Builder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4844,7 +4844,7 @@ void UMetaSoundBuilderSubsystem::RegisterSourceBuilder(class FName BuilderName, 
 	Parms.BuilderName = BuilderName;
 	Parms.Builder = Builder;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterSourceBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterSourceBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_RegisterSourceBuilder, Builder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4873,7 +4873,7 @@ bool UMetaSoundBuilderSubsystem::SetTargetPage(class FName PageName)
 
 	Parms.PageName = PageName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "SetTargetPage"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "SetTargetPage", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_SetTargetPage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4904,7 +4904,7 @@ bool UMetaSoundBuilderSubsystem::UnregisterBuilder(class FName BuilderName)
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_UnregisterBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4935,7 +4935,7 @@ bool UMetaSoundBuilderSubsystem::UnregisterPatchBuilder(class FName BuilderName)
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterPatchBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterPatchBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_UnregisterPatchBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4966,7 +4966,7 @@ bool UMetaSoundBuilderSubsystem::UnregisterSourceBuilder(class FName BuilderName
 
 	Parms.BuilderName = BuilderName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterSourceBuilder"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterSourceBuilder", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_UnregisterSourceBuilder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4997,7 +4997,7 @@ class UMetaSoundBuilderBase* UMetaSoundBuilderSubsystem::FindBuilderOfDocument(T
 
 	Parms.InMetaSound = InMetaSound;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindBuilderOfDocument"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindBuilderOfDocument", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_FindBuilderOfDocument, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5028,7 +5028,7 @@ bool UMetaSoundBuilderSubsystem::IsInterfaceRegistered(class FName InInterfaceNa
 
 	Parms.InInterfaceName = InInterfaceName;
 
-	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "IsInterfaceRegistered"))
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "IsInterfaceRegistered", SDK_PARMS_SIZE(Params::MetaSoundBuilderSubsystem_IsInterfaceRegistered, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

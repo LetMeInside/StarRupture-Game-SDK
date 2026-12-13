@@ -30,7 +30,7 @@ EStreamlineReflexMode UStreamlineLibraryReflex::GetDefaultReflexMode()
 
 	Params::StreamlineLibraryReflex_GetDefaultReflexMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetDefaultReflexMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetDefaultReflexMode", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_GetDefaultReflexMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ float UStreamlineLibraryReflex::GetGameLatencyInMs()
 
 	Params::StreamlineLibraryReflex_GetGameLatencyInMs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetGameLatencyInMs"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetGameLatencyInMs", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_GetGameLatencyInMs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ float UStreamlineLibraryReflex::GetGameToRenderLatencyInMs()
 
 	Params::StreamlineLibraryReflex_GetGameToRenderLatencyInMs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetGameToRenderLatencyInMs"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetGameToRenderLatencyInMs", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_GetGameToRenderLatencyInMs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ EStreamlineReflexMode UStreamlineLibraryReflex::GetReflexMode()
 
 	Params::StreamlineLibraryReflex_GetReflexMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetReflexMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetReflexMode", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_GetReflexMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ float UStreamlineLibraryReflex::GetRenderLatencyInMs()
 
 	Params::StreamlineLibraryReflex_GetRenderLatencyInMs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetRenderLatencyInMs"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetRenderLatencyInMs", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_GetRenderLatencyInMs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ TArray<EStreamlineReflexMode> UStreamlineLibraryReflex::GetSupportedReflexModes(
 
 	Params::StreamlineLibraryReflex_GetSupportedReflexModes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetSupportedReflexModes"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "GetSupportedReflexModes", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_GetSupportedReflexModes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ bool UStreamlineLibraryReflex::IsReflexModeSupported(EStreamlineReflexMode Refle
 
 	Parms.ReflexMode = ReflexMode;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "IsReflexModeSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "IsReflexModeSupported", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_IsReflexModeSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -229,7 +229,7 @@ bool UStreamlineLibraryReflex::IsReflexSupported()
 
 	Params::StreamlineLibraryReflex_IsReflexSupported Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "IsReflexSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "IsReflexSupported", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_IsReflexSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -257,7 +257,7 @@ EStreamlineFeatureSupport UStreamlineLibraryReflex::QueryReflexSupport()
 
 	Params::StreamlineLibraryReflex_QueryReflexSupport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "QueryReflexSupport"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "QueryReflexSupport", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_QueryReflexSupport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -287,7 +287,7 @@ void UStreamlineLibraryReflex::SetReflexMode(const EStreamlineReflexMode Mode)
 
 	Parms.Mode = Mode;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "SetReflexMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryReflex", "SetReflexMode", SDK_PARMS_SIZE(Params::StreamlineLibraryReflex_SetReflexMode, Mode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

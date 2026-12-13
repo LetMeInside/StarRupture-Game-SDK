@@ -39,7 +39,7 @@ class UAsyncAction_ListenForAsyncMessage* UAsyncAction_ListenForAsyncMessage::St
 	Parms.DesiredEndpoint = DesiredEndpoint;
 	Parms.TickGroup = TickGroup;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForAsyncMessage", "StartListeningForAsyncMessage"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForAsyncMessage", "StartListeningForAsyncMessage", SDK_PARMS_SIZE(Params::AsyncAction_ListenForAsyncMessage_StartListeningForAsyncMessage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -63,7 +63,7 @@ void UAsyncAction_ListenForAsyncMessage::StopListeningForAsyncMessage()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AsyncAction_ListenForAsyncMessage", "StopListeningForAsyncMessage");
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForAsyncMessage", "StopListeningForAsyncMessage"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForAsyncMessage", "StopListeningForAsyncMessage", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ class FString UAsyncMessageSystemBlueprintLibrary::Conv_AsyncMessageIdToString(c
 
 	Parms.MessageId = std::move(MessageId);
 
-	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "Conv_AsyncMessageIdToString"))
+	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "Conv_AsyncMessageIdToString", SDK_PARMS_SIZE(Params::AsyncMessageSystemBlueprintLibrary_Conv_AsyncMessageIdToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ class FString UAsyncMessageSystemBlueprintLibrary::GetMessageBlueprintScriptCall
 
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "GetMessageBlueprintScriptCallstack"))
+	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "GetMessageBlueprintScriptCallstack", SDK_PARMS_SIZE(Params::AsyncMessageSystemBlueprintLibrary_GetMessageBlueprintScriptCallstack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ class FString UAsyncMessageSystemBlueprintLibrary::GetMessageNativeQueueCallstac
 
 	Parms.Message = std::move(Message);
 
-	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "GetMessageNativeQueueCallstack"))
+	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "GetMessageNativeQueueCallstack", SDK_PARMS_SIZE(Params::AsyncMessageSystemBlueprintLibrary_GetMessageNativeQueueCallstack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -191,7 +191,7 @@ bool UAsyncMessageSystemBlueprintLibrary::QueueAsyncMessageForBroadcast(class UO
 	Parms.Payload = std::move(Payload);
 	Parms.DesiredEndpoint = DesiredEndpoint;
 
-	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "QueueAsyncMessageForBroadcast"))
+	if (InSDKUtils::CanCall(Func, "AsyncMessageSystemBlueprintLibrary", "QueueAsyncMessageForBroadcast", SDK_PARMS_SIZE(Params::AsyncMessageSystemBlueprintLibrary_QueueAsyncMessageForBroadcast, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

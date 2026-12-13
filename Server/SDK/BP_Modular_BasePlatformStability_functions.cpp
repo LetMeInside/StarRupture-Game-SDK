@@ -24,7 +24,7 @@ void ABP_Modular_BasePlatformStability_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Modular_BasePlatformStability_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Modular_BasePlatformStability_C::ExecuteUbergraph_BP_Modular_BasePlatfo
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "ExecuteUbergraph_BP_Modular_BasePlatformStability"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "ExecuteUbergraph_BP_Modular_BasePlatformStability", SDK_PARMS_SIZE(Params::BP_Modular_BasePlatformStability_C_ExecuteUbergraph_BP_Modular_BasePlatformStability, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void ABP_Modular_BasePlatformStability_C::GetBuildingMeshes(class UMeshComponent
 
 	Params::BP_Modular_BasePlatformStability_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatformStability_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Modular_BasePlatformStability_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

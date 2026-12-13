@@ -33,7 +33,7 @@ bool UHoudiniAssetBlueprintComponent::HasParameter(const class FString& Name_0)
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniAssetBlueprintComponent", "HasParameter"))
+	if (InSDKUtils::CanCall(Func, "HoudiniAssetBlueprintComponent", "HasParameter", SDK_PARMS_SIZE(Params::HoudiniAssetBlueprintComponent_HasParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -67,7 +67,7 @@ void UHoudiniAssetBlueprintComponent::SetFloatParameter(const class FString& Nam
 	Parms.Value = Value;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniAssetBlueprintComponent", "SetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "HoudiniAssetBlueprintComponent", "SetFloatParameter", SDK_PARMS_SIZE(Params::HoudiniAssetBlueprintComponent_SetFloatParameter, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -99,7 +99,7 @@ void UHoudiniAssetBlueprintComponent::SetToggleValueAt(const class FString& Name
 	Parms.Value = Value;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniAssetBlueprintComponent", "SetToggleValueAt"))
+	if (InSDKUtils::CanCall(Func, "HoudiniAssetBlueprintComponent", "SetToggleValueAt", SDK_PARMS_SIZE(Params::HoudiniAssetBlueprintComponent_SetToggleValueAt, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -128,7 +128,7 @@ uint32 UHoudiniStaticMesh::AddStaticMaterial(const struct FStaticMaterial& InSta
 
 	Parms.InStaticMaterial = std::move(InStaticMaterial);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "AddStaticMaterial"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "AddStaticMaterial", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_AddStaticMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -158,7 +158,7 @@ void UHoudiniStaticMesh::CalculateNormals(bool bInComputeWeightedNormals)
 
 	Parms.bInComputeWeightedNormals = bInComputeWeightedNormals;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "CalculateNormals"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "CalculateNormals", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_CalculateNormals, bInComputeWeightedNormals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ void UHoudiniStaticMesh::CalculateTangents(bool bInComputeWeightedNormals)
 
 	Parms.bInComputeWeightedNormals = bInComputeWeightedNormals;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "CalculateTangents"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "CalculateTangents", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_CalculateTangents, bInComputeWeightedNormals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -215,7 +215,7 @@ class UMaterialInterface* UHoudiniStaticMesh::GetMaterial(int32 InMaterialIndex)
 
 	Parms.InMaterialIndex = InMaterialIndex;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetMaterial"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetMaterial", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -259,7 +259,7 @@ void UHoudiniStaticMesh::Initialize(uint32 InNumVertices, uint32 InNumTriangles,
 	Parms.bInHasColors = bInHasColors;
 	Parms.bInHasPerFaceMaterials = bInHasPerFaceMaterials;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "Initialize", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_Initialize, bInHasPerFaceMaterials)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -281,7 +281,7 @@ void UHoudiniStaticMesh::Optimize()
 	if (Func == nullptr)
 		Func = Class->GetFunction("HoudiniStaticMesh", "Optimize");
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "Optimize"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "Optimize", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -309,7 +309,7 @@ void UHoudiniStaticMesh::SetHasColors(bool bInHasColors)
 
 	Parms.bInHasColors = bInHasColors;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasColors"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasColors", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetHasColors, bInHasColors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -337,7 +337,7 @@ void UHoudiniStaticMesh::SetHasNormals(bool bInHasNormals)
 
 	Parms.bInHasNormals = bInHasNormals;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasNormals"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasNormals", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetHasNormals, bInHasNormals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -365,7 +365,7 @@ void UHoudiniStaticMesh::SetHasPerFaceMaterials(bool bInHasPerFaceMaterials)
 
 	Parms.bInHasPerFaceMaterials = bInHasPerFaceMaterials;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasPerFaceMaterials"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasPerFaceMaterials", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetHasPerFaceMaterials, bInHasPerFaceMaterials)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -393,7 +393,7 @@ void UHoudiniStaticMesh::SetHasTangents(bool bInHasTangents)
 
 	Parms.bInHasTangents = bInHasTangents;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasTangents"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetHasTangents", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetHasTangents, bInHasTangents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -421,7 +421,7 @@ void UHoudiniStaticMesh::SetNumStaticMaterials(uint32 InNumStaticMaterials)
 
 	Parms.InNumStaticMaterials = InNumStaticMaterials;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetNumStaticMaterials"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetNumStaticMaterials", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetNumStaticMaterials, InNumStaticMaterials)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -449,7 +449,7 @@ void UHoudiniStaticMesh::SetNumUVLayers(uint32 InNumUVLayers)
 
 	Parms.InNumUVLayers = InNumUVLayers;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetNumUVLayers"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetNumUVLayers", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetNumUVLayers, InNumUVLayers)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -479,7 +479,7 @@ void UHoudiniStaticMesh::SetStaticMaterial(uint32 InMaterialIndex, const struct 
 	Parms.InMaterialIndex = InMaterialIndex;
 	Parms.InStaticMaterial = std::move(InStaticMaterial);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetStaticMaterial"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetStaticMaterial", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetStaticMaterial, InStaticMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -509,7 +509,7 @@ void UHoudiniStaticMesh::SetTriangleMaterialID(uint32 InTriangleIndex, int32 InM
 	Parms.InTriangleIndex = InTriangleIndex;
 	Parms.InMaterialID = InMaterialID;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleMaterialID"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleMaterialID", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleMaterialID, InMaterialID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -541,7 +541,7 @@ void UHoudiniStaticMesh::SetTriangleVertexColor(uint32 InTriangleIndex, uint8 In
 	Parms.InTriangleVertexIndex = InTriangleVertexIndex;
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexColor"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexColor", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleVertexColor, InColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -571,7 +571,7 @@ void UHoudiniStaticMesh::SetTriangleVertexIndices(uint32 InTriangleIndex, const 
 	Parms.InTriangleIndex = InTriangleIndex;
 	Parms.InTriangleVertexIndices = std::move(InTriangleVertexIndices);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexIndices"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexIndices", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleVertexIndices, InTriangleVertexIndices)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -603,7 +603,7 @@ void UHoudiniStaticMesh::SetTriangleVertexNormal(uint32 InTriangleIndex, uint8 I
 	Parms.InTriangleVertexIndex = InTriangleVertexIndex;
 	Parms.InNormal = std::move(InNormal);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexNormal"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexNormal", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleVertexNormal, InNormal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -635,7 +635,7 @@ void UHoudiniStaticMesh::SetTriangleVertexUTangent(uint32 InTriangleIndex, uint8
 	Parms.InTriangleVertexIndex = InTriangleVertexIndex;
 	Parms.InUTangent = std::move(InUTangent);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexUTangent"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexUTangent", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleVertexUTangent, InUTangent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -669,7 +669,7 @@ void UHoudiniStaticMesh::SetTriangleVertexUV(uint32 InTriangleIndex, uint8 InTri
 	Parms.InUVLayer = InUVLayer;
 	Parms.InUV = std::move(InUV);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexUV"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexUV", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleVertexUV, InUV)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -701,7 +701,7 @@ void UHoudiniStaticMesh::SetTriangleVertexVTangent(uint32 InTriangleIndex, uint8
 	Parms.InTriangleVertexIndex = InTriangleVertexIndex;
 	Parms.InVTangent = std::move(InVTangent);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexVTangent"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetTriangleVertexVTangent", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetTriangleVertexVTangent, InVTangent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -731,7 +731,7 @@ void UHoudiniStaticMesh::SetVertexPosition(uint32 InVertexIndex, const struct FV
 	Parms.InVertexIndex = InVertexIndex;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetVertexPosition"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "SetVertexPosition", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_SetVertexPosition, InPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -757,7 +757,7 @@ struct FBox UHoudiniStaticMesh::CalcBounds() const
 
 	Params::HoudiniStaticMesh_CalcBounds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "CalcBounds"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "CalcBounds", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_CalcBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -785,7 +785,7 @@ const TArray<int32> UHoudiniStaticMesh::GetMaterialIDsPerTriangle() const
 
 	Params::HoudiniStaticMesh_GetMaterialIDsPerTriangle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetMaterialIDsPerTriangle"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetMaterialIDsPerTriangle", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetMaterialIDsPerTriangle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -816,7 +816,7 @@ int32 UHoudiniStaticMesh::GetMaterialIndex(class FName InMaterialSlotName) const
 
 	Parms.InMaterialSlotName = InMaterialSlotName;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetMaterialIndex"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetMaterialIndex", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetMaterialIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -844,7 +844,7 @@ uint32 UHoudiniStaticMesh::GetNumStaticMaterials() const
 
 	Params::HoudiniStaticMesh_GetNumStaticMaterials Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumStaticMaterials"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumStaticMaterials", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetNumStaticMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -872,7 +872,7 @@ uint32 UHoudiniStaticMesh::GetNumTriangles() const
 
 	Params::HoudiniStaticMesh_GetNumTriangles Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumTriangles"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumTriangles", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetNumTriangles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -900,7 +900,7 @@ uint32 UHoudiniStaticMesh::GetNumUVLayers() const
 
 	Params::HoudiniStaticMesh_GetNumUVLayers Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumUVLayers"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumUVLayers", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetNumUVLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -928,7 +928,7 @@ uint32 UHoudiniStaticMesh::GetNumVertexInstances() const
 
 	Params::HoudiniStaticMesh_GetNumVertexInstances Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumVertexInstances"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumVertexInstances", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetNumVertexInstances, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -956,7 +956,7 @@ uint32 UHoudiniStaticMesh::GetNumVertices() const
 
 	Params::HoudiniStaticMesh_GetNumVertices Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumVertices"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetNumVertices", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetNumVertices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -984,7 +984,7 @@ const TArray<struct FStaticMaterial> UHoudiniStaticMesh::GetStaticMaterials() co
 
 	Params::HoudiniStaticMesh_GetStaticMaterials Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetStaticMaterials"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetStaticMaterials", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetStaticMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1012,7 +1012,7 @@ const TArray<struct FIntVector> UHoudiniStaticMesh::GetTriangleIndices() const
 
 	Params::HoudiniStaticMesh_GetTriangleIndices Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetTriangleIndices"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetTriangleIndices", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetTriangleIndices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1040,7 +1040,7 @@ const TArray<struct FColor> UHoudiniStaticMesh::GetVertexInstanceColors() const
 
 	Params::HoudiniStaticMesh_GetVertexInstanceColors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceColors"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceColors", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetVertexInstanceColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1068,7 +1068,7 @@ const TArray<struct FVector3f> UHoudiniStaticMesh::GetVertexInstanceNormals() co
 
 	Params::HoudiniStaticMesh_GetVertexInstanceNormals Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceNormals"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceNormals", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetVertexInstanceNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1096,7 +1096,7 @@ const TArray<struct FVector3f> UHoudiniStaticMesh::GetVertexInstanceUTangents() 
 
 	Params::HoudiniStaticMesh_GetVertexInstanceUTangents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceUTangents"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceUTangents", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetVertexInstanceUTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1124,7 +1124,7 @@ const TArray<struct FVector2f> UHoudiniStaticMesh::GetVertexInstanceUVs() const
 
 	Params::HoudiniStaticMesh_GetVertexInstanceUVs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceUVs"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceUVs", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetVertexInstanceUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1152,7 +1152,7 @@ const TArray<struct FVector3f> UHoudiniStaticMesh::GetVertexInstanceVTangents() 
 
 	Params::HoudiniStaticMesh_GetVertexInstanceVTangents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceVTangents"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexInstanceVTangents", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetVertexInstanceVTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1180,7 +1180,7 @@ const TArray<struct FVector3f> UHoudiniStaticMesh::GetVertexPositions() const
 
 	Params::HoudiniStaticMesh_GetVertexPositions Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexPositions"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "GetVertexPositions", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_GetVertexPositions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1208,7 +1208,7 @@ bool UHoudiniStaticMesh::HasColors() const
 
 	Params::HoudiniStaticMesh_HasColors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasColors"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasColors", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_HasColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1236,7 +1236,7 @@ bool UHoudiniStaticMesh::HasNormals() const
 
 	Params::HoudiniStaticMesh_HasNormals Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasNormals"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasNormals", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_HasNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1264,7 +1264,7 @@ bool UHoudiniStaticMesh::HasPerFaceMaterials() const
 
 	Params::HoudiniStaticMesh_HasPerFaceMaterials Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasPerFaceMaterials"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasPerFaceMaterials", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_HasPerFaceMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1292,7 +1292,7 @@ bool UHoudiniStaticMesh::HasTangents() const
 
 	Params::HoudiniStaticMesh_HasTangents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasTangents"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "HasTangents", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_HasTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1323,7 +1323,7 @@ bool UHoudiniStaticMesh::IsValid(bool bInSkipVertexIndicesCheck) const
 
 	Parms.bInSkipVertexIndicesCheck = bInSkipVertexIndicesCheck;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMesh", "IsValid", SDK_PARMS_SIZE(Params::HoudiniStaticMesh_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1351,7 +1351,7 @@ class UHoudiniStaticMesh* UHoudiniStaticMeshComponent::GetMesh()
 
 	Params::HoudiniStaticMeshComponent_GetMesh Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "GetMesh"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "GetMesh", SDK_PARMS_SIZE(Params::HoudiniStaticMeshComponent_GetMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1375,7 +1375,7 @@ void UHoudiniStaticMeshComponent::NotifyMeshUpdated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("HoudiniStaticMeshComponent", "NotifyMeshUpdated");
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "NotifyMeshUpdated"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "NotifyMeshUpdated", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1403,7 +1403,7 @@ void UHoudiniStaticMeshComponent::SetHoudiniIconVisible(bool bInHoudiniIconVisib
 
 	Parms.bInHoudiniIconVisible = bInHoudiniIconVisible;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "SetHoudiniIconVisible"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "SetHoudiniIconVisible", SDK_PARMS_SIZE(Params::HoudiniStaticMeshComponent_SetHoudiniIconVisible, bInHoudiniIconVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1431,7 +1431,7 @@ void UHoudiniStaticMeshComponent::SetMesh(class UHoudiniStaticMesh* InMesh)
 
 	Parms.InMesh = InMesh;
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "SetMesh"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "SetMesh", SDK_PARMS_SIZE(Params::HoudiniStaticMeshComponent_SetMesh, InMesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1457,7 +1457,7 @@ bool UHoudiniStaticMeshComponent::IsHoudiniIconVisible() const
 
 	Params::HoudiniStaticMeshComponent_IsHoudiniIconVisible Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "IsHoudiniIconVisible"))
+	if (InSDKUtils::CanCall(Func, "HoudiniStaticMeshComponent", "IsHoudiniIconVisible", SDK_PARMS_SIZE(Params::HoudiniStaticMeshComponent_IsHoudiniIconVisible, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1488,7 +1488,7 @@ bool UHoudiniToolData::PopulateFromJSONData(const class FString& JsonData)
 
 	Parms.JsonData = std::move(JsonData);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "PopulateFromJSONData"))
+	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "PopulateFromJSONData", SDK_PARMS_SIZE(Params::HoudiniToolData_PopulateFromJSONData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1519,7 +1519,7 @@ bool UHoudiniToolData::PopulateFromJSONFile(const class FString& JsonFilePath)
 
 	Parms.JsonFilePath = std::move(JsonFilePath);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "PopulateFromJSONFile"))
+	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "PopulateFromJSONFile", SDK_PARMS_SIZE(Params::HoudiniToolData_PopulateFromJSONFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1550,7 +1550,7 @@ bool UHoudiniToolData::SaveToJSONFile(const class FString& JsonFilePath)
 
 	Parms.JsonFilePath = std::move(JsonFilePath);
 
-	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "SaveToJSONFile"))
+	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "SaveToJSONFile", SDK_PARMS_SIZE(Params::HoudiniToolData_SaveToJSONFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1579,7 +1579,7 @@ bool UHoudiniToolData::ConvertToJSONData(class FString* JsonData) const
 
 	Params::HoudiniToolData_ConvertToJSONData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "ConvertToJSONData"))
+	if (InSDKUtils::CanCall(Func, "HoudiniToolData", "ConvertToJSONData", SDK_PARMS_SIZE(Params::HoudiniToolData_ConvertToJSONData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

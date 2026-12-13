@@ -30,7 +30,7 @@ float UCrRifleAmmoWidgetComponent::GetAllAvailableAmmo() const
 
 	Params::CrRifleAmmoWidgetComponent_GetAllAvailableAmmo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrRifleAmmoWidgetComponent", "GetAllAvailableAmmo"))
+	if (InSDKUtils::CanCall(Func, "CrRifleAmmoWidgetComponent", "GetAllAvailableAmmo", SDK_PARMS_SIZE(Params::CrRifleAmmoWidgetComponent_GetAllAvailableAmmo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ float UCrRifleAmmoWidgetComponent::GetCurrentAmmo() const
 
 	Params::CrRifleAmmoWidgetComponent_GetCurrentAmmo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrRifleAmmoWidgetComponent", "GetCurrentAmmo"))
+	if (InSDKUtils::CanCall(Func, "CrRifleAmmoWidgetComponent", "GetCurrentAmmo", SDK_PARMS_SIZE(Params::CrRifleAmmoWidgetComponent_GetCurrentAmmo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ bool UCrRifleAmmoWidgetComponent::IsWeaponEquipped() const
 
 	Params::CrRifleAmmoWidgetComponent_IsWeaponEquipped Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrRifleAmmoWidgetComponent", "IsWeaponEquipped"))
+	if (InSDKUtils::CanCall(Func, "CrRifleAmmoWidgetComponent", "IsWeaponEquipped", SDK_PARMS_SIZE(Params::CrRifleAmmoWidgetComponent_IsWeaponEquipped, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ float UCrRifleCrosshairWidgetComponent::GetCurrentSpread() const
 
 	Params::CrRifleCrosshairWidgetComponent_GetCurrentSpread Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrRifleCrosshairWidgetComponent", "GetCurrentSpread"))
+	if (InSDKUtils::CanCall(Func, "CrRifleCrosshairWidgetComponent", "GetCurrentSpread", SDK_PARMS_SIZE(Params::CrRifleCrosshairWidgetComponent_GetCurrentSpread, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ bool UCrRiflePrototypeAdderComponent::IsAnyAmmoLeft() const
 
 	Params::CrRiflePrototypeAdderComponent_IsAnyAmmoLeft Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrRiflePrototypeAdderComponent", "IsAnyAmmoLeft"))
+	if (InSDKUtils::CanCall(Func, "CrRiflePrototypeAdderComponent", "IsAnyAmmoLeft", SDK_PARMS_SIZE(Params::CrRiflePrototypeAdderComponent_IsAnyAmmoLeft, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

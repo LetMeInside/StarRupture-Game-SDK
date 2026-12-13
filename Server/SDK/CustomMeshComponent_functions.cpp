@@ -32,7 +32,7 @@ void UCustomMeshComponent::AddCustomMeshTriangles(const TArray<struct FCustomMes
 
 	Parms.Triangles = std::move(Triangles);
 
-	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "AddCustomMeshTriangles"))
+	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "AddCustomMeshTriangles", SDK_PARMS_SIZE(Params::CustomMeshComponent_AddCustomMeshTriangles, Triangles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ void UCustomMeshComponent::ClearCustomMeshTriangles()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CustomMeshComponent", "ClearCustomMeshTriangles");
 
-	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "ClearCustomMeshTriangles"))
+	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "ClearCustomMeshTriangles", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -83,7 +83,7 @@ bool UCustomMeshComponent::SetCustomMeshTriangles(const TArray<struct FCustomMes
 
 	Parms.Triangles = std::move(Triangles);
 
-	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "SetCustomMeshTriangles"))
+	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "SetCustomMeshTriangles", SDK_PARMS_SIZE(Params::CustomMeshComponent_SetCustomMeshTriangles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

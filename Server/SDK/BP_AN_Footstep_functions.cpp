@@ -31,7 +31,7 @@ void UBP_AN_Footstep_C::GetWaterType(const struct FGameplayTagContainer& Tags, c
 
 	Parms.Tags = std::move(Tags);
 
-	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "GetWaterType"))
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "GetWaterType", SDK_PARMS_SIZE(Params::BP_AN_Footstep_C_GetWaterType, WaterSurfaceType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -56,7 +56,7 @@ void UBP_AN_Footstep_C::ShouldWaveChangeFootsteps(class ABP_PlayerCharacter_C* C
 
 	Parms.Character = Character;
 
-	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "ShouldWaveChangeFootsteps"))
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "ShouldWaveChangeFootsteps", SDK_PARMS_SIZE(Params::BP_AN_Footstep_C_ShouldWaveChangeFootsteps, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -83,7 +83,7 @@ void UBP_AN_Footstep_C::ShouldProcessAnimNotify(class ABP_PlayerCharacter_C* InP
 	Parms.InPlayerChar = InPlayerChar;
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "ShouldProcessAnimNotify"))
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "ShouldProcessAnimNotify", SDK_PARMS_SIZE(Params::BP_AN_Footstep_C_ShouldProcessAnimNotify, bShouldProcess)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UBP_AN_Footstep_C::IsLocallyFPPControlled(class ABP_PlayerCharacter_C* InPl
 
 	Parms.InPlayerCharacter = InPlayerCharacter;
 
-	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "IsLocallyFPPControlled"))
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "IsLocallyFPPControlled", SDK_PARMS_SIZE(Params::BP_AN_Footstep_C_IsLocallyFPPControlled, bIsLocallyFPPControlled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -137,7 +137,7 @@ bool UBP_AN_Footstep_C::Received_Notify(class USkeletalMeshComponent* MeshComp, 
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "Received_Notify"))
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "Received_Notify", SDK_PARMS_SIZE(Params::BP_AN_Footstep_C_Received_Notify, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

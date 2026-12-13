@@ -28,7 +28,7 @@ void ABP_Foundable_Enemy_Loot_Base_C::CanPlaySound(bool* bRet)
 
 	Params::BP_Foundable_Enemy_Loot_Base_C_CanPlaySound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "CanPlaySound"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "CanPlaySound", SDK_PARMS_SIZE(Params::BP_Foundable_Enemy_Loot_Base_C_CanPlaySound, bRet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -52,7 +52,7 @@ void ABP_Foundable_Enemy_Loot_Base_C::ExecuteUbergraph_BP_Foundable_Enemy_Loot_B
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ExecuteUbergraph_BP_Foundable_Enemy_Loot_Base"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ExecuteUbergraph_BP_Foundable_Enemy_Loot_Base", SDK_PARMS_SIZE(Params::BP_Foundable_Enemy_Loot_Base_C_ExecuteUbergraph_BP_Foundable_Enemy_Loot_Base, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void ABP_Foundable_Enemy_Loot_Base_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -88,7 +88,7 @@ void ABP_Foundable_Enemy_Loot_Base_C::ReceiveEndPlay(EEndPlayReason EndPlayReaso
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_Foundable_Enemy_Loot_Base_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -109,7 +109,7 @@ void ABP_Foundable_Enemy_Loot_Base_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Foundable_Enemy_Loot_Base_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -130,7 +130,7 @@ void ABP_Foundable_Enemy_Loot_Base_C::SimulateDrop(const struct FVector& StartLo
 
 	Parms.StartLocation = std::move(StartLocation);
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "SimulateDrop"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "SimulateDrop", SDK_PARMS_SIZE(Params::BP_Foundable_Enemy_Loot_Base_C_SimulateDrop, StartLocation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

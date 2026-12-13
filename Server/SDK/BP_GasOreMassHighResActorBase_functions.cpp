@@ -24,7 +24,7 @@ void ABP_GasOreMassHighResActorBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_GasOreMassHighResActorBase_C::OnMiningWeakSpotDepletedCosmeticsStart(co
 
 	Parms.CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart = std::move(CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart);
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart", SDK_PARMS_SIZE(Params::BP_GasOreMassHighResActorBase_C_OnMiningWeakSpotDepletedCosmeticsStart, CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_GasOreMassHighResActorBase_C::OnLoaded_F2A55B714CA31962EC2B1182DF4424C3
 
 	Parms.Loaded = Loaded;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnLoaded_F2A55B714CA31962EC2B1182DF4424C3"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnLoaded_F2A55B714CA31962EC2B1182DF4424C3", SDK_PARMS_SIZE(Params::BP_GasOreMassHighResActorBase_C_OnLoaded_F2A55B714CA31962EC2B1182DF4424C3, Loaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_GasOreMassHighResActorBase_C::OnLoaded_24996BB14058AF5058B4EB86D574B71F
 
 	Parms.Loaded = Loaded;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnLoaded_24996BB14058AF5058B4EB86D574B71F"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "OnLoaded_24996BB14058AF5058B4EB86D574B71F", SDK_PARMS_SIZE(Params::BP_GasOreMassHighResActorBase_C_OnLoaded_24996BB14058AF5058B4EB86D574B71F, Loaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_GasOreMassHighResActorBase_C::ExecuteUbergraph_BP_GasOreMassHighResActo
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "ExecuteUbergraph_BP_GasOreMassHighResActorBase"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "ExecuteUbergraph_BP_GasOreMassHighResActorBase", SDK_PARMS_SIZE(Params::BP_GasOreMassHighResActorBase_C_ExecuteUbergraph_BP_GasOreMassHighResActorBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void ABP_GasOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_Deplet
 
 	Parms.PSystem = PSystem;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature", SDK_PARMS_SIZE(Params::BP_GasOreMassHighResActorBase_C_BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature, PSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void ABP_GasOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_Deplet
 
 	Parms.PSystem = PSystem;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_GasOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature", SDK_PARMS_SIZE(Params::BP_GasOreMassHighResActorBase_C_BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature, PSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

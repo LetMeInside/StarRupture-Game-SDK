@@ -24,7 +24,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::ReceiveEndPlay(EEndPlayReason EndPlayReason
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_DeathSnot_C_ReceiveEndPlay, EndPlayReason_ReceiveEndPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -75,7 +75,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::OnDestroy()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDestroy", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "OnDestroy"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "OnDestroy", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -111,7 +111,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::ExecuteUbergraph_BP_Exploder_Tier3_DeathSno
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "ExecuteUbergraph_BP_Exploder_Tier3_DeathSnot"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "ExecuteUbergraph_BP_Exploder_Tier3_DeathSnot", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_DeathSnot_C_ExecuteUbergraph_BP_Exploder_Tier3_DeathSnot, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -138,7 +138,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_DeathSnot_C_BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -169,7 +169,7 @@ void ABP_Exploder_Tier3_DeathSnot_C::BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_DeathSnot_C", "BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_DeathSnot_C_BndEvt__BP_Exploder_Tier3_DeathSnot_Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

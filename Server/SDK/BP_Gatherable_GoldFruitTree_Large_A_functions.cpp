@@ -30,7 +30,7 @@ void ABP_Gatherable_GoldFruitTree_Large_A_C::ExecuteUbergraph_BP_Gatherable_Gold
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Gatherable_GoldFruitTree_Large_A_C", "ExecuteUbergraph_BP_Gatherable_GoldFruitTree_Large_A"))
+	if (InSDKUtils::CanCall(Func, "BP_Gatherable_GoldFruitTree_Large_A_C", "ExecuteUbergraph_BP_Gatherable_GoldFruitTree_Large_A", SDK_PARMS_SIZE(Params::BP_Gatherable_GoldFruitTree_Large_A_C_ExecuteUbergraph_BP_Gatherable_GoldFruitTree_Large_A, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Gatherable_GoldFruitTree_Large_A_C::BP_OnLightsVisualsTriggered(bool bL
 
 	Parms.bLightsOn_BP_OnLightsVisualsTriggered = bLightsOn_BP_OnLightsVisualsTriggered;
 
-	if (InSDKUtils::CanCall(Func, "BP_Gatherable_GoldFruitTree_Large_A_C", "BP_OnLightsVisualsTriggered"))
+	if (InSDKUtils::CanCall(Func, "BP_Gatherable_GoldFruitTree_Large_A_C", "BP_OnLightsVisualsTriggered", SDK_PARMS_SIZE(Params::BP_Gatherable_GoldFruitTree_Large_A_C_BP_OnLightsVisualsTriggered, bLightsOn_BP_OnLightsVisualsTriggered)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

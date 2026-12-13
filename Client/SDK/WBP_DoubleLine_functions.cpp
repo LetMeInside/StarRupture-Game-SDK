@@ -24,7 +24,7 @@ void UWBP_DoubleLine_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_DoubleLine_C::ExecuteUbergraph_WBP_DoubleLine(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "ExecuteUbergraph_WBP_DoubleLine"))
+	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "ExecuteUbergraph_WBP_DoubleLine", SDK_PARMS_SIZE(Params::WBP_DoubleLine_C_ExecuteUbergraph_WBP_DoubleLine, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_DoubleLine_C::Set_Text_Size(class UClass* InStyle)
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "Set Text Size"))
+	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "Set Text Size", SDK_PARMS_SIZE(Params::WBP_DoubleLine_C_Set_Text_Size, InStyle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UWBP_DoubleLine_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "SetTextStyle"))
+	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "SetTextStyle", SDK_PARMS_SIZE(Params::WBP_DoubleLine_C_SetTextStyle, isHighlight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UWBP_DoubleLine_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "SetTitle"))
+	if (InSDKUtils::CanCall(Func, "WBP_DoubleLine_C", "SetTitle", SDK_PARMS_SIZE(Params::WBP_DoubleLine_C_SetTitle, InTitle)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

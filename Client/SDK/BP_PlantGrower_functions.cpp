@@ -30,7 +30,7 @@ void ABP_PlantGrower_C::ExecuteUbergraph_BP_PlantGrower(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "ExecuteUbergraph_BP_PlantGrower"))
+	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "ExecuteUbergraph_BP_PlantGrower", SDK_PARMS_SIZE(Params::BP_PlantGrower_C_ExecuteUbergraph_BP_PlantGrower, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_PlantGrower_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_PlantGrower_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_PlantGrower_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PlantGrower_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

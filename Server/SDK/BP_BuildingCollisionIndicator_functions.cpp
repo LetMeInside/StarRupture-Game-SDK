@@ -24,7 +24,7 @@ void ABP_BuildingCollisionIndicator_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BuildingCollisionIndicator_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_BuildingCollisionIndicator_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_BuildingCollisionIndicator_C::ExecuteUbergraph_BP_BuildingCollisionIndi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_BuildingCollisionIndicator_C", "ExecuteUbergraph_BP_BuildingCollisionIndicator"))
+	if (InSDKUtils::CanCall(Func, "BP_BuildingCollisionIndicator_C", "ExecuteUbergraph_BP_BuildingCollisionIndicator", SDK_PARMS_SIZE(Params::BP_BuildingCollisionIndicator_C_ExecuteUbergraph_BP_BuildingCollisionIndicator, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void ABP_Zipline_SplineUniqueHelper_C::ExecuteUbergraph_BP_Zipline_SplineUniqueH
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "ExecuteUbergraph_BP_Zipline_SplineUniqueHelper"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "ExecuteUbergraph_BP_Zipline_SplineUniqueHelper", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_ExecuteUbergraph_BP_Zipline_SplineUniqueHelper, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ double ABP_Zipline_SplineUniqueHelper_C::GetRampAngle()
 
 	Params::BP_Zipline_SplineUniqueHelper_C_GetRampAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "GetRampAngle"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "GetRampAngle", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_GetRampAngle, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ bool ABP_Zipline_SplineUniqueHelper_C::IsLadder()
 
 	Params::BP_Zipline_SplineUniqueHelper_C_IsLadder Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "IsLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "IsLadder", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_IsLadder, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ bool ABP_Zipline_SplineUniqueHelper_C::IsRamp()
 
 	Params::BP_Zipline_SplineUniqueHelper_C_IsRamp Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "IsRamp"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "IsRamp", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_IsRamp, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void ABP_Zipline_SplineUniqueHelper_C::OnConfirmedPoint(const struct FAuAPConfir
 
 	Parms.NewPoint = std::move(NewPoint);
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "OnConfirmedPoint"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "OnConfirmedPoint", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_OnConfirmedPoint, NewPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void ABP_Zipline_SplineUniqueHelper_C::OnSplinePointAdded(int32 PointIndex)
 
 	Parms.PointIndex = PointIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "OnSplinePointAdded"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "OnSplinePointAdded", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_OnSplinePointAdded, PointIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -156,7 +156,7 @@ void ABP_Zipline_SplineUniqueHelper_C::OnSplinePointRemoved(int32 PointIndex)
 
 	Parms.PointIndex = PointIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "OnSplinePointRemoved"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "OnSplinePointRemoved", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_OnSplinePointRemoved, PointIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -177,7 +177,7 @@ void ABP_Zipline_SplineUniqueHelper_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -198,7 +198,7 @@ void ABP_Zipline_SplineUniqueHelper_C::RemoveSteps(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "RemoveSteps"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "RemoveSteps", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_RemoveSteps, Amount)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -219,7 +219,7 @@ void ABP_Zipline_SplineUniqueHelper_C::SetMeshColor(const struct FLinearColor& C
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_SetMeshColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -244,7 +244,7 @@ void ABP_Zipline_SplineUniqueHelper_C::SetSplineSegment(class USplineMeshCompone
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "SetSplineSegment"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "SetSplineSegment", SDK_PARMS_SIZE(Params::BP_Zipline_SplineUniqueHelper_C_SetSplineSegment, SecondPointIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -259,7 +259,7 @@ void ABP_Zipline_SplineUniqueHelper_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Zipline_SplineUniqueHelper_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

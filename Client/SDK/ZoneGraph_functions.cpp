@@ -32,7 +32,7 @@ void UZoneShapeComponent::SetPolygonRoutingType(const EZoneShapePolygonRoutingTy
 
 	Parms.NewType = NewType;
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetPolygonRoutingType"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetPolygonRoutingType", SDK_PARMS_SIZE(Params::ZoneShapeComponent_SetPolygonRoutingType, NewType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -61,7 +61,7 @@ bool UZoneShapeComponent::SetReverseLaneProfile(bool bReverse)
 
 	Parms.bReverse = bReverse;
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetReverseLaneProfile"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetReverseLaneProfile", SDK_PARMS_SIZE(Params::ZoneShapeComponent_SetReverseLaneProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -91,7 +91,7 @@ void UZoneShapeComponent::SetShapeType(EFZoneShapeType Type)
 
 	Parms.Type = Type;
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetShapeType"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetShapeType", SDK_PARMS_SIZE(Params::ZoneShapeComponent_SetShapeType, Type)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -119,7 +119,7 @@ void UZoneShapeComponent::SetTags(const struct FZoneGraphTagMask& NewTags)
 
 	Parms.NewTags = std::move(NewTags);
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetTags"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "SetTags", SDK_PARMS_SIZE(Params::ZoneShapeComponent_SetTags, NewTags)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -145,7 +145,7 @@ EFZoneShapeType UZoneShapeComponent::GetShapeType() const
 
 	Params::ZoneShapeComponent_GetShapeType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "GetShapeType"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "GetShapeType", SDK_PARMS_SIZE(Params::ZoneShapeComponent_GetShapeType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ struct FZoneGraphTagMask UZoneShapeComponent::GetTags() const
 
 	Params::ZoneShapeComponent_GetTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "GetTags"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "GetTags", SDK_PARMS_SIZE(Params::ZoneShapeComponent_GetTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ bool UZoneShapeComponent::IsLaneProfileReversed() const
 
 	Params::ZoneShapeComponent_IsLaneProfileReversed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "IsLaneProfileReversed"))
+	if (InSDKUtils::CanCall(Func, "ZoneShapeComponent", "IsLaneProfileReversed", SDK_PARMS_SIZE(Params::ZoneShapeComponent_IsLaneProfileReversed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

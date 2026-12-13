@@ -28,7 +28,7 @@ void UBTT_Exploder_Tier3_FindSpawnCystExactLocation_C::CheckNavmeshAroundSpawnPo
 
 	Params::BTT_Exploder_Tier3_FindSpawnCystExactLocation_C_CheckNavmeshAroundSpawnPoint Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindSpawnCystExactLocation_C", "CheckNavmeshAroundSpawnPoint"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindSpawnCystExactLocation_C", "CheckNavmeshAroundSpawnPoint", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_FindSpawnCystExactLocation_C_CheckNavmeshAroundSpawnPoint, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -52,7 +52,7 @@ void UBTT_Exploder_Tier3_FindSpawnCystExactLocation_C::ExecuteUbergraph_BTT_Expl
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindSpawnCystExactLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_FindSpawnCystExactLocation"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindSpawnCystExactLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_FindSpawnCystExactLocation", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_FindSpawnCystExactLocation_C_ExecuteUbergraph_BTT_Exploder_Tier3_FindSpawnCystExactLocation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -75,7 +75,7 @@ void UBTT_Exploder_Tier3_FindSpawnCystExactLocation_C::ReceiveExecuteAI(class AA
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindSpawnCystExactLocation_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_FindSpawnCystExactLocation_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_FindSpawnCystExactLocation_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

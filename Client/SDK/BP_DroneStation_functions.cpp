@@ -30,7 +30,7 @@ void ABP_DroneStation_C::ExecuteUbergraph_BP_DroneStation(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "ExecuteUbergraph_BP_DroneStation"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "ExecuteUbergraph_BP_DroneStation", SDK_PARMS_SIZE(Params::BP_DroneStation_C_ExecuteUbergraph_BP_DroneStation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_DroneStation_C::PlayBuildingEffect()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayBuildingEffect", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "PlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "PlayBuildingEffect", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_DroneStation_C::PostPlayBuildingEffect(bool bWasBuildingEffectPlayed)
 
 	Parms.bWasBuildingEffectPlayed = bWasBuildingEffectPlayed;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_DroneStation_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_DroneStation_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_DroneStation_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -111,7 +111,7 @@ void ABP_DroneStation_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -126,7 +126,7 @@ void ABP_DroneStation_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneStation_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

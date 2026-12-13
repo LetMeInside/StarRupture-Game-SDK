@@ -30,7 +30,7 @@ void IAuCameraInterface::AddAdditiveModifier(const struct FAuCameraAdditiveHandl
 
 	Parms.InNewConfig = std::move(InNewConfig);
 
-	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "AddAdditiveModifier"))
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "AddAdditiveModifier", SDK_PARMS_SIZE(Params::AuCameraInterface_AddAdditiveModifier, InNewConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -56,7 +56,7 @@ void IAuCameraInterface::RemoveAdditiveModifier(const struct FAuCameraAdditiveHa
 
 	Parms.InNewConfig = std::move(InNewConfig);
 
-	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "RemoveAdditiveModifier"))
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "RemoveAdditiveModifier", SDK_PARMS_SIZE(Params::AuCameraInterface_RemoveAdditiveModifier, InNewConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void IAuCameraInterface::SetCameraConfig(const struct FAuCameraConfigSelect& InN
 
 	Parms.InNewConfig = std::move(InNewConfig);
 
-	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "SetCameraConfig"))
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "SetCameraConfig", SDK_PARMS_SIZE(Params::AuCameraInterface_SetCameraConfig, InNewConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -102,7 +102,7 @@ void IAuCameraInterface::SetCameraDefaults()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetCameraDefaults", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "SetCameraDefaults"))
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "SetCameraDefaults", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

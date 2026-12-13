@@ -38,7 +38,7 @@ void UAutomationUtilsBlueprintLibrary::TakeGameplayAutomationScreenshot(const cl
 	Parms.MaxLocalError = MaxLocalError;
 	Parms.MapNameOverride = std::move(MapNameOverride);
 
-	if (InSDKUtils::CanCall(Func, "AutomationUtilsBlueprintLibrary", "TakeGameplayAutomationScreenshot"))
+	if (InSDKUtils::CanCall(Func, "AutomationUtilsBlueprintLibrary", "TakeGameplayAutomationScreenshot", SDK_PARMS_SIZE(Params::AutomationUtilsBlueprintLibrary_TakeGameplayAutomationScreenshot, MapNameOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

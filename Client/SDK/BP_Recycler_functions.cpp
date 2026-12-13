@@ -24,7 +24,7 @@ void ABP_Recycler_C::Arms_timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Arms_timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "Arms_timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "Arms_timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Recycler_C::Arms_timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Arms_timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "Arms_timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "Arms_timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Recycler_C::ExecuteUbergraph_BP_Recycler(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "ExecuteUbergraph_BP_Recycler"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "ExecuteUbergraph_BP_Recycler", SDK_PARMS_SIZE(Params::BP_Recycler_C_ExecuteUbergraph_BP_Recycler, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_Recycler_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Recycler_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_Recycler_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_Recycler_C_OnUIOpened, bOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void ABP_Recycler_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -132,7 +132,7 @@ void ABP_Recycler_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Recycler_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

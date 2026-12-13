@@ -24,7 +24,7 @@ void ABP_Exploder_Tier3_CystActor_C::DeactivateVFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateVFX", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "DeactivateVFX"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "DeactivateVFX", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Exploder_Tier3_CystActor_C::ExecuteUbergraph_BP_Exploder_Tier3_CystActo
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "ExecuteUbergraph_BP_Exploder_Tier3_CystActor"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "ExecuteUbergraph_BP_Exploder_Tier3_CystActor", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_CystActor_C_ExecuteUbergraph_BP_Exploder_Tier3_CystActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void ABP_Exploder_Tier3_CystActor_C::HideVisuals()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideVisuals", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "HideVisuals"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "HideVisuals", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -83,7 +83,7 @@ void ABP_Exploder_Tier3_CystActor_C::OnCystDestroyed_Event(class AExploderT3Cyst
 	Parms.Cyst = Cyst;
 	Parms.bKilledManually = bKilledManually;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "OnCystDestroyed_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "OnCystDestroyed_Event", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_CystActor_C_OnCystDestroyed_Event, bKilledManually)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -98,7 +98,7 @@ void ABP_Exploder_Tier3_CystActor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -119,7 +119,7 @@ void ABP_Exploder_Tier3_CystActor_C::ReceiveEndPlay(EEndPlayReason EndPlayReason
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_CystActor_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -134,7 +134,7 @@ void ABP_Exploder_Tier3_CystActor_C::SpawnEnemy()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnEnemy", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "SpawnEnemy"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "SpawnEnemy", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -149,7 +149,7 @@ void ABP_Exploder_Tier3_CystActor_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -164,7 +164,7 @@ void ABP_Exploder_Tier3_CystActor_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_CystActor_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

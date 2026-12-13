@@ -30,7 +30,7 @@ void UWBP_ProfessionSelectionMenu_C::ExecuteUbergraph_WBP_ProfessionSelectionMen
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ProfessionSelectionMenu_C", "ExecuteUbergraph_WBP_ProfessionSelectionMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_ProfessionSelectionMenu_C", "ExecuteUbergraph_WBP_ProfessionSelectionMenu", SDK_PARMS_SIZE(Params::WBP_ProfessionSelectionMenu_C_ExecuteUbergraph_WBP_ProfessionSelectionMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_ProfessionSelectionMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_ProfessionSelectionMenu_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_ProfessionSelectionMenu_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

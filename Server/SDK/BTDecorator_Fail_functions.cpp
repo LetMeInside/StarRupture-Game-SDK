@@ -31,7 +31,7 @@ bool UBTDecorator_Fail_C::PerformConditionCheck(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_Fail_C", "PerformConditionCheck"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Fail_C", "PerformConditionCheck", SDK_PARMS_SIZE(Params::BTDecorator_Fail_C_PerformConditionCheck, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

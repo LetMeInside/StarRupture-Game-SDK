@@ -24,7 +24,7 @@ void IGizmoFloatParameterSource::BeginModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "BeginModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "BeginModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -44,7 +44,7 @@ void IGizmoFloatParameterSource::EndModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "EndModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "EndModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ void IGizmoFloatParameterSource::SetParameter(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "SetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "SetParameter", SDK_PARMS_SIZE(Params::GizmoFloatParameterSource_SetParameter, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -94,7 +94,7 @@ float IGizmoFloatParameterSource::GetParameter() const
 
 	Params::GizmoFloatParameterSource_GetParameter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "GetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "GetParameter", SDK_PARMS_SIZE(Params::GizmoFloatParameterSource_GetParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UGizmoBaseFloatParameterSource::BeginModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoFloatParameterSource::StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "BeginModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "BeginModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -136,7 +136,7 @@ void UGizmoBaseFloatParameterSource::EndModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoFloatParameterSource::StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "EndModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "EndModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -162,7 +162,7 @@ void UGizmoBaseFloatParameterSource::SetParameter(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "SetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "SetParameter", SDK_PARMS_SIZE(Params::GizmoFloatParameterSource_SetParameter, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ float UGizmoBaseFloatParameterSource::GetParameter() const
 
 	Params::GizmoFloatParameterSource_GetParameter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "GetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "GetParameter", SDK_PARMS_SIZE(Params::GizmoFloatParameterSource_GetParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -216,7 +216,7 @@ void UGizmoBaseComponent::UpdateHoverState(bool bHoveringIn)
 
 	Parms.bHoveringIn = bHoveringIn;
 
-	if (InSDKUtils::CanCall(Func, "GizmoBaseComponent", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoBaseComponent", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoBaseComponent_UpdateHoverState, bHoveringIn)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -244,7 +244,7 @@ void UGizmoBaseComponent::UpdateWorldLocalState(bool bWorldIn)
 
 	Parms.bWorldIn = bWorldIn;
 
-	if (InSDKUtils::CanCall(Func, "GizmoBaseComponent", "UpdateWorldLocalState"))
+	if (InSDKUtils::CanCall(Func, "GizmoBaseComponent", "UpdateWorldLocalState", SDK_PARMS_SIZE(Params::GizmoBaseComponent_UpdateWorldLocalState, bWorldIn)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -264,7 +264,7 @@ void IGizmoVec2ParameterSource::BeginModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "BeginModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "BeginModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ void IGizmoVec2ParameterSource::EndModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "EndModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "EndModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ void IGizmoVec2ParameterSource::SetParameter(const struct FVector2D& NewValue)
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "SetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "SetParameter", SDK_PARMS_SIZE(Params::GizmoVec2ParameterSource_SetParameter, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -334,7 +334,7 @@ struct FVector2D IGizmoVec2ParameterSource::GetParameter() const
 
 	Params::GizmoVec2ParameterSource_GetParameter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "GetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "GetParameter", SDK_PARMS_SIZE(Params::GizmoVec2ParameterSource_GetParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -356,7 +356,7 @@ void UGizmoBaseVec2ParameterSource::BeginModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoVec2ParameterSource::StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "BeginModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "BeginModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -376,7 +376,7 @@ void UGizmoBaseVec2ParameterSource::EndModify()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoVec2ParameterSource::StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "EndModify"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "EndModify", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -402,7 +402,7 @@ void UGizmoBaseVec2ParameterSource::SetParameter(const struct FVector2D& NewValu
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "SetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "SetParameter", SDK_PARMS_SIZE(Params::GizmoVec2ParameterSource_SetParameter, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -426,7 +426,7 @@ struct FVector2D UGizmoBaseVec2ParameterSource::GetParameter() const
 
 	Params::GizmoVec2ParameterSource_GetParameter Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "GetParameter"))
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "GetParameter", SDK_PARMS_SIZE(Params::GizmoVec2ParameterSource_GetParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -452,7 +452,7 @@ struct FVector IGizmoAxisSource::GetDirection() const
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -478,7 +478,7 @@ struct FVector IGizmoAxisSource::GetOrigin() const
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -505,7 +505,7 @@ void IGizmoAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVe
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetTangentVectors, TangentYOut)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -535,7 +535,7 @@ bool IGizmoAxisSource::HasTangentVectors() const
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_HasTangentVectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -561,7 +561,7 @@ struct FVector UGizmoConstantAxisSource::GetDirection() const
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -587,7 +587,7 @@ struct FVector UGizmoConstantAxisSource::GetOrigin() const
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -614,7 +614,7 @@ void UGizmoConstantAxisSource::GetTangentVectors(struct FVector* TangentXOut, st
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetTangentVectors, TangentYOut)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -644,7 +644,7 @@ bool UGizmoConstantAxisSource::HasTangentVectors() const
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_HasTangentVectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -670,7 +670,7 @@ struct FVector UGizmoConstantFrameAxisSource::GetDirection() const
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -696,7 +696,7 @@ struct FVector UGizmoConstantFrameAxisSource::GetOrigin() const
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -723,7 +723,7 @@ void UGizmoConstantFrameAxisSource::GetTangentVectors(struct FVector* TangentXOu
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetTangentVectors, TangentYOut)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -753,7 +753,7 @@ bool UGizmoConstantFrameAxisSource::HasTangentVectors() const
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_HasTangentVectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -779,7 +779,7 @@ struct FVector UGizmoWorldAxisSource::GetDirection() const
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -805,7 +805,7 @@ struct FVector UGizmoWorldAxisSource::GetOrigin() const
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -832,7 +832,7 @@ void UGizmoWorldAxisSource::GetTangentVectors(struct FVector* TangentXOut, struc
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetTangentVectors, TangentYOut)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -862,7 +862,7 @@ bool UGizmoWorldAxisSource::HasTangentVectors() const
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_HasTangentVectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -888,7 +888,7 @@ struct FVector UGizmoComponentAxisSource::GetDirection() const
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -914,7 +914,7 @@ struct FVector UGizmoComponentAxisSource::GetOrigin() const
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -941,7 +941,7 @@ void UGizmoComponentAxisSource::GetTangentVectors(struct FVector* TangentXOut, s
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_GetTangentVectors, TangentYOut)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -971,7 +971,7 @@ bool UGizmoComponentAxisSource::HasTangentVectors() const
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors", SDK_PARMS_SIZE(Params::GizmoAxisSource_HasTangentVectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -999,7 +999,7 @@ void IGizmoClickTarget::UpdateHoverState(bool bHovering)
 
 	Parms.bHovering = bHovering;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateHoverState, bHovering)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1025,7 +1025,7 @@ void IGizmoClickTarget::UpdateInteractingState(bool bInteracting)
 
 	Parms.bInteracting = bInteracting;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateInteractingState, bInteracting)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1051,7 +1051,7 @@ void UGizmoElementHitTarget::UpdateHoverState(bool bHovering)
 
 	Parms.bHovering = bHovering;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateHoverState, bHovering)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1077,7 +1077,7 @@ void UGizmoElementHitTarget::UpdateInteractingState(bool bInteracting)
 
 	Parms.bInteracting = bInteracting;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateInteractingState, bInteracting)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1105,7 +1105,7 @@ void IGizmoClickMultiTarget::UpdateHittableState(bool bHittable, uint32 InPartId
 	Parms.bHittable = bHittable;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHittableState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHittableState", SDK_PARMS_SIZE(Params::GizmoClickMultiTarget_UpdateHittableState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1133,7 +1133,7 @@ void IGizmoClickMultiTarget::UpdateHoverState(bool bHovering, uint32 InPartIdent
 	Parms.bHovering = bHovering;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoClickMultiTarget_UpdateHoverState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1161,7 +1161,7 @@ void IGizmoClickMultiTarget::UpdateInteractingState(bool bInteracting, uint32 In
 	Parms.bInteracting = bInteracting;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateInteractingState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateInteractingState", SDK_PARMS_SIZE(Params::GizmoClickMultiTarget_UpdateInteractingState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1189,7 +1189,7 @@ void UGizmoElementHitMultiTarget::UpdateHittableState(bool bHittable, uint32 InP
 	Parms.bHittable = bHittable;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHittableState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHittableState", SDK_PARMS_SIZE(Params::GizmoClickMultiTarget_UpdateHittableState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1217,7 +1217,7 @@ void UGizmoElementHitMultiTarget::UpdateHoverState(bool bHovering, uint32 InPart
 	Parms.bHovering = bHovering;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoClickMultiTarget_UpdateHoverState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1245,7 +1245,7 @@ void UGizmoElementHitMultiTarget::UpdateInteractingState(bool bInteracting, uint
 	Parms.bInteracting = bInteracting;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateInteractingState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateInteractingState", SDK_PARMS_SIZE(Params::GizmoClickMultiTarget_UpdateInteractingState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1271,7 +1271,7 @@ void IGizmoTransformSource::SetTransform(const struct FTransform& NewTransform)
 
 	Parms.NewTransform = std::move(NewTransform);
 
-	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "SetTransform"))
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "SetTransform", SDK_PARMS_SIZE(Params::GizmoTransformSource_SetTransform, NewTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1295,7 +1295,7 @@ struct FTransform IGizmoTransformSource::GetTransform() const
 
 	Params::GizmoTransformSource_GetTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "GetTransform"))
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "GetTransform", SDK_PARMS_SIZE(Params::GizmoTransformSource_GetTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1325,7 +1325,7 @@ void IGizmoRenderMultiTarget::UpdateVisibilityState(bool bVisible, uint32 InPart
 	Parms.bVisible = bVisible;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	if (InSDKUtils::CanCall(Func, "GizmoRenderMultiTarget", "UpdateVisibilityState"))
+	if (InSDKUtils::CanCall(Func, "GizmoRenderMultiTarget", "UpdateVisibilityState", SDK_PARMS_SIZE(Params::GizmoRenderMultiTarget_UpdateVisibilityState, InPartIdentifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1345,7 +1345,7 @@ void IGizmoStateTarget::BeginUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1365,7 +1365,7 @@ void IGizmoStateTarget::EndUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1391,7 +1391,7 @@ void UGizmoLambdaHitTarget::UpdateHoverState(bool bHovering)
 
 	Parms.bHovering = bHovering;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateHoverState, bHovering)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1417,7 +1417,7 @@ void UGizmoLambdaHitTarget::UpdateInteractingState(bool bInteracting)
 
 	Parms.bInteracting = bInteracting;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateInteractingState, bInteracting)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1443,7 +1443,7 @@ void UGizmoComponentHitTarget::UpdateHoverState(bool bHovering)
 
 	Parms.bHovering = bHovering;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateHoverState, bHovering)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1469,7 +1469,7 @@ void UGizmoComponentHitTarget::UpdateInteractingState(bool bInteracting)
 
 	Parms.bInteracting = bInteracting;
 
-	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState", SDK_PARMS_SIZE(Params::GizmoClickTarget_UpdateInteractingState, bInteracting)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1489,7 +1489,7 @@ void UGizmoNilStateTarget::BeginUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1509,7 +1509,7 @@ void UGizmoNilStateTarget::EndUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1529,7 +1529,7 @@ void UGizmoLambdaStateTarget::BeginUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1549,7 +1549,7 @@ void UGizmoLambdaStateTarget::EndUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1569,7 +1569,7 @@ void UGizmoObjectModifyStateTarget::BeginUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1589,7 +1589,7 @@ void UGizmoObjectModifyStateTarget::EndUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1609,7 +1609,7 @@ void UGizmoTransformChangeStateTarget::BeginUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1629,7 +1629,7 @@ void UGizmoTransformChangeStateTarget::EndUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1655,7 +1655,7 @@ void UGizmoBaseTransformSource::SetTransform(const struct FTransform& NewTransfo
 
 	Parms.NewTransform = std::move(NewTransform);
 
-	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "SetTransform"))
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "SetTransform", SDK_PARMS_SIZE(Params::GizmoTransformSource_SetTransform, NewTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1679,7 +1679,7 @@ struct FTransform UGizmoBaseTransformSource::GetTransform() const
 
 	Params::GizmoTransformSource_GetTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "GetTransform"))
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "GetTransform", SDK_PARMS_SIZE(Params::GizmoTransformSource_GetTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

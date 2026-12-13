@@ -4,7 +4,8 @@
 // Event wrappers also stop calling the compiled lookup address, which only fits
 // the dumped build, and find their function by name. Interface wrappers look on
 // the object's own class first, then on the interface. Every wrapper skips the
-// call and logs once when its function is not found.
+// call and logs once when its function is not found. It also logs once when the
+// game's parameters differ in size from the compiled ones, and still calls.
 //
 // Usage: node tools/apply-runtime-overrides.mjs [repository root]
 //
@@ -97,18 +98,28 @@ const supportAnchor = lines('\tuintptr_t GetImageBase();');
 
 const support = supportAnchor + lines(
 	'',
+	`\t${MARKER} bytes of a Params struct up to the end of its last parameter.`,
+	'#define SDK_PARMS_SIZE(Struct, Member) (offsetof(Struct, Member) + sizeof(Struct::Member))',
+	'',
 	`\t${MARKER} defined in Basic.cpp.`,
 	'\tvoid WarnMissingFunction(const char* ClassName, const char* FuncName);',
 	"\t// The object's own function when its class chain has one, else the interface's.",
 	'\tUFunction* FindInterfaceFunction(const UObject* Obj, const UClass* Interface, const FName& Name);',
 	'',
-	`\t${MARKER} false, and logged, when a wrapper has no function to call.`,
-	'\tinline bool CanCall(const UFunction* Function, const char* ClassName, const char* FuncName)',
+	`\t${MARKER} true would skip a call when the game's parameters differ in size.`,
+	'\tinline constexpr bool SkipOnParmsSizeMismatch = false;',
+	'\t// False, and logged, when the game expects a different number of bytes of parameters.',
+	'\tbool HasExpectedParmsSize(const UFunction* Function, size_t Expected, const char* ClassName, const char* FuncName);',
+	'',
+	`\t${MARKER} false, and logged, when a wrapper must not make its call.`,
+	'\tinline bool CanCall(const UFunction* Function, const char* ClassName, const char* FuncName, size_t ParmsSize)',
 	'\t{',
-	'\t\tif (Function && static_cast<const void*>(Function) != InertFunction)',
-	'\t\t\treturn true;',
-	'\t\tWarnMissingFunction(ClassName, FuncName);',
-	'\t\treturn false;',
+	'\t\tif (!Function || static_cast<const void*>(Function) == InertFunction)',
+	'\t\t{',
+	'\t\t\tWarnMissingFunction(ClassName, FuncName);',
+	'\t\t\treturn false;',
+	'\t\t}',
+	'\t\treturn HasExpectedParmsSize(Function, ParmsSize, ClassName, FuncName) || !SkipOnParmsSizeMismatch;',
 	'\t}',
 	'');
 
@@ -148,42 +159,72 @@ const supportSource = lines(
 	'\treturn Function ? Function : reinterpret_cast<UFunction*>(InertFunction);',
 	'}',
 	'',
-	`${MARKER} one warning per function, the first time it is not found.`,
-	'void InSDKUtils::WarnMissingFunction(const char* ClassName, const char* FuncName)',
+	`${MARKER} support for the warnings the wrappers log.`,
+	'namespace',
 	'{',
-	'\t// A fixed table, so there is no lock to hold and nothing to destroy at unload.',
-	'\t// Once it is full, further functions are not logged.',
-	'\tstatic volatile LONG64 Warned[1024];',
-	'\t// FNV-1a of "Class.Function". Zero marks a free slot.',
-	'\tuint64 Hash = 0xCBF29CE484222325;',
-	'\tfor (const char* Part : { ClassName, ".", FuncName })',
+	'\t// True the first time it sees a function. A fixed table, so there is no lock',
+	'\t// to hold and nothing to destroy at unload. Once it is full, further',
+	'\t// functions are not logged.',
+	'\tbool IsFirstWarning(volatile LONG64 (&Warned)[1024], const char* ClassName, const char* FuncName)',
 	'\t{',
-	'\t\tfor (; *Part; ++Part)',
-	'\t\t\tHash = (Hash ^ static_cast<unsigned char>(*Part)) * 0x100000001B3;',
+	'\t\t// FNV-1a of "Class.Function". Zero marks a free slot.',
+	'\t\tuint64 Hash = 0xCBF29CE484222325;',
+	'\t\tfor (const char* Part : { ClassName, ".", FuncName })',
+	'\t\t{',
+	'\t\t\tfor (; *Part; ++Part)',
+	'\t\t\t\tHash = (Hash ^ static_cast<unsigned char>(*Part)) * 0x100000001B3;',
+	'\t\t}',
+	'\t\tconst LONG64 Key = static_cast<LONG64>(Hash | 1);',
+	'',
+	'\t\tfor (volatile LONG64& Slot : Warned)',
+	'\t\t{',
+	'\t\t\tconst LONG64 Held = InterlockedCompareExchange64(&Slot, Key, 0);',
+	'\t\t\tif (Held == 0)',
+	'\t\t\t\treturn true;',
+	'\t\t\tif (Held == Key)',
+	'\t\t\t\treturn false;',
+	'\t\t}',
+	'\t\treturn false;',
 	'\t}',
-	'\tconst LONG64 Key = static_cast<LONG64>(Hash | 1);',
 	'',
-	'\tfor (volatile LONG64& Slot : Warned)',
+	'\t// Goes to ModLoader.log when the loader exports ModLoaderSdkWarning. Looked up',
+	'\t// at run time, so this DLL also loads where it does not.',
+	'\tvoid LogWarning(const std::string& Message)',
 	'\t{',
-	'\t\tconst LONG64 Held = InterlockedCompareExchange64(&Slot, Key, 0);',
-	'\t\tif (Held == Key)',
-	'\t\t\treturn;',
-	'\t\tif (Held != 0)',
-	'\t\t\tcontinue;',
-	'',
-	'\t\tconst std::string Message = std::string("[SDK] Function ") + ClassName + "." + FuncName +',
-	'\t\t\t" not found, so the call does nothing.";',
-	'',
-	'\t\t// Goes to ModLoader.log when the loader exports ModLoaderSdkWarning. Looked up',
-	'\t\t// at run time, so this DLL also loads where it does not.',
 	'\t\tconst HMODULE Loader = GetModuleHandleW(L"StarRupture-ModLoader-Core.dll");',
 	'\t\tconst auto Warn = reinterpret_cast<void (*)(const char*)>(Loader ? GetProcAddress(Loader, "ModLoaderSdkWarning") : nullptr);',
 	'\t\tif (Warn)',
 	'\t\t\tWarn(Message.c_str());',
 	'\t\telse',
 	'\t\t\tOutputDebugStringA((Message + "\\n").c_str());',
-	'\t\treturn;',
 	'\t}',
+	'}',
+	'',
+	`${MARKER} one warning per function, the first time it is not found.`,
+	'void InSDKUtils::WarnMissingFunction(const char* ClassName, const char* FuncName)',
+	'{',
+	'\tstatic volatile LONG64 Warned[1024];',
+	'\tif (IsFirstWarning(Warned, ClassName, FuncName))',
+	'\t\tLogWarning(std::string("[SDK] Function ") + ClassName + "." + FuncName + " not found, so the call does nothing.");',
+	'}',
+	'',
+	`${MARKER} ProcessEvent copies as many bytes of parameters as the game's`,
+	"// function declares, which may not be what was compiled for.",
+	'bool InSDKUtils::HasExpectedParmsSize(const UFunction* Function, size_t Expected, const char* ClassName, const char* FuncName)',
+	'{',
+	'\t// UFunction::ParmsSize, which the dump leaves in padding.',
+	'\tconst uint16 ParmsSize = *reinterpret_cast<const uint16*>(&Function->Pad_B4[2]);',
+	'\tif (ParmsSize == Expected)',
+	'\t\treturn true;',
+	'',
+	'\tstatic volatile LONG64 Warned[1024];',
+	'\tif (IsFirstWarning(Warned, ClassName, FuncName))',
+	'\t{',
+	'\t\tLogWarning(std::string("[SDK] Function ") + ClassName + "." + FuncName + " takes " +',
+	'\t\t\tstd::to_string(ParmsSize) + " bytes of parameters in this game, not the " + std::to_string(Expected) +',
+	'\t\t\t" the SDK was built for.");',
+	'\t}',
+	'\treturn false;',
 	'}',
 	'',
 	'');
@@ -297,8 +338,42 @@ const BY_INTERFACE = /^\t\tFunc = AsUObject\(\)->Class->GetFunction\("([^"]*)", 
 const BY_CLASS = /^\t\tFunc = (?:Static)?[Cc]lass(?:\(\))?->GetFunction\("([^"]*)", "([^"]*)"\);$/;
 const RELOADABLE = /^\tclass UFunction\* Func = GetStaticFunction\((?:Static)?[Cc]lass(?:\(\))?, "([^"]*)", "([^"]*)", FuncInfo\);$/;
 
+// The last parameter of every Params struct of one SDK, by offset. A struct that
+// holds only a Blueprint's local variables has none.
+function readParams(dir) {
+	const params = new Map();
+	for (const name of readdirSync(dir).filter((entry) => entry.endsWith('_parameters.hpp'))) {
+		let current;
+		for (const line of readFileSync(join(dir, name), 'utf8').split(/\r?\n/)) {
+			const head = /^struct (?:(?:alignas|SDK_ALIGN)\([^)]*\) )?(\w+) final$/.exec(line);
+			if (head) {
+				current = { offset: -1 };
+				params.set(head[1], current);
+				continue;
+			}
+			const flags = current && /\/\/ 0x([0-9A-F]+)\(0x[0-9A-F]+\)\(([^()]*)\)$/.exec(line);
+			if (!flags || !flags[2].split(', ').includes('Parm')) continue;
+			const offset = parseInt(flags[1], 16);
+			if (offset <= current.offset) continue;
+			current.offset = offset;
+			current.member = /\s(\w+)(?:\[0x[0-9A-F]+\])?;\s*\/\//.exec(line)?.[1] ?? null;
+		}
+	}
+	return params;
+}
+
+// The size a wrapper's call was compiled for, or nothing when it can't be told.
+function parmsSize(body, params) {
+	const declared = body.map((line) => /^\tParams::(\w+) Parms\{\};$/.exec(line)?.[1]).filter(Boolean);
+	const passed = body.some((line) => CALL.test(line) && line.includes('&Parms'));
+	if (!declared.length) return passed ? undefined : '0';
+	const struct = params().get(declared[0]);
+	if (declared.length > 1 || !struct || struct.member === null) return;
+	return struct.member ? `SDK_PARMS_SIZE(Params::${declared[0]}, ${struct.member})` : '0';
+}
+
 // Guards one wrapper body, given as lines. Returns its new lines, or a reason.
-function guardWrapper(body, comment, signature, classes) {
+function guardWrapper(body, comment, signature, classes, params) {
 	let lines_ = [...body];
 	const declared = /^\/\/ Function [^.]+\.([^.]+)\./.exec(comment)?.[1];
 	const owner = /(\w+)::\w+\(/.exec(signature)?.[1];
@@ -332,6 +407,8 @@ function guardWrapper(body, comment, signature, classes) {
 		}
 	}
 	if (!names) return 'unknown lookup';
+	const size = parmsSize(lines_, params);
+	if (size === undefined) return 'the parameter struct is not understood';
 
 	const calls = lines_.flatMap((line, at) => (CALL.test(line) ? [at] : []));
 	if (calls.length !== 1) return `${calls.length} calls`;
@@ -344,7 +421,7 @@ function guardWrapper(body, comment, signature, classes) {
 	}
 	const block = lines_.slice(start, end + 1).map((line) => (line ? `\t${line}` : line));
 	lines_.splice(start, end + 1 - start,
-		`\tif (InSDKUtils::CanCall(Func, "${names[0]}", "${names[1]}"))`, '\t{', ...block, '\t}');
+		`\tif (InSDKUtils::CanCall(Func, "${names[0]}", "${names[1]}", ${size}))`, '\t{', ...block, '\t}');
 
 	const inside = start + block.length + 3;
 	if (lines_.some((line, at) => line.includes('Func->Function') && (at < start || at >= inside)))
@@ -353,7 +430,7 @@ function guardWrapper(body, comment, signature, classes) {
 }
 
 // Returns the new text of one *_functions.cpp, adding what it cannot guard to errors.
-function guardFile(name, text, classes, errors) {
+function guardFile(name, text, classes, params, errors) {
 	const eol = text.includes('\r\n') ? '\r\n' : '\n';
 	const source = text.split(eol);
 	const result = [];
@@ -366,7 +443,7 @@ function guardFile(name, text, classes, errors) {
 		if (end === -1) continue;
 		const body = source.slice(i + 1, end);
 		if (body.some((line) => CALL.test(line)) && !body.some((line) => line.includes('InSDKUtils::CanCall('))) {
-			const guarded = guardWrapper(body, comment, source[i - 1], classes);
+			const guarded = guardWrapper(body, comment, source[i - 1], classes, params);
 			if (typeof guarded === 'string') {
 				errors.push(`${name}:${i}: ${source[i - 1]}: ${guarded}`);
 				result.push(...body);
@@ -395,11 +472,13 @@ function guardWrappers(root, files, errors) {
 		}
 		let read;
 		const classes = () => (read ??= readClasses(dir));
+		let readStructs;
+		const params = () => (readStructs ??= readParams(dir));
 		for (const entry of names) {
 			const name = `${sdk}/SDK/${entry}`;
 			const file = files.get(name) ?? load(root, name, errors);
 			if (!file) continue;
-			file.text = guardFile(name, file.text, classes, errors);
+			file.text = guardFile(name, file.text, classes, params, errors);
 			files.set(name, file);
 		}
 	}

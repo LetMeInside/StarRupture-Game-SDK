@@ -32,7 +32,7 @@ void ABP_MassiveFoundation_C::GetBuildingProgressMeshes(float BuildingProgressPe
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	if (InSDKUtils::CanCall(Func, "BP_MassiveFoundation_C", "GetBuildingProgressMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_MassiveFoundation_C", "GetBuildingProgressMeshes", SDK_PARMS_SIZE(Params::BP_MassiveFoundation_C_GetBuildingProgressMeshes, OutMeshesToShow)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -58,7 +58,7 @@ void ABP_MassiveFoundation_C::GetBuildingMeshes(class UMeshComponent** MainBody,
 
 	Params::BP_MassiveFoundation_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_MassiveFoundation_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_MassiveFoundation_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_MassiveFoundation_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

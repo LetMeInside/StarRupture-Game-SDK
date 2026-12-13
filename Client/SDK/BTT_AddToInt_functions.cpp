@@ -30,7 +30,7 @@ void UBTT_AddToInt_C::ExecuteUbergraph_BTT_AddToInt(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_AddToInt_C", "ExecuteUbergraph_BTT_AddToInt"))
+	if (InSDKUtils::CanCall(Func, "BTT_AddToInt_C", "ExecuteUbergraph_BTT_AddToInt", SDK_PARMS_SIZE(Params::BTT_AddToInt_C_ExecuteUbergraph_BTT_AddToInt, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_AddToInt_C::ReceiveExecuteAI(class AAIController* OwnerController, cla
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_AddToInt_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_AddToInt_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_AddToInt_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void UGE_CamEffect_ShieldDestroyed_C::ExecuteUbergraph_GE_CamEffect_ShieldDestro
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldDestroyed_C", "ExecuteUbergraph_GE_CamEffect_ShieldDestroyed"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldDestroyed_C", "ExecuteUbergraph_GE_CamEffect_ShieldDestroyed", SDK_PARMS_SIZE(Params::GE_CamEffect_ShieldDestroyed_C_ExecuteUbergraph_GE_CamEffect_ShieldDestroyed, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_ShieldDestroyed_C::OnAttributeChanged_4B8485304CF9C4631BA3048
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldDestroyed_C", "OnAttributeChanged_4B8485304CF9C4631BA30486677974FE"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldDestroyed_C", "OnAttributeChanged_4B8485304CF9C4631BA30486677974FE", SDK_PARMS_SIZE(Params::GE_CamEffect_ShieldDestroyed_C_OnAttributeChanged_4B8485304CF9C4631BA30486677974FE, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_ShieldDestroyed_C::OnInitialized(class UAbilitySystemComponen
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldDestroyed_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldDestroyed_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_ShieldDestroyed_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

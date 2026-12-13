@@ -30,7 +30,7 @@ void ABP_Purplant_C::BP_OnLightsVisualsTriggered(bool bLightsOn)
 
 	Parms.bLightsOn = bLightsOn;
 
-	if (InSDKUtils::CanCall(Func, "BP_Purplant_C", "BP_OnLightsVisualsTriggered"))
+	if (InSDKUtils::CanCall(Func, "BP_Purplant_C", "BP_OnLightsVisualsTriggered", SDK_PARMS_SIZE(Params::BP_Purplant_C_BP_OnLightsVisualsTriggered, bLightsOn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Purplant_C::ExecuteUbergraph_BP_Purplant(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Purplant_C", "ExecuteUbergraph_BP_Purplant"))
+	if (InSDKUtils::CanCall(Func, "BP_Purplant_C", "ExecuteUbergraph_BP_Purplant", SDK_PARMS_SIZE(Params::BP_Purplant_C_ExecuteUbergraph_BP_Purplant, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

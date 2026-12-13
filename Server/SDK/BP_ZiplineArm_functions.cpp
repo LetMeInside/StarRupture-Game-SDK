@@ -30,7 +30,7 @@ void ABP_ZiplineArm_C::ExecuteUbergraph_BP_ZiplineArm(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ZiplineArm_C", "ExecuteUbergraph_BP_ZiplineArm"))
+	if (InSDKUtils::CanCall(Func, "BP_ZiplineArm_C", "ExecuteUbergraph_BP_ZiplineArm", SDK_PARMS_SIZE(Params::BP_ZiplineArm_C_ExecuteUbergraph_BP_ZiplineArm, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_ZiplineArm_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ZiplineArm_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ZiplineArm_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

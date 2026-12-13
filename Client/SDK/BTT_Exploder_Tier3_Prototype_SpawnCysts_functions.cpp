@@ -30,7 +30,7 @@ void UBTT_Exploder_Tier3_Prototype_SpawnCysts_C::ExecuteUbergraph_BTT_Exploder_T
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_SpawnCysts_C", "ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_SpawnCysts"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_SpawnCysts_C", "ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_SpawnCysts", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_Prototype_SpawnCysts_C_ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_SpawnCysts, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_Exploder_Tier3_Prototype_SpawnCysts_C::ReceiveExecuteAI(class AAIContr
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_SpawnCysts_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_SpawnCysts_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_Prototype_SpawnCysts_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

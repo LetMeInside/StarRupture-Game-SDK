@@ -33,7 +33,7 @@ bool UBTDecorator_Melee_Tier3_Actor_CanPerformMovementAttack_C::PerformCondition
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_Melee_Tier3_Actor_CanPerformMovementAttack_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Melee_Tier3_Actor_CanPerformMovementAttack_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_Melee_Tier3_Actor_CanPerformMovementAttack_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

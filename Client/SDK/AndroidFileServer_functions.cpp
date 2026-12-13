@@ -30,7 +30,7 @@ EAFSActiveType UAndroidFileServerBPLibrary::IsFileServerRunning()
 
 	Params::AndroidFileServerBPLibrary_IsFileServerRunning Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "IsFileServerRunning"))
+	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "IsFileServerRunning", SDK_PARMS_SIZE(Params::AndroidFileServerBPLibrary_IsFileServerRunning, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ bool UAndroidFileServerBPLibrary::StartFileServer(bool bUSB, bool bNetwork, int3
 	Parms.bNetwork = bNetwork;
 	Parms.Port = Port;
 
-	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "StartFileServer"))
+	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "StartFileServer", SDK_PARMS_SIZE(Params::AndroidFileServerBPLibrary_StartFileServer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ bool UAndroidFileServerBPLibrary::StopFileServer(bool bUSB, bool bNetwork)
 	Parms.bUSB = bUSB;
 	Parms.bNetwork = bNetwork;
 
-	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "StopFileServer"))
+	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "StopFileServer", SDK_PARMS_SIZE(Params::AndroidFileServerBPLibrary_StopFileServer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

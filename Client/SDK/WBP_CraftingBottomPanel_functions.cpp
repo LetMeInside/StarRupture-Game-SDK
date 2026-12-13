@@ -24,7 +24,7 @@ void UWBP_CraftingBottomPanel_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingBottomPanel_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingBottomPanel_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_CraftingBottomPanel_C::ExecuteUbergraph_WBP_CraftingBottomPanel(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingBottomPanel_C", "ExecuteUbergraph_WBP_CraftingBottomPanel"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingBottomPanel_C", "ExecuteUbergraph_WBP_CraftingBottomPanel", SDK_PARMS_SIZE(Params::WBP_CraftingBottomPanel_C_ExecuteUbergraph_WBP_CraftingBottomPanel, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void UWBP_CraftingBottomPanel_C::SetEmptyOutItem()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptyOutItem", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingBottomPanel_C", "SetEmptyOutItem"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingBottomPanel_C", "SetEmptyOutItem", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

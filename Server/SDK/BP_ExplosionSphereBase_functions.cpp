@@ -30,7 +30,7 @@ void ABP_ExplosionSphereBase_C::SetSphereRadius(double SphereRadius)
 
 	Parms.SphereRadius = SphereRadius;
 
-	if (InSDKUtils::CanCall(Func, "BP_ExplosionSphereBase_C", "SetSphereRadius"))
+	if (InSDKUtils::CanCall(Func, "BP_ExplosionSphereBase_C", "SetSphereRadius", SDK_PARMS_SIZE(Params::BP_ExplosionSphereBase_C_SetSphereRadius, SphereRadius)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

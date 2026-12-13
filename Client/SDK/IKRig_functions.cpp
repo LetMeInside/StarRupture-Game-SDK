@@ -30,7 +30,7 @@ struct FIKRetargetAlignPoleVectorOpSettings UIKRetargetAlignPoleVectorController
 
 	Params::IKRetargetAlignPoleVectorController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetAlignPoleVectorController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetAlignPoleVectorController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetAlignPoleVectorController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UIKRetargetAlignPoleVectorController::SetSettings(const struct FIKRetargetA
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetAlignPoleVectorController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetAlignPoleVectorController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetAlignPoleVectorController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ struct FIKRetargetCopyBasePoseOpSettings UIKRetargetCopyBasePoseController::GetS
 
 	Params::IKRetargetCopyBasePoseController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetCopyBasePoseController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetCopyBasePoseController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetCopyBasePoseController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UIKRetargetCopyBasePoseController::SetSettings(const struct FIKRetargetCopy
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetCopyBasePoseController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetCopyBasePoseController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetCopyBasePoseController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ struct FIKRetargetCurveRemapOpSettings UIKRetargetCurveRemapController::GetSetti
 
 	Params::IKRetargetCurveRemapController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetCurveRemapController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetCurveRemapController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetCurveRemapController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UIKRetargetCurveRemapController::SetSettings(const struct FIKRetargetCurveR
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetCurveRemapController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetCurveRemapController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetCurveRemapController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ struct FIKRetargetFKChainsOpSettings UIKRetargetFKChainsController::GetSettings(
 
 	Params::IKRetargetFKChainsController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetFKChainsController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetFKChainsController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetFKChainsController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ void UIKRetargetFKChainsController::SetSettings(const struct FIKRetargetFKChains
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetFKChainsController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetFKChainsController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetFKChainsController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -254,7 +254,7 @@ struct FIKRetargetIKChainsOpSettings UIKRetargetIKChainsController::GetSettings(
 
 	Params::IKRetargetIKChainsController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetIKChainsController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetIKChainsController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetIKChainsController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ void UIKRetargetIKChainsController::SetSettings(const struct FIKRetargetIKChains
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetIKChainsController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetIKChainsController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetIKChainsController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -313,7 +313,7 @@ struct FRetargetProfile URetargetProfileLibrary::CopyRetargetProfileFromRetarget
 
 	Parms.InRetargetAsset = InRetargetAsset;
 
-	if (InSDKUtils::CanCall(Func, "RetargetProfileLibrary", "CopyRetargetProfileFromRetargetAsset"))
+	if (InSDKUtils::CanCall(Func, "RetargetProfileLibrary", "CopyRetargetProfileFromRetargetAsset", SDK_PARMS_SIZE(Params::RetargetProfileLibrary_CopyRetargetProfileFromRetargetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -346,7 +346,7 @@ class UIKRetargetOpControllerBase* URetargetProfileLibrary::GetOpControllerFromR
 	Parms.InRetargetProfile = std::move(InRetargetProfile);
 	Parms.InRetargetOpName = InRetargetOpName;
 
-	if (InSDKUtils::CanCall(Func, "RetargetProfileLibrary", "GetOpControllerFromRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "RetargetProfileLibrary", "GetOpControllerFromRetargetProfile", SDK_PARMS_SIZE(Params::RetargetProfileLibrary_GetOpControllerFromRetargetProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -374,7 +374,7 @@ void IIKGoalCreatorInterface::AddIKGoals(TMap<class FName, struct FIKRigGoal>* O
 
 	Params::IKGoalCreatorInterface_AddIKGoals Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKGoalCreatorInterface", "AddIKGoals"))
+	if (InSDKUtils::CanCall(Func, "IKGoalCreatorInterface", "AddIKGoals", SDK_PARMS_SIZE(Params::IKGoalCreatorInterface_AddIKGoals, OutGoals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -403,7 +403,7 @@ struct FIKRetargetPelvisMotionOpSettings UIKRetargetPelvisMotionController::GetS
 
 	Params::IKRetargetPelvisMotionController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetPelvisMotionController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -431,7 +431,7 @@ class FName UIKRetargetPelvisMotionController::GetSourcePelvisBone()
 
 	Params::IKRetargetPelvisMotionController_GetSourcePelvisBone Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetSourcePelvisBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetSourcePelvisBone", SDK_PARMS_SIZE(Params::IKRetargetPelvisMotionController_GetSourcePelvisBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -459,7 +459,7 @@ class FName UIKRetargetPelvisMotionController::GetTargetPelvisBone()
 
 	Params::IKRetargetPelvisMotionController_GetTargetPelvisBone Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetTargetPelvisBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetTargetPelvisBone", SDK_PARMS_SIZE(Params::IKRetargetPelvisMotionController_GetTargetPelvisBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -489,7 +489,7 @@ void UIKRetargetPelvisMotionController::SetSettings(const struct FIKRetargetPelv
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetPelvisMotionController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -517,7 +517,7 @@ void UIKRetargetPelvisMotionController::SetSourcePelvisBone(const class FName In
 
 	Parms.InSourcePelvisBone = InSourcePelvisBone;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetSourcePelvisBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetSourcePelvisBone", SDK_PARMS_SIZE(Params::IKRetargetPelvisMotionController_SetSourcePelvisBone, InSourcePelvisBone)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -545,7 +545,7 @@ void UIKRetargetPelvisMotionController::SetTargetPelvisBone(const class FName In
 
 	Parms.InTargetPelvisBone = InTargetPelvisBone;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetTargetPelvisBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetTargetPelvisBone", SDK_PARMS_SIZE(Params::IKRetargetPelvisMotionController_SetTargetPelvisBone, InTargetPelvisBone)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -567,7 +567,7 @@ void UIKRetargetPinBoneController::ClearAllBonePairs()
 	if (Func == nullptr)
 		Func = Class->GetFunction("IKRetargetPinBoneController", "ClearAllBonePairs");
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "ClearAllBonePairs"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "ClearAllBonePairs", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -593,7 +593,7 @@ TMap<class FName, class FName> UIKRetargetPinBoneController::GetAllBonePairs()
 
 	Params::IKRetargetPinBoneController_GetAllBonePairs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "GetAllBonePairs"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "GetAllBonePairs", SDK_PARMS_SIZE(Params::IKRetargetPinBoneController_GetAllBonePairs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -621,7 +621,7 @@ struct FIKRetargetPinBoneOpSettings UIKRetargetPinBoneController::GetSettings()
 
 	Params::IKRetargetPinBoneController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetPinBoneController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -653,7 +653,7 @@ void UIKRetargetPinBoneController::SetBonePair(const class FName InBoneToCopyFro
 	Parms.InBoneToCopyFrom = InBoneToCopyFrom;
 	Parms.InBoneToCopyTo = InBoneToCopyTo;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "SetBonePair"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "SetBonePair", SDK_PARMS_SIZE(Params::IKRetargetPinBoneController_SetBonePair, InBoneToCopyTo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -681,7 +681,7 @@ void UIKRetargetPinBoneController::SetSettings(const struct FIKRetargetPinBoneOp
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetPinBoneController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -707,7 +707,7 @@ struct FIKRetargetAdditivePoseOpSettings UIKRetargetAdditivePoseController::GetS
 
 	Params::IKRetargetAdditivePoseController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetAdditivePoseController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetAdditivePoseController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetAdditivePoseController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -737,7 +737,7 @@ void UIKRetargetAdditivePoseController::SetSettings(const struct FIKRetargetAddi
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetAdditivePoseController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetAdditivePoseController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetAdditivePoseController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -763,7 +763,7 @@ struct FIKRetargetRootMotionOpSettings UIKRetargetRootMotionController::GetSetti
 
 	Params::IKRetargetRootMotionController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -791,7 +791,7 @@ class FName UIKRetargetRootMotionController::GetSourceRootBone()
 
 	Params::IKRetargetRootMotionController_GetSourceRootBone Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetSourceRootBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetSourceRootBone", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_GetSourceRootBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -819,7 +819,7 @@ class FName UIKRetargetRootMotionController::GetTargetPelvisBone()
 
 	Params::IKRetargetRootMotionController_GetTargetPelvisBone Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetTargetPelvisBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetTargetPelvisBone", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_GetTargetPelvisBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -847,7 +847,7 @@ class FName UIKRetargetRootMotionController::GetTargetRootBone()
 
 	Params::IKRetargetRootMotionController_GetTargetRootBone Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetTargetRootBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetTargetRootBone", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_GetTargetRootBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -877,7 +877,7 @@ void UIKRetargetRootMotionController::SetSettings(const struct FIKRetargetRootMo
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -905,7 +905,7 @@ void UIKRetargetRootMotionController::SetSourceRootBone(const class FName InSour
 
 	Parms.InSourceRootBone = InSourceRootBone;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetSourceRootBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetSourceRootBone", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_SetSourceRootBone, InSourceRootBone)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -933,7 +933,7 @@ void UIKRetargetRootMotionController::SetTargetPelvisBone(const class FName InTa
 
 	Parms.InTargetPelvisBone = InTargetPelvisBone;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetTargetPelvisBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetTargetPelvisBone", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_SetTargetPelvisBone, InTargetPelvisBone)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -961,7 +961,7 @@ void UIKRetargetRootMotionController::SetTargetRootBone(const class FName InTarg
 
 	Parms.InTargetRootBone = InTargetRootBone;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetTargetRootBone"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetTargetRootBone", SDK_PARMS_SIZE(Params::IKRetargetRootMotionController_SetTargetRootBone, InTargetRootBone)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -987,7 +987,7 @@ struct FIKRetargetRunIKRigOpSettings UIKRetargetRunIKRigController::GetSettings(
 
 	Params::IKRetargetRunIKRigController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRunIKRigController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRunIKRigController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetRunIKRigController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1017,7 +1017,7 @@ void UIKRetargetRunIKRigController::SetSettings(const struct FIKRetargetRunIKRig
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetRunIKRigController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetRunIKRigController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetRunIKRigController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1043,7 +1043,7 @@ struct FIKRetargetScaleSourceOpSettings UIKRetargetScaleSourceController::GetSet
 
 	Params::IKRetargetScaleSourceController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetScaleSourceController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetScaleSourceController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetScaleSourceController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1073,7 +1073,7 @@ void UIKRetargetScaleSourceController::SetSettings(const struct FIKRetargetScale
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetScaleSourceController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetScaleSourceController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetScaleSourceController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1099,7 +1099,7 @@ struct FIKRetargetSpeedPlantingOpSettings UIKRetargetSpeedPlantingController::Ge
 
 	Params::IKRetargetSpeedPlantingController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetSpeedPlantingController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetSpeedPlantingController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetSpeedPlantingController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1129,7 +1129,7 @@ void UIKRetargetSpeedPlantingController::SetSettings(const struct FIKRetargetSpe
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetSpeedPlantingController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetSpeedPlantingController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetSpeedPlantingController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1155,7 +1155,7 @@ struct FIKRetargetStrideWarpingOpSettings UIKRetargetStrideWarpingController::Ge
 
 	Params::IKRetargetStrideWarpingController_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetStrideWarpingController", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetStrideWarpingController", "GetSettings", SDK_PARMS_SIZE(Params::IKRetargetStrideWarpingController_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1185,7 +1185,7 @@ void UIKRetargetStrideWarpingController::SetSettings(const struct FIKRetargetStr
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargetStrideWarpingController", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRetargetStrideWarpingController", "SetSettings", SDK_PARMS_SIZE(Params::IKRetargetStrideWarpingController_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1207,7 +1207,7 @@ void UIKRigComponent::ClearAllGoals()
 	if (Func == nullptr)
 		Func = Class->GetFunction("IKRigComponent", "ClearAllGoals");
 
-	if (InSDKUtils::CanCall(Func, "IKRigComponent", "ClearAllGoals"))
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "ClearAllGoals", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1235,7 +1235,7 @@ void UIKRigComponent::SetIKRigGoal(const struct FIKRigGoal& Goal)
 
 	Parms.Goal = std::move(Goal);
 
-	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoal"))
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoal", SDK_PARMS_SIZE(Params::IKRigComponent_SetIKRigGoal, Goal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1271,7 +1271,7 @@ void UIKRigComponent::SetIKRigGoalPositionAndRotation(const class FName GoalName
 	Parms.PositionAlpha = PositionAlpha;
 	Parms.RotationAlpha = RotationAlpha;
 
-	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoalPositionAndRotation"))
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoalPositionAndRotation", SDK_PARMS_SIZE(Params::IKRigComponent_SetIKRigGoalPositionAndRotation, RotationAlpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1305,7 +1305,7 @@ void UIKRigComponent::SetIKRigGoalTransform(const class FName GoalName, const st
 	Parms.PositionAlpha = PositionAlpha;
 	Parms.RotationAlpha = RotationAlpha;
 
-	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoalTransform"))
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoalTransform", SDK_PARMS_SIZE(Params::IKRigComponent_SetIKRigGoalTransform, RotationAlpha)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1329,7 +1329,7 @@ void UIKRigComponent::AddIKGoals(TMap<class FName, struct FIKRigGoal>* OutGoals)
 
 	Params::IKGoalCreatorInterface_AddIKGoals Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKGoalCreatorInterface", "AddIKGoals"))
+	if (InSDKUtils::CanCall(Func, "IKGoalCreatorInterface", "AddIKGoals", SDK_PARMS_SIZE(Params::IKGoalCreatorInterface_AddIKGoals, OutGoals)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1365,7 +1365,7 @@ struct FTargetChainSettings UIKRetargeter::GetChainSettingsFromRetargetAsset(con
 	Parms.TargetChainName = TargetChainName;
 	Parms.OptionalProfileName = OptionalProfileName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainSettingsFromRetargetAsset"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainSettingsFromRetargetAsset", SDK_PARMS_SIZE(Params::IKRetargeter_GetChainSettingsFromRetargetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1398,7 +1398,7 @@ struct FTargetChainSettings UIKRetargeter::GetChainSettingsFromRetargetProfile(s
 	Parms.RetargetProfile = std::move(RetargetProfile);
 	Parms.TargetChainName = TargetChainName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainSettingsFromRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainSettingsFromRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_GetChainSettingsFromRetargetProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1433,7 +1433,7 @@ struct FTargetChainSettings UIKRetargeter::GetChainUsingGoalFromRetargetAsset(co
 	Parms.RetargetAsset = RetargetAsset;
 	Parms.IKGoalName = IKGoalName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainUsingGoalFromRetargetAsset"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainUsingGoalFromRetargetAsset", SDK_PARMS_SIZE(Params::IKRetargeter_GetChainUsingGoalFromRetargetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1466,7 +1466,7 @@ void UIKRetargeter::GetGlobalSettingsFromRetargetAsset(const class UIKRetargeter
 	Parms.RetargetAsset = RetargetAsset;
 	Parms.OptionalProfileName = OptionalProfileName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetGlobalSettingsFromRetargetAsset"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetGlobalSettingsFromRetargetAsset", SDK_PARMS_SIZE(Params::IKRetargeter_GetGlobalSettingsFromRetargetAsset, OutSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1498,7 +1498,7 @@ struct FRetargetGlobalSettings UIKRetargeter::GetGlobalSettingsFromRetargetProfi
 
 	Parms.RetargetProfile = std::move(RetargetProfile);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetGlobalSettingsFromRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetGlobalSettingsFromRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_GetGlobalSettingsFromRetargetProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1533,7 +1533,7 @@ void UIKRetargeter::GetRootSettingsFromRetargetAsset(const class UIKRetargeter* 
 	Parms.RetargetAsset = RetargetAsset;
 	Parms.OptionalProfileName = OptionalProfileName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetRootSettingsFromRetargetAsset"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetRootSettingsFromRetargetAsset", SDK_PARMS_SIZE(Params::IKRetargeter_GetRootSettingsFromRetargetAsset, OutSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1565,7 +1565,7 @@ struct FTargetRootSettings UIKRetargeter::GetRootSettingsFromRetargetProfile(str
 
 	Parms.RetargetProfile = std::move(RetargetProfile);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetRootSettingsFromRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetRootSettingsFromRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_GetRootSettingsFromRetargetProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1601,7 +1601,7 @@ void UIKRetargeter::SetChainFKSettingsInRetargetProfile(struct FRetargetProfile&
 	Parms.FKSettings = std::move(FKSettings);
 	Parms.TargetChainName = TargetChainName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainFKSettingsInRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainFKSettingsInRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_SetChainFKSettingsInRetargetProfile, TargetChainName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1635,7 +1635,7 @@ void UIKRetargeter::SetChainIKSettingsInRetargetProfile(struct FRetargetProfile&
 	Parms.IKSettings = std::move(IKSettings);
 	Parms.TargetChainName = TargetChainName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainIKSettingsInRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainIKSettingsInRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_SetChainIKSettingsInRetargetProfile, TargetChainName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1669,7 +1669,7 @@ void UIKRetargeter::SetChainSettingsInRetargetProfile(struct FRetargetProfile& R
 	Parms.ChainSettings_0 = std::move(ChainSettings_0);
 	Parms.TargetChainName = TargetChainName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainSettingsInRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainSettingsInRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_SetChainSettingsInRetargetProfile, TargetChainName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1703,7 +1703,7 @@ void UIKRetargeter::SetChainSpeedPlantSettingsInRetargetProfile(struct FRetarget
 	Parms.SpeedPlantSettings = std::move(SpeedPlantSettings);
 	Parms.TargetChainName = TargetChainName;
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainSpeedPlantSettingsInRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainSpeedPlantSettingsInRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_SetChainSpeedPlantSettingsInRetargetProfile, TargetChainName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1735,7 +1735,7 @@ void UIKRetargeter::SetGlobalSettingsInRetargetProfile(struct FRetargetProfile& 
 	Parms.RetargetProfile = std::move(RetargetProfile);
 	Parms.GlobalSettings_0 = std::move(GlobalSettings_0);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetGlobalSettingsInRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetGlobalSettingsInRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_SetGlobalSettingsInRetargetProfile, GlobalSettings_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1767,7 +1767,7 @@ void UIKRetargeter::SetRootSettingsInRetargetProfile(struct FRetargetProfile& Re
 	Parms.RetargetProfile = std::move(RetargetProfile);
 	Parms.RootSettings_0 = std::move(RootSettings_0);
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetRootSettingsInRetargetProfile"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetRootSettingsInRetargetProfile", SDK_PARMS_SIZE(Params::IKRetargeter_SetRootSettingsInRetargetProfile, RootSettings_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1795,7 +1795,7 @@ bool UIKRetargeter::HasSourceIKRig() const
 
 	Params::IKRetargeter_HasSourceIKRig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "HasSourceIKRig"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "HasSourceIKRig", SDK_PARMS_SIZE(Params::IKRetargeter_HasSourceIKRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1823,7 +1823,7 @@ bool UIKRetargeter::HasTargetIKRig() const
 
 	Params::IKRetargeter_HasTargetIKRig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRetargeter", "HasTargetIKRig"))
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "HasTargetIKRig", SDK_PARMS_SIZE(Params::IKRetargeter_HasTargetIKRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1851,7 +1851,7 @@ bool UIKRigSolverControllerBase::GetEnabled()
 
 	Params::IKRigSolverControllerBase_GetEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigSolverControllerBase", "GetEnabled"))
+	if (InSDKUtils::CanCall(Func, "IKRigSolverControllerBase", "GetEnabled", SDK_PARMS_SIZE(Params::IKRigSolverControllerBase_GetEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1881,7 +1881,7 @@ void UIKRigSolverControllerBase::SetEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "IKRigSolverControllerBase", "SetEnabled"))
+	if (InSDKUtils::CanCall(Func, "IKRigSolverControllerBase", "SetEnabled", SDK_PARMS_SIZE(Params::IKRigSolverControllerBase_SetEnabled, bIsEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1910,7 +1910,7 @@ struct FIKRigBodyMoverGoalSettings UIKRigBodyMoverController::GetGoalSettings(co
 
 	Parms.InGoalName = InGoalName;
 
-	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "GetGoalSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "GetGoalSettings", SDK_PARMS_SIZE(Params::IKRigBodyMoverController_GetGoalSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1938,7 +1938,7 @@ struct FIKRigBodyMoverSettings UIKRigBodyMoverController::GetSolverSettings()
 
 	Params::IKRigBodyMoverController_GetSolverSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "GetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "GetSolverSettings", SDK_PARMS_SIZE(Params::IKRigBodyMoverController_GetSolverSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1970,7 +1970,7 @@ void UIKRigBodyMoverController::SetGoalSettings(const class FName InGoalName, co
 	Parms.InGoalName = InGoalName;
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "SetGoalSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "SetGoalSettings", SDK_PARMS_SIZE(Params::IKRigBodyMoverController_SetGoalSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1998,7 +1998,7 @@ void UIKRigBodyMoverController::SetSolverSettings(const struct FIKRigBodyMoverSe
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "SetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "SetSolverSettings", SDK_PARMS_SIZE(Params::IKRigBodyMoverController_SetSolverSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2027,7 +2027,7 @@ struct FIKRigFBIKBoneSettings UIKRigFBIKController::GetBoneSettings(const class 
 
 	Parms.InBoneName = InBoneName;
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetBoneSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetBoneSettings", SDK_PARMS_SIZE(Params::IKRigFBIKController_GetBoneSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2058,7 +2058,7 @@ struct FIKRigFBIKGoalSettings UIKRigFBIKController::GetGoalSettings(const class 
 
 	Parms.InGoalName = InGoalName;
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetGoalSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetGoalSettings", SDK_PARMS_SIZE(Params::IKRigFBIKController_GetGoalSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2086,7 +2086,7 @@ struct FIKRigFBIKSettings UIKRigFBIKController::GetSolverSettings()
 
 	Params::IKRigFBIKController_GetSolverSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetSolverSettings", SDK_PARMS_SIZE(Params::IKRigFBIKController_GetSolverSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2118,7 +2118,7 @@ void UIKRigFBIKController::SetBoneSettings(const class FName InBoneName, const s
 	Parms.InBoneName = InBoneName;
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetBoneSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetBoneSettings", SDK_PARMS_SIZE(Params::IKRigFBIKController_SetBoneSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2148,7 +2148,7 @@ void UIKRigFBIKController::SetGoalSettings(const class FName InGoalName, const s
 	Parms.InGoalName = InGoalName;
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetGoalSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetGoalSettings", SDK_PARMS_SIZE(Params::IKRigFBIKController_SetGoalSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2176,7 +2176,7 @@ void UIKRigFBIKController::SetSolverSettings(const struct FIKRigFBIKSettings& In
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetSolverSettings", SDK_PARMS_SIZE(Params::IKRigFBIKController_SetSolverSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2202,7 +2202,7 @@ TArray<class UIKRig_FBIKBoneSettings*> UIKRigFBIKSolver::GetBoneSettings()
 
 	Params::IKRigFBIKSolver_GetBoneSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKSolver", "GetBoneSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKSolver", "GetBoneSettings", SDK_PARMS_SIZE(Params::IKRigFBIKSolver_GetBoneSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2230,7 +2230,7 @@ TArray<class UIKRig_FBIKEffector*> UIKRigFBIKSolver::GetEffectors()
 
 	Params::IKRigFBIKSolver_GetEffectors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigFBIKSolver", "GetEffectors"))
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKSolver", "GetEffectors", SDK_PARMS_SIZE(Params::IKRigFBIKSolver_GetEffectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2258,7 +2258,7 @@ struct FIKRigLimbSolverSettings UIKRigLimbSolverController::GetSolverSettings()
 
 	Params::IKRigLimbSolverController_GetSolverSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigLimbSolverController", "GetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigLimbSolverController", "GetSolverSettings", SDK_PARMS_SIZE(Params::IKRigLimbSolverController_GetSolverSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2288,7 +2288,7 @@ void UIKRigLimbSolverController::SetSolverSettings(const struct FIKRigLimbSolver
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigLimbSolverController", "SetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigLimbSolverController", "SetSolverSettings", SDK_PARMS_SIZE(Params::IKRigLimbSolverController_SetSolverSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2314,7 +2314,7 @@ struct FIKRigPoleSolverSettings UIKRigPoleSolverController::GetSolverSettings()
 
 	Params::IKRigPoleSolverController_GetSolverSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigPoleSolverController", "GetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigPoleSolverController", "GetSolverSettings", SDK_PARMS_SIZE(Params::IKRigPoleSolverController_GetSolverSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2344,7 +2344,7 @@ void UIKRigPoleSolverController::SetSolverSettings(const struct FIKRigPoleSolver
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigPoleSolverController", "SetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigPoleSolverController", "SetSolverSettings", SDK_PARMS_SIZE(Params::IKRigPoleSolverController_SetSolverSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2370,7 +2370,7 @@ struct FIKRigSetTransformSettings UIKRigSetTransformController::GetSolverSetting
 
 	Params::IKRigSetTransformController_GetSolverSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "IKRigSetTransformController", "GetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigSetTransformController", "GetSolverSettings", SDK_PARMS_SIZE(Params::IKRigSetTransformController_GetSolverSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2400,7 +2400,7 @@ void UIKRigSetTransformController::SetSolverSettings(const struct FIKRigSetTrans
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "IKRigSetTransformController", "SetSolverSettings"))
+	if (InSDKUtils::CanCall(Func, "IKRigSetTransformController", "SetSolverSettings", SDK_PARMS_SIZE(Params::IKRigSetTransformController_SetSolverSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -32,7 +32,7 @@ void UBTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C::ReceiveExec
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C::ExecuteUber
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C", "ExecuteUbergraph_BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C", "ExecuteUbergraph_BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection", SDK_PARMS_SIZE(Params::BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection_C_ExecuteUbergraph_BTTask_Melee_Tier1_Actor_FindRandomNavPositionInRingSection, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -37,7 +37,7 @@ void UGeometryScriptLibrary_CollisionFunctions::ApproximateConvexHullsWithSimple
 	Parms.ApproximateOptions = std::move(ApproximateOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ApproximateConvexHullsWithSimplerCollisionShapes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ApproximateConvexHullsWithSimplerCollisionShapes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_ApproximateConvexHullsWithSimplerCollisionShapes, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -74,7 +74,7 @@ void UGeometryScriptLibrary_CollisionFunctions::CombineSimpleCollision(struct FG
 	Parms.AppendCollision = std::move(AppendCollision);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "CombineSimpleCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "CombineSimpleCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_CombineSimpleCollision, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -107,7 +107,7 @@ void UGeometryScriptLibrary_CollisionFunctions::CombineSimpleCollisionArray(cons
 	Parms.SimpleCollisionArray = std::move(SimpleCollisionArray);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "CombineSimpleCollisionArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "CombineSimpleCollisionArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_CombineSimpleCollisionArray, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -143,7 +143,7 @@ struct FGeometryScriptSimpleCollision UGeometryScriptLibrary_CollisionFunctions:
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ComputeNavigableConvexDecomposition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ComputeNavigableConvexDecomposition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_ComputeNavigableConvexDecomposition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -178,7 +178,7 @@ struct FGeometryScriptSphereCovering UGeometryScriptLibrary_CollisionFunctions::
 	Parms.NegativeSpaceOptions = std::move(NegativeSpaceOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ComputeNegativeSpace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ComputeNegativeSpace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_ComputeNegativeSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -209,7 +209,7 @@ TArray<struct FSphere> UGeometryScriptLibrary_CollisionFunctions::Conv_GeometryS
 
 	Parms.SphereCovering = std::move(SphereCovering);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "Conv_GeometryScriptSphereCoveringToSphereArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "Conv_GeometryScriptSphereCoveringToSphereArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_Conv_GeometryScriptSphereCoveringToSphereArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -240,7 +240,7 @@ struct FGeometryScriptSphereCovering UGeometryScriptLibrary_CollisionFunctions::
 
 	Parms.Spheres = std::move(Spheres);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "Conv_SphereArrayToGeometryScriptSphereCovering"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "Conv_SphereArrayToGeometryScriptSphereCovering", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_Conv_SphereArrayToGeometryScriptSphereCovering, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -275,7 +275,7 @@ struct FGeometryScriptSimpleCollision UGeometryScriptLibrary_CollisionFunctions:
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GenerateCollisionFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GenerateCollisionFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_GenerateCollisionFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -308,7 +308,7 @@ struct FGeometryScriptSimpleCollision UGeometryScriptLibrary_CollisionFunctions:
 	Parms.Component = Component;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GetSimpleCollisionFromComponent"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GetSimpleCollisionFromComponent", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_GetSimpleCollisionFromComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -341,7 +341,7 @@ struct FGeometryScriptSimpleCollision UGeometryScriptLibrary_CollisionFunctions:
 	Parms.StaticMesh = StaticMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GetSimpleCollisionFromStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GetSimpleCollisionFromStaticMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_GetSimpleCollisionFromStaticMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -372,7 +372,7 @@ int32 UGeometryScriptLibrary_CollisionFunctions::GetSimpleCollisionShapeCount(co
 
 	Parms.SimpleCollision = std::move(SimpleCollision);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GetSimpleCollisionShapeCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "GetSimpleCollisionShapeCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_GetSimpleCollisionShapeCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -408,7 +408,7 @@ struct FGeometryScriptSimpleCollision UGeometryScriptLibrary_CollisionFunctions:
 	Parms.MergeOptions = std::move(MergeOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "MergeSimpleCollisionShapes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "MergeSimpleCollisionShapes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_MergeSimpleCollisionShapes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -445,7 +445,7 @@ void UGeometryScriptLibrary_CollisionFunctions::ResetDynamicMeshCollision(class 
 	Parms.bEmitTransaction = bEmitTransaction;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ResetDynamicMeshCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ResetDynamicMeshCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_ResetDynamicMeshCollision, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -473,7 +473,7 @@ void UGeometryScriptLibrary_CollisionFunctions::ResetSimpleCollision(struct FGeo
 
 	Parms.SimpleCollision = std::move(SimpleCollision);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ResetSimpleCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "ResetSimpleCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_ResetSimpleCollision, SimpleCollision)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -510,7 +510,7 @@ class UDynamicMesh* UGeometryScriptLibrary_CollisionFunctions::SetDynamicMeshCol
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetDynamicMeshCollisionFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetDynamicMeshCollisionFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SetDynamicMeshCollisionFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -546,7 +546,7 @@ void UGeometryScriptLibrary_CollisionFunctions::SetSimpleCollisionOfDynamicMeshC
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetSimpleCollisionOfDynamicMeshComponent"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetSimpleCollisionOfDynamicMeshComponent", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SetSimpleCollisionOfDynamicMeshComponent, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -582,7 +582,7 @@ void UGeometryScriptLibrary_CollisionFunctions::SetSimpleCollisionOfStaticMesh(c
 	Parms.StaticMeshCollisionOptions = std::move(StaticMeshCollisionOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetSimpleCollisionOfStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetSimpleCollisionOfStaticMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SetSimpleCollisionOfStaticMesh, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -618,7 +618,7 @@ void UGeometryScriptLibrary_CollisionFunctions::SetStaticMeshCollisionFromCompon
 	Parms.StaticMeshCollisionOptions = std::move(StaticMeshCollisionOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetStaticMeshCollisionFromComponent"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetStaticMeshCollisionFromComponent", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SetStaticMeshCollisionFromComponent, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -655,7 +655,7 @@ class UDynamicMesh* UGeometryScriptLibrary_CollisionFunctions::SetStaticMeshColl
 	Parms.StaticMeshCollisionOptions = std::move(StaticMeshCollisionOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetStaticMeshCollisionFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetStaticMeshCollisionFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SetStaticMeshCollisionFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -694,7 +694,7 @@ bool UGeometryScriptLibrary_CollisionFunctions::SetStaticMeshCustomComplexCollis
 	Parms.bMarkCollisionAsCustomized = bMarkCollisionAsCustomized;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetStaticMeshCustomComplexCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SetStaticMeshCustomComplexCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SetStaticMeshCustomComplexCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -729,7 +729,7 @@ void UGeometryScriptLibrary_CollisionFunctions::SimplifyConvexHulls(struct FGeom
 	Parms.SimplifyOptions = std::move(SimplifyOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SimplifyConvexHulls"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "SimplifyConvexHulls", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_SimplifyConvexHulls, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -763,7 +763,7 @@ bool UGeometryScriptLibrary_CollisionFunctions::StaticMeshHasCustomizedCollision
 
 	Parms.StaticMeshAsset = StaticMeshAsset;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "StaticMeshHasCustomizedCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "StaticMeshHasCustomizedCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_StaticMeshHasCustomizedCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -801,7 +801,7 @@ struct FGeometryScriptSimpleCollision UGeometryScriptLibrary_CollisionFunctions:
 	Parms.TransformOptions = std::move(TransformOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "TransformSimpleCollisionShapes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_CollisionFunctions", "TransformSimpleCollisionShapes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_CollisionFunctions_TransformSimpleCollisionShapes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -842,7 +842,7 @@ class UDynamicMesh* UGeometryScriptLibrary_ContainmentFunctions::ComputeMeshConv
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ContainmentFunctions", "ComputeMeshConvexDecomposition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ContainmentFunctions", "ComputeMeshConvexDecomposition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ContainmentFunctions_ComputeMeshConvexDecomposition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -887,7 +887,7 @@ class UDynamicMesh* UGeometryScriptLibrary_ContainmentFunctions::ComputeMeshConv
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ContainmentFunctions", "ComputeMeshConvexHull"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ContainmentFunctions", "ComputeMeshConvexHull", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ContainmentFunctions_ComputeMeshConvexHull, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -932,7 +932,7 @@ class UDynamicMesh* UGeometryScriptLibrary_ContainmentFunctions::ComputeMeshSwep
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ContainmentFunctions", "ComputeMeshSweptHull"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ContainmentFunctions", "ComputeMeshSweptHull", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ContainmentFunctions_ComputeMeshSweptHull, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -969,7 +969,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ClearColorList(struct FGeometr
 	Parms.ColorList = std::move(ColorList);
 	Parms.ClearColor = std::move(ClearColor);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearColorList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearColorList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ClearColorList, ClearColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1001,7 +1001,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ClearIndexList(struct FGeometr
 	Parms.IndexList = std::move(IndexList);
 	Parms.ClearValue = ClearValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearIndexList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearIndexList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ClearIndexList, ClearValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1033,7 +1033,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ClearScalarList(struct FGeomet
 	Parms.ScalarList = std::move(ScalarList);
 	Parms.ClearValue = ClearValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearScalarList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearScalarList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ClearScalarList, ClearValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1065,7 +1065,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ClearUVList(struct FGeometrySc
 	Parms.UVList = std::move(UVList);
 	Parms.ClearUV = std::move(ClearUV);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearUVList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearUVList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ClearUVList, ClearUV)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1097,7 +1097,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ClearVectorList(struct FGeomet
 	Parms.VectorList = std::move(VectorList);
 	Parms.ClearValue = std::move(ClearValue);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearVectorList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ClearVectorList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ClearVectorList, ClearValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1128,7 +1128,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertArrayToColorList(const 
 
 	Parms.ColorArray = std::move(ColorArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToColorList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToColorList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertArrayToColorList, ColorList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1162,7 +1162,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertArrayToIndexList(const 
 	Parms.IndexArray = std::move(IndexArray);
 	Parms.IndexType = IndexType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToIndexList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToIndexList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertArrayToIndexList, IndexType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1194,7 +1194,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertArrayToScalarList(const
 
 	Parms.VectorArray = std::move(VectorArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToScalarList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToScalarList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertArrayToScalarList, ScalarList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1226,7 +1226,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertArrayToTriangleList(con
 
 	Parms.TriangleArray = std::move(TriangleArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToTriangleList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToTriangleList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertArrayToTriangleList, TriangleList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1258,7 +1258,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertArrayToUVList(const TAr
 
 	Parms.UVArray = std::move(UVArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToUVList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToUVList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertArrayToUVList, UVList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1290,7 +1290,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertArrayToVectorList(const
 
 	Parms.VectorArray = std::move(VectorArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToVectorList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertArrayToVectorList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertArrayToVectorList, VectorList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1322,7 +1322,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertColorListToArray(const 
 
 	Parms.ColorList = std::move(ColorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertColorListToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertColorListToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertColorListToArray, ColorArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1354,7 +1354,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertIndexListToArray(const 
 
 	Parms.IndexList = std::move(IndexList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertIndexListToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertIndexListToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertIndexListToArray, IndexArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1386,7 +1386,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertScalarListToArray(const
 
 	Parms.ScalarList = std::move(ScalarList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertScalarListToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertScalarListToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertScalarListToArray, ScalarArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1418,7 +1418,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertTriangleListToArray(con
 
 	Parms.TriangleList = std::move(TriangleList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertTriangleListToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertTriangleListToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertTriangleListToArray, TriangleArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1450,7 +1450,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertUVListToArray(const str
 
 	Parms.UVList = std::move(UVList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertUVListToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertUVListToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertUVListToArray, UVArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1482,7 +1482,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ConvertVectorListToArray(const
 
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertVectorListToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ConvertVectorListToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ConvertVectorListToArray, VectorArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1514,7 +1514,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::DuplicateColorList(const struc
 
 	Parms.ColorList = std::move(ColorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateColorList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateColorList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_DuplicateColorList, DuplicateList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1546,7 +1546,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::DuplicateIndexList(const struc
 
 	Parms.IndexList = std::move(IndexList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateIndexList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateIndexList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_DuplicateIndexList, DuplicateList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1578,7 +1578,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::DuplicateScalarList(const stru
 
 	Parms.ScalarList = std::move(ScalarList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateScalarList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateScalarList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_DuplicateScalarList, DuplicateList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1610,7 +1610,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::DuplicateUVList(const struct F
 
 	Parms.UVList = std::move(UVList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateUVList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateUVList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_DuplicateUVList, DuplicateList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1642,7 +1642,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::DuplicateVectorList(const stru
 
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateVectorList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "DuplicateVectorList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_DuplicateVectorList, DuplicateList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1676,7 +1676,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ExtractColorListChannel(const 
 	Parms.ColorList = std::move(ColorList);
 	Parms.ChannelIndex = ChannelIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ExtractColorListChannel"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ExtractColorListChannel", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ExtractColorListChannel, ChannelIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1714,7 +1714,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::ExtractColorListChannels(const
 	Parms.YChannelIndex = YChannelIndex;
 	Parms.ZChannelIndex = ZChannelIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ExtractColorListChannels"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "ExtractColorListChannels", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_ExtractColorListChannels, ZChannelIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1749,7 +1749,7 @@ struct FLinearColor UGeometryScriptLibrary_ListUtilityFunctions::GetColorListIte
 	Parms.ColorList = std::move(ColorList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetColorListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetColorListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetColorListItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1783,7 +1783,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetColorListLastIndex(const s
 
 	Parms.ColorList = std::move(ColorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetColorListLastIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetColorListLastIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetColorListLastIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1814,7 +1814,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetColorListLength(const stru
 
 	Parms.ColorList = std::move(ColorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetColorListLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetColorListLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetColorListLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1848,7 +1848,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetIndexListItem(const struct
 	Parms.IndexList = std::move(IndexList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetIndexListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetIndexListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetIndexListItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1882,7 +1882,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetIndexListLastIndex(const s
 
 	Parms.IndexList = std::move(IndexList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetIndexListLastIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetIndexListLastIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetIndexListLastIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1913,7 +1913,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetIndexListLength(const stru
 
 	Parms.IndexList = std::move(IndexList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetIndexListLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetIndexListLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetIndexListLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1947,7 +1947,7 @@ double UGeometryScriptLibrary_ListUtilityFunctions::GetScalarListItem(const stru
 	Parms.ScalarList = std::move(ScalarList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetScalarListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetScalarListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetScalarListItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1981,7 +1981,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetScalarListLastIndex(const 
 
 	Parms.ScalarList = std::move(ScalarList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetScalarListLastIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetScalarListLastIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetScalarListLastIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2012,7 +2012,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetScalarListLength(const str
 
 	Parms.ScalarList = std::move(ScalarList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetScalarListLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetScalarListLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetScalarListLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2046,7 +2046,7 @@ struct FIntVector UGeometryScriptLibrary_ListUtilityFunctions::GetTriangleListIt
 	Parms.TriangleList = std::move(TriangleList);
 	Parms.Triangle = Triangle;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetTriangleListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetTriangleListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetTriangleListItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2080,7 +2080,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetTriangleListLastTriangle(c
 
 	Parms.TriangleList = std::move(TriangleList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetTriangleListLastTriangle"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetTriangleListLastTriangle", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetTriangleListLastTriangle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2111,7 +2111,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetTriangleListLength(const s
 
 	Parms.TriangleList = std::move(TriangleList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetTriangleListLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetTriangleListLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetTriangleListLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2145,7 +2145,7 @@ struct FVector2D UGeometryScriptLibrary_ListUtilityFunctions::GetUVListItem(cons
 	Parms.UVList = std::move(UVList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetUVListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetUVListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetUVListItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2179,7 +2179,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetUVListLastIndex(const stru
 
 	Parms.UVList = std::move(UVList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetUVListLastIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetUVListLastIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetUVListLastIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2210,7 +2210,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetUVListLength(const struct 
 
 	Parms.UVList = std::move(UVList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetUVListLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetUVListLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetUVListLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2244,7 +2244,7 @@ struct FVector UGeometryScriptLibrary_ListUtilityFunctions::GetVectorListItem(co
 	Parms.VectorList = std::move(VectorList);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetVectorListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetVectorListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetVectorListItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2278,7 +2278,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetVectorListLastIndex(const 
 
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetVectorListLastIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetVectorListLastIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetVectorListLastIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2309,7 +2309,7 @@ int32 UGeometryScriptLibrary_ListUtilityFunctions::GetVectorListLength(const str
 
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetVectorListLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "GetVectorListLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_GetVectorListLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2344,7 +2344,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::SetColorListItem(struct FGeome
 	Parms.Index_0 = Index_0;
 	Parms.NewColor = std::move(NewColor);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetColorListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetColorListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_SetColorListItem, bIsValidIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2382,7 +2382,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::SetIndexListItem(struct FGeome
 	Parms.Index_0 = Index_0;
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetIndexListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetIndexListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_SetIndexListItem, bIsValidIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2420,7 +2420,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::SetScalarListItem(struct FGeom
 	Parms.Index_0 = Index_0;
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetScalarListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetScalarListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_SetScalarListItem, bIsValidIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2458,7 +2458,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::SetUVListItem(struct FGeometry
 	Parms.Index_0 = Index_0;
 	Parms.NewUV = std::move(NewUV);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetUVListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetUVListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_SetUVListItem, bIsValidIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2496,7 +2496,7 @@ void UGeometryScriptLibrary_ListUtilityFunctions::SetVectorListItem(struct FGeom
 	Parms.Index_0 = Index_0;
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetVectorListItem"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_ListUtilityFunctions", "SetVectorListItem", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_ListUtilityFunctions_SetVectorListItem, bIsValidIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2535,7 +2535,7 @@ bool UGeometryScriptLibrary_StaticMeshFunctions::CheckStaticMeshHasAvailableLOD(
 	Parms.RequestedLOD = std::move(RequestedLOD);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CheckStaticMeshHasAvailableLOD"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CheckStaticMeshHasAvailableLOD", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CheckStaticMeshHasAvailableLOD, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2571,7 +2571,7 @@ TMap<class FName, class UMaterialInterface*> UGeometryScriptLibrary_StaticMeshFu
 	Parms.MaterialList = std::move(MaterialList);
 	Parms.MaterialSlotNames = std::move(MaterialSlotNames);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "ConvertMaterialListToMaterialMap"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "ConvertMaterialListToMaterialMap", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_ConvertMaterialListToMaterialMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2603,7 +2603,7 @@ void UGeometryScriptLibrary_StaticMeshFunctions::ConvertMaterialMapToMaterialLis
 
 	Parms.MaterialMap = std::move(MaterialMap);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "ConvertMaterialMapToMaterialList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "ConvertMaterialMapToMaterialList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_ConvertMaterialMapToMaterialList, MaterialSlotNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2647,7 +2647,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopyMeshFromSkel
 	Parms.RequestedLOD = std::move(RequestedLOD);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshFromSkeletalMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopyMeshFromSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2690,7 +2690,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopyMeshFromStat
 	Parms.RequestedLOD = std::move(RequestedLOD);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshFromStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshFromStaticMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopyMeshFromStaticMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2735,7 +2735,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopyMeshFromStat
 	Parms.bUseSectionMaterials = bUseSectionMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshFromStaticMeshV2"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshFromStaticMeshV2", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopyMeshFromStaticMeshV2, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2778,7 +2778,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopyMeshToSkelet
 	Parms.TargetLod = std::move(TargetLod);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshToSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshToSkeletalMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopyMeshToSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2823,7 +2823,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopyMeshToStatic
 	Parms.bUseSectionMaterials = bUseSectionMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshToStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMeshToStaticMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopyMeshToStaticMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2868,7 +2868,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopyMorphTargetT
 	Parms.TargetLod = std::move(TargetLod);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMorphTargetToSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopyMorphTargetToSkeletalMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopyMorphTargetToSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2915,7 +2915,7 @@ class UDynamicMesh* UGeometryScriptLibrary_StaticMeshFunctions::CopySkinWeightPr
 	Parms.TargetLod = std::move(TargetLod);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopySkinWeightProfileToSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "CopySkinWeightProfileToSkeletalMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_CopySkinWeightProfileToSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2956,7 +2956,7 @@ void UGeometryScriptLibrary_StaticMeshFunctions::GetLODMaterialListFromSkeletalM
 	Parms.RequestedLOD = std::move(RequestedLOD);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetLODMaterialListFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetLODMaterialListFromSkeletalMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_GetLODMaterialListFromSkeletalMesh, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3000,7 +3000,7 @@ void UGeometryScriptLibrary_StaticMeshFunctions::GetMaterialListFromSkeletalMesh
 	Parms.FromSkeletalMeshAsset = FromSkeletalMeshAsset;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetMaterialListFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetMaterialListFromSkeletalMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_GetMaterialListFromSkeletalMesh, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3038,7 +3038,7 @@ void UGeometryScriptLibrary_StaticMeshFunctions::GetMaterialListFromStaticMesh(c
 	Parms.FromStaticMeshAsset = FromStaticMeshAsset;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetMaterialListFromStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetMaterialListFromStaticMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_GetMaterialListFromStaticMesh, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3075,7 +3075,7 @@ int32 UGeometryScriptLibrary_StaticMeshFunctions::GetNumStaticMeshLODsOfType(cla
 	Parms.StaticMeshAsset = StaticMeshAsset;
 	Parms.LODType = LODType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetNumStaticMeshLODsOfType"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetNumStaticMeshLODsOfType", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_GetNumStaticMeshLODsOfType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3113,7 +3113,7 @@ void UGeometryScriptLibrary_StaticMeshFunctions::GetSectionMaterialListFromStati
 	Parms.RequestedLOD = std::move(RequestedLOD);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetSectionMaterialListFromStaticMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_StaticMeshFunctions", "GetSectionMaterialListFromStaticMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_StaticMeshFunctions_GetSectionMaterialListFromStaticMesh, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3170,7 +3170,7 @@ TArray<class UTexture2D*> UGeometryScriptLibrary_MeshBakeFunctions::BakeTexture(
 	Parms.BakeOptions = std::move(BakeOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "BakeTexture"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "BakeTexture", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_BakeTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3211,7 +3211,7 @@ struct FGeometryScriptRenderCaptureTextures UGeometryScriptLibrary_MeshBakeFunct
 	Parms.BakeOptions = std::move(BakeOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "BakeTextureFromRenderCaptures"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "BakeTextureFromRenderCaptures", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_BakeTextureFromRenderCaptures, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3258,7 +3258,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBakeFunctions::BakeVertex(class U
 	Parms.BakeOptions = std::move(BakeOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "BakeVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "BakeVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_BakeVertex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3289,7 +3289,7 @@ int32 UGeometryScriptLibrary_MeshBakeFunctions::ConvertBakeResolutionToInt(EGeom
 
 	Parms.BakeResolution = BakeResolution;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "ConvertBakeResolutionToInt"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "ConvertBakeResolutionToInt", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_ConvertBakeResolutionToInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3326,7 +3326,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.SpreadAngle = SpreadAngle;
 	Parms.BiasAngle = BiasAngle;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeAmbientOcclusion"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeAmbientOcclusion", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeAmbientOcclusion, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3363,7 +3363,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.SpreadAngle = SpreadAngle;
 	Parms.NormalSpace = NormalSpace;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeBentNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeBentNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeBentNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3394,7 +3394,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeConstant"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeConstant", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeConstant, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3433,7 +3433,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.MinRangeMultiplier = MinRangeMultiplier;
 	Parms.Clamping = Clamping;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeCurvature"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeCurvature", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeCurvature, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3461,7 +3461,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeFaceNormal Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeFaceNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeFaceNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeFaceNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3496,7 +3496,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.InnerDistance = InnerDistance;
 	Parms.OuterDistance = OuterDistance;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeHeight"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeHeight", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeHeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3524,7 +3524,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeMaterialID Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3557,7 +3557,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.MaterialIDSourceTextures = std::move(MaterialIDSourceTextures);
 	Parms.SourceUVLayer = SourceUVLayer;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeMultiTexture"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeMultiTexture", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeMultiTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3585,7 +3585,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeObjectNormal Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeObjectNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeObjectNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeObjectNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3613,7 +3613,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypePosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypePosition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypePosition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypePosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3641,7 +3641,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeTangentNormal Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeTangentNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeTangentNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeTangentNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3674,7 +3674,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.SourceTexture = SourceTexture;
 	Parms.SourceUVLayer = SourceUVLayer;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeTexture"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeTexture", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3713,7 +3713,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 	Parms.ShellColor = std::move(ShellColor);
 	Parms.BackgroundColor = std::move(BackgroundColor);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeUVShell"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeUVShell", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeUVShell, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3741,7 +3741,7 @@ struct FGeometryScriptBakeTypeOptions UGeometryScriptLibrary_MeshBakeFunctions::
 
 	Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeVertexColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeVertexColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBakeFunctions", "MakeBakeTypeVertexColor", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBakeFunctions_MakeBakeTypeVertexColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3781,7 +3781,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AddTrianglesT
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddTrianglesToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddTrianglesToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AddTrianglesToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3824,7 +3824,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AddTriangleTo
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddTriangleToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddTriangleToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AddTriangleToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3863,7 +3863,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AddVertexToMe
 	Parms.NewPosition = std::move(NewPosition);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddVertexToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddVertexToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AddVertexToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3902,7 +3902,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AddVerticesTo
 	Parms.NewPositionsList = std::move(NewPositionsList);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddVerticesToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AddVerticesToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AddVerticesToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3945,7 +3945,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendBuffers
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendBuffersToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendBuffersToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendBuffersToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3989,7 +3989,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendMesh(cl
 	Parms.AppendOptions = std::move(AppendOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4034,7 +4034,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendMeshRep
 	Parms.AppendOptions = std::move(AppendOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshRepeated"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshRepeated", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendMeshRepeated, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4086,7 +4086,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendMeshRep
 	Parms.bCompactAppendedMaterials = bCompactAppendedMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshRepeatedWithMaterials"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshRepeatedWithMaterials", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendMeshRepeatedWithMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4134,7 +4134,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendMeshTra
 	Parms.AppendOptions = std::move(AppendOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshTransformed"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshTransformed", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendMeshTransformed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4186,7 +4186,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendMeshTra
 	Parms.bCompactAppendedMaterials = bCompactAppendedMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshTransformedWithMaterials"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshTransformedWithMaterials", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendMeshTransformedWithMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4237,7 +4237,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::AppendMeshWit
 	Parms.bCompactAppendedMaterials = bCompactAppendedMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshWithMaterials"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "AppendMeshWithMaterials", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_AppendMeshWithMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4276,7 +4276,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::DeleteSelecte
 	Parms.Selection = std::move(Selection);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteSelectedTrianglesFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteSelectedTrianglesFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_DeleteSelectedTrianglesFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4315,7 +4315,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::DeleteTriangl
 	Parms.TriangleID = TriangleID;
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteTriangleFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteTriangleFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_DeleteTriangleFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4354,7 +4354,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::DeleteTriangl
 	Parms.TriangleList = std::move(TriangleList);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteTrianglesFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteTrianglesFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_DeleteTrianglesFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4393,7 +4393,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::DeleteVertexF
 	Parms.VertexID = VertexID;
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteVertexFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteVertexFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_DeleteVertexFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4432,7 +4432,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::DeleteVertice
 	Parms.VertexList = std::move(VertexList);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteVerticesFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DeleteVerticesFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_DeleteVerticesFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4468,7 +4468,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::DiscardMeshAt
 	Parms.TargetMesh = TargetMesh;
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DiscardMeshAttributes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "DiscardMeshAttributes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_DiscardMeshAttributes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4512,7 +4512,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::MergeMeshVert
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "MergeMeshVertexPair"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "MergeMeshVertexPair", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_MergeMeshVertexPair, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4561,7 +4561,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::MergeMeshVert
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "MergeMeshVerticesInSelections"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "MergeMeshVerticesInSelections", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_MergeMeshVerticesInSelections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4599,7 +4599,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::SetAllMeshVer
 	Parms.PositionList = std::move(PositionList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "SetAllMeshVertexPositions"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "SetAllMeshVertexPositions", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_SetAllMeshVertexPositions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4637,7 +4637,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBasicEditFunctions::SetVertexPosi
 	Parms.NewPosition = std::move(NewPosition);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "SetVertexPosition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBasicEditFunctions", "SetVertexPosition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBasicEditFunctions_SetVertexPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4677,7 +4677,7 @@ void UGeometryScriptLibrary_MeshBoneWeightFunctions::BlendBoneWeights(const TArr
 	Parms.Alpha = Alpha;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "BlendBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "BlendBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_BlendBoneWeights, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4717,7 +4717,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::ComputeSmoot
 	Parms.Profile = std::move(Profile);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "ComputeSmoothBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "ComputeSmoothBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_ComputeSmoothBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4754,7 +4754,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::CopyBonesFro
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "CopyBonesFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "CopyBonesFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_CopyBonesFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4791,7 +4791,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::CopyBonesFro
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "CopyBonesFromSkeleton"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "CopyBonesFromSkeleton", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_CopyBonesFromSkeleton, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4824,7 +4824,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::DiscardBones
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "DiscardBonesFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "DiscardBonesFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_DiscardBonesFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4858,7 +4858,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetAllBonesI
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetAllBonesInfo"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetAllBonesInfo", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetAllBonesInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4900,7 +4900,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetBoneChild
 	Parms.bRecursive = bRecursive;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetBoneChildren"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetBoneChildren", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetBoneChildren, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4943,7 +4943,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetBoneIndex
 	Parms.BoneName = BoneName;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetBoneIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetBoneIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetBoneIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4986,7 +4986,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetBoneInfo(
 	Parms.BoneName = BoneName;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetBoneInfo"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetBoneInfo", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetBoneInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5029,7 +5029,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetLargestVe
 	Parms.VertexID = VertexID;
 	Parms.Profile = std::move(Profile);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetLargestVertexBoneWeight"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetLargestVertexBoneWeight", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetLargestVertexBoneWeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5070,7 +5070,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetMaxBoneWe
 	Parms.TargetMesh = TargetMesh;
 	Parms.Profile = std::move(Profile);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetMaxBoneWeightIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetMaxBoneWeightIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetMaxBoneWeightIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5110,7 +5110,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetRootBoneN
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetRootBoneName"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetRootBoneName", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetRootBoneName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5150,7 +5150,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::GetVertexBon
 	Parms.VertexID = VertexID;
 	Parms.Profile = std::move(Profile);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetVertexBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "GetVertexBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_GetVertexBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5192,7 +5192,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::MeshCopyBone
 	Parms.TargetProfile = std::move(TargetProfile);
 	Parms.SourceProfile = std::move(SourceProfile);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "MeshCopyBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "MeshCopyBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_MeshCopyBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5231,7 +5231,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::MeshCreateBo
 	Parms.bReplaceExistingProfile = bReplaceExistingProfile;
 	Parms.Profile = std::move(Profile);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "MeshCreateBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "MeshCreateBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_MeshCreateBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5268,7 +5268,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::MeshHasBoneW
 	Parms.TargetMesh = TargetMesh;
 	Parms.Profile = std::move(Profile);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "MeshHasBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "MeshHasBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_MeshHasBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5310,7 +5310,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::PruneBoneWei
 	Parms.Profile = std::move(Profile);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "PruneBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "PruneBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_PruneBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5347,7 +5347,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::SetAllVertex
 	Parms.Profile = std::move(Profile);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "SetAllVertexBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "SetAllVertexBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_SetAllVertexBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5387,7 +5387,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::SetVertexBon
 	Parms.Profile = std::move(Profile);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "SetVertexBoneWeights"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "SetVertexBoneWeights", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_SetVertexBoneWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5429,7 +5429,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBoneWeightFunctions::TransferBone
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "TransferBoneWeightsFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBoneWeightFunctions", "TransferBoneWeightsFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBoneWeightFunctions_TransferBoneWeightsFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5472,7 +5472,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBooleanFunctions::ApplyMeshBoolea
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshBoolean"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshBoolean", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBooleanFunctions_ApplyMeshBoolean, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5511,7 +5511,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBooleanFunctions::ApplyMeshIsoCur
 	Parms.Isovalue = Isovalue;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshIsoCurves"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshIsoCurves", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBooleanFunctions_ApplyMeshIsoCurves, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5548,7 +5548,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBooleanFunctions::ApplyMeshMirror
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshMirror"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshMirror", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBooleanFunctions_ApplyMeshMirror, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5585,7 +5585,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBooleanFunctions::ApplyMeshPlaneC
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshPlaneCut"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshPlaneCut", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBooleanFunctions_ApplyMeshPlaneCut, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5622,7 +5622,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBooleanFunctions::ApplyMeshPlaneS
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshPlaneSlice"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshPlaneSlice", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBooleanFunctions_ApplyMeshPlaneSlice, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5657,7 +5657,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshBooleanFunctions::ApplyMeshSelfUn
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshSelfUnion"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshBooleanFunctions", "ApplyMeshSelfUnion", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshBooleanFunctions_ApplyMeshSelfUnion, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5697,7 +5697,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshComparisonFunctions::IsIntersecti
 	Parms.OtherTransform = std::move(OtherTransform);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshComparisonFunctions", "IsIntersectingMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshComparisonFunctions", "IsIntersectingMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshComparisonFunctions_IsIntersectingMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5739,7 +5739,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshComparisonFunctions::IsSameMeshAs
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshComparisonFunctions", "IsSameMeshAs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshComparisonFunctions", "IsSameMeshAs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshComparisonFunctions_IsSameMeshAs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5786,7 +5786,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshComparisonFunctions::MeasureDista
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshComparisonFunctions", "MeasureDistancesBetweenMeshes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshComparisonFunctions", "MeasureDistancesBetweenMeshes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshComparisonFunctions_MeasureDistancesBetweenMeshes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5840,7 +5840,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::CopyMeshS
 	Parms.bPreserveGroupIDs = bPreserveGroupIDs;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "CopyMeshSelectionToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "CopyMeshSelectionToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_CopyMeshSelectionToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5881,7 +5881,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::CopyMeshT
 	Parms.CopyToMesh = CopyToMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "CopyMeshToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "CopyMeshToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_CopyMeshToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5924,7 +5924,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::GetSubMes
 	Parms.TriangleList = std::move(TriangleList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "GetSubMeshFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "GetSubMeshFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_GetSubMeshFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5963,7 +5963,7 @@ void UGeometryScriptLibrary_MeshDecompositionFunctions::SortMeshesByArea(TArray<
 	Parms.bStableSort = bStableSort;
 	Parms.SortOrder = SortOrder;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SortMeshesByArea, SortOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5997,7 +5997,7 @@ void UGeometryScriptLibrary_MeshDecompositionFunctions::SortMeshesByBoundsVolume
 	Parms.bStableSort = bStableSort;
 	Parms.SortOrder = SortOrder;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByBoundsVolume"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByBoundsVolume", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SortMeshesByBoundsVolume, SortOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6033,7 +6033,7 @@ void UGeometryScriptLibrary_MeshDecompositionFunctions::SortMeshesByCustomValues
 	Parms.bStableSort = bStableSort;
 	Parms.SortOrder = SortOrder;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByCustomValues"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByCustomValues", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SortMeshesByCustomValues, SortOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6067,7 +6067,7 @@ void UGeometryScriptLibrary_MeshDecompositionFunctions::SortMeshesByVolume(TArra
 	Parms.bStableSort = bStableSort;
 	Parms.SortOrder = SortOrder;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByVolume"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SortMeshesByVolume", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SortMeshesByVolume, SortOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6103,7 +6103,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::SplitMesh
 	Parms.MeshPool = MeshPool;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByComponents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByComponents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SplitMeshByComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6143,7 +6143,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::SplitMesh
 	Parms.MeshPool = MeshPool;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SplitMeshByMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6188,7 +6188,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::SplitMesh
 	Parms.MeshPool = MeshPool;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByPolygroups"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByPolygroups", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SplitMeshByPolygroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6232,7 +6232,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDecompositionFunctions::SplitMesh
 	Parms.ConnectVerticesThreshold = ConnectVerticesThreshold;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByVertexOverlap"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDecompositionFunctions", "SplitMeshByVertexOverlap", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDecompositionFunctions_SplitMeshByVertexOverlap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6276,7 +6276,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyBendWarpToM
 	Parms.BendExtent = BendExtent;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyBendWarpToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyBendWarpToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyBendWarpToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6315,7 +6315,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyDisplaceFro
 	Parms.Magnitude = Magnitude;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyDisplaceFromPerVertexVectors"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyDisplaceFromPerVertexVectors", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyDisplaceFromPerVertexVectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6356,7 +6356,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyDisplaceFro
 	Parms.UVLayer = UVLayer;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyDisplaceFromTextureMap"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyDisplaceFromTextureMap", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyDisplaceFromTextureMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6399,7 +6399,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyFlareWarpTo
 	Parms.FlareExtent = FlareExtent;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyFlareWarpToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyFlareWarpToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyFlareWarpToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6436,7 +6436,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyIterativeSm
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyIterativeSmoothingToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyIterativeSmoothingToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyIterativeSmoothingToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6475,7 +6475,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyMathWarpToM
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyMathWarpToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyMathWarpToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyMathWarpToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6512,7 +6512,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyPerlinNoise
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyPerlinNoiseToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyPerlinNoiseToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyPerlinNoiseToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6553,7 +6553,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshDeformFunctions::ApplyTwistWarpTo
 	Parms.TwistExtent = TwistExtent;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyTwistWarpToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshDeformFunctions", "ApplyTwistWarpToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshDeformFunctions_ApplyTwistWarpToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6596,7 +6596,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshGeodesicFunctions::CreateSurfaceP
 	Parms.MaxPathLength = MaxPathLength;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshGeodesicFunctions", "CreateSurfacePath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshGeodesicFunctions", "CreateSurfacePath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshGeodesicFunctions_CreateSurfacePath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6645,7 +6645,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshGeodesicFunctions::GetShortestSur
 	Parms.EndBaryCoords = std::move(EndBaryCoords);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshGeodesicFunctions", "GetShortestSurfacePath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshGeodesicFunctions", "GetShortestSurfacePath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshGeodesicFunctions_GetShortestSurfacePath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6690,7 +6690,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshGeodesicFunctions::GetShortestVer
 	Parms.EndVertexID = EndVertexID;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshGeodesicFunctions", "GetShortestVertexPath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshGeodesicFunctions", "GetShortestVertexPath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshGeodesicFunctions_GetShortestVertexPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6731,7 +6731,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::ClearMaterialI
 	Parms.ClearValue = ClearValue;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "ClearMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "ClearMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_ClearMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6769,7 +6769,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::CompactMateria
 	Parms.bRemoveDuplicateMaterials = bRemoveDuplicateMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "CompactMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "CompactMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_CompactMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6810,7 +6810,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::DeleteTriangle
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "DeleteTrianglesByMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "DeleteTrianglesByMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_DeleteTrianglesByMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6846,7 +6846,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::EnableMaterial
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "EnableMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "EnableMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_EnableMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6879,7 +6879,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::GetAllTriangle
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetAllTriangleMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetAllTriangleMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_GetAllTriangleMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6921,7 +6921,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::GetMaterialIDs
 	Parms.TriangleIDList = std::move(TriangleIDList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetMaterialIDsOfTriangles"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetMaterialIDsOfTriangles", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_GetMaterialIDsOfTriangles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6956,7 +6956,7 @@ int32 UGeometryScriptLibrary_MeshMaterialFunctions::GetMaxMaterialID(class UDyna
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetMaxMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetMaxMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_GetMaxMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6993,7 +6993,7 @@ int32 UGeometryScriptLibrary_MeshMaterialFunctions::GetTriangleMaterialID(class 
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetTriangleMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetTriangleMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_GetTriangleMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7032,7 +7032,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::GetTrianglesBy
 	Parms.MaterialID = MaterialID;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetTrianglesByMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "GetTrianglesByMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_GetTrianglesByMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7077,7 +7077,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::RemapAndCombin
 	Parms.bCompactDuplicateMaterials = bCompactDuplicateMaterials;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "RemapAndCombineMaterials"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "RemapAndCombineMaterials", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_RemapAndCombineMaterials, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7117,7 +7117,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::RemapMaterialI
 	Parms.ToMaterialID = ToMaterialID;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "RemapMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "RemapMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_RemapMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7156,7 +7156,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::RemapToNewMate
 	Parms.MissingMaterialID = MissingMaterialID;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "RemapToNewMaterialIDsByMaterial"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "RemapToNewMaterialIDsByMaterial", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_RemapToNewMaterialIDsByMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7193,7 +7193,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::SetAllTriangle
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetAllTriangleMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetAllTriangleMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_SetAllTriangleMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7232,7 +7232,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::SetMaterialIDF
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetMaterialIDForMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetMaterialIDForMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_SetMaterialIDForMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7271,7 +7271,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::SetMaterialIDO
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetMaterialIDOnTriangles"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetMaterialIDOnTriangles", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_SetMaterialIDOnTriangles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7313,7 +7313,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::SetPolygroupMa
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetPolygroupMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetPolygroupMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_SetPolygroupMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7354,7 +7354,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshMaterialFunctions::SetTriangleMat
 	Parms.MaterialID = MaterialID;
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetTriangleMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshMaterialFunctions", "SetTriangleMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshMaterialFunctions_SetTriangleMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7394,7 +7394,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshBevel
 	Parms.BevelOptions = std::move(BevelOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshBevelEdgeSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshBevelEdgeSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshBevelEdgeSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7433,7 +7433,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshBevel
 	Parms.BevelOptions = std::move(BevelOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshBevelSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshBevelSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshBevelSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7470,7 +7470,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshDisco
 	Parms.bAllowBowtiesInOutput = bAllowBowtiesInOutput;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshDisconnectFaces"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshDisconnectFaces", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshDisconnectFaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7505,7 +7505,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshDisco
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshDisconnectFacesAlongEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshDisconnectFacesAlongEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshDisconnectFacesAlongEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7543,7 +7543,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshDupli
 	Parms.GroupOptions = std::move(GroupOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshDuplicateFaces"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshDuplicateFaces", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshDuplicateFaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7581,7 +7581,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshExtru
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshExtrude_Compatibility_5p0"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshExtrude_Compatibility_5p0", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshExtrude_Compatibility_5p0, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7618,7 +7618,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshInset
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshInsetOutsetFaces"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshInsetOutsetFaces", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshInsetOutsetFaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7655,7 +7655,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshLinea
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshLinearExtrudeFaces"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshLinearExtrudeFaces", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshLinearExtrudeFaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7690,7 +7690,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshOffse
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshOffset"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshOffset", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7727,7 +7727,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshOffse
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshOffsetFaces"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshOffsetFaces", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshOffsetFaces, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7762,7 +7762,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshPolyg
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshPolygroupBevel"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshPolygroupBevel", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshPolygroupBevel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7797,7 +7797,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshModelingFunctions::ApplyMeshShell
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshShell"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshModelingFunctions", "ApplyMeshShell", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshModelingFunctions_ApplyMeshShell, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7830,7 +7830,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::AutoRepairNorma
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "AutoRepairNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "AutoRepairNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_AutoRepairNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7867,7 +7867,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::ComputeSplitNor
 	Parms.CalculateOptions = std::move(CalculateOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "ComputeSplitNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "ComputeSplitNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_ComputeSplitNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7902,7 +7902,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::ComputeTangents
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "ComputeTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "ComputeTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_ComputeTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7935,7 +7935,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::DiscardTangents
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "DiscardTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "DiscardTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_DiscardTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7968,7 +7968,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::FlipNormals(cla
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "FlipNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "FlipNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_FlipNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8007,7 +8007,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::FlipTriangleSel
 	Parms.bFlipNormalDirection = bFlipNormalDirection;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "FlipTriangleSelectionNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "FlipTriangleSelectionNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_FlipTriangleSelectionNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8041,7 +8041,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::GetMeshHasTange
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "GetMeshHasTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "GetMeshHasTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_GetMeshHasTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8080,7 +8080,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::GetMeshPerVerte
 	Parms.TargetMesh = TargetMesh;
 	Parms.bAverageSplitVertexValues = bAverageSplitVertexValues;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "GetMeshPerVertexNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "GetMeshPerVertexNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_GetMeshPerVertexNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8126,7 +8126,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::GetMeshPerVerte
 	Parms.TargetMesh = TargetMesh;
 	Parms.bAverageSplitVertexValues = bAverageSplitVertexValues;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "GetMeshPerVertexTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "GetMeshPerVertexTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_GetMeshPerVertexTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8175,7 +8175,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::RecomputeNormal
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "RecomputeNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "RecomputeNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_RecomputeNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8214,7 +8214,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::RecomputeNormal
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "RecomputeNormalsForMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "RecomputeNormalsForMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_RecomputeNormalsForMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8249,7 +8249,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::SetMeshPerVerte
 	Parms.VertexNormalList = std::move(VertexNormalList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetMeshPerVertexNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetMeshPerVertexNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_SetMeshPerVertexNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8286,7 +8286,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::SetMeshPerVerte
 	Parms.TangentYList = std::move(TangentYList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetMeshPerVertexTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetMeshPerVertexTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_SetMeshPerVertexTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8324,7 +8324,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::SetMeshTriangle
 	Parms.Normals = std::move(Normals);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetMeshTriangleNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetMeshTriangleNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_SetMeshTriangleNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8360,7 +8360,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::SetPerFaceNorma
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetPerFaceNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetPerFaceNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_SetPerFaceNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8393,7 +8393,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::SetPerVertexNor
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetPerVertexNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetPerVertexNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_SetPerVertexNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8436,7 +8436,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::SetSplitNormals
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetSplitNormalsAlongSelectedEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "SetSplitNormalsAlongSelectedEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_SetSplitNormalsAlongSelectedEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8484,7 +8484,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshNormalsFunctions::UpdateVertexNor
 	Parms.bMergeSplitValues = bMergeSplitValues;
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "UpdateVertexNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshNormalsFunctions", "UpdateVertexNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshNormalsFunctions_UpdateVertexNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8524,7 +8524,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::AddNamedPolyg
 	Parms.LayerName = LayerName;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "AddNamedPolygroupLayer"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "AddNamedPolygroupLayer", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_AddNamedPolygroupLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8567,7 +8567,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::ClearPolygrou
 	Parms.ClearValue = ClearValue;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ClearPolygroups"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ClearPolygroups", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_ClearPolygroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8606,7 +8606,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::ComputePolygr
 	Parms.MinGroupSize = MinGroupSize;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ComputePolygroupsFromAngleThreshold"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ComputePolygroupsFromAngleThreshold", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_ComputePolygroupsFromAngleThreshold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8651,7 +8651,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::ComputePolygr
 	Parms.MaxSearchRounds = MaxSearchRounds;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ComputePolygroupsFromPolygonDetection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ComputePolygroupsFromPolygonDetection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_ComputePolygroupsFromPolygonDetection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8686,7 +8686,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::ConvertCompon
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ConvertComponentsToPolygroups"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ConvertComponentsToPolygroups", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_ConvertComponentsToPolygroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8723,7 +8723,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::ConvertUVIsla
 	Parms.UVLayer = UVLayer;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ConvertUVIslandsToPolygroups"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "ConvertUVIslandsToPolygroups", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_ConvertUVIslandsToPolygroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8760,7 +8760,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::CopyPolygroup
 	Parms.ToGroupLayer = std::move(ToGroupLayer);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "CopyPolygroupsLayer"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "CopyPolygroupsLayer", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_CopyPolygroupsLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8800,7 +8800,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::DeleteTriangl
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "DeleteTrianglesInPolygroup"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "DeleteTrianglesInPolygroup", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_DeleteTrianglesInPolygroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8836,7 +8836,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::EnablePolygro
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "EnablePolygroups"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "EnablePolygroups", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_EnablePolygroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8873,7 +8873,7 @@ const class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::FindExt
 	Parms.LayerName = LayerName;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "FindExtendedPolygroupLayerByName"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "FindExtendedPolygroupLayerByName", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_FindExtendedPolygroupLayerByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8914,7 +8914,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::GetAllTriangl
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.PolygroupIDsOut = std::move(PolygroupIDsOut);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetAllTrianglePolygroupIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetAllTrianglePolygroupIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetAllTrianglePolygroupIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8952,7 +8952,7 @@ const class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::GetPoly
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.GroupID = GroupID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolyGroupBoundingBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolyGroupBoundingBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetPolyGroupBoundingBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8990,7 +8990,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::GetPolygroupI
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.PolygroupIDsOut = std::move(PolygroupIDsOut);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolygroupIDsInMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolygroupIDsInMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetPolygroupIDsInMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9030,7 +9030,7 @@ const class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::GetPoly
 	Parms.GroupID = GroupID;
 	Parms.UVChannel = UVChannel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolyGroupUVBoundingBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolyGroupUVBoundingBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetPolyGroupUVBoundingBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9072,7 +9072,7 @@ const class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::GetPoly
 	Parms.GroupID = GroupID;
 	Parms.UVChannel = UVChannel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolyGroupUVCentroid"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetPolyGroupUVCentroid", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetPolyGroupUVCentroid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9114,7 +9114,7 @@ int32 UGeometryScriptLibrary_MeshPolygroupFunctions::GetTrianglePolygroupID(clas
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetTrianglePolygroupID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetTrianglePolygroupID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetTrianglePolygroupID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9154,7 +9154,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::GetTrianglesI
 	Parms.PolygroupID = PolygroupID;
 	Parms.TriangleIDsOut = std::move(TriangleIDsOut);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetTrianglesInPolygroup"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "GetTrianglesInPolygroup", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_GetTrianglesInPolygroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9191,7 +9191,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::SetNumExtende
 	Parms.NumLayers = NumLayers;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "SetNumExtendedPolygroupLayers"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "SetNumExtendedPolygroupLayers", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_SetNumExtendedPolygroupLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9233,7 +9233,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPolygroupFunctions::SetPolygroupF
 	Parms.bGenerateNewPolygroup = bGenerateNewPolygroup;
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "SetPolygroupForMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPolygroupFunctions", "SetPolygroupForMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPolygroupFunctions_SetPolygroupForMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9260,7 +9260,7 @@ void UGeometryScriptLibrary_MeshPoolFunctions::DiscardGlobalMeshPool()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("GeometryScriptLibrary_MeshPoolFunctions", "DiscardGlobalMeshPool");
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPoolFunctions", "DiscardGlobalMeshPool"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPoolFunctions", "DiscardGlobalMeshPool", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9286,7 +9286,7 @@ class UDynamicMeshPool* UGeometryScriptLibrary_MeshPoolFunctions::GetGlobalMeshP
 
 	Params::GeometryScriptLibrary_MeshPoolFunctions_GetGlobalMeshPool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPoolFunctions", "GetGlobalMeshPool"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPoolFunctions", "GetGlobalMeshPool", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPoolFunctions_GetGlobalMeshPool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9331,7 +9331,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendBoundin
 	Parms.StepsZ = StepsZ;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBoundingBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBoundingBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendBoundingBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9377,7 +9377,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendBoundin
 	Parms.StepsZ = StepsZ;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBoundingBoxWithCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBoundingBoxWithCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendBoundingBoxWithCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9431,7 +9431,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendBox(cla
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9483,7 +9483,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendBoxWith
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBoxWithCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendBoxWithCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendBoxWithCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9535,7 +9535,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendCapsule
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCapsule"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCapsule", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendCapsule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9585,7 +9585,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendCapsule
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCapsuleWithCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCapsuleWithCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendCapsuleWithCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9639,7 +9639,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendCone(cl
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCone"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCone", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendCone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9688,7 +9688,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendCurvedS
 	Parms.bFloating = bFloating;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCurvedStairs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCurvedStairs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendCurvedStairs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9737,7 +9737,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendCylinde
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCylinder"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendCylinder", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendCylinder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9782,7 +9782,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendDelauna
 	Parms.TriangulationOptions = std::move(TriangulationOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendDelaunayTriangulation2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendDelaunayTriangulation2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendDelaunayTriangulation2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9837,7 +9837,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendDisc(cl
 	Parms.HoleRadius = HoleRadius;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendDisc"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendDisc", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendDisc, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9884,7 +9884,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendLinearS
 	Parms.bFloating = bFloating;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendLinearStairs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendLinearStairs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendLinearStairs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9926,7 +9926,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendPolygon
 	Parms.TriangulationOptions = std::move(TriangulationOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendPolygonListTriangulation"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendPolygonListTriangulation", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendPolygonListTriangulation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9974,7 +9974,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendRectang
 	Parms.StepsHeight = StepsHeight;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRectangle_Compatibility_5_0"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRectangle_Compatibility_5_0", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendRectangle_Compatibility_5_0, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10019,7 +10019,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendRectang
 	Parms.StepsHeight = StepsHeight;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRectangleXY"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRectangleXY", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendRectangleXY, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10064,7 +10064,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendRevolve
 	Parms.bCapped = bCapped;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRevolvePath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRevolvePath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendRevolvePath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10109,7 +10109,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendRevolve
 	Parms.Steps = Steps;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRevolvePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRevolvePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendRevolvePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10158,7 +10158,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendRoundRe
 	Parms.StepsRound = StepsRound;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRoundRectangle_Compatibility_5_0"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRoundRectangle_Compatibility_5_0", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendRoundRectangle_Compatibility_5_0, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10207,7 +10207,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendRoundRe
 	Parms.StepsRound = StepsRound;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRoundRectangleXY"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendRoundRectangleXY", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendRoundRectangleXY, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10248,7 +10248,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSimpleC
 	Parms.TriangulationOptions = std::move(TriangulationOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSimpleCollisionShapes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSimpleCollisionShapes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSimpleCollisionShapes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10295,7 +10295,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSimpleE
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSimpleExtrudePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSimpleExtrudePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSimpleExtrudePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10348,7 +10348,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSimpleS
 	Parms.MiterLimit = MiterLimit;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSimpleSweptPolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSimpleSweptPolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSimpleSweptPolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10395,7 +10395,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSphereB
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSphereBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10443,7 +10443,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSphereB
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereBoxWithCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereBoxWithCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSphereBoxWithCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10491,7 +10491,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSphereC
 	Parms.StepsZ = StepsZ;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereCovering"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereCovering", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSphereCovering, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10536,7 +10536,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSphereL
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereLatLong"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereLatLong", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSphereLatLong, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10582,7 +10582,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSphereL
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereLatLongWithCollision"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSphereLatLongWithCollision", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSphereLatLongWithCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10632,7 +10632,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSpiralR
 	Parms.RisePerRevolution = RisePerRevolution;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSpiralRevolvePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSpiralRevolvePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSpiralRevolvePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10685,7 +10685,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSweepPo
 	Parms.MiterLimit = MiterLimit;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSweepPolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSweepPolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSweepPolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10740,7 +10740,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendSweepPo
 	Parms.MiterLimit = MiterLimit;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSweepPolyline"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendSweepPolyline", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendSweepPolyline, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10789,7 +10789,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendTorus(c
 	Parms.Origin = Origin;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendTorus"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendTorus", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendTorus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10830,7 +10830,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendTriangu
 	Parms.bAllowSelfIntersections = bAllowSelfIntersections;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendTriangulatedPolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendTriangulatedPolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendTriangulatedPolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10869,7 +10869,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendTriangu
 	Parms.PolygonVertices3D = std::move(PolygonVertices3D);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendTriangulatedPolygon3D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendTriangulatedPolygon3D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendTriangulatedPolygon3D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10910,7 +10910,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshPrimitiveFunctions::AppendVoronoi
 	Parms.VoronoiOptions = std::move(VoronoiOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendVoronoiDiagram2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "AppendVoronoiDiagram2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_AppendVoronoiDiagram2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10943,7 +10943,7 @@ TArray<struct FIntPoint> UGeometryScriptLibrary_MeshPrimitiveFunctions::CreateCo
 	Parms.NumVertices = NumVertices;
 	Parms.Start = Start;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "CreateConstrainedEdgesChain"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "CreateConstrainedEdgesChain", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_CreateConstrainedEdgesChain, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10976,7 +10976,7 @@ TArray<struct FIntPoint> UGeometryScriptLibrary_MeshPrimitiveFunctions::CreateCo
 	Parms.NumVertices = NumVertices;
 	Parms.Start = Start;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "CreateConstrainedEdgesLoop"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshPrimitiveFunctions", "CreateConstrainedEdgesLoop", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshPrimitiveFunctions_CreateConstrainedEdgesLoop, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11016,7 +11016,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::ComputeTriangleBa
 	Parms.TriangleID = TriangleID;
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "ComputeTriangleBarycentricCoords"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "ComputeTriangleBarycentricCoords", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_ComputeTriangleBarycentricCoords, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11069,7 +11069,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllSplitUVsAtV
 	Parms.UvSetIndex = UvSetIndex;
 	Parms.VertexID = VertexID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllSplitUVsAtVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllSplitUVsAtVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllSplitUVsAtVertex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11111,7 +11111,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllTriangleIDs
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllTriangleIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllTriangleIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllTriangleIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11152,7 +11152,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllTriangleInd
 	Parms.TargetMesh = TargetMesh;
 	Parms.bSkipGaps = bSkipGaps;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllTriangleIndices"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllTriangleIndices", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllTriangleIndices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11193,7 +11193,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllUVSeamEdges
 	Parms.TargetMesh = TargetMesh;
 	Parms.UvSetIndex = UvSetIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllUVSeamEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllUVSeamEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllUVSeamEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11232,7 +11232,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllVertexIDs(c
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllVertexIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllVertexIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllVertexIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11273,7 +11273,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllVertexPosit
 	Parms.TargetMesh = TargetMesh;
 	Parms.bSkipGaps = bSkipGaps;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllVertexPositions"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllVertexPositions", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllVertexPositions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11314,7 +11314,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetAllVertexPosit
 	Parms.TargetMesh = TargetMesh;
 	Parms.EdgeIDs = std::move(EdgeIDs);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllVertexPositionsAtEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetAllVertexPositionsAtEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetAllVertexPositionsAtEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11351,7 +11351,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetHasMaterialIDs(class UDynamic
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasMaterialIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasMaterialIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetHasMaterialIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11382,7 +11382,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetHasPolygroups(class UDynamicM
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasPolygroups"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasPolygroups", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetHasPolygroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11413,7 +11413,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetHasTriangleIDGaps(class UDyna
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasTriangleIDGaps"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasTriangleIDGaps", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetHasTriangleIDGaps, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11444,7 +11444,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetHasTriangleNormals(class UDyn
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasTriangleNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasTriangleNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetHasTriangleNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11475,7 +11475,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetHasVertexColors(class UDynami
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasVertexColors"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasVertexColors", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetHasVertexColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11506,7 +11506,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetHasVertexIDGaps(class UDynami
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasVertexIDGaps"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetHasVertexIDGaps", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetHasVertexIDGaps, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11543,7 +11543,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetInterpolatedTr
 	Parms.TriangleID = TriangleID;
 	Parms.BarycentricCoords = std::move(BarycentricCoords);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetInterpolatedTriangleNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11588,7 +11588,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetInterpolatedTr
 	Parms.TriangleID = TriangleID;
 	Parms.BarycentricCoords = std::move(BarycentricCoords);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleNormalTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleNormalTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetInterpolatedTriangleNormalTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11637,7 +11637,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetInterpolatedTr
 	Parms.TriangleID = TriangleID;
 	Parms.BarycentricCoords = std::move(BarycentricCoords);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTrianglePosition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTrianglePosition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetInterpolatedTrianglePosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11682,7 +11682,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetInterpolatedTr
 	Parms.TriangleID = TriangleID;
 	Parms.BarycentricCoords = std::move(BarycentricCoords);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleUV"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleUV", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetInterpolatedTriangleUV, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11727,7 +11727,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetInterpolatedTr
 	Parms.BarycentricCoords = std::move(BarycentricCoords);
 	Parms.DefaultColor = std::move(DefaultColor);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleVertexColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetInterpolatedTriangleVertexColor", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetInterpolatedTriangleVertexColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11764,7 +11764,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetIsClosedMesh(class UDynamicMe
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetIsClosedMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetIsClosedMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetIsClosedMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11795,7 +11795,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetIsDenseMesh(class UDynamicMes
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetIsDenseMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetIsDenseMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetIsDenseMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11826,7 +11826,7 @@ struct FBox UGeometryScriptLibrary_MeshQueryFunctions::GetMeshBoundingBox(class 
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshBoundingBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshBoundingBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetMeshBoundingBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11857,7 +11857,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::GetMeshHasAttributeSet(class UDy
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshHasAttributeSet"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshHasAttributeSet", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetMeshHasAttributeSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11888,7 +11888,7 @@ class FString UGeometryScriptLibrary_MeshQueryFunctions::GetMeshInfoString(class
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshInfoString"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshInfoString", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetMeshInfoString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11922,7 +11922,7 @@ double UGeometryScriptLibrary_MeshQueryFunctions::GetMeshUVArea(class UDynamicMe
 	Parms.TargetMesh = TargetMesh;
 	Parms.UVChannel = UVChannel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshUVArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshUVArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetMeshUVArea, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11957,7 +11957,7 @@ void UGeometryScriptLibrary_MeshQueryFunctions::GetMeshVolumeArea(class UDynamic
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshVolumeArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshVolumeArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetMeshVolumeArea, Volume)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11994,7 +11994,7 @@ void UGeometryScriptLibrary_MeshQueryFunctions::GetMeshVolumeAreaCenter(class UD
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshVolumeAreaCenter"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetMeshVolumeAreaCenter", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetMeshVolumeAreaCenter, CenterOfMass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12032,7 +12032,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumConnectedComponents(class
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumConnectedComponents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumConnectedComponents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumConnectedComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12063,7 +12063,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumExtendedPolygroupLayers(c
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumExtendedPolygroupLayers"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumExtendedPolygroupLayers", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumExtendedPolygroupLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12094,7 +12094,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumOpenBorderEdges(class UDy
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumOpenBorderEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumOpenBorderEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumOpenBorderEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12126,7 +12126,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumOpenBorderLoops(class UDy
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumOpenBorderLoops"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumOpenBorderLoops", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumOpenBorderLoops, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12160,7 +12160,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumTriangleIDs(class UDynami
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumTriangleIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumTriangleIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumTriangleIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12194,7 +12194,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumUVIslands(class UDynamicM
 	Parms.TargetMesh = TargetMesh;
 	Parms.UVChannel = UVChannel;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumUVIslands"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumUVIslands", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumUVIslands, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12228,7 +12228,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumUVSets(class UDynamicMesh
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumUVSets"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumUVSets", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumUVSets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12259,7 +12259,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetNumVertexIDs(class UDynamicM
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumVertexIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetNumVertexIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetNumVertexIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12293,7 +12293,7 @@ struct FVector UGeometryScriptLibrary_MeshQueryFunctions::GetTriangleFaceNormal(
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleFaceNormal"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleFaceNormal", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTriangleFaceNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12330,7 +12330,7 @@ struct FIntVector UGeometryScriptLibrary_MeshQueryFunctions::GetTriangleIndices(
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleIndices"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleIndices", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTriangleIndices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12370,7 +12370,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetTriangleNormal
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleNormals"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleNormals", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTriangleNormals, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12419,7 +12419,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetTriangleNormal
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleNormalTangents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleNormalTangents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTriangleNormalTangents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12467,7 +12467,7 @@ void UGeometryScriptLibrary_MeshQueryFunctions::GetTrianglePositions(class UDyna
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTrianglePositions"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTrianglePositions", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTrianglePositions, Vertex3)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12515,7 +12515,7 @@ void UGeometryScriptLibrary_MeshQueryFunctions::GetTriangleUVs(class UDynamicMes
 	Parms.UvSetIndex = UvSetIndex;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTriangleUVs, bHaveValidUVs)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12562,7 +12562,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetTriangleVertex
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleVertexColors"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetTriangleVertexColors", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetTriangleVertexColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12609,7 +12609,7 @@ struct FBox2D UGeometryScriptLibrary_MeshQueryFunctions::GetUVSetBoundingBox(cla
 	Parms.TargetMesh = TargetMesh;
 	Parms.UvSetIndex = UvSetIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetUVSetBoundingBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetUVSetBoundingBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetUVSetBoundingBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12649,7 +12649,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetVertexConnecte
 	Parms.TargetMesh = TargetMesh;
 	Parms.VertexID = VertexID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexConnectedTriangles"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexConnectedTriangles", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetVertexConnectedTriangles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12686,7 +12686,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshQueryFunctions::GetVertexConnecte
 	Parms.TargetMesh = TargetMesh;
 	Parms.VertexID = VertexID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexConnectedVertices"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexConnectedVertices", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetVertexConnectedVertices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12720,7 +12720,7 @@ int32 UGeometryScriptLibrary_MeshQueryFunctions::GetVertexCount(class UDynamicMe
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetVertexCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12754,7 +12754,7 @@ struct FVector UGeometryScriptLibrary_MeshQueryFunctions::GetVertexPosition(clas
 	Parms.TargetMesh = TargetMesh;
 	Parms.VertexID = VertexID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexPosition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "GetVertexPosition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_GetVertexPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12790,7 +12790,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::IsValidTriangleID(class UDynamic
 	Parms.TargetMesh = TargetMesh;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "IsValidTriangleID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "IsValidTriangleID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_IsValidTriangleID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12823,7 +12823,7 @@ bool UGeometryScriptLibrary_MeshQueryFunctions::IsValidVertexID(class UDynamicMe
 	Parms.TargetMesh = TargetMesh;
 	Parms.VertexID = VertexID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "IsValidVertexID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshQueryFunctions", "IsValidVertexID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshQueryFunctions_IsValidVertexID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12860,7 +12860,7 @@ class UDynamicMesh* UGeometryScriptLibrary_RemeshingFunctions::ApplyUniformRemes
 	Parms.UniformOptions = std::move(UniformOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RemeshingFunctions", "ApplyUniformRemesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RemeshingFunctions", "ApplyUniformRemesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RemeshingFunctions_ApplyUniformRemesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12893,7 +12893,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::CompactMesh(clas
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "CompactMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "CompactMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_CompactMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12930,7 +12930,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::FillAllMeshHoles
 	Parms.FillOptions = std::move(FillOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "FillAllMeshHoles"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "FillAllMeshHoles", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_FillAllMeshHoles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12971,7 +12971,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::RemoveHiddenTria
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RemoveHiddenTriangles"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RemoveHiddenTriangles", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_RemoveHiddenTriangles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13006,7 +13006,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::RemoveSmallCompo
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RemoveSmallComponents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RemoveSmallComponents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_RemoveSmallComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13039,7 +13039,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::RemoveUnusedVert
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RemoveUnusedVertices"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RemoveUnusedVertices", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_RemoveUnusedVertices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13074,7 +13074,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::RepairMeshDegene
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RepairMeshDegenerateGeometry"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "RepairMeshDegenerateGeometry", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_RepairMeshDegenerateGeometry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13109,7 +13109,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::ResolveMeshTJunc
 	Parms.ResolveOptions = std::move(ResolveOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "ResolveMeshTJunctions"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "ResolveMeshTJunctions", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_ResolveMeshTJunctions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13144,7 +13144,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::SnapMeshOpenBoun
 	Parms.SnapOptions = std::move(SnapOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "SnapMeshOpenBoundaries"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "SnapMeshOpenBoundaries", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_SnapMeshOpenBoundaries, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13181,7 +13181,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::SplitMeshBowties
 	Parms.bAttributeBowties = bAttributeBowties;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "SplitMeshBowties"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "SplitMeshBowties", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_SplitMeshBowties, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13216,7 +13216,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshRepairFunctions::WeldMeshEdges(cl
 	Parms.WeldOptions = std::move(WeldOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "WeldMeshEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshRepairFunctions", "WeldMeshEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshRepairFunctions_WeldMeshEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13256,7 +13256,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSamplingFunctions::ComputeNonUnif
 	Parms.NonUniformOptions = std::move(NonUniformOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeNonUniformPointSampling"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeNonUniformPointSampling", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSamplingFunctions_ComputeNonUniformPointSampling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13302,7 +13302,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSamplingFunctions::ComputePointSa
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputePointSampling"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputePointSampling", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSamplingFunctions_ComputePointSampling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13343,7 +13343,7 @@ void UGeometryScriptLibrary_MeshSamplingFunctions::ComputeRenderCaptureCamerasFo
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeRenderCaptureCamerasForBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeRenderCaptureCamerasForBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSamplingFunctions_ComputeRenderCaptureCamerasForBox, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13379,7 +13379,7 @@ void UGeometryScriptLibrary_MeshSamplingFunctions::ComputeRenderCapturePointSamp
 	Parms.Cameras = std::move(Cameras);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeRenderCapturePointSampling"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeRenderCapturePointSampling", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSamplingFunctions_ComputeRenderCapturePointSampling, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13419,7 +13419,7 @@ const class UDynamicMesh* UGeometryScriptLibrary_MeshSamplingFunctions::ComputeU
 	Parms.RandomSeed = RandomSeed;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeUniformRandomPointSampling"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeUniformRandomPointSampling", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSamplingFunctions_ComputeUniformRandomPointSampling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13467,7 +13467,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSamplingFunctions::ComputeVertexW
 	Parms.VertexWeights = std::move(VertexWeights);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeVertexWeightedPointSampling"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSamplingFunctions", "ComputeVertexWeightedPointSampling", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSamplingFunctions_ComputeVertexWeightedPointSampling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13509,7 +13509,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSculptLayersFunctions::DiscardScu
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "DiscardSculptLayers"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "DiscardSculptLayers", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_DiscardSculptLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13544,7 +13544,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSculptLayersFunctions::EnableScul
 	Parms.NumLayers = NumLayers;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "EnableSculptLayers"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "EnableSculptLayers", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_EnableSculptLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13575,7 +13575,7 @@ int32 UGeometryScriptLibrary_MeshSculptLayersFunctions::GetActiveSculptLayer(con
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "GetActiveSculptLayer"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "GetActiveSculptLayer", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_GetActiveSculptLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13606,7 +13606,7 @@ int32 UGeometryScriptLibrary_MeshSculptLayersFunctions::GetNumSculptLayers(const
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "GetNumSculptLayers"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "GetNumSculptLayers", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_GetNumSculptLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13637,7 +13637,7 @@ TArray<double> UGeometryScriptLibrary_MeshSculptLayersFunctions::GetSculptLayerW
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "GetSculptLayerWeightsArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "GetSculptLayerWeightsArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_GetSculptLayerWeightsArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13677,7 +13677,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSculptLayersFunctions::MergeSculp
 	Parms.bUseWeights = bUseWeights;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "MergeSculptLayers"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "MergeSculptLayers", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_MergeSculptLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13715,7 +13715,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSculptLayersFunctions::SetActiveS
 	Parms.LayerIndex = LayerIndex;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "SetActiveSculptLayer"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "SetActiveSculptLayer", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_SetActiveSculptLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13754,7 +13754,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSculptLayersFunctions::SetSculptL
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "SetSculptLayerWeight"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "SetSculptLayerWeight", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_SetSculptLayerWeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13791,7 +13791,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSculptLayersFunctions::SetSculptL
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "SetSculptLayerWeightsArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSculptLayersFunctions", "SetSculptLayerWeightsArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSculptLayersFunctions_SetSculptLayerWeightsArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13826,7 +13826,7 @@ void UGeometryScriptLibrary_MeshSelectionFunctions::CombineMeshSelections(const 
 	Parms.SelectionB = std::move(SelectionB);
 	Parms.CombineMode = CombineMode;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "CombineMeshSelections"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "CombineMeshSelections", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_CombineMeshSelections, CombineMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13863,7 +13863,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ConvertIndexA
 	Parms.IndexArray = std::move(IndexArray);
 	Parms.SelectionType = SelectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertIndexArrayToMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertIndexArrayToMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ConvertIndexArrayToMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13902,7 +13902,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ConvertIndexL
 	Parms.IndexList = std::move(IndexList);
 	Parms.SelectionType = SelectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertIndexListToMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertIndexListToMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ConvertIndexListToMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13941,7 +13941,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ConvertIndexS
 	Parms.IndexSet = std::move(IndexSet);
 	Parms.SelectionType = SelectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertIndexSetToMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertIndexSetToMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ConvertIndexSetToMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13982,7 +13982,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ConvertMeshSe
 	Parms.NewType = NewType;
 	Parms.bAllowPartialInclusion = bAllowPartialInclusion;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ConvertMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14020,7 +14020,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ConvertMeshSe
 	Parms.TargetMesh = TargetMesh;
 	Parms.Selection = std::move(Selection);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertMeshSelectionToIndexArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertMeshSelectionToIndexArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ConvertMeshSelectionToIndexArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14063,7 +14063,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ConvertMeshSe
 	Parms.Selection = std::move(Selection);
 	Parms.ConvertToType = ConvertToType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertMeshSelectionToIndexList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ConvertMeshSelectionToIndexList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ConvertMeshSelectionToIndexList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14103,7 +14103,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::CreateSelectA
 	Parms.TargetMesh = TargetMesh;
 	Parms.SelectionType = SelectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "CreateSelectAllMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "CreateSelectAllMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_CreateSelectAllMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14138,7 +14138,7 @@ void UGeometryScriptLibrary_MeshSelectionFunctions::DebugPrintMeshSelection(cons
 	Parms.Selection = std::move(Selection);
 	Parms.bDisable = bDisable;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "DebugPrintMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "DebugPrintMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_DebugPrintMeshSelection, bDisable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14176,7 +14176,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ExpandContrac
 	Parms.bContract = bContract;
 	Parms.bOnlyExpandToFaceNeighbours = bOnlyExpandToFaceNeighbours;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ExpandContractMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ExpandContractMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ExpandContractMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14215,7 +14215,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::ExpandMeshSel
 	Parms.Selection = std::move(Selection);
 	Parms.ConnectionType = ConnectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ExpandMeshSelectionToConnected"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "ExpandMeshSelectionToConnected", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_ExpandMeshSelectionToConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14250,7 +14250,7 @@ void UGeometryScriptLibrary_MeshSelectionFunctions::GetMeshSelectionInfo(const s
 
 	Parms.Selection = std::move(Selection);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "GetMeshSelectionInfo"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "GetMeshSelectionInfo", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_GetMeshSelectionInfo, NumSelected)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14288,7 +14288,7 @@ void UGeometryScriptLibrary_MeshSelectionFunctions::GetMeshUniqueSelectionInfo(c
 	Parms.TargetMesh = TargetMesh;
 	Parms.Selection = std::move(Selection);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "GetMeshUniqueSelectionInfo"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "GetMeshUniqueSelectionInfo", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_GetMeshUniqueSelectionInfo, NumSelected)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14328,7 +14328,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::InvertMeshSel
 	Parms.Selection = std::move(Selection);
 	Parms.bOnlyToConnected = bOnlyToConnected;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "InvertMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "InvertMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_InvertMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14363,7 +14363,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshBou
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshBoundaryEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshBoundaryEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshBoundaryEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14402,7 +14402,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.MaterialID = MaterialID;
 	Parms.SelectionType = SelectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsByMaterialID"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsByMaterialID", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsByMaterialID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14447,7 +14447,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.bInvert = bInvert;
 	Parms.MinNumTrianglePoints = MinNumTrianglePoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsByNormalAngle"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsByNormalAngle", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsByNormalAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14488,7 +14488,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.PolygroupID = PolygroupID;
 	Parms.SelectionType = SelectionType;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsByPolygroup"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsByPolygroup", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsByPolygroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14531,7 +14531,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.bInvert = bInvert;
 	Parms.MinNumTrianglePoints = MinNumTrianglePoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsInBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsInBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsInBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14580,7 +14580,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.WindingThreshold = WindingThreshold;
 	Parms.MinNumTrianglePoints = MinNumTrianglePoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsInsideMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsInsideMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsInsideMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14625,7 +14625,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.bInvert = bInvert;
 	Parms.MinNumTrianglePoints = MinNumTrianglePoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsInSphere"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsInSphere", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsInSphere, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14670,7 +14670,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshEle
 	Parms.bInvert = bInvert;
 	Parms.MinNumTrianglePoints = MinNumTrianglePoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsWithPlane"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshElementsWithPlane", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshElementsWithPlane, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14709,7 +14709,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshPol
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.bExcludeMeshBoundaryEdges = bExcludeMeshBoundaryEdges;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshPolyGroupBoundaryEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshPolyGroupBoundaryEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshPolyGroupBoundaryEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14746,7 +14746,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshSha
 	Parms.TargetMesh = TargetMesh;
 	Parms.MinAngleDeg = MinAngleDeg;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshSharpEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshSharpEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshSharpEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14781,7 +14781,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshSpl
 
 	Parms.TargetMesh = TargetMesh;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshSplitNormalEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshSplitNormalEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshSplitNormalEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14821,7 +14821,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectMeshUVS
 	Parms.UVChannel = UVChannel;
 	Parms.bExcludeMeshBoundaryEdges = bExcludeMeshBoundaryEdges;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshUVSeamEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectMeshUVSeamEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectMeshUVSeamEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14863,7 +14863,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionFunctions::SelectSelecti
 	Parms.Selection = std::move(Selection);
 	Parms.bExcludeMeshBoundaryEdges = bExcludeMeshBoundaryEdges;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectSelectionBoundaryEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionFunctions", "SelectSelectionBoundaryEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionFunctions_SelectSelectionBoundaryEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14905,7 +14905,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionQueryFunctions::GetMeshS
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionQueryFunctions", "GetMeshSelectionBoundaryLoops"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionQueryFunctions", "GetMeshSelectionBoundaryLoops", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionQueryFunctions_GetMeshSelectionBoundaryLoops, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14954,7 +14954,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSelectionQueryFunctions::GetMeshS
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionQueryFunctions", "GetMeshSelectionBoundingBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSelectionQueryFunctions", "GetMeshSelectionBoundingBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSelectionQueryFunctions_GetMeshSelectionBoundingBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14995,7 +14995,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplyEditorSim
 	Parms.TriangleCount = TriangleCount;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplyEditorSimplifyToTriangleCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplyEditorSimplifyToTriangleCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplyEditorSimplifyToTriangleCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15030,7 +15030,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplyEditorSim
 	Parms.VertexCount = VertexCount;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplyEditorSimplifyToVertexCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplyEditorSimplifyToVertexCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplyEditorSimplifyToVertexCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15065,7 +15065,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplySimplifyT
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToPlanar"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToPlanar", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplySimplifyToPlanar, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15102,7 +15102,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplySimplifyT
 	Parms.GroupLayer = std::move(GroupLayer);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToPolygroupTopology"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToPolygroupTopology", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplySimplifyToPolygroupTopology, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15139,7 +15139,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplySimplifyT
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToTolerance"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToTolerance", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplySimplifyToTolerance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15176,7 +15176,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplySimplifyT
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToTriangleCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToTriangleCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplySimplifyToTriangleCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15213,7 +15213,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSimplifyFunctions::ApplySimplifyT
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToVertexCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSimplifyFunctions", "ApplySimplifyToVertexCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSimplifyFunctions_ApplySimplifyToVertexCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15247,7 +15247,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::BuildBVHForMesh(class UD
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "BuildBVHForMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "BuildBVHForMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_BuildBVHForMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15291,7 +15291,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::FindNearestPointOnMesh(c
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "FindNearestPointOnMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "FindNearestPointOnMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_FindNearestPointOnMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15340,7 +15340,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::FindNearestRayIntersecti
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "FindNearestRayIntersectionWithMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "FindNearestRayIntersectionWithMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_FindNearestRayIntersectionWithMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15382,7 +15382,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::IsBVHValidForMesh(class 
 	Parms.TestBVH = std::move(TestBVH);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "IsBVHValidForMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "IsBVHValidForMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_IsBVHValidForMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15426,7 +15426,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::IsPointInsideMesh(class 
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "IsPointInsideMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "IsPointInsideMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_IsPointInsideMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15469,7 +15469,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::RebuildBVHForMesh(class 
 	Parms.bOnlyIfInvalid = bOnlyIfInvalid;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "RebuildBVHForMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "RebuildBVHForMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_RebuildBVHForMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15501,7 +15501,7 @@ void UGeometryScriptLibrary_MeshSpatial::ResetBVH(struct FGeometryScriptDynamicM
 
 	Parms.ResetBVH_0 = std::move(ResetBVH_0);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "ResetBVH"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "ResetBVH", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_ResetBVH, ResetBVH_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15545,7 +15545,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSpatial::SelectMeshElementsInBoxW
 	Parms.MinNumTrianglePoints = MinNumTrianglePoints;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "SelectMeshElementsInBoxWithBVH"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSpatial", "SelectMeshElementsInBoxWithBVH", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSpatial_SelectMeshElementsInBoxWithBVH, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15585,7 +15585,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSubdivideFunctions::ApplyPNTessel
 	Parms.TessellationLevel = TessellationLevel;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSubdivideFunctions", "ApplyPNTessellation"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSubdivideFunctions", "ApplyPNTessellation", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSubdivideFunctions_ApplyPNTessellation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15626,7 +15626,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSubdivideFunctions::ApplySelectiv
 	Parms.PatternType = PatternType;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSubdivideFunctions", "ApplySelectiveTessellation"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSubdivideFunctions", "ApplySelectiveTessellation", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSubdivideFunctions_ApplySelectiveTessellation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15661,7 +15661,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshSubdivideFunctions::ApplyUniformT
 	Parms.TessellationLevel = TessellationLevel;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSubdivideFunctions", "ApplyUniformTessellation"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshSubdivideFunctions", "ApplyUniformTessellation", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshSubdivideFunctions_ApplyUniformTessellation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15698,7 +15698,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::InverseTransf
 	Parms.bFixOrientationForNegativeScale = bFixOrientationForNegativeScale;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "InverseTransformMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "InverseTransformMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_InverseTransformMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15735,7 +15735,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::InverseTransf
 	Parms.Transform = std::move(Transform);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "InverseTransformMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "InverseTransformMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_InverseTransformMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15772,7 +15772,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::RotateMesh(cl
 	Parms.RotationOrigin = std::move(RotationOrigin);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "RotateMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "RotateMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_RotateMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15811,7 +15811,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::RotateMeshSel
 	Parms.RotationOrigin = std::move(RotationOrigin);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "RotateMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "RotateMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_RotateMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15850,7 +15850,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::ScaleMesh(cla
 	Parms.bFixOrientationForNegativeScale = bFixOrientationForNegativeScale;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "ScaleMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "ScaleMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_ScaleMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15889,7 +15889,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::ScaleMeshSele
 	Parms.ScaleOrigin = std::move(ScaleOrigin);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "ScaleMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "ScaleMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_ScaleMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15926,7 +15926,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::TransformMesh
 	Parms.bFixOrientationForNegativeScale = bFixOrientationForNegativeScale;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TransformMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TransformMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_TransformMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15963,7 +15963,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::TransformMesh
 	Parms.Transform = std::move(Transform);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TransformMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TransformMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_TransformMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15998,7 +15998,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::TranslateMesh
 	Parms.Translation = std::move(Translation);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TranslateMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TranslateMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_TranslateMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16035,7 +16035,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::TranslateMesh
 	Parms.Translation = std::move(Translation);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TranslateMeshSelection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TranslateMeshSelection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_TranslateMeshSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16070,7 +16070,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshTransformFunctions::TranslatePivo
 	Parms.PivotLocation = std::move(PivotLocation);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TranslatePivotToLocation"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshTransformFunctions", "TranslatePivotToLocation", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshTransformFunctions_TranslatePivotToLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16109,7 +16109,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::AddUVElementToMesh(c
 	Parms.NewUVPosition = std::move(NewUVPosition);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "AddUVElementToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "AddUVElementToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_AddUVElementToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16154,7 +16154,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::ApplyTexelDensityUVS
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ApplyTexelDensityUVScaling"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ApplyTexelDensityUVScaling", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_ApplyTexelDensityUVScaling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16191,7 +16191,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::AutoGeneratePatchBui
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "AutoGeneratePatchBuilderMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "AutoGeneratePatchBuilderMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_AutoGeneratePatchBuilderMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16228,7 +16228,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::AutoGenerateXAtlasMe
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "AutoGenerateXAtlasMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "AutoGenerateXAtlasMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_AutoGenerateXAtlasMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16263,7 +16263,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::ClearUVChannel(class
 	Parms.UVChannel = UVChannel;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ClearUVChannel"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ClearUVChannel", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_ClearUVChannel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16310,7 +16310,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::ComputeMeshLocalUVPa
 	Parms.UVRotationDeg = UVRotationDeg;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ComputeMeshLocalUVParam"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ComputeMeshLocalUVParam", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_ComputeMeshLocalUVParam, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16358,7 +16358,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::CopyMeshToMeshUVLaye
 	Parms.bOnlyUVPositions = bOnlyUVPositions;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "CopyMeshToMeshUVLayer"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "CopyMeshToMeshUVLayer", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_CopyMeshToMeshUVLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16409,7 +16409,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::CopyMeshUVLayerToMes
 	Parms.CopyToUVMesh = CopyToUVMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "CopyMeshUVLayerToMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "CopyMeshUVLayerToMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_CopyMeshUVLayerToMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16457,7 +16457,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::CopyUVSet(class UDyn
 	Parms.ToUVSet = ToUVSet;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "CopyUVSet"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "CopyUVSet", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_CopyUVSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16496,7 +16496,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::GetMeshPerVertexUVs(
 	Parms.UvSetIndex = UvSetIndex;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshPerVertexUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshPerVertexUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_GetMeshPerVertexUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16545,7 +16545,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::GetMeshTriangleUVEle
 	Parms.UvSetIndex = UvSetIndex;
 	Parms.TriangleID = TriangleID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshTriangleUVElementIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshTriangleUVElementIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_GetMeshTriangleUVElementIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16588,7 +16588,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::GetMeshUVElementPosi
 	Parms.UvSetIndex = UvSetIndex;
 	Parms.ElementID = ElementID;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshUVElementPosition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshUVElementPosition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_GetMeshUVElementPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16639,7 +16639,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::GetMeshUVSizeInfo(cl
 	Parms.bOnlyIncludeValidUVTris = bOnlyIncludeValidUVTris;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshUVSizeInfo"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "GetMeshUVSizeInfo", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_GetMeshUVSizeInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16692,7 +16692,7 @@ bool UGeometryScriptLibrary_MeshUVFunctions::IntersectsUVBox2D(const struct FBox
 	Parms.B = std::move(B);
 	Parms.bWrappedToUnitRange = bWrappedToUnitRange;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "IntersectsUVBox2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "IntersectsUVBox2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_IntersectsUVBox2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16731,7 +16731,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::LayoutMeshUVs(class 
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "LayoutMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "LayoutMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_LayoutMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16770,7 +16770,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::RecomputeMeshUVs(cla
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "RecomputeMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "RecomputeMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_RecomputeMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16807,7 +16807,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::RepackMeshUVs(class 
 	Parms.RepackOptions = std::move(RepackOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "RepackMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "RepackMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_RepackMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16848,7 +16848,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::RotateMeshUVs(class 
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "RotateMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "RotateMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_RotateMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16889,7 +16889,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::ScaleMeshUVs(class U
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ScaleMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "ScaleMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_ScaleMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16929,7 +16929,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetMeshTriangleUVEle
 	Parms.TriangleUVElements = std::move(TriangleUVElements);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshTriangleUVElementIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshTriangleUVElementIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetMeshTriangleUVElementIDs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16972,7 +16972,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetMeshTriangleUVs(c
 	Parms.UVs = std::move(UVs);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshTriangleUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshTriangleUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetMeshTriangleUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17015,7 +17015,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetMeshUVElementPosi
 	Parms.NewUVPosition = std::move(NewUVPosition);
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVElementPosition"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVElementPosition", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetMeshUVElementPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17059,7 +17059,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetMeshUVsFromBoxPro
 	Parms.MinIslandTriCount = MinIslandTriCount;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVsFromBoxProjection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVsFromBoxProjection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetMeshUVsFromBoxProjection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17100,7 +17100,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetMeshUVsFromCylind
 	Parms.SplitAngle = SplitAngle;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVsFromCylinderProjection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVsFromCylinderProjection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetMeshUVsFromCylinderProjection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17139,7 +17139,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetMeshUVsFromPlanar
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVsFromPlanarProjection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetMeshUVsFromPlanarProjection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetMeshUVsFromPlanarProjection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17174,7 +17174,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetNumUVSets(class U
 	Parms.NumUVSets = NumUVSets;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetNumUVSets"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetNumUVSets", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetNumUVSets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17215,7 +17215,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::SetUVSeamsAlongSelec
 	Parms.bDeferChangeNotifications = bDeferChangeNotifications;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetUVSeamsAlongSelectedEdges"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "SetUVSeamsAlongSelectedEdges", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_SetUVSeamsAlongSelectedEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17270,7 +17270,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::TransferMeshUVsByPro
 	Parms.ProjectionOffset = ProjectionOffset;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "TransferMeshUVsByProjection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "TransferMeshUVsByProjection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_TransferMeshUVsByProjection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17309,7 +17309,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshUVFunctions::TranslateMeshUVs(cla
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "TranslateMeshUVs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshUVFunctions", "TranslateMeshUVs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshUVFunctions_TranslateMeshUVs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17350,7 +17350,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::AutoLevelVe
 	Parms.NormalizeAlpha = NormalizeAlpha;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "AutoLevelVertexColorsPerChannel"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "AutoLevelVertexColorsPerChannel", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_AutoLevelVertexColorsPerChannel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17393,7 +17393,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::BlurMeshVer
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "BlurMeshVertexColors"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "BlurMeshVertexColors", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_BlurMeshVertexColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17426,7 +17426,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::ConvertMesh
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "ConvertMeshVertexColorsLinearToSRGB"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "ConvertMeshVertexColorsLinearToSRGB", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_ConvertMeshVertexColorsLinearToSRGB, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17459,7 +17459,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::ConvertMesh
 	Parms.TargetMesh = TargetMesh;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "ConvertMeshVertexColorsSRGBToLinear"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "ConvertMeshVertexColorsSRGBToLinear", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_ConvertMeshVertexColorsSRGBToLinear, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17495,7 +17495,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::GetMeshPerV
 	Parms.TargetMesh = TargetMesh;
 	Parms.bBlendSplitVertexValues = bBlendSplitVertexValues;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "GetMeshPerVertexColors"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "GetMeshPerVertexColors", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_GetMeshPerVertexColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17543,7 +17543,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::SetMeshCons
 	Parms.bClearExisting = bClearExisting;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "SetMeshConstantVertexColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "SetMeshConstantVertexColor", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_SetMeshConstantVertexColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17578,7 +17578,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::SetMeshPerV
 	Parms.VertexColorList = std::move(VertexColorList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "SetMeshPerVertexColors"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "SetMeshPerVertexColors", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_SetMeshPerVertexColors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17619,7 +17619,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::SetMeshSele
 	Parms.bCreateColorSeam = bCreateColorSeam;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "SetMeshSelectionVertexColor"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "SetMeshSelectionVertexColor", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_SetMeshSelectionVertexColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17658,7 +17658,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVertexColorFunctions::TransferVer
 	Parms.Selection = std::move(Selection);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "TransferVertexColorsFromMesh"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVertexColorFunctions", "TransferVertexColorsFromMesh", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVertexColorFunctions_TransferVertexColorsFromMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17692,7 +17692,7 @@ bool UGeometryScriptLibrary_RayFunctions::GetRayBoxIntersection(const struct FRa
 	Parms.Ray = std::move(Ray);
 	Parms.Box = std::move(Box);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayBoxIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayBoxIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayBoxIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17728,7 +17728,7 @@ struct FVector UGeometryScriptLibrary_RayFunctions::GetRayClosestPoint(const str
 	Parms.Ray = std::move(Ray);
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayClosestPoint"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayClosestPoint", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayClosestPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17767,7 +17767,7 @@ double UGeometryScriptLibrary_RayFunctions::GetRayLineClosestPoint(const struct 
 	Parms.LineOrigin = std::move(LineOrigin);
 	Parms.LineDirection = std::move(LineDirection);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayLineClosestPoint"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayLineClosestPoint", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayLineClosestPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17812,7 +17812,7 @@ double UGeometryScriptLibrary_RayFunctions::GetRayParameter(const struct FRay& R
 	Parms.Ray = std::move(Ray);
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayParameter"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayParameter", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17846,7 +17846,7 @@ bool UGeometryScriptLibrary_RayFunctions::GetRayPlaneIntersection(const struct F
 	Parms.Ray = std::move(Ray);
 	Parms.Plane = std::move(Plane);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayPlaneIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayPlaneIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayPlaneIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17882,7 +17882,7 @@ struct FVector UGeometryScriptLibrary_RayFunctions::GetRayPoint(const struct FRa
 	Parms.Ray = std::move(Ray);
 	Parms.Distance = Distance;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayPoint"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayPoint", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17915,7 +17915,7 @@ double UGeometryScriptLibrary_RayFunctions::GetRayPointDistance(const struct FRa
 	Parms.Ray = std::move(Ray);
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayPointDistance"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayPointDistance", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayPointDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17953,7 +17953,7 @@ double UGeometryScriptLibrary_RayFunctions::GetRaySegmentClosestPoint(const stru
 	Parms.SegStartPoint = std::move(SegStartPoint);
 	Parms.SegEndPoint = std::move(SegEndPoint);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRaySegmentClosestPoint"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRaySegmentClosestPoint", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRaySegmentClosestPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17999,7 +17999,7 @@ bool UGeometryScriptLibrary_RayFunctions::GetRaySphereIntersection(const struct 
 	Parms.SphereCenter = std::move(SphereCenter);
 	Parms.SphereRadius = SphereRadius;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRaySphereIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRaySphereIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRaySphereIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18041,7 +18041,7 @@ void UGeometryScriptLibrary_RayFunctions::GetRayStartEnd(const struct FRay& Ray,
 	Parms.StartDistance = StartDistance;
 	Parms.EndDistance = EndDistance;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayStartEnd"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetRayStartEnd", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetRayStartEnd, Endpoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18080,7 +18080,7 @@ struct FRay UGeometryScriptLibrary_RayFunctions::GetTransformedRay(const struct 
 	Parms.Transform = std::move(Transform);
 	Parms.bInvert = bInvert;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetTransformedRay"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "GetTransformedRay", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_GetTransformedRay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18115,7 +18115,7 @@ struct FRay UGeometryScriptLibrary_RayFunctions::MakeRayFromPointDirection(const
 	Parms.Direction = std::move(Direction);
 	Parms.bDirectionIsNormalized = bDirectionIsNormalized;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "MakeRayFromPointDirection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "MakeRayFromPointDirection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_MakeRayFromPointDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18148,7 +18148,7 @@ struct FRay UGeometryScriptLibrary_RayFunctions::MakeRayFromPoints(const struct 
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "MakeRayFromPoints"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_RayFunctions", "MakeRayFromPoints", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_RayFunctions_MakeRayFromPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18183,7 +18183,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVoxelFunctions::ApplyMeshMorpholo
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVoxelFunctions", "ApplyMeshMorphology"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVoxelFunctions", "ApplyMeshMorphology", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVoxelFunctions_ApplyMeshMorphology, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18218,7 +18218,7 @@ class UDynamicMesh* UGeometryScriptLibrary_MeshVoxelFunctions::ApplyMeshSolidify
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVoxelFunctions", "ApplyMeshSolidify"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_MeshVoxelFunctions", "ApplyMeshSolidify", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_MeshVoxelFunctions_ApplyMeshSolidify, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18255,7 +18255,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::DownsamplePoints(const TA
 	Parms.KeepNumPoints = KeepNumPoints;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "DownsamplePoints"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "DownsamplePoints", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_DownsamplePoints, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18289,7 +18289,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::FlattenPoints(const TArra
 	Parms.PointsIn3D = std::move(PointsIn3D);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "FlattenPoints"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "FlattenPoints", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_FlattenPoints, OPTIONS)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18323,7 +18323,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::GetPointsFromIndexList(co
 	Parms.AllPoints = std::move(AllPoints);
 	Parms.Indices = std::move(Indices);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "GetPointsFromIndexList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "GetPointsFromIndexList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_GetPointsFromIndexList, SelectedPoints)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18357,7 +18357,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::KMeansClusterToArrays(con
 	Parms.Points = std::move(Points);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "KMeansClusterToArrays"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "KMeansClusterToArrays", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_KMeansClusterToArrays, ClusterIDToLists)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18391,7 +18391,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::KMeansClusterToIDs(const 
 	Parms.Points = std::move(Points);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "KMeansClusterToIDs"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "KMeansClusterToIDs", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_KMeansClusterToIDs, PointClusterIndices)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18425,7 +18425,7 @@ struct FBox UGeometryScriptLibrary_PointSetSamplingFunctions::MakeBoundingBoxFro
 	Parms.Points = std::move(Points);
 	Parms.ExpandBy = ExpandBy;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "MakeBoundingBoxFromPoints"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "MakeBoundingBoxFromPoints", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_MakeBoundingBoxFromPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18461,7 +18461,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::OffsetTransforms(TArray<s
 	Parms.Direction = std::move(Direction);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "OffsetTransforms"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "OffsetTransforms", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_OffsetTransforms, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18492,7 +18492,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::TransformsToPoints(const 
 
 	Parms.Transforms = std::move(Transforms);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "TransformsToPoints"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "TransformsToPoints", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_TransformsToPoints, Points)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18528,7 +18528,7 @@ void UGeometryScriptLibrary_PointSetSamplingFunctions::UnflattenPoints(const TAr
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.Height = Height;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "UnflattenPoints"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PointSetSamplingFunctions", "UnflattenPoints", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PointSetSamplingFunctions_UnflattenPoints, Height)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18562,7 +18562,7 @@ int32 UGeometryScriptLibrary_SimplePolygonFunctions::AddPolygonVertex(struct FGe
 	Parms.Polygon = std::move(Polygon);
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "AddPolygonVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "AddPolygonVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_AddPolygonVertex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18595,7 +18595,7 @@ struct FGeometryScriptSimplePolygon UGeometryScriptLibrary_SimplePolygonFunction
 
 	Parms.PathVertices = std::move(PathVertices);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_ArrayOfVector2DToGeometryScriptSimplePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_ArrayOfVector2DToGeometryScriptSimplePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_Conv_ArrayOfVector2DToGeometryScriptSimplePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18626,7 +18626,7 @@ struct FGeometryScriptSimplePolygon UGeometryScriptLibrary_SimplePolygonFunction
 
 	Parms.PathVertices = std::move(PathVertices);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_ArrayToGeometryScriptSimplePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_ArrayToGeometryScriptSimplePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_Conv_ArrayToGeometryScriptSimplePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18657,7 +18657,7 @@ TArray<struct FVector> UGeometryScriptLibrary_SimplePolygonFunctions::Conv_Geome
 
 	Parms.Polygon = std::move(Polygon);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_GeometryScriptSimplePolygonToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_GeometryScriptSimplePolygonToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_Conv_GeometryScriptSimplePolygonToArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18688,7 +18688,7 @@ TArray<struct FVector2D> UGeometryScriptLibrary_SimplePolygonFunctions::Conv_Geo
 
 	Parms.Polygon = std::move(Polygon);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_GeometryScriptSimplePolygonToArrayOfVector2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "Conv_GeometryScriptSimplePolygonToArrayOfVector2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_Conv_GeometryScriptSimplePolygonToArrayOfVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18723,7 +18723,7 @@ void UGeometryScriptLibrary_SimplePolygonFunctions::ConvertSplineToPolygon(const
 	Parms.SamplingOptions = std::move(SamplingOptions);
 	Parms.DropAxis = DropAxis;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "ConvertSplineToPolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "ConvertSplineToPolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_ConvertSplineToPolygon, DropAxis)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18755,7 +18755,7 @@ double UGeometryScriptLibrary_SimplePolygonFunctions::GetPolygonArcLength(const 
 
 	Parms.Polygon = std::move(Polygon);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonArcLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonArcLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_GetPolygonArcLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18786,7 +18786,7 @@ double UGeometryScriptLibrary_SimplePolygonFunctions::GetPolygonArea(const struc
 
 	Parms.Polygon = std::move(Polygon);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_GetPolygonArea, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18817,7 +18817,7 @@ struct FBox2D UGeometryScriptLibrary_SimplePolygonFunctions::GetPolygonBounds(co
 
 	Parms.Polygon = std::move(Polygon);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonBounds"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonBounds", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_GetPolygonBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18851,7 +18851,7 @@ struct FVector2D UGeometryScriptLibrary_SimplePolygonFunctions::GetPolygonTangen
 	Parms.Polygon = std::move(Polygon);
 	Parms.VertexIndex = VertexIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonTangent"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonTangent", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_GetPolygonTangent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18888,7 +18888,7 @@ struct FVector2D UGeometryScriptLibrary_SimplePolygonFunctions::GetPolygonVertex
 	Parms.Polygon = std::move(Polygon);
 	Parms.VertexIndex = VertexIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_GetPolygonVertex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18922,7 +18922,7 @@ int32 UGeometryScriptLibrary_SimplePolygonFunctions::GetPolygonVertexCount(const
 
 	Parms.Polygon = std::move(Polygon);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonVertexCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "GetPolygonVertexCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_GetPolygonVertexCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18957,7 +18957,7 @@ void UGeometryScriptLibrary_SimplePolygonFunctions::SetPolygonVertex(struct FGeo
 	Parms.VertexIndex = VertexIndex;
 	Parms.Position = std::move(Position);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "SetPolygonVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SimplePolygonFunctions", "SetPolygonVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SimplePolygonFunctions_SetPolygonVertex, bPolygonIsEmpty)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18997,7 +18997,7 @@ int32 UGeometryScriptLibrary_PolygonListFunctions::AddPolygonToList(struct FGeom
 	Parms.HolePolygons = std::move(HolePolygons);
 	Parms.bFixHoleOrientations = bFixHoleOrientations;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "AddPolygonToList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "AddPolygonToList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_AddPolygonToList, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19031,7 +19031,7 @@ void UGeometryScriptLibrary_PolygonListFunctions::AppendPolygonList(struct FGeom
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonsToAppend = std::move(PolygonsToAppend);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "AppendPolygonList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "AppendPolygonList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_AppendPolygonList, PolygonsToAppend)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19062,7 +19062,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 
 	Parms.OuterPolygons = std::move(OuterPolygons);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonListFromSimplePolygons"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonListFromSimplePolygons", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_CreatePolygonListFromSimplePolygons, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19097,7 +19097,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.HolePolygons = std::move(HolePolygons);
 	Parms.bFixHoleOrientations = bFixHoleOrientations;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonListFromSinglePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonListFromSinglePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_CreatePolygonListFromSinglePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19135,7 +19135,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.Offset = Offset;
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonsFromOpenPolyPathsOffset"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonsFromOpenPolyPathsOffset", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_CreatePolygonsFromOpenPolyPathsOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19176,7 +19176,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.Offset = Offset;
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonsFromPathOffset"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "CreatePolygonsFromPathOffset", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_CreatePolygonsFromPathOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19213,7 +19213,7 @@ double UGeometryScriptLibrary_PolygonListFunctions::GetPolygonArea(const struct 
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonIndex = PolygonIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonArea, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19250,7 +19250,7 @@ struct FBox2D UGeometryScriptLibrary_PolygonListFunctions::GetPolygonBounds(cons
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonIndex = PolygonIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonBounds"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonBounds", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19284,7 +19284,7 @@ int32 UGeometryScriptLibrary_PolygonListFunctions::GetPolygonCount(const struct 
 
 	Parms.PolygonList = std::move(PolygonList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19318,7 +19318,7 @@ int32 UGeometryScriptLibrary_PolygonListFunctions::GetPolygonHoleCount(const str
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonIndex = PolygonIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonHoleCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonHoleCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonHoleCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19352,7 +19352,7 @@ double UGeometryScriptLibrary_PolygonListFunctions::GetPolygonListArea(const str
 
 	Parms.PolygonList = std::move(PolygonList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonListArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonListArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonListArea, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19383,7 +19383,7 @@ struct FBox2D UGeometryScriptLibrary_PolygonListFunctions::GetPolygonListBounds(
 
 	Parms.PolygonList = std::move(PolygonList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonListBounds"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonListBounds", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonListBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19421,7 +19421,7 @@ struct FVector2D UGeometryScriptLibrary_PolygonListFunctions::GetPolygonVertex(c
 	Parms.PolygonIndex = PolygonIndex;
 	Parms.HoleIndex = HoleIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonVertex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19460,7 +19460,7 @@ int32 UGeometryScriptLibrary_PolygonListFunctions::GetPolygonVertexCount(const s
 	Parms.PolygonIndex = PolygonIndex;
 	Parms.HoleIndex = HoleIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonVertexCount"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonVertexCount", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonVertexCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19499,7 +19499,7 @@ void UGeometryScriptLibrary_PolygonListFunctions::GetPolygonVertices(const struc
 	Parms.PolygonIndex = PolygonIndex;
 	Parms.HoleIndex = HoleIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonVertices"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetPolygonVertices", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetPolygonVertices, HoleIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19539,7 +19539,7 @@ struct FGeometryScriptSimplePolygon UGeometryScriptLibrary_PolygonListFunctions:
 	Parms.PolygonIndex = PolygonIndex;
 	Parms.HoleIndex = HoleIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetSimplePolygon"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "GetSimplePolygon", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_GetSimplePolygon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19575,7 +19575,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonsToSubtract = std::move(PolygonsToSubtract);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsDifference"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsDifference", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsDifference, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19608,7 +19608,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonsToExclusiveOr = std::move(PolygonsToExclusiveOr);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsExclusiveOr"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsExclusiveOr", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsExclusiveOr, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19641,7 +19641,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.PolygonsToIntersect = std::move(PolygonsToIntersect);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19679,7 +19679,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.Offset = Offset;
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsMorphologyClose"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsMorphologyClose", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsMorphologyClose, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19720,7 +19720,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.Offset = Offset;
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsMorphologyOpen"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsMorphologyOpen", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsMorphologyOpen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19761,7 +19761,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.Offset = Offset;
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsOffset"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsOffset", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19804,7 +19804,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.SecondOffset = SecondOffset;
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsOffsets"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsOffsets", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsOffsets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19840,7 +19840,7 @@ struct FGeometryScriptGeneralPolygonList UGeometryScriptLibrary_PolygonListFunct
 	Parms.PolygonList = std::move(PolygonList);
 	Parms.bCopyInputOnFailure = bCopyInputOnFailure;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsUnion"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolygonListFunctions", "PolygonsUnion", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolygonListFunctions_PolygonsUnion, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19877,7 +19877,7 @@ bool UGeometryScriptLibrary_VolumeTextureBakeFunctions::BakeSignedDistanceToVolu
 	Parms.DistanceSettings = std::move(DistanceSettings);
 	Parms.TextureSettings = std::move(TextureSettings);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VolumeTextureBakeFunctions", "BakeSignedDistanceToVolumeTexture"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VolumeTextureBakeFunctions", "BakeSignedDistanceToVolumeTexture", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VolumeTextureBakeFunctions_BakeSignedDistanceToVolumeTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19908,7 +19908,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::Conv_Ar
 
 	Parms.PathVertices = std::move(PathVertices);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_ArrayOfVector2DToGeometryScriptPolyPath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_ArrayOfVector2DToGeometryScriptPolyPath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_Conv_ArrayOfVector2DToGeometryScriptPolyPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19939,7 +19939,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::Conv_Ar
 
 	Parms.PathVertices = std::move(PathVertices);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_ArrayToGeometryScriptPolyPath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_ArrayToGeometryScriptPolyPath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_Conv_ArrayToGeometryScriptPolyPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19970,7 +19970,7 @@ TArray<struct FVector> UGeometryScriptLibrary_PolyPathFunctions::Conv_GeometrySc
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_GeometryScriptPolyPathToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_GeometryScriptPolyPathToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_Conv_GeometryScriptPolyPathToArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20001,7 +20001,7 @@ TArray<struct FVector2D> UGeometryScriptLibrary_PolyPathFunctions::Conv_Geometry
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_GeometryScriptPolyPathToArrayOfVector2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "Conv_GeometryScriptPolyPathToArrayOfVector2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_Conv_GeometryScriptPolyPathToArrayOfVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20032,7 +20032,7 @@ void UGeometryScriptLibrary_PolyPathFunctions::ConvertArrayOfVector2DToPolyPath(
 
 	Parms.VertexArray = std::move(VertexArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertArrayOfVector2DToPolyPath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertArrayOfVector2DToPolyPath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_ConvertArrayOfVector2DToPolyPath, PolyPath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20064,7 +20064,7 @@ void UGeometryScriptLibrary_PolyPathFunctions::ConvertArrayToPolyPath(const TArr
 
 	Parms.VertexArray = std::move(VertexArray);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertArrayToPolyPath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertArrayToPolyPath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_ConvertArrayToPolyPath, PolyPath)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20096,7 +20096,7 @@ void UGeometryScriptLibrary_PolyPathFunctions::ConvertPolyPathToArray(const stru
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertPolyPathToArray"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertPolyPathToArray", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_ConvertPolyPathToArray, VertexArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20128,7 +20128,7 @@ void UGeometryScriptLibrary_PolyPathFunctions::ConvertPolyPathToArrayOfVector2D(
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertPolyPathToArrayOfVector2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertPolyPathToArrayOfVector2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_ConvertPolyPathToArrayOfVector2D, VertexArray)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20162,7 +20162,7 @@ void UGeometryScriptLibrary_PolyPathFunctions::ConvertSplineToPolyPath(const cla
 	Parms.Spline = Spline;
 	Parms.SamplingOptions = std::move(SamplingOptions);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertSplineToPolyPath"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "ConvertSplineToPolyPath", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_ConvertSplineToPolyPath, SamplingOptions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20202,7 +20202,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::CreateA
 	Parms.StartAngle = StartAngle;
 	Parms.EndAngle = EndAngle;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateArcPath2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateArcPath2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_CreateArcPath2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20241,7 +20241,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::CreateA
 	Parms.StartAngle = StartAngle;
 	Parms.EndAngle = EndAngle;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateArcPath3D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateArcPath3D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_CreateArcPath3D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20276,7 +20276,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::CreateC
 	Parms.Radius = Radius;
 	Parms.NumPoints = NumPoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateCirclePath2D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateCirclePath2D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_CreateCirclePath2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20311,7 +20311,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::CreateC
 	Parms.Radius = Radius;
 	Parms.NumPoints = NumPoints;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateCirclePath3D"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "CreateCirclePath3D", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_CreateCirclePath3D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20344,7 +20344,7 @@ struct FGeometryScriptPolyPath UGeometryScriptLibrary_PolyPathFunctions::Flatten
 	Parms.PolyPath = std::move(PolyPath);
 	Parms.DropAxis = DropAxis;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "FlattenTo2DOnAxis"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "FlattenTo2DOnAxis", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_FlattenTo2DOnAxis, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20377,7 +20377,7 @@ int32 UGeometryScriptLibrary_PolyPathFunctions::GetNearestVertexIndex(const stru
 	Parms.PolyPath = std::move(PolyPath);
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetNearestVertexIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetNearestVertexIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_GetNearestVertexIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20408,7 +20408,7 @@ double UGeometryScriptLibrary_PolyPathFunctions::GetPolyPathArcLength(const stru
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathArcLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathArcLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_GetPolyPathArcLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20439,7 +20439,7 @@ int32 UGeometryScriptLibrary_PolyPathFunctions::GetPolyPathLastIndex(const struc
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathLastIndex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathLastIndex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_GetPolyPathLastIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20470,7 +20470,7 @@ int32 UGeometryScriptLibrary_PolyPathFunctions::GetPolyPathNumVertices(const str
 
 	Parms.PolyPath = std::move(PolyPath);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathNumVertices"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathNumVertices", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_GetPolyPathNumVertices, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20504,7 +20504,7 @@ struct FVector UGeometryScriptLibrary_PolyPathFunctions::GetPolyPathTangent(cons
 	Parms.PolyPath = std::move(PolyPath);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathTangent"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathTangent", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_GetPolyPathTangent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20541,7 +20541,7 @@ struct FVector UGeometryScriptLibrary_PolyPathFunctions::GetPolyPathVertex(const
 	Parms.PolyPath = std::move(PolyPath);
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathVertex"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "GetPolyPathVertex", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_GetPolyPathVertex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20583,7 +20583,7 @@ bool UGeometryScriptLibrary_PolyPathFunctions::SampleSplineToTransforms(const cl
 	Parms.RelativeTransform = std::move(RelativeTransform);
 	Parms.bIncludeScale = bIncludeScale;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "SampleSplineToTransforms"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_PolyPathFunctions", "SampleSplineToTransforms", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_PolyPathFunctions_SampleSplineToTransforms, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20632,7 +20632,7 @@ class UDynamicMesh* UGeometryScriptLibrary_SceneUtilityFunctions::CopyCollisionM
 	Parms.SphereResolution = SphereResolution;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "CopyCollisionMeshesFromObject"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "CopyCollisionMeshesFromObject", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SceneUtilityFunctions_CopyCollisionMeshesFromObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20679,7 +20679,7 @@ class UDynamicMesh* UGeometryScriptLibrary_SceneUtilityFunctions::CopyMeshFromCo
 	Parms.bTransformToWorld = bTransformToWorld;
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "CopyMeshFromComponent"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "CopyMeshFromComponent", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SceneUtilityFunctions_CopyMeshFromComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20713,7 +20713,7 @@ class UDynamicMeshPool* UGeometryScriptLibrary_SceneUtilityFunctions::CreateDyna
 
 	Params::GeometryScriptLibrary_SceneUtilityFunctions_CreateDynamicMeshPool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "CreateDynamicMeshPool"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "CreateDynamicMeshPool", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SceneUtilityFunctions_CreateDynamicMeshPool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20759,7 +20759,7 @@ void UGeometryScriptLibrary_SceneUtilityFunctions::DetermineMeshOcclusion(const 
 	Parms.OcclusionOptions = std::move(OcclusionOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "DetermineMeshOcclusion"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "DetermineMeshOcclusion", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SceneUtilityFunctions_DetermineMeshOcclusion, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20797,7 +20797,7 @@ void UGeometryScriptLibrary_SceneUtilityFunctions::SetComponentMaterialList(clas
 	Parms.MaterialList = std::move(MaterialList);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "SetComponentMaterialList"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_SceneUtilityFunctions", "SetComponentMaterialList", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_SceneUtilityFunctions_SetComponentMaterialList, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20828,7 +20828,7 @@ struct FPlane UGeometryScriptLibrary_TransformFunctions::GetTransformAxisPlane(c
 	Parms.Transform = std::move(Transform);
 	Parms.Axis = Axis;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "GetTransformAxisPlane"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "GetTransformAxisPlane", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TransformFunctions_GetTransformAxisPlane, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20861,7 +20861,7 @@ struct FRay UGeometryScriptLibrary_TransformFunctions::GetTransformAxisRay(const
 	Parms.Transform = std::move(Transform);
 	Parms.Axis = Axis;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "GetTransformAxisRay"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "GetTransformAxisRay", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TransformFunctions_GetTransformAxisRay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20894,7 +20894,7 @@ struct FVector UGeometryScriptLibrary_TransformFunctions::GetTransformAxisVector
 	Parms.Transform = std::move(Transform);
 	Parms.Axis = Axis;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "GetTransformAxisVector"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "GetTransformAxisVector", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TransformFunctions_GetTransformAxisVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20931,7 +20931,7 @@ struct FTransform UGeometryScriptLibrary_TransformFunctions::MakeTransformFromAx
 	Parms.TangentAxis = std::move(TangentAxis);
 	Parms.bTangentIsX = bTangentIsX;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "MakeTransformFromAxes"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "MakeTransformFromAxes", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TransformFunctions_MakeTransformFromAxes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20964,7 +20964,7 @@ struct FTransform UGeometryScriptLibrary_TransformFunctions::MakeTransformFromZA
 	Parms.Location = std::move(Location);
 	Parms.ZAxis = std::move(ZAxis);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "MakeTransformFromZAxis"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TransformFunctions", "MakeTransformFromZAxis", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TransformFunctions_MakeTransformFromZAxis, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20998,7 +20998,7 @@ struct FBox UGeometryScriptLibrary_BoxFunctions::FindBoxBoxIntersection(const st
 	Parms.Box1 = std::move(Box1);
 	Parms.Box2 = std::move(Box2);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "FindBoxBoxIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "FindBoxBoxIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_FindBoxBoxIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21035,7 +21035,7 @@ struct FVector UGeometryScriptLibrary_BoxFunctions::FindClosestPointOnBox(const 
 	Parms.Box = std::move(Box);
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "FindClosestPointOnBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "FindClosestPointOnBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_FindClosestPointOnBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21071,7 +21071,7 @@ double UGeometryScriptLibrary_BoxFunctions::GetBoxBoxDistance(const struct FBox&
 	Parms.Box1 = std::move(Box1);
 	Parms.Box2 = std::move(Box2);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxBoxDistance"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxBoxDistance", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetBoxBoxDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21103,7 +21103,7 @@ void UGeometryScriptLibrary_BoxFunctions::GetBoxCenterSize(const struct FBox& Bo
 
 	Parms.Box = std::move(Box);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxCenterSize"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxCenterSize", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetBoxCenterSize, Dimensions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21140,7 +21140,7 @@ struct FVector UGeometryScriptLibrary_BoxFunctions::GetBoxCorner(const struct FB
 	Parms.Box = std::move(Box);
 	Parms.CornerIndex = CornerIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxCorner"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxCorner", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetBoxCorner, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21174,7 +21174,7 @@ struct FVector UGeometryScriptLibrary_BoxFunctions::GetBoxFaceCenter(const struc
 	Parms.Box = std::move(Box);
 	Parms.FaceIndex = FaceIndex;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxFaceCenter"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxFaceCenter", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetBoxFaceCenter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21210,7 +21210,7 @@ double UGeometryScriptLibrary_BoxFunctions::GetBoxPointDistance(const struct FBo
 	Parms.Box = std::move(Box);
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxPointDistance"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxPointDistance", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetBoxPointDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21242,7 +21242,7 @@ void UGeometryScriptLibrary_BoxFunctions::GetBoxVolumeArea(const struct FBox& Bo
 
 	Parms.Box = std::move(Box);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxVolumeArea"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetBoxVolumeArea", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetBoxVolumeArea, SurfaceArea)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21279,7 +21279,7 @@ struct FBox UGeometryScriptLibrary_BoxFunctions::GetExpandedBox(const struct FBo
 	Parms.Box = std::move(Box);
 	Parms.ExpandBy = std::move(ExpandBy);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetExpandedBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetExpandedBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetExpandedBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21312,7 +21312,7 @@ struct FBox UGeometryScriptLibrary_BoxFunctions::GetTransformedBox(const struct 
 	Parms.Box = std::move(Box);
 	Parms.Transform = std::move(Transform);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetTransformedBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "GetTransformedBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_GetTransformedBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21345,7 +21345,7 @@ struct FBox UGeometryScriptLibrary_BoxFunctions::MakeBoxFromCenterExtents(const 
 	Parms.Center = std::move(Center);
 	Parms.Extents = std::move(Extents);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "MakeBoxFromCenterExtents"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "MakeBoxFromCenterExtents", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_MakeBoxFromCenterExtents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21378,7 +21378,7 @@ struct FBox UGeometryScriptLibrary_BoxFunctions::MakeBoxFromCenterSize(const str
 	Parms.Center = std::move(Center);
 	Parms.Dimensions = std::move(Dimensions);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "MakeBoxFromCenterSize"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "MakeBoxFromCenterSize", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_MakeBoxFromCenterSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21411,7 +21411,7 @@ bool UGeometryScriptLibrary_BoxFunctions::TestBoxBoxIntersection(const struct FB
 	Parms.Box1 = std::move(Box1);
 	Parms.Box2 = std::move(Box2);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "TestBoxBoxIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "TestBoxBoxIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_TestBoxBoxIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21446,7 +21446,7 @@ bool UGeometryScriptLibrary_BoxFunctions::TestBoxSphereIntersection(const struct
 	Parms.SphereCenter = std::move(SphereCenter);
 	Parms.SphereRadius = SphereRadius;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "TestBoxSphereIntersection"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "TestBoxSphereIntersection", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_TestBoxSphereIntersection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21481,7 +21481,7 @@ bool UGeometryScriptLibrary_BoxFunctions::TestPointInsideBox(const struct FBox& 
 	Parms.Point = std::move(Point);
 	Parms.bConsiderOnBoxAsInside = bConsiderOnBoxAsInside;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "TestPointInsideBox"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_BoxFunctions", "TestPointInsideBox", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_BoxFunctions_TestPointInsideBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21518,7 +21518,7 @@ void UGeometryScriptLibrary_TextureMapFunctions::SampleTexture2DAtUVPositions(co
 	Parms.SampleOptions = std::move(SampleOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TextureMapFunctions", "SampleTexture2DAtUVPositions"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TextureMapFunctions", "SampleTexture2DAtUVPositions", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TextureMapFunctions_SampleTexture2DAtUVPositions, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21556,7 +21556,7 @@ void UGeometryScriptLibrary_TextureMapFunctions::SampleTextureRenderTarget2DAtUV
 	Parms.SampleOptions = std::move(SampleOptions);
 	Parms.Debug = Debug;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TextureMapFunctions", "SampleTextureRenderTarget2DAtUVPositions"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_TextureMapFunctions", "SampleTextureRenderTarget2DAtUVPositions", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_TextureMapFunctions_SampleTextureRenderTarget2DAtUVPositions, Debug)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21590,7 +21590,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Con
 	Parms.Constant = Constant;
 	Parms.ScalarList = std::move(ScalarList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantScalarMultiply"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantScalarMultiply", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ConstantScalarMultiply, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21622,7 +21622,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::ConstantScalarMultiplyInPlace(d
 	Parms.Constant = Constant;
 	Parms.ScalarList = std::move(ScalarList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantScalarMultiplyInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantScalarMultiplyInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ConstantScalarMultiplyInPlace, ScalarList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21655,7 +21655,7 @@ struct FGeometryScriptVectorList UGeometryScriptLibrary_VectorMathFunctions::Con
 	Parms.Constant = Constant;
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantVectorMultiply"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantVectorMultiply", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ConstantVectorMultiply, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21687,7 +21687,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::ConstantVectorMultiplyInPlace(d
 	Parms.Constant = Constant;
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantVectorMultiplyInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ConstantVectorMultiplyInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ConstantVectorMultiplyInPlace, VectorList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21724,7 +21724,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Sca
 	Parms.ConstantA = ConstantA;
 	Parms.ConstantB = ConstantB;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarBlend"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarBlend", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarBlend, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21760,7 +21760,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::ScalarBlendInPlace(const struct
 	Parms.ConstantA = ConstantA;
 	Parms.ConstantB = ConstantB;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarBlendInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarBlendInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarBlendInPlace, ConstantB)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21797,7 +21797,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Sca
 	Parms.SetOnFailure = SetOnFailure;
 	Parms.Epsilon = Epsilon;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarInvert"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarInvert", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarInvert, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21833,7 +21833,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::ScalarInvertInPlace(struct FGeo
 	Parms.SetOnFailure = SetOnFailure;
 	Parms.Epsilon = Epsilon;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarInvertInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarInvertInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarInvertInPlace, Epsilon)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21868,7 +21868,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Sca
 	Parms.ScalarListB = std::move(ScalarListB);
 	Parms.ConstantMultiplier = ConstantMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarMultiply"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarMultiply", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarMultiply, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21902,7 +21902,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::ScalarMultiplyInPlace(const str
 	Parms.ScalarListB = std::move(ScalarListB);
 	Parms.ConstantMultiplier = ConstantMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarMultiplyInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarMultiplyInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarMultiplyInPlace, ConstantMultiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21937,7 +21937,7 @@ struct FGeometryScriptVectorList UGeometryScriptLibrary_VectorMathFunctions::Sca
 	Parms.VectorList = std::move(VectorList);
 	Parms.ScalarMultiplier = ScalarMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarVectorMultiply"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarVectorMultiply", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarVectorMultiply, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21971,7 +21971,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::ScalarVectorMultiplyInPlace(con
 	Parms.VectorList = std::move(VectorList);
 	Parms.ScalarMultiplier = ScalarMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarVectorMultiplyInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "ScalarVectorMultiplyInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_ScalarVectorMultiplyInPlace, ScalarMultiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22008,7 +22008,7 @@ struct FGeometryScriptVectorList UGeometryScriptLibrary_VectorMathFunctions::Vec
 	Parms.ConstantA = ConstantA;
 	Parms.ConstantB = ConstantB;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorBlend"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorBlend", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorBlend, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22044,7 +22044,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::VectorBlendInPlace(const struct
 	Parms.ConstantA = ConstantA;
 	Parms.ConstantB = ConstantB;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorBlendInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorBlendInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorBlendInPlace, ConstantB)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22077,7 +22077,7 @@ struct FGeometryScriptVectorList UGeometryScriptLibrary_VectorMathFunctions::Vec
 	Parms.VectorListA = std::move(VectorListA);
 	Parms.VectorListB = std::move(VectorListB);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorCross"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorCross", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorCross, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22110,7 +22110,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Vec
 	Parms.VectorListA = std::move(VectorListA);
 	Parms.VectorListB = std::move(VectorListB);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorDot"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorDot", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorDot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22144,7 +22144,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::VectorInverseTransformInPlace(s
 	Parms.Transform = std::move(Transform);
 	Parms.bAsPosition = bAsPosition;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorInverseTransformInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorInverseTransformInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorInverseTransformInPlace, bAsPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22175,7 +22175,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Vec
 
 	Parms.VectorList = std::move(VectorList);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorLength"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorLength", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22207,7 +22207,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::VectorNormalizeInPlace(struct F
 	Parms.VectorList = std::move(VectorList);
 	Parms.SetOnFailure = std::move(SetOnFailure);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorNormalizeInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorNormalizeInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorNormalizeInPlace, SetOnFailure)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22239,7 +22239,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::VectorPlaneProjectInPlace(struc
 	Parms.VectorList = std::move(VectorList);
 	Parms.Plane = std::move(Plane);
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorPlaneProjectInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorPlaneProjectInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorPlaneProjectInPlace, Plane)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22276,7 +22276,7 @@ struct FGeometryScriptScalarList UGeometryScriptLibrary_VectorMathFunctions::Vec
 	Parms.ConstantY = ConstantY;
 	Parms.ConstantZ = ConstantZ;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorToScalar"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorToScalar", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorToScalar, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22310,7 +22310,7 @@ void UGeometryScriptLibrary_VectorMathFunctions::VectorTransformInPlace(struct F
 	Parms.Transform = std::move(Transform);
 	Parms.bAsPosition = bAsPosition;
 
-	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorTransformInPlace"))
+	if (InSDKUtils::CanCall(Func, "GeometryScriptLibrary_VectorMathFunctions", "VectorTransformInPlace", SDK_PARMS_SIZE(Params::GeometryScriptLibrary_VectorMathFunctions_VectorTransformInPlace, bAsPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

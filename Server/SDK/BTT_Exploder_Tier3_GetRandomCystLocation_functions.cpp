@@ -32,7 +32,7 @@ void UBTT_Exploder_Tier3_GetRandomCystLocation_C::ReceiveExecuteAI(class AAICont
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_GetRandomCystLocation_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_GetRandomCystLocation_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_GetRandomCystLocation_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_Exploder_Tier3_GetRandomCystLocation_C::ExecuteUbergraph_BTT_Exploder_
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_GetRandomCystLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_GetRandomCystLocation"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_GetRandomCystLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_GetRandomCystLocation", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_GetRandomCystLocation_C_ExecuteUbergraph_BTT_Exploder_Tier3_GetRandomCystLocation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

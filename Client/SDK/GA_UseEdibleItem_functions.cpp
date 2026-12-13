@@ -37,7 +37,7 @@ void UGA_UseEdibleItem_C::clamp(double ValueChange, const struct FGameplayAttrib
 	Parms.AttributeMax = std::move(AttributeMax);
 	Parms.AttibuteCurrent = std::move(AttibuteCurrent);
 
-	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "clamp"))
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "clamp", SDK_PARMS_SIZE(Params::GA_UseEdibleItem_C_clamp, EndValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -61,7 +61,7 @@ void UGA_UseEdibleItem_C::ExecuteUbergraph_GA_UseEdibleItem(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "ExecuteUbergraph_GA_UseEdibleItem"))
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "ExecuteUbergraph_GA_UseEdibleItem", SDK_PARMS_SIZE(Params::GA_UseEdibleItem_C_ExecuteUbergraph_GA_UseEdibleItem, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -83,7 +83,7 @@ void UGA_UseEdibleItem_C::GetAttributeValues(const struct FGameplayAttribute& At
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "GetAttributeValues"))
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "GetAttributeValues", SDK_PARMS_SIZE(Params::GA_UseEdibleItem_C_GetAttributeValues, CurrentValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -110,7 +110,7 @@ void UGA_UseEdibleItem_C::IsAttributeFull(const struct FGameplayAttribute& Attri
 	Parms.Attribute = std::move(Attribute);
 	Parms.AttributeMaxVal = AttributeMaxVal;
 
-	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "IsAttributeFull"))
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "IsAttributeFull", SDK_PARMS_SIZE(Params::GA_UseEdibleItem_C_IsAttributeFull, IsFull)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -134,7 +134,7 @@ void UGA_UseEdibleItem_C::K2_ActivateAbilityFromEvent(const struct FGameplayEven
 
 	Parms.EventData = std::move(EventData);
 
-	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "K2_ActivateAbilityFromEvent"))
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "K2_ActivateAbilityFromEvent", SDK_PARMS_SIZE(Params::GA_UseEdibleItem_C_K2_ActivateAbilityFromEvent, EventData)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -155,7 +155,7 @@ void UGA_UseEdibleItem_C::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "K2_OnEndAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "K2_OnEndAbility", SDK_PARMS_SIZE(Params::GA_UseEdibleItem_C_K2_OnEndAbility, bWasCancelled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

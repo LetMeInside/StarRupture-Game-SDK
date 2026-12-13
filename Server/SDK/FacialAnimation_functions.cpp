@@ -28,7 +28,7 @@ class FName UAudioCurveSourceComponent::GetBindingName() const
 
 	Params::CurveSourceInterface_GetBindingName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetBindingName"))
+	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetBindingName", SDK_PARMS_SIZE(Params::CurveSourceInterface_GetBindingName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ void UAudioCurveSourceComponent::GetCurves(TArray<struct FNamedCurveValue>* OutV
 
 	Params::CurveSourceInterface_GetCurves Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetCurves"))
+	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetCurves", SDK_PARMS_SIZE(Params::CurveSourceInterface_GetCurves, OutValues)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -84,7 +84,7 @@ float UAudioCurveSourceComponent::GetCurveValue(class FName CurveName) const
 
 	Parms.CurveName = CurveName;
 
-	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetCurveValue"))
+	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetCurveValue", SDK_PARMS_SIZE(Params::CurveSourceInterface_GetCurveValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

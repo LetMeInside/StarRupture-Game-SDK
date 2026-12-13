@@ -37,7 +37,7 @@ bool UBP_AnimNotifyState_SetVisibilityBasedUpdateRate_C::Received_NotifyBegin(cl
 	Parms.TotalDuration = TotalDuration;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetVisibilityBasedUpdateRate_C", "Received_NotifyBegin"))
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetVisibilityBasedUpdateRate_C", "Received_NotifyBegin", SDK_PARMS_SIZE(Params::BP_AnimNotifyState_SetVisibilityBasedUpdateRate_C_Received_NotifyBegin, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ bool UBP_AnimNotifyState_SetVisibilityBasedUpdateRate_C::Received_NotifyEnd(clas
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetVisibilityBasedUpdateRate_C", "Received_NotifyEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetVisibilityBasedUpdateRate_C", "Received_NotifyEnd", SDK_PARMS_SIZE(Params::BP_AnimNotifyState_SetVisibilityBasedUpdateRate_C_Received_NotifyEnd, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

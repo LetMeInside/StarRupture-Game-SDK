@@ -32,7 +32,7 @@ void ABP_WaveFreezer_C::Get_Meshes(class USceneComponent* Static, class USceneCo
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_WaveFreezer_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_WaveFreezer_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_WaveFreezer_C_Get_Meshes, Animated)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -52,7 +52,7 @@ void ABP_WaveFreezer_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArra
 
 	Params::BP_WaveFreezer_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WaveFreezer_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_WaveFreezer_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_WaveFreezer_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -28,7 +28,7 @@ void ABP_BaseAI_C::CanChangeEyeColor(bool* Result)
 
 	Params::BP_BaseAI_C_CanChangeEyeColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "CanChangeEyeColor"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "CanChangeEyeColor", SDK_PARMS_SIZE(Params::BP_BaseAI_C_CanChangeEyeColor, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -52,7 +52,7 @@ void ABP_BaseAI_C::ExecuteUbergraph_BP_BaseAI(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "ExecuteUbergraph_BP_BaseAI"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "ExecuteUbergraph_BP_BaseAI", SDK_PARMS_SIZE(Params::BP_BaseAI_C_ExecuteUbergraph_BP_BaseAI, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -71,7 +71,7 @@ void ABP_BaseAI_C::GetNiagaraEyeSystem(class UNiagaraComponent** NewParam)
 
 	Params::BP_BaseAI_C_GetNiagaraEyeSystem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "GetNiagaraEyeSystem"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "GetNiagaraEyeSystem", SDK_PARMS_SIZE(Params::BP_BaseAI_C_GetNiagaraEyeSystem, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -97,7 +97,7 @@ void ABP_BaseAI_C::NotifyAggroTargetChanged(bool bHasAggroTarget, bool bSetAggro
 	Parms.bHasAggroTarget = bHasAggroTarget;
 	Parms.bSetAggroFlare = bSetAggroFlare;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "NotifyAggroTargetChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "NotifyAggroTargetChanged", SDK_PARMS_SIZE(Params::BP_BaseAI_C_NotifyAggroTargetChanged, bSetAggroFlare)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -116,7 +116,7 @@ bool ABP_BaseAI_C::NotifyNearbyPlayerCharactersAboutSpawn()
 
 	Params::BP_BaseAI_C_NotifyNearbyPlayerCharactersAboutSpawn Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "NotifyNearbyPlayerCharactersAboutSpawn"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "NotifyNearbyPlayerCharactersAboutSpawn", SDK_PARMS_SIZE(Params::BP_BaseAI_C_NotifyNearbyPlayerCharactersAboutSpawn, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -141,7 +141,7 @@ void ABP_BaseAI_C::OnAiDied(const struct FHitResult& HitResult, const struct FGa
 	Parms.HitResult = std::move(HitResult);
 	Parms.KillingDamageTag = std::move(KillingDamageTag);
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnAiDied"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnAiDied", SDK_PARMS_SIZE(Params::BP_BaseAI_C_OnAiDied, KillingDamageTag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -166,7 +166,7 @@ void ABP_BaseAI_C::OnDamage(class AActor* Actor, const struct FHitResult& HitRes
 	Parms.HitResult = std::move(HitResult);
 	Parms.InDamage = InDamage;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnDamage"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnDamage", SDK_PARMS_SIZE(Params::BP_BaseAI_C_OnDamage, InDamage)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -181,7 +181,7 @@ void ABP_BaseAI_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnEnterActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnEnterActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -196,7 +196,7 @@ void ABP_BaseAI_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnExitActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnExitActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -217,7 +217,7 @@ void ABP_BaseAI_C::OnEyeStateColorGradientChanged(float NewGetEyeStateColorGradi
 
 	Parms.NewGetEyeStateColorGradientCoord = NewGetEyeStateColorGradientCoord;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnEyeStateColorGradientChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnEyeStateColorGradientChanged", SDK_PARMS_SIZE(Params::BP_BaseAI_C_OnEyeStateColorGradientChanged, NewGetEyeStateColorGradientCoord)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -232,7 +232,7 @@ void ABP_BaseAI_C::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnPrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnPrepareForGame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -247,7 +247,7 @@ void ABP_BaseAI_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnPrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "OnPrepareForPooling", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -268,7 +268,7 @@ void ABP_BaseAI_C::PostSetupPooledActorData(bool bNewIsInPool)
 
 	Parms.bNewIsInPool = bNewIsInPool;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "PostSetupPooledActorData"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "PostSetupPooledActorData", SDK_PARMS_SIZE(Params::BP_BaseAI_C_PostSetupPooledActorData, bNewIsInPool)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -283,7 +283,7 @@ void ABP_BaseAI_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -298,7 +298,7 @@ void ABP_BaseAI_C::SetAggroFlare()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetAggroFlare", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetAggroFlare"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetAggroFlare", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -313,7 +313,7 @@ void ABP_BaseAI_C::SetBoostFlare()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBoostFlare", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetBoostFlare"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetBoostFlare", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -334,7 +334,7 @@ void ABP_BaseAI_C::SetIsAggroEyeColor(bool NewIsAggro)
 
 	Parms.NewIsAggro = NewIsAggro;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetIsAggroEyeColor"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetIsAggroEyeColor", SDK_PARMS_SIZE(Params::BP_BaseAI_C_SetIsAggroEyeColor, NewIsAggro)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -355,7 +355,7 @@ void ABP_BaseAI_C::SetIsBoostedEyeColor(bool NewIsBoosted)
 
 	Parms.NewIsBoosted = NewIsBoosted;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetIsBoostedEyeColor"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetIsBoostedEyeColor", SDK_PARMS_SIZE(Params::BP_BaseAI_C_SetIsBoostedEyeColor, NewIsBoosted)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -376,7 +376,7 @@ void ABP_BaseAI_C::SetIsJumpEyeBehaviour(bool NewIsJumpEyeBehaviour)
 
 	Parms.NewIsJumpEyeBehaviour = NewIsJumpEyeBehaviour;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetIsJumpEyeBehaviour"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "SetIsJumpEyeBehaviour", SDK_PARMS_SIZE(Params::BP_BaseAI_C_SetIsJumpEyeBehaviour, NewIsJumpEyeBehaviour)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -395,7 +395,7 @@ struct FColor ABP_BaseAI_C::GetIdleEyeColor() const
 
 	Params::BP_BaseAI_C_GetIdleEyeColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "GetIdleEyeColor"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseAI_C", "GetIdleEyeColor", SDK_PARMS_SIZE(Params::BP_BaseAI_C_GetIdleEyeColor, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

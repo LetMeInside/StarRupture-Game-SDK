@@ -30,7 +30,7 @@ void ABP_DroneVerticalConnector_C::OnTierSet(int32 NewTier_OnTierSet)
 
 	Parms.NewTier_OnTierSet = NewTier_OnTierSet;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_C", "OnTierSet"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_C", "OnTierSet", SDK_PARMS_SIZE(Params::BP_DroneVerticalConnector_C_OnTierSet, NewTier_OnTierSet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_DroneVerticalConnector_C::ExecuteUbergraph_BP_DroneVerticalConnector(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_C", "ExecuteUbergraph_BP_DroneVerticalConnector"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_C", "ExecuteUbergraph_BP_DroneVerticalConnector", SDK_PARMS_SIZE(Params::BP_DroneVerticalConnector_C_ExecuteUbergraph_BP_DroneVerticalConnector, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

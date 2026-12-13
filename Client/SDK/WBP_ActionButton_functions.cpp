@@ -30,7 +30,7 @@ void UWBP_ActionButton_C::BndEvt__WBP_ActionButton_InputActionWidget_K2Node_Comp
 
 	Parms.bUsingGamepad = bUsingGamepad;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "BndEvt__WBP_ActionButton_InputActionWidget_K2Node_ComponentBoundEvent_2_OnInputMethodChanged__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "BndEvt__WBP_ActionButton_InputActionWidget_K2Node_ComponentBoundEvent_2_OnInputMethodChanged__DelegateSignature", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_BndEvt__WBP_ActionButton_InputActionWidget_K2Node_ComponentBoundEvent_2_OnInputMethodChanged__DelegateSignature, bUsingGamepad)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_ActionButton_C::BndEvt__WBP_ActionButton_OverlayButton_K2Node_Componen
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_ActionButton_C::BndEvt__WBP_ActionButton_OverlayButton_K2Node_Componen
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void UWBP_ActionButton_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void UWBP_ActionButton_C::ExecuteUbergraph_WBP_ActionButton(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "ExecuteUbergraph_WBP_ActionButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "ExecuteUbergraph_WBP_ActionButton", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_ExecuteUbergraph_WBP_ActionButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -115,7 +115,7 @@ void UWBP_ActionButton_C::GetHeightSize(double* Height)
 
 	Params::WBP_ActionButton_C_GetHeightSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "GetHeightSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "GetHeightSize", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_GetHeightSize, Height)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -139,7 +139,7 @@ void UWBP_ActionButton_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "PreConstruct"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "PreConstruct", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_PreConstruct, IsDesignTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -160,7 +160,7 @@ void UWBP_ActionButton_C::SetActionNamePadding(bool bSet)
 
 	Parms.bSet = bSet;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetActionNamePadding"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetActionNamePadding", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetActionNamePadding, bSet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -181,7 +181,7 @@ void UWBP_ActionButton_C::SetAlignment(EHorizontalAlignment Alignment)
 
 	Parms.Alignment = Alignment;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetAlignment"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetAlignment", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetAlignment, Alignment)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -202,7 +202,7 @@ void UWBP_ActionButton_C::SetAndApplayUseStyleColorsForText(bool InUseStyleColor
 
 	Parms.InUseStyleColorsForText = InUseStyleColorsForText;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetAndApplayUseStyleColorsForText"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetAndApplayUseStyleColorsForText", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetAndApplayUseStyleColorsForText, InUseStyleColorsForText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -223,7 +223,7 @@ void UWBP_ActionButton_C::SetButtonEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetButtonEnabled"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetButtonEnabled", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetButtonEnabled, bEnabled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -244,7 +244,7 @@ void UWBP_ActionButton_C::SetColors(const class UCrCommonUIColorsDevSettings* Se
 
 	Parms.Settings = Settings;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetColors", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetColors, Settings)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -265,7 +265,7 @@ void UWBP_ActionButton_C::SetDefault(bool bInDefault)
 
 	Parms.bInDefault = bInDefault;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetDefault"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetDefault", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetDefault, bInDefault)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -288,7 +288,7 @@ void UWBP_ActionButton_C::SetFontSize(int32 FontSize, bool BoldFont)
 	Parms.FontSize = FontSize;
 	Parms.BoldFont = BoldFont;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetFontSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetFontSize", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetFontSize, BoldFont)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -311,7 +311,7 @@ void UWBP_ActionButton_C::SetSize(int32 Width, int32 Height)
 	Parms.Width = Width;
 	Parms.Height = Height;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetSize", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetSize, Height)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -332,7 +332,7 @@ void UWBP_ActionButton_C::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetText"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetText", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetText, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -353,7 +353,7 @@ void UWBP_ActionButton_C::SetTextMaxWidth(int32 Size)
 
 	Parms.Size = Size;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetTextMaxWidth"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetTextMaxWidth", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetTextMaxWidth, Size)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -380,7 +380,7 @@ void UWBP_ActionButton_C::SetTextStyle(int32 FontSize, bool ToUpper, bool BlackF
 	Parms.BlackFont = BlackFont;
 	Parms.FontColor = std::move(FontColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetTextStyle"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButton_C", "SetTextStyle", SDK_PARMS_SIZE(Params::WBP_ActionButton_C_SetTextStyle, FontColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

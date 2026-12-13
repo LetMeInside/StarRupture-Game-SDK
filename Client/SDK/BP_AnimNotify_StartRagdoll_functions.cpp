@@ -35,7 +35,7 @@ bool UBP_AnimNotify_StartRagdoll_C::Received_Notify(class USkeletalMeshComponent
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_StartRagdoll_C", "Received_Notify"))
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_StartRagdoll_C", "Received_Notify", SDK_PARMS_SIZE(Params::BP_AnimNotify_StartRagdoll_C_Received_Notify, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

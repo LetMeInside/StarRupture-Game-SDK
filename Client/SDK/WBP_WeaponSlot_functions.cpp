@@ -30,7 +30,7 @@ void UWBP_WeaponSlot_C::ExecuteUbergraph_WBP_WeaponSlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "ExecuteUbergraph_WBP_WeaponSlot"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "ExecuteUbergraph_WBP_WeaponSlot", SDK_PARMS_SIZE(Params::WBP_WeaponSlot_C_ExecuteUbergraph_WBP_WeaponSlot, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ class UWidget* UWBP_WeaponSlot_C::Get_ModsBox_ToolTipWidget_0()
 
 	Params::WBP_WeaponSlot_C_Get_ModsBox_ToolTipWidget_0 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "Get_ModsBox_ToolTipWidget_0"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "Get_ModsBox_ToolTipWidget_0", SDK_PARMS_SIZE(Params::WBP_WeaponSlot_C_Get_ModsBox_ToolTipWidget_0, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ class UWidget* UWBP_WeaponSlot_C::GetTooltipWidget()
 
 	Params::WBP_WeaponSlot_C_GetTooltipWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "GetTooltipWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "GetTooltipWidget", SDK_PARMS_SIZE(Params::WBP_WeaponSlot_C_GetTooltipWidget, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UWBP_WeaponSlot_C::SetEmptySlot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptySlot", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetEmptySlot"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetEmptySlot", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -108,7 +108,7 @@ void UWBP_WeaponSlot_C::SetIcon(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetIcon", SDK_PARMS_SIZE(Params::WBP_WeaponSlot_C_SetIcon, InBrush)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void UWBP_WeaponSlot_C::SetTitle(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetTitle"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetTitle", SDK_PARMS_SIZE(Params::WBP_WeaponSlot_C_SetTitle, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

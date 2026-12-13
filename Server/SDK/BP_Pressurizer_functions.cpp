@@ -24,7 +24,7 @@ void ABP_Pressurizer_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Pressurizer_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildi
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Pressurizer_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Pressurizer_C::ExecuteUbergraph_BP_Pressurizer(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "ExecuteUbergraph_BP_Pressurizer"))
+	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "ExecuteUbergraph_BP_Pressurizer", SDK_PARMS_SIZE(Params::BP_Pressurizer_C_ExecuteUbergraph_BP_Pressurizer, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -90,7 +90,7 @@ void ABP_Pressurizer_C::Get_Meshes(class USceneComponent* Static, class USceneCo
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Pressurizer_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_Pressurizer_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

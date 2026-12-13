@@ -30,7 +30,7 @@ void UGE_CamEffect_ShieldRegeneration_C::ExecuteUbergraph_GE_CamEffect_ShieldReg
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldRegeneration_C", "ExecuteUbergraph_GE_CamEffect_ShieldRegeneration"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldRegeneration_C", "ExecuteUbergraph_GE_CamEffect_ShieldRegeneration", SDK_PARMS_SIZE(Params::GE_CamEffect_ShieldRegeneration_C_ExecuteUbergraph_GE_CamEffect_ShieldRegeneration, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_ShieldRegeneration_C::OnAttributeChanged_F433B1354457CB414D11
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldRegeneration_C", "OnAttributeChanged_F433B1354457CB414D118FA27A98B923"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldRegeneration_C", "OnAttributeChanged_F433B1354457CB414D118FA27A98B923", SDK_PARMS_SIZE(Params::GE_CamEffect_ShieldRegeneration_C_OnAttributeChanged_F433B1354457CB414D118FA27A98B923, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_ShieldRegeneration_C::OnInitialized(class UAbilitySystemCompo
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldRegeneration_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_ShieldRegeneration_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_ShieldRegeneration_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

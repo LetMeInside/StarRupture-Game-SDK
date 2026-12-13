@@ -30,7 +30,7 @@ void ABP_AlienObieliskActor_C::ExecuteUbergraph_BP_AlienObieliskActor(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "ExecuteUbergraph_BP_AlienObieliskActor"))
+	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "ExecuteUbergraph_BP_AlienObieliskActor", SDK_PARMS_SIZE(Params::BP_AlienObieliskActor_C_ExecuteUbergraph_BP_AlienObieliskActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_AlienObieliskActor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_AlienObieliskActor_C::SequencerTrigger()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequencerTrigger", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "SequencerTrigger"))
+	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "SequencerTrigger", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_AlienObieliskActor_C::TimeRemap__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TimeRemap__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "TimeRemap__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "TimeRemap__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_AlienObieliskActor_C::TimeRemap__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TimeRemap__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "TimeRemap__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_AlienObieliskActor_C", "TimeRemap__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

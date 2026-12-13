@@ -30,7 +30,7 @@ void UWBP_StartupScreen_C::BndEvt__BW_LyraFrontEnd_PressStartButton_K2Node_Compo
 
 	Parms.Button = Button;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "BndEvt__BW_LyraFrontEnd_PressStartButton_K2Node_ComponentBoundEvent_5_CommonButtonBaseClicked__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "BndEvt__BW_LyraFrontEnd_PressStartButton_K2Node_ComponentBoundEvent_5_CommonButtonBaseClicked__DelegateSignature", SDK_PARMS_SIZE(Params::WBP_StartupScreen_C_BndEvt__BW_LyraFrontEnd_PressStartButton_K2Node_ComponentBoundEvent_5_CommonButtonBaseClicked__DelegateSignature, Button)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_StartupScreen_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UWBP_StartupScreen_C::ExecuteUbergraph_WBP_StartupScreen(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "ExecuteUbergraph_WBP_StartupScreen"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "ExecuteUbergraph_WBP_StartupScreen", SDK_PARMS_SIZE(Params::WBP_StartupScreen_C_ExecuteUbergraph_WBP_StartupScreen, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ void UWBP_StartupScreen_C::HandleUserInitialize(const class UCommonUserInfo* Use
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "HandleUserInitialize"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "HandleUserInitialize", SDK_PARMS_SIZE(Params::WBP_StartupScreen_C_HandleUserInitialize, OnlineContext)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -124,7 +124,7 @@ void UWBP_StartupScreen_C::OnInitializationComplete_E61382A84AF220AC05C22B82F14A
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "OnInitializationComplete_E61382A84AF220AC05C22B82F14AA87F"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "OnInitializationComplete_E61382A84AF220AC05C22B82F14AA87F", SDK_PARMS_SIZE(Params::WBP_StartupScreen_C_OnInitializationComplete_E61382A84AF220AC05C22B82F14AA87F, OnlineContext)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -145,7 +145,7 @@ void UWBP_StartupScreen_C::SetListenForLoginInput(bool bShouldListen)
 
 	Parms.bShouldListen = bShouldListen;
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SetListenForLoginInput"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SetListenForLoginInput", SDK_PARMS_SIZE(Params::WBP_StartupScreen_C_SetListenForLoginInput, bShouldListen)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -160,7 +160,7 @@ void UWBP_StartupScreen_C::SwitchToFullMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToFullMenu", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SwitchToFullMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SwitchToFullMenu", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -175,7 +175,7 @@ void UWBP_StartupScreen_C::SwitchToPressStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToPressStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SwitchToPressStart"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SwitchToPressStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -194,7 +194,7 @@ class UWidget* UWBP_StartupScreen_C::BP_GetDesiredFocusTarget() const
 
 	Params::WBP_StartupScreen_C_BP_GetDesiredFocusTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "BP_GetDesiredFocusTarget"))
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "BP_GetDesiredFocusTarget", SDK_PARMS_SIZE(Params::WBP_StartupScreen_C_BP_GetDesiredFocusTarget, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

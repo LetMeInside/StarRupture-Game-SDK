@@ -33,7 +33,7 @@ struct FVector ABP_Exploder_Tier3_Prototype_CystSplineActor_C::AdjustPointToGrou
 	Parms.Point = std::move(Point);
 	Parms.Deviation = std::move(Deviation);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "AdjustPointToGround"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "AdjustPointToGround", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_CystSplineActor_C_AdjustPointToGround, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -50,7 +50,7 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::OnRep_SplineCystPathPoints(
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_SplineCystPathPoints", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "OnRep_SplineCystPathPoints"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "OnRep_SplineCystPathPoints", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -65,7 +65,7 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::PrepareSpline()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareSpline", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSpline"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSpline", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -80,7 +80,7 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::PrepareSplineMeshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareSplineMeshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSplineMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSplineMeshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -95,7 +95,7 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::PrepareSplinePoints()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareSplinePoints", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSplinePoints"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSplinePoints", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

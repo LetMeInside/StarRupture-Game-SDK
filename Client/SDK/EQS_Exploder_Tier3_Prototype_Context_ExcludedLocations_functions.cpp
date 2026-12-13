@@ -33,7 +33,7 @@ void UEQS_Exploder_Tier3_Prototype_Context_ExcludedLocations_C::ProvideLocations
 	Parms.QuerierObject = QuerierObject;
 	Parms.QuerierActor = QuerierActor;
 
-	if (InSDKUtils::CanCall(Func, "EQS_Exploder_Tier3_Prototype_Context_ExcludedLocations_C", "ProvideLocationsSet"))
+	if (InSDKUtils::CanCall(Func, "EQS_Exploder_Tier3_Prototype_Context_ExcludedLocations_C", "ProvideLocationsSet", SDK_PARMS_SIZE(Params::EQS_Exploder_Tier3_Prototype_Context_ExcludedLocations_C_ProvideLocationsSet, ResultingLocationSet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

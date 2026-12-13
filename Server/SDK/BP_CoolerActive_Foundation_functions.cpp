@@ -30,7 +30,7 @@ void ABP_CoolerActive_Foundation_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_CoolerActive_Foundation_C_ReceiveTick, DeltaSeconds_ReceiveTick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_CoolerActive_Foundation_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_CoolerActive_Foundation_C::ReceiveActorBeginOverlap(class AActor* Other
 
 	Parms.OtherActor_ReceiveActorBeginOverlap = OtherActor_ReceiveActorBeginOverlap;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ReceiveActorBeginOverlap"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ReceiveActorBeginOverlap", SDK_PARMS_SIZE(Params::BP_CoolerActive_Foundation_C_ReceiveActorBeginOverlap, OtherActor_ReceiveActorBeginOverlap)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_CoolerActive_Foundation_C::ExecuteUbergraph_BP_CoolerActive_Foundation(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ExecuteUbergraph_BP_CoolerActive_Foundation"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Foundation_C", "ExecuteUbergraph_BP_CoolerActive_Foundation", SDK_PARMS_SIZE(Params::BP_CoolerActive_Foundation_C_ExecuteUbergraph_BP_CoolerActive_Foundation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

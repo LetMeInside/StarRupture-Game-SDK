@@ -30,7 +30,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::ResetExcludedLocations(bool
 
 	Parms.DigIn = DigIn;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "ResetExcludedLocations"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "ResetExcludedLocations", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_ResetExcludedLocations, DigIn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::RegisterCyst(class AExplode
 
 	Parms.Cyst = Cyst;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "RegisterCyst"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "RegisterCyst", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_RegisterCyst, Cyst)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnExitActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnExitActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnEnterActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnEnterActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -119,7 +119,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::OnCystDestroyed(class AExpl
 	Parms.Cyst = Cyst;
 	Parms.KilledManually = KilledManually;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnCystDestroyed"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnCystDestroyed", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_OnCystDestroyed, KilledManually)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -134,7 +134,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::HideCysts()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideCysts", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "HideCysts"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "HideCysts", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -153,7 +153,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::GetNiagaraEyeSystem(class U
 
 	Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_GetNiagaraEyeSystem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "GetNiagaraEyeSystem"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "GetNiagaraEyeSystem", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_GetNiagaraEyeSystem, NewParam_GetNiagaraEyeSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -178,7 +178,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::GetExcludedLocations(bool D
 
 	Parms.DigIn = DigIn;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "GetExcludedLocations"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "GetExcludedLocations", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_GetExcludedLocations, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -202,7 +202,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::ExecuteUbergraph_BP_Explode
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "ExecuteUbergraph_BP_Exploder_Tier3_Prototype_Actor_Character"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "ExecuteUbergraph_BP_Exploder_Tier3_Prototype_Actor_Character", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_ExecuteUbergraph_BP_Exploder_Tier3_Prototype_Actor_Character, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -225,7 +225,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::AddExcludedLocation(const s
 	Parms.NewItem = std::move(NewItem);
 	Parms.DigIn = DigIn;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "AddExcludedLocation"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "AddExcludedLocation", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_AddExcludedLocation, DigIn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -246,7 +246,7 @@ void ABP_Exploder_Tier3_Prototype_Actor_Character_C::OnMeshVisibilityUpdated(boo
 
 	Parms.bIsMeshHidden_OnMeshVisibilityUpdated = bIsMeshHidden_OnMeshVisibilityUpdated;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnMeshVisibilityUpdated"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_Actor_Character_C", "OnMeshVisibilityUpdated", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_Actor_Character_C_OnMeshVisibilityUpdated, bIsMeshHidden_OnMeshVisibilityUpdated)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

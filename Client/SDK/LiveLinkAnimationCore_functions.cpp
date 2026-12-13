@@ -32,7 +32,7 @@ void ULiveLinkInstance::EnableLiveLinkEvaluation(bool bDoEnable)
 
 	Parms.bDoEnable = bDoEnable;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkInstance", "EnableLiveLinkEvaluation"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkInstance", "EnableLiveLinkEvaluation", SDK_PARMS_SIZE(Params::LiveLinkInstance_EnableLiveLinkEvaluation, bDoEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void ULiveLinkInstance::SetRetargetAsset(TSubclassOf<class ULiveLinkRetargetAsse
 
 	Parms.RetargetAsset = RetargetAsset;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkInstance", "SetRetargetAsset"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkInstance", "SetRetargetAsset", SDK_PARMS_SIZE(Params::LiveLinkInstance_SetRetargetAsset, RetargetAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void ULiveLinkInstance::SetSubject(const struct FLiveLinkSubjectName& SubjectNam
 
 	Parms.SubjectName = std::move(SubjectName);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkInstance", "SetSubject"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkInstance", "SetSubject", SDK_PARMS_SIZE(Params::LiveLinkInstance_SetSubject, SubjectName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -115,7 +115,7 @@ class FName ULiveLinkRemapAsset::GetRemappedBoneName(class FName BoneName) const
 
 	Parms.BoneName = BoneName;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkRemapAsset", "GetRemappedBoneName"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkRemapAsset", "GetRemappedBoneName", SDK_PARMS_SIZE(Params::LiveLinkRemapAsset_GetRemappedBoneName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ class FName ULiveLinkRemapAsset::GetRemappedCurveName(class FName CurveName) con
 
 	Parms.CurveName = CurveName;
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkRemapAsset", "GetRemappedCurveName"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkRemapAsset", "GetRemappedCurveName", SDK_PARMS_SIZE(Params::LiveLinkRemapAsset_GetRemappedCurveName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void ULiveLinkRemapAsset::RemapCurveElements(TMap<class FName, float>& CurveItem
 
 	Parms.CurveItems = std::move(CurveItems);
 
-	if (InSDKUtils::CanCall(Func, "LiveLinkRemapAsset", "RemapCurveElements"))
+	if (InSDKUtils::CanCall(Func, "LiveLinkRemapAsset", "RemapCurveElements", SDK_PARMS_SIZE(Params::LiveLinkRemapAsset_RemapCurveElements, CurveItems)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

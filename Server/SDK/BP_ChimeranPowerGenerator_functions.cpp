@@ -29,7 +29,7 @@ void ABP_ChimeranPowerGenerator_C::GetBuildingMeshes(class UMeshComponent** Main
 
 	Params::BP_ChimeranPowerGenerator_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeranPowerGenerator_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeranPowerGenerator_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_ChimeranPowerGenerator_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

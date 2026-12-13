@@ -33,7 +33,7 @@ class UAuAT_WaitADSUpdate* UAuAT_WaitADSUpdate::WaitADSUpdate(class UGameplayAbi
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitADSUpdate", "WaitADSUpdate"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitADSUpdate", "WaitADSUpdate", SDK_PARMS_SIZE(Params::AuAT_WaitADSUpdate_WaitADSUpdate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -57,7 +57,7 @@ void UAuAT_WaitADSUpdate::OnTickCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitADSUpdate", "OnTickCallback");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitADSUpdate", "OnTickCallback"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitADSUpdate", "OnTickCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ class UAuAT_WaitObserveReloadWeapon* UAuAT_WaitObserveReloadWeapon::WaitObserveR
 	Parms.OwningAbility = OwningAbility;
 	Parms.TaskInstanceName = TaskInstanceName;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitObserveReloadWeapon", "WaitObserveReloadWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitObserveReloadWeapon", "WaitObserveReloadWeapon", SDK_PARMS_SIZE(Params::AuAT_WaitObserveReloadWeapon_WaitObserveReloadWeapon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -121,7 +121,7 @@ class UAuAT_WaitObserveWeaponShoot* UAuAT_WaitObserveWeaponShoot::WaitObserveWea
 	Parms.OwningAbility = OwningAbility;
 	Parms.TaskInstanceName = TaskInstanceName;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitObserveWeaponShoot", "WaitObserveWeaponShoot"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitObserveWeaponShoot", "WaitObserveWeaponShoot", SDK_PARMS_SIZE(Params::AuAT_WaitObserveWeaponShoot_WaitObserveWeaponShoot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ class UAuAT_WaitOnWeaponShot* UAuAT_WaitOnWeaponShot::WaitOnWeaponShot(class UGa
 	Parms.OwningAbility = OwningAbility;
 	Parms.TaskInstanceName = TaskInstanceName;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitOnWeaponShot", "WaitOnWeaponShot"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitOnWeaponShot", "WaitOnWeaponShot", SDK_PARMS_SIZE(Params::AuAT_WaitOnWeaponShot_WaitOnWeaponShot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -190,7 +190,7 @@ void UAuAT_WaitOnWeaponShot::HandleOnWeaponShoot(const struct FAuEquippedWeapon&
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitOnWeaponShot", "HandleOnWeaponShoot"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitOnWeaponShot", "HandleOnWeaponShoot", SDK_PARMS_SIZE(Params::AuAT_WaitOnWeaponShot_HandleOnWeaponShoot, CustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -223,7 +223,7 @@ class UAuAT_WaitReloadWeapon* UAuAT_WaitReloadWeapon::WaitReloadWeapon(class UGa
 	Parms.TaskInstanceName = TaskInstanceName;
 	Parms.InEffectTag = std::move(InEffectTag);
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitReloadWeapon", "WaitReloadWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitReloadWeapon", "WaitReloadWeapon", SDK_PARMS_SIZE(Params::AuAT_WaitReloadWeapon_WaitReloadWeapon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -254,7 +254,7 @@ class UAuAT_WaitSingleShot* UAuAT_WaitSingleShot::WaitWeaponSingleShot(class UGa
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitSingleShot", "WaitWeaponSingleShot"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSingleShot", "WaitWeaponSingleShot", SDK_PARMS_SIZE(Params::AuAT_WaitSingleShot_WaitWeaponSingleShot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -278,7 +278,7 @@ void UAuAT_WaitSingleShot::OnReleaseCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitSingleShot", "OnReleaseCallback");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitSingleShot", "OnReleaseCallback"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSingleShot", "OnReleaseCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -311,7 +311,7 @@ class UAuAT_WaitSwapWeapon* UAuAT_WaitSwapWeapon::WaitSwapWeapon(class UGameplay
 	Parms.TaskInstanceName = TaskInstanceName;
 	Parms.bInHolsterWeapon = bInHolsterWeapon;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "WaitSwapWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "WaitSwapWeapon", SDK_PARMS_SIZE(Params::AuAT_WaitSwapWeapon_WaitSwapWeapon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -335,7 +335,7 @@ void UAuAT_WaitSwapWeapon::OnHolsterComplete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitSwapWeapon", "OnHolsterComplete");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "OnHolsterComplete"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "OnHolsterComplete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -357,7 +357,7 @@ void UAuAT_WaitSwapWeapon::OnSignalCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitSwapWeapon", "OnSignalCallback");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "OnSignalCallback"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "OnSignalCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ void UAuAT_WaitSwapWeapon::OnUnholsterComplete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitSwapWeapon", "OnUnholsterComplete");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "OnUnholsterComplete"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSwapWeapon", "OnUnholsterComplete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -408,7 +408,7 @@ class UAuAT_WaitWeaponAutoFire* UAuAT_WaitWeaponAutoFire::WaitWeaponAutoFire(cla
 
 	Parms.OwningAbility = OwningAbility;
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitWeaponAutoFire", "WaitWeaponAutoFire"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitWeaponAutoFire", "WaitWeaponAutoFire", SDK_PARMS_SIZE(Params::AuAT_WaitWeaponAutoFire_WaitWeaponAutoFire, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -432,7 +432,7 @@ void UAuAT_WaitWeaponAutoFire::OnReleaseCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitWeaponAutoFire", "OnReleaseCallback");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitWeaponAutoFire", "OnReleaseCallback"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitWeaponAutoFire", "OnReleaseCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -454,7 +454,7 @@ void UAuAT_WaitWeaponAutoFire::OnTickCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitWeaponAutoFire", "OnTickCallback");
 
-	if (InSDKUtils::CanCall(Func, "AuAT_WaitWeaponAutoFire", "OnTickCallback"))
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitWeaponAutoFire", "OnTickCallback", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -484,7 +484,7 @@ void UAuRecoilComponent::OnWeaponEquipped(const struct FAuEquippedWeapon& Equipp
 	Parms.EquippedWeapon = std::move(EquippedWeapon);
 	Parms.OldEquippedWeapon = std::move(OldEquippedWeapon);
 
-	if (InSDKUtils::CanCall(Func, "AuRecoilComponent", "OnWeaponEquipped"))
+	if (InSDKUtils::CanCall(Func, "AuRecoilComponent", "OnWeaponEquipped", SDK_PARMS_SIZE(Params::AuRecoilComponent_OnWeaponEquipped, OldEquippedWeapon)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -506,7 +506,7 @@ void UAuWA_NextWeapon::CallUnholsterDelegate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWA_NextWeapon", "CallUnholsterDelegate");
 
-	if (InSDKUtils::CanCall(Func, "AuWA_NextWeapon", "CallUnholsterDelegate"))
+	if (InSDKUtils::CanCall(Func, "AuWA_NextWeapon", "CallUnholsterDelegate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -528,7 +528,7 @@ void UAuWA_NextWeapon::NextWeapon()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWA_NextWeapon", "NextWeapon");
 
-	if (InSDKUtils::CanCall(Func, "AuWA_NextWeapon", "NextWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWA_NextWeapon", "NextWeapon", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -554,7 +554,7 @@ float UAuWA_NextWeapon::GetUnholsterTime() const
 
 	Params::AuWA_NextWeapon_GetUnholsterTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWA_NextWeapon", "GetUnholsterTime"))
+	if (InSDKUtils::CanCall(Func, "AuWA_NextWeapon", "GetUnholsterTime", SDK_PARMS_SIZE(Params::AuWA_NextWeapon_GetUnholsterTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -576,7 +576,7 @@ void AAuWeaponActor::OnOwningWeaponItemLoadData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwningWeaponItemLoadData", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnOwningWeaponItemLoadData"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnOwningWeaponItemLoadData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -596,7 +596,7 @@ void AAuWeaponActor::OnSpawnCosmeticEffectsOnFireEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnCosmeticEffectsOnFireEnd", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnSpawnCosmeticEffectsOnFireEnd"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnSpawnCosmeticEffectsOnFireEnd", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -611,7 +611,7 @@ void AAuWeaponActor::OnSpawnCosmeticEffectsOnFireStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnCosmeticEffectsOnFireStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnSpawnCosmeticEffectsOnFireStart"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnSpawnCosmeticEffectsOnFireStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -632,7 +632,7 @@ void AAuWeaponActor::OnSpawnCosmeticEffectsWhileFire(const TArray<struct FHitRes
 
 	Parms.Hits = std::move(Hits);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnSpawnCosmeticEffectsWhileFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponActor", "OnSpawnCosmeticEffectsWhileFire", SDK_PARMS_SIZE(Params::AuWeaponActor_OnSpawnCosmeticEffectsWhileFire, Hits)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -655,7 +655,7 @@ void UAuWeaponAttributeSet::OnRep_Accuracy(const struct FGameplayAttributeData& 
 
 	Parms.Old = std::move(Old);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Accuracy"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Accuracy", SDK_PARMS_SIZE(Params::AuWeaponAttributeSet_OnRep_Accuracy, Old)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -683,7 +683,7 @@ void UAuWeaponAttributeSet::OnRep_Ammo(const struct FGameplayAttributeData& Old)
 
 	Parms.Old = std::move(Old);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Ammo"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Ammo", SDK_PARMS_SIZE(Params::AuWeaponAttributeSet_OnRep_Ammo, Old)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -711,7 +711,7 @@ void UAuWeaponAttributeSet::OnRep_Handling(const struct FGameplayAttributeData& 
 
 	Parms.Old = std::move(Old);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Handling"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Handling", SDK_PARMS_SIZE(Params::AuWeaponAttributeSet_OnRep_Handling, Old)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -739,7 +739,7 @@ void UAuWeaponAttributeSet::OnRep_Stability(const struct FGameplayAttributeData&
 
 	Parms.Old = std::move(Old);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Stability"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_Stability", SDK_PARMS_SIZE(Params::AuWeaponAttributeSet_OnRep_Stability, Old)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -767,7 +767,7 @@ void UAuWeaponAttributeSet::OnRep_WeaponDamage(const struct FGameplayAttributeDa
 
 	Parms.Old = std::move(Old);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_WeaponDamage"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponAttributeSet", "OnRep_WeaponDamage", SDK_PARMS_SIZE(Params::AuWeaponAttributeSet_OnRep_WeaponDamage, Old)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -803,7 +803,7 @@ void UAuWeaponComponent::ApplyWeaponApplyDamageEffectSpec(class UGameplayAbility
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ApplyWeaponApplyDamageEffectSpec"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ApplyWeaponApplyDamageEffectSpec", SDK_PARMS_SIZE(Params::AuWeaponComponent_ApplyWeaponApplyDamageEffectSpec, CustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -839,7 +839,7 @@ void UAuWeaponComponent::PostFireApplyDamageEffectSpec(class UGameplayAbility* A
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "PostFireApplyDamageEffectSpec"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "PostFireApplyDamageEffectSpec", SDK_PARMS_SIZE(Params::AuWeaponComponent_PostFireApplyDamageEffectSpec, CustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -865,7 +865,7 @@ bool UAuWeaponComponent::CanStartFire()
 
 	Params::AuWeaponComponent_CanStartFire Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "CanStartFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "CanStartFire", SDK_PARMS_SIZE(Params::AuWeaponComponent_CanStartFire, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -889,7 +889,7 @@ void UAuWeaponComponent::ClientWeaponCheckFailed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "ClientWeaponCheckFailed");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ClientWeaponCheckFailed"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ClientWeaponCheckFailed", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -911,7 +911,7 @@ void UAuWeaponComponent::ExecuteFireLogic()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "ExecuteFireLogic");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ExecuteFireLogic"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ExecuteFireLogic", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -937,7 +937,7 @@ float UAuWeaponComponent::GetEquippedWeaponCurrentMagAmmo()
 
 	Params::AuWeaponComponent_GetEquippedWeaponCurrentMagAmmo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponCurrentMagAmmo"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponCurrentMagAmmo", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetEquippedWeaponCurrentMagAmmo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -966,7 +966,7 @@ void UAuWeaponComponent::GetHolsterAndUnholsterTime(float* Holster, float* Unhol
 
 	Params::AuWeaponComponent_GetHolsterAndUnholsterTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetHolsterAndUnholsterTime"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetHolsterAndUnholsterTime", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetHolsterAndUnholsterTime, Unholster)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -998,7 +998,7 @@ bool UAuWeaponComponent::GetIsSwappingWeapon()
 
 	Params::AuWeaponComponent_GetIsSwappingWeapon Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetIsSwappingWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetIsSwappingWeapon", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetIsSwappingWeapon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1031,7 +1031,7 @@ class AAuWeaponActor* UAuWeaponComponent::GetWeaponActor(const struct FAuItemSlo
 	Parms.Slot = std::move(Slot);
 	Parms.Idx = Idx;
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetWeaponActor"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetWeaponActor", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetWeaponActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1061,7 +1061,7 @@ void UAuWeaponComponent::K2_MulticastEquipWeapon(const struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "K2_MulticastEquipWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "K2_MulticastEquipWeapon", SDK_PARMS_SIZE(Params::AuWeaponComponent_K2_MulticastEquipWeapon, Slot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1089,7 +1089,7 @@ void UAuWeaponComponent::K2_ServerEquipWeapon(const struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "K2_ServerEquipWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "K2_ServerEquipWeapon", SDK_PARMS_SIZE(Params::AuWeaponComponent_K2_ServerEquipWeapon, Slot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1111,7 +1111,7 @@ void UAuWeaponComponent::MulticastEquipPreviousWeapon()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "MulticastEquipPreviousWeapon");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "MulticastEquipPreviousWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "MulticastEquipPreviousWeapon", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1141,7 +1141,7 @@ void UAuWeaponComponent::MulticastFireShot(const struct FAuCustomTargetHandle& T
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "MulticastFireShot"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "MulticastFireShot", SDK_PARMS_SIZE(Params::AuWeaponComponent_MulticastFireShot, CustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1169,7 +1169,7 @@ void UAuWeaponComponent::OnRep_EquippedWeapon(const struct FAuEquippedWeapon& Ol
 
 	Parms.OldWeapon = std::move(OldWeapon);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_EquippedWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_EquippedWeapon", SDK_PARMS_SIZE(Params::AuWeaponComponent_OnRep_EquippedWeapon, OldWeapon)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1191,7 +1191,7 @@ void UAuWeaponComponent::OnRep_IsAiming()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_IsAiming");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_IsAiming"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_IsAiming", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1213,7 +1213,7 @@ void UAuWeaponComponent::OnRep_IsFiring()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_IsFiring");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_IsFiring"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_IsFiring", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1235,7 +1235,7 @@ void UAuWeaponComponent::OnRep_ReloadState()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_ReloadState");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_ReloadState"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_ReloadState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1257,7 +1257,7 @@ void UAuWeaponComponent::OnRep_ShotFired()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_ShotFired");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_ShotFired"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_ShotFired", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1279,7 +1279,7 @@ void UAuWeaponComponent::OnRep_StartFire()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_StartFire");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_StartFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_StartFire", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1301,7 +1301,7 @@ void UAuWeaponComponent::OnRep_StopFire()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_StopFire");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_StopFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_StopFire", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1323,7 +1323,7 @@ void UAuWeaponComponent::OnRep_WeaponHolsterRep()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_WeaponHolsterRep");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_WeaponHolsterRep"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_WeaponHolsterRep", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1345,7 +1345,7 @@ void UAuWeaponComponent::OnRep_Weapons()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_Weapons");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_Weapons"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_Weapons", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1367,7 +1367,7 @@ void UAuWeaponComponent::OnRep_WeaponUnholsterRep()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "OnRep_WeaponUnholsterRep");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_WeaponUnholsterRep"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "OnRep_WeaponUnholsterRep", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1395,7 +1395,7 @@ void UAuWeaponComponent::ServerCheckRateOfFire(float ElapsedTime)
 
 	Parms.ElapsedTime = ElapsedTime;
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerCheckRateOfFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerCheckRateOfFire", SDK_PARMS_SIZE(Params::AuWeaponComponent_ServerCheckRateOfFire, ElapsedTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1417,7 +1417,7 @@ void UAuWeaponComponent::ServerCommitWeaponShoot()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "ServerCommitWeaponShoot");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerCommitWeaponShoot"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerCommitWeaponShoot", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1445,7 +1445,7 @@ void UAuWeaponComponent::ServerEquipWeapon(const struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerEquipWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerEquipWeapon", SDK_PARMS_SIZE(Params::AuWeaponComponent_ServerEquipWeapon, Slot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1467,7 +1467,7 @@ void UAuWeaponComponent::ServerStartAim()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "ServerStartAim");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStartAim"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStartAim", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1499,7 +1499,7 @@ void UAuWeaponComponent::ServerStartComponentFire(const struct FAuItemSlot& Slot
 	Parms.ComponentSlot = std::move(ComponentSlot);
 	Parms.InputTag = std::move(InputTag);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStartComponentFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStartComponentFire", SDK_PARMS_SIZE(Params::AuWeaponComponent_ServerStartComponentFire, InputTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1529,7 +1529,7 @@ void UAuWeaponComponent::ServerStartFire(const struct FAuItemSlot& Slot, const s
 	Parms.Slot = std::move(Slot);
 	Parms.InputTag = std::move(InputTag);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStartFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStartFire", SDK_PARMS_SIZE(Params::AuWeaponComponent_ServerStartFire, InputTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1551,7 +1551,7 @@ void UAuWeaponComponent::ServerStopAim()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "ServerStopAim");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStopAim"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStopAim", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1583,7 +1583,7 @@ void UAuWeaponComponent::ServerStopComponentFire(const struct FAuItemSlot& Slot,
 	Parms.ComponentSlot = std::move(ComponentSlot);
 	Parms.InputTag = std::move(InputTag);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStopComponentFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStopComponentFire", SDK_PARMS_SIZE(Params::AuWeaponComponent_ServerStopComponentFire, InputTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1613,7 +1613,7 @@ void UAuWeaponComponent::ServerStopFire(const struct FAuItemSlot& Slot, const st
 	Parms.Slot = std::move(Slot);
 	Parms.InputTag = std::move(InputTag);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStopFire"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerStopFire", SDK_PARMS_SIZE(Params::AuWeaponComponent_ServerStopFire, InputTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1635,7 +1635,7 @@ void UAuWeaponComponent::ServerUnequipWeapon()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "ServerUnequipWeapon");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerUnequipWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "ServerUnequipWeapon", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1663,7 +1663,7 @@ void UAuWeaponComponent::SetIsSwappingWeapon(bool bIsSetting)
 
 	Parms.bIsSetting = bIsSetting;
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "SetIsSwappingWeapon"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "SetIsSwappingWeapon", SDK_PARMS_SIZE(Params::AuWeaponComponent_SetIsSwappingWeapon, bIsSetting)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1685,7 +1685,7 @@ void UAuWeaponComponent::StartAim()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "StartAim");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "StartAim"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "StartAim", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1707,7 +1707,7 @@ void UAuWeaponComponent::StopAim()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuWeaponComponent", "StopAim");
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "StopAim"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "StopAim", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1737,7 +1737,7 @@ void UAuWeaponComponent::WeaponFailedToActivate(const class UGameplayAbility* Fa
 	Parms.FailedAbility = FailedAbility;
 	Parms.ReasonTags = std::move(ReasonTags);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "WeaponFailedToActivate"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "WeaponFailedToActivate", SDK_PARMS_SIZE(Params::AuWeaponComponent_WeaponFailedToActivate, ReasonTags)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1766,7 +1766,7 @@ class UGameplayAbility* UAuWeaponComponent::GetEquippedWeaponAbility(const struc
 
 	Parms.InputTag = std::move(InputTag);
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponAbility"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponAbility", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetEquippedWeaponAbility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1794,7 +1794,7 @@ float UAuWeaponComponent::GetEquippedWeaponBaseFireRate() const
 
 	Params::AuWeaponComponent_GetEquippedWeaponBaseFireRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponBaseFireRate"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponBaseFireRate", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetEquippedWeaponBaseFireRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1822,7 +1822,7 @@ float UAuWeaponComponent::GetEquippedWeaponFireRate() const
 
 	Params::AuWeaponComponent_GetEquippedWeaponFireRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponFireRate"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetEquippedWeaponFireRate", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetEquippedWeaponFireRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1850,7 +1850,7 @@ float UAuWeaponComponent::GetMaxMagazine() const
 
 	Params::AuWeaponComponent_GetMaxMagazine Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetMaxMagazine"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetMaxMagazine", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetMaxMagazine, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1878,7 +1878,7 @@ float UAuWeaponComponent::GetReloadTime() const
 
 	Params::AuWeaponComponent_GetReloadTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetReloadTime"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetReloadTime", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetReloadTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1906,7 +1906,7 @@ float UAuWeaponComponent::GetTimeToAim() const
 
 	Params::AuWeaponComponent_GetTimeToAim Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetTimeToAim"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetTimeToAim", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetTimeToAim, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1934,7 +1934,7 @@ float UAuWeaponComponent::GetWeaponRange() const
 
 	Params::AuWeaponComponent_GetWeaponRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetWeaponRange"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponComponent", "GetWeaponRange", SDK_PARMS_SIZE(Params::AuWeaponComponent_GetWeaponRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1962,7 +1962,7 @@ bool UAuWeaponItemDataBase::K2_IsTool() const
 
 	Params::AuWeaponItemDataBase_K2_IsTool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuWeaponItemDataBase", "K2_IsTool"))
+	if (InSDKUtils::CanCall(Func, "AuWeaponItemDataBase", "K2_IsTool", SDK_PARMS_SIZE(Params::AuWeaponItemDataBase_K2_IsTool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

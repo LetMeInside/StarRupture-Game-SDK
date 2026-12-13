@@ -24,7 +24,7 @@ void ABP_LiquidExtractor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_LiquidExtractor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_LiquidExtractor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_LiquidExtractor_C::OnBuildingStateChanged(ECrBuildingState InState_OnBu
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_LiquidExtractor_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_LiquidExtractor_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_LiquidExtractor_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_LiquidExtractor_C::ExecuteUbergraph_BP_LiquidExtractor(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_LiquidExtractor_C", "ExecuteUbergraph_BP_LiquidExtractor"))
+	if (InSDKUtils::CanCall(Func, "BP_LiquidExtractor_C", "ExecuteUbergraph_BP_LiquidExtractor", SDK_PARMS_SIZE(Params::BP_LiquidExtractor_C_ExecuteUbergraph_BP_LiquidExtractor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void ABP_FE2_Armory_C::RightArmVFX(double LaserLength)
 
 	Parms.LaserLength = LaserLength;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "RightArmVFX"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "RightArmVFX", SDK_PARMS_SIZE(Params::BP_FE2_Armory_C_RightArmVFX, LaserLength)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_FE2_Armory_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_FE2_Armory_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_FE2_Armory_C_OnUIOpened, bOpened_OnUIOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_FE2_Armory_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildin
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_FE2_Armory_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_FE2_Armory_C::LeftArmVFX(double LaserLength)
 
 	Parms.LaserLength = LaserLength;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "LeftArmVFX"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "LeftArmVFX", SDK_PARMS_SIZE(Params::BP_FE2_Armory_C_LeftArmVFX, LaserLength)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -123,7 +123,7 @@ void ABP_FE2_Armory_C::Idle_timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Idle_timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "Idle_timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "Idle_timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -138,7 +138,7 @@ void ABP_FE2_Armory_C::Idle_timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Idle_timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "Idle_timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "Idle_timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -159,7 +159,7 @@ void ABP_FE2_Armory_C::ExecuteUbergraph_BP_FE2_Armory(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "ExecuteUbergraph_BP_FE2_Armory"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "ExecuteUbergraph_BP_FE2_Armory", SDK_PARMS_SIZE(Params::BP_FE2_Armory_C_ExecuteUbergraph_BP_FE2_Armory, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -174,7 +174,7 @@ void ABP_FE2_Armory_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Armory_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

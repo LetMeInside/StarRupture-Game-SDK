@@ -24,7 +24,7 @@ void APC_PlayerControllerBase_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void APC_PlayerControllerBase_C::OnServerExecuteConsoleCommand()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnServerExecuteConsoleCommand", FnName));
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "OnServerExecuteConsoleCommand"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "OnServerExecuteConsoleCommand", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void APC_PlayerControllerBase_C::K2_ShowProfessionMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ShowProfessionMenu", FnName));
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "K2_ShowProfessionMenu"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "K2_ShowProfessionMenu", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -77,7 +77,7 @@ void APC_PlayerControllerBase_C::InpActEvt_K_K2Node_InputDebugKeyEvent_0(const s
 	Parms.Key = std::move(Key);
 	Parms.ActionValue = std::move(ActionValue);
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "InpActEvt_K_K2Node_InputDebugKeyEvent_0"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "InpActEvt_K_K2Node_InputDebugKeyEvent_0", SDK_PARMS_SIZE(Params::PC_PlayerControllerBase_C_InpActEvt_K_K2Node_InputDebugKeyEvent_0, ActionValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -98,7 +98,7 @@ void APC_PlayerControllerBase_C::ExecuteUbergraph_PC_PlayerControllerBase(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "ExecuteUbergraph_PC_PlayerControllerBase"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "ExecuteUbergraph_PC_PlayerControllerBase", SDK_PARMS_SIZE(Params::PC_PlayerControllerBase_C_ExecuteUbergraph_PC_PlayerControllerBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -119,7 +119,7 @@ void APC_PlayerControllerBase_C::cheat_Teleport2player(int32 PlayerId)
 
 	Parms.PlayerId = PlayerId;
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "cheat_Teleport2player"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "cheat_Teleport2player", SDK_PARMS_SIZE(Params::PC_PlayerControllerBase_C_cheat_Teleport2player, PlayerId)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -141,7 +141,7 @@ bool APC_PlayerControllerBase_C::CanInputKeyBePassedFromUIOnlyMode(const struct 
 
 	Parms.Key_CanInputKeyBePassedFromUIOnlyMode = std::move(Key_CanInputKeyBePassedFromUIOnlyMode);
 
-	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "CanInputKeyBePassedFromUIOnlyMode"))
+	if (InSDKUtils::CanCall(Func, "PC_PlayerControllerBase_C", "CanInputKeyBePassedFromUIOnlyMode", SDK_PARMS_SIZE(Params::PC_PlayerControllerBase_C_CanInputKeyBePassedFromUIOnlyMode, ReturnValue_CanInputKeyBePassedFromUIOnlyMode)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

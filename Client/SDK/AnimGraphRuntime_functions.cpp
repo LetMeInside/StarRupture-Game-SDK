@@ -34,7 +34,7 @@ struct FRigidBodyAnimNodeReference UAnimNodeRigidBodyLibrary::ConvertToRigidBody
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "ConvertToRigidBodyAnimNode"))
+	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "ConvertToRigidBodyAnimNode", SDK_PARMS_SIZE(Params::AnimNodeRigidBodyLibrary_ConvertToRigidBodyAnimNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ void UAnimNodeRigidBodyLibrary::ConvertToRigidBodyAnimNodePure(const struct FAni
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "ConvertToRigidBodyAnimNodePure"))
+	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "ConvertToRigidBodyAnimNodePure", SDK_PARMS_SIZE(Params::AnimNodeRigidBodyLibrary_ConvertToRigidBodyAnimNodePure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -106,7 +106,7 @@ struct FRigidBodyAnimNodeReference UAnimNodeRigidBodyLibrary::SetOverridePhysics
 	Parms.Node = std::move(Node);
 	Parms.PhysicsAsset = PhysicsAsset;
 
-	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "SetOverridePhysicsAsset"))
+	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "SetOverridePhysicsAsset", SDK_PARMS_SIZE(Params::AnimNodeRigidBodyLibrary_SetOverridePhysicsAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -138,7 +138,7 @@ struct FBlendSpaceReference UBlendSpaceLibrary::ConvertToBlendSpace(const struct
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "ConvertToBlendSpace"))
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "ConvertToBlendSpace", SDK_PARMS_SIZE(Params::BlendSpaceLibrary_ConvertToBlendSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ void UBlendSpaceLibrary::ConvertToBlendSpacePure(const struct FAnimNodeReference
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "ConvertToBlendSpacePure"))
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "ConvertToBlendSpacePure", SDK_PARMS_SIZE(Params::BlendSpaceLibrary_ConvertToBlendSpacePure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -208,7 +208,7 @@ struct FVector UBlendSpaceLibrary::GetFilteredPosition(const struct FBlendSpaceR
 
 	Parms.BlendSpace = std::move(BlendSpace);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "GetFilteredPosition"))
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "GetFilteredPosition", SDK_PARMS_SIZE(Params::BlendSpaceLibrary_GetFilteredPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ struct FVector UBlendSpaceLibrary::GetPosition(const struct FBlendSpaceReference
 
 	Parms.BlendSpace = std::move(BlendSpace);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "GetPosition"))
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "GetPosition", SDK_PARMS_SIZE(Params::BlendSpaceLibrary_GetPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -271,7 +271,7 @@ void UBlendSpaceLibrary::SnapToPosition(const struct FBlendSpaceReference& Blend
 	Parms.BlendSpace = std::move(BlendSpace);
 	Parms.NewPosition = std::move(NewPosition);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "SnapToPosition"))
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "SnapToPosition", SDK_PARMS_SIZE(Params::BlendSpaceLibrary_SnapToPosition, NewPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -295,7 +295,7 @@ bool ISequencerAnimationOverride::AllowsCinematicOverride() const
 
 	Params::SequencerAnimationOverride_AllowsCinematicOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SequencerAnimationOverride", "AllowsCinematicOverride"))
+	if (InSDKUtils::CanCall(Func, "SequencerAnimationOverride", "AllowsCinematicOverride", SDK_PARMS_SIZE(Params::SequencerAnimationOverride_AllowsCinematicOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -321,7 +321,7 @@ TArray<class FName> ISequencerAnimationOverride::GetSequencerAnimSlotNames() con
 
 	Params::SequencerAnimationOverride_GetSequencerAnimSlotNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SequencerAnimationOverride", "GetSequencerAnimSlotNames"))
+	if (InSDKUtils::CanCall(Func, "SequencerAnimationOverride", "GetSequencerAnimSlotNames", SDK_PARMS_SIZE(Params::SequencerAnimationOverride_GetSequencerAnimSlotNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -353,7 +353,7 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateMachine(const struct 
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateMachine"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateMachine", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_ConvertToAnimationStateMachine, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -389,7 +389,7 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateMachinePure(const str
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateMachinePure"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateMachinePure", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_ConvertToAnimationStateMachinePure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -425,7 +425,7 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateResult(const struct F
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateResult"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateResult", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_ConvertToAnimationStateResult, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -461,7 +461,7 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateResultPure(const stru
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateResultPure"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateResultPure", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_ConvertToAnimationStateResultPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -498,7 +498,7 @@ float UAnimationStateMachineLibrary::GetRelevantAnimTimeRemaining(const struct F
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetRelevantAnimTimeRemaining"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetRelevantAnimTimeRemaining", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_GetRelevantAnimTimeRemaining, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -531,7 +531,7 @@ float UAnimationStateMachineLibrary::GetRelevantAnimTimeRemainingFraction(const 
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetRelevantAnimTimeRemainingFraction"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetRelevantAnimTimeRemainingFraction", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_GetRelevantAnimTimeRemainingFraction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -564,7 +564,7 @@ class FName UAnimationStateMachineLibrary::GetState(const struct FAnimUpdateCont
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetState"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetState", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_GetState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -597,7 +597,7 @@ bool UAnimationStateMachineLibrary::IsStateBlendingIn(const struct FAnimUpdateCo
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "IsStateBlendingIn"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "IsStateBlendingIn", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_IsStateBlendingIn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -630,7 +630,7 @@ bool UAnimationStateMachineLibrary::IsStateBlendingOut(const struct FAnimUpdateC
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "IsStateBlendingOut"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "IsStateBlendingOut", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_IsStateBlendingOut, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -674,7 +674,7 @@ void UAnimationStateMachineLibrary::SetState(const struct FAnimUpdateContext& Up
 	Parms.AlphaBlendOption = AlphaBlendOption;
 	Parms.CustomBlendCurve = CustomBlendCurve;
 
-	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "SetState"))
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "SetState", SDK_PARMS_SIZE(Params::AnimationStateMachineLibrary_SetState, CustomBlendCurve)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -704,7 +704,7 @@ struct FAnimComponentSpacePoseContext UAnimExecutionContextLibrary::ConvertToCom
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToComponentSpacePoseContext"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToComponentSpacePoseContext", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_ConvertToComponentSpacePoseContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -739,7 +739,7 @@ struct FAnimInitializationContext UAnimExecutionContextLibrary::ConvertToInitial
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToInitializationContext"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToInitializationContext", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_ConvertToInitializationContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -774,7 +774,7 @@ struct FAnimPoseContext UAnimExecutionContextLibrary::ConvertToPoseContext(const
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToPoseContext"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToPoseContext", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_ConvertToPoseContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -809,7 +809,7 @@ struct FAnimUpdateContext UAnimExecutionContextLibrary::ConvertToUpdateContext(c
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToUpdateContext"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToUpdateContext", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_ConvertToUpdateContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -843,7 +843,7 @@ class UAnimInstance* UAnimExecutionContextLibrary::GetAnimInstance(const struct 
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetAnimInstance"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetAnimInstance", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_GetAnimInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -876,7 +876,7 @@ struct FAnimNodeReference UAnimExecutionContextLibrary::GetAnimNodeReference(cla
 	Parms.Instance = Instance;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetAnimNodeReference"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetAnimNodeReference", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_GetAnimNodeReference, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -907,7 +907,7 @@ float UAnimExecutionContextLibrary::GetCurrentWeight(const struct FAnimUpdateCon
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetCurrentWeight"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetCurrentWeight", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_GetCurrentWeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -938,7 +938,7 @@ float UAnimExecutionContextLibrary::GetDeltaTime(const struct FAnimUpdateContext
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetDeltaTime"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetDeltaTime", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_GetDeltaTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -969,7 +969,7 @@ bool UAnimExecutionContextLibrary::IsActive(const struct FAnimExecutionContext& 
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "IsActive"))
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "IsActive", SDK_PARMS_SIZE(Params::AnimExecutionContextLibrary_IsActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1001,7 +1001,7 @@ struct FBlendListBaseReference UBlendListBaseLibrary::ConvertToBlendListBase(con
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "BlendListBaseLibrary", "ConvertToBlendListBase"))
+	if (InSDKUtils::CanCall(Func, "BlendListBaseLibrary", "ConvertToBlendListBase", SDK_PARMS_SIZE(Params::BlendListBaseLibrary_ConvertToBlendListBase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1034,7 +1034,7 @@ void UBlendListBaseLibrary::ResetNode(const struct FBlendListBaseReference& Blen
 
 	Parms.BlendListBase = std::move(BlendListBase);
 
-	if (InSDKUtils::CanCall(Func, "BlendListBaseLibrary", "ResetNode"))
+	if (InSDKUtils::CanCall(Func, "BlendListBaseLibrary", "ResetNode", SDK_PARMS_SIZE(Params::BlendListBaseLibrary_ResetNode, BlendListBase)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1064,7 +1064,7 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::ConvertToBlendSpaceP
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ConvertToBlendSpacePlayer"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ConvertToBlendSpacePlayer", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_ConvertToBlendSpacePlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1099,7 +1099,7 @@ void UBlendSpacePlayerLibrary::ConvertToBlendSpacePlayerPure(const struct FAnimN
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ConvertToBlendSpacePlayerPure"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ConvertToBlendSpacePlayerPure", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_ConvertToBlendSpacePlayerPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1134,7 +1134,7 @@ class UBlendSpace* UBlendSpacePlayerLibrary::GetBlendSpace(const struct FBlendSp
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetBlendSpace"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetBlendSpace", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_GetBlendSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1165,7 +1165,7 @@ bool UBlendSpacePlayerLibrary::GetLoop(const struct FBlendSpacePlayerReference& 
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetLoop"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetLoop", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_GetLoop, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1196,7 +1196,7 @@ float UBlendSpacePlayerLibrary::GetPlayRate(const struct FBlendSpacePlayerRefere
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetPlayRate", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_GetPlayRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1227,7 +1227,7 @@ struct FVector UBlendSpacePlayerLibrary::GetPosition(const struct FBlendSpacePla
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetPosition"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetPosition", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_GetPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1258,7 +1258,7 @@ float UBlendSpacePlayerLibrary::GetStartPosition(const struct FBlendSpacePlayerR
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetStartPosition"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetStartPosition", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_GetStartPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1291,7 +1291,7 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetBlendSpace(const 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.BlendSpace = BlendSpace;
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetBlendSpace"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetBlendSpace", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_SetBlendSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1328,7 +1328,7 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetBlendSpaceWithIne
 	Parms.BlendSpace = BlendSpace;
 	Parms.BlendTime = BlendTime;
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetBlendSpaceWithInertialBlending"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetBlendSpaceWithInertialBlending", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_SetBlendSpaceWithInertialBlending, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1361,7 +1361,7 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetLoop(const struct
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.bLoop = bLoop;
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetLoop"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetLoop", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_SetLoop, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1394,7 +1394,7 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetPlayRate(const st
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.Playrate = Playrate;
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetPlayRate", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_SetPlayRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1427,7 +1427,7 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetResetPlayTimeWhen
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.bReset = bReset;
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetResetPlayTimeWhenBlendSpaceChanges"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetResetPlayTimeWhenBlendSpaceChanges", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_SetResetPlayTimeWhenBlendSpaceChanges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1458,7 +1458,7 @@ bool UBlendSpacePlayerLibrary::ShouldResetPlayTimeWhenBlendSpaceChanges(const st
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ShouldResetPlayTimeWhenBlendSpaceChanges"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ShouldResetPlayTimeWhenBlendSpaceChanges", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_ShouldResetPlayTimeWhenBlendSpaceChanges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1490,7 +1490,7 @@ void UBlendSpacePlayerLibrary::SnapToPosition(const struct FBlendSpacePlayerRefe
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.NewPosition = std::move(NewPosition);
 
-	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SnapToPosition"))
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SnapToPosition", SDK_PARMS_SIZE(Params::BlendSpacePlayerLibrary_SnapToPosition, NewPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1521,7 +1521,7 @@ float UKismetAnimationLibrary::CalculateDirection(const struct FVector& Velocity
 	Parms.Velocity = std::move(Velocity);
 	Parms.BaseRotation = std::move(BaseRotation);
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "CalculateDirection"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "CalculateDirection", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_CalculateDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1562,7 +1562,7 @@ float UKismetAnimationLibrary::K2_CalculateVelocityFromPositionHistory(float Del
 	Parms.VelocityMin = VelocityMin;
 	Parms.VelocityMax = VelocityMax;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_CalculateVelocityFromPositionHistory"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_CalculateVelocityFromPositionHistory", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_CalculateVelocityFromPositionHistory, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1617,7 +1617,7 @@ float UKismetAnimationLibrary::K2_CalculateVelocityFromSockets(float DeltaSecond
 	Parms.EasingType = EasingType;
 	Parms.CustomCurve = std::move(CustomCurve);
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_CalculateVelocityFromSockets"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_CalculateVelocityFromSockets", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_CalculateVelocityFromSockets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1654,7 +1654,7 @@ struct FVector UKismetAnimationLibrary::K2_DirectionBetweenSockets(const class U
 	Parms.SocketOrBoneNameFrom = SocketOrBoneNameFrom;
 	Parms.SocketOrBoneNameTo = SocketOrBoneNameTo;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_DirectionBetweenSockets"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_DirectionBetweenSockets", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_DirectionBetweenSockets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1703,7 +1703,7 @@ float UKismetAnimationLibrary::K2_DistanceBetweenTwoSocketsAndMapRange(const cla
 	Parms.OutRangeMin = OutRangeMin;
 	Parms.OutRangeMax = OutRangeMax;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_DistanceBetweenTwoSocketsAndMapRange"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_DistanceBetweenTwoSocketsAndMapRange", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_DistanceBetweenTwoSocketsAndMapRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1736,7 +1736,7 @@ float UKismetAnimationLibrary::K2_EndProfilingTimer(bool bLog, const class FStri
 	Parms.bLog = bLog;
 	Parms.LogPrefix = std::move(LogPrefix);
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_EndProfilingTimer"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_EndProfilingTimer", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_EndProfilingTimer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1777,7 +1777,7 @@ struct FTransform UKismetAnimationLibrary::K2_LookAt(const struct FTransform& Cu
 	Parms.UpVector = std::move(UpVector);
 	Parms.ClampConeInDegree = ClampConeInDegree;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_LookAt"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_LookAt", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_LookAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1812,7 +1812,7 @@ float UKismetAnimationLibrary::K2_MakePerlinNoiseAndRemap(float Value, float Ran
 	Parms.RangeOutMin = RangeOutMin;
 	Parms.RangeOutMax = RangeOutMax;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_MakePerlinNoiseAndRemap"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_MakePerlinNoiseAndRemap", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_MakePerlinNoiseAndRemap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1859,7 +1859,7 @@ struct FVector UKismetAnimationLibrary::K2_MakePerlinNoiseVectorAndRemap(float X
 	Parms.RangeOutMinZ = RangeOutMinZ;
 	Parms.RangeOutMaxZ = RangeOutMaxZ;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_MakePerlinNoiseVectorAndRemap"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_MakePerlinNoiseVectorAndRemap", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_MakePerlinNoiseVectorAndRemap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1883,7 +1883,7 @@ void UKismetAnimationLibrary::K2_StartProfilingTimer()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("KismetAnimationLibrary", "K2_StartProfilingTimer");
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_StartProfilingTimer"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_StartProfilingTimer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1927,7 +1927,7 @@ void UKismetAnimationLibrary::K2_TwoBoneIK(const struct FVector& RootPos, const 
 	Parms.StartStretchRatio = StartStretchRatio;
 	Parms.MaxStretchScale = MaxStretchScale;
 
-	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_TwoBoneIK"))
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_TwoBoneIK", SDK_PARMS_SIZE(Params::KismetAnimationLibrary_K2_TwoBoneIK, MaxStretchScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1963,7 +1963,7 @@ void ULayeredBoneBlendLibrary::ConvertToLayeredBlendPerBonePure(const struct FAn
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "ConvertToLayeredBlendPerBonePure"))
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "ConvertToLayeredBlendPerBonePure", SDK_PARMS_SIZE(Params::LayeredBoneBlendLibrary_ConvertToLayeredBlendPerBonePure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1999,7 +1999,7 @@ struct FLayeredBoneBlendReference ULayeredBoneBlendLibrary::ConvertToLayeredBone
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "ConvertToLayeredBoneBlend"))
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "ConvertToLayeredBoneBlend", SDK_PARMS_SIZE(Params::LayeredBoneBlendLibrary_ConvertToLayeredBoneBlend, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2033,7 +2033,7 @@ int32 ULayeredBoneBlendLibrary::GetNumPoses(const struct FLayeredBoneBlendRefere
 
 	Parms.LayeredBoneBlend = std::move(LayeredBoneBlend);
 
-	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "GetNumPoses"))
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "GetNumPoses", SDK_PARMS_SIZE(Params::LayeredBoneBlendLibrary_GetNumPoses, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2070,7 +2070,7 @@ struct FLayeredBoneBlendReference ULayeredBoneBlendLibrary::SetBlendMask(const s
 	Parms.PoseIndex = PoseIndex;
 	Parms.BlendMaskName = BlendMaskName;
 
-	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "SetBlendMask"))
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "SetBlendMask", SDK_PARMS_SIZE(Params::LayeredBoneBlendLibrary_SetBlendMask, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2102,7 +2102,7 @@ struct FLinkedAnimGraphReference ULinkedAnimGraphLibrary::ConvertToLinkedAnimGra
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "ConvertToLinkedAnimGraph"))
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "ConvertToLinkedAnimGraph", SDK_PARMS_SIZE(Params::LinkedAnimGraphLibrary_ConvertToLinkedAnimGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2137,7 +2137,7 @@ void ULinkedAnimGraphLibrary::ConvertToLinkedAnimGraphPure(const struct FAnimNod
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "ConvertToLinkedAnimGraphPure"))
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "ConvertToLinkedAnimGraphPure", SDK_PARMS_SIZE(Params::LinkedAnimGraphLibrary_ConvertToLinkedAnimGraphPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2172,7 +2172,7 @@ class UAnimInstance* ULinkedAnimGraphLibrary::GetLinkedAnimInstance(const struct
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "GetLinkedAnimInstance"))
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "GetLinkedAnimInstance", SDK_PARMS_SIZE(Params::LinkedAnimGraphLibrary_GetLinkedAnimInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2203,7 +2203,7 @@ bool ULinkedAnimGraphLibrary::HasLinkedAnimInstance(const struct FLinkedAnimGrap
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "HasLinkedAnimInstance"))
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "HasLinkedAnimInstance", SDK_PARMS_SIZE(Params::LinkedAnimGraphLibrary_HasLinkedAnimInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2235,7 +2235,7 @@ struct FMirrorAnimNodeReference UMirrorAnimLibrary::ConvertToMirrorNode(const st
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "ConvertToMirrorNode"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "ConvertToMirrorNode", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_ConvertToMirrorNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2270,7 +2270,7 @@ void UMirrorAnimLibrary::ConvertToMirrorNodePure(const struct FAnimNodeReference
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "ConvertToMirrorNodePure"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "ConvertToMirrorNodePure", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_ConvertToMirrorNodePure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2305,7 +2305,7 @@ bool UMirrorAnimLibrary::GetMirror(const struct FMirrorAnimNodeReference& Mirror
 
 	Parms.MirrorNode = std::move(MirrorNode);
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirror"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirror", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_GetMirror, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2336,7 +2336,7 @@ class UMirrorDataTable* UMirrorAnimLibrary::GetMirrorDataTable(const struct FMir
 
 	Parms.MirrorNode = std::move(MirrorNode);
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirrorDataTable"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirrorDataTable", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_GetMirrorDataTable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2367,7 +2367,7 @@ float UMirrorAnimLibrary::GetMirrorTransitionBlendTime(const struct FMirrorAnimN
 
 	Parms.MirrorNode = std::move(MirrorNode);
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirrorTransitionBlendTime"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirrorTransitionBlendTime", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_GetMirrorTransitionBlendTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2400,7 +2400,7 @@ struct FMirrorAnimNodeReference UMirrorAnimLibrary::SetMirror(const struct FMirr
 	Parms.MirrorNode = std::move(MirrorNode);
 	Parms.bInMirror = bInMirror;
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "SetMirror"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "SetMirror", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_SetMirror, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2433,7 +2433,7 @@ struct FMirrorAnimNodeReference UMirrorAnimLibrary::SetMirrorTransitionBlendTime
 	Parms.MirrorNode = std::move(MirrorNode);
 	Parms.InBlendTime = InBlendTime;
 
-	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "SetMirrorTransitionBlendTime"))
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "SetMirrorTransitionBlendTime", SDK_PARMS_SIZE(Params::MirrorAnimLibrary_SetMirrorTransitionBlendTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2465,7 +2465,7 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::ConvertToModifyCur
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "ConvertToModifyCurveNode"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "ConvertToModifyCurveNode", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_ConvertToModifyCurveNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2500,7 +2500,7 @@ void UModifyCurveAnimLibrary::ConvertToModifyCurveNodePure(const struct FAnimNod
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "ConvertToModifyCurveNodePure"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "ConvertToModifyCurveNodePure", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_ConvertToModifyCurveNodePure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2535,7 +2535,7 @@ float UModifyCurveAnimLibrary::GetAlpha(const struct FModifyCurveAnimNodeReferen
 
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "GetAlpha"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "GetAlpha", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_GetAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2566,7 +2566,7 @@ EModifyCurveApplyMode UModifyCurveAnimLibrary::GetApplyMode(const struct FModify
 
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "GetApplyMode"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "GetApplyMode", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_GetApplyMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2599,7 +2599,7 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::SetAlpha(const str
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 	Parms.InAlpha = InAlpha;
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetAlpha"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetAlpha", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_SetAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2632,7 +2632,7 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::SetApplyMode(const
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 	Parms.InMode = InMode;
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetApplyMode"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetApplyMode", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_SetApplyMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2665,7 +2665,7 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::SetCurveMap(const 
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 	Parms.InCurveMap = std::move(InCurveMap);
 
-	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetCurveMap"))
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetCurveMap", SDK_PARMS_SIZE(Params::ModifyCurveAnimLibrary_SetCurveMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2706,7 +2706,7 @@ class UPlayMontageCallbackProxy* UPlayMontageCallbackProxy::CreateProxyObjectFor
 	Parms.StartingSection = StartingSection;
 	Parms.bShouldStopAllMontages = bShouldStopAllMontages;
 
-	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "CreateProxyObjectForPlayMontage"))
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "CreateProxyObjectForPlayMontage", SDK_PARMS_SIZE(Params::PlayMontageCallbackProxy_CreateProxyObjectForPlayMontage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2738,7 +2738,7 @@ void UPlayMontageCallbackProxy::OnMontageBlendingOut(class UAnimMontage* Montage
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnMontageBlendingOut"))
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnMontageBlendingOut", SDK_PARMS_SIZE(Params::PlayMontageCallbackProxy_OnMontageBlendingOut, bInterrupted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2768,7 +2768,7 @@ void UPlayMontageCallbackProxy::OnMontageEnded(class UAnimMontage* Montage, bool
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnMontageEnded"))
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnMontageEnded", SDK_PARMS_SIZE(Params::PlayMontageCallbackProxy_OnMontageEnded, bInterrupted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2798,7 +2798,7 @@ void UPlayMontageCallbackProxy::OnNotifyBeginReceived(class FName NotifyName, co
 	Parms.NotifyName = NotifyName;
 	Parms.BranchingPointNotifyPayload = std::move(BranchingPointNotifyPayload);
 
-	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnNotifyBeginReceived"))
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnNotifyBeginReceived", SDK_PARMS_SIZE(Params::PlayMontageCallbackProxy_OnNotifyBeginReceived, BranchingPointNotifyPayload)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2828,7 +2828,7 @@ void UPlayMontageCallbackProxy::OnNotifyEndReceived(class FName NotifyName, cons
 	Parms.NotifyName = NotifyName;
 	Parms.BranchingPointNotifyPayload = std::move(BranchingPointNotifyPayload);
 
-	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnNotifyEndReceived"))
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnNotifyEndReceived", SDK_PARMS_SIZE(Params::PlayMontageCallbackProxy_OnNotifyEndReceived, BranchingPointNotifyPayload)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2861,7 +2861,7 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::AdvanceTime(const 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Playrate = Playrate;
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "AdvanceTime"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "AdvanceTime", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_AdvanceTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2893,7 +2893,7 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::ConvertToSequenceE
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "ConvertToSequenceEvaluator"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "ConvertToSequenceEvaluator", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_ConvertToSequenceEvaluator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2928,7 +2928,7 @@ void USequenceEvaluatorLibrary::ConvertToSequenceEvaluatorPure(const struct FAni
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "ConvertToSequenceEvaluatorPure"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "ConvertToSequenceEvaluatorPure", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_ConvertToSequenceEvaluatorPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2963,7 +2963,7 @@ float USequenceEvaluatorLibrary::GetAccumulatedTime(const struct FSequenceEvalua
 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "GetAccumulatedTime"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "GetAccumulatedTime", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_GetAccumulatedTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2994,7 +2994,7 @@ class UAnimSequenceBase* USequenceEvaluatorLibrary::GetSequence(const struct FSe
 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "GetSequence"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "GetSequence", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_GetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3027,7 +3027,7 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetExplicitFrame(c
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Frame = Frame;
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetExplicitFrame"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetExplicitFrame", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_SetExplicitFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3060,7 +3060,7 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetExplicitTime(co
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetExplicitTime"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetExplicitTime", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_SetExplicitTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3093,7 +3093,7 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetSequence(const 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Sequence = Sequence;
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetSequence"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetSequence", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_SetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3130,7 +3130,7 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetSequenceWithIne
 	Parms.Sequence = Sequence;
 	Parms.BlendTime = BlendTime;
 
-	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetSequenceWithInertialBlending"))
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetSequenceWithInertialBlending", SDK_PARMS_SIZE(Params::SequenceEvaluatorLibrary_SetSequenceWithInertialBlending, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3163,7 +3163,7 @@ float USequencePlayerLibrary::ComputePlayRateFromDuration(const struct FSequence
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ComputePlayRateFromDuration"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ComputePlayRateFromDuration", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_ComputePlayRateFromDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3195,7 +3195,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::ConvertToSequencePlayer(
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ConvertToSequencePlayer"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ConvertToSequencePlayer", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_ConvertToSequencePlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3230,7 +3230,7 @@ void USequencePlayerLibrary::ConvertToSequencePlayerPure(const struct FAnimNodeR
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ConvertToSequencePlayerPure"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ConvertToSequencePlayerPure", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_ConvertToSequencePlayerPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3265,7 +3265,7 @@ float USequencePlayerLibrary::GetAccumulatedTime(const struct FSequencePlayerRef
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetAccumulatedTime"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetAccumulatedTime", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_GetAccumulatedTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3296,7 +3296,7 @@ bool USequencePlayerLibrary::GetLoopAnimation(const struct FSequencePlayerRefere
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetLoopAnimation"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetLoopAnimation", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_GetLoopAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3327,7 +3327,7 @@ float USequencePlayerLibrary::GetPlayRate(const struct FSequencePlayerReference&
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetPlayRate", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_GetPlayRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3360,7 +3360,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::GetSequence(const struct
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.SequenceBase = SequenceBase;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetSequence"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetSequence", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_GetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3393,7 +3393,7 @@ class UAnimSequenceBase* USequencePlayerLibrary::GetSequencePure(const struct FS
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetSequencePure"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetSequencePure", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_GetSequencePure, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3424,7 +3424,7 @@ float USequencePlayerLibrary::GetStartPosition(const struct FSequencePlayerRefer
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetStartPosition"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetStartPosition", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_GetStartPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3457,7 +3457,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetAccumulatedTime(const
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetAccumulatedTime"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetAccumulatedTime", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_SetAccumulatedTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3490,7 +3490,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetPlayRate(const struct
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Playrate = Playrate;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetPlayRate", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_SetPlayRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3523,7 +3523,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetSequence(const struct
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Sequence = Sequence;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetSequence"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetSequence", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_SetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3560,7 +3560,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetSequenceWithInertialB
 	Parms.Sequence = Sequence;
 	Parms.BlendTime = BlendTime;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetSequenceWithInertialBlending"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetSequenceWithInertialBlending", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_SetSequenceWithInertialBlending, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3593,7 +3593,7 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetStartPosition(const s
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.StartPosition = StartPosition;
 
-	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetStartPosition"))
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetStartPosition", SDK_PARMS_SIZE(Params::SequencePlayerLibrary_SetStartPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3625,7 +3625,7 @@ struct FSkeletalControlReference USkeletalControlLibrary::ConvertToSkeletalContr
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "ConvertToSkeletalControl"))
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "ConvertToSkeletalControl", SDK_PARMS_SIZE(Params::SkeletalControlLibrary_ConvertToSkeletalControl, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3660,7 +3660,7 @@ void USkeletalControlLibrary::ConvertToSkeletalControlPure(const struct FAnimNod
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "ConvertToSkeletalControlPure"))
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "ConvertToSkeletalControlPure", SDK_PARMS_SIZE(Params::SkeletalControlLibrary_ConvertToSkeletalControlPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3695,7 +3695,7 @@ float USkeletalControlLibrary::GetAlpha(const struct FSkeletalControlReference& 
 
 	Parms.SkeletalControl = std::move(SkeletalControl);
 
-	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "GetAlpha"))
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "GetAlpha", SDK_PARMS_SIZE(Params::SkeletalControlLibrary_GetAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3728,7 +3728,7 @@ struct FSkeletalControlReference USkeletalControlLibrary::SetAlpha(const struct 
 	Parms.SkeletalControl = std::move(SkeletalControl);
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "SetAlpha"))
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "SetAlpha", SDK_PARMS_SIZE(Params::SkeletalControlLibrary_SetAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

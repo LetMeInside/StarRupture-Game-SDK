@@ -24,7 +24,7 @@ void ABP_GasExtractor_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_GasExtractor_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_GasExtractor_C_ReceiveTick, DeltaSeconds_ReceiveTick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void ABP_GasExtractor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_GasExtractor_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuild
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_GasExtractor_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_GasExtractor_C::ExecuteUbergraph_BP_GasExtractor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "ExecuteUbergraph_BP_GasExtractor"))
+	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "ExecuteUbergraph_BP_GasExtractor", SDK_PARMS_SIZE(Params::BP_GasExtractor_C_ExecuteUbergraph_BP_GasExtractor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -126,7 +126,7 @@ void ABP_GasExtractor_C::Get_Meshes(class USceneComponent* Static, class USceneC
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_GasExtractor_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_GasExtractor_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -34,7 +34,7 @@ void UAIAsyncTaskBlueprintProxy::OnMoveCompleted(const struct FAIRequestID& Requ
 	Parms.RequestID = std::move(RequestID);
 	Parms.MovementResult = MovementResult;
 
-	if (InSDKUtils::CanCall(Func, "AIAsyncTaskBlueprintProxy", "OnMoveCompleted"))
+	if (InSDKUtils::CanCall(Func, "AIAsyncTaskBlueprintProxy", "OnMoveCompleted", SDK_PARMS_SIZE(Params::AIAsyncTaskBlueprintProxy_OnMoveCompleted, MovementResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void UGeneratedNavLinksProxy::ReceiveSmartLinkReached(class AActor* Agent, const
 	Parms.Agent = Agent;
 	Parms.Destination = std::move(Destination);
 
-	if (InSDKUtils::CanCall(Func, "GeneratedNavLinksProxy", "ReceiveSmartLinkReached"))
+	if (InSDKUtils::CanCall(Func, "GeneratedNavLinksProxy", "ReceiveSmartLinkReached", SDK_PARMS_SIZE(Params::GeneratedNavLinksProxy_ReceiveSmartLinkReached, Destination)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -88,7 +88,7 @@ bool UValueOrBBKeyBlueprintUtility::GetBool(const struct FValueOrBBKey_Bool& Val
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetBool"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetBool", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -121,7 +121,7 @@ class UClass* UValueOrBBKeyBlueprintUtility::GetClass(const struct FValueOrBBKey
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetClass"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetClass", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ uint8 UValueOrBBKeyBlueprintUtility::GetEnum(const struct FValueOrBBKey_Enum& Va
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetEnum"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetEnum", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -187,7 +187,7 @@ float UValueOrBBKeyBlueprintUtility::GetFloat(const struct FValueOrBBKey_Float& 
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetFloat"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetFloat", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ int32 UValueOrBBKeyBlueprintUtility::GetInt32(const struct FValueOrBBKey_Int32& 
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetInt32"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetInt32", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -253,7 +253,7 @@ class FName UValueOrBBKeyBlueprintUtility::GetName(const struct FValueOrBBKey_Na
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetName"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetName", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -286,7 +286,7 @@ class UObject* UValueOrBBKeyBlueprintUtility::GetObject(const struct FValueOrBBK
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetObject"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetObject", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -319,7 +319,7 @@ struct FRotator UValueOrBBKeyBlueprintUtility::GetRotator(const struct FValueOrB
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetRotator"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetRotator", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -352,7 +352,7 @@ class FString UValueOrBBKeyBlueprintUtility::GetString(const struct FValueOrBBKe
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetString"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetString", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -385,7 +385,7 @@ struct FInstancedStruct UValueOrBBKeyBlueprintUtility::GetStruct(const struct FV
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetStruct"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetStruct", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetStruct, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -418,7 +418,7 @@ struct FVector UValueOrBBKeyBlueprintUtility::GetVector(const struct FValueOrBBK
 	Parms.Value = std::move(Value);
 	Parms.BehaviorTreeComp = BehaviorTreeComp;
 
-	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetVector"))
+	if (InSDKUtils::CanCall(Func, "ValueOrBBKeyBlueprintUtility", "GetVector", SDK_PARMS_SIZE(Params::ValueOrBBKeyBlueprintUtility_GetVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -448,7 +448,7 @@ void AAIController::ClaimTaskResource(TSubclassOf<class UGameplayTaskResource> R
 
 	Parms.ResourceClass = ResourceClass;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "ClaimTaskResource"))
+	if (InSDKUtils::CanCall(Func, "AIController", "ClaimTaskResource", SDK_PARMS_SIZE(Params::AIController_ClaimTaskResource, ResourceClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -474,7 +474,7 @@ class UAIPerceptionComponent* AAIController::GetAIPerceptionComponent()
 
 	Params::AIController_GetAIPerceptionComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetAIPerceptionComponent"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetAIPerceptionComponent", SDK_PARMS_SIZE(Params::AIController_GetAIPerceptionComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -498,7 +498,7 @@ void AAIController::K2_ClearFocus()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AIController", "K2_ClearFocus");
 
-	if (InSDKUtils::CanCall(Func, "AIController", "K2_ClearFocus"))
+	if (InSDKUtils::CanCall(Func, "AIController", "K2_ClearFocus", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -526,7 +526,7 @@ void AAIController::K2_SetFocalPoint(const struct FVector& FP)
 
 	Parms.FP = std::move(FP);
 
-	if (InSDKUtils::CanCall(Func, "AIController", "K2_SetFocalPoint"))
+	if (InSDKUtils::CanCall(Func, "AIController", "K2_SetFocalPoint", SDK_PARMS_SIZE(Params::AIController_K2_SetFocalPoint, FP)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -554,7 +554,7 @@ void AAIController::K2_SetFocus(class AActor* NewFocus)
 
 	Parms.NewFocus = NewFocus;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "K2_SetFocus"))
+	if (InSDKUtils::CanCall(Func, "AIController", "K2_SetFocus", SDK_PARMS_SIZE(Params::AIController_K2_SetFocus, NewFocus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -595,7 +595,7 @@ EPathFollowingRequestResult AAIController::MoveToActor(class AActor* Goal, float
 	Parms.FilterClass = FilterClass;
 	Parms.bAllowPartialPath = bAllowPartialPath;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "MoveToActor"))
+	if (InSDKUtils::CanCall(Func, "AIController", "MoveToActor", SDK_PARMS_SIZE(Params::AIController_MoveToActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -640,7 +640,7 @@ EPathFollowingRequestResult AAIController::MoveToLocation(const struct FVector& 
 	Parms.FilterClass = FilterClass;
 	Parms.bAllowPartialPath = bAllowPartialPath;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "MoveToLocation"))
+	if (InSDKUtils::CanCall(Func, "AIController", "MoveToLocation", SDK_PARMS_SIZE(Params::AIController_MoveToLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -672,7 +672,7 @@ void AAIController::OnGameplayTaskResourcesClaimed(const struct FGameplayResourc
 	Parms.NewlyClaimed = std::move(NewlyClaimed);
 	Parms.FreshlyReleased = std::move(FreshlyReleased);
 
-	if (InSDKUtils::CanCall(Func, "AIController", "OnGameplayTaskResourcesClaimed"))
+	if (InSDKUtils::CanCall(Func, "AIController", "OnGameplayTaskResourcesClaimed", SDK_PARMS_SIZE(Params::AIController_OnGameplayTaskResourcesClaimed, FreshlyReleased)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -700,7 +700,7 @@ void AAIController::OnUsingBlackBoard(class UBlackboardComponent* BlackboardComp
 	Parms.BlackboardComp = BlackboardComp;
 	Parms.BlackboardAsset = BlackboardAsset;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "OnUsingBlackBoard"))
+	if (InSDKUtils::CanCall(Func, "AIController", "OnUsingBlackBoard", SDK_PARMS_SIZE(Params::AIController_OnUsingBlackBoard, BlackboardAsset)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -724,7 +724,7 @@ bool AAIController::RunBehaviorTree(class UBehaviorTree* BTAsset)
 
 	Parms.BTAsset = BTAsset;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "RunBehaviorTree"))
+	if (InSDKUtils::CanCall(Func, "AIController", "RunBehaviorTree", SDK_PARMS_SIZE(Params::AIController_RunBehaviorTree, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -754,7 +754,7 @@ void AAIController::SetMoveBlockDetection(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "SetMoveBlockDetection"))
+	if (InSDKUtils::CanCall(Func, "AIController", "SetMoveBlockDetection", SDK_PARMS_SIZE(Params::AIController_SetMoveBlockDetection, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -782,7 +782,7 @@ void AAIController::SetPathFollowingComponent(class UPathFollowingComponent* New
 
 	Parms.NewPFComponent = NewPFComponent;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "SetPathFollowingComponent"))
+	if (InSDKUtils::CanCall(Func, "AIController", "SetPathFollowingComponent", SDK_PARMS_SIZE(Params::AIController_SetPathFollowingComponent, NewPFComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -810,7 +810,7 @@ void AAIController::UnclaimTaskResource(TSubclassOf<class UGameplayTaskResource>
 
 	Parms.ResourceClass = ResourceClass;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "UnclaimTaskResource"))
+	if (InSDKUtils::CanCall(Func, "AIController", "UnclaimTaskResource", SDK_PARMS_SIZE(Params::AIController_UnclaimTaskResource, ResourceClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -840,7 +840,7 @@ bool AAIController::UseBlackboard(class UBlackboardData* BlackboardAsset, class 
 
 	Parms.BlackboardAsset = BlackboardAsset;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "UseBlackboard"))
+	if (InSDKUtils::CanCall(Func, "AIController", "UseBlackboard", SDK_PARMS_SIZE(Params::AIController_UseBlackboard, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -871,7 +871,7 @@ struct FVector AAIController::GetFocalPoint() const
 
 	Params::AIController_GetFocalPoint Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetFocalPoint"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetFocalPoint", SDK_PARMS_SIZE(Params::AIController_GetFocalPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -902,7 +902,7 @@ struct FVector AAIController::GetFocalPointOnActor(const class AActor* Actor) co
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetFocalPointOnActor"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetFocalPointOnActor", SDK_PARMS_SIZE(Params::AIController_GetFocalPointOnActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -930,7 +930,7 @@ class AActor* AAIController::GetFocusActor() const
 
 	Params::AIController_GetFocusActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetFocusActor"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetFocusActor", SDK_PARMS_SIZE(Params::AIController_GetFocusActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -958,7 +958,7 @@ struct FVector AAIController::GetImmediateMoveDestination() const
 
 	Params::AIController_GetImmediateMoveDestination Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetImmediateMoveDestination"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetImmediateMoveDestination", SDK_PARMS_SIZE(Params::AIController_GetImmediateMoveDestination, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -986,7 +986,7 @@ EPathFollowingStatus AAIController::GetMoveStatus() const
 
 	Params::AIController_GetMoveStatus Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetMoveStatus"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetMoveStatus", SDK_PARMS_SIZE(Params::AIController_GetMoveStatus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1014,7 +1014,7 @@ class UPathFollowingComponent* AAIController::GetPathFollowingComponent() const
 
 	Params::AIController_GetPathFollowingComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "GetPathFollowingComponent"))
+	if (InSDKUtils::CanCall(Func, "AIController", "GetPathFollowingComponent", SDK_PARMS_SIZE(Params::AIController_GetPathFollowingComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1042,7 +1042,7 @@ bool AAIController::HasPartialPath() const
 
 	Params::AIController_HasPartialPath Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIController", "HasPartialPath"))
+	if (InSDKUtils::CanCall(Func, "AIController", "HasPartialPath", SDK_PARMS_SIZE(Params::AIController_HasPartialPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1066,7 +1066,7 @@ void UAISystem::AIIgnorePlayers()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AISystem", "AIIgnorePlayers");
 
-	if (InSDKUtils::CanCall(Func, "AISystem", "AIIgnorePlayers"))
+	if (InSDKUtils::CanCall(Func, "AISystem", "AIIgnorePlayers", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1088,7 +1088,7 @@ void UAISystem::AILoggingVerbose()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AISystem", "AILoggingVerbose");
 
-	if (InSDKUtils::CanCall(Func, "AISystem", "AILoggingVerbose"))
+	if (InSDKUtils::CanCall(Func, "AISystem", "AILoggingVerbose", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1112,7 +1112,7 @@ class UBlackboardData* IBlackboardAssetProvider::GetBlackboardAsset() const
 
 	Params::BlackboardAssetProvider_GetBlackboardAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlackboardAssetProvider", "GetBlackboardAsset"))
+	if (InSDKUtils::CanCall(Func, "BlackboardAssetProvider", "GetBlackboardAsset", SDK_PARMS_SIZE(Params::BlackboardAssetProvider_GetBlackboardAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1138,7 +1138,7 @@ class UBlackboardData* UBehaviorTree::GetBlackboardAsset() const
 
 	Params::BlackboardAssetProvider_GetBlackboardAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlackboardAssetProvider", "GetBlackboardAsset"))
+	if (InSDKUtils::CanCall(Func, "BlackboardAssetProvider", "GetBlackboardAsset", SDK_PARMS_SIZE(Params::BlackboardAssetProvider_GetBlackboardAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1162,7 +1162,7 @@ void UBrainComponent::RestartLogic()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BrainComponent", "RestartLogic");
 
-	if (InSDKUtils::CanCall(Func, "BrainComponent", "RestartLogic"))
+	if (InSDKUtils::CanCall(Func, "BrainComponent", "RestartLogic", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1184,7 +1184,7 @@ void UBrainComponent::StartLogic()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BrainComponent", "StartLogic");
 
-	if (InSDKUtils::CanCall(Func, "BrainComponent", "StartLogic"))
+	if (InSDKUtils::CanCall(Func, "BrainComponent", "StartLogic", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1212,7 +1212,7 @@ void UBrainComponent::StopLogic(const class FString& Reason)
 
 	Parms.Reason = std::move(Reason);
 
-	if (InSDKUtils::CanCall(Func, "BrainComponent", "StopLogic"))
+	if (InSDKUtils::CanCall(Func, "BrainComponent", "StopLogic", SDK_PARMS_SIZE(Params::BrainComponent_StopLogic, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1238,7 +1238,7 @@ bool UBrainComponent::IsPaused() const
 
 	Params::BrainComponent_IsPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BrainComponent", "IsPaused"))
+	if (InSDKUtils::CanCall(Func, "BrainComponent", "IsPaused", SDK_PARMS_SIZE(Params::BrainComponent_IsPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1266,7 +1266,7 @@ bool UBrainComponent::IsRunning() const
 
 	Params::BrainComponent_IsRunning Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BrainComponent", "IsRunning"))
+	if (InSDKUtils::CanCall(Func, "BrainComponent", "IsRunning", SDK_PARMS_SIZE(Params::BrainComponent_IsRunning, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1296,7 +1296,7 @@ void ANavLinkProxy::ReceiveSmartLinkReached(class AActor* Agent, const struct FV
 	Parms.Agent = Agent;
 	Parms.Destination = std::move(Destination);
 
-	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "ReceiveSmartLinkReached"))
+	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "ReceiveSmartLinkReached", SDK_PARMS_SIZE(Params::NavLinkProxy_ReceiveSmartLinkReached, Destination)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1319,7 +1319,7 @@ void ANavLinkProxy::ResumePathFollowing(class AActor* Agent)
 
 	Parms.Agent = Agent;
 
-	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "ResumePathFollowing"))
+	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "ResumePathFollowing", SDK_PARMS_SIZE(Params::NavLinkProxy_ResumePathFollowing, Agent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1347,7 +1347,7 @@ void ANavLinkProxy::SetSmartLinkEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "SetSmartLinkEnabled"))
+	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "SetSmartLinkEnabled", SDK_PARMS_SIZE(Params::NavLinkProxy_SetSmartLinkEnabled, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1373,7 +1373,7 @@ bool ANavLinkProxy::HasMovingAgents() const
 
 	Params::NavLinkProxy_HasMovingAgents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "HasMovingAgents"))
+	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "HasMovingAgents", SDK_PARMS_SIZE(Params::NavLinkProxy_HasMovingAgents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1401,7 +1401,7 @@ bool ANavLinkProxy::IsSmartLinkEnabled() const
 
 	Params::NavLinkProxy_IsSmartLinkEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "IsSmartLinkEnabled"))
+	if (InSDKUtils::CanCall(Func, "NavLinkProxy", "IsSmartLinkEnabled", SDK_PARMS_SIZE(Params::NavLinkProxy_IsSmartLinkEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1435,7 +1435,7 @@ void UBehaviorTreeComponent::AddCooldownTagDuration(const struct FGameplayTag& C
 	Parms.CooldownDuration = CooldownDuration;
 	Parms.bAddToExistingDuration = bAddToExistingDuration;
 
-	if (InSDKUtils::CanCall(Func, "BehaviorTreeComponent", "AddCooldownTagDuration"))
+	if (InSDKUtils::CanCall(Func, "BehaviorTreeComponent", "AddCooldownTagDuration", SDK_PARMS_SIZE(Params::BehaviorTreeComponent_AddCooldownTagDuration, bAddToExistingDuration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1465,7 +1465,7 @@ void UBehaviorTreeComponent::SetDynamicSubtree(const struct FGameplayTag& Inject
 	Parms.InjectTag = std::move(InjectTag);
 	Parms.BehaviorAsset = BehaviorAsset;
 
-	if (InSDKUtils::CanCall(Func, "BehaviorTreeComponent", "SetDynamicSubtree"))
+	if (InSDKUtils::CanCall(Func, "BehaviorTreeComponent", "SetDynamicSubtree", SDK_PARMS_SIZE(Params::BehaviorTreeComponent_SetDynamicSubtree, BehaviorAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1494,7 +1494,7 @@ double UBehaviorTreeComponent::GetTagCooldownEndTime(const struct FGameplayTag& 
 
 	Parms.CooldownTag = std::move(CooldownTag);
 
-	if (InSDKUtils::CanCall(Func, "BehaviorTreeComponent", "GetTagCooldownEndTime"))
+	if (InSDKUtils::CanCall(Func, "BehaviorTreeComponent", "GetTagCooldownEndTime", SDK_PARMS_SIZE(Params::BehaviorTreeComponent_GetTagCooldownEndTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1530,7 +1530,7 @@ void UPathFollowingComponent::OnActorBump(class AActor* SelfActor, class AActor*
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "OnActorBump"))
+	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "OnActorBump", SDK_PARMS_SIZE(Params::PathFollowingComponent_OnActorBump, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1558,7 +1558,7 @@ void UPathFollowingComponent::OnNavDataRegistered(class ANavigationData* NavData
 
 	Parms.NavData = NavData;
 
-	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "OnNavDataRegistered"))
+	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "OnNavDataRegistered", SDK_PARMS_SIZE(Params::PathFollowingComponent_OnNavDataRegistered, NavData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1584,7 +1584,7 @@ EPathFollowingAction UPathFollowingComponent::GetPathActionType() const
 
 	Params::PathFollowingComponent_GetPathActionType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "GetPathActionType"))
+	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "GetPathActionType", SDK_PARMS_SIZE(Params::PathFollowingComponent_GetPathActionType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1612,7 +1612,7 @@ struct FVector UPathFollowingComponent::GetPathDestination() const
 
 	Params::PathFollowingComponent_GetPathDestination Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "GetPathDestination"))
+	if (InSDKUtils::CanCall(Func, "PathFollowingComponent", "GetPathDestination", SDK_PARMS_SIZE(Params::PathFollowingComponent_GetPathDestination, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1642,7 +1642,7 @@ void UCrowdFollowingComponent::SuspendCrowdSteering(bool bSuspend)
 
 	Parms.bSuspend = bSuspend;
 
-	if (InSDKUtils::CanCall(Func, "CrowdFollowingComponent", "SuspendCrowdSteering"))
+	if (InSDKUtils::CanCall(Func, "CrowdFollowingComponent", "SuspendCrowdSteering", SDK_PARMS_SIZE(Params::CrowdFollowingComponent_SuspendCrowdSteering, bSuspend)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1670,7 +1670,7 @@ void UBlackboardComponent::ClearValue(const class FName& KeyName)
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "ClearValue"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "ClearValue", SDK_PARMS_SIZE(Params::BlackboardComponent_ClearValue, KeyName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1700,7 +1700,7 @@ void UBlackboardComponent::SetValueAsBool(const class FName& KeyName, bool BoolV
 	Parms.KeyName = KeyName;
 	Parms.BoolValue = BoolValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsBool"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsBool", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsBool, BoolValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1730,7 +1730,7 @@ void UBlackboardComponent::SetValueAsClass(const class FName& KeyName, class UCl
 	Parms.KeyName = KeyName;
 	Parms.ClassValue = ClassValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsClass"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsClass", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsClass, ClassValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1760,7 +1760,7 @@ void UBlackboardComponent::SetValueAsEnum(const class FName& KeyName, uint8 Enum
 	Parms.KeyName = KeyName;
 	Parms.EnumValue = EnumValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsEnum"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsEnum", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsEnum, EnumValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1790,7 +1790,7 @@ void UBlackboardComponent::SetValueAsFloat(const class FName& KeyName, float Flo
 	Parms.KeyName = KeyName;
 	Parms.FloatValue = FloatValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsFloat"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsFloat", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsFloat, FloatValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1820,7 +1820,7 @@ void UBlackboardComponent::SetValueAsInt(const class FName& KeyName, int32 IntVa
 	Parms.KeyName = KeyName;
 	Parms.IntValue = IntValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsInt"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsInt", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsInt, IntValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1850,7 +1850,7 @@ void UBlackboardComponent::SetValueAsName(const class FName& KeyName, class FNam
 	Parms.KeyName = KeyName;
 	Parms.NameValue = NameValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsName"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsName", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsName, NameValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1880,7 +1880,7 @@ void UBlackboardComponent::SetValueAsObject(const class FName& KeyName, class UO
 	Parms.KeyName = KeyName;
 	Parms.ObjectValue = ObjectValue;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsObject"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsObject", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsObject, ObjectValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1910,7 +1910,7 @@ void UBlackboardComponent::SetValueAsRotator(const class FName& KeyName, const s
 	Parms.KeyName = KeyName;
 	Parms.VectorValue = std::move(VectorValue);
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsRotator"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsRotator", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsRotator, VectorValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1940,7 +1940,7 @@ void UBlackboardComponent::SetValueAsString(const class FName& KeyName, const cl
 	Parms.KeyName = KeyName;
 	Parms.StringValue = std::move(StringValue);
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsString"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsString", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsString, StringValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1970,7 +1970,7 @@ void UBlackboardComponent::SetValueAsVector(const class FName& KeyName, const st
 	Parms.KeyName = KeyName;
 	Parms.VectorValue = std::move(VectorValue);
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsVector"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "SetValueAsVector", SDK_PARMS_SIZE(Params::BlackboardComponent_SetValueAsVector, VectorValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2000,7 +2000,7 @@ bool UBlackboardComponent::GetLocationFromEntry(const class FName& KeyName, stru
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetLocationFromEntry"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetLocationFromEntry", SDK_PARMS_SIZE(Params::BlackboardComponent_GetLocationFromEntry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2035,7 +2035,7 @@ bool UBlackboardComponent::GetRotationFromEntry(const class FName& KeyName, stru
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetRotationFromEntry"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetRotationFromEntry", SDK_PARMS_SIZE(Params::BlackboardComponent_GetRotationFromEntry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2069,7 +2069,7 @@ bool UBlackboardComponent::GetValueAsBool(const class FName& KeyName) const
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsBool"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsBool", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2100,7 +2100,7 @@ class UClass* UBlackboardComponent::GetValueAsClass(const class FName& KeyName) 
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsClass"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsClass", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2131,7 +2131,7 @@ uint8 UBlackboardComponent::GetValueAsEnum(const class FName& KeyName) const
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsEnum"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsEnum", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2162,7 +2162,7 @@ float UBlackboardComponent::GetValueAsFloat(const class FName& KeyName) const
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsFloat"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsFloat", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2193,7 +2193,7 @@ int32 UBlackboardComponent::GetValueAsInt(const class FName& KeyName) const
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsInt"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsInt", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2224,7 +2224,7 @@ class FName UBlackboardComponent::GetValueAsName(const class FName& KeyName) con
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsName"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsName", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2255,7 +2255,7 @@ class UObject* UBlackboardComponent::GetValueAsObject(const class FName& KeyName
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsObject"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsObject", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2286,7 +2286,7 @@ struct FRotator UBlackboardComponent::GetValueAsRotator(const class FName& KeyNa
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsRotator"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsRotator", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2317,7 +2317,7 @@ class FString UBlackboardComponent::GetValueAsString(const class FName& KeyName)
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsString"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsString", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2348,7 +2348,7 @@ struct FVector UBlackboardComponent::GetValueAsVector(const class FName& KeyName
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsVector"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "GetValueAsVector", SDK_PARMS_SIZE(Params::BlackboardComponent_GetValueAsVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2379,7 +2379,7 @@ bool UBlackboardComponent::IsVectorValueSet(const class FName& KeyName) const
 
 	Parms.KeyName = KeyName;
 
-	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "IsVectorValueSet"))
+	if (InSDKUtils::CanCall(Func, "BlackboardComponent", "IsVectorValueSet", SDK_PARMS_SIZE(Params::BlackboardComponent_IsVectorValueSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2412,7 +2412,7 @@ TSubclassOf<class UAISense> UAIPerceptionSystem::GetSenseClassForStimulus(class 
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Stimulus = std::move(Stimulus);
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "GetSenseClassForStimulus"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "GetSenseClassForStimulus", SDK_PARMS_SIZE(Params::AIPerceptionSystem_GetSenseClassForStimulus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2447,7 +2447,7 @@ bool UAIPerceptionSystem::RegisterPerceptionStimuliSource(class UObject* WorldCo
 	Parms.Sense = Sense;
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "RegisterPerceptionStimuliSource"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "RegisterPerceptionStimuliSource", SDK_PARMS_SIZE(Params::AIPerceptionSystem_RegisterPerceptionStimuliSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2479,7 +2479,7 @@ void UAIPerceptionSystem::ReportPerceptionEvent(class UObject* WorldContextObjec
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PerceptionEvent = PerceptionEvent;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "ReportPerceptionEvent"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "ReportPerceptionEvent", SDK_PARMS_SIZE(Params::AIPerceptionSystem_ReportPerceptionEvent, PerceptionEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2509,7 +2509,7 @@ void UAIPerceptionSystem::OnPerceptionStimuliSourceEndPlay(class AActor* Actor, 
 	Parms.Actor = Actor;
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "OnPerceptionStimuliSourceEndPlay"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "OnPerceptionStimuliSourceEndPlay", SDK_PARMS_SIZE(Params::AIPerceptionSystem_OnPerceptionStimuliSourceEndPlay, EndPlayReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2537,7 +2537,7 @@ void UAIPerceptionSystem::ReportEvent(class UAISenseEvent* PerceptionEvent)
 
 	Parms.PerceptionEvent = PerceptionEvent;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "ReportEvent"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionSystem", "ReportEvent", SDK_PARMS_SIZE(Params::AIPerceptionSystem_ReportEvent, PerceptionEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2567,7 +2567,7 @@ void UBTFunctionLibrary::ClearBlackboardValue(class UBTNode* NodeOwner, const st
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "ClearBlackboardValue"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "ClearBlackboardValue", SDK_PARMS_SIZE(Params::BTFunctionLibrary_ClearBlackboardValue, Key)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2597,7 +2597,7 @@ void UBTFunctionLibrary::ClearBlackboardValueAsVector(class UBTNode* NodeOwner, 
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "ClearBlackboardValueAsVector"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "ClearBlackboardValueAsVector", SDK_PARMS_SIZE(Params::BTFunctionLibrary_ClearBlackboardValueAsVector, Key)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2628,7 +2628,7 @@ class AActor* UBTFunctionLibrary::GetBlackboardValueAsActor(class UBTNode* NodeO
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsActor"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsActor", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2661,7 +2661,7 @@ bool UBTFunctionLibrary::GetBlackboardValueAsBool(class UBTNode* NodeOwner, cons
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsBool"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsBool", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2694,7 +2694,7 @@ class UClass* UBTFunctionLibrary::GetBlackboardValueAsClass(class UBTNode* NodeO
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsClass"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsClass", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2727,7 +2727,7 @@ uint8 UBTFunctionLibrary::GetBlackboardValueAsEnum(class UBTNode* NodeOwner, con
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsEnum"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsEnum", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2760,7 +2760,7 @@ float UBTFunctionLibrary::GetBlackboardValueAsFloat(class UBTNode* NodeOwner, co
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsFloat"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsFloat", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2793,7 +2793,7 @@ int32 UBTFunctionLibrary::GetBlackboardValueAsInt(class UBTNode* NodeOwner, cons
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsInt"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsInt", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2826,7 +2826,7 @@ class FName UBTFunctionLibrary::GetBlackboardValueAsName(class UBTNode* NodeOwne
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsName"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsName", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2859,7 +2859,7 @@ class UObject* UBTFunctionLibrary::GetBlackboardValueAsObject(class UBTNode* Nod
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsObject"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsObject", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2892,7 +2892,7 @@ struct FRotator UBTFunctionLibrary::GetBlackboardValueAsRotator(class UBTNode* N
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsRotator"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsRotator", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2925,7 +2925,7 @@ class FString UBTFunctionLibrary::GetBlackboardValueAsString(class UBTNode* Node
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsString"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsString", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2958,7 +2958,7 @@ struct FVector UBTFunctionLibrary::GetBlackboardValueAsVector(class UBTNode* Nod
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsVector"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetBlackboardValueAsVector", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetBlackboardValueAsVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2989,7 +2989,7 @@ class UBehaviorTreeComponent* UBTFunctionLibrary::GetOwnerComponent(class UBTNod
 
 	Parms.NodeOwner = NodeOwner;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetOwnerComponent"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetOwnerComponent", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetOwnerComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3020,7 +3020,7 @@ class UBlackboardComponent* UBTFunctionLibrary::GetOwnersBlackboard(class UBTNod
 
 	Parms.NodeOwner = NodeOwner;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetOwnersBlackboard"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "GetOwnersBlackboard", SDK_PARMS_SIZE(Params::BTFunctionLibrary_GetOwnersBlackboard, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3054,7 +3054,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsBool(class UBTNode* NodeOwner, cons
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsBool"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsBool", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsBool, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3086,7 +3086,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsClass(class UBTNode* NodeOwner, con
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsClass"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsClass", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsClass, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3118,7 +3118,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsEnum(class UBTNode* NodeOwner, cons
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsEnum"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsEnum", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsEnum, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3150,7 +3150,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsFloat(class UBTNode* NodeOwner, con
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsFloat"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsFloat", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsFloat, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3182,7 +3182,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsInt(class UBTNode* NodeOwner, const
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsInt"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsInt", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsInt, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3214,7 +3214,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsName(class UBTNode* NodeOwner, cons
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsName"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsName", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsName, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3246,7 +3246,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsObject(class UBTNode* NodeOwner, co
 	Parms.Key = std::move(Key);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsObject"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsObject", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsObject, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3278,7 +3278,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsRotator(class UBTNode* NodeOwner, c
 	Parms.Key = std::move(Key);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsRotator"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsRotator", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsRotator, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3310,7 +3310,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsString(class UBTNode* NodeOwner, co
 	Parms.Key = std::move(Key);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsString"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsString", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsString, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3342,7 +3342,7 @@ void UBTFunctionLibrary::SetBlackboardValueAsVector(class UBTNode* NodeOwner, co
 	Parms.Key = std::move(Key);
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsVector"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "SetBlackboardValueAsVector", SDK_PARMS_SIZE(Params::BTFunctionLibrary_SetBlackboardValueAsVector, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3372,7 +3372,7 @@ void UBTFunctionLibrary::StartUsingExternalEvent(class UBTNode* NodeOwner, class
 	Parms.NodeOwner = NodeOwner;
 	Parms.OwningActor = OwningActor;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "StartUsingExternalEvent"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "StartUsingExternalEvent", SDK_PARMS_SIZE(Params::BTFunctionLibrary_StartUsingExternalEvent, OwningActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3400,7 +3400,7 @@ void UBTFunctionLibrary::StopUsingExternalEvent(class UBTNode* NodeOwner)
 
 	Parms.NodeOwner = NodeOwner;
 
-	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "StopUsingExternalEvent"))
+	if (InSDKUtils::CanCall(Func, "BTFunctionLibrary", "StopUsingExternalEvent", SDK_PARMS_SIZE(Params::BTFunctionLibrary_StopUsingExternalEvent, NodeOwner)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3427,7 +3427,7 @@ bool UBTDecorator_BlueprintBase::PerformConditionCheck(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "PerformConditionCheck"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "PerformConditionCheck", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_PerformConditionCheck, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3453,7 +3453,7 @@ bool UBTDecorator_BlueprintBase::PerformConditionCheckAI(class AAIController* Ow
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3478,7 +3478,7 @@ void UBTDecorator_BlueprintBase::ReceiveExecutionFinish(class AActor* OwnerActor
 	Parms.OwnerActor = OwnerActor;
 	Parms.NodeResult = NodeResult;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionFinish"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionFinish", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveExecutionFinish, NodeResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3503,7 +3503,7 @@ void UBTDecorator_BlueprintBase::ReceiveExecutionFinishAI(class AAIController* O
 	Parms.ControlledPawn = ControlledPawn;
 	Parms.NodeResult = NodeResult;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionFinishAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionFinishAI", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveExecutionFinishAI, NodeResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3524,7 +3524,7 @@ void UBTDecorator_BlueprintBase::ReceiveExecutionStart(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionStart"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionStart", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveExecutionStart, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3547,7 +3547,7 @@ void UBTDecorator_BlueprintBase::ReceiveExecutionStartAI(class AAIController* Ow
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionStartAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveExecutionStartAI", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveExecutionStartAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3568,7 +3568,7 @@ void UBTDecorator_BlueprintBase::ReceiveObserverActivated(class AActor* OwnerAct
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverActivated"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverActivated", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveObserverActivated, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3591,7 +3591,7 @@ void UBTDecorator_BlueprintBase::ReceiveObserverActivatedAI(class AAIController*
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverActivatedAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverActivatedAI", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveObserverActivatedAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3612,7 +3612,7 @@ void UBTDecorator_BlueprintBase::ReceiveObserverDeactivated(class AActor* OwnerA
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverDeactivated"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverDeactivated", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveObserverDeactivated, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3635,7 +3635,7 @@ void UBTDecorator_BlueprintBase::ReceiveObserverDeactivatedAI(class AAIControlle
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverDeactivatedAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveObserverDeactivatedAI", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveObserverDeactivatedAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3658,7 +3658,7 @@ void UBTDecorator_BlueprintBase::ReceiveTick(class AActor* OwnerActor, float Del
 	Parms.OwnerActor = OwnerActor;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveTick", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3683,7 +3683,7 @@ void UBTDecorator_BlueprintBase::ReceiveTickAI(class AAIController* OwnerControl
 	Parms.ControlledPawn = ControlledPawn;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveTickAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "ReceiveTickAI", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_ReceiveTickAI, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3704,7 +3704,7 @@ bool UBTDecorator_BlueprintBase::IsDecoratorExecutionActive() const
 
 	Params::BTDecorator_BlueprintBase_IsDecoratorExecutionActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "IsDecoratorExecutionActive"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "IsDecoratorExecutionActive", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_IsDecoratorExecutionActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3732,7 +3732,7 @@ bool UBTDecorator_BlueprintBase::IsDecoratorObserverActive() const
 
 	Params::BTDecorator_BlueprintBase_IsDecoratorObserverActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "IsDecoratorObserverActive"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_BlueprintBase", "IsDecoratorObserverActive", SDK_PARMS_SIZE(Params::BTDecorator_BlueprintBase_IsDecoratorObserverActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3760,7 +3760,7 @@ void UBTService_BlueprintBase::ReceiveActivation(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveActivation"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveActivation", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveActivation, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3783,7 +3783,7 @@ void UBTService_BlueprintBase::ReceiveActivationAI(class AAIController* OwnerCon
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveActivationAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveActivationAI", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveActivationAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3804,7 +3804,7 @@ void UBTService_BlueprintBase::ReceiveDeactivation(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveDeactivation"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveDeactivation", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveDeactivation, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3827,7 +3827,7 @@ void UBTService_BlueprintBase::ReceiveDeactivationAI(class AAIController* OwnerC
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveDeactivationAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveDeactivationAI", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveDeactivationAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3848,7 +3848,7 @@ void UBTService_BlueprintBase::ReceiveSearchStart(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveSearchStart"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveSearchStart", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveSearchStart, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3871,7 +3871,7 @@ void UBTService_BlueprintBase::ReceiveSearchStartAI(class AAIController* OwnerCo
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveSearchStartAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveSearchStartAI", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveSearchStartAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3894,7 +3894,7 @@ void UBTService_BlueprintBase::ReceiveTick(class AActor* OwnerActor, float Delta
 	Parms.OwnerActor = OwnerActor;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveTick", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3919,7 +3919,7 @@ void UBTService_BlueprintBase::ReceiveTickAI(class AAIController* OwnerControlle
 	Parms.ControlledPawn = ControlledPawn;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveTickAI"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "ReceiveTickAI", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_ReceiveTickAI, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3940,7 +3940,7 @@ bool UBTService_BlueprintBase::IsServiceActive() const
 
 	Params::BTService_BlueprintBase_IsServiceActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "IsServiceActive"))
+	if (InSDKUtils::CanCall(Func, "BTService_BlueprintBase", "IsServiceActive", SDK_PARMS_SIZE(Params::BTService_BlueprintBase_IsServiceActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3964,7 +3964,7 @@ void UBTTask_BlueprintBase::FinishAbort()
 	if (Func == nullptr)
 		Func = Class->GetFunction("BTTask_BlueprintBase", "FinishAbort");
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "FinishAbort"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "FinishAbort", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3992,7 +3992,7 @@ void UBTTask_BlueprintBase::FinishExecute(bool bSuccess)
 
 	Parms.bSuccess = bSuccess;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "FinishExecute"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "FinishExecute", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_FinishExecute, bSuccess)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4018,7 +4018,7 @@ void UBTTask_BlueprintBase::ReceiveAbort(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveAbort"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveAbort", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_ReceiveAbort, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4041,7 +4041,7 @@ void UBTTask_BlueprintBase::ReceiveAbortAI(class AAIController* OwnerController,
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveAbortAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveAbortAI", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_ReceiveAbortAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4062,7 +4062,7 @@ void UBTTask_BlueprintBase::ReceiveExecute(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveExecute"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveExecute", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_ReceiveExecute, OwnerActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4085,7 +4085,7 @@ void UBTTask_BlueprintBase::ReceiveExecuteAI(class AAIController* OwnerControlle
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4108,7 +4108,7 @@ void UBTTask_BlueprintBase::ReceiveTick(class AActor* OwnerActor, float DeltaSec
 	Parms.OwnerActor = OwnerActor;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveTick", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4133,7 +4133,7 @@ void UBTTask_BlueprintBase::ReceiveTickAI(class AAIController* OwnerController, 
 	Parms.ControlledPawn = ControlledPawn;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveTickAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "ReceiveTickAI", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_ReceiveTickAI, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4156,7 +4156,7 @@ void UBTTask_BlueprintBase::SetFinishOnMessage(class FName MessageName)
 
 	Parms.MessageName = MessageName;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "SetFinishOnMessage"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "SetFinishOnMessage", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_SetFinishOnMessage, MessageName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4186,7 +4186,7 @@ void UBTTask_BlueprintBase::SetFinishOnMessageWithId(class FName MessageName, in
 	Parms.MessageName = MessageName;
 	Parms.RequestID = RequestID;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "SetFinishOnMessageWithId"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "SetFinishOnMessageWithId", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_SetFinishOnMessageWithId, RequestID)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4212,7 +4212,7 @@ bool UBTTask_BlueprintBase::IsTaskAborting() const
 
 	Params::BTTask_BlueprintBase_IsTaskAborting Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "IsTaskAborting"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "IsTaskAborting", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_IsTaskAborting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4240,7 +4240,7 @@ bool UBTTask_BlueprintBase::IsTaskExecuting() const
 
 	Params::BTTask_BlueprintBase_IsTaskExecuting Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "IsTaskExecuting"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BlueprintBase", "IsTaskExecuting", SDK_PARMS_SIZE(Params::BTTask_BlueprintBase_IsTaskExecuting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4281,7 +4281,7 @@ class UAIAsyncTaskBlueprintProxy* UAIBlueprintHelperLibrary::CreateMoveToProxyOb
 	Parms.AcceptanceRadius = AcceptanceRadius;
 	Parms.bStopOnOverlap = bStopOnOverlap;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "CreateMoveToProxyObject"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "CreateMoveToProxyObject", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_CreateMoveToProxyObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4312,7 +4312,7 @@ class AAIController* UAIBlueprintHelperLibrary::GetAIController(class AActor* Co
 
 	Parms.ControlledActor = ControlledActor;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetAIController"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetAIController", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_GetAIController, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4343,7 +4343,7 @@ class UBlackboardComponent* UAIBlueprintHelperLibrary::GetBlackboard(class AActo
 
 	Parms.Target = Target;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetBlackboard"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetBlackboard", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_GetBlackboard, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4374,7 +4374,7 @@ class UNavigationPath* UAIBlueprintHelperLibrary::GetCurrentPath(class AControll
 
 	Parms.Controller = Controller;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetCurrentPath"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetCurrentPath", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_GetCurrentPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4405,7 +4405,7 @@ int32 UAIBlueprintHelperLibrary::GetCurrentPathIndex(const class AController* Co
 
 	Parms.Controller = Controller;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetCurrentPathIndex"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetCurrentPathIndex", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_GetCurrentPathIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4436,7 +4436,7 @@ const TArray<struct FVector> UAIBlueprintHelperLibrary::GetCurrentPathPoints(cla
 
 	Parms.Controller = Controller;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetCurrentPathPoints"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetCurrentPathPoints", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_GetCurrentPathPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4467,7 +4467,7 @@ int32 UAIBlueprintHelperLibrary::GetNextNavLinkIndex(const class AController* Co
 
 	Parms.Controller = Controller;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetNextNavLinkIndex"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "GetNextNavLinkIndex", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_GetNextNavLinkIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4498,7 +4498,7 @@ bool UAIBlueprintHelperLibrary::IsValidAIDirection(const struct FVector& Directi
 
 	Parms.DirectionVector = std::move(DirectionVector);
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "IsValidAIDirection"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "IsValidAIDirection", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_IsValidAIDirection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4529,7 +4529,7 @@ bool UAIBlueprintHelperLibrary::IsValidAILocation(const struct FVector& Location
 
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "IsValidAILocation"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "IsValidAILocation", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_IsValidAILocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4560,7 +4560,7 @@ bool UAIBlueprintHelperLibrary::IsValidAIRotation(const struct FRotator& Rotatio
 
 	Parms.Rotation = std::move(Rotation);
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "IsValidAIRotation"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "IsValidAIRotation", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_IsValidAIRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4594,7 +4594,7 @@ void UAIBlueprintHelperLibrary::LockAIResourcesWithAnimation(class UAnimInstance
 	Parms.bLockMovement = bLockMovement;
 	Parms.LockAILogic = LockAILogic;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "LockAIResourcesWithAnimation"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "LockAIResourcesWithAnimation", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_LockAIResourcesWithAnimation, LockAILogic)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4628,7 +4628,7 @@ void UAIBlueprintHelperLibrary::SendAIMessage(class APawn* Target, class FName M
 	Parms.MessageSource = MessageSource;
 	Parms.bSuccess = bSuccess;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SendAIMessage"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SendAIMessage", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_SendAIMessage, bSuccess)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4658,7 +4658,7 @@ void UAIBlueprintHelperLibrary::SimpleMoveToActor(class AController* Controller,
 	Parms.Controller = Controller;
 	Parms.Goal = Goal;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SimpleMoveToActor"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SimpleMoveToActor", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_SimpleMoveToActor, Goal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4688,7 +4688,7 @@ void UAIBlueprintHelperLibrary::SimpleMoveToLocation(class AController* Controll
 	Parms.Controller = Controller;
 	Parms.Goal = std::move(Goal);
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SimpleMoveToLocation"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SimpleMoveToLocation", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_SimpleMoveToLocation, Goal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4729,7 +4729,7 @@ class APawn* UAIBlueprintHelperLibrary::SpawnAIFromClass(class UObject* WorldCon
 	Parms.bNoCollisionFail = bNoCollisionFail;
 	Parms.Owner = Owner;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SpawnAIFromClass"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "SpawnAIFromClass", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_SpawnAIFromClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4763,7 +4763,7 @@ void UAIBlueprintHelperLibrary::UnlockAIResourcesWithAnimation(class UAnimInstan
 	Parms.bUnlockMovement = bUnlockMovement;
 	Parms.UnlockAILogic = UnlockAILogic;
 
-	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "UnlockAIResourcesWithAnimation"))
+	if (InSDKUtils::CanCall(Func, "AIBlueprintHelperLibrary", "UnlockAIResourcesWithAnimation", SDK_PARMS_SIZE(Params::AIBlueprintHelperLibrary_UnlockAIResourcesWithAnimation, UnlockAILogic)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4792,7 +4792,7 @@ void UEnvQueryContext_BlueprintBase::ProvideActorsSet(class UObject* QuerierObje
 	Parms.QuerierObject = QuerierObject;
 	Parms.QuerierActor = QuerierActor;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideActorsSet"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideActorsSet", SDK_PARMS_SIZE(Params::EnvQueryContext_BlueprintBase_ProvideActorsSet, ResultingActorsSet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4819,7 +4819,7 @@ void UEnvQueryContext_BlueprintBase::ProvideLocationsSet(class UObject* QuerierO
 	Parms.QuerierObject = QuerierObject;
 	Parms.QuerierActor = QuerierActor;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideLocationsSet"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideLocationsSet", SDK_PARMS_SIZE(Params::EnvQueryContext_BlueprintBase_ProvideLocationsSet, ResultingLocationSet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4846,7 +4846,7 @@ void UEnvQueryContext_BlueprintBase::ProvideSingleActor(class UObject* QuerierOb
 	Parms.QuerierObject = QuerierObject;
 	Parms.QuerierActor = QuerierActor;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideSingleActor"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideSingleActor", SDK_PARMS_SIZE(Params::EnvQueryContext_BlueprintBase_ProvideSingleActor, ResultingActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4873,7 +4873,7 @@ void UEnvQueryContext_BlueprintBase::ProvideSingleLocation(class UObject* Querie
 	Parms.QuerierObject = QuerierObject;
 	Parms.QuerierActor = QuerierActor;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideSingleLocation"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryContext_BlueprintBase", "ProvideSingleLocation", SDK_PARMS_SIZE(Params::EnvQueryContext_BlueprintBase_ProvideSingleLocation, ResultingLocation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4901,7 +4901,7 @@ void UEnvQueryInstanceBlueprintWrapper::SetNamedParam(class FName ParamName, flo
 	Parms.ParamName = ParamName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "SetNamedParam"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "SetNamedParam", SDK_PARMS_SIZE(Params::EnvQueryInstanceBlueprintWrapper_SetNamedParam, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4930,7 +4930,7 @@ float UEnvQueryInstanceBlueprintWrapper::GetItemScore(int32 ItemIndex) const
 
 	Parms.ItemIndex = ItemIndex;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetItemScore"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetItemScore", SDK_PARMS_SIZE(Params::EnvQueryInstanceBlueprintWrapper_GetItemScore, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4959,7 +4959,7 @@ bool UEnvQueryInstanceBlueprintWrapper::GetQueryResultsAsActors(TArray<class AAc
 
 	Params::EnvQueryInstanceBlueprintWrapper_GetQueryResultsAsActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetQueryResultsAsActors"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetQueryResultsAsActors", SDK_PARMS_SIZE(Params::EnvQueryInstanceBlueprintWrapper_GetQueryResultsAsActors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4991,7 +4991,7 @@ bool UEnvQueryInstanceBlueprintWrapper::GetQueryResultsAsLocations(TArray<struct
 
 	Params::EnvQueryInstanceBlueprintWrapper_GetQueryResultsAsLocations Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetQueryResultsAsLocations"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetQueryResultsAsLocations", SDK_PARMS_SIZE(Params::EnvQueryInstanceBlueprintWrapper_GetQueryResultsAsLocations, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5022,7 +5022,7 @@ TArray<class AActor*> UEnvQueryInstanceBlueprintWrapper::GetResultsAsActors() co
 
 	Params::EnvQueryInstanceBlueprintWrapper_GetResultsAsActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetResultsAsActors"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetResultsAsActors", SDK_PARMS_SIZE(Params::EnvQueryInstanceBlueprintWrapper_GetResultsAsActors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5050,7 +5050,7 @@ TArray<struct FVector> UEnvQueryInstanceBlueprintWrapper::GetResultsAsLocations(
 
 	Params::EnvQueryInstanceBlueprintWrapper_GetResultsAsLocations Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetResultsAsLocations"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryInstanceBlueprintWrapper", "GetResultsAsLocations", SDK_PARMS_SIZE(Params::EnvQueryInstanceBlueprintWrapper_GetResultsAsLocations, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5089,7 +5089,7 @@ class UEnvQueryInstanceBlueprintWrapper* UEnvQueryManager::RunEQSQuery(class UOb
 	Parms.RunMode = RunMode;
 	Parms.WrapperClass = WrapperClass;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryManager", "RunEQSQuery"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryManager", "RunEQSQuery", SDK_PARMS_SIZE(Params::EnvQueryManager_RunEQSQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5119,7 +5119,7 @@ void UEnvQueryGenerator_BlueprintBase::AddGeneratedActor(class AActor* Generated
 
 	Parms.GeneratedActor = GeneratedActor;
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "AddGeneratedActor"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "AddGeneratedActor", SDK_PARMS_SIZE(Params::EnvQueryGenerator_BlueprintBase_AddGeneratedActor, GeneratedActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5147,7 +5147,7 @@ void UEnvQueryGenerator_BlueprintBase::AddGeneratedVector(const struct FVector& 
 
 	Parms.GeneratedVector = std::move(GeneratedVector);
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "AddGeneratedVector"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "AddGeneratedVector", SDK_PARMS_SIZE(Params::EnvQueryGenerator_BlueprintBase_AddGeneratedVector, GeneratedVector)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5173,7 +5173,7 @@ void UEnvQueryGenerator_BlueprintBase::DoItemGeneration(const TArray<struct FVec
 
 	Parms.ContextLocations = std::move(ContextLocations);
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "DoItemGeneration"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "DoItemGeneration", SDK_PARMS_SIZE(Params::EnvQueryGenerator_BlueprintBase_DoItemGeneration, ContextLocations)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5194,7 +5194,7 @@ void UEnvQueryGenerator_BlueprintBase::DoItemGenerationFromActors(const TArray<c
 
 	Parms.ContextActors = std::move(ContextActors);
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "DoItemGenerationFromActors"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "DoItemGenerationFromActors", SDK_PARMS_SIZE(Params::EnvQueryGenerator_BlueprintBase_DoItemGenerationFromActors, ContextActors)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5215,7 +5215,7 @@ class UObject* UEnvQueryGenerator_BlueprintBase::GetQuerier() const
 
 	Params::EnvQueryGenerator_BlueprintBase_GetQuerier Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "GetQuerier"))
+	if (InSDKUtils::CanCall(Func, "EnvQueryGenerator_BlueprintBase", "GetQuerier", SDK_PARMS_SIZE(Params::EnvQueryGenerator_BlueprintBase_GetQuerier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5258,7 +5258,7 @@ int32 UNavLocalGridManager::AddLocalNavigationGridForBox(class UObject* WorldCon
 	Parms.Height = Height;
 	Parms.bRebuildGrids = bRebuildGrids;
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForBox"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForBox", SDK_PARMS_SIZE(Params::NavLocalGridManager_AddLocalNavigationGridForBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5301,7 +5301,7 @@ int32 UNavLocalGridManager::AddLocalNavigationGridForCapsule(class UObject* Worl
 	Parms.Height = Height;
 	Parms.bRebuildGrids = bRebuildGrids;
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForCapsule"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForCapsule", SDK_PARMS_SIZE(Params::NavLocalGridManager_AddLocalNavigationGridForCapsule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5340,7 +5340,7 @@ int32 UNavLocalGridManager::AddLocalNavigationGridForPoint(class UObject* WorldC
 	Parms.Height = Height;
 	Parms.bRebuildGrids = bRebuildGrids;
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForPoint"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForPoint", SDK_PARMS_SIZE(Params::NavLocalGridManager_AddLocalNavigationGridForPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5379,7 +5379,7 @@ int32 UNavLocalGridManager::AddLocalNavigationGridForPoints(class UObject* World
 	Parms.Height = Height;
 	Parms.bRebuildGrids = bRebuildGrids;
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForPoints"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "AddLocalNavigationGridForPoints", SDK_PARMS_SIZE(Params::NavLocalGridManager_AddLocalNavigationGridForPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5415,7 +5415,7 @@ bool UNavLocalGridManager::FindLocalNavigationGridPath(class UObject* WorldConte
 	Parms.Start = std::move(Start);
 	Parms.End = std::move(End);
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "FindLocalNavigationGridPath"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "FindLocalNavigationGridPath", SDK_PARMS_SIZE(Params::NavLocalGridManager_FindLocalNavigationGridPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5452,7 +5452,7 @@ void UNavLocalGridManager::RemoveLocalNavigationGrid(class UObject* WorldContext
 	Parms.GridId = GridId;
 	Parms.bRebuildGrids = bRebuildGrids;
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "RemoveLocalNavigationGrid"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "RemoveLocalNavigationGrid", SDK_PARMS_SIZE(Params::NavLocalGridManager_RemoveLocalNavigationGrid, bRebuildGrids)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5483,7 +5483,7 @@ bool UNavLocalGridManager::SetLocalNavigationGridDensity(class UObject* WorldCon
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.CellSize = CellSize;
 
-	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "SetLocalNavigationGridDensity"))
+	if (InSDKUtils::CanCall(Func, "NavLocalGridManager", "SetLocalNavigationGridDensity", SDK_PARMS_SIZE(Params::NavLocalGridManager_SetLocalNavigationGridDensity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5507,7 +5507,7 @@ void UAIPerceptionComponent::ForgetAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AIPerceptionComponent", "ForgetAll");
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "ForgetAll"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "ForgetAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5537,7 +5537,7 @@ bool UAIPerceptionComponent::GetActorsPerception(class AActor* Actor, struct FAc
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetActorsPerception"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetActorsPerception", SDK_PARMS_SIZE(Params::AIPerceptionComponent_GetActorsPerception, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5572,7 +5572,7 @@ void UAIPerceptionComponent::OnOwnerEndPlay(class AActor* Actor, EEndPlayReason 
 	Parms.Actor = Actor;
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "OnOwnerEndPlay"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "OnOwnerEndPlay", SDK_PARMS_SIZE(Params::AIPerceptionComponent_OnOwnerEndPlay, EndPlayReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5594,7 +5594,7 @@ void UAIPerceptionComponent::RequestStimuliListenerUpdate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AIPerceptionComponent", "RequestStimuliListenerUpdate");
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "RequestStimuliListenerUpdate"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "RequestStimuliListenerUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5624,7 +5624,7 @@ void UAIPerceptionComponent::SetSenseEnabled(TSubclassOf<class UAISense> SenseCl
 	Parms.SenseClass = SenseClass;
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "SetSenseEnabled"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "SetSenseEnabled", SDK_PARMS_SIZE(Params::AIPerceptionComponent_SetSenseEnabled, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5653,7 +5653,7 @@ void UAIPerceptionComponent::GetCurrentlyPerceivedActors(TSubclassOf<class UAISe
 
 	Parms.SenseToUse = SenseToUse;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetCurrentlyPerceivedActors"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetCurrentlyPerceivedActors", SDK_PARMS_SIZE(Params::AIPerceptionComponent_GetCurrentlyPerceivedActors, OutActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5685,7 +5685,7 @@ void UAIPerceptionComponent::GetKnownPerceivedActors(TSubclassOf<class UAISense>
 
 	Parms.SenseToUse = SenseToUse;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetKnownPerceivedActors"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetKnownPerceivedActors", SDK_PARMS_SIZE(Params::AIPerceptionComponent_GetKnownPerceivedActors, OutActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5714,7 +5714,7 @@ void UAIPerceptionComponent::GetPerceivedHostileActors(TArray<class AActor*>* Ou
 
 	Params::AIPerceptionComponent_GetPerceivedHostileActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetPerceivedHostileActors"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetPerceivedHostileActors", SDK_PARMS_SIZE(Params::AIPerceptionComponent_GetPerceivedHostileActors, OutActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5746,7 +5746,7 @@ void UAIPerceptionComponent::GetPerceivedHostileActorsBySense(const TSubclassOf<
 
 	Parms.SenseToUse = SenseToUse;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetPerceivedHostileActorsBySense"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "GetPerceivedHostileActorsBySense", SDK_PARMS_SIZE(Params::AIPerceptionComponent_GetPerceivedHostileActorsBySense, OutActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5778,7 +5778,7 @@ bool UAIPerceptionComponent::IsSenseEnabled(TSubclassOf<class UAISense> SenseCla
 
 	Parms.SenseClass = SenseClass;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "IsSenseEnabled"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionComponent", "IsSenseEnabled", SDK_PARMS_SIZE(Params::AIPerceptionComponent_IsSenseEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5808,7 +5808,7 @@ void UAIPerceptionStimuliSourceComponent::RegisterForSense(TSubclassOf<class UAI
 
 	Parms.SenseClass = SenseClass;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "RegisterForSense"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "RegisterForSense", SDK_PARMS_SIZE(Params::AIPerceptionStimuliSourceComponent_RegisterForSense, SenseClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5830,7 +5830,7 @@ void UAIPerceptionStimuliSourceComponent::RegisterWithPerceptionSystem()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AIPerceptionStimuliSourceComponent", "RegisterWithPerceptionSystem");
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "RegisterWithPerceptionSystem"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "RegisterWithPerceptionSystem", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5852,7 +5852,7 @@ void UAIPerceptionStimuliSourceComponent::UnregisterFromPerceptionSystem()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AIPerceptionStimuliSourceComponent", "UnregisterFromPerceptionSystem");
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "UnregisterFromPerceptionSystem"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "UnregisterFromPerceptionSystem", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5880,7 +5880,7 @@ void UAIPerceptionStimuliSourceComponent::UnregisterFromSense(TSubclassOf<class 
 
 	Parms.SenseClass = SenseClass;
 
-	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "UnregisterFromSense"))
+	if (InSDKUtils::CanCall(Func, "AIPerceptionStimuliSourceComponent", "UnregisterFromSense", SDK_PARMS_SIZE(Params::AIPerceptionStimuliSourceComponent_UnregisterFromSense, SenseClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5906,7 +5906,7 @@ void UAISense_Blueprint::K2_OnNewPawn(class APawn* NewPawn)
 
 	Parms.NewPawn = NewPawn;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "K2_OnNewPawn"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "K2_OnNewPawn", SDK_PARMS_SIZE(Params::AISense_Blueprint_K2_OnNewPawn, NewPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5929,7 +5929,7 @@ void UAISense_Blueprint::OnListenerRegistered(class AActor* ActorListener, class
 	Parms.ActorListener = ActorListener;
 	Parms.PerceptionComponent = PerceptionComponent;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnListenerRegistered"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnListenerRegistered", SDK_PARMS_SIZE(Params::AISense_Blueprint_OnListenerRegistered, PerceptionComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5952,7 +5952,7 @@ void UAISense_Blueprint::OnListenerUnregistered(class AActor* ActorListener, cla
 	Parms.ActorListener = ActorListener;
 	Parms.PerceptionComponent = PerceptionComponent;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnListenerUnregistered"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnListenerUnregistered", SDK_PARMS_SIZE(Params::AISense_Blueprint_OnListenerUnregistered, PerceptionComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5975,7 +5975,7 @@ void UAISense_Blueprint::OnListenerUpdated(class AActor* ActorListener, class UA
 	Parms.ActorListener = ActorListener;
 	Parms.PerceptionComponent = PerceptionComponent;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnListenerUpdated"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnListenerUpdated", SDK_PARMS_SIZE(Params::AISense_Blueprint_OnListenerUpdated, PerceptionComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5997,7 +5997,7 @@ float UAISense_Blueprint::OnUpdate(const TArray<class UAISenseEvent*>& EventsToP
 
 	Parms.EventsToProcess = std::move(EventsToProcess);
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnUpdate"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "OnUpdate", SDK_PARMS_SIZE(Params::AISense_Blueprint_OnUpdate, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -6020,7 +6020,7 @@ void UAISense_Blueprint::GetAllListenerActors(TArray<class AActor*>* ListenerAct
 
 	Params::AISense_Blueprint_GetAllListenerActors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "GetAllListenerActors"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "GetAllListenerActors", SDK_PARMS_SIZE(Params::AISense_Blueprint_GetAllListenerActors, ListenerActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6049,7 +6049,7 @@ void UAISense_Blueprint::GetAllListenerComponents(TArray<class UAIPerceptionComp
 
 	Params::AISense_Blueprint_GetAllListenerComponents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "GetAllListenerComponents"))
+	if (InSDKUtils::CanCall(Func, "AISense_Blueprint", "GetAllListenerComponents", SDK_PARMS_SIZE(Params::AISense_Blueprint_GetAllListenerComponents, ListenerComponents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6092,7 +6092,7 @@ void UAISense_Damage::ReportDamageEvent(class UObject* WorldContextObject, class
 	Parms.HitLocation = std::move(HitLocation);
 	Parms.Tag = Tag;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Damage", "ReportDamageEvent"))
+	if (InSDKUtils::CanCall(Func, "AISense_Damage", "ReportDamageEvent", SDK_PARMS_SIZE(Params::AISense_Damage_ReportDamageEvent, Tag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6130,7 +6130,7 @@ void UAISense_Hearing::ReportNoiseEvent(class UObject* WorldContextObject, const
 	Parms.MaxRange = MaxRange;
 	Parms.Tag = Tag;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Hearing", "ReportNoiseEvent"))
+	if (InSDKUtils::CanCall(Func, "AISense_Hearing", "ReportNoiseEvent", SDK_PARMS_SIZE(Params::AISense_Hearing_ReportNoiseEvent, Tag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6162,7 +6162,7 @@ void UAISense_Prediction::RequestControllerPredictionEvent(class AAIController* 
 	Parms.PredictedActor = PredictedActor;
 	Parms.PredictionTime = PredictionTime;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Prediction", "RequestControllerPredictionEvent"))
+	if (InSDKUtils::CanCall(Func, "AISense_Prediction", "RequestControllerPredictionEvent", SDK_PARMS_SIZE(Params::AISense_Prediction_RequestControllerPredictionEvent, PredictionTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6194,7 +6194,7 @@ void UAISense_Prediction::RequestPawnPredictionEvent(class APawn* Requestor, cla
 	Parms.PredictedActor = PredictedActor;
 	Parms.PredictionTime = PredictionTime;
 
-	if (InSDKUtils::CanCall(Func, "AISense_Prediction", "RequestPawnPredictionEvent"))
+	if (InSDKUtils::CanCall(Func, "AISense_Prediction", "RequestPawnPredictionEvent", SDK_PARMS_SIZE(Params::AISense_Prediction_RequestPawnPredictionEvent, PredictionTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6228,7 +6228,7 @@ void UAISense_Touch::ReportTouchEvent(class UObject* WorldContextObject, class A
 	Parms.OtherActor = OtherActor;
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "AISense_Touch", "ReportTouchEvent"))
+	if (InSDKUtils::CanCall(Func, "AISense_Touch", "ReportTouchEvent", SDK_PARMS_SIZE(Params::AISense_Touch_ReportTouchEvent, Location)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6256,7 +6256,7 @@ void UPawnSensingComponent::SetPeripheralVisionAngle(const float NewPeripheralVi
 
 	Parms.NewPeripheralVisionAngle = NewPeripheralVisionAngle;
 
-	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "SetPeripheralVisionAngle"))
+	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "SetPeripheralVisionAngle", SDK_PARMS_SIZE(Params::PawnSensingComponent_SetPeripheralVisionAngle, NewPeripheralVisionAngle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6284,7 +6284,7 @@ void UPawnSensingComponent::SetSensingInterval(const float NewSensingInterval)
 
 	Parms.NewSensingInterval = NewSensingInterval;
 
-	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "SetSensingInterval"))
+	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "SetSensingInterval", SDK_PARMS_SIZE(Params::PawnSensingComponent_SetSensingInterval, NewSensingInterval)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6312,7 +6312,7 @@ void UPawnSensingComponent::SetSensingUpdatesEnabled(const bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "SetSensingUpdatesEnabled"))
+	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "SetSensingUpdatesEnabled", SDK_PARMS_SIZE(Params::PawnSensingComponent_SetSensingUpdatesEnabled, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6338,7 +6338,7 @@ float UPawnSensingComponent::GetPeripheralVisionAngle() const
 
 	Params::PawnSensingComponent_GetPeripheralVisionAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "GetPeripheralVisionAngle"))
+	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "GetPeripheralVisionAngle", SDK_PARMS_SIZE(Params::PawnSensingComponent_GetPeripheralVisionAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6366,7 +6366,7 @@ float UPawnSensingComponent::GetPeripheralVisionCosine() const
 
 	Params::PawnSensingComponent_GetPeripheralVisionCosine Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "GetPeripheralVisionCosine"))
+	if (InSDKUtils::CanCall(Func, "PawnSensingComponent", "GetPeripheralVisionCosine", SDK_PARMS_SIZE(Params::PawnSensingComponent_GetPeripheralVisionCosine, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6417,7 +6417,7 @@ class UAITask_MoveTo* UAITask_MoveTo::AIMoveTo(class AAIController* Controller, 
 	Parms.ProjectGoalOnNavigation = ProjectGoalOnNavigation;
 	Parms.RequireNavigableEndLocation = RequireNavigableEndLocation;
 
-	if (InSDKUtils::CanCall(Func, "AITask_MoveTo", "AIMoveTo"))
+	if (InSDKUtils::CanCall(Func, "AITask_MoveTo", "AIMoveTo", SDK_PARMS_SIZE(Params::AITask_MoveTo_AIMoveTo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6450,7 +6450,7 @@ class UAITask_RunEQS* UAITask_RunEQS::RunEQS(class AAIController* Controller, cl
 	Parms.Controller = Controller;
 	Parms.QueryTemplate = QueryTemplate;
 
-	if (InSDKUtils::CanCall(Func, "AITask_RunEQS", "RunEQS"))
+	if (InSDKUtils::CanCall(Func, "AITask_RunEQS", "RunEQS", SDK_PARMS_SIZE(Params::AITask_RunEQS_RunEQS, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -24,7 +24,7 @@ void UWBP_CorporationRecipeSlot_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_CorporationRecipeSlot_C::ExecuteUbergraph_WBP_CorporationRecipeSlot(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ExecuteUbergraph_WBP_CorporationRecipeSlot"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ExecuteUbergraph_WBP_CorporationRecipeSlot", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_ExecuteUbergraph_WBP_CorporationRecipeSlot, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_CorporationRecipeSlot_C::SetColors(const struct FLinearColor& Highligh
 
 	Parms.HighlightColor = std::move(HighlightColor);
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetColors", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_SetColors, HighlightColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_CorporationRecipeSlot_C::SetFillAlignment()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFillAlignment", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetFillAlignment"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetFillAlignment", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void UWBP_CorporationRecipeSlot_C::SetRecipeDisabled(bool bLevelFinished)
 
 	Parms.bLevelFinished = bLevelFinished;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetRecipeDisabled"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetRecipeDisabled", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_SetRecipeDisabled, bLevelFinished)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void UWBP_CorporationRecipeSlot_C::SetRecipeLocked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRecipeLocked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetRecipeLocked"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "SetRecipeLocked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -138,7 +138,7 @@ void UWBP_CorporationRecipeSlot_C::ShowChooseText(bool Show)
 
 	Parms.Show = Show;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowChooseText"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowChooseText", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_ShowChooseText, Show)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -159,7 +159,7 @@ void UWBP_CorporationRecipeSlot_C::ShowHighlight(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowHighlight"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowHighlight", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_ShowHighlight, bHighlight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -180,7 +180,7 @@ void UWBP_CorporationRecipeSlot_C::ShowItemNameInIcon(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowItemNameInIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowItemNameInIcon", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_ShowItemNameInIcon, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -203,7 +203,7 @@ void UWBP_CorporationRecipeSlot_C::ShowPoints(bool bShow, int32 Points_0)
 	Parms.bShow = bShow;
 	Parms.Points_0 = Points_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowPoints"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowPoints", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_ShowPoints, Points_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -224,7 +224,7 @@ void UWBP_CorporationRecipeSlot_C::ShowSelection(bool bSelected)
 
 	Parms.bSelected = bSelected;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowSelection"))
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationRecipeSlot_C", "ShowSelection", SDK_PARMS_SIZE(Params::WBP_CorporationRecipeSlot_C_ShowSelection, bSelected)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

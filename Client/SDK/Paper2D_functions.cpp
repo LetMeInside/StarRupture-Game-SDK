@@ -35,7 +35,7 @@ int32 UPaperFlipbook::GetKeyFrameIndexAtTime(float Time, bool bClampToEnds) cons
 	Parms.Time = Time;
 	Parms.bClampToEnds = bClampToEnds;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetKeyFrameIndexAtTime"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetKeyFrameIndexAtTime", SDK_PARMS_SIZE(Params::PaperFlipbook_GetKeyFrameIndexAtTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -63,7 +63,7 @@ int32 UPaperFlipbook::GetNumFrames() const
 
 	Params::PaperFlipbook_GetNumFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetNumFrames"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetNumFrames", SDK_PARMS_SIZE(Params::PaperFlipbook_GetNumFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -91,7 +91,7 @@ int32 UPaperFlipbook::GetNumKeyFrames() const
 
 	Params::PaperFlipbook_GetNumKeyFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetNumKeyFrames"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetNumKeyFrames", SDK_PARMS_SIZE(Params::PaperFlipbook_GetNumKeyFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ class UPaperSprite* UPaperFlipbook::GetSpriteAtFrame(int32 FrameIndex) const
 
 	Parms.FrameIndex = FrameIndex;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetSpriteAtFrame"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetSpriteAtFrame", SDK_PARMS_SIZE(Params::PaperFlipbook_GetSpriteAtFrame, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -155,7 +155,7 @@ class UPaperSprite* UPaperFlipbook::GetSpriteAtTime(float Time, bool bClampToEnd
 	Parms.Time = Time;
 	Parms.bClampToEnds = bClampToEnds;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetSpriteAtTime"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetSpriteAtTime", SDK_PARMS_SIZE(Params::PaperFlipbook_GetSpriteAtTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -183,7 +183,7 @@ float UPaperFlipbook::GetTotalDuration() const
 
 	Params::PaperFlipbook_GetTotalDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetTotalDuration"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "GetTotalDuration", SDK_PARMS_SIZE(Params::PaperFlipbook_GetTotalDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -214,7 +214,7 @@ bool UPaperFlipbook::IsValidKeyFrameIndex(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "IsValidKeyFrameIndex"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbook", "IsValidKeyFrameIndex", SDK_PARMS_SIZE(Params::PaperFlipbook_IsValidKeyFrameIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -242,7 +242,7 @@ class UPaperFlipbook* UPaperFlipbookComponent::GetFlipbook()
 
 	Params::PaperFlipbookComponent_GetFlipbook Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbook"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbook", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetFlipbook, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -272,7 +272,7 @@ void UPaperFlipbookComponent::OnRep_SourceFlipbook(class UPaperFlipbook* OldFlip
 
 	Parms.OldFlipbook = OldFlipbook;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "OnRep_SourceFlipbook"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "OnRep_SourceFlipbook", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_OnRep_SourceFlipbook, OldFlipbook)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -294,7 +294,7 @@ void UPaperFlipbookComponent::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperFlipbookComponent", "Play");
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "Play"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "Play", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -316,7 +316,7 @@ void UPaperFlipbookComponent::PlayFromStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperFlipbookComponent", "PlayFromStart");
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "PlayFromStart"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "PlayFromStart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -338,7 +338,7 @@ void UPaperFlipbookComponent::Reverse()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperFlipbookComponent", "Reverse");
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "Reverse"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "Reverse", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -360,7 +360,7 @@ void UPaperFlipbookComponent::ReverseFromEnd()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperFlipbookComponent", "ReverseFromEnd");
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "ReverseFromEnd"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "ReverseFromEnd", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -389,7 +389,7 @@ bool UPaperFlipbookComponent::SetFlipbook(class UPaperFlipbook* NewFlipbook)
 
 	Parms.NewFlipbook = NewFlipbook;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetFlipbook"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetFlipbook", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetFlipbook, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -419,7 +419,7 @@ void UPaperFlipbookComponent::SetLooping(bool bNewLooping)
 
 	Parms.bNewLooping = bNewLooping;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetLooping"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetLooping", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetLooping, bNewLooping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -447,7 +447,7 @@ void UPaperFlipbookComponent::SetNewTime(float NewTime)
 
 	Parms.NewTime = NewTime;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetNewTime"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetNewTime", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetNewTime, NewTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -477,7 +477,7 @@ void UPaperFlipbookComponent::SetPlaybackPosition(float NewPosition, bool bFireE
 	Parms.NewPosition = NewPosition;
 	Parms.bFireEvents = bFireEvents;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetPlaybackPosition"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetPlaybackPosition", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetPlaybackPosition, bFireEvents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -507,7 +507,7 @@ void UPaperFlipbookComponent::SetPlaybackPositionInFrames(int32 NewFramePosition
 	Parms.NewFramePosition = NewFramePosition;
 	Parms.bFireEvents = bFireEvents;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetPlaybackPositionInFrames"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetPlaybackPositionInFrames", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetPlaybackPositionInFrames, bFireEvents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -535,7 +535,7 @@ void UPaperFlipbookComponent::SetPlayRate(float NewRate)
 
 	Parms.NewRate = NewRate;
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetPlayRate", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetPlayRate, NewRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -563,7 +563,7 @@ void UPaperFlipbookComponent::SetSpriteColor(const struct FLinearColor& NewColor
 
 	Parms.NewColor = std::move(NewColor);
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetSpriteColor"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "SetSpriteColor", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_SetSpriteColor, NewColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -585,7 +585,7 @@ void UPaperFlipbookComponent::Stop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperFlipbookComponent", "Stop");
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "Stop"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "Stop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -611,7 +611,7 @@ float UPaperFlipbookComponent::GetFlipbookFramerate() const
 
 	Params::PaperFlipbookComponent_GetFlipbookFramerate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbookFramerate"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbookFramerate", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetFlipbookFramerate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -639,7 +639,7 @@ float UPaperFlipbookComponent::GetFlipbookLength() const
 
 	Params::PaperFlipbookComponent_GetFlipbookLength Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbookLength"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbookLength", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetFlipbookLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -667,7 +667,7 @@ int32 UPaperFlipbookComponent::GetFlipbookLengthInFrames() const
 
 	Params::PaperFlipbookComponent_GetFlipbookLengthInFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbookLengthInFrames"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetFlipbookLengthInFrames", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetFlipbookLengthInFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -695,7 +695,7 @@ float UPaperFlipbookComponent::GetPlaybackPosition() const
 
 	Params::PaperFlipbookComponent_GetPlaybackPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetPlaybackPosition"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetPlaybackPosition", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetPlaybackPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -723,7 +723,7 @@ int32 UPaperFlipbookComponent::GetPlaybackPositionInFrames() const
 
 	Params::PaperFlipbookComponent_GetPlaybackPositionInFrames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetPlaybackPositionInFrames"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetPlaybackPositionInFrames", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetPlaybackPositionInFrames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -751,7 +751,7 @@ float UPaperFlipbookComponent::GetPlayRate() const
 
 	Params::PaperFlipbookComponent_GetPlayRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetPlayRate"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetPlayRate", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetPlayRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -779,7 +779,7 @@ struct FLinearColor UPaperFlipbookComponent::GetSpriteColor() const
 
 	Params::PaperFlipbookComponent_GetSpriteColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetSpriteColor"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "GetSpriteColor", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_GetSpriteColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -807,7 +807,7 @@ bool UPaperFlipbookComponent::IsLooping() const
 
 	Params::PaperFlipbookComponent_IsLooping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "IsLooping"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "IsLooping", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_IsLooping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -835,7 +835,7 @@ bool UPaperFlipbookComponent::IsPlaying() const
 
 	Params::PaperFlipbookComponent_IsPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "IsPlaying"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "IsPlaying", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_IsPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -863,7 +863,7 @@ bool UPaperFlipbookComponent::IsReversing() const
 
 	Params::PaperFlipbookComponent_IsReversing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "IsReversing"))
+	if (InSDKUtils::CanCall(Func, "PaperFlipbookComponent", "IsReversing", SDK_PARMS_SIZE(Params::PaperFlipbookComponent_IsReversing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -900,7 +900,7 @@ int32 UPaperGroupedSpriteComponent::AddInstance(const struct FTransform& Transfo
 	Parms.bWorldSpace = bWorldSpace;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "AddInstance"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "AddInstance", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_AddInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -924,7 +924,7 @@ void UPaperGroupedSpriteComponent::ClearInstances()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperGroupedSpriteComponent", "ClearInstances");
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "ClearInstances"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "ClearInstances", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -953,7 +953,7 @@ bool UPaperGroupedSpriteComponent::RemoveInstance(int32 InstanceIndex)
 
 	Parms.InstanceIndex = InstanceIndex;
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "RemoveInstance"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "RemoveInstance", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_RemoveInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -983,7 +983,7 @@ void UPaperGroupedSpriteComponent::SortInstancesAlongAxis(const struct FVector& 
 
 	Parms.WorldSpaceSortAxis = std::move(WorldSpaceSortAxis);
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "SortInstancesAlongAxis"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "SortInstancesAlongAxis", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_SortInstancesAlongAxis, WorldSpaceSortAxis)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1016,7 +1016,7 @@ bool UPaperGroupedSpriteComponent::UpdateInstanceColor(int32 InstanceIndex, cons
 	Parms.NewInstanceColor = std::move(NewInstanceColor);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "UpdateInstanceColor"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "UpdateInstanceColor", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_UpdateInstanceColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1055,7 +1055,7 @@ bool UPaperGroupedSpriteComponent::UpdateInstanceTransform(int32 InstanceIndex, 
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 	Parms.bTeleport = bTeleport;
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "UpdateInstanceTransform"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "UpdateInstanceTransform", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_UpdateInstanceTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1083,7 +1083,7 @@ int32 UPaperGroupedSpriteComponent::GetInstanceCount() const
 
 	Params::PaperGroupedSpriteComponent_GetInstanceCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "GetInstanceCount"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "GetInstanceCount", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_GetInstanceCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1117,7 +1117,7 @@ bool UPaperGroupedSpriteComponent::GetInstanceTransform(int32 InstanceIndex, str
 	Parms.InstanceIndex = InstanceIndex;
 	Parms.bWorldSpace = bWorldSpace;
 
-	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "GetInstanceTransform"))
+	if (InSDKUtils::CanCall(Func, "PaperGroupedSpriteComponent", "GetInstanceTransform", SDK_PARMS_SIZE(Params::PaperGroupedSpriteComponent_GetInstanceTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1155,7 +1155,7 @@ struct FSlateBrush UPaperSpriteBlueprintLibrary::MakeBrushFromSprite(class UPape
 	Parms.Width = Width;
 	Parms.Height = Height;
 
-	if (InSDKUtils::CanCall(Func, "PaperSpriteBlueprintLibrary", "MakeBrushFromSprite"))
+	if (InSDKUtils::CanCall(Func, "PaperSpriteBlueprintLibrary", "MakeBrushFromSprite", SDK_PARMS_SIZE(Params::PaperSpriteBlueprintLibrary_MakeBrushFromSprite, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1183,7 +1183,7 @@ class UPaperSprite* UPaperSpriteComponent::GetSprite()
 
 	Params::PaperSpriteComponent_GetSprite Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperSpriteComponent", "GetSprite"))
+	if (InSDKUtils::CanCall(Func, "PaperSpriteComponent", "GetSprite", SDK_PARMS_SIZE(Params::PaperSpriteComponent_GetSprite, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1214,7 +1214,7 @@ bool UPaperSpriteComponent::SetSprite(class UPaperSprite* NewSprite)
 
 	Parms.NewSprite = NewSprite;
 
-	if (InSDKUtils::CanCall(Func, "PaperSpriteComponent", "SetSprite"))
+	if (InSDKUtils::CanCall(Func, "PaperSpriteComponent", "SetSprite", SDK_PARMS_SIZE(Params::PaperSpriteComponent_SetSprite, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1244,7 +1244,7 @@ void UPaperSpriteComponent::SetSpriteColor(const struct FLinearColor& NewColor)
 
 	Parms.NewColor = std::move(NewColor);
 
-	if (InSDKUtils::CanCall(Func, "PaperSpriteComponent", "SetSpriteColor"))
+	if (InSDKUtils::CanCall(Func, "PaperSpriteComponent", "SetSpriteColor", SDK_PARMS_SIZE(Params::PaperSpriteComponent_SetSpriteColor, NewColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1270,7 +1270,7 @@ class UPaperTileLayer* UPaperTileMapComponent::AddNewLayer()
 
 	Params::PaperTileMapComponent_AddNewLayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "AddNewLayer"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "AddNewLayer", SDK_PARMS_SIZE(Params::PaperTileMapComponent_AddNewLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1310,7 +1310,7 @@ void UPaperTileMapComponent::CreateNewTileMap(int32 MapWidth_0, int32 MapHeight_
 	Parms.PixelsPerUnrealUnit = PixelsPerUnrealUnit;
 	Parms.bCreateLayer = bCreateLayer;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "CreateNewTileMap"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "CreateNewTileMap", SDK_PARMS_SIZE(Params::PaperTileMapComponent_CreateNewTileMap, bCreateLayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1338,7 +1338,7 @@ void UPaperTileMapComponent::GetMapSize(int32* MapWidth_0, int32* MapHeight_0, i
 
 	Params::PaperTileMapComponent_GetMapSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetMapSize"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetMapSize", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetMapSize, NumLayers)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1369,7 +1369,7 @@ void UPaperTileMapComponent::MakeTileMapEditable()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperTileMapComponent", "MakeTileMapEditable");
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "MakeTileMapEditable"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "MakeTileMapEditable", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1391,7 +1391,7 @@ void UPaperTileMapComponent::RebuildCollision()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PaperTileMapComponent", "RebuildCollision");
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "RebuildCollision"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "RebuildCollision", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1421,7 +1421,7 @@ void UPaperTileMapComponent::ResizeMap(int32 NewWidthInTiles, int32 NewHeightInT
 	Parms.NewWidthInTiles = NewWidthInTiles;
 	Parms.NewHeightInTiles = NewHeightInTiles;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "ResizeMap"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "ResizeMap", SDK_PARMS_SIZE(Params::PaperTileMapComponent_ResizeMap, NewHeightInTiles)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1451,7 +1451,7 @@ void UPaperTileMapComponent::SetDefaultCollisionThickness(float Thickness, bool 
 	Parms.Thickness = Thickness;
 	Parms.bRebuildCollision = bRebuildCollision;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetDefaultCollisionThickness"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetDefaultCollisionThickness", SDK_PARMS_SIZE(Params::PaperTileMapComponent_SetDefaultCollisionThickness, bRebuildCollision)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1491,7 +1491,7 @@ void UPaperTileMapComponent::SetLayerCollision(int32 Layer, bool bHasCollision, 
 	Parms.CustomOffset = CustomOffset;
 	Parms.bRebuildCollision = bRebuildCollision;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetLayerCollision"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetLayerCollision", SDK_PARMS_SIZE(Params::PaperTileMapComponent_SetLayerCollision, bRebuildCollision)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1521,7 +1521,7 @@ void UPaperTileMapComponent::SetLayerColor(const struct FLinearColor& NewColor, 
 	Parms.NewColor = std::move(NewColor);
 	Parms.Layer = Layer;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetLayerColor"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetLayerColor", SDK_PARMS_SIZE(Params::PaperTileMapComponent_SetLayerColor, Layer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1555,7 +1555,7 @@ void UPaperTileMapComponent::SetTile(int32 X, int32 Y, int32 Layer, const struct
 	Parms.Layer = Layer;
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetTile"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetTile", SDK_PARMS_SIZE(Params::PaperTileMapComponent_SetTile, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1584,7 +1584,7 @@ bool UPaperTileMapComponent::SetTileMap(class UPaperTileMap* NewTileMap)
 
 	Parms.NewTileMap = NewTileMap;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetTileMap"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetTileMap", SDK_PARMS_SIZE(Params::PaperTileMapComponent_SetTileMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1614,7 +1614,7 @@ void UPaperTileMapComponent::SetTileMapColor(const struct FLinearColor& NewColor
 
 	Parms.NewColor = std::move(NewColor);
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetTileMapColor"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "SetTileMapColor", SDK_PARMS_SIZE(Params::PaperTileMapComponent_SetTileMapColor, NewColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1643,7 +1643,7 @@ struct FLinearColor UPaperTileMapComponent::GetLayerColor(int32 Layer) const
 
 	Parms.Layer = Layer;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetLayerColor"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetLayerColor", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetLayerColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1678,7 +1678,7 @@ struct FPaperTileInfo UPaperTileMapComponent::GetTile(int32 X, int32 Y, int32 La
 	Parms.Y = Y;
 	Parms.Layer = Layer;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTile"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTile", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetTile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1715,7 +1715,7 @@ struct FVector UPaperTileMapComponent::GetTileCenterPosition(int32 TileX, int32 
 	Parms.LayerIndex = LayerIndex;
 	Parms.bWorldSpace = bWorldSpace;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTileCenterPosition"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTileCenterPosition", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetTileCenterPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1752,7 +1752,7 @@ struct FVector UPaperTileMapComponent::GetTileCornerPosition(int32 TileX, int32 
 	Parms.LayerIndex = LayerIndex;
 	Parms.bWorldSpace = bWorldSpace;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTileCornerPosition"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTileCornerPosition", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetTileCornerPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1780,7 +1780,7 @@ struct FLinearColor UPaperTileMapComponent::GetTileMapColor() const
 
 	Params::PaperTileMapComponent_GetTileMapColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTileMapColor"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTileMapColor", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetTileMapColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1817,7 +1817,7 @@ void UPaperTileMapComponent::GetTilePolygon(int32 TileX, int32 TileY, TArray<str
 	Parms.LayerIndex = LayerIndex;
 	Parms.bWorldSpace = bWorldSpace;
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTilePolygon"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "GetTilePolygon", SDK_PARMS_SIZE(Params::PaperTileMapComponent_GetTilePolygon, bWorldSpace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1846,7 +1846,7 @@ bool UPaperTileMapComponent::OwnsTileMap() const
 
 	Params::PaperTileMapComponent_OwnsTileMap Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "OwnsTileMap"))
+	if (InSDKUtils::CanCall(Func, "PaperTileMapComponent", "OwnsTileMap", SDK_PARMS_SIZE(Params::PaperTileMapComponent_OwnsTileMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1876,7 +1876,7 @@ void UPaperTerrainComponent::SetTerrainColor(const struct FLinearColor& NewColor
 
 	Parms.NewColor = std::move(NewColor);
 
-	if (InSDKUtils::CanCall(Func, "PaperTerrainComponent", "SetTerrainColor"))
+	if (InSDKUtils::CanCall(Func, "PaperTerrainComponent", "SetTerrainColor", SDK_PARMS_SIZE(Params::PaperTerrainComponent_SetTerrainColor, NewColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1909,7 +1909,7 @@ void UTileMapBlueprintLibrary::BreakTile(const struct FPaperTileInfo& Tile, int3
 
 	Parms.Tile = std::move(Tile);
 
-	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "BreakTile"))
+	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "BreakTile", SDK_PARMS_SIZE(Params::TileMapBlueprintLibrary_BreakTile, bFlipD)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1953,7 +1953,7 @@ struct FTransform UTileMapBlueprintLibrary::GetTileTransform(const struct FPaper
 
 	Parms.Tile = std::move(Tile);
 
-	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "GetTileTransform"))
+	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "GetTileTransform", SDK_PARMS_SIZE(Params::TileMapBlueprintLibrary_GetTileTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1984,7 +1984,7 @@ class FName UTileMapBlueprintLibrary::GetTileUserData(const struct FPaperTileInf
 
 	Parms.Tile = std::move(Tile);
 
-	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "GetTileUserData"))
+	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "GetTileUserData", SDK_PARMS_SIZE(Params::TileMapBlueprintLibrary_GetTileUserData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2023,7 +2023,7 @@ struct FPaperTileInfo UTileMapBlueprintLibrary::MakeTile(int32 TileIndex, class 
 	Parms.bFlipV = bFlipV;
 	Parms.bFlipD = bFlipD;
 
-	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "MakeTile"))
+	if (InSDKUtils::CanCall(Func, "TileMapBlueprintLibrary", "MakeTile", SDK_PARMS_SIZE(Params::TileMapBlueprintLibrary_MakeTile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

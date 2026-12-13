@@ -24,7 +24,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::CancelProjectiles()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelProjectiles", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "CancelProjectiles"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "CancelProjectiles", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::DeactivateVFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateVFX", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "DeactivateVFX"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "DeactivateVFX", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::ExecuteUbergraph_BP_Exploder_Tier2_Ac
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ExecuteUbergraph_BP_Exploder_Tier2_Actor_Character"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ExecuteUbergraph_BP_Exploder_Tier2_Actor_Character", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_ExecuteUbergraph_BP_Exploder_Tier2_Actor_Character, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -79,7 +79,7 @@ int32 ABP_Exploder_Tier2_Actor_Character_C::GetMovementFailsNum()
 
 	Params::BP_Exploder_Tier2_Actor_Character_C_GetMovementFailsNum Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "GetMovementFailsNum"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "GetMovementFailsNum", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_GetMovementFailsNum, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -100,7 +100,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::GetNiagaraEyeSystem(class UNiagaraCom
 
 	Params::BP_Exploder_Tier2_Actor_Character_C_GetNiagaraEyeSystem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "GetNiagaraEyeSystem"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "GetNiagaraEyeSystem", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_GetNiagaraEyeSystem, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -118,7 +118,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnExitActorPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnExitActorPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -133,7 +133,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnPrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnPrepareForPooling", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -154,7 +154,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnProjectileDestroyed(class FName Soc
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnProjectileDestroyed"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnProjectileDestroyed", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_OnProjectileDestroyed, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -175,7 +175,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnProjectileLaunched(class FName Sock
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnProjectileLaunched"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnProjectileLaunched", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_OnProjectileLaunched, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -198,7 +198,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnProjectileLoaded(class FName Socket
 	Parms.SocketName = SocketName;
 	Parms.Projectile = Projectile;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnProjectileLoaded"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnProjectileLoaded", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_OnProjectileLoaded, Projectile)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -213,7 +213,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnRep_LeftProjectileLoaded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_LeftProjectileLoaded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnRep_LeftProjectileLoaded"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnRep_LeftProjectileLoaded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -228,7 +228,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::OnRep_RightProjectileLoaded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_RightProjectileLoaded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnRep_RightProjectileLoaded"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "OnRep_RightProjectileLoaded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -249,7 +249,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::ProjectileDestroyed(class FName Socke
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ProjectileDestroyed"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ProjectileDestroyed", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_ProjectileDestroyed, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -264,7 +264,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -285,7 +285,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -306,7 +306,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::RegisterMovementFailed(double Movemen
 
 	Parms.MovementFailedExpTime = MovementFailedExpTime;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "RegisterMovementFailed"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "RegisterMovementFailed", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_RegisterMovementFailed, MovementFailedExpTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -321,7 +321,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::StartActivationTimer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartActivationTimer", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "StartActivationTimer"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "StartActivationTimer", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -336,7 +336,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::StartExplosionTimer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartExplosionTimer", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "StartExplosionTimer"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "StartExplosionTimer", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -351,7 +351,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::StartExplosionWindUp()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartExplosionWindUp", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "StartExplosionWindUp"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "StartExplosionWindUp", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -366,7 +366,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::TL_Postprocess__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_Postprocess__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TL_Postprocess__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TL_Postprocess__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -381,7 +381,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::TL_Postprocess__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_Postprocess__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TL_Postprocess__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TL_Postprocess__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -402,7 +402,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::TryDestroyInfectionEntity(bool Instan
 
 	Parms.Instant = Instant;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TryDestroyInfectionEntity"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TryDestroyInfectionEntity", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_TryDestroyInfectionEntity, Instant)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -417,7 +417,7 @@ void ABP_Exploder_Tier2_Actor_Character_C::TrySpawnInfectionEntity()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TrySpawnInfectionEntity", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TrySpawnInfectionEntity"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "TrySpawnInfectionEntity", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -436,7 +436,7 @@ bool ABP_Exploder_Tier2_Actor_Character_C::IsExploderDead() const
 
 	Params::BP_Exploder_Tier2_Actor_Character_C_IsExploderDead Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "IsExploderDead"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "IsExploderDead", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_IsExploderDead, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -457,7 +457,7 @@ bool ABP_Exploder_Tier2_Actor_Character_C::ShouldSpawnHugeCollision() const
 
 	Params::BP_Exploder_Tier2_Actor_Character_C_ShouldSpawnHugeCollision Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ShouldSpawnHugeCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_Actor_Character_C", "ShouldSpawnHugeCollision", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_Actor_Character_C_ShouldSpawnHugeCollision, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

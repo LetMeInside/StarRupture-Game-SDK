@@ -26,7 +26,7 @@ void ALobbyBeaconClient::ClientAckJoiningServer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconClient", "ClientAckJoiningServer");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientAckJoiningServer"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientAckJoiningServer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -48,7 +48,7 @@ void ALobbyBeaconClient::ClientJoinGame()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconClient", "ClientJoinGame");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientJoinGame"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientJoinGame", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -78,7 +78,7 @@ void ALobbyBeaconClient::ClientLoginComplete(const struct FUniqueNetIdRepl& InUn
 	Parms.InUniqueId = std::move(InUniqueId);
 	Parms.bWasSuccessful = bWasSuccessful;
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientLoginComplete"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientLoginComplete", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ClientLoginComplete, bWasSuccessful)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -108,7 +108,7 @@ void ALobbyBeaconClient::ClientPlayerJoined(const class FText& NewPlayerName, co
 	Parms.NewPlayerName = std::move(NewPlayerName);
 	Parms.InUniqueId = std::move(InUniqueId);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientPlayerJoined"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientPlayerJoined", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ClientPlayerJoined, InUniqueId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -136,7 +136,7 @@ void ALobbyBeaconClient::ClientPlayerLeft(const struct FUniqueNetIdRepl& InUniqu
 
 	Parms.InUniqueId = std::move(InUniqueId);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientPlayerLeft"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientPlayerLeft", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ClientPlayerLeft, InUniqueId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ void ALobbyBeaconClient::ClientSetInviteFlags(const struct FJoinabilitySettings&
 
 	Parms.Settings = std::move(Settings);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientSetInviteFlags"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientSetInviteFlags", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ClientSetInviteFlags, Settings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -192,7 +192,7 @@ void ALobbyBeaconClient::ClientWasKicked(const class FText& KickReason)
 
 	Parms.KickReason = std::move(KickReason);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientWasKicked"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ClientWasKicked", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ClientWasKicked, KickReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ void ALobbyBeaconClient::ServerCheat(const class FString& Msg)
 
 	Parms.Msg = std::move(Msg);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerCheat"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerCheat", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ServerCheat, Msg)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -242,7 +242,7 @@ void ALobbyBeaconClient::ServerDisconnectFromLobby()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconClient", "ServerDisconnectFromLobby");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerDisconnectFromLobby"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerDisconnectFromLobby", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -272,7 +272,7 @@ void ALobbyBeaconClient::ServerKickPlayer(const struct FUniqueNetIdRepl& PlayerT
 	Parms.PlayerToKick = std::move(PlayerToKick);
 	Parms.Reason = std::move(Reason);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerKickPlayer"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerKickPlayer", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ServerKickPlayer, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -304,7 +304,7 @@ void ALobbyBeaconClient::ServerLoginPlayer(const class FString& InSessionId, con
 	Parms.InUniqueId = std::move(InUniqueId);
 	Parms.UrlString = std::move(UrlString);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerLoginPlayer"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerLoginPlayer", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ServerLoginPlayer, UrlString)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ void ALobbyBeaconClient::ServerNotifyJoiningServer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconClient", "ServerNotifyJoiningServer");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerNotifyJoiningServer"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerNotifyJoiningServer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -356,7 +356,7 @@ void ALobbyBeaconClient::ServerSetPartyOwner(const struct FUniqueNetIdRepl& InUn
 	Parms.InUniqueId = std::move(InUniqueId);
 	Parms.InPartyOwnerId = std::move(InPartyOwnerId);
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerSetPartyOwner"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconClient", "ServerSetPartyOwner", SDK_PARMS_SIZE(Params::LobbyBeaconClient_ServerSetPartyOwner, InPartyOwnerId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -378,7 +378,7 @@ void ALobbyBeaconPlayerState::OnRep_InLobby()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconPlayerState", "OnRep_InLobby");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconPlayerState", "OnRep_InLobby"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconPlayerState", "OnRep_InLobby", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -400,7 +400,7 @@ void ALobbyBeaconPlayerState::OnRep_PartyOwner()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconPlayerState", "OnRep_PartyOwner");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconPlayerState", "OnRep_PartyOwner"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconPlayerState", "OnRep_PartyOwner", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -422,7 +422,7 @@ void ALobbyBeaconPlayerState::OnRep_UniqueId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconPlayerState", "OnRep_UniqueId");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconPlayerState", "OnRep_UniqueId"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconPlayerState", "OnRep_UniqueId", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -444,7 +444,7 @@ void ALobbyBeaconState::OnRep_LobbyStarted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconState", "OnRep_LobbyStarted");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconState", "OnRep_LobbyStarted"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconState", "OnRep_LobbyStarted", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -466,7 +466,7 @@ void ALobbyBeaconState::OnRep_WaitForPlayersTimeRemaining()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LobbyBeaconState", "OnRep_WaitForPlayersTimeRemaining");
 
-	if (InSDKUtils::CanCall(Func, "LobbyBeaconState", "OnRep_WaitForPlayersTimeRemaining"))
+	if (InSDKUtils::CanCall(Func, "LobbyBeaconState", "OnRep_WaitForPlayersTimeRemaining", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

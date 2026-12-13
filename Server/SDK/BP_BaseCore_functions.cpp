@@ -30,7 +30,7 @@ void ABP_BaseCore_C::SetBaseCoreAreaVisibility(bool Visible_SetBaseCoreAreaVisib
 
 	Parms.Visible_SetBaseCoreAreaVisibility = Visible_SetBaseCoreAreaVisibility;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "SetBaseCoreAreaVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "SetBaseCoreAreaVisibility", SDK_PARMS_SIZE(Params::BP_BaseCore_C_SetBaseCoreAreaVisibility, Visible_SetBaseCoreAreaVisibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_BaseCore_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay)
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_BaseCore_C_ReceiveEndPlay, EndPlayReason_ReceiveEndPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_BaseCore_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -89,7 +89,7 @@ void ABP_BaseCore_C::PlayAlarm(bool Slow, bool Fast)
 	Parms.Slow = Slow;
 	Parms.Fast = Fast;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "PlayAlarm"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "PlayAlarm", SDK_PARMS_SIZE(Params::BP_BaseCore_C_PlayAlarm, Fast)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_BaseCore_C::IsPlayingAttackSound(bool* Result)
 
 	Params::BP_BaseCore_C_IsPlayingAttackSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "IsPlayingAttackSound"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "IsPlayingAttackSound", SDK_PARMS_SIZE(Params::BP_BaseCore_C_IsPlayingAttackSound, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ void ABP_BaseCore_C::ExecuteUbergraph_BP_BaseCore(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ExecuteUbergraph_BP_BaseCore"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ExecuteUbergraph_BP_BaseCore", SDK_PARMS_SIZE(Params::BP_BaseCore_C_ExecuteUbergraph_BP_BaseCore, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -147,7 +147,7 @@ void ABP_BaseCore_C::BP_UpdateBaseCoreArea()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_UpdateBaseCoreArea", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_UpdateBaseCoreArea"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_UpdateBaseCoreArea", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -170,7 +170,7 @@ void ABP_BaseCore_C::BP_OnUpgreadLevelChanged(uint8 NewUpgreadLevel_BP_OnUpgread
 	Parms.NewUpgreadLevel_BP_OnUpgreadLevelChanged = NewUpgreadLevel_BP_OnUpgreadLevelChanged;
 	Parms.Immediately_BP_OnUpgreadLevelChanged = Immediately_BP_OnUpgreadLevelChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnUpgreadLevelChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnUpgreadLevelChanged", SDK_PARMS_SIZE(Params::BP_BaseCore_C_BP_OnUpgreadLevelChanged, Immediately_BP_OnUpgreadLevelChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -193,7 +193,7 @@ void ABP_BaseCore_C::BP_OnInfectionChanged(float Infection_BP_OnInfectionChanged
 	Parms.Infection_BP_OnInfectionChanged = Infection_BP_OnInfectionChanged;
 	Parms.InfectionActive_BP_OnInfectionChanged = InfectionActive_BP_OnInfectionChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectionChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectionChanged", SDK_PARMS_SIZE(Params::BP_BaseCore_C_BP_OnInfectionChanged, InfectionActive_BP_OnInfectionChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -208,7 +208,7 @@ void ABP_BaseCore_C::BP_OnInfectedChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnInfectedChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectedChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectedChanged", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -229,7 +229,7 @@ void ABP_BaseCore_C::BP_OnBeingAttackedStateChanged(bool bUnderAttack_BP_OnBeing
 
 	Parms.bUnderAttack_BP_OnBeingAttackedStateChanged = bUnderAttack_BP_OnBeingAttackedStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBeingAttackedStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBeingAttackedStateChanged", SDK_PARMS_SIZE(Params::BP_BaseCore_C_BP_OnBeingAttackedStateChanged, bUnderAttack_BP_OnBeingAttackedStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -252,7 +252,7 @@ void ABP_BaseCore_C::BP_OnBaseCoreInfectionActorDestroyed(bool LastActor_BP_OnBa
 	Parms.LastActor_BP_OnBaseCoreInfectionActorDestroyed = LastActor_BP_OnBaseCoreInfectionActorDestroyed;
 	Parms.ActorLocation_BP_OnBaseCoreInfectionActorDestroyed = std::move(ActorLocation_BP_OnBaseCoreInfectionActorDestroyed);
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBaseCoreInfectionActorDestroyed"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBaseCoreInfectionActorDestroyed", SDK_PARMS_SIZE(Params::BP_BaseCore_C_BP_OnBaseCoreInfectionActorDestroyed, ActorLocation_BP_OnBaseCoreInfectionActorDestroyed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -273,7 +273,7 @@ void ABP_BaseCore_C::BP_OnActiveCoolingChanged(bool ActiveCooling_BP_OnActiveCoo
 
 	Parms.ActiveCooling_BP_OnActiveCoolingChanged = ActiveCooling_BP_OnActiveCoolingChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnActiveCoolingChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnActiveCoolingChanged", SDK_PARMS_SIZE(Params::BP_BaseCore_C_BP_OnActiveCoolingChanged, ActiveCooling_BP_OnActiveCoolingChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void ABP_RailDroneBase_C::BP_OnStartFalling(const struct FVector& TargetLocation
 
 	Parms.TargetLocation = std::move(TargetLocation);
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "BP_OnStartFalling"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "BP_OnStartFalling", SDK_PARMS_SIZE(Params::BP_RailDroneBase_C_BP_OnStartFalling, TargetLocation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_RailDroneBase_C::ExecuteUbergraph_BP_RailDroneBase(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "ExecuteUbergraph_BP_RailDroneBase"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "ExecuteUbergraph_BP_RailDroneBase", SDK_PARMS_SIZE(Params::BP_RailDroneBase_C_ExecuteUbergraph_BP_RailDroneBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_RailDroneBase_C::OnCarriedItemChanged(const struct FAuSimpleItem& Item)
 
 	Parms.Item = std::move(Item);
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnCarriedItemChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnCarriedItemChanged", SDK_PARMS_SIZE(Params::BP_RailDroneBase_C_OnCarriedItemChanged, Item)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_RailDroneBase_C::OnMovementStateChanged(bool bMoving)
 
 	Parms.bMoving = bMoving;
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnMovementStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnMovementStateChanged", SDK_PARMS_SIZE(Params::BP_RailDroneBase_C_OnMovementStateChanged, bMoving)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_RailDroneBase_C::OnPickUpRequested()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPickUpRequested", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnPickUpRequested"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnPickUpRequested", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -123,7 +123,7 @@ void ABP_RailDroneBase_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnPrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnPrepareForPooling", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -144,7 +144,7 @@ void ABP_RailDroneBase_C::OnRequestInvalidStateChanged(bool bAborted)
 
 	Parms.bAborted = bAborted;
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnRequestInvalidStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnRequestInvalidStateChanged", SDK_PARMS_SIZE(Params::BP_RailDroneBase_C_OnRequestInvalidStateChanged, bAborted)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -163,7 +163,7 @@ class UStaticMeshComponent* ABP_RailDroneBase_C::GetCargoComponent() const
 
 	Params::BP_RailDroneBase_C_GetCargoComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "GetCargoComponent"))
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "GetCargoComponent", SDK_PARMS_SIZE(Params::BP_RailDroneBase_C_GetCargoComponent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

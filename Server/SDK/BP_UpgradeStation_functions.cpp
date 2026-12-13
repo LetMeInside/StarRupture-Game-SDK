@@ -24,7 +24,7 @@ void ABP_UpgradeStation_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_UpgradeStation_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_UpgradeStation_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_UpgradeStation_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_UpgradeStation_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_UpgradeStation_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_UpgradeStation_C_OnUIOpened, bOpened_OnUIOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_UpgradeStation_C::ExecuteUbergraph_BP_UpgradeStation(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_UpgradeStation_C", "ExecuteUbergraph_BP_UpgradeStation"))
+	if (InSDKUtils::CanCall(Func, "BP_UpgradeStation_C", "ExecuteUbergraph_BP_UpgradeStation", SDK_PARMS_SIZE(Params::BP_UpgradeStation_C_ExecuteUbergraph_BP_UpgradeStation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

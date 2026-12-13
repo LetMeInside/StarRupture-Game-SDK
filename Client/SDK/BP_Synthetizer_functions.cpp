@@ -30,7 +30,7 @@ void ABP_Synthetizer_C::ExecuteUbergraph_BP_Synthetizer(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Synthetizer_C", "ExecuteUbergraph_BP_Synthetizer"))
+	if (InSDKUtils::CanCall(Func, "BP_Synthetizer_C", "ExecuteUbergraph_BP_Synthetizer", SDK_PARMS_SIZE(Params::BP_Synthetizer_C_ExecuteUbergraph_BP_Synthetizer, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Synthetizer_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_Synthetizer_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Synthetizer_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Synthetizer_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

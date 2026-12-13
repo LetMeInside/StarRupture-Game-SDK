@@ -32,7 +32,7 @@ void UGroomSolverComponent::AddGroomComponent(class UGroomComponent* GroomCompon
 
 	Parms.GroomComponent = GroomComponent;
 
-	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "AddGroomComponent"))
+	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "AddGroomComponent", SDK_PARMS_SIZE(Params::GroomSolverComponent_AddGroomComponent, GroomComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UGroomSolverComponent::RemoveGroomComponent(class UGroomComponent* GroomCom
 
 	Parms.GroomComponent = GroomComponent;
 
-	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "RemoveGroomComponent"))
+	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "RemoveGroomComponent", SDK_PARMS_SIZE(Params::GroomSolverComponent_RemoveGroomComponent, GroomComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UGroomSolverComponent::ResetGroomComponents()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GroomSolverComponent", "ResetGroomComponents");
 
-	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "ResetGroomComponents"))
+	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "ResetGroomComponents", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UGroomSolverComponent::SetDeformerSolver(class UMeshDeformer* DeformerSolve
 
 	Parms.DeformerSolver = DeformerSolver;
 
-	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "SetDeformerSolver"))
+	if (InSDKUtils::CanCall(Func, "GroomSolverComponent", "SetDeformerSolver", SDK_PARMS_SIZE(Params::GroomSolverComponent_SetDeformerSolver, DeformerSolver)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

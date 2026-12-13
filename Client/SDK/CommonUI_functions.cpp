@@ -30,7 +30,7 @@ class UMaterialInstanceDynamic* UCommonActionWidget::GetIconDynamicMaterial()
 
 	Params::CommonActionWidget_GetIconDynamicMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetIconDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetIconDynamicMaterial", SDK_PARMS_SIZE(Params::CommonActionWidget_GetIconDynamicMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ void UCommonActionWidget::OnEnhancedInputMappingsRebuilt()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonActionWidget", "OnEnhancedInputMappingsRebuilt");
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "OnEnhancedInputMappingsRebuilt"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "OnEnhancedInputMappingsRebuilt", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UCommonActionWidget::SetEnhancedInputAction(class UInputAction* InInputActi
 
 	Parms.InInputAction = InInputAction;
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetEnhancedInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetEnhancedInputAction", SDK_PARMS_SIZE(Params::CommonActionWidget_SetEnhancedInputAction, InInputAction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UCommonActionWidget::SetIconRimBrush(const struct FSlateBrush& InIconRimBru
 
 	Parms.InIconRimBrush = std::move(InIconRimBrush);
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetIconRimBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetIconRimBrush", SDK_PARMS_SIZE(Params::CommonActionWidget_SetIconRimBrush, InIconRimBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -138,7 +138,7 @@ void UCommonActionWidget::SetInputAction(const struct FDataTableRowHandle& Input
 
 	Parms.InputActionRow = std::move(InputActionRow);
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetInputAction", SDK_PARMS_SIZE(Params::CommonActionWidget_SetInputAction, InputActionRow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -166,7 +166,7 @@ void UCommonActionWidget::SetInputActionBinding(const struct FUIActionBindingHan
 
 	Parms.BindingHandle = std::move(BindingHandle);
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetInputActionBinding"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetInputActionBinding", SDK_PARMS_SIZE(Params::CommonActionWidget_SetInputActionBinding, BindingHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ void UCommonActionWidget::SetInputActions(const TArray<struct FDataTableRowHandl
 
 	Parms.NewInputActions = std::move(NewInputActions);
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetInputActions"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "SetInputActions", SDK_PARMS_SIZE(Params::CommonActionWidget_SetInputActions, NewInputActions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ class FText UCommonActionWidget::GetDisplayText() const
 
 	Params::CommonActionWidget_GetDisplayText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetDisplayText"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetDisplayText", SDK_PARMS_SIZE(Params::CommonActionWidget_GetDisplayText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -248,7 +248,7 @@ const class UInputAction* UCommonActionWidget::GetEnhancedInputAction() const
 
 	Params::CommonActionWidget_GetEnhancedInputAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetEnhancedInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetEnhancedInputAction", SDK_PARMS_SIZE(Params::CommonActionWidget_GetEnhancedInputAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -276,7 +276,7 @@ struct FSlateBrush UCommonActionWidget::GetIcon() const
 
 	Params::CommonActionWidget_GetIcon Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetIcon"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "GetIcon", SDK_PARMS_SIZE(Params::CommonActionWidget_GetIcon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -304,7 +304,7 @@ bool UCommonActionWidget::IsHeldAction() const
 
 	Params::CommonActionWidget_IsHeldAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "IsHeldAction"))
+	if (InSDKUtils::CanCall(Func, "CommonActionWidget", "IsHeldAction", SDK_PARMS_SIZE(Params::CommonActionWidget_IsHeldAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -334,7 +334,7 @@ void UCommonUserWidget::RegisterScrollRecipientExternal(const class UWidget* Ana
 
 	Parms.AnalogScrollRecipient = AnalogScrollRecipient;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserWidget", "RegisterScrollRecipientExternal"))
+	if (InSDKUtils::CanCall(Func, "CommonUserWidget", "RegisterScrollRecipientExternal", SDK_PARMS_SIZE(Params::CommonUserWidget_RegisterScrollRecipientExternal, AnalogScrollRecipient)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -362,7 +362,7 @@ void UCommonUserWidget::SetConsumePointerInput(bool bInConsumePointerInput)
 
 	Parms.bInConsumePointerInput = bInConsumePointerInput;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserWidget", "SetConsumePointerInput"))
+	if (InSDKUtils::CanCall(Func, "CommonUserWidget", "SetConsumePointerInput", SDK_PARMS_SIZE(Params::CommonUserWidget_SetConsumePointerInput, bInConsumePointerInput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -390,7 +390,7 @@ void UCommonUserWidget::UnregisterScrollRecipientExternal(const class UWidget* A
 
 	Parms.AnalogScrollRecipient = AnalogScrollRecipient;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserWidget", "UnregisterScrollRecipientExternal"))
+	if (InSDKUtils::CanCall(Func, "CommonUserWidget", "UnregisterScrollRecipientExternal", SDK_PARMS_SIZE(Params::CommonUserWidget_UnregisterScrollRecipientExternal, AnalogScrollRecipient)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -412,7 +412,7 @@ void UCommonActivatableWidget::ActivateWidget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonActivatableWidget", "ActivateWidget");
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "ActivateWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "ActivateWidget", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -440,7 +440,7 @@ void UCommonActivatableWidget::BindVisibilityToActivation(class UCommonActivatab
 
 	Parms.ActivatableWidget = ActivatableWidget;
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BindVisibilityToActivation"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BindVisibilityToActivation", SDK_PARMS_SIZE(Params::CommonActivatableWidget_BindVisibilityToActivation, ActivatableWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -460,7 +460,7 @@ void UCommonActivatableWidget::BP_OnActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_OnActivated"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_OnActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -475,7 +475,7 @@ void UCommonActivatableWidget::BP_OnDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDeactivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_OnDeactivated"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_OnDeactivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -494,7 +494,7 @@ bool UCommonActivatableWidget::BP_OnHandleBackAction()
 
 	Params::CommonActivatableWidget_BP_OnHandleBackAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_OnHandleBackAction"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_OnHandleBackAction", SDK_PARMS_SIZE(Params::CommonActivatableWidget_BP_OnHandleBackAction, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -513,7 +513,7 @@ void UCommonActivatableWidget::ClearFocusRestorationTarget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonActivatableWidget", "ClearFocusRestorationTarget");
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "ClearFocusRestorationTarget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "ClearFocusRestorationTarget", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -535,7 +535,7 @@ void UCommonActivatableWidget::DeactivateWidget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonActivatableWidget", "DeactivateWidget");
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "DeactivateWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "DeactivateWidget", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -557,7 +557,7 @@ void UCommonActivatableWidget::RequestRefreshFocus()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonActivatableWidget", "RequestRefreshFocus");
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "RequestRefreshFocus"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "RequestRefreshFocus", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -589,7 +589,7 @@ void UCommonActivatableWidget::SetBindVisibilities(ESlateVisibility OnActivatedV
 	Parms.OnDeactivatedVisibility = OnDeactivatedVisibility;
 	Parms.bInAllActive = bInAllActive;
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "SetBindVisibilities"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "SetBindVisibilities", SDK_PARMS_SIZE(Params::CommonActivatableWidget_SetBindVisibilities, bInAllActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -613,7 +613,7 @@ class UWidget* UCommonActivatableWidget::BP_GetDesiredFocusTarget() const
 
 	Params::CommonActivatableWidget_BP_GetDesiredFocusTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_GetDesiredFocusTarget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_GetDesiredFocusTarget", SDK_PARMS_SIZE(Params::CommonActivatableWidget_BP_GetDesiredFocusTarget, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -634,7 +634,7 @@ struct FUIInputConfig UCommonActivatableWidget::BP_GetDesiredInputConfig() const
 
 	Params::CommonActivatableWidget_BP_GetDesiredInputConfig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_GetDesiredInputConfig"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "BP_GetDesiredInputConfig", SDK_PARMS_SIZE(Params::CommonActivatableWidget_BP_GetDesiredInputConfig, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -657,7 +657,7 @@ class UWidget* UCommonActivatableWidget::GetDesiredFocusTarget() const
 
 	Params::CommonActivatableWidget_GetDesiredFocusTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "GetDesiredFocusTarget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "GetDesiredFocusTarget", SDK_PARMS_SIZE(Params::CommonActivatableWidget_GetDesiredFocusTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -685,7 +685,7 @@ bool UCommonActivatableWidget::IsActivated() const
 
 	Params::CommonActivatableWidget_IsActivated Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "IsActivated"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidget", "IsActivated", SDK_PARMS_SIZE(Params::CommonActivatableWidget_IsActivated, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -715,7 +715,7 @@ void UCommonAnimatedSwitcher::ActivateNextWidget(bool bCanWrap)
 
 	Parms.bCanWrap = bCanWrap;
 
-	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "ActivateNextWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "ActivateNextWidget", SDK_PARMS_SIZE(Params::CommonAnimatedSwitcher_ActivateNextWidget, bCanWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -743,7 +743,7 @@ void UCommonAnimatedSwitcher::ActivatePreviousWidget(bool bCanWrap)
 
 	Parms.bCanWrap = bCanWrap;
 
-	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "ActivatePreviousWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "ActivatePreviousWidget", SDK_PARMS_SIZE(Params::CommonAnimatedSwitcher_ActivatePreviousWidget, bCanWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ void UCommonAnimatedSwitcher::SetDisableTransitionAnimation(bool bDisableAnimati
 
 	Parms.bDisableAnimation = bDisableAnimation;
 
-	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "SetDisableTransitionAnimation"))
+	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "SetDisableTransitionAnimation", SDK_PARMS_SIZE(Params::CommonAnimatedSwitcher_SetDisableTransitionAnimation, bDisableAnimation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -797,7 +797,7 @@ bool UCommonAnimatedSwitcher::HasWidgets() const
 
 	Params::CommonAnimatedSwitcher_HasWidgets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "HasWidgets"))
+	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "HasWidgets", SDK_PARMS_SIZE(Params::CommonAnimatedSwitcher_HasWidgets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -825,7 +825,7 @@ bool UCommonAnimatedSwitcher::IsCurrentlySwitching() const
 
 	Params::CommonAnimatedSwitcher_IsCurrentlySwitching Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "IsCurrentlySwitching"))
+	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "IsCurrentlySwitching", SDK_PARMS_SIZE(Params::CommonAnimatedSwitcher_IsCurrentlySwitching, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -853,7 +853,7 @@ bool UCommonAnimatedSwitcher::IsTransitionPlaying() const
 
 	Params::CommonAnimatedSwitcher_IsTransitionPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "IsTransitionPlaying"))
+	if (InSDKUtils::CanCall(Func, "CommonAnimatedSwitcher", "IsTransitionPlaying", SDK_PARMS_SIZE(Params::CommonAnimatedSwitcher_IsTransitionPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -881,7 +881,7 @@ void UCommonBorderStyle::GetBackgroundBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonBorderStyle_GetBackgroundBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonBorderStyle", "GetBackgroundBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonBorderStyle", "GetBackgroundBrush", SDK_PARMS_SIZE(Params::CommonBorderStyle_GetBackgroundBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -912,7 +912,7 @@ void UCommonBorder::SetStyle(TSubclassOf<class UCommonBorderStyle> InStyle)
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "CommonBorder", "SetStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonBorder", "SetStyle", SDK_PARMS_SIZE(Params::CommonBorder_SetStyle, InStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -938,7 +938,7 @@ void UCommonButtonStyle::GetButtonPadding(struct FMargin* OutButtonPadding) cons
 
 	Params::CommonButtonStyle_GetButtonPadding Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetButtonPadding"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetButtonPadding", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetButtonPadding, OutButtonPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -967,7 +967,7 @@ void UCommonButtonStyle::GetCustomPadding(struct FMargin* OutCustomPadding) cons
 
 	Params::CommonButtonStyle_GetCustomPadding Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetCustomPadding"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetCustomPadding", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetCustomPadding, OutCustomPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -996,7 +996,7 @@ void UCommonButtonStyle::GetDisabledBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonButtonStyle_GetDisabledBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetDisabledBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetDisabledBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetDisabledBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1025,7 +1025,7 @@ class UCommonTextStyle* UCommonButtonStyle::GetDisabledTextStyle() const
 
 	Params::CommonButtonStyle_GetDisabledTextStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetDisabledTextStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetDisabledTextStyle", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetDisabledTextStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1053,7 +1053,7 @@ void UCommonButtonStyle::GetMaterialBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonButtonStyle_GetMaterialBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetMaterialBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetMaterialBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetMaterialBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1082,7 +1082,7 @@ void UCommonButtonStyle::GetNormalBaseBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonButtonStyle_GetNormalBaseBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalBaseBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalBaseBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetNormalBaseBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1111,7 +1111,7 @@ void UCommonButtonStyle::GetNormalHoveredBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonButtonStyle_GetNormalHoveredBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalHoveredBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalHoveredBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetNormalHoveredBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1140,7 +1140,7 @@ class UCommonTextStyle* UCommonButtonStyle::GetNormalHoveredTextStyle() const
 
 	Params::CommonButtonStyle_GetNormalHoveredTextStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalHoveredTextStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalHoveredTextStyle", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetNormalHoveredTextStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1168,7 +1168,7 @@ void UCommonButtonStyle::GetNormalPressedBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonButtonStyle_GetNormalPressedBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalPressedBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalPressedBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetNormalPressedBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1197,7 +1197,7 @@ class UCommonTextStyle* UCommonButtonStyle::GetNormalTextStyle() const
 
 	Params::CommonButtonStyle_GetNormalTextStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalTextStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetNormalTextStyle", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetNormalTextStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1225,7 +1225,7 @@ void UCommonButtonStyle::GetSelectedBaseBrush(struct FSlateBrush* Brush) const
 
 	Params::CommonButtonStyle_GetSelectedBaseBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedBaseBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedBaseBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetSelectedBaseBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1254,7 +1254,7 @@ void UCommonButtonStyle::GetSelectedHoveredBrush(struct FSlateBrush* Brush) cons
 
 	Params::CommonButtonStyle_GetSelectedHoveredBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedHoveredBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedHoveredBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetSelectedHoveredBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1283,7 +1283,7 @@ class UCommonTextStyle* UCommonButtonStyle::GetSelectedHoveredTextStyle() const
 
 	Params::CommonButtonStyle_GetSelectedHoveredTextStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedHoveredTextStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedHoveredTextStyle", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetSelectedHoveredTextStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1311,7 +1311,7 @@ void UCommonButtonStyle::GetSelectedPressedBrush(struct FSlateBrush* Brush) cons
 
 	Params::CommonButtonStyle_GetSelectedPressedBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedPressedBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedPressedBrush", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetSelectedPressedBrush, Brush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1340,7 +1340,7 @@ class UCommonTextStyle* UCommonButtonStyle::GetSelectedTextStyle() const
 
 	Params::CommonButtonStyle_GetSelectedTextStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedTextStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonStyle", "GetSelectedTextStyle", SDK_PARMS_SIZE(Params::CommonButtonStyle_GetSelectedTextStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1362,7 +1362,7 @@ void UCommonButtonBase::BP_OnClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1377,7 +1377,7 @@ void UCommonButtonBase::BP_OnDeselected()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDeselected", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnDeselected"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnDeselected", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1392,7 +1392,7 @@ void UCommonButtonBase::BP_OnDisabled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDisabled", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnDisabled"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnDisabled", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1407,7 +1407,7 @@ void UCommonButtonBase::BP_OnDoubleClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDoubleClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnDoubleClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnDoubleClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1422,7 +1422,7 @@ void UCommonButtonBase::BP_OnEnabled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEnabled", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnEnabled", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1437,7 +1437,7 @@ void UCommonButtonBase::BP_OnFocusLost()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnFocusLost", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnFocusLost"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnFocusLost", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1452,7 +1452,7 @@ void UCommonButtonBase::BP_OnFocusReceived()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnFocusReceived", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnFocusReceived"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnFocusReceived", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1467,7 +1467,7 @@ void UCommonButtonBase::BP_OnHovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHovered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnHovered"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnHovered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1482,7 +1482,7 @@ void UCommonButtonBase::BP_OnInputActionTriggered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnInputActionTriggered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnInputActionTriggered"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnInputActionTriggered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1503,7 +1503,7 @@ void UCommonButtonBase::BP_OnInputMethodChanged(ECommonInputType CurrentInputTyp
 
 	Parms.CurrentInputType = CurrentInputType;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnInputMethodChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnInputMethodChanged", SDK_PARMS_SIZE(Params::CommonButtonBase_BP_OnInputMethodChanged, CurrentInputType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1518,7 +1518,7 @@ void UCommonButtonBase::BP_OnLockClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLockClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnLockClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnLockClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1533,7 +1533,7 @@ void UCommonButtonBase::BP_OnLockDoubleClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnLockDoubleClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnLockDoubleClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnLockDoubleClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1554,7 +1554,7 @@ void UCommonButtonBase::BP_OnLockedChanged(bool bIsLocked)
 
 	Parms.bIsLocked = bIsLocked;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnLockedChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnLockedChanged", SDK_PARMS_SIZE(Params::CommonButtonBase_BP_OnLockedChanged, bIsLocked)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1569,7 +1569,7 @@ void UCommonButtonBase::BP_OnPressed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPressed", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnPressed"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnPressed", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1584,7 +1584,7 @@ void UCommonButtonBase::BP_OnReleased()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnReleased", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnReleased"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnReleased", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1599,7 +1599,7 @@ void UCommonButtonBase::BP_OnRequiresHoldChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnRequiresHoldChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnRequiresHoldChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnRequiresHoldChanged", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1614,7 +1614,7 @@ void UCommonButtonBase::BP_OnSelected()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSelected", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnSelected"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnSelected", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1629,7 +1629,7 @@ void UCommonButtonBase::BP_OnUnhovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnUnhovered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnUnhovered"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "BP_OnUnhovered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1646,7 +1646,7 @@ void UCommonButtonBase::ClearSelection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "ClearSelection");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "ClearSelection"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "ClearSelection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1674,7 +1674,7 @@ void UCommonButtonBase::DisableButtonWithReason(const class FText& DisabledReaso
 
 	Parms.DisabledReason = std::move(DisabledReason);
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "DisableButtonWithReason"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "DisableButtonWithReason", SDK_PARMS_SIZE(Params::CommonButtonBase_DisableButtonWithReason, DisabledReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1700,7 +1700,7 @@ bool UCommonButtonBase::GetConvertInputActionToHold()
 
 	Params::CommonButtonBase_GetConvertInputActionToHold Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetConvertInputActionToHold"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetConvertInputActionToHold", SDK_PARMS_SIZE(Params::CommonButtonBase_GetConvertInputActionToHold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1724,7 +1724,7 @@ void UCommonButtonBase::HandleButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "HandleButtonClicked");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleButtonClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleButtonClicked", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1746,7 +1746,7 @@ void UCommonButtonBase::HandleButtonPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "HandleButtonPressed");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleButtonPressed"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleButtonPressed", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1768,7 +1768,7 @@ void UCommonButtonBase::HandleButtonReleased()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "HandleButtonReleased");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleButtonReleased"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleButtonReleased", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1790,7 +1790,7 @@ void UCommonButtonBase::HandleFocusLost()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "HandleFocusLost");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleFocusLost"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleFocusLost", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1812,7 +1812,7 @@ void UCommonButtonBase::HandleFocusReceived()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "HandleFocusReceived");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleFocusReceived"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleFocusReceived", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1838,7 +1838,7 @@ void UCommonButtonBase::HandleTriggeringActionCommited(bool* bPassThrough)
 
 	Params::CommonButtonBase_HandleTriggeringActionCommited Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleTriggeringActionCommited"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HandleTriggeringActionCommited", SDK_PARMS_SIZE(Params::CommonButtonBase_HandleTriggeringActionCommited, bPassThrough)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1863,7 +1863,7 @@ void UCommonButtonBase::HoldReset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "HoldReset");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HoldReset"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "HoldReset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1885,7 +1885,7 @@ void UCommonButtonBase::NativeOnActionComplete()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "NativeOnActionComplete");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnActionComplete"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnActionComplete", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1913,7 +1913,7 @@ void UCommonButtonBase::NativeOnActionProgress(float HeldPercent)
 
 	Parms.HeldPercent = HeldPercent;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnActionProgress"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnActionProgress", SDK_PARMS_SIZE(Params::CommonButtonBase_NativeOnActionProgress, HeldPercent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1942,7 +1942,7 @@ bool UCommonButtonBase::NativeOnHoldProgress(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnHoldProgress"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnHoldProgress", SDK_PARMS_SIZE(Params::CommonButtonBase_NativeOnHoldProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1973,7 +1973,7 @@ bool UCommonButtonBase::NativeOnHoldProgressRollback(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnHoldProgressRollback"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "NativeOnHoldProgressRollback", SDK_PARMS_SIZE(Params::CommonButtonBase_NativeOnHoldProgressRollback, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1995,7 +1995,7 @@ void UCommonButtonBase::OnActionComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActionComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnActionComplete"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnActionComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2016,7 +2016,7 @@ void UCommonButtonBase::OnActionProgress(float HeldPercent)
 
 	Parms.HeldPercent = HeldPercent;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnActionProgress"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnActionProgress", SDK_PARMS_SIZE(Params::CommonButtonBase_OnActionProgress, HeldPercent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2031,7 +2031,7 @@ void UCommonButtonBase::OnCurrentTextStyleChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCurrentTextStyleChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnCurrentTextStyleChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnCurrentTextStyleChanged", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -2054,7 +2054,7 @@ void UCommonButtonBase::OnInputMethodChanged(ECommonInputType CurrentInputType)
 
 	Parms.CurrentInputType = CurrentInputType;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnInputMethodChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnInputMethodChanged", SDK_PARMS_SIZE(Params::CommonButtonBase_OnInputMethodChanged, CurrentInputType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2080,7 +2080,7 @@ void UCommonButtonBase::OnTriggeredInputActionChanged(const struct FDataTableRow
 
 	Parms.NewTriggeredAction = std::move(NewTriggeredAction);
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnTriggeredInputActionChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnTriggeredInputActionChanged", SDK_PARMS_SIZE(Params::CommonButtonBase_OnTriggeredInputActionChanged, NewTriggeredAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2101,7 +2101,7 @@ void UCommonButtonBase::OnTriggeringEnhancedInputActionChanged(const class UInpu
 
 	Parms.InInputAction = InInputAction;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnTriggeringEnhancedInputActionChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnTriggeringEnhancedInputActionChanged", SDK_PARMS_SIZE(Params::CommonButtonBase_OnTriggeringEnhancedInputActionChanged, InInputAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2122,7 +2122,7 @@ void UCommonButtonBase::OnTriggeringInputActionChanged(const struct FDataTableRo
 
 	Parms.NewTriggeredAction = std::move(NewTriggeredAction);
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnTriggeringInputActionChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "OnTriggeringInputActionChanged", SDK_PARMS_SIZE(Params::CommonButtonBase_OnTriggeringInputActionChanged, NewTriggeredAction)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2145,7 +2145,7 @@ void UCommonButtonBase::SetClickedSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetClickedSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetClickedSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetClickedSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2173,7 +2173,7 @@ void UCommonButtonBase::SetClickMethod(EButtonClickMethod InClickMethod)
 
 	Parms.InClickMethod = InClickMethod;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetClickMethod"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetClickMethod", SDK_PARMS_SIZE(Params::CommonButtonBase_SetClickMethod, InClickMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2201,7 +2201,7 @@ void UCommonButtonBase::SetHideInputAction(bool bInHideInputAction)
 
 	Parms.bInHideInputAction = bInHideInputAction;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetHideInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetHideInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_SetHideInputAction, bInHideInputAction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2229,7 +2229,7 @@ void UCommonButtonBase::SetHoveredSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetHoveredSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetHoveredSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetHoveredSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2259,7 +2259,7 @@ void UCommonButtonBase::SetInputActionProgressMaterial(const struct FSlateBrush&
 	Parms.InProgressMaterialBrush = std::move(InProgressMaterialBrush);
 	Parms.InProgressMaterialParam = InProgressMaterialParam;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetInputActionProgressMaterial"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetInputActionProgressMaterial", SDK_PARMS_SIZE(Params::CommonButtonBase_SetInputActionProgressMaterial, InProgressMaterialParam)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2287,7 +2287,7 @@ void UCommonButtonBase::SetIsFocusable(bool bInIsFocusable)
 
 	Parms.bInIsFocusable = bInIsFocusable;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsFocusable"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsFocusable", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsFocusable, bInIsFocusable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2315,7 +2315,7 @@ void UCommonButtonBase::SetIsInteractableWhenSelected(bool bInInteractableWhenSe
 
 	Parms.bInInteractableWhenSelected = bInInteractableWhenSelected;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsInteractableWhenSelected"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsInteractableWhenSelected", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsInteractableWhenSelected, bInInteractableWhenSelected)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2343,7 +2343,7 @@ void UCommonButtonBase::SetIsInteractionEnabled(bool bInIsInteractionEnabled)
 
 	Parms.bInIsInteractionEnabled = bInIsInteractionEnabled;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsInteractionEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsInteractionEnabled", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsInteractionEnabled, bInIsInteractionEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2371,7 +2371,7 @@ void UCommonButtonBase::SetIsLocked(bool bInIsLocked)
 
 	Parms.bInIsLocked = bInIsLocked;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsLocked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsLocked", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsLocked, bInIsLocked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2399,7 +2399,7 @@ void UCommonButtonBase::SetIsSelectable(bool bInIsSelectable)
 
 	Parms.bInIsSelectable = bInIsSelectable;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsSelectable"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsSelectable", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsSelectable, bInIsSelectable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2429,7 +2429,7 @@ void UCommonButtonBase::SetIsSelected(bool InSelected, bool bGiveClickFeedback)
 	Parms.InSelected = InSelected;
 	Parms.bGiveClickFeedback = bGiveClickFeedback;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsSelected"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsSelected", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsSelected, bGiveClickFeedback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2457,7 +2457,7 @@ void UCommonButtonBase::SetIsToggleable(bool bInIsToggleable)
 
 	Parms.bInIsToggleable = bInIsToggleable;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsToggleable"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetIsToggleable", SDK_PARMS_SIZE(Params::CommonButtonBase_SetIsToggleable, bInIsToggleable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2485,7 +2485,7 @@ void UCommonButtonBase::SetLockedClickedSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetLockedClickedSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetLockedClickedSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetLockedClickedSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2513,7 +2513,7 @@ void UCommonButtonBase::SetLockedHoveredSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetLockedHoveredSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetLockedHoveredSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetLockedHoveredSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2541,7 +2541,7 @@ void UCommonButtonBase::SetLockedPressedSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetLockedPressedSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetLockedPressedSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetLockedPressedSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2571,7 +2571,7 @@ void UCommonButtonBase::SetMaxDimensions(int32 InMaxWidth, int32 InMaxHeight)
 	Parms.InMaxWidth = InMaxWidth;
 	Parms.InMaxHeight = InMaxHeight;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetMaxDimensions"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetMaxDimensions", SDK_PARMS_SIZE(Params::CommonButtonBase_SetMaxDimensions, InMaxHeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2601,7 +2601,7 @@ void UCommonButtonBase::SetMinDimensions(int32 InMinWidth, int32 InMinHeight)
 	Parms.InMinWidth = InMinWidth;
 	Parms.InMinHeight = InMinHeight;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetMinDimensions"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetMinDimensions", SDK_PARMS_SIZE(Params::CommonButtonBase_SetMinDimensions, InMinHeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2629,7 +2629,7 @@ void UCommonButtonBase::SetPressedSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetPressedSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetPressedSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetPressedSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2657,7 +2657,7 @@ void UCommonButtonBase::SetPressMethod(EButtonPressMethod InPressMethod)
 
 	Parms.InPressMethod = InPressMethod;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetPressMethod"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetPressMethod", SDK_PARMS_SIZE(Params::CommonButtonBase_SetPressMethod, InPressMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2685,7 +2685,7 @@ void UCommonButtonBase::SetRequiresHold(bool bInRequiresHold)
 
 	Parms.bInRequiresHold = bInRequiresHold;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetRequiresHold"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetRequiresHold", SDK_PARMS_SIZE(Params::CommonButtonBase_SetRequiresHold, bInRequiresHold)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2713,7 +2713,7 @@ void UCommonButtonBase::SetSelectedClickedSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedClickedSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedClickedSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetSelectedClickedSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2741,7 +2741,7 @@ void UCommonButtonBase::SetSelectedHoveredSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedHoveredSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedHoveredSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetSelectedHoveredSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2773,7 +2773,7 @@ void UCommonButtonBase::SetSelectedInternal(bool bInSelected, bool bAllowSound, 
 	Parms.bAllowSound = bAllowSound;
 	Parms.bBroadcast = bBroadcast;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedInternal"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedInternal", SDK_PARMS_SIZE(Params::CommonButtonBase_SetSelectedInternal, bBroadcast)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2801,7 +2801,7 @@ void UCommonButtonBase::SetSelectedPressedSoundOverride(class USoundBase* Sound)
 
 	Parms.Sound = Sound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedPressedSoundOverride"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetSelectedPressedSoundOverride", SDK_PARMS_SIZE(Params::CommonButtonBase_SetSelectedPressedSoundOverride, Sound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2829,7 +2829,7 @@ void UCommonButtonBase::SetShouldSelectUponReceivingFocus(bool bInShouldSelectUp
 
 	Parms.bInShouldSelectUponReceivingFocus = bInShouldSelectUponReceivingFocus;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetShouldSelectUponReceivingFocus"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetShouldSelectUponReceivingFocus", SDK_PARMS_SIZE(Params::CommonButtonBase_SetShouldSelectUponReceivingFocus, bInShouldSelectUponReceivingFocus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2857,7 +2857,7 @@ void UCommonButtonBase::SetShouldUseFallbackDefaultInputAction(bool bInShouldUse
 
 	Parms.bInShouldUseFallbackDefaultInputAction = bInShouldUseFallbackDefaultInputAction;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetShouldUseFallbackDefaultInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetShouldUseFallbackDefaultInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_SetShouldUseFallbackDefaultInputAction, bInShouldUseFallbackDefaultInputAction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2885,7 +2885,7 @@ void UCommonButtonBase::SetStyle(TSubclassOf<class UCommonButtonStyle> InStyle)
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetStyle", SDK_PARMS_SIZE(Params::CommonButtonBase_SetStyle, InStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2913,7 +2913,7 @@ void UCommonButtonBase::SetTouchMethod(EButtonTouchMethod InTouchMethod)
 
 	Parms.InTouchMethod = InTouchMethod;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTouchMethod"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTouchMethod", SDK_PARMS_SIZE(Params::CommonButtonBase_SetTouchMethod, InTouchMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2941,7 +2941,7 @@ void UCommonButtonBase::SetTriggeredInputAction(const struct FDataTableRowHandle
 
 	Parms.InputActionRow = std::move(InputActionRow);
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTriggeredInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTriggeredInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_SetTriggeredInputAction, InputActionRow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2969,7 +2969,7 @@ void UCommonButtonBase::SetTriggeringEnhancedInputAction(class UInputAction* InI
 
 	Parms.InInputAction = InInputAction;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTriggeringEnhancedInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTriggeringEnhancedInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_SetTriggeringEnhancedInputAction, InInputAction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2997,7 +2997,7 @@ void UCommonButtonBase::SetTriggeringInputAction(const struct FDataTableRowHandl
 
 	Parms.InputActionRow = std::move(InputActionRow);
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTriggeringInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "SetTriggeringInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_SetTriggeringInputAction, InputActionRow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3019,7 +3019,7 @@ void UCommonButtonBase::StopDoubleClickPropagation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonBase", "StopDoubleClickPropagation");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "StopDoubleClickPropagation"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "StopDoubleClickPropagation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3047,7 +3047,7 @@ void UCommonButtonBase::UpdateHoldData(ECommonInputType CurrentInputType)
 
 	Parms.CurrentInputType = CurrentInputType;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "UpdateHoldData"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "UpdateHoldData", SDK_PARMS_SIZE(Params::CommonButtonBase_UpdateHoldData, CurrentInputType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3073,7 +3073,7 @@ void UCommonButtonBase::GetCurrentButtonPadding(struct FMargin* OutButtonPadding
 
 	Params::CommonButtonBase_GetCurrentButtonPadding Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentButtonPadding"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentButtonPadding", SDK_PARMS_SIZE(Params::CommonButtonBase_GetCurrentButtonPadding, OutButtonPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3102,7 +3102,7 @@ void UCommonButtonBase::GetCurrentCustomPadding(struct FMargin* OutCustomPadding
 
 	Params::CommonButtonBase_GetCurrentCustomPadding Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentCustomPadding"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentCustomPadding", SDK_PARMS_SIZE(Params::CommonButtonBase_GetCurrentCustomPadding, OutCustomPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3131,7 +3131,7 @@ class UCommonTextStyle* UCommonButtonBase::GetCurrentTextStyle() const
 
 	Params::CommonButtonBase_GetCurrentTextStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentTextStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentTextStyle", SDK_PARMS_SIZE(Params::CommonButtonBase_GetCurrentTextStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3159,7 +3159,7 @@ TSubclassOf<class UCommonTextStyle> UCommonButtonBase::GetCurrentTextStyleClass(
 
 	Params::CommonButtonBase_GetCurrentTextStyleClass Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentTextStyleClass"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetCurrentTextStyleClass", SDK_PARMS_SIZE(Params::CommonButtonBase_GetCurrentTextStyleClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3187,7 +3187,7 @@ class UInputAction* UCommonButtonBase::GetEnhancedInputAction() const
 
 	Params::CommonButtonBase_GetEnhancedInputAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetEnhancedInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetEnhancedInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_GetEnhancedInputAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3216,7 +3216,7 @@ bool UCommonButtonBase::GetInputAction(struct FDataTableRowHandle* InputActionRo
 
 	Params::CommonButtonBase_GetInputAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetInputAction", SDK_PARMS_SIZE(Params::CommonButtonBase_GetInputAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3247,7 +3247,7 @@ bool UCommonButtonBase::GetIsFocusable() const
 
 	Params::CommonButtonBase_GetIsFocusable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetIsFocusable"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetIsFocusable", SDK_PARMS_SIZE(Params::CommonButtonBase_GetIsFocusable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3275,7 +3275,7 @@ bool UCommonButtonBase::GetLocked() const
 
 	Params::CommonButtonBase_GetLocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetLocked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetLocked", SDK_PARMS_SIZE(Params::CommonButtonBase_GetLocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3303,7 +3303,7 @@ float UCommonButtonBase::GetRequiredHoldTime() const
 
 	Params::CommonButtonBase_GetRequiredHoldTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetRequiredHoldTime"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetRequiredHoldTime", SDK_PARMS_SIZE(Params::CommonButtonBase_GetRequiredHoldTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3331,7 +3331,7 @@ bool UCommonButtonBase::GetRequiresHold() const
 
 	Params::CommonButtonBase_GetRequiresHold Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetRequiresHold"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetRequiresHold", SDK_PARMS_SIZE(Params::CommonButtonBase_GetRequiresHold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3359,7 +3359,7 @@ bool UCommonButtonBase::GetSelected() const
 
 	Params::CommonButtonBase_GetSelected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetSelected"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetSelected", SDK_PARMS_SIZE(Params::CommonButtonBase_GetSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3387,7 +3387,7 @@ bool UCommonButtonBase::GetShouldSelectUponReceivingFocus() const
 
 	Params::CommonButtonBase_GetShouldSelectUponReceivingFocus Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetShouldSelectUponReceivingFocus"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetShouldSelectUponReceivingFocus", SDK_PARMS_SIZE(Params::CommonButtonBase_GetShouldSelectUponReceivingFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3415,7 +3415,7 @@ class UMaterialInstanceDynamic* UCommonButtonBase::GetSingleMaterialStyleMID() c
 
 	Params::CommonButtonBase_GetSingleMaterialStyleMID Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetSingleMaterialStyleMID"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetSingleMaterialStyleMID", SDK_PARMS_SIZE(Params::CommonButtonBase_GetSingleMaterialStyleMID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3443,7 +3443,7 @@ class UCommonButtonStyle* UCommonButtonBase::GetStyle() const
 
 	Params::CommonButtonBase_GetStyle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "GetStyle", SDK_PARMS_SIZE(Params::CommonButtonBase_GetStyle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3471,7 +3471,7 @@ bool UCommonButtonBase::IsHoverSimulationOnTouchAvailable() const
 
 	Params::CommonButtonBase_IsHoverSimulationOnTouchAvailable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "IsHoverSimulationOnTouchAvailable"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "IsHoverSimulationOnTouchAvailable", SDK_PARMS_SIZE(Params::CommonButtonBase_IsHoverSimulationOnTouchAvailable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3499,7 +3499,7 @@ bool UCommonButtonBase::IsInteractionEnabled() const
 
 	Params::CommonButtonBase_IsInteractionEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "IsInteractionEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "IsInteractionEnabled", SDK_PARMS_SIZE(Params::CommonButtonBase_IsInteractionEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3527,7 +3527,7 @@ bool UCommonButtonBase::IsPressed() const
 
 	Params::CommonButtonBase_IsPressed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "IsPressed"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonBase", "IsPressed", SDK_PARMS_SIZE(Params::CommonButtonBase_IsPressed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3555,7 +3555,7 @@ const struct FMargin UCommonTextBlock::GetMargin()
 
 	Params::CommonTextBlock_GetMargin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "GetMargin"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "GetMargin", SDK_PARMS_SIZE(Params::CommonTextBlock_GetMargin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3579,7 +3579,7 @@ void UCommonTextBlock::ResetScrollState()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonTextBlock", "ResetScrollState");
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "ResetScrollState"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "ResetScrollState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3607,7 +3607,7 @@ void UCommonTextBlock::SetApplyLineHeightToBottomLine(bool InApplyLineHeightToBo
 
 	Parms.InApplyLineHeightToBottomLine = InApplyLineHeightToBottomLine;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetApplyLineHeightToBottomLine"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetApplyLineHeightToBottomLine", SDK_PARMS_SIZE(Params::CommonTextBlock_SetApplyLineHeightToBottomLine, InApplyLineHeightToBottomLine)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3635,7 +3635,7 @@ void UCommonTextBlock::SetLineHeightPercentage(float InLineHeightPercentage)
 
 	Parms.InLineHeightPercentage = InLineHeightPercentage;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetLineHeightPercentage"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetLineHeightPercentage", SDK_PARMS_SIZE(Params::CommonTextBlock_SetLineHeightPercentage, InLineHeightPercentage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3663,7 +3663,7 @@ void UCommonTextBlock::SetMargin(const struct FMargin& InMargin)
 
 	Parms.InMargin = std::move(InMargin);
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetMargin"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetMargin", SDK_PARMS_SIZE(Params::CommonTextBlock_SetMargin, InMargin)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3691,7 +3691,7 @@ void UCommonTextBlock::SetMobileFontSizeMultiplier(float InMobileFontSizeMultipl
 
 	Parms.InMobileFontSizeMultiplier = InMobileFontSizeMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetMobileFontSizeMultiplier"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetMobileFontSizeMultiplier", SDK_PARMS_SIZE(Params::CommonTextBlock_SetMobileFontSizeMultiplier, InMobileFontSizeMultiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3719,7 +3719,7 @@ void UCommonTextBlock::SetScrollingEnabled(bool bInIsScrollingEnabled)
 
 	Parms.bInIsScrollingEnabled = bInIsScrollingEnabled;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetScrollingEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetScrollingEnabled", SDK_PARMS_SIZE(Params::CommonTextBlock_SetScrollingEnabled, bInIsScrollingEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3747,7 +3747,7 @@ void UCommonTextBlock::SetScrollOrientation(EOrientation InScrollOrientation)
 
 	Parms.InScrollOrientation = InScrollOrientation;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetScrollOrientation"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetScrollOrientation", SDK_PARMS_SIZE(Params::CommonTextBlock_SetScrollOrientation, InScrollOrientation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3775,7 +3775,7 @@ void UCommonTextBlock::SetStyle(TSubclassOf<class UCommonTextStyle> InStyle)
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetStyle", SDK_PARMS_SIZE(Params::CommonTextBlock_SetStyle, InStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3803,7 +3803,7 @@ void UCommonTextBlock::SetTextCase(bool bUseAllCaps)
 
 	Parms.bUseAllCaps = bUseAllCaps;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetTextCase"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetTextCase", SDK_PARMS_SIZE(Params::CommonTextBlock_SetTextCase, bUseAllCaps)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3831,7 +3831,7 @@ void UCommonTextBlock::SetWrapTextWidth(int32 InWrapTextAt)
 
 	Parms.InWrapTextAt = InWrapTextAt;
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetWrapTextWidth"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "SetWrapTextWidth", SDK_PARMS_SIZE(Params::CommonTextBlock_SetWrapTextWidth, InWrapTextAt)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3857,7 +3857,7 @@ float UCommonTextBlock::GetMobileFontSizeMultiplier() const
 
 	Params::CommonTextBlock_GetMobileFontSizeMultiplier Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "GetMobileFontSizeMultiplier"))
+	if (InSDKUtils::CanCall(Func, "CommonTextBlock", "GetMobileFontSizeMultiplier", SDK_PARMS_SIZE(Params::CommonTextBlock_GetMobileFontSizeMultiplier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3887,7 +3887,7 @@ void UCommonDateTimeTextBlock::SetCountDownCompletionText(const class FText& InC
 
 	Parms.InCompletionText = std::move(InCompletionText);
 
-	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "SetCountDownCompletionText"))
+	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "SetCountDownCompletionText", SDK_PARMS_SIZE(Params::CommonDateTimeTextBlock_SetCountDownCompletionText, InCompletionText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3919,7 +3919,7 @@ void UCommonDateTimeTextBlock::SetDateTimeValue(const struct FDateTime& InDateTi
 	Parms.bShowAsCountdown = bShowAsCountdown;
 	Parms.InRefreshDelay = InRefreshDelay;
 
-	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "SetDateTimeValue"))
+	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "SetDateTimeValue", SDK_PARMS_SIZE(Params::CommonDateTimeTextBlock_SetDateTimeValue, InRefreshDelay)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3947,7 +3947,7 @@ void UCommonDateTimeTextBlock::SetTimespanValue(const struct FTimespan& InTimesp
 
 	Parms.InTimespan = std::move(InTimespan);
 
-	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "SetTimespanValue"))
+	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "SetTimespanValue", SDK_PARMS_SIZE(Params::CommonDateTimeTextBlock_SetTimespanValue, InTimespan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3973,7 +3973,7 @@ struct FDateTime UCommonDateTimeTextBlock::GetDateTime() const
 
 	Params::CommonDateTimeTextBlock_GetDateTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "GetDateTime"))
+	if (InSDKUtils::CanCall(Func, "CommonDateTimeTextBlock", "GetDateTime", SDK_PARMS_SIZE(Params::CommonDateTimeTextBlock_GetDateTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4005,7 +4005,7 @@ void UCommonLazyImage::SetBrushFromLazyDisplayAsset(const TSoftObjectPtr<class U
 	Parms.LazyObject = LazyObject;
 	Parms.bMatchTextureSize = bMatchTextureSize;
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetBrushFromLazyDisplayAsset"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetBrushFromLazyDisplayAsset", SDK_PARMS_SIZE(Params::CommonLazyImage_SetBrushFromLazyDisplayAsset, bMatchTextureSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4033,7 +4033,7 @@ void UCommonLazyImage::SetBrushFromLazyMaterial(const TSoftObjectPtr<class UMate
 
 	Parms.LazyMaterial = LazyMaterial;
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetBrushFromLazyMaterial"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetBrushFromLazyMaterial", SDK_PARMS_SIZE(Params::CommonLazyImage_SetBrushFromLazyMaterial, LazyMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4063,7 +4063,7 @@ void UCommonLazyImage::SetBrushFromLazyTexture(const TSoftObjectPtr<class UTextu
 	Parms.LazyTexture = LazyTexture;
 	Parms.bMatchSize = bMatchSize;
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetBrushFromLazyTexture"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetBrushFromLazyTexture", SDK_PARMS_SIZE(Params::CommonLazyImage_SetBrushFromLazyTexture, bMatchSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4091,7 +4091,7 @@ void UCommonLazyImage::SetMaterialTextureParamName(class FName TextureParamName)
 
 	Parms.TextureParamName = TextureParamName;
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetMaterialTextureParamName"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "SetMaterialTextureParamName", SDK_PARMS_SIZE(Params::CommonLazyImage_SetMaterialTextureParamName, TextureParamName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4117,7 +4117,7 @@ bool UCommonLazyImage::IsLoading() const
 
 	Params::CommonLazyImage_IsLoading Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "IsLoading"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyImage", "IsLoading", SDK_PARMS_SIZE(Params::CommonLazyImage_IsLoading, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4147,7 +4147,7 @@ void UCommonLazyWidget::SetLazyContent(const TSoftClassPtr<class UClass> SoftWid
 
 	Parms.SoftWidget = SoftWidget;
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyWidget", "SetLazyContent"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyWidget", "SetLazyContent", SDK_PARMS_SIZE(Params::CommonLazyWidget_SetLazyContent, SoftWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4173,7 +4173,7 @@ class UUserWidget* UCommonLazyWidget::GetContent() const
 
 	Params::CommonLazyWidget_GetContent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyWidget", "GetContent"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyWidget", "GetContent", SDK_PARMS_SIZE(Params::CommonLazyWidget_GetContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4201,7 +4201,7 @@ bool UCommonLazyWidget::IsLoading() const
 
 	Params::CommonLazyWidget_IsLoading Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonLazyWidget", "IsLoading"))
+	if (InSDKUtils::CanCall(Func, "CommonLazyWidget", "IsLoading", SDK_PARMS_SIZE(Params::CommonLazyWidget_IsLoading, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4231,7 +4231,7 @@ void UCommonListView::SetEntrySpacing(float InEntrySpacing)
 
 	Parms.InEntrySpacing = InEntrySpacing;
 
-	if (InSDKUtils::CanCall(Func, "CommonListView", "SetEntrySpacing"))
+	if (InSDKUtils::CanCall(Func, "CommonListView", "SetEntrySpacing", SDK_PARMS_SIZE(Params::CommonListView_SetEntrySpacing, InEntrySpacing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4259,7 +4259,7 @@ void ULoadGuardSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAli
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "LoadGuardSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "LoadGuardSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::LoadGuardSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4287,7 +4287,7 @@ void ULoadGuardSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "LoadGuardSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "LoadGuardSlot", "SetPadding", SDK_PARMS_SIZE(Params::LoadGuardSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4315,7 +4315,7 @@ void ULoadGuardSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "LoadGuardSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "LoadGuardSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::LoadGuardSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4345,7 +4345,7 @@ void UCommonLoadGuard::BP_GuardAndLoadAsset(const TSoftObjectPtr<class UObject>&
 	Parms.InLazyAsset = InLazyAsset;
 	Parms.OnAssetLoaded = OnAssetLoaded;
 
-	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "BP_GuardAndLoadAsset"))
+	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "BP_GuardAndLoadAsset", SDK_PARMS_SIZE(Params::CommonLoadGuard_BP_GuardAndLoadAsset, OnAssetLoaded)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4373,7 +4373,7 @@ void UCommonLoadGuard::SetIsLoading(bool bInIsLoading)
 
 	Parms.bInIsLoading = bInIsLoading;
 
-	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "SetIsLoading"))
+	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "SetIsLoading", SDK_PARMS_SIZE(Params::CommonLoadGuard_SetIsLoading, bInIsLoading)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4401,7 +4401,7 @@ void UCommonLoadGuard::SetLoadingText(const class FText& InLoadingText)
 
 	Parms.InLoadingText = std::move(InLoadingText);
 
-	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "SetLoadingText"))
+	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "SetLoadingText", SDK_PARMS_SIZE(Params::CommonLoadGuard_SetLoadingText, InLoadingText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4427,7 +4427,7 @@ bool UCommonLoadGuard::IsLoading() const
 
 	Params::CommonLoadGuard_IsLoading Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "IsLoading"))
+	if (InSDKUtils::CanCall(Func, "CommonLoadGuard", "IsLoading", SDK_PARMS_SIZE(Params::CommonLoadGuard_IsLoading, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4463,7 +4463,7 @@ void UCommonNumericTextBlock::InterpolateToValue(const float TargetValue, float 
 	Parms.MinimumChangeRate = MinimumChangeRate;
 	Parms.OutroOffset = OutroOffset;
 
-	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "InterpolateToValue"))
+	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "InterpolateToValue", SDK_PARMS_SIZE(Params::CommonNumericTextBlock_InterpolateToValue, OutroOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4491,7 +4491,7 @@ void UCommonNumericTextBlock::SetCurrentValue(const float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "SetCurrentValue"))
+	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "SetCurrentValue", SDK_PARMS_SIZE(Params::CommonNumericTextBlock_SetCurrentValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4519,7 +4519,7 @@ void UCommonNumericTextBlock::SetNumericType(ECommonNumericType InNumericType)
 
 	Parms.InNumericType = InNumericType;
 
-	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "SetNumericType"))
+	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "SetNumericType", SDK_PARMS_SIZE(Params::CommonNumericTextBlock_SetNumericType, InNumericType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4545,7 +4545,7 @@ float UCommonNumericTextBlock::GetTargetValue() const
 
 	Params::CommonNumericTextBlock_GetTargetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "GetTargetValue"))
+	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "GetTargetValue", SDK_PARMS_SIZE(Params::CommonNumericTextBlock_GetTargetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4573,7 +4573,7 @@ bool UCommonNumericTextBlock::IsInterpolatingNumericValue() const
 
 	Params::CommonNumericTextBlock_IsInterpolatingNumericValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "IsInterpolatingNumericValue"))
+	if (InSDKUtils::CanCall(Func, "CommonNumericTextBlock", "IsInterpolatingNumericValue", SDK_PARMS_SIZE(Params::CommonNumericTextBlock_IsInterpolatingNumericValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4595,7 +4595,7 @@ void ICommonPoolableWidgetInterface::OnAcquireFromPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnAcquireFromPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonPoolableWidgetInterface", "OnAcquireFromPool"))
+	if (InSDKUtils::CanCall(Func, "CommonPoolableWidgetInterface", "OnAcquireFromPool", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4615,7 +4615,7 @@ void ICommonPoolableWidgetInterface::OnReleaseToPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnReleaseToPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonPoolableWidgetInterface", "OnReleaseToPool"))
+	if (InSDKUtils::CanCall(Func, "CommonPoolableWidgetInterface", "OnReleaseToPool", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4643,7 +4643,7 @@ void UCommonRichTextBlock::SetScrollingEnabled(bool bInIsScrollingEnabled)
 
 	Parms.bInIsScrollingEnabled = bInIsScrollingEnabled;
 
-	if (InSDKUtils::CanCall(Func, "CommonRichTextBlock", "SetScrollingEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonRichTextBlock", "SetScrollingEnabled", SDK_PARMS_SIZE(Params::CommonRichTextBlock_SetScrollingEnabled, bInIsScrollingEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4671,7 +4671,7 @@ void UCommonRichTextBlock::SetStyle(const TSubclassOf<class UCommonTextStyle>& I
 
 	Parms.InStyle = InStyle;
 
-	if (InSDKUtils::CanCall(Func, "CommonRichTextBlock", "SetStyle"))
+	if (InSDKUtils::CanCall(Func, "CommonRichTextBlock", "SetStyle", SDK_PARMS_SIZE(Params::CommonRichTextBlock_SetStyle, InStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4697,7 +4697,7 @@ void UCommonRotator::BP_OnOptionSelected(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "BP_OnOptionSelected"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "BP_OnOptionSelected", SDK_PARMS_SIZE(Params::CommonRotator_BP_OnOptionSelected, Index_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4718,7 +4718,7 @@ void UCommonRotator::BP_OnOptionsPopulated(int32 Count)
 
 	Parms.Count = Count;
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "BP_OnOptionsPopulated"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "BP_OnOptionsPopulated", SDK_PARMS_SIZE(Params::CommonRotator_BP_OnOptionsPopulated, Count)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4741,7 +4741,7 @@ void UCommonRotator::PopulateTextLabels(const TArray<class FText>& Labels)
 
 	Parms.Labels = std::move(Labels);
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "PopulateTextLabels"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "PopulateTextLabels", SDK_PARMS_SIZE(Params::CommonRotator_PopulateTextLabels, Labels)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4769,7 +4769,7 @@ void UCommonRotator::SetSelectedItem(int32 InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "SetSelectedItem"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "SetSelectedItem", SDK_PARMS_SIZE(Params::CommonRotator_SetSelectedItem, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4791,7 +4791,7 @@ void UCommonRotator::ShiftTextLeft()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonRotator", "ShiftTextLeft");
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "ShiftTextLeft"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "ShiftTextLeft", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4813,7 +4813,7 @@ void UCommonRotator::ShiftTextRight()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonRotator", "ShiftTextRight");
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "ShiftTextRight"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "ShiftTextRight", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4839,7 +4839,7 @@ int32 UCommonRotator::GetSelectedIndex() const
 
 	Params::CommonRotator_GetSelectedIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "GetSelectedIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "GetSelectedIndex", SDK_PARMS_SIZE(Params::CommonRotator_GetSelectedIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4867,7 +4867,7 @@ class FText UCommonRotator::GetSelectedText() const
 
 	Params::CommonRotator_GetSelectedText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonRotator", "GetSelectedText"))
+	if (InSDKUtils::CanCall(Func, "CommonRotator", "GetSelectedText", SDK_PARMS_SIZE(Params::CommonRotator_GetSelectedText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4899,7 +4899,7 @@ void UCommonTabListWidgetBase::DisableTabWithReason(class FName TabNameID, const
 	Parms.TabNameID = TabNameID;
 	Parms.Reason = std::move(Reason);
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "DisableTabWithReason"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "DisableTabWithReason", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_DisableTabWithReason, Reason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4925,7 +4925,7 @@ void UCommonTabListWidgetBase::HandleNextTabInputAction(bool* bPassThrough)
 
 	Params::CommonTabListWidgetBase_HandleNextTabInputAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleNextTabInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleNextTabInputAction", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_HandleNextTabInputAction, bPassThrough)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4948,7 +4948,7 @@ void UCommonTabListWidgetBase::HandlePostLinkedSwitcherChanged_BP()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePostLinkedSwitcherChanged_BP", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandlePostLinkedSwitcherChanged_BP"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandlePostLinkedSwitcherChanged_BP", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -4963,7 +4963,7 @@ void UCommonTabListWidgetBase::HandlePreLinkedSwitcherChanged_BP()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandlePreLinkedSwitcherChanged_BP", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandlePreLinkedSwitcherChanged_BP"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandlePreLinkedSwitcherChanged_BP", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -4984,7 +4984,7 @@ void UCommonTabListWidgetBase::HandlePreviousTabInputAction(bool* bPassThrough)
 
 	Params::CommonTabListWidgetBase_HandlePreviousTabInputAction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandlePreviousTabInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandlePreviousTabInputAction", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_HandlePreviousTabInputAction, bPassThrough)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5017,7 +5017,7 @@ void UCommonTabListWidgetBase::HandleTabButtonSelected(class UCommonButtonBase* 
 	Parms.SelectedTabButton = SelectedTabButton;
 	Parms.ButtonIndex = ButtonIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleTabButtonSelected"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleTabButtonSelected", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_HandleTabButtonSelected, ButtonIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5045,7 +5045,7 @@ void UCommonTabListWidgetBase::HandleTabCreation(class FName TabNameID, class UC
 	Parms.TabNameID = TabNameID;
 	Parms.TabButton = TabButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleTabCreation"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleTabCreation", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_HandleTabCreation, TabButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5073,7 +5073,7 @@ void UCommonTabListWidgetBase::HandleTabRemoval(class FName TabNameID, class UCo
 	Parms.TabNameID = TabNameID;
 	Parms.TabButton = TabButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleTabRemoval"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HandleTabRemoval", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_HandleTabRemoval, TabButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5108,7 +5108,7 @@ bool UCommonTabListWidgetBase::RegisterTab(class FName TabNameID, TSubclassOf<cl
 	Parms.ContentWidget = ContentWidget;
 	Parms.TabIndex = TabIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RegisterTab"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RegisterTab", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_RegisterTab, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5141,7 +5141,7 @@ bool UCommonTabListWidgetBase::RegisterTabContentWidget(const class FName TabNam
 	Parms.TabNameID = TabNameID;
 	Parms.ContentWidget = ContentWidget;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RegisterTabContentWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RegisterTabContentWidget", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_RegisterTabContentWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5165,7 +5165,7 @@ void UCommonTabListWidgetBase::RemoveAllTabs()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonTabListWidgetBase", "RemoveAllTabs");
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RemoveAllTabs"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RemoveAllTabs", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5194,7 +5194,7 @@ bool UCommonTabListWidgetBase::RemoveTab(class FName TabNameID)
 
 	Parms.TabNameID = TabNameID;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RemoveTab"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "RemoveTab", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_RemoveTab, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5227,7 +5227,7 @@ bool UCommonTabListWidgetBase::SelectTabByID(class FName TabNameID, bool bSuppre
 	Parms.TabNameID = TabNameID;
 	Parms.bSuppressClickFeedback = bSuppressClickFeedback;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SelectTabByID"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SelectTabByID", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_SelectTabByID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5257,7 +5257,7 @@ void UCommonTabListWidgetBase::SetLinkedSwitcher(class UCommonAnimatedSwitcher* 
 
 	Parms.CommonSwitcher = CommonSwitcher;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetLinkedSwitcher"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetLinkedSwitcher", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_SetLinkedSwitcher, CommonSwitcher)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5285,7 +5285,7 @@ void UCommonTabListWidgetBase::SetListeningForInput(bool bShouldListen)
 
 	Parms.bShouldListen = bShouldListen;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetListeningForInput"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetListeningForInput", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_SetListeningForInput, bShouldListen)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5315,7 +5315,7 @@ void UCommonTabListWidgetBase::SetTabEnabled(class FName TabNameID, bool bEnable
 	Parms.TabNameID = TabNameID;
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetTabEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetTabEnabled", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_SetTabEnabled, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5345,7 +5345,7 @@ void UCommonTabListWidgetBase::SetTabInteractionEnabled(class FName TabNameID, b
 	Parms.TabNameID = TabNameID;
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetTabInteractionEnabled"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetTabInteractionEnabled", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_SetTabInteractionEnabled, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5375,7 +5375,7 @@ void UCommonTabListWidgetBase::SetTabVisibility(class FName TabNameID, ESlateVis
 	Parms.TabNameID = TabNameID;
 	Parms.NewVisibility = NewVisibility;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetTabVisibility"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "SetTabVisibility", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_SetTabVisibility, NewVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5401,7 +5401,7 @@ class FName UCommonTabListWidgetBase::GetActiveTab() const
 
 	Params::CommonTabListWidgetBase_GetActiveTab Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetActiveTab"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetActiveTab", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_GetActiveTab, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5429,7 +5429,7 @@ class UCommonAnimatedSwitcher* UCommonTabListWidgetBase::GetLinkedSwitcher() con
 
 	Params::CommonTabListWidgetBase_GetLinkedSwitcher Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetLinkedSwitcher"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetLinkedSwitcher", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_GetLinkedSwitcher, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5457,7 +5457,7 @@ class FName UCommonTabListWidgetBase::GetSelectedTabId() const
 
 	Params::CommonTabListWidgetBase_GetSelectedTabId Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetSelectedTabId"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetSelectedTabId", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_GetSelectedTabId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5488,7 +5488,7 @@ class UCommonButtonBase* UCommonTabListWidgetBase::GetTabButtonBaseByID(class FN
 
 	Parms.TabNameID = TabNameID;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetTabButtonBaseByID"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetTabButtonBaseByID", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_GetTabButtonBaseByID, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5516,7 +5516,7 @@ int32 UCommonTabListWidgetBase::GetTabCount() const
 
 	Params::CommonTabListWidgetBase_GetTabCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetTabCount"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetTabCount", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_GetTabCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5547,7 +5547,7 @@ class FName UCommonTabListWidgetBase::GetTabIdAtIndex(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetTabIdAtIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "GetTabIdAtIndex", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_GetTabIdAtIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5578,7 +5578,7 @@ bool UCommonTabListWidgetBase::HasTabContentWidget(const class FName TabNameID) 
 
 	Parms.TabNameID = TabNameID;
 
-	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HasTabContentWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonTabListWidgetBase", "HasTabContentWidget", SDK_PARMS_SIZE(Params::CommonTabListWidgetBase_HasTabContentWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5606,7 +5606,7 @@ bool UCommonTextStyle::GetApplyLineHeightToBottomLine() const
 
 	Params::CommonTextStyle_GetApplyLineHeightToBottomLine Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetApplyLineHeightToBottomLine"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetApplyLineHeightToBottomLine", SDK_PARMS_SIZE(Params::CommonTextStyle_GetApplyLineHeightToBottomLine, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5634,7 +5634,7 @@ void UCommonTextStyle::GetColor(struct FLinearColor* OutColor) const
 
 	Params::CommonTextStyle_GetColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetColor"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetColor", SDK_PARMS_SIZE(Params::CommonTextStyle_GetColor, OutColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5663,7 +5663,7 @@ void UCommonTextStyle::GetFont(struct FSlateFontInfo* OutFont) const
 
 	Params::CommonTextStyle_GetFont Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetFont"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetFont", SDK_PARMS_SIZE(Params::CommonTextStyle_GetFont, OutFont)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5692,7 +5692,7 @@ float UCommonTextStyle::GetLineHeightPercentage() const
 
 	Params::CommonTextStyle_GetLineHeightPercentage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetLineHeightPercentage"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetLineHeightPercentage", SDK_PARMS_SIZE(Params::CommonTextStyle_GetLineHeightPercentage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5720,7 +5720,7 @@ void UCommonTextStyle::GetMargin(struct FMargin* OutMargin) const
 
 	Params::CommonTextStyle_GetMargin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetMargin"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetMargin", SDK_PARMS_SIZE(Params::CommonTextStyle_GetMargin, OutMargin)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5749,7 +5749,7 @@ void UCommonTextStyle::GetShadowColor(struct FLinearColor* OutColor) const
 
 	Params::CommonTextStyle_GetShadowColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetShadowColor"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetShadowColor", SDK_PARMS_SIZE(Params::CommonTextStyle_GetShadowColor, OutColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5778,7 +5778,7 @@ void UCommonTextStyle::GetShadowOffset(struct FVector2D* OutShadowOffset) const
 
 	Params::CommonTextStyle_GetShadowOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetShadowOffset"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetShadowOffset", SDK_PARMS_SIZE(Params::CommonTextStyle_GetShadowOffset, OutShadowOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5807,7 +5807,7 @@ void UCommonTextStyle::GetStrikeBrush(struct FSlateBrush* OutStrikeBrush) const
 
 	Params::CommonTextStyle_GetStrikeBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetStrikeBrush"))
+	if (InSDKUtils::CanCall(Func, "CommonTextStyle", "GetStrikeBrush", SDK_PARMS_SIZE(Params::CommonTextStyle_GetStrikeBrush, OutStrikeBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5841,7 +5841,7 @@ class UWidget* UCommonUILibrary::FindParentWidgetOfType(class UWidget* StartingW
 	Parms.StartingWidget = StartingWidget;
 	Parms.Type = Type;
 
-	if (InSDKUtils::CanCall(Func, "CommonUILibrary", "FindParentWidgetOfType"))
+	if (InSDKUtils::CanCall(Func, "CommonUILibrary", "FindParentWidgetOfType", SDK_PARMS_SIZE(Params::CommonUILibrary_FindParentWidgetOfType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5874,7 +5874,7 @@ struct FSlateBrush UCommonUISubsystemBase::GetEnhancedInputActionButtonIcon(cons
 	Parms.InputAction = InputAction;
 	Parms.LocalPlayer = LocalPlayer;
 
-	if (InSDKUtils::CanCall(Func, "CommonUISubsystemBase", "GetEnhancedInputActionButtonIcon"))
+	if (InSDKUtils::CanCall(Func, "CommonUISubsystemBase", "GetEnhancedInputActionButtonIcon", SDK_PARMS_SIZE(Params::CommonUISubsystemBase_GetEnhancedInputActionButtonIcon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5909,7 +5909,7 @@ struct FSlateBrush UCommonUISubsystemBase::GetInputActionButtonIcon(const struct
 	Parms.InputType = InputType;
 	Parms.GamepadName = GamepadName;
 
-	if (InSDKUtils::CanCall(Func, "CommonUISubsystemBase", "GetInputActionButtonIcon"))
+	if (InSDKUtils::CanCall(Func, "CommonUISubsystemBase", "GetInputActionButtonIcon", SDK_PARMS_SIZE(Params::CommonUISubsystemBase_GetInputActionButtonIcon, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5933,7 +5933,7 @@ void UCommonVideoPlayer::Close()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVideoPlayer", "Close");
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Close"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Close", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5955,7 +5955,7 @@ void UCommonVideoPlayer::Pause()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVideoPlayer", "Pause");
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Pause"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Pause", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5977,7 +5977,7 @@ void UCommonVideoPlayer::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVideoPlayer", "Play");
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Play"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Play", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5999,7 +5999,7 @@ void UCommonVideoPlayer::PlayFromStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVideoPlayer", "PlayFromStart");
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "PlayFromStart"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "PlayFromStart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6021,7 +6021,7 @@ void UCommonVideoPlayer::Reverse()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVideoPlayer", "Reverse");
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Reverse"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Reverse", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6049,7 +6049,7 @@ void UCommonVideoPlayer::Seek(float PlaybackTime)
 
 	Parms.PlaybackTime = PlaybackTime;
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Seek"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "Seek", SDK_PARMS_SIZE(Params::CommonVideoPlayer_Seek, PlaybackTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6077,7 +6077,7 @@ void UCommonVideoPlayer::SetIsMuted(bool bInIsMuted)
 
 	Parms.bInIsMuted = bInIsMuted;
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetIsMuted"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetIsMuted", SDK_PARMS_SIZE(Params::CommonVideoPlayer_SetIsMuted, bInIsMuted)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6105,7 +6105,7 @@ void UCommonVideoPlayer::SetLooping(bool bShouldLoopPlayback)
 
 	Parms.bShouldLoopPlayback = bShouldLoopPlayback;
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetLooping"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetLooping", SDK_PARMS_SIZE(Params::CommonVideoPlayer_SetLooping, bShouldLoopPlayback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6133,7 +6133,7 @@ void UCommonVideoPlayer::SetPlaybackRate(float PlaybackRate)
 
 	Parms.PlaybackRate = PlaybackRate;
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetPlaybackRate"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetPlaybackRate", SDK_PARMS_SIZE(Params::CommonVideoPlayer_SetPlaybackRate, PlaybackRate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6161,7 +6161,7 @@ void UCommonVideoPlayer::SetShouldMatchSize(bool bInMatchSize)
 
 	Parms.bInMatchSize = bInMatchSize;
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetShouldMatchSize"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetShouldMatchSize", SDK_PARMS_SIZE(Params::CommonVideoPlayer_SetShouldMatchSize, bInMatchSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6189,7 +6189,7 @@ void UCommonVideoPlayer::SetVideo(class UMediaSource* NewVideo)
 
 	Parms.NewVideo = NewVideo;
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetVideo"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "SetVideo", SDK_PARMS_SIZE(Params::CommonVideoPlayer_SetVideo, NewVideo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6215,7 +6215,7 @@ float UCommonVideoPlayer::GetPlaybackRate() const
 
 	Params::CommonVideoPlayer_GetPlaybackRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "GetPlaybackRate"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "GetPlaybackRate", SDK_PARMS_SIZE(Params::CommonVideoPlayer_GetPlaybackRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6243,7 +6243,7 @@ float UCommonVideoPlayer::GetPlaybackTime() const
 
 	Params::CommonVideoPlayer_GetPlaybackTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "GetPlaybackTime"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "GetPlaybackTime", SDK_PARMS_SIZE(Params::CommonVideoPlayer_GetPlaybackTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6271,7 +6271,7 @@ float UCommonVideoPlayer::GetVideoDuration() const
 
 	Params::CommonVideoPlayer_GetVideoDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "GetVideoDuration"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "GetVideoDuration", SDK_PARMS_SIZE(Params::CommonVideoPlayer_GetVideoDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6299,7 +6299,7 @@ bool UCommonVideoPlayer::IsLooping() const
 
 	Params::CommonVideoPlayer_IsLooping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsLooping"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsLooping", SDK_PARMS_SIZE(Params::CommonVideoPlayer_IsLooping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6327,7 +6327,7 @@ bool UCommonVideoPlayer::IsMuted() const
 
 	Params::CommonVideoPlayer_IsMuted Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsMuted"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsMuted", SDK_PARMS_SIZE(Params::CommonVideoPlayer_IsMuted, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6355,7 +6355,7 @@ bool UCommonVideoPlayer::IsPaused() const
 
 	Params::CommonVideoPlayer_IsPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsPaused"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsPaused", SDK_PARMS_SIZE(Params::CommonVideoPlayer_IsPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6383,7 +6383,7 @@ bool UCommonVideoPlayer::IsPlaying() const
 
 	Params::CommonVideoPlayer_IsPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsPlaying"))
+	if (InSDKUtils::CanCall(Func, "CommonVideoPlayer", "IsPlaying", SDK_PARMS_SIZE(Params::CommonVideoPlayer_IsPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6407,7 +6407,7 @@ void UCommonVisibilitySwitcher::ActivateVisibleSlot()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVisibilitySwitcher", "ActivateVisibleSlot");
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "ActivateVisibleSlot"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "ActivateVisibleSlot", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6429,7 +6429,7 @@ void UCommonVisibilitySwitcher::DeactivateVisibleSlot()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonVisibilitySwitcher", "DeactivateVisibleSlot");
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "DeactivateVisibleSlot"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "DeactivateVisibleSlot", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6457,7 +6457,7 @@ void UCommonVisibilitySwitcher::DecrementActiveWidgetIndex(bool bAllowWrapping)
 
 	Parms.bAllowWrapping = bAllowWrapping;
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "DecrementActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "DecrementActiveWidgetIndex", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_DecrementActiveWidgetIndex, bAllowWrapping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6485,7 +6485,7 @@ void UCommonVisibilitySwitcher::IncrementActiveWidgetIndex(bool bAllowWrapping)
 
 	Parms.bAllowWrapping = bAllowWrapping;
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "IncrementActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "IncrementActiveWidgetIndex", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_IncrementActiveWidgetIndex, bAllowWrapping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6513,7 +6513,7 @@ void UCommonVisibilitySwitcher::SetActiveWidget(const class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "SetActiveWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "SetActiveWidget", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_SetActiveWidget, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6541,7 +6541,7 @@ void UCommonVisibilitySwitcher::SetActiveWidgetIndex(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "SetActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "SetActiveWidgetIndex", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_SetActiveWidgetIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6567,7 +6567,7 @@ class UWidget* UCommonVisibilitySwitcher::GetActiveWidget() const
 
 	Params::CommonVisibilitySwitcher_GetActiveWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "GetActiveWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "GetActiveWidget", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_GetActiveWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6595,7 +6595,7 @@ int32 UCommonVisibilitySwitcher::GetActiveWidgetIndex() const
 
 	Params::CommonVisibilitySwitcher_GetActiveWidgetIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "GetActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "GetActiveWidgetIndex", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_GetActiveWidgetIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6623,7 +6623,7 @@ bool UCommonVisibilitySwitcher::IsCurrentlySwitching() const
 
 	Params::CommonVisibilitySwitcher_IsCurrentlySwitching Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "IsCurrentlySwitching"))
+	if (InSDKUtils::CanCall(Func, "CommonVisibilitySwitcher", "IsCurrentlySwitching", SDK_PARMS_SIZE(Params::CommonVisibilitySwitcher_IsCurrentlySwitching, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6651,7 +6651,7 @@ const TArray<class FName> UUCommonVisibilityWidgetBase::GetRegisteredPlatforms()
 
 	Params::UCommonVisibilityWidgetBase_GetRegisteredPlatforms Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UCommonVisibilityWidgetBase", "GetRegisteredPlatforms"))
+	if (InSDKUtils::CanCall(Func, "UCommonVisibilityWidgetBase", "GetRegisteredPlatforms", SDK_PARMS_SIZE(Params::UCommonVisibilityWidgetBase_GetRegisteredPlatforms, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6681,7 +6681,7 @@ void UCommonWidgetCarousel::BeginAutoScrolling(float ScrollInterval)
 
 	Parms.ScrollInterval = ScrollInterval;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "BeginAutoScrolling"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "BeginAutoScrolling", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_BeginAutoScrolling, ScrollInterval)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6703,7 +6703,7 @@ void UCommonWidgetCarousel::EndAutoScrolling()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonWidgetCarousel", "EndAutoScrolling");
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "EndAutoScrolling"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "EndAutoScrolling", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6725,7 +6725,7 @@ void UCommonWidgetCarousel::NextPage()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonWidgetCarousel", "NextPage");
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "NextPage"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "NextPage", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6747,7 +6747,7 @@ void UCommonWidgetCarousel::PreviousPage()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonWidgetCarousel", "PreviousPage");
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "PreviousPage"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "PreviousPage", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6775,7 +6775,7 @@ void UCommonWidgetCarousel::SetActiveWidget(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "SetActiveWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "SetActiveWidget", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_SetActiveWidget, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6803,7 +6803,7 @@ void UCommonWidgetCarousel::SetActiveWidgetIndex(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "SetActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "SetActiveWidgetIndex", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_SetActiveWidgetIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6831,7 +6831,7 @@ void UCommonWidgetCarousel::SetMoveSpeed(float InMoveSpeed)
 
 	Parms.InMoveSpeed = InMoveSpeed;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "SetMoveSpeed"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "SetMoveSpeed", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_SetMoveSpeed, InMoveSpeed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6857,7 +6857,7 @@ int32 UCommonWidgetCarousel::GetActiveWidgetIndex() const
 
 	Params::CommonWidgetCarousel_GetActiveWidgetIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "GetActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "GetActiveWidgetIndex", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_GetActiveWidgetIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6885,7 +6885,7 @@ float UCommonWidgetCarousel::GetMoveSpeed() const
 
 	Params::CommonWidgetCarousel_GetMoveSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "GetMoveSpeed"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "GetMoveSpeed", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_GetMoveSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6916,7 +6916,7 @@ class UWidget* UCommonWidgetCarousel::GetWidgetAtIndex(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "GetWidgetAtIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarousel", "GetWidgetAtIndex", SDK_PARMS_SIZE(Params::CommonWidgetCarousel_GetWidgetAtIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6948,7 +6948,7 @@ void UCommonWidgetCarouselNavBar::HandleButtonClicked(class UCommonButtonBase* A
 	Parms.AssociatedButton = AssociatedButton;
 	Parms.ButtonIndex = ButtonIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarouselNavBar", "HandleButtonClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarouselNavBar", "HandleButtonClicked", SDK_PARMS_SIZE(Params::CommonWidgetCarouselNavBar_HandleButtonClicked, ButtonIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6978,7 +6978,7 @@ void UCommonWidgetCarouselNavBar::HandlePageChanged(class UCommonWidgetCarousel*
 	Parms.CommonCarousel = CommonCarousel;
 	Parms.PageIndex = PageIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarouselNavBar", "HandlePageChanged"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarouselNavBar", "HandlePageChanged", SDK_PARMS_SIZE(Params::CommonWidgetCarouselNavBar_HandlePageChanged, PageIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7006,7 +7006,7 @@ void UCommonWidgetCarouselNavBar::SetLinkedCarousel(class UCommonWidgetCarousel*
 
 	Parms.CommonCarousel = CommonCarousel;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetCarouselNavBar", "SetLinkedCarousel"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetCarouselNavBar", "SetLinkedCarousel", SDK_PARMS_SIZE(Params::CommonWidgetCarouselNavBar_SetLinkedCarousel, CommonCarousel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7034,7 +7034,7 @@ void UCommonWidgetGroupBase::AddWidget(class UWidget* InWidget)
 
 	Parms.InWidget = InWidget;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "AddWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "AddWidget", SDK_PARMS_SIZE(Params::CommonWidgetGroupBase_AddWidget, InWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7062,7 +7062,7 @@ void UCommonWidgetGroupBase::AddWidgets(const TArray<class UWidget*>& Widgets)
 
 	Parms.Widgets = std::move(Widgets);
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "AddWidgets"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "AddWidgets", SDK_PARMS_SIZE(Params::CommonWidgetGroupBase_AddWidgets, Widgets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7084,7 +7084,7 @@ void UCommonWidgetGroupBase::RemoveAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonWidgetGroupBase", "RemoveAll");
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "RemoveAll"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "RemoveAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7112,7 +7112,7 @@ void UCommonWidgetGroupBase::RemoveWidget(class UWidget* InWidget)
 
 	Parms.InWidget = InWidget;
 
-	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "RemoveWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonWidgetGroupBase", "RemoveWidget", SDK_PARMS_SIZE(Params::CommonWidgetGroupBase_RemoveWidget, InWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7134,7 +7134,7 @@ void UCommonButtonGroupBase::DeselectAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonButtonGroupBase", "DeselectAll");
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "DeselectAll"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "DeselectAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7162,7 +7162,7 @@ void UCommonButtonGroupBase::OnButtonBaseHovered(class UCommonButtonBase* BaseBu
 
 	Parms.BaseButton = BaseButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnButtonBaseHovered"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnButtonBaseHovered", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnButtonBaseHovered, BaseButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7190,7 +7190,7 @@ void UCommonButtonGroupBase::OnButtonBaseUnhovered(class UCommonButtonBase* Base
 
 	Parms.BaseButton = BaseButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnButtonBaseUnhovered"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnButtonBaseUnhovered", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnButtonBaseUnhovered, BaseButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7218,7 +7218,7 @@ void UCommonButtonGroupBase::OnHandleButtonBaseClicked(class UCommonButtonBase* 
 
 	Parms.BaseButton = BaseButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseClicked", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnHandleButtonBaseClicked, BaseButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7246,7 +7246,7 @@ void UCommonButtonGroupBase::OnHandleButtonBaseDoubleClicked(class UCommonButton
 
 	Parms.BaseButton = BaseButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseDoubleClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseDoubleClicked", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnHandleButtonBaseDoubleClicked, BaseButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7274,7 +7274,7 @@ void UCommonButtonGroupBase::OnHandleButtonBaseLockClicked(class UCommonButtonBa
 
 	Parms.BaseButton = BaseButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseLockClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseLockClicked", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnHandleButtonBaseLockClicked, BaseButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7302,7 +7302,7 @@ void UCommonButtonGroupBase::OnHandleButtonBaseLockDoubleClicked(class UCommonBu
 
 	Parms.BaseButton = BaseButton;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseLockDoubleClicked"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnHandleButtonBaseLockDoubleClicked", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnHandleButtonBaseLockDoubleClicked, BaseButton)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7332,7 +7332,7 @@ void UCommonButtonGroupBase::OnSelectionStateChangedBase(class UCommonButtonBase
 	Parms.BaseButton = BaseButton;
 	Parms.bIsSelected = bIsSelected;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnSelectionStateChangedBase"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "OnSelectionStateChangedBase", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_OnSelectionStateChangedBase, bIsSelected)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7362,7 +7362,7 @@ void UCommonButtonGroupBase::SelectButtonAtIndex(int32 ButtonIndex, const bool b
 	Parms.ButtonIndex = ButtonIndex;
 	Parms.bAllowSound = bAllowSound;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SelectButtonAtIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SelectButtonAtIndex", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_SelectButtonAtIndex, bAllowSound)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7390,7 +7390,7 @@ void UCommonButtonGroupBase::SelectNextButton(bool bAllowWrap)
 
 	Parms.bAllowWrap = bAllowWrap;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SelectNextButton"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SelectNextButton", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_SelectNextButton, bAllowWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7418,7 +7418,7 @@ void UCommonButtonGroupBase::SelectPreviousButton(bool bAllowWrap)
 
 	Parms.bAllowWrap = bAllowWrap;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SelectPreviousButton"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SelectPreviousButton", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_SelectPreviousButton, bAllowWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7446,7 +7446,7 @@ void UCommonButtonGroupBase::SetSelectionRequired(bool bRequireSelection)
 
 	Parms.bRequireSelection = bRequireSelection;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SetSelectionRequired"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "SetSelectionRequired", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_SetSelectionRequired, bRequireSelection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7475,7 +7475,7 @@ int32 UCommonButtonGroupBase::FindButtonIndex(const class UCommonButtonBase* But
 
 	Parms.ButtonToFind = ButtonToFind;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "FindButtonIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "FindButtonIndex", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_FindButtonIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7506,7 +7506,7 @@ class UCommonButtonBase* UCommonButtonGroupBase::GetButtonBaseAtIndex(int32 Inde
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetButtonBaseAtIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetButtonBaseAtIndex", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_GetButtonBaseAtIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7534,7 +7534,7 @@ int32 UCommonButtonGroupBase::GetButtonCount() const
 
 	Params::CommonButtonGroupBase_GetButtonCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetButtonCount"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetButtonCount", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_GetButtonCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7562,7 +7562,7 @@ int32 UCommonButtonGroupBase::GetHoveredButtonIndex() const
 
 	Params::CommonButtonGroupBase_GetHoveredButtonIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetHoveredButtonIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetHoveredButtonIndex", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_GetHoveredButtonIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7590,7 +7590,7 @@ class UCommonButtonBase* UCommonButtonGroupBase::GetSelectedButtonBase() const
 
 	Params::CommonButtonGroupBase_GetSelectedButtonBase Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetSelectedButtonBase"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetSelectedButtonBase", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_GetSelectedButtonBase, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7618,7 +7618,7 @@ int32 UCommonButtonGroupBase::GetSelectedButtonIndex() const
 
 	Params::CommonButtonGroupBase_GetSelectedButtonIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetSelectedButtonIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "GetSelectedButtonIndex", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_GetSelectedButtonIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7646,7 +7646,7 @@ bool UCommonButtonGroupBase::HasAnyButtons() const
 
 	Params::CommonButtonGroupBase_HasAnyButtons Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "HasAnyButtons"))
+	if (InSDKUtils::CanCall(Func, "CommonButtonGroupBase", "HasAnyButtons", SDK_PARMS_SIZE(Params::CommonButtonGroupBase_HasAnyButtons, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7670,7 +7670,7 @@ void UCommonBoundActionBar::HandleInputMappingsRebuiltUpdated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonBoundActionBar", "HandleInputMappingsRebuiltUpdated");
 
-	if (InSDKUtils::CanCall(Func, "CommonBoundActionBar", "HandleInputMappingsRebuiltUpdated"))
+	if (InSDKUtils::CanCall(Func, "CommonBoundActionBar", "HandleInputMappingsRebuiltUpdated", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7698,7 +7698,7 @@ void UCommonBoundActionBar::SetDisplayOwningPlayerActionsOnly(bool bShouldOnlyDi
 
 	Parms.bShouldOnlyDisplayOwningPlayerActions = bShouldOnlyDisplayOwningPlayerActions;
 
-	if (InSDKUtils::CanCall(Func, "CommonBoundActionBar", "SetDisplayOwningPlayerActionsOnly"))
+	if (InSDKUtils::CanCall(Func, "CommonBoundActionBar", "SetDisplayOwningPlayerActionsOnly", SDK_PARMS_SIZE(Params::CommonBoundActionBar_SetDisplayOwningPlayerActionsOnly, bShouldOnlyDisplayOwningPlayerActions)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7718,7 +7718,7 @@ void UCommonBoundActionButton::OnUpdateInputAction()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdateInputAction", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CommonBoundActionButton", "OnUpdateInputAction"))
+	if (InSDKUtils::CanCall(Func, "CommonBoundActionButton", "OnUpdateInputAction", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -7742,7 +7742,7 @@ class UCommonActivatableWidget* UCommonActivatableWidgetContainerBase::BP_AddWid
 
 	Parms.ActivatableWidgetClass = ActivatableWidgetClass;
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "BP_AddWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "BP_AddWidget", SDK_PARMS_SIZE(Params::CommonActivatableWidgetContainerBase_BP_AddWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7766,7 +7766,7 @@ void UCommonActivatableWidgetContainerBase::ClearWidgets()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonActivatableWidgetContainerBase", "ClearWidgets");
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "ClearWidgets"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "ClearWidgets", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7794,7 +7794,7 @@ void UCommonActivatableWidgetContainerBase::RemoveWidget(class UCommonActivatabl
 
 	Parms.WidgetToRemove = WidgetToRemove;
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "RemoveWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "RemoveWidget", SDK_PARMS_SIZE(Params::CommonActivatableWidgetContainerBase_RemoveWidget, WidgetToRemove)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7822,7 +7822,7 @@ void UCommonActivatableWidgetContainerBase::SetTransitionDuration(float Duration
 
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "SetTransitionDuration"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "SetTransitionDuration", SDK_PARMS_SIZE(Params::CommonActivatableWidgetContainerBase_SetTransitionDuration, Duration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7848,7 +7848,7 @@ class UCommonActivatableWidget* UCommonActivatableWidgetContainerBase::GetActive
 
 	Params::CommonActivatableWidgetContainerBase_GetActiveWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "GetActiveWidget"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "GetActiveWidget", SDK_PARMS_SIZE(Params::CommonActivatableWidgetContainerBase_GetActiveWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7876,7 +7876,7 @@ float UCommonActivatableWidgetContainerBase::GetTransitionDuration() const
 
 	Params::CommonActivatableWidgetContainerBase_GetTransitionDuration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "GetTransitionDuration"))
+	if (InSDKUtils::CanCall(Func, "CommonActivatableWidgetContainerBase", "GetTransitionDuration", SDK_PARMS_SIZE(Params::CommonActivatableWidgetContainerBase_GetTransitionDuration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

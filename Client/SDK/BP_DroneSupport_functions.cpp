@@ -29,7 +29,7 @@ void ABP_DroneSupport_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArr
 
 	Params::BP_DroneSupport_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneSupport_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneSupport_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_DroneSupport_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -58,7 +58,7 @@ void ABP_DroneSupport_C::GetBuildingProgressMeshes(float BuildingProgressPercent
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneSupport_C", "GetBuildingProgressMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneSupport_C", "GetBuildingProgressMeshes", SDK_PARMS_SIZE(Params::BP_DroneSupport_C_GetBuildingProgressMeshes, OutMeshesToShow)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

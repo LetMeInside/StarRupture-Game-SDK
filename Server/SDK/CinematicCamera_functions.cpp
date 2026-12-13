@@ -30,7 +30,7 @@ class USplineComponent* ACameraRig_Rail::GetRailSplineComponent()
 
 	Params::CameraRig_Rail_GetRailSplineComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraRig_Rail", "GetRailSplineComponent"))
+	if (InSDKUtils::CanCall(Func, "CameraRig_Rail", "GetRailSplineComponent", SDK_PARMS_SIZE(Params::CameraRig_Rail_GetRailSplineComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ class UCineCameraComponent* ACineCameraActor::GetCineCameraComponent() const
 
 	Params::CineCameraActor_GetCineCameraComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraActor", "GetCineCameraComponent"))
+	if (InSDKUtils::CanCall(Func, "CineCameraActor", "GetCineCameraComponent", SDK_PARMS_SIZE(Params::CineCameraActor_GetCineCameraComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ TArray<struct FNamedFilmbackPreset> UCineCameraComponent::GetFilmbackPresetsCopy
 
 	Params::CineCameraComponent_GetFilmbackPresetsCopy Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetFilmbackPresetsCopy"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetFilmbackPresetsCopy", SDK_PARMS_SIZE(Params::CineCameraComponent_GetFilmbackPresetsCopy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ TArray<struct FNamedLensPreset> UCineCameraComponent::GetLensPresetsCopy()
 
 	Params::CineCameraComponent_GetLensPresetsCopy Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetLensPresetsCopy"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetLensPresetsCopy", SDK_PARMS_SIZE(Params::CineCameraComponent_GetLensPresetsCopy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ void UCineCameraComponent::SetCropPresetByName(const class FString& InPresetName
 
 	Parms.InPresetName = std::move(InPresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCropPresetByName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCropPresetByName", SDK_PARMS_SIZE(Params::CineCameraComponent_SetCropPresetByName, InPresetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UCineCameraComponent::SetCropSettings(const struct FPlateCropSettings& NewC
 
 	Parms.NewCropSettings = std::move(NewCropSettings);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCropSettings"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCropSettings", SDK_PARMS_SIZE(Params::CineCameraComponent_SetCropSettings, NewCropSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ void UCineCameraComponent::SetCurrentAperture(const float NewCurrentAperture)
 
 	Parms.NewCurrentAperture = NewCurrentAperture;
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCurrentAperture"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCurrentAperture", SDK_PARMS_SIZE(Params::CineCameraComponent_SetCurrentAperture, NewCurrentAperture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ void UCineCameraComponent::SetCurrentFocalLength(float InFocalLength)
 
 	Parms.InFocalLength = InFocalLength;
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCurrentFocalLength"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCurrentFocalLength", SDK_PARMS_SIZE(Params::CineCameraComponent_SetCurrentFocalLength, InFocalLength)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ void UCineCameraComponent::SetCustomNearClippingPlane(const float NewCustomNearC
 
 	Parms.NewCustomNearClippingPlane = NewCustomNearClippingPlane;
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCustomNearClippingPlane"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetCustomNearClippingPlane", SDK_PARMS_SIZE(Params::CineCameraComponent_SetCustomNearClippingPlane, NewCustomNearClippingPlane)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ void UCineCameraComponent::SetFilmback(const struct FCameraFilmbackSettings& New
 
 	Parms.NewFilmback = std::move(NewFilmback);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetFilmback"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetFilmback", SDK_PARMS_SIZE(Params::CineCameraComponent_SetFilmback, NewFilmback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ void UCineCameraComponent::SetFilmbackPresetByName(const class FString& InPreset
 
 	Parms.InPresetName = std::move(InPresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetFilmbackPresetByName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetFilmbackPresetByName", SDK_PARMS_SIZE(Params::CineCameraComponent_SetFilmbackPresetByName, InPresetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -340,7 +340,7 @@ void UCineCameraComponent::SetFocusSettings(const struct FCameraFocusSettings& N
 
 	Parms.NewFocusSettings = std::move(NewFocusSettings);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetFocusSettings"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetFocusSettings", SDK_PARMS_SIZE(Params::CineCameraComponent_SetFocusSettings, NewFocusSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -368,7 +368,7 @@ void UCineCameraComponent::SetLensPresetByName(const class FString& InPresetName
 
 	Parms.InPresetName = std::move(InPresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetLensPresetByName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetLensPresetByName", SDK_PARMS_SIZE(Params::CineCameraComponent_SetLensPresetByName, InPresetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -396,7 +396,7 @@ void UCineCameraComponent::SetLensSettings(const struct FCameraLensSettings& New
 
 	Parms.NewLensSettings = std::move(NewLensSettings);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetLensSettings"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "SetLensSettings", SDK_PARMS_SIZE(Params::CineCameraComponent_SetLensSettings, NewLensSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -422,7 +422,7 @@ class FString UCineCameraComponent::GetCropPresetName() const
 
 	Params::CineCameraComponent_GetCropPresetName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetCropPresetName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetCropPresetName", SDK_PARMS_SIZE(Params::CineCameraComponent_GetCropPresetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -450,7 +450,7 @@ class FString UCineCameraComponent::GetDefaultFilmbackPresetName() const
 
 	Params::CineCameraComponent_GetDefaultFilmbackPresetName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetDefaultFilmbackPresetName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetDefaultFilmbackPresetName", SDK_PARMS_SIZE(Params::CineCameraComponent_GetDefaultFilmbackPresetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -478,7 +478,7 @@ class FString UCineCameraComponent::GetFilmbackPresetName() const
 
 	Params::CineCameraComponent_GetFilmbackPresetName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetFilmbackPresetName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetFilmbackPresetName", SDK_PARMS_SIZE(Params::CineCameraComponent_GetFilmbackPresetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -506,7 +506,7 @@ float UCineCameraComponent::GetHorizontalFieldOfView() const
 
 	Params::CineCameraComponent_GetHorizontalFieldOfView Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetHorizontalFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetHorizontalFieldOfView", SDK_PARMS_SIZE(Params::CineCameraComponent_GetHorizontalFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -534,7 +534,7 @@ float UCineCameraComponent::GetHorizontalProjectionOffset() const
 
 	Params::CineCameraComponent_GetHorizontalProjectionOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetHorizontalProjectionOffset"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetHorizontalProjectionOffset", SDK_PARMS_SIZE(Params::CineCameraComponent_GetHorizontalProjectionOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -562,7 +562,7 @@ class FString UCineCameraComponent::GetLensPresetName() const
 
 	Params::CineCameraComponent_GetLensPresetName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetLensPresetName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetLensPresetName", SDK_PARMS_SIZE(Params::CineCameraComponent_GetLensPresetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -590,7 +590,7 @@ float UCineCameraComponent::GetVerticalFieldOfView() const
 
 	Params::CineCameraComponent_GetVerticalFieldOfView Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetVerticalFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetVerticalFieldOfView", SDK_PARMS_SIZE(Params::CineCameraComponent_GetVerticalFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -618,7 +618,7 @@ float UCineCameraComponent::GetVerticalProjectionOffset() const
 
 	Params::CineCameraComponent_GetVerticalProjectionOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetVerticalProjectionOffset"))
+	if (InSDKUtils::CanCall(Func, "CineCameraComponent", "GetVerticalProjectionOffset", SDK_PARMS_SIZE(Params::CineCameraComponent_GetVerticalProjectionOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -646,7 +646,7 @@ class UCineCameraSettings* UCineCameraSettings::GetCineCameraSettings()
 
 	Params::CineCameraSettings_GetCineCameraSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetCineCameraSettings"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetCineCameraSettings", SDK_PARMS_SIZE(Params::CineCameraSettings_GetCineCameraSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -678,7 +678,7 @@ bool UCineCameraSettings::GetCropPresetByName(const class FString& PresetName, s
 
 	Parms.PresetName = std::move(PresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetCropPresetByName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetCropPresetByName", SDK_PARMS_SIZE(Params::CineCameraSettings_GetCropPresetByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -713,7 +713,7 @@ bool UCineCameraSettings::GetFilmbackPresetByName(const class FString& PresetNam
 
 	Parms.PresetName = std::move(PresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetFilmbackPresetByName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetFilmbackPresetByName", SDK_PARMS_SIZE(Params::CineCameraSettings_GetFilmbackPresetByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -748,7 +748,7 @@ bool UCineCameraSettings::GetLensPresetByName(const class FString& PresetName, s
 
 	Parms.PresetName = std::move(PresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetLensPresetByName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetLensPresetByName", SDK_PARMS_SIZE(Params::CineCameraSettings_GetLensPresetByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -781,7 +781,7 @@ void UCineCameraSettings::SetCropPresets(const TArray<struct FNamedPlateCropPres
 
 	Parms.InCropPresets = std::move(InCropPresets);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetCropPresets"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetCropPresets", SDK_PARMS_SIZE(Params::CineCameraSettings_SetCropPresets, InCropPresets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -809,7 +809,7 @@ void UCineCameraSettings::SetDefaultCropPresetName(const class FString& InDefaul
 
 	Parms.InDefaultCropPresetName = std::move(InDefaultCropPresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultCropPresetName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultCropPresetName", SDK_PARMS_SIZE(Params::CineCameraSettings_SetDefaultCropPresetName, InDefaultCropPresetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -837,7 +837,7 @@ void UCineCameraSettings::SetDefaultFilmbackPreset(const class FString& InDefaul
 
 	Parms.InDefaultFilmbackPreset = std::move(InDefaultFilmbackPreset);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultFilmbackPreset"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultFilmbackPreset", SDK_PARMS_SIZE(Params::CineCameraSettings_SetDefaultFilmbackPreset, InDefaultFilmbackPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -865,7 +865,7 @@ void UCineCameraSettings::SetDefaultLensFocalLength(const float InDefaultLensFoc
 
 	Parms.InDefaultLensFocalLength = InDefaultLensFocalLength;
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultLensFocalLength"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultLensFocalLength", SDK_PARMS_SIZE(Params::CineCameraSettings_SetDefaultLensFocalLength, InDefaultLensFocalLength)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -893,7 +893,7 @@ void UCineCameraSettings::SetDefaultLensFStop(const float InDefaultLensFStop)
 
 	Parms.InDefaultLensFStop = InDefaultLensFStop;
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultLensFStop"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultLensFStop", SDK_PARMS_SIZE(Params::CineCameraSettings_SetDefaultLensFStop, InDefaultLensFStop)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -921,7 +921,7 @@ void UCineCameraSettings::SetDefaultLensPresetName(const class FString& InDefaul
 
 	Parms.InDefaultLensPresetName = std::move(InDefaultLensPresetName);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultLensPresetName"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetDefaultLensPresetName", SDK_PARMS_SIZE(Params::CineCameraSettings_SetDefaultLensPresetName, InDefaultLensPresetName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -949,7 +949,7 @@ void UCineCameraSettings::SetFilmbackPresets(const TArray<struct FNamedFilmbackP
 
 	Parms.InFilmbackPresets = std::move(InFilmbackPresets);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetFilmbackPresets"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetFilmbackPresets", SDK_PARMS_SIZE(Params::CineCameraSettings_SetFilmbackPresets, InFilmbackPresets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -977,7 +977,7 @@ void UCineCameraSettings::SetLensPresets(const TArray<struct FNamedLensPreset>& 
 
 	Parms.InLensPresets = std::move(InLensPresets);
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetLensPresets"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "SetLensPresets", SDK_PARMS_SIZE(Params::CineCameraSettings_SetLensPresets, InLensPresets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1003,7 +1003,7 @@ TArray<class FString> UCineCameraSettings::GetCropPresetNames() const
 
 	Params::CineCameraSettings_GetCropPresetNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetCropPresetNames"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetCropPresetNames", SDK_PARMS_SIZE(Params::CineCameraSettings_GetCropPresetNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1031,7 +1031,7 @@ TArray<class FString> UCineCameraSettings::GetFilmbackPresetNames() const
 
 	Params::CineCameraSettings_GetFilmbackPresetNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetFilmbackPresetNames"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetFilmbackPresetNames", SDK_PARMS_SIZE(Params::CineCameraSettings_GetFilmbackPresetNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1059,7 +1059,7 @@ TArray<class FString> UCineCameraSettings::GetLensPresetNames() const
 
 	Params::CineCameraSettings_GetLensPresetNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetLensPresetNames"))
+	if (InSDKUtils::CanCall(Func, "CineCameraSettings", "GetLensPresetNames", SDK_PARMS_SIZE(Params::CineCameraSettings_GetLensPresetNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

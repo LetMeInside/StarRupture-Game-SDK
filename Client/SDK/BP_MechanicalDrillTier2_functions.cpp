@@ -24,7 +24,7 @@ void ABP_MechanicalDrillTier2_C::CustomEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "CustomEvent"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "CustomEvent", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_MechanicalDrillTier2_C::ExecuteUbergraph_BP_MechanicalDrillTier2(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "ExecuteUbergraph_BP_MechanicalDrillTier2"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "ExecuteUbergraph_BP_MechanicalDrillTier2", SDK_PARMS_SIZE(Params::BP_MechanicalDrillTier2_C_ExecuteUbergraph_BP_MechanicalDrillTier2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_MechanicalDrillTier2_C::OnBuildingStateChanged(ECrBuildingState InState
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_MechanicalDrillTier2_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_MechanicalDrillTier2_C::OnResourceDetected(TSubclassOf<class UCrItemDat
 
 	Parms.OreItemClass = OreItemClass;
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "OnResourceDetected"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "OnResourceDetected", SDK_PARMS_SIZE(Params::BP_MechanicalDrillTier2_C_OnResourceDetected, OreItemClass)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_MechanicalDrillTier2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrillTier2_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

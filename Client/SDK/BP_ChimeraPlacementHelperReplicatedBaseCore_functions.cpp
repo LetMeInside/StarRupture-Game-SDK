@@ -30,7 +30,7 @@ void ABP_ChimeraPlacementHelperReplicatedBaseCore_C::ExecuteUbergraph_BP_Chimera
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "ExecuteUbergraph_BP_ChimeraPlacementHelperReplicatedBaseCore"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "ExecuteUbergraph_BP_ChimeraPlacementHelperReplicatedBaseCore", SDK_PARMS_SIZE(Params::BP_ChimeraPlacementHelperReplicatedBaseCore_C_ExecuteUbergraph_BP_ChimeraPlacementHelperReplicatedBaseCore, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_ChimeraPlacementHelperReplicatedBaseCore_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_ChimeraPlacementHelperReplicatedBaseCore_C::SetMeshColor(const struct F
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_ChimeraPlacementHelperReplicatedBaseCore_C_SetMeshColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_ChimeraPlacementHelperReplicatedBaseCore_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_ChimeraPlacementHelperReplicatedBaseCore_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -30,7 +30,7 @@ void UAuUW_NotificationContainer::OnNotificationAdded(class UAuUW_NotificationBa
 
 	Parms.NewNotification = NewNotification;
 
-	if (InSDKUtils::CanCall(Func, "AuUW_NotificationContainer", "OnNotificationAdded"))
+	if (InSDKUtils::CanCall(Func, "AuUW_NotificationContainer", "OnNotificationAdded", SDK_PARMS_SIZE(Params::AuUW_NotificationContainer_OnNotificationAdded, NewNotification)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UAuUW_NotificationContainer::OnNotificationRemoved(class UAuUW_Notification
 
 	Parms.NewNotification = NewNotification;
 
-	if (InSDKUtils::CanCall(Func, "AuUW_NotificationContainer", "OnNotificationRemoved"))
+	if (InSDKUtils::CanCall(Func, "AuUW_NotificationContainer", "OnNotificationRemoved", SDK_PARMS_SIZE(Params::AuUW_NotificationContainer_OnNotificationRemoved, NewNotification)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

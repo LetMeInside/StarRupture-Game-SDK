@@ -36,7 +36,7 @@ void UCableComponent::SetAttachEndTo(class AActor* Actor, class FName ComponentP
 	Parms.ComponentProperty = ComponentProperty;
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "CableComponent", "SetAttachEndTo"))
+	if (InSDKUtils::CanCall(Func, "CableComponent", "SetAttachEndTo", SDK_PARMS_SIZE(Params::CableComponent_SetAttachEndTo, SocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ void UCableComponent::SetAttachEndToComponent(class USceneComponent* Component, 
 	Parms.Component = Component;
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "CableComponent", "SetAttachEndToComponent"))
+	if (InSDKUtils::CanCall(Func, "CableComponent", "SetAttachEndToComponent", SDK_PARMS_SIZE(Params::CableComponent_SetAttachEndToComponent, SocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ class AActor* UCableComponent::GetAttachedActor() const
 
 	Params::CableComponent_GetAttachedActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CableComponent", "GetAttachedActor"))
+	if (InSDKUtils::CanCall(Func, "CableComponent", "GetAttachedActor", SDK_PARMS_SIZE(Params::CableComponent_GetAttachedActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -120,7 +120,7 @@ class USceneComponent* UCableComponent::GetAttachedComponent() const
 
 	Params::CableComponent_GetAttachedComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CableComponent", "GetAttachedComponent"))
+	if (InSDKUtils::CanCall(Func, "CableComponent", "GetAttachedComponent", SDK_PARMS_SIZE(Params::CableComponent_GetAttachedComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -148,7 +148,7 @@ void UCableComponent::GetCableParticleLocations(TArray<struct FVector>* Location
 
 	Params::CableComponent_GetCableParticleLocations Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CableComponent", "GetCableParticleLocations"))
+	if (InSDKUtils::CanCall(Func, "CableComponent", "GetCableParticleLocations", SDK_PARMS_SIZE(Params::CableComponent_GetCableParticleLocations, Locations)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

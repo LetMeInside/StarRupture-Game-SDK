@@ -26,7 +26,7 @@ void UGameplayTask::EndTask()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayTask", "EndTask");
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask", "EndTask"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask", "EndTask", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -48,7 +48,7 @@ void UGameplayTask::ReadyForActivation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayTask", "ReadyForActivation");
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask", "ReadyForActivation"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask", "ReadyForActivation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -85,7 +85,7 @@ EGameplayTaskRunResult UGameplayTasksComponent::K2_RunGameplayTask(TScriptInterf
 	Parms.AdditionalRequiredResources = std::move(AdditionalRequiredResources);
 	Parms.AdditionalClaimedResources = std::move(AdditionalClaimedResources);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTasksComponent", "K2_RunGameplayTask"))
+	if (InSDKUtils::CanCall(Func, "GameplayTasksComponent", "K2_RunGameplayTask", SDK_PARMS_SIZE(Params::GameplayTasksComponent_K2_RunGameplayTask, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -115,7 +115,7 @@ void UGameplayTasksComponent::OnRep_SimulatedTasks(const TArray<class UGameplayT
 
 	Parms.PreviousSimulatedTasks = std::move(PreviousSimulatedTasks);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTasksComponent", "OnRep_SimulatedTasks"))
+	if (InSDKUtils::CanCall(Func, "GameplayTasksComponent", "OnRep_SimulatedTasks", SDK_PARMS_SIZE(Params::GameplayTasksComponent_OnRep_SimulatedTasks, PreviousSimulatedTasks)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -150,7 +150,7 @@ class UGameplayTask_ClaimResource* UGameplayTask_ClaimResource::ClaimResource(TS
 	Parms.Priority = Priority;
 	Parms.TaskInstanceName = TaskInstanceName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask_ClaimResource", "ClaimResource"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask_ClaimResource", "ClaimResource", SDK_PARMS_SIZE(Params::GameplayTask_ClaimResource_ClaimResource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -187,7 +187,7 @@ class UGameplayTask_ClaimResource* UGameplayTask_ClaimResource::ClaimResources(T
 	Parms.Priority = Priority;
 	Parms.TaskInstanceName = TaskInstanceName;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask_ClaimResource", "ClaimResources"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask_ClaimResource", "ClaimResources", SDK_PARMS_SIZE(Params::GameplayTask_ClaimResource_ClaimResources, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -226,7 +226,7 @@ class UGameplayTask_SpawnActor* UGameplayTask_SpawnActor::SpawnActor(TScriptInte
 	Parms.Class_0 = Class_0;
 	Parms.bSpawnOnlyOnAuthority = bSpawnOnlyOnAuthority;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask_SpawnActor", "SpawnActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask_SpawnActor", "SpawnActor", SDK_PARMS_SIZE(Params::GameplayTask_SpawnActor_SpawnActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -258,7 +258,7 @@ bool UGameplayTask_SpawnActor::BeginSpawningActor(class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask_SpawnActor", "BeginSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask_SpawnActor", "BeginSpawningActor", SDK_PARMS_SIZE(Params::GameplayTask_SpawnActor_BeginSpawningActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -293,7 +293,7 @@ void UGameplayTask_SpawnActor::FinishSpawningActor(class UObject* WorldContextOb
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask_SpawnActor", "FinishSpawningActor"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask_SpawnActor", "FinishSpawningActor", SDK_PARMS_SIZE(Params::GameplayTask_SpawnActor_FinishSpawningActor, SpawnedActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ class UGameplayTask_WaitDelay* UGameplayTask_WaitDelay::TaskWaitDelay(TScriptInt
 	Parms.Time = Time;
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "GameplayTask_WaitDelay", "TaskWaitDelay"))
+	if (InSDKUtils::CanCall(Func, "GameplayTask_WaitDelay", "TaskWaitDelay", SDK_PARMS_SIZE(Params::GameplayTask_WaitDelay_TaskWaitDelay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

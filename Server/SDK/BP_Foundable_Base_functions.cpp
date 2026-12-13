@@ -30,7 +30,7 @@ void ABP_Foundable_Base_C::ExecuteUbergraph_BP_Foundable_Base(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "ExecuteUbergraph_BP_Foundable_Base"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "ExecuteUbergraph_BP_Foundable_Base", SDK_PARMS_SIZE(Params::BP_Foundable_Base_C_ExecuteUbergraph_BP_Foundable_Base, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ bool ABP_Foundable_Base_C::OnStorageEmptied()
 
 	Params::BP_Foundable_Base_C_OnStorageEmptied Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "OnStorageEmptied"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "OnStorageEmptied", SDK_PARMS_SIZE(Params::BP_Foundable_Base_C_OnStorageEmptied, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Foundable_Base_C::PlayEmptiedSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEmptiedSound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "PlayEmptiedSound"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "PlayEmptiedSound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_Foundable_Base_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void ABP_Foundable_Base_C::UpdateFoundableVisibilityForStorageState(bool BeginPl
 
 	Parms.BeginPlay = BeginPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "UpdateFoundableVisibilityForStorageState"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "UpdateFoundableVisibilityForStorageState", SDK_PARMS_SIZE(Params::BP_Foundable_Base_C_UpdateFoundableVisibilityForStorageState, BeginPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void ABP_Foundable_Base_C::UpdateMaterialsForStorageState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMaterialsForStorageState", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "UpdateMaterialsForStorageState"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "UpdateMaterialsForStorageState", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

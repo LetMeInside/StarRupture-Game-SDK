@@ -24,7 +24,7 @@ void UWBP_InventorySplitWindow_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -46,7 +46,7 @@ class UWidget* UWBP_InventorySplitWindow_C::DoCustomNavigation(EUINavigation Nav
 
 	Parms.Navigation_0 = Navigation_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "DoCustomNavigation"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "DoCustomNavigation", SDK_PARMS_SIZE(Params::WBP_InventorySplitWindow_C_DoCustomNavigation, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -69,7 +69,7 @@ void UWBP_InventorySplitWindow_C::ExecuteUbergraph_WBP_InventorySplitWindow(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "ExecuteUbergraph_WBP_InventorySplitWindow"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "ExecuteUbergraph_WBP_InventorySplitWindow", SDK_PARMS_SIZE(Params::WBP_InventorySplitWindow_C_ExecuteUbergraph_WBP_InventorySplitWindow, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -90,7 +90,7 @@ void UWBP_InventorySplitWindow_C::SetupWidget(const class FText& ItemName)
 
 	Parms.ItemName = std::move(ItemName);
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "SetupWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "SetupWidget", SDK_PARMS_SIZE(Params::WBP_InventorySplitWindow_C_SetupWidget, ItemName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -111,7 +111,7 @@ void UWBP_InventorySplitWindow_C::UpdateAmountText(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "UpdateAmountText"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "UpdateAmountText", SDK_PARMS_SIZE(Params::WBP_InventorySplitWindow_C_UpdateAmountText, Amount)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

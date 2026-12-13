@@ -24,7 +24,7 @@ void ABP_MaterializedItemCrate_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_MaterializedItemCrate_C::SetPackageVisibility(bool New_Visibility)
 
 	Parms.New_Visibility = New_Visibility;
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "SetPackageVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "SetPackageVisibility", SDK_PARMS_SIZE(Params::BP_MaterializedItemCrate_C_SetPackageVisibility, New_Visibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_MaterializedItemCrate_C::Set_Elements_Visibility(bool bNewVisibility)
 
 	Parms.bNewVisibility = bNewVisibility;
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Set Elements Visibility"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Set Elements Visibility", SDK_PARMS_SIZE(Params::BP_MaterializedItemCrate_C_Set_Elements_Visibility, bNewVisibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_MaterializedItemCrate_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_MaterializedItemCrate_C::PlaySound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaySound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "PlaySound"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "PlaySound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -119,7 +119,7 @@ void ABP_MaterializedItemCrate_C::MaterializePackageOnce(double Duration_0, bool
 	Parms.Duration_0 = Duration_0;
 	Parms.Ignore_Visility = Ignore_Visility;
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "MaterializePackageOnce"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "MaterializePackageOnce", SDK_PARMS_SIZE(Params::BP_MaterializedItemCrate_C_MaterializePackageOnce, Ignore_Visility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -142,7 +142,7 @@ void ABP_MaterializedItemCrate_C::Materialize_Package_In_Loop(double Duration_0,
 	Parms.Duration_0 = Duration_0;
 	Parms.Ignore_Visility = Ignore_Visility;
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Materialize Package In Loop"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Materialize Package In Loop", SDK_PARMS_SIZE(Params::BP_MaterializedItemCrate_C_Materialize_Package_In_Loop, Ignore_Visility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -163,7 +163,7 @@ void ABP_MaterializedItemCrate_C::Interrupt(bool Visibility)
 
 	Parms.Visibility = Visibility;
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Interrupt"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Interrupt", SDK_PARMS_SIZE(Params::BP_MaterializedItemCrate_C_Interrupt, Visibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -184,7 +184,7 @@ void ABP_MaterializedItemCrate_C::ExecuteUbergraph_BP_MaterializedItemCrate(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "ExecuteUbergraph_BP_MaterializedItemCrate"))
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "ExecuteUbergraph_BP_MaterializedItemCrate", SDK_PARMS_SIZE(Params::BP_MaterializedItemCrate_C_ExecuteUbergraph_BP_MaterializedItemCrate, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

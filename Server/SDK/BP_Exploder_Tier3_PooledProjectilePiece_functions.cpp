@@ -30,7 +30,7 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::AddInstantInfectionToCharacter(
 
 	Parms.InCharacter = InCharacter;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "AddInstantInfectionToCharacter"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "AddInstantInfectionToCharacter", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectilePiece_C_AddInstantInfectionToCharacter, InCharacter)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::ExecuteUbergraph_BP_Exploder_Ti
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectilePiece"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectilePiece", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectilePiece_C_ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectilePiece, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::OnHit(const struct FHitResult& 
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "OnHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "OnHit", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectilePiece_C_OnHit, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::OnProjectileShot(const struct F
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "OnProjectileShot"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "OnProjectileShot", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectilePiece_C_OnProjectileShot, InProjectileParameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

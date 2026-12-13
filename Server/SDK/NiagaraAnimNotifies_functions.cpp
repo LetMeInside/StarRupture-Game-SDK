@@ -33,7 +33,7 @@ class UFXSystemComponent* UAnimNotifyState_TimedNiagaraEffect::GetSpawnedEffect(
 
 	Parms.MeshComp = MeshComp;
 
-	if (InSDKUtils::CanCall(Func, "AnimNotifyState_TimedNiagaraEffect", "GetSpawnedEffect"))
+	if (InSDKUtils::CanCall(Func, "AnimNotifyState_TimedNiagaraEffect", "GetSpawnedEffect", SDK_PARMS_SIZE(Params::AnimNotifyState_TimedNiagaraEffect_GetSpawnedEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ float UAnimNotifyState_TimedNiagaraEffectAdvanced::GetNotifyProgress(class UMesh
 
 	Parms.MeshComp = MeshComp;
 
-	if (InSDKUtils::CanCall(Func, "AnimNotifyState_TimedNiagaraEffectAdvanced", "GetNotifyProgress"))
+	if (InSDKUtils::CanCall(Func, "AnimNotifyState_TimedNiagaraEffectAdvanced", "GetNotifyProgress", SDK_PARMS_SIZE(Params::AnimNotifyState_TimedNiagaraEffectAdvanced_GetNotifyProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ class UFXSystemComponent* UAnimNotify_PlayNiagaraEffect::GetSpawnedEffect() cons
 
 	Params::AnimNotify_PlayNiagaraEffect_GetSpawnedEffect Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AnimNotify_PlayNiagaraEffect", "GetSpawnedEffect"))
+	if (InSDKUtils::CanCall(Func, "AnimNotify_PlayNiagaraEffect", "GetSpawnedEffect", SDK_PARMS_SIZE(Params::AnimNotify_PlayNiagaraEffect_GetSpawnedEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

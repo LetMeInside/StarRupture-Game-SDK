@@ -39,7 +39,7 @@ class UAsyncAction_CommonUserInitialize* UAsyncAction_CommonUserInitialize::Init
 	Parms.PrimaryInputDevice = std::move(PrimaryInputDevice);
 	Parms.bCanUseGuestLogin = bCanUseGuestLogin;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_CommonUserInitialize", "InitializeForLocalPlay"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_CommonUserInitialize", "InitializeForLocalPlay", SDK_PARMS_SIZE(Params::AsyncAction_CommonUserInitialize_InitializeForLocalPlay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -72,7 +72,7 @@ class UAsyncAction_CommonUserInitialize* UAsyncAction_CommonUserInitialize::Logi
 	Parms.Target = Target;
 	Parms.LocalPlayerIndex = LocalPlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_CommonUserInitialize", "LoginForOnlinePlay"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_CommonUserInitialize", "LoginForOnlinePlay", SDK_PARMS_SIZE(Params::AsyncAction_CommonUserInitialize_LoginForOnlinePlay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UAsyncAction_CommonUserInitialize::HandleInitializationComplete(const class
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_CommonUserInitialize", "HandleInitializationComplete"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_CommonUserInitialize", "HandleInitializationComplete", SDK_PARMS_SIZE(Params::AsyncAction_CommonUserInitialize_HandleInitializationComplete, OnlineContext)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -136,7 +136,7 @@ class FString UCommonSession_SearchResult::GetDescription() const
 
 	Params::CommonSession_SearchResult_GetDescription Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetDescription"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetDescription", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetDescription, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -168,7 +168,7 @@ void UCommonSession_SearchResult::GetIntSetting(class FName Key, int32* Value, b
 
 	Parms.Key = Key;
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetIntSetting"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetIntSetting", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetIntSetting, bFoundValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ int32 UCommonSession_SearchResult::GetMaxPublicConnections() const
 
 	Params::CommonSession_SearchResult_GetMaxPublicConnections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetMaxPublicConnections"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetMaxPublicConnections", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetMaxPublicConnections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ int32 UCommonSession_SearchResult::GetNumOpenPrivateConnections() const
 
 	Params::CommonSession_SearchResult_GetNumOpenPrivateConnections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetNumOpenPrivateConnections"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetNumOpenPrivateConnections", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetNumOpenPrivateConnections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ int32 UCommonSession_SearchResult::GetNumOpenPublicConnections() const
 
 	Params::CommonSession_SearchResult_GetNumOpenPublicConnections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetNumOpenPublicConnections"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetNumOpenPublicConnections", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetNumOpenPublicConnections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ int32 UCommonSession_SearchResult::GetPingInMs() const
 
 	Params::CommonSession_SearchResult_GetPingInMs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetPingInMs"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetPingInMs", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetPingInMs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -316,7 +316,7 @@ void UCommonSession_SearchResult::GetStringSetting(class FName Key, class FStrin
 
 	Parms.Key = Key;
 
-	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetStringSetting"))
+	if (InSDKUtils::CanCall(Func, "CommonSession_SearchResult", "GetStringSetting", SDK_PARMS_SIZE(Params::CommonSession_SearchResult_GetStringSetting, bFoundValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -344,7 +344,7 @@ void UCommonSessionSubsystem::CleanUpSessions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonSessionSubsystem", "CleanUpSessions");
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "CleanUpSessions"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "CleanUpSessions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ class UCommonSession_HostSessionRequest* UCommonSessionSubsystem::CreateOnlineHo
 
 	Params::CommonSessionSubsystem_CreateOnlineHostSessionRequest Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "CreateOnlineHostSessionRequest"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "CreateOnlineHostSessionRequest", SDK_PARMS_SIZE(Params::CommonSessionSubsystem_CreateOnlineHostSessionRequest, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -398,7 +398,7 @@ class UCommonSession_SearchSessionRequest* UCommonSessionSubsystem::CreateOnline
 
 	Params::CommonSessionSubsystem_CreateOnlineSearchSessionRequest Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "CreateOnlineSearchSessionRequest"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "CreateOnlineSearchSessionRequest", SDK_PARMS_SIZE(Params::CommonSessionSubsystem_CreateOnlineSearchSessionRequest, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -434,7 +434,7 @@ void UCommonSessionSubsystem::FindSessions(class APlayerController* SearchingPla
 	Parms.InIPAddress = std::move(InIPAddress);
 	Parms.InPort = std::move(InPort);
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "FindSessions"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "FindSessions", SDK_PARMS_SIZE(Params::CommonSessionSubsystem_FindSessions, InPort)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -464,7 +464,7 @@ void UCommonSessionSubsystem::HostSession(class APlayerController* HostingPlayer
 	Parms.HostingPlayer = HostingPlayer;
 	Parms.Request = Request;
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "HostSession"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "HostSession", SDK_PARMS_SIZE(Params::CommonSessionSubsystem_HostSession, Request)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -494,7 +494,7 @@ void UCommonSessionSubsystem::JoinSession(class APlayerController* JoiningPlayer
 	Parms.JoiningPlayer = JoiningPlayer;
 	Parms.Request = Request;
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "JoinSession"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "JoinSession", SDK_PARMS_SIZE(Params::CommonSessionSubsystem_JoinSession, Request)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -524,7 +524,7 @@ void UCommonSessionSubsystem::QuickPlaySession(class APlayerController* JoiningO
 	Parms.JoiningOrHostingPlayer = JoiningOrHostingPlayer;
 	Parms.Request = Request;
 
-	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "QuickPlaySession"))
+	if (InSDKUtils::CanCall(Func, "CommonSessionSubsystem", "QuickPlaySession", SDK_PARMS_SIZE(Params::CommonSessionSubsystem_QuickPlaySession, Request)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -554,7 +554,7 @@ void UCommonUserInfo::SetNickname(const class FString& NewNickname, ECommonUserO
 	Parms.NewNickname = std::move(NewNickname);
 	Parms.Context = Context;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "SetNickname"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "SetNickname", SDK_PARMS_SIZE(Params::CommonUserInfo_SetNickname, Context)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -585,7 +585,7 @@ ECommonUserPrivilegeResult UCommonUserInfo::GetCachedPrivilegeResult(ECommonUser
 	Parms.Privilege = Privilege;
 	Parms.Context = Context;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetCachedPrivilegeResult"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetCachedPrivilegeResult", SDK_PARMS_SIZE(Params::CommonUserInfo_GetCachedPrivilegeResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -613,7 +613,7 @@ class FString UCommonUserInfo::GetDebugString() const
 
 	Params::CommonUserInfo_GetDebugString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetDebugString"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetDebugString", SDK_PARMS_SIZE(Params::CommonUserInfo_GetDebugString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -644,7 +644,7 @@ struct FUniqueNetIdRepl UCommonUserInfo::GetNetId(ECommonUserOnlineContext Conte
 
 	Parms.Context = Context;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetNetId"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetNetId", SDK_PARMS_SIZE(Params::CommonUserInfo_GetNetId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -675,7 +675,7 @@ class FString UCommonUserInfo::GetNickname(ECommonUserOnlineContext Context) con
 
 	Parms.Context = Context;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetNickname"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetNickname", SDK_PARMS_SIZE(Params::CommonUserInfo_GetNickname, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -706,7 +706,7 @@ ECommonUserAvailability UCommonUserInfo::GetPrivilegeAvailability(ECommonUserPri
 
 	Parms.Privilege = Privilege;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetPrivilegeAvailability"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "GetPrivilegeAvailability", SDK_PARMS_SIZE(Params::CommonUserInfo_GetPrivilegeAvailability, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -734,7 +734,7 @@ bool UCommonUserInfo::IsDoingLogin() const
 
 	Params::CommonUserInfo_IsDoingLogin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "IsDoingLogin"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "IsDoingLogin", SDK_PARMS_SIZE(Params::CommonUserInfo_IsDoingLogin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -762,7 +762,7 @@ bool UCommonUserInfo::IsLoggedIn() const
 
 	Params::CommonUserInfo_IsLoggedIn Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "IsLoggedIn"))
+	if (InSDKUtils::CanCall(Func, "CommonUserInfo", "IsLoggedIn", SDK_PARMS_SIZE(Params::CommonUserInfo_IsLoggedIn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -793,7 +793,7 @@ bool UCommonUserSubsystem::CancelUserInitialization(int32 LocalPlayerIndex)
 
 	Parms.LocalPlayerIndex = LocalPlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "CancelUserInitialization"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "CancelUserInitialization", SDK_PARMS_SIZE(Params::CommonUserSubsystem_CancelUserInitialization, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -827,7 +827,7 @@ void UCommonUserSubsystem::ListenForLoginKeyInput(const TArray<struct FKey>& Any
 	Parms.NewUserKeys = std::move(NewUserKeys);
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "ListenForLoginKeyInput"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "ListenForLoginKeyInput", SDK_PARMS_SIZE(Params::CommonUserSubsystem_ListenForLoginKeyInput, Params_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -849,7 +849,7 @@ void UCommonUserSubsystem::ResetUserState()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonUserSubsystem", "ResetUserState");
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "ResetUserState"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "ResetUserState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -881,7 +881,7 @@ void UCommonUserSubsystem::SendSystemMessage(const struct FGameplayTag& MessageT
 	Parms.TitleText = std::move(TitleText);
 	Parms.BodyText = std::move(BodyText);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "SendSystemMessage"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "SendSystemMessage", SDK_PARMS_SIZE(Params::CommonUserSubsystem_SendSystemMessage, BodyText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -909,7 +909,7 @@ void UCommonUserSubsystem::SetMaxLocalPlayers(int32 InMaxLocalPLayers)
 
 	Parms.InMaxLocalPLayers = InMaxLocalPLayers;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "SetMaxLocalPlayers"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "SetMaxLocalPlayers", SDK_PARMS_SIZE(Params::CommonUserSubsystem_SetMaxLocalPlayers, InMaxLocalPLayers)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -942,7 +942,7 @@ bool UCommonUserSubsystem::TryToInitializeForLocalPlay(int32 LocalPlayerIndex, c
 	Parms.PrimaryInputDevice = std::move(PrimaryInputDevice);
 	Parms.bCanUseGuestLogin = bCanUseGuestLogin;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToInitializeForLocalPlay"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToInitializeForLocalPlay", SDK_PARMS_SIZE(Params::CommonUserSubsystem_TryToInitializeForLocalPlay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -973,7 +973,7 @@ bool UCommonUserSubsystem::TryToInitializeUser(const struct FCommonUserInitializ
 
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToInitializeUser"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToInitializeUser", SDK_PARMS_SIZE(Params::CommonUserSubsystem_TryToInitializeUser, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1004,7 +1004,7 @@ bool UCommonUserSubsystem::TryToLoginForOnlinePlay(int32 LocalPlayerIndex)
 
 	Parms.LocalPlayerIndex = LocalPlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToLoginForOnlinePlay"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToLoginForOnlinePlay", SDK_PARMS_SIZE(Params::CommonUserSubsystem_TryToLoginForOnlinePlay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1037,7 +1037,7 @@ bool UCommonUserSubsystem::TryToLogOutUser(int32 LocalPlayerIndex, bool bDestroy
 	Parms.LocalPlayerIndex = LocalPlayerIndex;
 	Parms.bDestroyPlayer = bDestroyPlayer;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToLogOutUser"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "TryToLogOutUser", SDK_PARMS_SIZE(Params::CommonUserSubsystem_TryToLogOutUser, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1068,7 +1068,7 @@ ECommonUserInitializationState UCommonUserSubsystem::GetLocalPlayerInitializatio
 
 	Parms.LocalPlayerIndex = LocalPlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetLocalPlayerInitializationState"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetLocalPlayerInitializationState", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetLocalPlayerInitializationState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1096,7 +1096,7 @@ int32 UCommonUserSubsystem::GetMaxLocalPlayers() const
 
 	Params::CommonUserSubsystem_GetMaxLocalPlayers Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetMaxLocalPlayers"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetMaxLocalPlayers", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetMaxLocalPlayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1124,7 +1124,7 @@ int32 UCommonUserSubsystem::GetNumLocalPlayers() const
 
 	Params::CommonUserSubsystem_GetNumLocalPlayers Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetNumLocalPlayers"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetNumLocalPlayers", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetNumLocalPlayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1155,7 +1155,7 @@ const class UCommonUserInfo* UCommonUserSubsystem::GetUserInfoForControllerId(in
 
 	Parms.ControllerId = ControllerId;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForControllerId"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForControllerId", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetUserInfoForControllerId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1186,7 +1186,7 @@ const class UCommonUserInfo* UCommonUserSubsystem::GetUserInfoForInputDevice(con
 
 	Parms.InputDevice = std::move(InputDevice);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForInputDevice"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForInputDevice", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetUserInfoForInputDevice, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1217,7 +1217,7 @@ const class UCommonUserInfo* UCommonUserSubsystem::GetUserInfoForLocalPlayerInde
 
 	Parms.LocalPlayerIndex = LocalPlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForLocalPlayerIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForLocalPlayerIndex", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetUserInfoForLocalPlayerIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1248,7 +1248,7 @@ const class UCommonUserInfo* UCommonUserSubsystem::GetUserInfoForPlatformUser(co
 
 	Parms.PlatformUser = std::move(PlatformUser);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForPlatformUser"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForPlatformUser", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetUserInfoForPlatformUser, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1279,7 +1279,7 @@ const class UCommonUserInfo* UCommonUserSubsystem::GetUserInfoForPlatformUserInd
 
 	Parms.PlatformUserIndex = PlatformUserIndex;
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForPlatformUserIndex"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForPlatformUserIndex", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetUserInfoForPlatformUserIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1310,7 +1310,7 @@ const class UCommonUserInfo* UCommonUserSubsystem::GetUserInfoForUniqueNetId(con
 
 	Parms.NetID = std::move(NetID);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForUniqueNetId"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "GetUserInfoForUniqueNetId", SDK_PARMS_SIZE(Params::CommonUserSubsystem_GetUserInfoForUniqueNetId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1341,7 +1341,7 @@ bool UCommonUserSubsystem::HasTraitTag(const struct FGameplayTag& TraitTag) cons
 
 	Parms.TraitTag = std::move(TraitTag);
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "HasTraitTag"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "HasTraitTag", SDK_PARMS_SIZE(Params::CommonUserSubsystem_HasTraitTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1369,7 +1369,7 @@ bool UCommonUserSubsystem::ShouldWaitForStartInput() const
 
 	Params::CommonUserSubsystem_ShouldWaitForStartInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "ShouldWaitForStartInput"))
+	if (InSDKUtils::CanCall(Func, "CommonUserSubsystem", "ShouldWaitForStartInput", SDK_PARMS_SIZE(Params::CommonUserSubsystem_ShouldWaitForStartInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

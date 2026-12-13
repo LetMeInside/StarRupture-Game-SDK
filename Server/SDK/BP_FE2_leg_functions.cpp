@@ -24,7 +24,7 @@ void ABP_FE2_leg_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE2_leg_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE2_leg_C::LightsOn_SEQUENCE()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LightsOn_SEQUENCE", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LightsOn_SEQUENCE"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LightsOn_SEQUENCE", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE2_leg_C::LegStage1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegStage1", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegStage1"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegStage1", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_FE2_leg_C::LegLightsYellow_STABLE()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsYellow_STABLE", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsYellow_STABLE"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsYellow_STABLE", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void ABP_FE2_leg_C::LegLightsYellow_PROGRESS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsYellow_PROGRESS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsYellow_PROGRESS"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsYellow_PROGRESS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -114,7 +114,7 @@ void ABP_FE2_leg_C::LegLightsYellow()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsYellow", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsYellow"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsYellow", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -129,7 +129,7 @@ void ABP_FE2_leg_C::LegLightsRed_STABLE()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsRed_STABLE", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsRed_STABLE"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsRed_STABLE", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -144,7 +144,7 @@ void ABP_FE2_leg_C::LegLightsON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -159,7 +159,7 @@ void ABP_FE2_leg_C::LegLightsOFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsOFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsOFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsOFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -174,7 +174,7 @@ void ABP_FE2_leg_C::LegLightsERROR()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLightsERROR", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsERROR"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLightsERROR", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -189,7 +189,7 @@ void ABP_FE2_leg_C::LegLiftUp()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegLiftUp", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLiftUp"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegLiftUp", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -204,7 +204,7 @@ void ABP_FE2_leg_C::LegDrop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegDrop", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegDrop"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegDrop", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -219,7 +219,7 @@ void ABP_FE2_leg_C::LegChargeStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegChargeStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegChargeStart"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegChargeStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -234,7 +234,7 @@ void ABP_FE2_leg_C::LegChargeEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegChargeEnd", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegChargeEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegChargeEnd", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -249,7 +249,7 @@ void ABP_FE2_leg_C::LegBrokenArmDrop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegBrokenArmDrop", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegBrokenArmDrop"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegBrokenArmDrop", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -264,7 +264,7 @@ void ABP_FE2_leg_C::LegArmBack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"LegArmBack", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegArmBack"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "LegArmBack", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -279,7 +279,7 @@ void ABP_FE2_leg_C::Leg_Drop_debris()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Leg Drop debris", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "Leg Drop debris"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "Leg Drop debris", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -300,7 +300,7 @@ void ABP_FE2_leg_C::ExecuteUbergraph_BP_FE2_leg(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "ExecuteUbergraph_BP_FE2_leg"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "ExecuteUbergraph_BP_FE2_leg", SDK_PARMS_SIZE(Params::BP_FE2_leg_C_ExecuteUbergraph_BP_FE2_leg, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -315,7 +315,7 @@ void ABP_FE2_leg_C::Create_MI_for_lights()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Create_MI_for_lights", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "Create_MI_for_lights"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "Create_MI_for_lights", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -330,7 +330,7 @@ void ABP_FE2_leg_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_leg_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -32,7 +32,7 @@ void ULensDistortionModelHandlerBase::SetDistortionState(const struct FLensDisto
 
 	Parms.InNewState = std::move(InNewState);
 
-	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "SetDistortionState"))
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "SetDistortionState", SDK_PARMS_SIZE(Params::LensDistortionModelHandlerBase_SetDistortionState, InNewState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ class UTextureRenderTarget2D* ULensDistortionModelHandlerBase::GetDistortionDisp
 
 	Params::LensDistortionModelHandlerBase_GetDistortionDisplacementMap Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "GetDistortionDisplacementMap"))
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "GetDistortionDisplacementMap", SDK_PARMS_SIZE(Params::LensDistortionModelHandlerBase_GetDistortionDisplacementMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ class UTextureRenderTarget2D* ULensDistortionModelHandlerBase::GetUndistortionDi
 
 	Params::LensDistortionModelHandlerBase_GetUndistortionDisplacementMap Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "GetUndistortionDisplacementMap"))
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "GetUndistortionDisplacementMap", SDK_PARMS_SIZE(Params::LensDistortionModelHandlerBase_GetUndistortionDisplacementMap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ bool ULensDistortionModelHandlerBase::IsModelSupported(const TSubclassOf<class U
 
 	Parms.ModelToSupport = ModelToSupport;
 
-	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "IsModelSupported"))
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "IsModelSupported", SDK_PARMS_SIZE(Params::LensDistortionModelHandlerBase_IsModelSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -141,7 +141,7 @@ void UCalibrationPointComponent::RebuildVertices()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CalibrationPointComponent", "RebuildVertices");
 
-	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "RebuildVertices"))
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "RebuildVertices", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -167,7 +167,7 @@ void UCalibrationPointComponent::GetNamespacedPointNames(TArray<class FString>* 
 
 	Params::CalibrationPointComponent_GetNamespacedPointNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "GetNamespacedPointNames"))
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "GetNamespacedPointNames", SDK_PARMS_SIZE(Params::CalibrationPointComponent_GetNamespacedPointNames, OutNamespacedNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ bool UCalibrationPointComponent::GetWorldLocation(const class FString& InPointNa
 
 	Parms.InPointName = std::move(InPointName);
 
-	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "GetWorldLocation"))
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "GetWorldLocation", SDK_PARMS_SIZE(Params::CalibrationPointComponent_GetWorldLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -235,7 +235,7 @@ bool UCalibrationPointComponent::NamespacedSubpointName(const class FString& InS
 
 	Parms.InSubpointName = std::move(InSubpointName);
 
-	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "NamespacedSubpointName"))
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "NamespacedSubpointName", SDK_PARMS_SIZE(Params::CalibrationPointComponent_NamespacedSubpointName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -262,7 +262,7 @@ void ACameraCalibrationCheckerboard::Rebuild()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CameraCalibrationCheckerboard", "Rebuild");
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationCheckerboard", "Rebuild"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationCheckerboard", "Rebuild", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -293,7 +293,7 @@ class ULensDistortionModelHandlerBase* UCameraCalibrationSubsystem::FindOrCreate
 	Parms.DistortionHandlerPicker = std::move(DistortionHandlerPicker);
 	Parms.LensModelClass = LensModelClass;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "FindOrCreateDistortionModelHandler"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "FindOrCreateDistortionModelHandler", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_FindOrCreateDistortionModelHandler, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ TArray<class ULensDistortionModelHandlerBase*> UCameraCalibrationSubsystem::GetD
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetDistortionModelHandlers"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetDistortionModelHandlers", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetDistortionModelHandlers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -356,7 +356,7 @@ void UCameraCalibrationSubsystem::SetDefaultLensFile(class ULensFile* NewDefault
 
 	Parms.NewDefaultLensFile = NewDefaultLensFile;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "SetDefaultLensFile"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "SetDefaultLensFile", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_SetDefaultLensFile, NewDefaultLensFile)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -386,7 +386,7 @@ void UCameraCalibrationSubsystem::UnregisterDistortionModelHandler(class UCineCa
 	Parms.Component = Component;
 	Parms.Handler = Handler;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "UnregisterDistortionModelHandler"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "UnregisterDistortionModelHandler", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_UnregisterDistortionModelHandler, Handler)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -417,7 +417,7 @@ class ULensDistortionModelHandlerBase* UCameraCalibrationSubsystem::FindDistorti
 	Parms.DistortionHandlerPicker = std::move(DistortionHandlerPicker);
 	Parms.bUpdatePicker = bUpdatePicker;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "FindDistortionModelHandler"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "FindDistortionModelHandler", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_FindDistortionModelHandler, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -450,7 +450,7 @@ TSubclassOf<class UCameraCalibrationStep> UCameraCalibrationSubsystem::GetCamera
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraCalibrationStep"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraCalibrationStep", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetCameraCalibrationStep, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -478,7 +478,7 @@ TArray<class FName> UCameraCalibrationSubsystem::GetCameraCalibrationSteps() con
 
 	Params::CameraCalibrationSubsystem_GetCameraCalibrationSteps Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraCalibrationSteps"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraCalibrationSteps", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetCameraCalibrationSteps, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -509,7 +509,7 @@ TSubclassOf<class UCameraImageCenterAlgo> UCameraCalibrationSubsystem::GetCamera
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraImageCenterAlgo"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraImageCenterAlgo", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetCameraImageCenterAlgo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -537,7 +537,7 @@ TArray<class FName> UCameraCalibrationSubsystem::GetCameraImageCenterAlgos() con
 
 	Params::CameraCalibrationSubsystem_GetCameraImageCenterAlgos Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraImageCenterAlgos"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraImageCenterAlgos", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetCameraImageCenterAlgos, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -568,7 +568,7 @@ TSubclassOf<class UCameraNodalOffsetAlgo> UCameraCalibrationSubsystem::GetCamera
 
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraNodalOffsetAlgo"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraNodalOffsetAlgo", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetCameraNodalOffsetAlgo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -596,7 +596,7 @@ TArray<class FName> UCameraCalibrationSubsystem::GetCameraNodalOffsetAlgos() con
 
 	Params::CameraCalibrationSubsystem_GetCameraNodalOffsetAlgos Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraNodalOffsetAlgos"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraNodalOffsetAlgos", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetCameraNodalOffsetAlgos, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -624,7 +624,7 @@ class ULensFile* UCameraCalibrationSubsystem::GetDefaultLensFile() const
 
 	Params::CameraCalibrationSubsystem_GetDefaultLensFile Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetDefaultLensFile"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetDefaultLensFile", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetDefaultLensFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -655,7 +655,7 @@ class ULensFile* UCameraCalibrationSubsystem::GetLensFile(const struct FLensFile
 
 	Parms.Picker = std::move(Picker);
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetLensFile"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetLensFile", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetLensFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -686,7 +686,7 @@ class UMaterialInterface* UCameraCalibrationSubsystem::GetOverlayMaterial(const 
 
 	Parms.OverlayName = OverlayName;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetOverlayMaterial"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetOverlayMaterial", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetOverlayMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -714,7 +714,7 @@ TArray<class FName> UCameraCalibrationSubsystem::GetOverlayMaterialNames() const
 
 	Params::CameraCalibrationSubsystem_GetOverlayMaterialNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetOverlayMaterialNames"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetOverlayMaterialNames", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetOverlayMaterialNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -745,7 +745,7 @@ TSubclassOf<class ULensModel> UCameraCalibrationSubsystem::GetRegisteredLensMode
 
 	Parms.ModelName = ModelName;
 
-	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetRegisteredLensModel"))
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetRegisteredLensModel", SDK_PARMS_SIZE(Params::CameraCalibrationSubsystem_GetRegisteredLensModel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -781,7 +781,7 @@ void ULensFile::AddDistortionPoint(float NewFocus, float NewZoom, const struct F
 	Parms.NewPoint = std::move(NewPoint);
 	Parms.NewFocalLength = std::move(NewFocalLength);
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "AddDistortionPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddDistortionPoint", SDK_PARMS_SIZE(Params::LensFile_AddDistortionPoint, NewFocalLength)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -813,7 +813,7 @@ void ULensFile::AddFocalLengthPoint(float NewFocus, float NewZoom, const struct 
 	Parms.NewZoom = NewZoom;
 	Parms.NewFocalLength = std::move(NewFocalLength);
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "AddFocalLengthPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddFocalLengthPoint", SDK_PARMS_SIZE(Params::LensFile_AddFocalLengthPoint, NewFocalLength)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -845,7 +845,7 @@ void ULensFile::AddImageCenterPoint(float NewFocus, float NewZoom, const struct 
 	Parms.NewZoom = NewZoom;
 	Parms.NewPoint = std::move(NewPoint);
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "AddImageCenterPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddImageCenterPoint", SDK_PARMS_SIZE(Params::LensFile_AddImageCenterPoint, NewPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -877,7 +877,7 @@ void ULensFile::AddNodalOffsetPoint(float NewFocus, float NewZoom, const struct 
 	Parms.NewZoom = NewZoom;
 	Parms.NewPoint = std::move(NewPoint);
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "AddNodalOffsetPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddNodalOffsetPoint", SDK_PARMS_SIZE(Params::LensFile_AddNodalOffsetPoint, NewPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -909,7 +909,7 @@ void ULensFile::AddSTMapPoint(float NewFocus, float NewZoom, const struct FSTMap
 	Parms.NewZoom = NewZoom;
 	Parms.NewPoint = std::move(NewPoint);
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "AddSTMapPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddSTMapPoint", SDK_PARMS_SIZE(Params::LensFile_AddSTMapPoint, NewPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -941,7 +941,7 @@ void ULensFile::ChangeFocusPoint(ELensDataCategory InDataCategory, float InExist
 	Parms.InExistingFocus = InExistingFocus;
 	Parms.InNewFocus = InNewFocus;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "ChangeFocusPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "ChangeFocusPoint", SDK_PARMS_SIZE(Params::LensFile_ChangeFocusPoint, InNewFocus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -975,7 +975,7 @@ void ULensFile::ChangeZoomPoint(ELensDataCategory InDataCategory, float InFocus,
 	Parms.InExistingZoom = InExistingZoom;
 	Parms.InNewZoom = InNewZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "ChangeZoomPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "ChangeZoomPoint", SDK_PARMS_SIZE(Params::LensFile_ChangeZoomPoint, InNewZoom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -997,7 +997,7 @@ void ULensFile::ClearAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LensFile", "ClearAll");
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "ClearAll"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "ClearAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1025,7 +1025,7 @@ void ULensFile::ClearData(ELensDataCategory InDataCategory)
 
 	Parms.InDataCategory = InDataCategory;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "ClearData"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "ClearData", SDK_PARMS_SIZE(Params::LensFile_ClearData, InDataCategory)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1058,7 +1058,7 @@ bool ULensFile::HasZoomPoint(ELensDataCategory InDataCategory, float InFocus, fl
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "HasZoomPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasZoomPoint", SDK_PARMS_SIZE(Params::LensFile_HasZoomPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1094,7 +1094,7 @@ void ULensFile::MergeFocusPoint(ELensDataCategory InDataCategory, float InSrcFoc
 	Parms.InDestFocus = InDestFocus;
 	Parms.bReplaceExistingZoomPoints = bReplaceExistingZoomPoints;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "MergeFocusPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "MergeFocusPoint", SDK_PARMS_SIZE(Params::LensFile_MergeFocusPoint, bReplaceExistingZoomPoints)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1124,7 +1124,7 @@ void ULensFile::RemoveFocusPoint(ELensDataCategory InDataCategory, float InFocus
 	Parms.InDataCategory = InDataCategory;
 	Parms.InFocus = InFocus;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "RemoveFocusPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "RemoveFocusPoint", SDK_PARMS_SIZE(Params::LensFile_RemoveFocusPoint, InFocus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1156,7 +1156,7 @@ void ULensFile::RemoveZoomPoint(ELensDataCategory InDataCategory, float InFocus,
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "RemoveZoomPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "RemoveZoomPoint", SDK_PARMS_SIZE(Params::LensFile_RemoveZoomPoint, InZoom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1191,7 +1191,7 @@ bool ULensFile::EvaluateDistortionData(float InFocus, float InZoom, const struct
 	Parms.InFilmback = std::move(InFilmback);
 	Parms.InLensHandler = InLensHandler;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateDistortionData"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateDistortionData", SDK_PARMS_SIZE(Params::LensFile_EvaluateDistortionData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1225,7 +1225,7 @@ bool ULensFile::EvaluateDistortionParameters(float InFocus, float InZoom, struct
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateDistortionParameters"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateDistortionParameters", SDK_PARMS_SIZE(Params::LensFile_EvaluateDistortionParameters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1262,7 +1262,7 @@ bool ULensFile::EvaluateFocalLength(float InFocus, float InZoom, struct FFocalLe
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateFocalLength"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateFocalLength", SDK_PARMS_SIZE(Params::LensFile_EvaluateFocalLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1299,7 +1299,7 @@ bool ULensFile::EvaluateImageCenterParameters(float InFocus, float InZoom, struc
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateImageCenterParameters"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateImageCenterParameters", SDK_PARMS_SIZE(Params::LensFile_EvaluateImageCenterParameters, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1336,7 +1336,7 @@ bool ULensFile::EvaluateNodalPointOffset(float InFocus, float InZoom, struct FNo
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNodalPointOffset"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNodalPointOffset", SDK_PARMS_SIZE(Params::LensFile_EvaluateNodalPointOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1370,7 +1370,7 @@ float ULensFile::EvaluateNormalizedFocus(float InNormalizedValue) const
 
 	Parms.InNormalizedValue = InNormalizedValue;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNormalizedFocus"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNormalizedFocus", SDK_PARMS_SIZE(Params::LensFile_EvaluateNormalizedFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1401,7 +1401,7 @@ float ULensFile::EvaluateNormalizedIris(float InNormalizedValue) const
 
 	Parms.InNormalizedValue = InNormalizedValue;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNormalizedIris"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNormalizedIris", SDK_PARMS_SIZE(Params::LensFile_EvaluateNormalizedIris, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1435,7 +1435,7 @@ bool ULensFile::GetDistortionPoint(float InFocus, float InZoom, struct FDistorti
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetDistortionPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetDistortionPoint", SDK_PARMS_SIZE(Params::LensFile_GetDistortionPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1466,7 +1466,7 @@ TArray<struct FDistortionPointInfo> ULensFile::GetDistortionPoints() const
 
 	Params::LensFile_GetDistortionPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetDistortionPoints"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetDistortionPoints", SDK_PARMS_SIZE(Params::LensFile_GetDistortionPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1500,7 +1500,7 @@ bool ULensFile::GetFocalLengthPoint(float InFocus, float InZoom, struct FFocalLe
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetFocalLengthPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetFocalLengthPoint", SDK_PARMS_SIZE(Params::LensFile_GetFocalLengthPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1531,7 +1531,7 @@ TArray<struct FFocalLengthPointInfo> ULensFile::GetFocalLengthPoints() const
 
 	Params::LensFile_GetFocalLengthPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetFocalLengthPoints"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetFocalLengthPoints", SDK_PARMS_SIZE(Params::LensFile_GetFocalLengthPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1565,7 +1565,7 @@ bool ULensFile::GetImageCenterPoint(float InFocus, float InZoom, struct FImageCe
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetImageCenterPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetImageCenterPoint", SDK_PARMS_SIZE(Params::LensFile_GetImageCenterPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1596,7 +1596,7 @@ TArray<struct FImageCenterPointInfo> ULensFile::GetImageCenterPoints() const
 
 	Params::LensFile_GetImageCenterPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetImageCenterPoints"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetImageCenterPoints", SDK_PARMS_SIZE(Params::LensFile_GetImageCenterPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1630,7 +1630,7 @@ bool ULensFile::GetNodalOffsetPoint(float InFocus, float InZoom, struct FNodalPo
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetNodalOffsetPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetNodalOffsetPoint", SDK_PARMS_SIZE(Params::LensFile_GetNodalOffsetPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1661,7 +1661,7 @@ TArray<struct FNodalOffsetPointInfo> ULensFile::GetNodalOffsetPoints() const
 
 	Params::LensFile_GetNodalOffsetPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetNodalOffsetPoints"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetNodalOffsetPoints", SDK_PARMS_SIZE(Params::LensFile_GetNodalOffsetPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1695,7 +1695,7 @@ bool ULensFile::GetSTMapPoint(float InFocus, float InZoom, struct FSTMapInfo* Ou
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetSTMapPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetSTMapPoint", SDK_PARMS_SIZE(Params::LensFile_GetSTMapPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1726,7 +1726,7 @@ TArray<struct FSTMapPointInfo> ULensFile::GetSTMapPoints() const
 
 	Params::LensFile_GetSTMapPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetSTMapPoints"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetSTMapPoints", SDK_PARMS_SIZE(Params::LensFile_GetSTMapPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1757,7 +1757,7 @@ int32 ULensFile::GetTotalPointNum(ELensDataCategory InDataCategory) const
 
 	Parms.InDataCategory = InDataCategory;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "GetTotalPointNum"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetTotalPointNum", SDK_PARMS_SIZE(Params::LensFile_GetTotalPointNum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1785,7 +1785,7 @@ bool ULensFile::HasFocusEncoderMapping() const
 
 	Params::LensFile_HasFocusEncoderMapping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "HasFocusEncoderMapping"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasFocusEncoderMapping", SDK_PARMS_SIZE(Params::LensFile_HasFocusEncoderMapping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1818,7 +1818,7 @@ bool ULensFile::HasFocusPoint(ELensDataCategory InDataCategory, float InFocus) c
 	Parms.InDataCategory = InDataCategory;
 	Parms.InFocus = InFocus;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "HasFocusPoint"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasFocusPoint", SDK_PARMS_SIZE(Params::LensFile_HasFocusPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1846,7 +1846,7 @@ bool ULensFile::HasIrisEncoderMapping() const
 
 	Params::LensFile_HasIrisEncoderMapping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "HasIrisEncoderMapping"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasIrisEncoderMapping", SDK_PARMS_SIZE(Params::LensFile_HasIrisEncoderMapping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1877,7 +1877,7 @@ bool ULensFile::HasSamples(ELensDataCategory InDataCategory) const
 
 	Parms.InDataCategory = InDataCategory;
 
-	if (InSDKUtils::CanCall(Func, "LensFile", "HasSamples"))
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasSamples", SDK_PARMS_SIZE(Params::LensFile_HasSamples, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

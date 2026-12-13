@@ -29,7 +29,7 @@ void ABP_ParticleCatcher_C::GetBuildingMeshes(class UMeshComponent** MainBody, T
 
 	Params::BP_ParticleCatcher_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_ParticleCatcher_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_ParticleCatcher_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_ParticleCatcher_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

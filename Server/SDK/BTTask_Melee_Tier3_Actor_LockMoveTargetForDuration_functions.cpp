@@ -32,7 +32,7 @@ void UBTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C::ReceiveExecuteAI(cla
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C::ExecuteUbergraph_BTT
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C", "ExecuteUbergraph_BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C", "ExecuteUbergraph_BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration", SDK_PARMS_SIZE(Params::BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration_C_ExecuteUbergraph_BTTask_Melee_Tier3_Actor_LockMoveTargetForDuration, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

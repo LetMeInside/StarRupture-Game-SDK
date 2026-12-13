@@ -30,7 +30,7 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP_Ani
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C_ExecuteUbergraph_BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::OnDissolveProgressChang
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C_OnDissolveProgressChanged, DissolveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnRagdollStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -87,7 +87,7 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::OnVisualVariationSeedCh
 
 	Parms.NewSeed = std::move(NewSeed);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnVisualVariationSeedChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnVisualVariationSeedChanged", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C_OnVisualVariationSeedChanged, NewSeed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::SetMossVisibility(bool 
 
 	Parms.Visible = Visible;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "SetMossVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "SetMossVisibility", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C_SetMossVisibility, Visible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

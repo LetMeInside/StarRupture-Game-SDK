@@ -30,7 +30,7 @@ void UGE_CamEffect_Heat_C::ExecuteUbergraph_GE_CamEffect_Heat(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Heat_C", "ExecuteUbergraph_GE_CamEffect_Heat"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Heat_C", "ExecuteUbergraph_GE_CamEffect_Heat", SDK_PARMS_SIZE(Params::GE_CamEffect_Heat_C_ExecuteUbergraph_GE_CamEffect_Heat, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Heat_C::OnAttributeChanged_258E42E34767F0567C58E196E6F3008B(c
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Heat_C", "OnAttributeChanged_258E42E34767F0567C58E196E6F3008B"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Heat_C", "OnAttributeChanged_258E42E34767F0567C58E196E6F3008B", SDK_PARMS_SIZE(Params::GE_CamEffect_Heat_C_OnAttributeChanged_258E42E34767F0567C58E196E6F3008B, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Heat_C::OnInitialized(class UAbilitySystemComponent* AbilityS
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Heat_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Heat_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Heat_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

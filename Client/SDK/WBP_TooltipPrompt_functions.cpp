@@ -24,7 +24,7 @@ void UWBP_TooltipPrompt_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_TooltipPrompt_C::ExecuteUbergraph_WBP_TooltipPrompt(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ExecuteUbergraph_WBP_TooltipPrompt"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ExecuteUbergraph_WBP_TooltipPrompt", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_ExecuteUbergraph_WBP_TooltipPrompt, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -64,7 +64,7 @@ void UWBP_TooltipPrompt_C::GetVisibleActionsCount(int32* Count)
 
 	Params::WBP_TooltipPrompt_C_GetVisibleActionsCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "GetVisibleActionsCount"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "GetVisibleActionsCount", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_GetVisibleActionsCount, Count)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -88,7 +88,7 @@ void UWBP_TooltipPrompt_C::SetShowTooltip(bool bShow)
 
 	Parms.bShow = bShow;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "SetShowTooltip"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "SetShowTooltip", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_SetShowTooltip, bShow)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -109,7 +109,7 @@ void UWBP_TooltipPrompt_C::SetSupportTransfer(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "SetSupportTransfer"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "SetSupportTransfer", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_SetSupportTransfer, bSupport)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -130,7 +130,7 @@ void UWBP_TooltipPrompt_C::SetupExpand(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "SetupExpand"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "SetupExpand", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_SetupExpand, bSupport)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -151,7 +151,7 @@ void UWBP_TooltipPrompt_C::ShowExpand(bool Show)
 
 	Parms.Show = Show;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ShowExpand"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ShowExpand", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_ShowExpand, Show)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -172,7 +172,7 @@ void UWBP_TooltipPrompt_C::ShowTooltip(bool Show)
 
 	Parms.Show = Show;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ShowTooltip"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ShowTooltip", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_ShowTooltip, Show)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -193,7 +193,7 @@ void UWBP_TooltipPrompt_C::ShowTransfer(bool Show)
 
 	Parms.Show = Show;
 
-	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ShowTransfer"))
+	if (InSDKUtils::CanCall(Func, "WBP_TooltipPrompt_C", "ShowTransfer", SDK_PARMS_SIZE(Params::WBP_TooltipPrompt_C_ShowTransfer, Show)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

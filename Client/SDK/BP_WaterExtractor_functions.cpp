@@ -30,7 +30,7 @@ void ABP_WaterExtractor_C::ExecuteUbergraph_BP_WaterExtractor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_WaterExtractor_C", "ExecuteUbergraph_BP_WaterExtractor"))
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractor_C", "ExecuteUbergraph_BP_WaterExtractor", SDK_PARMS_SIZE(Params::BP_WaterExtractor_C_ExecuteUbergraph_BP_WaterExtractor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_WaterExtractor_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_WaterExtractor_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractor_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_WaterExtractor_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_WaterExtractor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_WaterExtractor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

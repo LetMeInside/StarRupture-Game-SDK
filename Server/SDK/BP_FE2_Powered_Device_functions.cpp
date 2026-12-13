@@ -33,7 +33,7 @@ void ABP_FE2_Powered_Device_C::Get_Meshes(class USceneComponent* Static, class U
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_FE2_Powered_Device_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

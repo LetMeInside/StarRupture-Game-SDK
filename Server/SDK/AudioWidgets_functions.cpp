@@ -32,7 +32,7 @@ void UAudioMaterialButton::SetIsPressed(bool InPressed)
 
 	Parms.InPressed = InPressed;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialButton", "SetIsPressed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialButton", "SetIsPressed", SDK_PARMS_SIZE(Params::AudioMaterialButton_SetIsPressed, InPressed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ bool UAudioMaterialButton::GetIsPressed() const
 
 	Params::AudioMaterialButton_GetIsPressed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialButton", "GetIsPressed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialButton", "GetIsPressed", SDK_PARMS_SIZE(Params::AudioMaterialButton_GetIsPressed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ float UAudioMaterialKnob::GetValue()
 
 	Params::AudioMaterialKnob_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetValue", SDK_PARMS_SIZE(Params::AudioMaterialKnob_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UAudioMaterialKnob::SetFineTuneSpeed(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetFineTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetFineTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialKnob_SetFineTuneSpeed, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ void UAudioMaterialKnob::SetLocked(bool InLocked)
 
 	Parms.InLocked = InLocked;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetLocked"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetLocked", SDK_PARMS_SIZE(Params::AudioMaterialKnob_SetLocked, InLocked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UAudioMaterialKnob::SetMouseUsesStep(bool InUsesStep)
 
 	Parms.InUsesStep = InUsesStep;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetMouseUsesStep"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetMouseUsesStep", SDK_PARMS_SIZE(Params::AudioMaterialKnob_SetMouseUsesStep, InUsesStep)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ void UAudioMaterialKnob::SetStepSize(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetStepSize"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetStepSize", SDK_PARMS_SIZE(Params::AudioMaterialKnob_SetStepSize, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ void UAudioMaterialKnob::SetTuneSpeed(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialKnob_SetTuneSpeed, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ void UAudioMaterialKnob::SetValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "SetValue", SDK_PARMS_SIZE(Params::AudioMaterialKnob_SetValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -282,7 +282,7 @@ float UAudioMaterialKnob::GetFineTuneSpeed() const
 
 	Params::AudioMaterialKnob_GetFineTuneSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetFineTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetFineTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialKnob_GetFineTuneSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -310,7 +310,7 @@ bool UAudioMaterialKnob::GetIsLocked() const
 
 	Params::AudioMaterialKnob_GetIsLocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetIsLocked"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetIsLocked", SDK_PARMS_SIZE(Params::AudioMaterialKnob_GetIsLocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -338,7 +338,7 @@ bool UAudioMaterialKnob::GetMouseUsesStep() const
 
 	Params::AudioMaterialKnob_GetMouseUsesStep Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetMouseUsesStep"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetMouseUsesStep", SDK_PARMS_SIZE(Params::AudioMaterialKnob_GetMouseUsesStep, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -366,7 +366,7 @@ float UAudioMaterialKnob::GetStepSize() const
 
 	Params::AudioMaterialKnob_GetStepSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetStepSize"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetStepSize", SDK_PARMS_SIZE(Params::AudioMaterialKnob_GetStepSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -394,7 +394,7 @@ float UAudioMaterialKnob::GetTuneSpeed() const
 
 	Params::AudioMaterialKnob_GetTuneSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialKnob", "GetTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialKnob_GetTuneSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -424,7 +424,7 @@ void UAudioMaterialMeter::SetMeterChannelInfo(const TArray<struct FMeterChannelI
 
 	Parms.InMeterChannelInfo = std::move(InMeterChannelInfo);
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialMeter", "SetMeterChannelInfo"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialMeter", "SetMeterChannelInfo", SDK_PARMS_SIZE(Params::AudioMaterialMeter_SetMeterChannelInfo, InMeterChannelInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -450,7 +450,7 @@ TArray<struct FMeterChannelInfo> UAudioMaterialMeter::GetMeterChannelInfo() cons
 
 	Params::AudioMaterialMeter_GetMeterChannelInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialMeter", "GetMeterChannelInfo"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialMeter", "GetMeterChannelInfo", SDK_PARMS_SIZE(Params::AudioMaterialMeter_GetMeterChannelInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -480,7 +480,7 @@ void UAudioMaterialSlider::SetFineTuneSpeed(const float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetFineTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetFineTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialSlider_SetFineTuneSpeed, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -508,7 +508,7 @@ void UAudioMaterialSlider::SetLocked(bool bInLocked)
 
 	Parms.bInLocked = bInLocked;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetLocked"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetLocked", SDK_PARMS_SIZE(Params::AudioMaterialSlider_SetLocked, bInLocked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -536,7 +536,7 @@ void UAudioMaterialSlider::SetMouseUsesStep(bool bInUsesStep)
 
 	Parms.bInUsesStep = bInUsesStep;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetMouseUsesStep"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetMouseUsesStep", SDK_PARMS_SIZE(Params::AudioMaterialSlider_SetMouseUsesStep, bInUsesStep)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -564,7 +564,7 @@ void UAudioMaterialSlider::SetStepSize(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetStepSize"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetStepSize", SDK_PARMS_SIZE(Params::AudioMaterialSlider_SetStepSize, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -592,7 +592,7 @@ void UAudioMaterialSlider::SetTuneSpeed(const float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialSlider_SetTuneSpeed, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -620,7 +620,7 @@ void UAudioMaterialSlider::SetValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "SetValue", SDK_PARMS_SIZE(Params::AudioMaterialSlider_SetValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -646,7 +646,7 @@ float UAudioMaterialSlider::GetFineTuneSpeed() const
 
 	Params::AudioMaterialSlider_GetFineTuneSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetFineTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetFineTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialSlider_GetFineTuneSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -674,7 +674,7 @@ bool UAudioMaterialSlider::GetIsLocked() const
 
 	Params::AudioMaterialSlider_GetIsLocked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetIsLocked"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetIsLocked", SDK_PARMS_SIZE(Params::AudioMaterialSlider_GetIsLocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -702,7 +702,7 @@ bool UAudioMaterialSlider::GetMouseUsesStep() const
 
 	Params::AudioMaterialSlider_GetMouseUsesStep Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetMouseUsesStep"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetMouseUsesStep", SDK_PARMS_SIZE(Params::AudioMaterialSlider_GetMouseUsesStep, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -730,7 +730,7 @@ float UAudioMaterialSlider::GetStepSize() const
 
 	Params::AudioMaterialSlider_GetStepSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetStepSize"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetStepSize", SDK_PARMS_SIZE(Params::AudioMaterialSlider_GetStepSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -758,7 +758,7 @@ float UAudioMaterialSlider::GetTuneSpeed() const
 
 	Params::AudioMaterialSlider_GetTuneSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetTuneSpeed"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetTuneSpeed", SDK_PARMS_SIZE(Params::AudioMaterialSlider_GetTuneSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -786,7 +786,7 @@ float UAudioMaterialSlider::GetValue() const
 
 	Params::AudioMaterialSlider_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "AudioMaterialSlider", "GetValue", SDK_PARMS_SIZE(Params::AudioMaterialSlider_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -816,7 +816,7 @@ void UAudioMeter::SetBackgroundColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetBackgroundColor", SDK_PARMS_SIZE(Params::AudioMeter_SetBackgroundColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -844,7 +844,7 @@ void UAudioMeter::SetMeterBackgroundColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterBackgroundColor", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterBackgroundColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -872,7 +872,7 @@ void UAudioMeter::SetMeterChannelInfo(const TArray<struct FMeterChannelInfo>& In
 
 	Parms.InMeterChannelInfo = std::move(InMeterChannelInfo);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterChannelInfo"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterChannelInfo", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterChannelInfo, InMeterChannelInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -900,7 +900,7 @@ void UAudioMeter::SetMeterClippingColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterClippingColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterClippingColor", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterClippingColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -928,7 +928,7 @@ void UAudioMeter::SetMeterPeakColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterPeakColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterPeakColor", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterPeakColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -956,7 +956,7 @@ void UAudioMeter::SetMeterScaleColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterScaleColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterScaleColor", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterScaleColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -984,7 +984,7 @@ void UAudioMeter::SetMeterScaleLabelColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterScaleLabelColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterScaleLabelColor", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterScaleLabelColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1012,7 +1012,7 @@ void UAudioMeter::SetMeterValueColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterValueColor"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "SetMeterValueColor", SDK_PARMS_SIZE(Params::AudioMeter_SetMeterValueColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1038,7 +1038,7 @@ TArray<struct FMeterChannelInfo> UAudioMeter::GetMeterChannelInfo() const
 
 	Params::AudioMeter_GetMeterChannelInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioMeter", "GetMeterChannelInfo"))
+	if (InSDKUtils::CanCall(Func, "AudioMeter", "GetMeterChannelInfo", SDK_PARMS_SIZE(Params::AudioMeter_GetMeterChannelInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1066,7 +1066,7 @@ bool UAudioOscilloscope::CanTriggeringBeSet()
 
 	Params::AudioOscilloscope_CanTriggeringBeSet Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioOscilloscope", "CanTriggeringBeSet"))
+	if (InSDKUtils::CanCall(Func, "AudioOscilloscope", "CanTriggeringBeSet", SDK_PARMS_SIZE(Params::AudioOscilloscope_CanTriggeringBeSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1090,7 +1090,7 @@ void UAudioOscilloscope::StartProcessing()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioOscilloscope", "StartProcessing");
 
-	if (InSDKUtils::CanCall(Func, "AudioOscilloscope", "StartProcessing"))
+	if (InSDKUtils::CanCall(Func, "AudioOscilloscope", "StartProcessing", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1112,7 +1112,7 @@ void UAudioOscilloscope::StopProcessing()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioOscilloscope", "StopProcessing");
 
-	if (InSDKUtils::CanCall(Func, "AudioOscilloscope", "StopProcessing"))
+	if (InSDKUtils::CanCall(Func, "AudioOscilloscope", "StopProcessing", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1141,7 +1141,7 @@ float UAudioRadialSlider::GetOutputValue(const float InSliderValue)
 
 	Parms.InSliderValue = InSliderValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "GetOutputValue"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "GetOutputValue", SDK_PARMS_SIZE(Params::AudioRadialSlider_GetOutputValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1172,7 +1172,7 @@ float UAudioRadialSlider::GetSliderValue(const float OutputValue)
 
 	Parms.OutputValue = OutputValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "GetSliderValue"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "GetSliderValue", SDK_PARMS_SIZE(Params::AudioRadialSlider_GetSliderValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1202,7 +1202,7 @@ void UAudioRadialSlider::SetCenterBackgroundColor(const struct FLinearColor& InV
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetCenterBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetCenterBackgroundColor", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetCenterBackgroundColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1230,7 +1230,7 @@ void UAudioRadialSlider::SetHandStartEndRatio(const struct FVector2D& InHandStar
 
 	Parms.InHandStartEndRatio = std::move(InHandStartEndRatio);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetHandStartEndRatio"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetHandStartEndRatio", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetHandStartEndRatio, InHandStartEndRatio)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1258,7 +1258,7 @@ void UAudioRadialSlider::SetOutputRange(const struct FVector2D& InOutputRange)
 
 	Parms.InOutputRange = std::move(InOutputRange);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetOutputRange"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetOutputRange", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetOutputRange, InOutputRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1286,7 +1286,7 @@ void UAudioRadialSlider::SetShowLabelOnlyOnHover(const bool bShowLabelOnlyOnHove
 
 	Parms.bShowLabelOnlyOnHover = bShowLabelOnlyOnHover;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetShowLabelOnlyOnHover"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetShowLabelOnlyOnHover", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetShowLabelOnlyOnHover, bShowLabelOnlyOnHover)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1314,7 +1314,7 @@ void UAudioRadialSlider::SetShowUnitsText(const bool bShowUnitsText)
 
 	Parms.bShowUnitsText = bShowUnitsText;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetShowUnitsText"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetShowUnitsText", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetShowUnitsText, bShowUnitsText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1342,7 +1342,7 @@ void UAudioRadialSlider::SetSliderBarColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetSliderBarColor"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetSliderBarColor", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetSliderBarColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1370,7 +1370,7 @@ void UAudioRadialSlider::SetSliderProgressColor(const struct FLinearColor& InVal
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetSliderProgressColor"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetSliderProgressColor", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetSliderProgressColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1398,7 +1398,7 @@ void UAudioRadialSlider::SetSliderThickness(const float InThickness)
 
 	Parms.InThickness = InThickness;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetSliderThickness"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetSliderThickness", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetSliderThickness, InThickness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1426,7 +1426,7 @@ void UAudioRadialSlider::SetTextLabelBackgroundColor(const struct FSlateColor& I
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetTextLabelBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetTextLabelBackgroundColor", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetTextLabelBackgroundColor, InColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1454,7 +1454,7 @@ void UAudioRadialSlider::SetUnitsText(const class FText& Units)
 
 	Parms.Units = std::move(Units);
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetUnitsText"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetUnitsText", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetUnitsText, Units)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1482,7 +1482,7 @@ void UAudioRadialSlider::SetUnitsTextReadOnly(const bool bIsReadOnly)
 
 	Parms.bIsReadOnly = bIsReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetUnitsTextReadOnly"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetUnitsTextReadOnly", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetUnitsTextReadOnly, bIsReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1510,7 +1510,7 @@ void UAudioRadialSlider::SetValueTextReadOnly(const bool bIsReadOnly)
 
 	Parms.bIsReadOnly = bIsReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetValueTextReadOnly"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetValueTextReadOnly", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetValueTextReadOnly, bIsReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1538,7 +1538,7 @@ void UAudioRadialSlider::SetWidgetLayout(EAudioRadialSliderLayout InLayout)
 
 	Parms.InLayout = InLayout;
 
-	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetWidgetLayout"))
+	if (InSDKUtils::CanCall(Func, "AudioRadialSlider", "SetWidgetLayout", SDK_PARMS_SIZE(Params::AudioRadialSlider_SetWidgetLayout, InLayout)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1567,7 +1567,7 @@ float UAudioSliderBase::GetLinValue(const float OutputValue)
 
 	Parms.OutputValue = OutputValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "GetLinValue"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "GetLinValue", SDK_PARMS_SIZE(Params::AudioSliderBase_GetLinValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1598,7 +1598,7 @@ float UAudioSliderBase::GetOutputValue(const float InSliderValue)
 
 	Parms.InSliderValue = InSliderValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "GetOutputValue"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "GetOutputValue", SDK_PARMS_SIZE(Params::AudioSliderBase_GetOutputValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1629,7 +1629,7 @@ float UAudioSliderBase::GetSliderValue(const float OutputValue)
 
 	Parms.OutputValue = OutputValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "GetSliderValue"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "GetSliderValue", SDK_PARMS_SIZE(Params::AudioSliderBase_GetSliderValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1659,7 +1659,7 @@ void UAudioSliderBase::SetShowLabelOnlyOnHover(const bool bShowLabelOnlyOnHover)
 
 	Parms.bShowLabelOnlyOnHover = bShowLabelOnlyOnHover;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetShowLabelOnlyOnHover"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetShowLabelOnlyOnHover", SDK_PARMS_SIZE(Params::AudioSliderBase_SetShowLabelOnlyOnHover, bShowLabelOnlyOnHover)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1687,7 +1687,7 @@ void UAudioSliderBase::SetShowUnitsText(const bool bShowUnitsText)
 
 	Parms.bShowUnitsText = bShowUnitsText;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetShowUnitsText"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetShowUnitsText", SDK_PARMS_SIZE(Params::AudioSliderBase_SetShowUnitsText, bShowUnitsText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1715,7 +1715,7 @@ void UAudioSliderBase::SetSliderBackgroundColor(const struct FLinearColor& InVal
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetSliderBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetSliderBackgroundColor", SDK_PARMS_SIZE(Params::AudioSliderBase_SetSliderBackgroundColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1743,7 +1743,7 @@ void UAudioSliderBase::SetSliderBarColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetSliderBarColor"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetSliderBarColor", SDK_PARMS_SIZE(Params::AudioSliderBase_SetSliderBarColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1771,7 +1771,7 @@ void UAudioSliderBase::SetSliderThumbColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetSliderThumbColor"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetSliderThumbColor", SDK_PARMS_SIZE(Params::AudioSliderBase_SetSliderThumbColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1799,7 +1799,7 @@ void UAudioSliderBase::SetTextLabelBackgroundColor(const struct FSlateColor& InC
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetTextLabelBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetTextLabelBackgroundColor", SDK_PARMS_SIZE(Params::AudioSliderBase_SetTextLabelBackgroundColor, InColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1827,7 +1827,7 @@ void UAudioSliderBase::SetUnitsText(const class FText& Units)
 
 	Parms.Units = std::move(Units);
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetUnitsText"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetUnitsText", SDK_PARMS_SIZE(Params::AudioSliderBase_SetUnitsText, Units)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1855,7 +1855,7 @@ void UAudioSliderBase::SetUnitsTextReadOnly(const bool bIsReadOnly)
 
 	Parms.bIsReadOnly = bIsReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetUnitsTextReadOnly"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetUnitsTextReadOnly", SDK_PARMS_SIZE(Params::AudioSliderBase_SetUnitsTextReadOnly, bIsReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1883,7 +1883,7 @@ void UAudioSliderBase::SetValueTextReadOnly(const bool bIsReadOnly)
 
 	Parms.bIsReadOnly = bIsReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetValueTextReadOnly"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetValueTextReadOnly", SDK_PARMS_SIZE(Params::AudioSliderBase_SetValueTextReadOnly, bIsReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1911,7 +1911,7 @@ void UAudioSliderBase::SetWidgetBackgroundColor(const struct FLinearColor& InVal
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetWidgetBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "AudioSliderBase", "SetWidgetBackgroundColor", SDK_PARMS_SIZE(Params::AudioSliderBase_SetWidgetBackgroundColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1933,7 +1933,7 @@ void UAudioVectorscope::StartProcessing()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioVectorscope", "StartProcessing");
 
-	if (InSDKUtils::CanCall(Func, "AudioVectorscope", "StartProcessing"))
+	if (InSDKUtils::CanCall(Func, "AudioVectorscope", "StartProcessing", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1955,7 +1955,7 @@ void UAudioVectorscope::StopProcessing()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioVectorscope", "StopProcessing");
 
-	if (InSDKUtils::CanCall(Func, "AudioVectorscope", "StopProcessing"))
+	if (InSDKUtils::CanCall(Func, "AudioVectorscope", "StopProcessing", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

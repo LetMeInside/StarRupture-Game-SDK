@@ -28,7 +28,7 @@ void UABP_PanzerHund_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_PanzerHund_C_AnimGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "AnimGraph"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "AnimGraph", SDK_PARMS_SIZE(Params::ABP_PanzerHund_C_AnimGraph, AnimGraph_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -46,7 +46,7 @@ void UABP_PanzerHund_C::AnimNotify_EndAnim()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_EndAnim", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "AnimNotify_EndAnim"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "AnimNotify_EndAnim", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -61,7 +61,7 @@ void UABP_PanzerHund_C::AnimNotify_EndAnimAction()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_EndAnimAction", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "AnimNotify_EndAnimAction"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "AnimNotify_EndAnimAction", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -82,7 +82,7 @@ void UABP_PanzerHund_C::BlueprintThreadSafeUpdateAnimation(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "BlueprintThreadSafeUpdateAnimation"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "BlueprintThreadSafeUpdateAnimation", SDK_PARMS_SIZE(Params::ABP_PanzerHund_C_BlueprintThreadSafeUpdateAnimation, DeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void UABP_PanzerHund_C::BPOnLocomotionTypeChanged(ECrEnemyLocomotionType OldLoco
 	Parms.OldLocomotionType = OldLocomotionType;
 	Parms.NewLocomotionType = NewLocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "BPOnLocomotionTypeChanged"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "BPOnLocomotionTypeChanged", SDK_PARMS_SIZE(Params::ABP_PanzerHund_C_BPOnLocomotionTypeChanged, NewLocomotionType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -120,7 +120,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_BlendListByBool_2B80C4C24105DC5A74E560BEC5E5B115", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_BlendListByBool_2B80C4C24105DC5A74E560BEC5E5B115"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_BlendListByBool_2B80C4C24105DC5A74E560BEC5E5B115", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_27A2A8374D0CA89334D57BAA78C89F53", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_27A2A8374D0CA89334D57BAA78C89F53"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_27A2A8374D0CA89334D57BAA78C89F53", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -150,7 +150,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_27F76AF94367732BF993B6A30F87DE58", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_27F76AF94367732BF993B6A30F87DE58"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_27F76AF94367732BF993B6A30F87DE58", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_359A59E542F2562DBDE186B92E55F8AF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_359A59E542F2562DBDE186B92E55F8AF"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_359A59E542F2562DBDE186B92E55F8AF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -180,7 +180,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_5326C34B4A66B352494F2CB0ADF7C38A", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_5326C34B4A66B352494F2CB0ADF7C38A"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_5326C34B4A66B352494F2CB0ADF7C38A", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -195,7 +195,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_71A78BD34FCCA8BD7E6FC98C8A2B5E3C", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_71A78BD34FCCA8BD7E6FC98C8A2B5E3C"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_71A78BD34FCCA8BD7E6FC98C8A2B5E3C", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -210,7 +210,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_90CD82ED49415B8A4DEFA186CB86A8E8", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_90CD82ED49415B8A4DEFA186CB86A8E8"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_90CD82ED49415B8A4DEFA186CB86A8E8", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -225,7 +225,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_9903681940ED80EA8C5AEB81918B1CA2", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_9903681940ED80EA8C5AEB81918B1CA2"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_9903681940ED80EA8C5AEB81918B1CA2", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -240,7 +240,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_9A404664478112ED230BF8A28C3BA19D", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_9A404664478112ED230BF8A28C3BA19D"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_9A404664478112ED230BF8A28C3BA19D", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -255,7 +255,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B15AFD2C4A23111A3410BD9C57AE601F", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B15AFD2C4A23111A3410BD9C57AE601F"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B15AFD2C4A23111A3410BD9C57AE601F", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -270,7 +270,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B3512C734A4CA868589A3FBA9029C5D0", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B3512C734A4CA868589A3FBA9029C5D0"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B3512C734A4CA868589A3FBA9029C5D0", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -285,7 +285,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B98D7E1049D3D4B2EB89119440EB9691", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B98D7E1049D3D4B2EB89119440EB9691"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_B98D7E1049D3D4B2EB89119440EB9691", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -300,7 +300,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_BB26A058460D440C220A39A576A45AF9", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_BB26A058460D440C220A39A576A45AF9"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_BB26A058460D440C220A39A576A45AF9", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -315,7 +315,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_CB8CD5034E8382664C4022A06E1E1429", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_CB8CD5034E8382664C4022A06E1E1429"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_CB8CD5034E8382664C4022A06E1E1429", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -330,7 +330,7 @@ void UABP_PanzerHund_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHu
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_FB8492694E4AD31DAC9BAFBE3ACB0BA7", FnName));
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_FB8492694E4AD31DAC9BAFBE3ACB0BA7"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_PanzerHund_AnimGraphNode_TransitionResult_FB8492694E4AD31DAC9BAFBE3ACB0BA7", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -351,7 +351,7 @@ void UABP_PanzerHund_C::ExecuteUbergraph_ABP_PanzerHund(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "ExecuteUbergraph_ABP_PanzerHund"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "ExecuteUbergraph_ABP_PanzerHund", SDK_PARMS_SIZE(Params::ABP_PanzerHund_C_ExecuteUbergraph_ABP_PanzerHund, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -374,7 +374,7 @@ void UABP_PanzerHund_C::UpdateYawRotationRateForLocomotionState(ECrEnemyLocomoti
 	Parms.OldLocomotionType = OldLocomotionType;
 	Parms.NewLocomotionType = NewLocomotionType;
 
-	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "UpdateYawRotationRateForLocomotionState"))
+	if (InSDKUtils::CanCall(Func, "ABP_PanzerHund_C", "UpdateYawRotationRateForLocomotionState", SDK_PARMS_SIZE(Params::ABP_PanzerHund_C_UpdateYawRotationRateForLocomotionState, NewLocomotionType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

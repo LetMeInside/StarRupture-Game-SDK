@@ -30,7 +30,7 @@ TArray<class FString> UTraceUtilLibrary::GetAllChannels()
 
 	Params::TraceUtilLibrary_GetAllChannels Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "GetAllChannels"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "GetAllChannels", SDK_PARMS_SIZE(Params::TraceUtilLibrary_GetAllChannels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ TArray<class FString> UTraceUtilLibrary::GetEnabledChannels()
 
 	Params::TraceUtilLibrary_GetEnabledChannels Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "GetEnabledChannels"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "GetEnabledChannels", SDK_PARMS_SIZE(Params::TraceUtilLibrary_GetEnabledChannels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ bool UTraceUtilLibrary::IsChannelEnabled(const class FString& ChannelName)
 
 	Parms.ChannelName = std::move(ChannelName);
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "IsChannelEnabled"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "IsChannelEnabled", SDK_PARMS_SIZE(Params::TraceUtilLibrary_IsChannelEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ bool UTraceUtilLibrary::IsTracing()
 
 	Params::TraceUtilLibrary_IsTracing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "IsTracing"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "IsTracing", SDK_PARMS_SIZE(Params::TraceUtilLibrary_IsTracing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -145,7 +145,7 @@ bool UTraceUtilLibrary::PauseTracing()
 
 	Params::TraceUtilLibrary_PauseTracing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "PauseTracing"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "PauseTracing", SDK_PARMS_SIZE(Params::TraceUtilLibrary_PauseTracing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ bool UTraceUtilLibrary::ResumeTracing()
 
 	Params::TraceUtilLibrary_ResumeTracing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "ResumeTracing"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "ResumeTracing", SDK_PARMS_SIZE(Params::TraceUtilLibrary_ResumeTracing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -206,7 +206,7 @@ bool UTraceUtilLibrary::StartTraceSendTo(const class FString& Target, const TArr
 	Parms.Target = std::move(Target);
 	Parms.Channels = std::move(Channels);
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "StartTraceSendTo"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "StartTraceSendTo", SDK_PARMS_SIZE(Params::TraceUtilLibrary_StartTraceSendTo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ bool UTraceUtilLibrary::StartTraceToFile(const class FString& Filename, const TA
 	Parms.Filename = std::move(Filename);
 	Parms.Channels = std::move(Channels);
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "StartTraceToFile"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "StartTraceToFile", SDK_PARMS_SIZE(Params::TraceUtilLibrary_StartTraceToFile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -267,7 +267,7 @@ bool UTraceUtilLibrary::StopTracing()
 
 	Params::TraceUtilLibrary_StopTracing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "StopTracing"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "StopTracing", SDK_PARMS_SIZE(Params::TraceUtilLibrary_StopTracing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -300,7 +300,7 @@ bool UTraceUtilLibrary::ToggleChannel(const class FString& ChannelName, bool Ena
 	Parms.ChannelName = std::move(ChannelName);
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "ToggleChannel"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "ToggleChannel", SDK_PARMS_SIZE(Params::TraceUtilLibrary_ToggleChannel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -330,7 +330,7 @@ void UTraceUtilLibrary::TraceBookmark(const class FString& Name_0)
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceBookmark"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceBookmark", SDK_PARMS_SIZE(Params::TraceUtilLibrary_TraceBookmark, Name_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -358,7 +358,7 @@ void UTraceUtilLibrary::TraceMarkRegionEnd(const class FString& Name_0)
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceMarkRegionEnd"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceMarkRegionEnd", SDK_PARMS_SIZE(Params::TraceUtilLibrary_TraceMarkRegionEnd, Name_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -386,7 +386,7 @@ void UTraceUtilLibrary::TraceMarkRegionStart(const class FString& Name_0)
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceMarkRegionStart"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceMarkRegionStart", SDK_PARMS_SIZE(Params::TraceUtilLibrary_TraceMarkRegionStart, Name_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -416,7 +416,7 @@ void UTraceUtilLibrary::TraceScreenshot(const class FString& Name_0, bool bShowU
 	Parms.Name_0 = std::move(Name_0);
 	Parms.bShowUI = bShowUI;
 
-	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceScreenshot"))
+	if (InSDKUtils::CanCall(Func, "TraceUtilLibrary", "TraceScreenshot", SDK_PARMS_SIZE(Params::TraceUtilLibrary_TraceScreenshot, bShowUI)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

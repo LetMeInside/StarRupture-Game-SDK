@@ -24,7 +24,7 @@ void ABP_Animal_GoldenBalloon_C::Emissive__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emissive__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "Emissive__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "Emissive__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Animal_GoldenBalloon_C::Emissive__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Emissive__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "Emissive__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "Emissive__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Animal_GoldenBalloon_C::ExecuteUbergraph_BP_Animal_GoldenBalloon(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "ExecuteUbergraph_BP_Animal_GoldenBalloon"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "ExecuteUbergraph_BP_Animal_GoldenBalloon", SDK_PARMS_SIZE(Params::BP_Animal_GoldenBalloon_C_ExecuteUbergraph_BP_Animal_GoldenBalloon, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -75,7 +75,7 @@ void ABP_Animal_GoldenBalloon_C::OnRunAwayStartedVisuals()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRunAwayStartedVisuals", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "OnRunAwayStartedVisuals"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "OnRunAwayStartedVisuals", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_Animal_GoldenBalloon_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_GoldenBalloon_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

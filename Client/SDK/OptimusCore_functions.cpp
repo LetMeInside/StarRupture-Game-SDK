@@ -33,7 +33,7 @@ bool UOptimusNode::SetGraphPosition(const struct FVector2D& InPosition)
 
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNode", "SetGraphPosition"))
+	if (InSDKUtils::CanCall(Func, "OptimusNode", "SetGraphPosition", SDK_PARMS_SIZE(Params::OptimusNode_SetGraphPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -61,7 +61,7 @@ class FText UOptimusNode::GetDisplayName() const
 
 	Params::OptimusNode_GetDisplayName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetDisplayName", SDK_PARMS_SIZE(Params::OptimusNode_GetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ struct FVector2D UOptimusNode::GetGraphPosition() const
 
 	Params::OptimusNode_GetGraphPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetGraphPosition"))
+	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetGraphPosition", SDK_PARMS_SIZE(Params::OptimusNode_GetGraphPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ class FName UOptimusNode::GetNodeCategory() const
 
 	Params::OptimusNode_GetNodeCategory Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetNodeCategory"))
+	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetNodeCategory", SDK_PARMS_SIZE(Params::OptimusNode_GetNodeCategory, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -145,7 +145,7 @@ class FName UOptimusNode::GetNodeName() const
 
 	Params::OptimusNode_GetNodeName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetNodeName"))
+	if (InSDKUtils::CanCall(Func, "OptimusNode", "GetNodeName", SDK_PARMS_SIZE(Params::OptimusNode_GetNodeName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -173,7 +173,7 @@ const TArray<class UOptimusComponentSourceBinding*> UOptimusDeformer::GetCompone
 
 	Params::OptimusDeformer_GetComponentBindings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetComponentBindings"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetComponentBindings", SDK_PARMS_SIZE(Params::OptimusDeformer_GetComponentBindings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ class UOptimusComponentSourceBinding* UOptimusDeformer::GetPrimaryComponentBindi
 
 	Params::OptimusDeformer_GetPrimaryComponentBinding Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetPrimaryComponentBinding"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetPrimaryComponentBinding", SDK_PARMS_SIZE(Params::OptimusDeformer_GetPrimaryComponentBinding, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -229,7 +229,7 @@ const TArray<class UOptimusResourceDescription*> UOptimusDeformer::GetResources(
 
 	Params::OptimusDeformer_GetResources Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetResources"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetResources", SDK_PARMS_SIZE(Params::OptimusDeformer_GetResources, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -257,7 +257,7 @@ const TArray<class UOptimusVariableDescription*> UOptimusDeformer::GetVariables(
 
 	Params::OptimusDeformer_GetVariables Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetVariables"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformer", "GetVariables", SDK_PARMS_SIZE(Params::OptimusDeformer_GetVariables, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -288,7 +288,7 @@ bool UOptimusDeformerInstance::EnqueueTriggerGraph(class FName InTriggerGraphNam
 
 	Parms.InTriggerGraphName = InTriggerGraphName;
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "EnqueueTriggerGraph"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "EnqueueTriggerGraph", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_EnqueueTriggerGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -321,7 +321,7 @@ bool UOptimusDeformerInstance::SetBoolArrayVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetBoolArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetBoolArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetBoolArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -354,7 +354,7 @@ bool UOptimusDeformerInstance::SetBoolVariable(class FName InVariableName, bool 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetBoolVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetBoolVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetBoolVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -387,7 +387,7 @@ bool UOptimusDeformerInstance::SetFloatArrayVariable(class FName InVariableName,
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetFloatArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetFloatArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetFloatArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -420,7 +420,7 @@ bool UOptimusDeformerInstance::SetFloatVariable(class FName InVariableName, doub
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetFloatVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetFloatVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetFloatVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -453,7 +453,7 @@ bool UOptimusDeformerInstance::SetInt2ArrayVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt2ArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt2ArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetInt2ArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -486,7 +486,7 @@ bool UOptimusDeformerInstance::SetInt2Variable(class FName InVariableName, const
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt2Variable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt2Variable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetInt2Variable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -519,7 +519,7 @@ bool UOptimusDeformerInstance::SetInt3ArrayVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt3ArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt3ArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetInt3ArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -552,7 +552,7 @@ bool UOptimusDeformerInstance::SetInt3Variable(class FName InVariableName, const
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt3Variable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt3Variable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetInt3Variable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -585,7 +585,7 @@ bool UOptimusDeformerInstance::SetInt4ArrayVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt4ArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt4ArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetInt4ArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -618,7 +618,7 @@ bool UOptimusDeformerInstance::SetInt4Variable(class FName InVariableName, const
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt4Variable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetInt4Variable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetInt4Variable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -651,7 +651,7 @@ bool UOptimusDeformerInstance::SetIntArrayVariable(class FName InVariableName, c
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetIntArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetIntArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetIntArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -684,7 +684,7 @@ bool UOptimusDeformerInstance::SetIntVariable(class FName InVariableName, int32 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetIntVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetIntVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetIntVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -717,7 +717,7 @@ bool UOptimusDeformerInstance::SetLinearColorArrayVariable(class FName InVariabl
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetLinearColorArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetLinearColorArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetLinearColorArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -750,7 +750,7 @@ bool UOptimusDeformerInstance::SetLinearColorVariable(class FName InVariableName
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetLinearColorVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetLinearColorVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetLinearColorVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -783,7 +783,7 @@ bool UOptimusDeformerInstance::SetNameArrayVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetNameArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetNameArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetNameArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -816,7 +816,7 @@ bool UOptimusDeformerInstance::SetNameVariable(class FName InVariableName, const
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetNameVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetNameVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetNameVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -849,7 +849,7 @@ bool UOptimusDeformerInstance::SetQuatArrayVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetQuatArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetQuatArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetQuatArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -882,7 +882,7 @@ bool UOptimusDeformerInstance::SetQuatVariable(class FName InVariableName, const
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetQuatVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetQuatVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetQuatVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -915,7 +915,7 @@ bool UOptimusDeformerInstance::SetRotatorArrayVariable(class FName InVariableNam
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetRotatorArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetRotatorArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetRotatorArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -948,7 +948,7 @@ bool UOptimusDeformerInstance::SetRotatorVariable(class FName InVariableName, co
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetRotatorVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetRotatorVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetRotatorVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -981,7 +981,7 @@ bool UOptimusDeformerInstance::SetTransformArrayVariable(class FName InVariableN
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetTransformArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetTransformArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetTransformArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1014,7 +1014,7 @@ bool UOptimusDeformerInstance::SetTransformVariable(class FName InVariableName, 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetTransformVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetTransformVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetTransformVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1047,7 +1047,7 @@ bool UOptimusDeformerInstance::SetVector2ArrayVariable(class FName InVariableNam
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector2ArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector2ArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetVector2ArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1080,7 +1080,7 @@ bool UOptimusDeformerInstance::SetVector2Variable(class FName InVariableName, co
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector2Variable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector2Variable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetVector2Variable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1113,7 +1113,7 @@ bool UOptimusDeformerInstance::SetVector4ArrayVariable(class FName InVariableNam
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector4ArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector4ArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetVector4ArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1146,7 +1146,7 @@ bool UOptimusDeformerInstance::SetVector4Variable(class FName InVariableName, co
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector4Variable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVector4Variable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetVector4Variable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1179,7 +1179,7 @@ bool UOptimusDeformerInstance::SetVectorArrayVariable(class FName InVariableName
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVectorArrayVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVectorArrayVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetVectorArrayVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1212,7 +1212,7 @@ bool UOptimusDeformerInstance::SetVectorVariable(class FName InVariableName, con
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVectorVariable"))
+	if (InSDKUtils::CanCall(Func, "OptimusDeformerInstance", "SetVectorVariable", SDK_PARMS_SIZE(Params::OptimusDeformerInstance_SetVectorVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1247,7 +1247,7 @@ class UOptimusNode* UOptimusNodeGraph::AddCommentNode(const struct FVector2D& In
 	Parms.InSize = std::move(InSize);
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddCommentNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddCommentNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddCommentNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1280,7 +1280,7 @@ class UOptimusNode* UOptimusNodeGraph::AddComponentBindingGetNode(class UOptimus
 	Parms.InComponentBinding = InComponentBinding;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddComponentBindingGetNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddComponentBindingGetNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddComponentBindingGetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1313,7 +1313,7 @@ class UOptimusNode* UOptimusNodeGraph::AddDataInterfaceNode(const TSubclassOf<cl
 	Parms.InDataInterfaceClass = InDataInterfaceClass;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddDataInterfaceNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddDataInterfaceNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddDataInterfaceNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1346,7 +1346,7 @@ class UOptimusNode* UOptimusNodeGraph::AddFunctionReferenceNode(class UOptimusFu
 	Parms.InFunctionGraph = InFunctionGraph;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddFunctionReferenceNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddFunctionReferenceNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddFunctionReferenceNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1379,7 +1379,7 @@ bool UOptimusNodeGraph::AddLink(class UOptimusNodePin* InNodeOutputPin, class UO
 	Parms.InNodeOutputPin = InNodeOutputPin;
 	Parms.InNodeInputPin = InNodeInputPin;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddLink"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddLink", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddLink, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1410,7 +1410,7 @@ TArray<class UOptimusNode*> UOptimusNodeGraph::AddLoopTerminalNodes(const struct
 
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddLoopTerminalNodes"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddLoopTerminalNodes", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddLoopTerminalNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1443,7 +1443,7 @@ class UOptimusNode* UOptimusNodeGraph::AddNode(const TSubclassOf<class UOptimusN
 	Parms.InNodeClass = InNodeClass;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1476,7 +1476,7 @@ class UOptimusNode* UOptimusNodeGraph::AddResourceGetNode(class UOptimusResource
 	Parms.InResourceDesc = InResourceDesc;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddResourceGetNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddResourceGetNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddResourceGetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1509,7 +1509,7 @@ class UOptimusNode* UOptimusNodeGraph::AddResourceNode(class UOptimusResourceDes
 	Parms.InResourceDesc = InResourceDesc;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddResourceNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddResourceNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddResourceNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1542,7 +1542,7 @@ class UOptimusNode* UOptimusNodeGraph::AddResourceSetNode(class UOptimusResource
 	Parms.InResourceDesc = InResourceDesc;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddResourceSetNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddResourceSetNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddResourceSetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1575,7 +1575,7 @@ class UOptimusNode* UOptimusNodeGraph::AddValueNode(const struct FOptimusDataTyp
 	Parms.InDataTypeRef = std::move(InDataTypeRef);
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddValueNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddValueNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddValueNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1608,7 +1608,7 @@ class UOptimusNode* UOptimusNodeGraph::AddVariableGetNode(class UOptimusVariable
 	Parms.InVariableDesc = InVariableDesc;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddVariableGetNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "AddVariableGetNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_AddVariableGetNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1639,7 +1639,7 @@ class UOptimusNode* UOptimusNodeGraph::CollapseNodesToFunction(const TArray<clas
 
 	Parms.InNodes = std::move(InNodes);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "CollapseNodesToFunction"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "CollapseNodesToFunction", SDK_PARMS_SIZE(Params::OptimusNodeGraph_CollapseNodesToFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1670,7 +1670,7 @@ class UOptimusNode* UOptimusNodeGraph::CollapseNodesToSubGraph(const TArray<clas
 
 	Parms.InNodes = std::move(InNodes);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "CollapseNodesToSubGraph"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "CollapseNodesToSubGraph", SDK_PARMS_SIZE(Params::OptimusNodeGraph_CollapseNodesToSubGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1701,7 +1701,7 @@ class UOptimusNode* UOptimusNodeGraph::ConvertCustomKernelToFunction(class UOpti
 
 	Parms.InCustomKernel = InCustomKernel;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertCustomKernelToFunction"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertCustomKernelToFunction", SDK_PARMS_SIZE(Params::OptimusNodeGraph_ConvertCustomKernelToFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1732,7 +1732,7 @@ class UOptimusNode* UOptimusNodeGraph::ConvertFunctionToCustomKernel(class UOpti
 
 	Parms.InKernelFunction = InKernelFunction;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertFunctionToCustomKernel"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertFunctionToCustomKernel", SDK_PARMS_SIZE(Params::OptimusNodeGraph_ConvertFunctionToCustomKernel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1763,7 +1763,7 @@ bool UOptimusNodeGraph::ConvertToFunction(class UOptimusNode* InSubGraphNode)
 
 	Parms.InSubGraphNode = InSubGraphNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertToFunction"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertToFunction", SDK_PARMS_SIZE(Params::OptimusNodeGraph_ConvertToFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1794,7 +1794,7 @@ bool UOptimusNodeGraph::ConvertToSubGraph(class UOptimusNode* InFunctionNode)
 
 	Parms.InFunctionNode = InFunctionNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertToSubGraph"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ConvertToSubGraph", SDK_PARMS_SIZE(Params::OptimusNodeGraph_ConvertToSubGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1827,7 +1827,7 @@ class UOptimusNode* UOptimusNodeGraph::DuplicateNode(class UOptimusNode* InNode,
 	Parms.InNode = InNode;
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "DuplicateNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "DuplicateNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_DuplicateNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1860,7 +1860,7 @@ bool UOptimusNodeGraph::DuplicateNodes(const TArray<class UOptimusNode*>& InNode
 	Parms.InNodes = std::move(InNodes);
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "DuplicateNodes"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "DuplicateNodes", SDK_PARMS_SIZE(Params::OptimusNodeGraph_DuplicateNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1891,7 +1891,7 @@ TArray<class UOptimusNode*> UOptimusNodeGraph::ExpandCollapsedNodes(class UOptim
 
 	Parms.InGraphReferenceNode = InGraphReferenceNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ExpandCollapsedNodes"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "ExpandCollapsedNodes", SDK_PARMS_SIZE(Params::OptimusNodeGraph_ExpandCollapsedNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1924,7 +1924,7 @@ bool UOptimusNodeGraph::MoveGraphDirect(class UOptimusNodeGraph* InGraph, int32 
 	Parms.InGraph = InGraph;
 	Parms.InInsertBefore = InInsertBefore;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "MoveGraphDirect"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "MoveGraphDirect", SDK_PARMS_SIZE(Params::OptimusNodeGraph_MoveGraphDirect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1955,7 +1955,7 @@ bool UOptimusNodeGraph::RemoveAllLinks(class UOptimusNodePin* InNodePin)
 
 	Parms.InNodePin = InNodePin;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveAllLinks"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveAllLinks", SDK_PARMS_SIZE(Params::OptimusNodeGraph_RemoveAllLinks, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1988,7 +1988,7 @@ bool UOptimusNodeGraph::RemoveLink(class UOptimusNodePin* InNodeOutputPin, class
 	Parms.InNodeOutputPin = InNodeOutputPin;
 	Parms.InNodeInputPin = InNodeInputPin;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveLink"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveLink", SDK_PARMS_SIZE(Params::OptimusNodeGraph_RemoveLink, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2019,7 +2019,7 @@ bool UOptimusNodeGraph::RemoveNode(class UOptimusNode* InNode)
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveNode"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveNode", SDK_PARMS_SIZE(Params::OptimusNodeGraph_RemoveNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2050,7 +2050,7 @@ bool UOptimusNodeGraph::RemoveNodes(const TArray<class UOptimusNode*>& InNodes)
 
 	Parms.InNodes = std::move(InNodes);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveNodes"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RemoveNodes", SDK_PARMS_SIZE(Params::OptimusNodeGraph_RemoveNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2083,7 +2083,7 @@ bool UOptimusNodeGraph::RenameGraph(class UOptimusNodeGraph* InGraph, const clas
 	Parms.InGraph = InGraph;
 	Parms.InNewName = std::move(InNewName);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RenameGraph"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RenameGraph", SDK_PARMS_SIZE(Params::OptimusNodeGraph_RenameGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2116,7 +2116,7 @@ bool UOptimusNodeGraph::RenameGraphDirect(class UOptimusNodeGraph* InGraph, cons
 	Parms.InGraph = InGraph;
 	Parms.InNewName = std::move(InNewName);
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RenameGraphDirect"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "RenameGraphDirect", SDK_PARMS_SIZE(Params::OptimusNodeGraph_RenameGraphDirect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2144,7 +2144,7 @@ int32 UOptimusNodeGraph::GetGraphIndex() const
 
 	Params::OptimusNodeGraph_GetGraphIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "GetGraphIndex"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "GetGraphIndex", SDK_PARMS_SIZE(Params::OptimusNodeGraph_GetGraphIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2172,7 +2172,7 @@ const TArray<class UOptimusNodeGraph*> UOptimusNodeGraph::GetGraphs() const
 
 	Params::OptimusNodeGraph_GetGraphs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "GetGraphs"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "GetGraphs", SDK_PARMS_SIZE(Params::OptimusNodeGraph_GetGraphs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2200,7 +2200,7 @@ EOptimusNodeGraphType UOptimusNodeGraph::GetGraphType() const
 
 	Params::OptimusNodeGraph_GetGraphType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "GetGraphType"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "GetGraphType", SDK_PARMS_SIZE(Params::OptimusNodeGraph_GetGraphType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2231,7 +2231,7 @@ bool UOptimusNodeGraph::IsCustomKernel(class UOptimusNode* InNode) const
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsCustomKernel"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsCustomKernel", SDK_PARMS_SIZE(Params::OptimusNodeGraph_IsCustomKernel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2259,7 +2259,7 @@ bool UOptimusNodeGraph::IsExecutionGraph() const
 
 	Params::OptimusNodeGraph_IsExecutionGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsExecutionGraph"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsExecutionGraph", SDK_PARMS_SIZE(Params::OptimusNodeGraph_IsExecutionGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2287,7 +2287,7 @@ bool UOptimusNodeGraph::IsFunctionGraph() const
 
 	Params::OptimusNodeGraph_IsFunctionGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsFunctionGraph"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsFunctionGraph", SDK_PARMS_SIZE(Params::OptimusNodeGraph_IsFunctionGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2318,7 +2318,7 @@ bool UOptimusNodeGraph::IsFunctionReference(class UOptimusNode* InNode) const
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsFunctionReference"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsFunctionReference", SDK_PARMS_SIZE(Params::OptimusNodeGraph_IsFunctionReference, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2349,7 +2349,7 @@ bool UOptimusNodeGraph::IsKernelFunction(class UOptimusNode* InNode) const
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsKernelFunction"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsKernelFunction", SDK_PARMS_SIZE(Params::OptimusNodeGraph_IsKernelFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2380,7 +2380,7 @@ bool UOptimusNodeGraph::IsSubGraphReference(class UOptimusNode* InNode) const
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsSubGraphReference"))
+	if (InSDKUtils::CanCall(Func, "OptimusNodeGraph", "IsSubGraphReference", SDK_PARMS_SIZE(Params::OptimusNodeGraph_IsSubGraphReference, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2408,7 +2408,7 @@ TArray<class FName> UOptimusFunctionNodeGraph::GetAccessSpecifierOptions() const
 
 	Params::OptimusFunctionNodeGraph_GetAccessSpecifierOptions Parms{};
 
-	if (InSDKUtils::CanCall(Func, "OptimusFunctionNodeGraph", "GetAccessSpecifierOptions"))
+	if (InSDKUtils::CanCall(Func, "OptimusFunctionNodeGraph", "GetAccessSpecifierOptions", SDK_PARMS_SIZE(Params::OptimusFunctionNodeGraph_GetAccessSpecifierOptions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

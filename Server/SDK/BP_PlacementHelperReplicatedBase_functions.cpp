@@ -24,7 +24,7 @@ void ABP_PlacementHelperReplicatedBase_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_PlacementHelperReplicatedBase_C::SetMeshColor(const struct FLinearColor
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_PlacementHelperReplicatedBase_C_SetMeshColor, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_PlacementHelperReplicatedBase_C::ExecuteUbergraph_BP_PlacementHelperRep
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "ExecuteUbergraph_BP_PlacementHelperReplicatedBase"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "ExecuteUbergraph_BP_PlacementHelperReplicatedBase", SDK_PARMS_SIZE(Params::BP_PlacementHelperReplicatedBase_C_ExecuteUbergraph_BP_PlacementHelperReplicatedBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

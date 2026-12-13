@@ -30,7 +30,7 @@ class AActor* UAuActorPlacementData::GetActorDefaultObject() const
 
 	Params::AuActorPlacementData_GetActorDefaultObject Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementData", "GetActorDefaultObject"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementData", "GetActorDefaultObject", SDK_PARMS_SIZE(Params::AuActorPlacementData_GetActorDefaultObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ class FName UAuActorPlacementData::GetBuildingUniqueName() const
 
 	Params::AuActorPlacementData_GetBuildingUniqueName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementData", "GetBuildingUniqueName"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementData", "GetBuildingUniqueName", SDK_PARMS_SIZE(Params::AuActorPlacementData_GetBuildingUniqueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ const class UAuActorPlacementData* UAuActorPlacementFunctionLibrary::GetPayloadP
 
 	Parms.InHandle = std::move(InHandle);
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "GetPayloadPlacementData"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "GetPayloadPlacementData", SDK_PARMS_SIZE(Params::AuActorPlacementFunctionLibrary_GetPayloadPlacementData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -120,7 +120,7 @@ struct FAuAPSplineActorPayloadData UAuActorPlacementFunctionLibrary::GetSplineAc
 
 	Parms.InHandle = std::move(InHandle);
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "GetSplineActorData"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "GetSplineActorData", SDK_PARMS_SIZE(Params::AuActorPlacementFunctionLibrary_GetSplineActorData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -151,7 +151,7 @@ struct FAuAPPayloadDataHandle UAuActorPlacementFunctionLibrary::MakePayloadHandl
 
 	Parms.InPlacementData = InPlacementData;
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "MakePayloadHandle"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "MakePayloadHandle", SDK_PARMS_SIZE(Params::AuActorPlacementFunctionLibrary_MakePayloadHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -188,7 +188,7 @@ struct FAuAPPayloadDataHandle UAuActorPlacementFunctionLibrary::MakeSplineActorD
 	Parms.StartActor = std::move(StartActor);
 	Parms.EndActor = std::move(EndActor);
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "MakeSplineActorData"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "MakeSplineActorData", SDK_PARMS_SIZE(Params::AuActorPlacementFunctionLibrary_MakeSplineActorData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ void UAuActorPlacementFunctionLibrary::SetSplineActorData(const struct FAuAPPayl
 	Parms.InHandle = std::move(InHandle);
 	Parms.InSpline = InSpline;
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "SetSplineActorData"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "SetSplineActorData", SDK_PARMS_SIZE(Params::AuActorPlacementFunctionLibrary_SetSplineActorData, InSpline)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -248,7 +248,7 @@ void UAuActorPlacementSocketsComponent::SetAllSocketsActive(bool bActive)
 
 	Parms.bActive = bActive;
 
-	if (InSDKUtils::CanCall(Func, "AuActorPlacementSocketsComponent", "SetAllSocketsActive"))
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementSocketsComponent", "SetAllSocketsActive", SDK_PARMS_SIZE(Params::AuActorPlacementSocketsComponent_SetAllSocketsActive, bActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -270,7 +270,7 @@ void AAuAPSimpleMassSpawner::DoSpawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAPSimpleMassSpawner", "DoSpawning");
 
-	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "DoSpawning"))
+	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "DoSpawning", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -292,7 +292,7 @@ void AAuAPSimpleMassSpawner::ForceEditorUpdateMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAPSimpleMassSpawner", "ForceEditorUpdateMeshes");
 
-	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "ForceEditorUpdateMeshes"))
+	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "ForceEditorUpdateMeshes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -314,7 +314,7 @@ void AAuAPSimpleMassSpawner::ResetGuid()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAPSimpleMassSpawner", "ResetGuid");
 
-	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "ResetGuid"))
+	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "ResetGuid", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -334,7 +334,7 @@ void AAuEvaporatingWaterActor::BP_OnPostBecameInsignificant()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPostBecameInsignificant", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuEvaporatingWaterActor", "BP_OnPostBecameInsignificant"))
+	if (InSDKUtils::CanCall(Func, "AuEvaporatingWaterActor", "BP_OnPostBecameInsignificant", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -349,7 +349,7 @@ void AAuEvaporatingWaterActor::BP_OnPostBecameSignificant()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPostBecameSignificant", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AuEvaporatingWaterActor", "BP_OnPostBecameSignificant"))
+	if (InSDKUtils::CanCall(Func, "AuEvaporatingWaterActor", "BP_OnPostBecameSignificant", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

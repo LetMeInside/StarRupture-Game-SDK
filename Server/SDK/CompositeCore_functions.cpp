@@ -32,7 +32,7 @@ void UCompositeCoreSubsystem::RegisterPrimitive(class UPrimitiveComponent* InPri
 
 	Parms.InPrimitiveComponent = InPrimitiveComponent;
 
-	if (InSDKUtils::CanCall(Func, "CompositeCoreSubsystem", "RegisterPrimitive"))
+	if (InSDKUtils::CanCall(Func, "CompositeCoreSubsystem", "RegisterPrimitive", SDK_PARMS_SIZE(Params::CompositeCoreSubsystem_RegisterPrimitive, InPrimitiveComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UCompositeCoreSubsystem::UnregisterPrimitive(class UPrimitiveComponent* InP
 
 	Parms.InPrimitiveComponent = InPrimitiveComponent;
 
-	if (InSDKUtils::CanCall(Func, "CompositeCoreSubsystem", "UnregisterPrimitive"))
+	if (InSDKUtils::CanCall(Func, "CompositeCoreSubsystem", "UnregisterPrimitive", SDK_PARMS_SIZE(Params::CompositeCoreSubsystem_UnregisterPrimitive, InPrimitiveComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UHoldoutCompositeComponent::SetEnabled(bool bInEnabled)
 
 	Parms.bInEnabled = bInEnabled;
 
-	if (InSDKUtils::CanCall(Func, "HoldoutCompositeComponent", "SetEnabled"))
+	if (InSDKUtils::CanCall(Func, "HoldoutCompositeComponent", "SetEnabled", SDK_PARMS_SIZE(Params::HoldoutCompositeComponent_SetEnabled, bInEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ bool UHoldoutCompositeComponent::IsEnabled() const
 
 	Params::HoldoutCompositeComponent_IsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "HoldoutCompositeComponent", "IsEnabled"))
+	if (InSDKUtils::CanCall(Func, "HoldoutCompositeComponent", "IsEnabled", SDK_PARMS_SIZE(Params::HoldoutCompositeComponent_IsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

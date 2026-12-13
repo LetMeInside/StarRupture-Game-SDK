@@ -36,7 +36,7 @@ void UBlueprintCameraEvaluationDataFunctionLibrary::BlendCameraEvaluationData(co
 	Parms.ToCameraData = std::move(ToCameraData);
 	Parms.Factor = Factor;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "BlendCameraEvaluationData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "BlendCameraEvaluationData", SDK_PARMS_SIZE(Params::BlueprintCameraEvaluationDataFunctionLibrary_BlendCameraEvaluationData, Factor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ struct FBlueprintCameraPose UBlueprintCameraEvaluationDataFunctionLibrary::GetCa
 
 	Parms.CameraData = std::move(CameraData);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "GetCameraPose"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "GetCameraPose", SDK_PARMS_SIZE(Params::BlueprintCameraEvaluationDataFunctionLibrary_GetCameraPose, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -93,7 +93,7 @@ struct FBlueprintCameraEvaluationDataRef UBlueprintCameraEvaluationDataFunctionL
 
 	Params::BlueprintCameraEvaluationDataFunctionLibrary_MakeCameraEvaluationData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "MakeCameraEvaluationData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "MakeCameraEvaluationData", SDK_PARMS_SIZE(Params::BlueprintCameraEvaluationDataFunctionLibrary_MakeCameraEvaluationData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -125,7 +125,7 @@ void UBlueprintCameraEvaluationDataFunctionLibrary::SetCameraPose(const struct F
 	Parms.CameraData = std::move(CameraData);
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "SetCameraPose"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "SetCameraPose", SDK_PARMS_SIZE(Params::BlueprintCameraEvaluationDataFunctionLibrary_SetCameraPose, CameraPose)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -155,7 +155,7 @@ void UBlueprintCameraEvaluationDataFunctionLibrary::SetDefaultCameraRigParameter
 	Parms.CameraData = std::move(CameraData);
 	Parms.CameraRig = CameraRig;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "SetDefaultCameraRigParameters"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraEvaluationDataFunctionLibrary", "SetDefaultCameraRigParameters", SDK_PARMS_SIZE(Params::BlueprintCameraEvaluationDataFunctionLibrary_SetDefaultCameraRigParameters, CameraRig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ bool UBlueprintCameraVariableTableFunctionLibrary::GetBooleanCameraVariable(cons
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetBooleanCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetBooleanCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetBooleanCameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ double UBlueprintCameraVariableTableFunctionLibrary::GetDoubleCameraVariable(con
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetDoubleCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetDoubleCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetDoubleCameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -252,7 +252,7 @@ float UBlueprintCameraVariableTableFunctionLibrary::GetFloatCameraVariable(const
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetFloatCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetFloatCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetFloatCameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -285,7 +285,7 @@ int32 UBlueprintCameraVariableTableFunctionLibrary::GetInteger32CameraVariable(c
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetInteger32CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetInteger32CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetInteger32CameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -318,7 +318,7 @@ struct FRotator UBlueprintCameraVariableTableFunctionLibrary::GetRotatorCameraVa
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetRotatorCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetRotatorCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetRotatorCameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -351,7 +351,7 @@ struct FTransform UBlueprintCameraVariableTableFunctionLibrary::GetTransformCame
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetTransformCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetTransformCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetTransformCameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -384,7 +384,7 @@ struct FVector2D UBlueprintCameraVariableTableFunctionLibrary::GetVector2CameraV
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetVector2CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetVector2CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetVector2CameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -417,7 +417,7 @@ struct FVector UBlueprintCameraVariableTableFunctionLibrary::GetVector3CameraVar
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetVector3CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetVector3CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetVector3CameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -450,7 +450,7 @@ struct FVector4 UBlueprintCameraVariableTableFunctionLibrary::GetVector4CameraVa
 	Parms.CameraData = std::move(CameraData);
 	Parms.Variable = Variable;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetVector4CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "GetVector4CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_GetVector4CameraVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -484,7 +484,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetBooleanCameraVariable(cons
 	Parms.Variable = Variable;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetBooleanCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetBooleanCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetBooleanCameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -516,7 +516,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetDoubleCameraVariable(const
 	Parms.Variable = Variable;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetDoubleCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetDoubleCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetDoubleCameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -548,7 +548,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetFloatCameraVariable(const 
 	Parms.Variable = Variable;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetFloatCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetFloatCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetFloatCameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -580,7 +580,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetInteger32CameraVariable(co
 	Parms.Variable = Variable;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetInteger32CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetInteger32CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetInteger32CameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -612,7 +612,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetRotatorCameraVariable(cons
 	Parms.Variable = Variable;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetRotatorCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetRotatorCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetRotatorCameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -644,7 +644,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetTransformCameraVariable(co
 	Parms.Variable = Variable;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetTransformCameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetTransformCameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetTransformCameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -676,7 +676,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetVector2CameraVariable(cons
 	Parms.Variable = Variable;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetVector2CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetVector2CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetVector2CameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -708,7 +708,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetVector3CameraVariable(cons
 	Parms.Variable = Variable;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetVector3CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetVector3CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetVector3CameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -740,7 +740,7 @@ void UBlueprintCameraVariableTableFunctionLibrary::SetVector4CameraVariable(cons
 	Parms.Variable = Variable;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetVector4CameraVariable"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraVariableTableFunctionLibrary", "SetVector4CameraVariable", SDK_PARMS_SIZE(Params::BlueprintCameraVariableTableFunctionLibrary_SetVector4CameraVariable, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ class UClass* UBlueprintCameraContextDataTableFunctionLibrary::GetClassData(cons
 	Parms.CameraData = std::move(CameraData);
 	Parms.DataID = std::move(DataID);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetClassData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetClassData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_GetClassData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -806,7 +806,7 @@ uint8 UBlueprintCameraContextDataTableFunctionLibrary::GetEnumData(const struct 
 	Parms.DataID = std::move(DataID);
 	Parms.EnumType = EnumType;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetEnumData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetEnumData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_GetEnumData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -839,7 +839,7 @@ class FName UBlueprintCameraContextDataTableFunctionLibrary::GetNameData(const s
 	Parms.CameraData = std::move(CameraData);
 	Parms.DataID = std::move(DataID);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetNameData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetNameData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_GetNameData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -872,7 +872,7 @@ class UObject* UBlueprintCameraContextDataTableFunctionLibrary::GetObjectData(co
 	Parms.CameraData = std::move(CameraData);
 	Parms.DataID = std::move(DataID);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetObjectData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetObjectData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_GetObjectData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -905,7 +905,7 @@ class FString UBlueprintCameraContextDataTableFunctionLibrary::GetStringData(con
 	Parms.CameraData = std::move(CameraData);
 	Parms.DataID = std::move(DataID);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetStringData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetStringData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_GetStringData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -940,7 +940,7 @@ struct FInstancedStruct UBlueprintCameraContextDataTableFunctionLibrary::GetStru
 	Parms.DataID = std::move(DataID);
 	Parms.DataStructType = DataStructType;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetStructData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "GetStructData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_GetStructData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -975,7 +975,7 @@ bool UBlueprintCameraContextDataTableFunctionLibrary::SetClassData(const struct 
 	Parms.DataID = std::move(DataID);
 	Parms.Data = Data;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetClassData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetClassData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_SetClassData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1012,7 +1012,7 @@ bool UBlueprintCameraContextDataTableFunctionLibrary::SetEnumData(const struct F
 	Parms.EnumType = EnumType;
 	Parms.Data = Data;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetEnumData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetEnumData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_SetEnumData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1047,7 +1047,7 @@ bool UBlueprintCameraContextDataTableFunctionLibrary::SetNameData(const struct F
 	Parms.DataID = std::move(DataID);
 	Parms.Data = Data;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetNameData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetNameData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_SetNameData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1082,7 +1082,7 @@ bool UBlueprintCameraContextDataTableFunctionLibrary::SetObjectData(const struct
 	Parms.DataID = std::move(DataID);
 	Parms.Data = Data;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetObjectData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetObjectData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_SetObjectData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1117,7 +1117,7 @@ bool UBlueprintCameraContextDataTableFunctionLibrary::SetStringData(const struct
 	Parms.DataID = std::move(DataID);
 	Parms.Data = std::move(Data);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetStringData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetStringData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_SetStringData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1152,7 +1152,7 @@ bool UBlueprintCameraContextDataTableFunctionLibrary::SetStructData(const struct
 	Parms.DataID = std::move(DataID);
 	Parms.Data = std::move(Data);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetStructData"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraContextDataTableFunctionLibrary", "SetStructData", SDK_PARMS_SIZE(Params::BlueprintCameraContextDataTableFunctionLibrary_SetStructData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1183,7 +1183,7 @@ bool UCameraRigInstanceFunctions::IsValid(const struct FCameraRigInstanceID& Ins
 
 	Parms.InstanceId = std::move(InstanceId);
 
-	if (InSDKUtils::CanCall(Func, "CameraRigInstanceFunctions", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "CameraRigInstanceFunctions", "IsValid", SDK_PARMS_SIZE(Params::CameraRigInstanceFunctions_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1215,7 +1215,7 @@ void UGameplayCameraParameterSetterComponent::OnActorBeginOverlap(class AActor* 
 	Parms.OverlappedActor = OverlappedActor;
 	Parms.OtherActor = OtherActor;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "OnActorBeginOverlap"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "OnActorBeginOverlap", SDK_PARMS_SIZE(Params::GameplayCameraParameterSetterComponent_OnActorBeginOverlap, OtherActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1245,7 +1245,7 @@ void UGameplayCameraParameterSetterComponent::OnActorEndOverlap(class AActor* Ov
 	Parms.OverlappedActor = OverlappedActor;
 	Parms.OtherActor = OtherActor;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "OnActorEndOverlap"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "OnActorEndOverlap", SDK_PARMS_SIZE(Params::GameplayCameraParameterSetterComponent_OnActorEndOverlap, OtherActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1267,7 +1267,7 @@ void UGameplayCameraParameterSetterComponent::StartParameterSetters()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayCameraParameterSetterComponent", "StartParameterSetters");
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "StartParameterSetters"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "StartParameterSetters", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1295,7 +1295,7 @@ void UGameplayCameraParameterSetterComponent::StopParameterSetters(bool bImmedia
 
 	Parms.bImmediately = bImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "StopParameterSetters"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraParameterSetterComponent", "StopParameterSetters", SDK_PARMS_SIZE(Params::GameplayCameraParameterSetterComponent_StopParameterSetters, bImmediately)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1317,7 +1317,7 @@ void AGameplayCamerasPlayerCameraManager::ReleasePlayerController()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayCamerasPlayerCameraManager", "ReleasePlayerController");
 
-	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "ReleasePlayerController"))
+	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "ReleasePlayerController", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1348,7 +1348,7 @@ struct FCameraRigInstanceID AGameplayCamerasPlayerCameraManager::StartGlobalCame
 	Parms.CameraRig = CameraRig;
 	Parms.OrderKey = OrderKey;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StartGlobalCameraModifierRig"))
+	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StartGlobalCameraModifierRig", SDK_PARMS_SIZE(Params::GameplayCamerasPlayerCameraManager_StartGlobalCameraModifierRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1381,7 +1381,7 @@ struct FCameraRigInstanceID AGameplayCamerasPlayerCameraManager::StartVisualCame
 	Parms.CameraRig = CameraRig;
 	Parms.OrderKey = OrderKey;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StartVisualCameraModifierRig"))
+	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StartVisualCameraModifierRig", SDK_PARMS_SIZE(Params::GameplayCamerasPlayerCameraManager_StartVisualCameraModifierRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1411,7 +1411,7 @@ void AGameplayCamerasPlayerCameraManager::StealPlayerController(class APlayerCon
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StealPlayerController"))
+	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StealPlayerController", SDK_PARMS_SIZE(Params::GameplayCamerasPlayerCameraManager_StealPlayerController, PlayerController)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1441,7 +1441,7 @@ void AGameplayCamerasPlayerCameraManager::StopCameraModifierRig(const struct FCa
 	Parms.InstanceId = std::move(InstanceId);
 	Parms.bImmediately = bImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StopCameraModifierRig"))
+	if (InSDKUtils::CanCall(Func, "GameplayCamerasPlayerCameraManager", "StopCameraModifierRig", SDK_PARMS_SIZE(Params::GameplayCamerasPlayerCameraManager_StopCameraModifierRig, bImmediately)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1465,7 +1465,7 @@ struct FGameplayTagContainer UCameraRigAsset::BP_GetOwnedGameplayTags() const
 
 	Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1494,7 +1494,7 @@ bool UCameraRigAsset::HasAllMatchingGameplayTags(const struct FGameplayTagContai
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAllMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1523,7 +1523,7 @@ bool UCameraRigAsset::HasAnyMatchingGameplayTags(const struct FGameplayTagContai
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAnyMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1552,7 +1552,7 @@ bool UCameraRigAsset::HasMatchingGameplayTag(const struct FGameplayTag& TagToChe
 
 	Parms.TagToCheck = std::move(TagToCheck);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasMatchingGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1582,7 +1582,7 @@ void UBlueprintCameraDirectorEvaluator::ActivateCameraDirector(class UObject* Ev
 	Parms.EvaluationContextOwner = EvaluationContextOwner;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivateCameraDirector"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivateCameraDirector", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_ActivateCameraDirector, Params_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1607,7 +1607,7 @@ void UBlueprintCameraDirectorEvaluator::ActivateCameraRig(class UCameraRigAsset*
 	Parms.CameraRig = CameraRig;
 	Parms.bForceNewInstance = bForceNewInstance;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivateCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivateCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_ActivateCameraRig, bForceNewInstance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1637,7 +1637,7 @@ void UBlueprintCameraDirectorEvaluator::ActivateCameraRigViaProxy(class UCameraR
 	Parms.CameraRigProxy = CameraRigProxy;
 	Parms.bForceNewInstance = bForceNewInstance;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivateCameraRigViaProxy"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivateCameraRigViaProxy", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_ActivateCameraRigViaProxy, bForceNewInstance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1665,7 +1665,7 @@ void UBlueprintCameraDirectorEvaluator::ActivatePersistentBaseCameraRig(class UC
 
 	Parms.CameraRigPrefab = CameraRigPrefab;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivatePersistentBaseCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivatePersistentBaseCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_ActivatePersistentBaseCameraRig, CameraRigPrefab)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1693,7 +1693,7 @@ void UBlueprintCameraDirectorEvaluator::ActivatePersistentGlobalCameraRig(class 
 
 	Parms.CameraRigPrefab = CameraRigPrefab;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivatePersistentGlobalCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivatePersistentGlobalCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_ActivatePersistentGlobalCameraRig, CameraRigPrefab)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1721,7 +1721,7 @@ void UBlueprintCameraDirectorEvaluator::ActivatePersistentVisualCameraRig(class 
 
 	Parms.CameraRigPrefab = CameraRigPrefab;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivatePersistentVisualCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "ActivatePersistentVisualCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_ActivatePersistentVisualCameraRig, CameraRigPrefab)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1748,7 +1748,7 @@ class FName UBlueprintCameraDirectorEvaluator::AddChildEvaluationContext(class U
 
 	Parms.ChildEvaluationContextOwner = ChildEvaluationContextOwner;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "AddChildEvaluationContext"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "AddChildEvaluationContext", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_AddChildEvaluationContext, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1773,7 +1773,7 @@ void UBlueprintCameraDirectorEvaluator::DeactivateCameraDirector(class UObject* 
 	Parms.EvaluationContextOwner = EvaluationContextOwner;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivateCameraDirector"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivateCameraDirector", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_DeactivateCameraDirector, Params_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1796,7 +1796,7 @@ void UBlueprintCameraDirectorEvaluator::DeactivatePersistentBaseCameraRig(class 
 
 	Parms.CameraRigPrefab = CameraRigPrefab;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivatePersistentBaseCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivatePersistentBaseCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_DeactivatePersistentBaseCameraRig, CameraRigPrefab)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1824,7 +1824,7 @@ void UBlueprintCameraDirectorEvaluator::DeactivatePersistentGlobalCameraRig(clas
 
 	Parms.CameraRigPrefab = CameraRigPrefab;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivatePersistentGlobalCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivatePersistentGlobalCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_DeactivatePersistentGlobalCameraRig, CameraRigPrefab)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1852,7 +1852,7 @@ void UBlueprintCameraDirectorEvaluator::DeactivatePersistentVisualCameraRig(clas
 
 	Parms.CameraRigPrefab = CameraRigPrefab;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivatePersistentVisualCameraRig"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "DeactivatePersistentVisualCameraRig", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_DeactivatePersistentVisualCameraRig, CameraRigPrefab)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1881,7 +1881,7 @@ bool UBlueprintCameraDirectorEvaluator::RemoveChildEvaluationContext(class UObje
 	Parms.ChildEvaluationContextOwner = ChildEvaluationContextOwner;
 	Parms.ChildSlotName = ChildSlotName;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "RemoveChildEvaluationContext"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "RemoveChildEvaluationContext", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_RemoveChildEvaluationContext, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1908,7 +1908,7 @@ void UBlueprintCameraDirectorEvaluator::RunCameraDirector(float DeltaTime, class
 	Parms.EvaluationContextOwner = EvaluationContextOwner;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "RunCameraDirector"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "RunCameraDirector", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_RunCameraDirector, Params_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1934,7 +1934,7 @@ bool UBlueprintCameraDirectorEvaluator::RunChildCameraDirector(float DeltaTime, 
 	Parms.DeltaTime = DeltaTime;
 	Parms.ChildSlotName = ChildSlotName;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "RunChildCameraDirector"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "RunChildCameraDirector", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_RunChildCameraDirector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1965,7 +1965,7 @@ class AActor* UBlueprintCameraDirectorEvaluator::FindEvaluationContextOwnerActor
 
 	Parms.ActorClass = ActorClass;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "FindEvaluationContextOwnerActor"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "FindEvaluationContextOwnerActor", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_FindEvaluationContextOwnerActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1996,7 +1996,7 @@ struct FBlueprintCameraEvaluationDataRef UBlueprintCameraDirectorEvaluator::GetC
 
 	Parms.Condition = Condition;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "GetConditionalContextResult"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "GetConditionalContextResult", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_GetConditionalContextResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2024,7 +2024,7 @@ struct FBlueprintCameraEvaluationDataRef UBlueprintCameraDirectorEvaluator::GetI
 
 	Params::BlueprintCameraDirectorEvaluator_GetInitialContextResult Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "GetInitialContextResult"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraDirectorEvaluator", "GetInitialContextResult", SDK_PARMS_SIZE(Params::BlueprintCameraDirectorEvaluator_GetInitialContextResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2058,7 +2058,7 @@ void UActivateCameraRigFunctions::ActivatePersistentBaseCameraRig(class UObject*
 	Parms.PlayerController = PlayerController;
 	Parms.CameraRig = CameraRig;
 
-	if (InSDKUtils::CanCall(Func, "ActivateCameraRigFunctions", "ActivatePersistentBaseCameraRig"))
+	if (InSDKUtils::CanCall(Func, "ActivateCameraRigFunctions", "ActivatePersistentBaseCameraRig", SDK_PARMS_SIZE(Params::ActivateCameraRigFunctions_ActivatePersistentBaseCameraRig, CameraRig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2090,7 +2090,7 @@ void UActivateCameraRigFunctions::ActivatePersistentGlobalCameraRig(class UObjec
 	Parms.PlayerController = PlayerController;
 	Parms.CameraRig = CameraRig;
 
-	if (InSDKUtils::CanCall(Func, "ActivateCameraRigFunctions", "ActivatePersistentGlobalCameraRig"))
+	if (InSDKUtils::CanCall(Func, "ActivateCameraRigFunctions", "ActivatePersistentGlobalCameraRig", SDK_PARMS_SIZE(Params::ActivateCameraRigFunctions_ActivatePersistentGlobalCameraRig, CameraRig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2122,7 +2122,7 @@ void UActivateCameraRigFunctions::ActivatePersistentVisualCameraRig(class UObjec
 	Parms.PlayerController = PlayerController;
 	Parms.CameraRig = CameraRig;
 
-	if (InSDKUtils::CanCall(Func, "ActivateCameraRigFunctions", "ActivatePersistentVisualCameraRig"))
+	if (InSDKUtils::CanCall(Func, "ActivateCameraRigFunctions", "ActivatePersistentVisualCameraRig", SDK_PARMS_SIZE(Params::ActivateCameraRigFunctions_ActivatePersistentVisualCameraRig, CameraRig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2151,7 +2151,7 @@ struct FVector UBlueprintCameraPoseFunctionLibrary::GetAimDir(const struct FBlue
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetAimDir"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetAimDir", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetAimDir, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2182,7 +2182,7 @@ struct FRay UBlueprintCameraPoseFunctionLibrary::GetAimRay(const struct FBluepri
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetAimRay"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetAimRay", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetAimRay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2213,7 +2213,7 @@ double UBlueprintCameraPoseFunctionLibrary::GetEffectiveFieldOfView(const struct
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetEffectiveFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetEffectiveFieldOfView", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetEffectiveFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2244,7 +2244,7 @@ double UBlueprintCameraPoseFunctionLibrary::GetFieldOfView(const struct FBluepri
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetFieldOfView", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2275,7 +2275,7 @@ double UBlueprintCameraPoseFunctionLibrary::GetFocalLength(const struct FBluepri
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetFocalLength"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetFocalLength", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetFocalLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2306,7 +2306,7 @@ struct FVector UBlueprintCameraPoseFunctionLibrary::GetLocation(const struct FBl
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetLocation"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetLocation", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2337,7 +2337,7 @@ struct FRotator UBlueprintCameraPoseFunctionLibrary::GetRotation(const struct FB
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetRotation"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetRotation", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2368,7 +2368,7 @@ double UBlueprintCameraPoseFunctionLibrary::GetSensorAspectRatio(const struct FB
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetSensorAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetSensorAspectRatio", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetSensorAspectRatio, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2399,7 +2399,7 @@ struct FVector UBlueprintCameraPoseFunctionLibrary::GetTarget(const struct FBlue
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTarget"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTarget", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2432,7 +2432,7 @@ struct FVector UBlueprintCameraPoseFunctionLibrary::GetTargetAtDistance(const st
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.TargetDistance = TargetDistance;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTargetAtDistance"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTargetAtDistance", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetTargetAtDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2463,7 +2463,7 @@ double UBlueprintCameraPoseFunctionLibrary::GetTargetDistance(const struct FBlue
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTargetDistance"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTargetDistance", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetTargetDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2494,7 +2494,7 @@ struct FTransform UBlueprintCameraPoseFunctionLibrary::GetTransform(const struct
 
 	Parms.CameraPose = std::move(CameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTransform"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "GetTransform", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_GetTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2525,7 +2525,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::MakeCameraPoseF
 
 	Parms.CameraComponent = CameraComponent;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "MakeCameraPoseFromCameraComponent"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "MakeCameraPoseFromCameraComponent", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_MakeCameraPoseFromCameraComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2556,7 +2556,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::MakeCameraPoseF
 
 	Parms.CameraComponent = CameraComponent;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "MakeCameraPoseFromCineCameraComponent"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "MakeCameraPoseFromCineCameraComponent", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_MakeCameraPoseFromCineCameraComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2589,7 +2589,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::SetFieldOfView(
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.FieldOfView = FieldOfView;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetFieldOfView"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetFieldOfView", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_SetFieldOfView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2622,7 +2622,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::SetFocalLength(
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.FocalLength = FocalLength;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetFocalLength"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetFocalLength", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_SetFocalLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2655,7 +2655,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::SetLocation(con
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetLocation"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetLocation", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_SetLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2688,7 +2688,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::SetRotation(con
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.Rotation = std::move(Rotation);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetRotation"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetRotation", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_SetRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2721,7 +2721,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::SetTargetDistan
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.TargetDistance = TargetDistance;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetTargetDistance"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetTargetDistance", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_SetTargetDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2754,7 +2754,7 @@ struct FBlueprintCameraPose UBlueprintCameraPoseFunctionLibrary::SetTransform(co
 	Parms.CameraPose = std::move(CameraPose);
 	Parms.Transform = std::move(Transform);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetTransform"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraPoseFunctionLibrary", "SetTransform", SDK_PARMS_SIZE(Params::BlueprintCameraPoseFunctionLibrary_SetTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2789,7 +2789,7 @@ void UCameraRigParameterInterop::GetCameraParameter(const struct FBlueprintCamer
 	Parms.CameraRig = CameraRig;
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInterop", "GetCameraParameter"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInterop", "GetCameraParameter", SDK_PARMS_SIZE(Params::CameraRigParameterInterop_GetCameraParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2826,7 +2826,7 @@ void UCameraRigParameterInterop::SetCameraParameter(const struct FBlueprintCamer
 	Parms.ParameterName = ParameterName;
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInterop", "SetCameraParameter"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInterop", "SetCameraParameter", SDK_PARMS_SIZE(Params::CameraRigParameterInterop_SetCameraParameter, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2855,7 +2855,7 @@ struct FLinearColor UCameraRigParameterInteropLibrary::MakeLiteralLinearColor(co
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralLinearColor"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralLinearColor", SDK_PARMS_SIZE(Params::CameraRigParameterInteropLibrary_MakeLiteralLinearColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2886,7 +2886,7 @@ struct FRotator UCameraRigParameterInteropLibrary::MakeLiteralRotator(const stru
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralRotator"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralRotator", SDK_PARMS_SIZE(Params::CameraRigParameterInteropLibrary_MakeLiteralRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2917,7 +2917,7 @@ struct FVector UCameraRigParameterInteropLibrary::MakeLiteralVector(const struct
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralVector"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralVector", SDK_PARMS_SIZE(Params::CameraRigParameterInteropLibrary_MakeLiteralVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2948,7 +2948,7 @@ struct FVector2D UCameraRigParameterInteropLibrary::MakeLiteralVector2D(const st
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralVector2D"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralVector2D", SDK_PARMS_SIZE(Params::CameraRigParameterInteropLibrary_MakeLiteralVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2979,7 +2979,7 @@ struct FVector3f UCameraRigParameterInteropLibrary::MakeLiteralVector3f(const st
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralVector3f"))
+	if (InSDKUtils::CanCall(Func, "CameraRigParameterInteropLibrary", "MakeLiteralVector3f", SDK_PARMS_SIZE(Params::CameraRigParameterInteropLibrary_MakeLiteralVector3f, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3007,7 +3007,7 @@ class UGameplayCameraComponent* AGameplayCameraActor::GetCameraComponent() const
 
 	Params::GameplayCameraActor_GetCameraComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraActor", "GetCameraComponent"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraActor", "GetCameraComponent", SDK_PARMS_SIZE(Params::GameplayCameraActor_GetCameraComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3041,7 +3041,7 @@ void UGameplayCameraComponentBase::ActivateCameraForPlayerController(class APlay
 	Parms.bSetAsViewTarget = bSetAsViewTarget;
 	Parms.ActivationMode = ActivationMode;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "ActivateCameraForPlayerController"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "ActivateCameraForPlayerController", SDK_PARMS_SIZE(Params::GameplayCameraComponentBase_ActivateCameraForPlayerController, ActivationMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3073,7 +3073,7 @@ void UGameplayCameraComponentBase::ActivateCameraForPlayerIndex(int32 PlayerInde
 	Parms.bSetAsViewTarget = bSetAsViewTarget;
 	Parms.ActivationMode = ActivationMode;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "ActivateCameraForPlayerIndex"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "ActivateCameraForPlayerIndex", SDK_PARMS_SIZE(Params::GameplayCameraComponentBase_ActivateCameraForPlayerIndex, ActivationMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3101,7 +3101,7 @@ void UGameplayCameraComponentBase::DeactivateCamera(bool bImmediately)
 
 	Parms.bImmediately = bImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "DeactivateCamera"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "DeactivateCamera", SDK_PARMS_SIZE(Params::GameplayCameraComponentBase_DeactivateCamera, bImmediately)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3130,7 +3130,7 @@ struct FBlueprintCameraEvaluationDataRef UGameplayCameraComponentBase::GetCondit
 
 	Parms.Condition = Condition;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "GetConditionalResult"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "GetConditionalResult", SDK_PARMS_SIZE(Params::GameplayCameraComponentBase_GetConditionalResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3158,7 +3158,7 @@ struct FBlueprintCameraEvaluationDataRef UGameplayCameraComponentBase::GetInitia
 
 	Params::GameplayCameraComponentBase_GetInitialResult Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "GetInitialResult"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "GetInitialResult", SDK_PARMS_SIZE(Params::GameplayCameraComponentBase_GetInitialResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3186,7 +3186,7 @@ class UCineCameraComponent* UGameplayCameraComponentBase::GetOutputCameraCompone
 
 	Params::GameplayCameraComponentBase_GetOutputCameraComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "GetOutputCameraComponent"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraComponentBase", "GetOutputCameraComponent", SDK_PARMS_SIZE(Params::GameplayCameraComponentBase_GetOutputCameraComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3214,7 +3214,7 @@ class UGameplayCameraRigComponent* AGameplayCameraRigActor::GetCameraRigComponen
 
 	Params::GameplayCameraRigActor_GetCameraRigComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraRigActor", "GetCameraRigComponent"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraRigActor", "GetCameraRigComponent", SDK_PARMS_SIZE(Params::GameplayCameraRigActor_GetCameraRigComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3242,7 +3242,7 @@ class UGameplayCameraSystemComponent* AGameplayCameraSystemActor::GetCameraSyste
 
 	Params::GameplayCameraSystemActor_GetCameraSystemComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemActor", "GetCameraSystemComponent"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemActor", "GetCameraSystemComponent", SDK_PARMS_SIZE(Params::GameplayCameraSystemActor_GetCameraSystemComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3272,7 +3272,7 @@ void UGameplayCameraSystemComponent::ActivateCameraSystemForPlayerController(cla
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "ActivateCameraSystemForPlayerController"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "ActivateCameraSystemForPlayerController", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_ActivateCameraSystemForPlayerController, PlayerController)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3300,7 +3300,7 @@ void UGameplayCameraSystemComponent::ActivateCameraSystemForPlayerIndex(int32 Pl
 
 	Parms.PlayerIndex = PlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "ActivateCameraSystemForPlayerIndex"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "ActivateCameraSystemForPlayerIndex", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_ActivateCameraSystemForPlayerIndex, PlayerIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3328,7 +3328,7 @@ void UGameplayCameraSystemComponent::DeactivateCameraSystem(class AActor* NextVi
 
 	Parms.NextViewTarget = NextViewTarget;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "DeactivateCameraSystem"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "DeactivateCameraSystem", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_DeactivateCameraSystem, NextViewTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3359,7 +3359,7 @@ struct FCameraRigInstanceID UGameplayCameraSystemComponent::StartGlobalCameraMod
 	Parms.CameraRig = CameraRig;
 	Parms.OrderKey = OrderKey;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "StartGlobalCameraModifierRig"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "StartGlobalCameraModifierRig", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_StartGlobalCameraModifierRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3392,7 +3392,7 @@ struct FCameraRigInstanceID UGameplayCameraSystemComponent::StartVisualCameraMod
 	Parms.CameraRig = CameraRig;
 	Parms.OrderKey = OrderKey;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "StartVisualCameraModifierRig"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "StartVisualCameraModifierRig", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_StartVisualCameraModifierRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3424,7 +3424,7 @@ void UGameplayCameraSystemComponent::StopCameraModifierRig(const struct FCameraR
 	Parms.InstanceId = std::move(InstanceId);
 	Parms.bImmediately = bImmediately;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "StopCameraModifierRig"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "StopCameraModifierRig", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_StopCameraModifierRig, bImmediately)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3453,7 +3453,7 @@ bool UGameplayCameraSystemComponent::IsCameraSystemActiveForPlayController(class
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "IsCameraSystemActiveForPlayController"))
+	if (InSDKUtils::CanCall(Func, "GameplayCameraSystemComponent", "IsCameraSystemActiveForPlayController", SDK_PARMS_SIZE(Params::GameplayCameraSystemComponent_IsCameraSystemActiveForPlayController, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3483,7 +3483,7 @@ void UGameplayControlRotationComponent::ActivateControlRotationManagementForPlay
 
 	Parms.PlayerController_0 = PlayerController_0;
 
-	if (InSDKUtils::CanCall(Func, "GameplayControlRotationComponent", "ActivateControlRotationManagementForPlayerController"))
+	if (InSDKUtils::CanCall(Func, "GameplayControlRotationComponent", "ActivateControlRotationManagementForPlayerController", SDK_PARMS_SIZE(Params::GameplayControlRotationComponent_ActivateControlRotationManagementForPlayerController, PlayerController_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3511,7 +3511,7 @@ void UGameplayControlRotationComponent::ActivateControlRotationManagementForPlay
 
 	Parms.PlayerIndex = PlayerIndex;
 
-	if (InSDKUtils::CanCall(Func, "GameplayControlRotationComponent", "ActivateControlRotationManagementForPlayerIndex"))
+	if (InSDKUtils::CanCall(Func, "GameplayControlRotationComponent", "ActivateControlRotationManagementForPlayerIndex", SDK_PARMS_SIZE(Params::GameplayControlRotationComponent_ActivateControlRotationManagementForPlayerIndex, PlayerIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3533,7 +3533,7 @@ void UGameplayControlRotationComponent::DeactivateControlRotationManagement()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayControlRotationComponent", "DeactivateControlRotationManagement");
 
-	if (InSDKUtils::CanCall(Func, "GameplayControlRotationComponent", "DeactivateControlRotationManagement"))
+	if (InSDKUtils::CanCall(Func, "GameplayControlRotationComponent", "DeactivateControlRotationManagement", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3553,7 +3553,7 @@ void UBlueprintCameraNodeEvaluator::InitializeCameraNode()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeCameraNode", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "InitializeCameraNode"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "InitializeCameraNode", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -3576,7 +3576,7 @@ void UBlueprintCameraNodeEvaluator::SetCameraPose(const struct FBlueprintCameraP
 
 	Parms.InCameraPose = std::move(InCameraPose);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "SetCameraPose"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "SetCameraPose", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_SetCameraPose, InCameraPose)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3604,7 +3604,7 @@ void UBlueprintCameraNodeEvaluator::SetCurrentCameraPose(const struct FBlueprint
 
 	Parms.CameraPose_0 = std::move(CameraPose_0);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "SetCurrentCameraPose"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "SetCurrentCameraPose", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_SetCurrentCameraPose, CameraPose_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3630,7 +3630,7 @@ void UBlueprintCameraNodeEvaluator::TickCameraNode(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "TickCameraNode"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "TickCameraNode", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_TickCameraNode, DeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3654,7 +3654,7 @@ class AActor* UBlueprintCameraNodeEvaluator::FindEvaluationContextOwnerActor(TSu
 
 	Parms.ActorClass = ActorClass;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "FindEvaluationContextOwnerActor"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "FindEvaluationContextOwnerActor", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_FindEvaluationContextOwnerActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3682,7 +3682,7 @@ struct FBlueprintCameraPose UBlueprintCameraNodeEvaluator::GetCameraPose() const
 
 	Params::BlueprintCameraNodeEvaluator_GetCameraPose Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "GetCameraPose"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "GetCameraPose", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_GetCameraPose, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3710,7 +3710,7 @@ struct FBlueprintCameraPose UBlueprintCameraNodeEvaluator::GetCurrentCameraPose(
 
 	Params::BlueprintCameraNodeEvaluator_GetCurrentCameraPose Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "GetCurrentCameraPose"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "GetCurrentCameraPose", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_GetCurrentCameraPose, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3738,7 +3738,7 @@ class APlayerController* UBlueprintCameraNodeEvaluator::GetPlayerController() co
 
 	Params::BlueprintCameraNodeEvaluator_GetPlayerController Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "GetPlayerController"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "GetPlayerController", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_GetPlayerController, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3768,7 +3768,7 @@ void UBlueprintCameraNodeEvaluator::SetDefaultOwningCameraRigParameters(const st
 
 	Parms.TargetCameraData = std::move(TargetCameraData);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "SetDefaultOwningCameraRigParameters"))
+	if (InSDKUtils::CanCall(Func, "BlueprintCameraNodeEvaluator", "SetDefaultOwningCameraRigParameters", SDK_PARMS_SIZE(Params::BlueprintCameraNodeEvaluator_SetDefaultOwningCameraRigParameters, TargetCameraData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

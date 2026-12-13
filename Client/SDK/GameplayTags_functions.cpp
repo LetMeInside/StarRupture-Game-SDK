@@ -34,7 +34,7 @@ void UBlueprintGameplayTagLibrary::AddGameplayTag(struct FGameplayTagContainer& 
 	Parms.TagContainer = std::move(TagContainer);
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "AddGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "AddGameplayTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_AddGameplayTag, Tag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ void UBlueprintGameplayTagLibrary::AppendGameplayTagContainers(struct FGameplayT
 	Parms.InOutTagContainer = std::move(InOutTagContainer);
 	Parms.InTagContainer = std::move(InTagContainer);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "AppendGameplayTagContainers"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "AppendGameplayTagContainers", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_AppendGameplayTagContainers, InTagContainer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -97,7 +97,7 @@ void UBlueprintGameplayTagLibrary::BreakGameplayTagContainer(const struct FGamep
 
 	Parms.GameplayTagContainer = std::move(GameplayTagContainer);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "BreakGameplayTagContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "BreakGameplayTagContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_BreakGameplayTagContainer, GameplayTags)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -129,7 +129,7 @@ TScriptInterface<class IGameplayTagAssetInterface> UBlueprintGameplayTagLibrary:
 
 	Parms.InObject = InObject;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "Conv_ObjectToGameplayTagAssetInterface"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "Conv_ObjectToGameplayTagAssetInterface", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_Conv_ObjectToGameplayTagAssetInterface, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -162,7 +162,7 @@ bool UBlueprintGameplayTagLibrary::DoesContainerMatchTagQuery(const struct FGame
 	Parms.TagContainer = std::move(TagContainer);
 	Parms.TagQuery = std::move(TagQuery);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "DoesContainerMatchTagQuery"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "DoesContainerMatchTagQuery", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_DoesContainerMatchTagQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -195,7 +195,7 @@ bool UBlueprintGameplayTagLibrary::DoesTagAssetInterfaceHaveTag(TScriptInterface
 	Parms.TagContainerInterface = TagContainerInterface;
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "DoesTagAssetInterfaceHaveTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "DoesTagAssetInterfaceHaveTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_DoesTagAssetInterfaceHaveTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ bool UBlueprintGameplayTagLibrary::EqualEqual_GameplayTag(const struct FGameplay
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "EqualEqual_GameplayTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "EqualEqual_GameplayTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_EqualEqual_GameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -261,7 +261,7 @@ bool UBlueprintGameplayTagLibrary::EqualEqual_GameplayTagContainer(const struct 
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "EqualEqual_GameplayTagContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "EqualEqual_GameplayTagContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_EqualEqual_GameplayTagContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -296,7 +296,7 @@ struct FGameplayTagContainer UBlueprintGameplayTagLibrary::Filter(const struct F
 	Parms.OtherContainer = std::move(OtherContainer);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "Filter"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "Filter", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_Filter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -331,7 +331,7 @@ void UBlueprintGameplayTagLibrary::GetAllActorsOfClassMatchingTagQuery(class UOb
 	Parms.ActorClass = ActorClass;
 	Parms.GameplayTagQuery = std::move(GameplayTagQuery);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetAllActorsOfClassMatchingTagQuery"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetAllActorsOfClassMatchingTagQuery", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_GetAllActorsOfClassMatchingTagQuery, OutActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -363,7 +363,7 @@ class FString UBlueprintGameplayTagLibrary::GetDebugStringFromGameplayTag(const 
 
 	Parms.GameplayTag = std::move(GameplayTag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetDebugStringFromGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetDebugStringFromGameplayTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_GetDebugStringFromGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -394,7 +394,7 @@ class FString UBlueprintGameplayTagLibrary::GetDebugStringFromGameplayTagContain
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetDebugStringFromGameplayTagContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetDebugStringFromGameplayTagContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_GetDebugStringFromGameplayTagContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -425,7 +425,7 @@ int32 UBlueprintGameplayTagLibrary::GetNumGameplayTagsInContainer(const struct F
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetNumGameplayTagsInContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetNumGameplayTagsInContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_GetNumGameplayTagsInContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -456,7 +456,7 @@ struct FGameplayTagContainer UBlueprintGameplayTagLibrary::GetOwnedGameplayTags(
 
 	Parms.TagContainerInterface = TagContainerInterface;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetOwnedGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetOwnedGameplayTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_GetOwnedGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -487,7 +487,7 @@ class FName UBlueprintGameplayTagLibrary::GetTagName(const struct FGameplayTag& 
 
 	Parms.GameplayTag = std::move(GameplayTag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetTagName"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "GetTagName", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_GetTagName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -520,7 +520,7 @@ bool UBlueprintGameplayTagLibrary::HasAllMatchingGameplayTags(TScriptInterface<c
 	Parms.TagContainerInterface = TagContainerInterface;
 	Parms.OtherContainer = std::move(OtherContainer);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasAllMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasAllMatchingGameplayTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_HasAllMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -555,7 +555,7 @@ bool UBlueprintGameplayTagLibrary::HasAllTags(const struct FGameplayTagContainer
 	Parms.OtherContainer = std::move(OtherContainer);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasAllTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasAllTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_HasAllTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -590,7 +590,7 @@ bool UBlueprintGameplayTagLibrary::HasAnyTags(const struct FGameplayTagContainer
 	Parms.OtherContainer = std::move(OtherContainer);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasAnyTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasAnyTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_HasAnyTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -625,7 +625,7 @@ bool UBlueprintGameplayTagLibrary::HasTag(const struct FGameplayTagContainer& Ta
 	Parms.Tag = std::move(Tag);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "HasTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_HasTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -656,7 +656,7 @@ bool UBlueprintGameplayTagLibrary::IsGameplayTagValid(const struct FGameplayTag&
 
 	Parms.GameplayTag = std::move(GameplayTag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "IsGameplayTagValid"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "IsGameplayTagValid", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_IsGameplayTagValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -687,7 +687,7 @@ bool UBlueprintGameplayTagLibrary::IsTagQueryEmpty(const struct FGameplayTagQuer
 
 	Parms.TagQuery = std::move(TagQuery);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "IsTagQueryEmpty"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "IsTagQueryEmpty", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_IsTagQueryEmpty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -718,7 +718,7 @@ struct FGameplayTagContainer UBlueprintGameplayTagLibrary::MakeGameplayTagContai
 
 	Parms.GameplayTags = std::move(GameplayTags);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagContainerFromArray"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagContainerFromArray", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeGameplayTagContainerFromArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -749,7 +749,7 @@ struct FGameplayTagContainer UBlueprintGameplayTagLibrary::MakeGameplayTagContai
 
 	Parms.SingleTag = std::move(SingleTag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagContainerFromTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagContainerFromTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeGameplayTagContainerFromTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -780,7 +780,7 @@ struct FGameplayTagQuery UBlueprintGameplayTagLibrary::MakeGameplayTagQuery(cons
 
 	Parms.TagQuery = std::move(TagQuery);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeGameplayTagQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -811,7 +811,7 @@ struct FGameplayTagQuery UBlueprintGameplayTagLibrary::MakeGameplayTagQuery_Matc
 
 	Parms.InTags = std::move(InTags);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery_MatchAllTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery_MatchAllTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeGameplayTagQuery_MatchAllTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -842,7 +842,7 @@ struct FGameplayTagQuery UBlueprintGameplayTagLibrary::MakeGameplayTagQuery_Matc
 
 	Parms.InTags = std::move(InTags);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery_MatchAnyTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery_MatchAnyTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeGameplayTagQuery_MatchAnyTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -873,7 +873,7 @@ struct FGameplayTagQuery UBlueprintGameplayTagLibrary::MakeGameplayTagQuery_Matc
 
 	Parms.InTags = std::move(InTags);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery_MatchNoTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeGameplayTagQuery_MatchNoTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeGameplayTagQuery_MatchNoTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -904,7 +904,7 @@ struct FGameplayTag UBlueprintGameplayTagLibrary::MakeLiteralGameplayTag(const s
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeLiteralGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeLiteralGameplayTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeLiteralGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -935,7 +935,7 @@ struct FGameplayTagContainer UBlueprintGameplayTagLibrary::MakeLiteralGameplayTa
 
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeLiteralGameplayTagContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MakeLiteralGameplayTagContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MakeLiteralGameplayTagContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -970,7 +970,7 @@ bool UBlueprintGameplayTagLibrary::MatchesAnyTags(const struct FGameplayTag& Tag
 	Parms.OtherContainer = std::move(OtherContainer);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MatchesAnyTags"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MatchesAnyTags", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MatchesAnyTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1005,7 +1005,7 @@ bool UBlueprintGameplayTagLibrary::MatchesTag(const struct FGameplayTag& TagOne,
 	Parms.TagTwo = std::move(TagTwo);
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MatchesTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "MatchesTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_MatchesTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1038,7 +1038,7 @@ bool UBlueprintGameplayTagLibrary::NotEqual_GameplayTag(const struct FGameplayTa
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_GameplayTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_GameplayTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_NotEqual_GameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1071,7 +1071,7 @@ bool UBlueprintGameplayTagLibrary::NotEqual_GameplayTagContainer(const struct FG
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_GameplayTagContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_GameplayTagContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_NotEqual_GameplayTagContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1104,7 +1104,7 @@ bool UBlueprintGameplayTagLibrary::NotEqual_TagContainerTagContainer(const struc
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_TagContainerTagContainer"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_TagContainerTagContainer", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_NotEqual_TagContainerTagContainer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1137,7 +1137,7 @@ bool UBlueprintGameplayTagLibrary::NotEqual_TagTag(const struct FGameplayTag& A,
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_TagTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "NotEqual_TagTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_NotEqual_TagTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1170,7 +1170,7 @@ bool UBlueprintGameplayTagLibrary::RemoveGameplayTag(struct FGameplayTagContaine
 	Parms.TagContainer = std::move(TagContainer);
 	Parms.Tag = std::move(Tag);
 
-	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "RemoveGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "BlueprintGameplayTagLibrary", "RemoveGameplayTag", SDK_PARMS_SIZE(Params::BlueprintGameplayTagLibrary_RemoveGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1198,7 +1198,7 @@ struct FGameplayTagContainer IGameplayTagAssetInterface::BP_GetOwnedGameplayTags
 
 	Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "BP_GetOwnedGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_BP_GetOwnedGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1227,7 +1227,7 @@ bool IGameplayTagAssetInterface::HasAllMatchingGameplayTags(const struct FGamepl
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAllMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAllMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1256,7 +1256,7 @@ bool IGameplayTagAssetInterface::HasAnyMatchingGameplayTags(const struct FGamepl
 
 	Parms.TagContainer = std::move(TagContainer);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasAnyMatchingGameplayTags", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasAnyMatchingGameplayTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1285,7 +1285,7 @@ bool IGameplayTagAssetInterface::HasMatchingGameplayTag(const struct FGameplayTa
 
 	Parms.TagToCheck = std::move(TagToCheck);
 
-	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag"))
+	if (InSDKUtils::CanCall(Func, "GameplayTagAssetInterface", "HasMatchingGameplayTag", SDK_PARMS_SIZE(Params::GameplayTagAssetInterface_HasMatchingGameplayTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

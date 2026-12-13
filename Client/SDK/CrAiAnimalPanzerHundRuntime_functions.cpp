@@ -28,7 +28,7 @@ class UCrAiAnimalPanzerHundUpdateStateComponent* ICrAiAnimalPanzerHundInterface:
 
 	Params::CrAiAnimalPanzerHundInterface_GetPanzerHundUpdateStateComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundInterface", "GetPanzerHundUpdateStateComponent"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundInterface", "GetPanzerHundUpdateStateComponent", SDK_PARMS_SIZE(Params::CrAiAnimalPanzerHundInterface_GetPanzerHundUpdateStateComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnShotInAwarenessZone(const stru
 
 	Parms.EquippedWeapon = std::move(EquippedWeapon);
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnShotInAwarenessZone"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnShotInAwarenessZone", SDK_PARMS_SIZE(Params::CrAiAnimalPanzerHundUpdateStateComponent_OnShotInAwarenessZone, EquippedWeapon)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnShotToDangerZone(const struct 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnShotToDangerZone"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnShotToDangerZone", SDK_PARMS_SIZE(Params::CrAiAnimalPanzerHundUpdateStateComponent_OnShotToDangerZone, CustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnWaveStateChanged(EEnviroWave W
 	Parms.Settings = std::move(Settings);
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnWaveStateChanged"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnWaveStateChanged", SDK_PARMS_SIZE(Params::CrAiAnimalPanzerHundUpdateStateComponent_OnWaveStateChanged, Progress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -148,7 +148,7 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::ResetDamageTimestamp()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiAnimalPanzerHundUpdateStateComponent", "ResetDamageTimestamp");
 
-	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "ResetDamageTimestamp"))
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "ResetDamageTimestamp", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -174,7 +174,7 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnPooledOwnerActivityChanged(boo
 
 	Parms.bNewEnabled = bNewEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged"))
+	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged", SDK_PARMS_SIZE(Params::MassEnemyPooledActorComponentInterface_OnPooledOwnerActivityChanged, bNewEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

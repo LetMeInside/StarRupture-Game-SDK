@@ -26,7 +26,7 @@ void UWidget::ForceLayoutPrepass()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Widget", "ForceLayoutPrepass");
 
-	if (InSDKUtils::CanCall(Func, "Widget", "ForceLayoutPrepass"))
+	if (InSDKUtils::CanCall(Func, "Widget", "ForceLayoutPrepass", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -54,7 +54,7 @@ void UWidget::ForceVolatile(bool bForce)
 
 	Parms.bForce = bForce;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "ForceVolatile"))
+	if (InSDKUtils::CanCall(Func, "Widget", "ForceVolatile", SDK_PARMS_SIZE(Params::Widget_ForceVolatile, bForce)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -76,7 +76,7 @@ void UWidget::InvalidateLayoutAndVolatility()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Widget", "InvalidateLayoutAndVolatility");
 
-	if (InSDKUtils::CanCall(Func, "Widget", "InvalidateLayoutAndVolatility"))
+	if (InSDKUtils::CanCall(Func, "Widget", "InvalidateLayoutAndVolatility", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -106,7 +106,7 @@ void UWidget::K2_AddFieldValueChangedDelegate(const struct FFieldNotificationId&
 	Parms.FieldId = std::move(FieldId);
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "K2_AddFieldValueChangedDelegate"))
+	if (InSDKUtils::CanCall(Func, "Widget", "K2_AddFieldValueChangedDelegate", SDK_PARMS_SIZE(Params::Widget_K2_AddFieldValueChangedDelegate, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -134,7 +134,7 @@ void UWidget::K2_BroadcastFieldValueChanged(const struct FFieldNotificationId& F
 
 	Parms.FieldId = std::move(FieldId);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "K2_BroadcastFieldValueChanged"))
+	if (InSDKUtils::CanCall(Func, "Widget", "K2_BroadcastFieldValueChanged", SDK_PARMS_SIZE(Params::Widget_K2_BroadcastFieldValueChanged, FieldId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ void UWidget::K2_RemoveFieldValueChangedDelegate(const struct FFieldNotification
 	Parms.FieldId = std::move(FieldId);
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "K2_RemoveFieldValueChangedDelegate"))
+	if (InSDKUtils::CanCall(Func, "Widget", "K2_RemoveFieldValueChangedDelegate", SDK_PARMS_SIZE(Params::Widget_K2_RemoveFieldValueChangedDelegate, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ void UWidget::RemoveFromParent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Widget", "RemoveFromParent");
 
-	if (InSDKUtils::CanCall(Func, "Widget", "RemoveFromParent"))
+	if (InSDKUtils::CanCall(Func, "Widget", "RemoveFromParent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -208,7 +208,7 @@ void UWidget::ResetCursor()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Widget", "ResetCursor");
 
-	if (InSDKUtils::CanCall(Func, "Widget", "ResetCursor"))
+	if (InSDKUtils::CanCall(Func, "Widget", "ResetCursor", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -238,7 +238,7 @@ void UWidget::SetAllNavigationRules(EUINavigationRule Rule, class FName WidgetTo
 	Parms.Rule = Rule;
 	Parms.WidgetToFocus = WidgetToFocus;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetAllNavigationRules"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetAllNavigationRules", SDK_PARMS_SIZE(Params::Widget_SetAllNavigationRules, WidgetToFocus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -266,7 +266,7 @@ void UWidget::SetClipping(EWidgetClipping InClipping)
 
 	Parms.InClipping = InClipping;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetClipping"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetClipping", SDK_PARMS_SIZE(Params::Widget_SetClipping, InClipping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -294,7 +294,7 @@ void UWidget::SetCursor(EMouseCursor InCursor)
 
 	Parms.InCursor = InCursor;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetCursor"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetCursor", SDK_PARMS_SIZE(Params::Widget_SetCursor, InCursor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -316,7 +316,7 @@ void UWidget::SetFocus()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Widget", "SetFocus");
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetFocus"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetFocus", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -344,7 +344,7 @@ void UWidget::SetIsEnabled(bool bInIsEnabled)
 
 	Parms.bInIsEnabled = bInIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetIsEnabled"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetIsEnabled", SDK_PARMS_SIZE(Params::Widget_SetIsEnabled, bInIsEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -366,7 +366,7 @@ void UWidget::SetKeyboardFocus()
 	if (Func == nullptr)
 		Func = Class->GetFunction("Widget", "SetKeyboardFocus");
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetKeyboardFocus"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetKeyboardFocus", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -398,7 +398,7 @@ void UWidget::SetNavigationRule(EUINavigation Direction, EUINavigationRule Rule,
 	Parms.Rule = Rule;
 	Parms.WidgetToFocus = WidgetToFocus;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRule"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRule", SDK_PARMS_SIZE(Params::Widget_SetNavigationRule, WidgetToFocus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -428,7 +428,7 @@ void UWidget::SetNavigationRuleBase(EUINavigation Direction, EUINavigationRule R
 	Parms.Direction = Direction;
 	Parms.Rule = Rule;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleBase"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleBase", SDK_PARMS_SIZE(Params::Widget_SetNavigationRuleBase, Rule)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -458,7 +458,7 @@ void UWidget::SetNavigationRuleCustom(EUINavigation Direction, TDelegate<void(EU
 	Parms.Direction = Direction;
 	Parms.InCustomDelegate = InCustomDelegate;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleCustom"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleCustom", SDK_PARMS_SIZE(Params::Widget_SetNavigationRuleCustom, InCustomDelegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -488,7 +488,7 @@ void UWidget::SetNavigationRuleCustomBoundary(EUINavigation Direction, TDelegate
 	Parms.Direction = Direction;
 	Parms.InCustomDelegate = InCustomDelegate;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleCustomBoundary"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleCustomBoundary", SDK_PARMS_SIZE(Params::Widget_SetNavigationRuleCustomBoundary, InCustomDelegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -518,7 +518,7 @@ void UWidget::SetNavigationRuleExplicit(EUINavigation Direction, class UWidget* 
 	Parms.Direction = Direction;
 	Parms.InWidget = InWidget;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleExplicit"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetNavigationRuleExplicit", SDK_PARMS_SIZE(Params::Widget_SetNavigationRuleExplicit, InWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -546,7 +546,7 @@ void UWidget::SetRenderOpacity(float InOpacity)
 
 	Parms.InOpacity = InOpacity;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderOpacity"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderOpacity", SDK_PARMS_SIZE(Params::Widget_SetRenderOpacity, InOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -574,7 +574,7 @@ void UWidget::SetRenderScale(const struct FVector2D& Scale)
 
 	Parms.Scale = std::move(Scale);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderScale"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderScale", SDK_PARMS_SIZE(Params::Widget_SetRenderScale, Scale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -602,7 +602,7 @@ void UWidget::SetRenderShear(const struct FVector2D& Shear)
 
 	Parms.Shear = std::move(Shear);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderShear"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderShear", SDK_PARMS_SIZE(Params::Widget_SetRenderShear, Shear)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -630,7 +630,7 @@ void UWidget::SetRenderTransform(const struct FWidgetTransform& InTransform)
 
 	Parms.InTransform = std::move(InTransform);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTransform"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTransform", SDK_PARMS_SIZE(Params::Widget_SetRenderTransform, InTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -658,7 +658,7 @@ void UWidget::SetRenderTransformAngle(float Angle)
 
 	Parms.Angle = Angle;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTransformAngle"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTransformAngle", SDK_PARMS_SIZE(Params::Widget_SetRenderTransformAngle, Angle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -686,7 +686,7 @@ void UWidget::SetRenderTransformPivot(const struct FVector2D& Pivot)
 
 	Parms.Pivot = std::move(Pivot);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTransformPivot"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTransformPivot", SDK_PARMS_SIZE(Params::Widget_SetRenderTransformPivot, Pivot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -714,7 +714,7 @@ void UWidget::SetRenderTranslation(const struct FVector2D& Translation)
 
 	Parms.Translation = std::move(Translation);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTranslation"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetRenderTranslation", SDK_PARMS_SIZE(Params::Widget_SetRenderTranslation, Translation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -742,7 +742,7 @@ void UWidget::SetToolTip(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetToolTip"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetToolTip", SDK_PARMS_SIZE(Params::Widget_SetToolTip, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -770,7 +770,7 @@ void UWidget::SetToolTipText(const class FText& InToolTipText)
 
 	Parms.InToolTipText = std::move(InToolTipText);
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetToolTipText"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetToolTipText", SDK_PARMS_SIZE(Params::Widget_SetToolTipText, InToolTipText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -798,7 +798,7 @@ void UWidget::SetUserFocus(class APlayerController* PlayerController)
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetUserFocus"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetUserFocus", SDK_PARMS_SIZE(Params::Widget_SetUserFocus, PlayerController)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -826,7 +826,7 @@ void UWidget::SetVisibility(ESlateVisibility InVisibility)
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "SetVisibility"))
+	if (InSDKUtils::CanCall(Func, "Widget", "SetVisibility", SDK_PARMS_SIZE(Params::Widget_SetVisibility, InVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -852,7 +852,7 @@ class FText UWidget::GetAccessibleSummaryText() const
 
 	Params::Widget_GetAccessibleSummaryText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetAccessibleSummaryText"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetAccessibleSummaryText", SDK_PARMS_SIZE(Params::Widget_GetAccessibleSummaryText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -880,7 +880,7 @@ class FText UWidget::GetAccessibleText() const
 
 	Params::Widget_GetAccessibleText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetAccessibleText"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetAccessibleText", SDK_PARMS_SIZE(Params::Widget_GetAccessibleText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -908,7 +908,7 @@ const struct FGeometry UWidget::GetCachedGeometry() const
 
 	Params::Widget_GetCachedGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetCachedGeometry"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetCachedGeometry", SDK_PARMS_SIZE(Params::Widget_GetCachedGeometry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -936,7 +936,7 @@ EWidgetClipping UWidget::GetClipping() const
 
 	Params::Widget_GetClipping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetClipping"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetClipping", SDK_PARMS_SIZE(Params::Widget_GetClipping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -964,7 +964,7 @@ struct FVector2D UWidget::GetDesiredSize() const
 
 	Params::Widget_GetDesiredSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetDesiredSize"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetDesiredSize", SDK_PARMS_SIZE(Params::Widget_GetDesiredSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -992,7 +992,7 @@ class UGameInstance* UWidget::GetGameInstance() const
 
 	Params::Widget_GetGameInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetGameInstance"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetGameInstance", SDK_PARMS_SIZE(Params::Widget_GetGameInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1020,7 +1020,7 @@ bool UWidget::GetIsEnabled() const
 
 	Params::Widget_GetIsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetIsEnabled"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetIsEnabled", SDK_PARMS_SIZE(Params::Widget_GetIsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1048,7 +1048,7 @@ class ULocalPlayer* UWidget::GetOwningLocalPlayer() const
 
 	Params::Widget_GetOwningLocalPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetOwningLocalPlayer"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetOwningLocalPlayer", SDK_PARMS_SIZE(Params::Widget_GetOwningLocalPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1076,7 +1076,7 @@ class APlayerController* UWidget::GetOwningPlayer() const
 
 	Params::Widget_GetOwningPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetOwningPlayer"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetOwningPlayer", SDK_PARMS_SIZE(Params::Widget_GetOwningPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1104,7 +1104,7 @@ const struct FGeometry UWidget::GetPaintSpaceGeometry() const
 
 	Params::Widget_GetPaintSpaceGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetPaintSpaceGeometry"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetPaintSpaceGeometry", SDK_PARMS_SIZE(Params::Widget_GetPaintSpaceGeometry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1132,7 +1132,7 @@ class UPanelWidget* UWidget::GetParent() const
 
 	Params::Widget_GetParent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetParent"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetParent", SDK_PARMS_SIZE(Params::Widget_GetParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1160,7 +1160,7 @@ float UWidget::GetRenderOpacity() const
 
 	Params::Widget_GetRenderOpacity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetRenderOpacity"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetRenderOpacity", SDK_PARMS_SIZE(Params::Widget_GetRenderOpacity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1188,7 +1188,7 @@ float UWidget::GetRenderTransformAngle() const
 
 	Params::Widget_GetRenderTransformAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetRenderTransformAngle"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetRenderTransformAngle", SDK_PARMS_SIZE(Params::Widget_GetRenderTransformAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1216,7 +1216,7 @@ const struct FGeometry UWidget::GetTickSpaceGeometry() const
 
 	Params::Widget_GetTickSpaceGeometry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetTickSpaceGeometry"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetTickSpaceGeometry", SDK_PARMS_SIZE(Params::Widget_GetTickSpaceGeometry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1244,7 +1244,7 @@ ESlateVisibility UWidget::GetVisibility() const
 
 	Params::Widget_GetVisibility Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "GetVisibility"))
+	if (InSDKUtils::CanCall(Func, "Widget", "GetVisibility", SDK_PARMS_SIZE(Params::Widget_GetVisibility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1272,7 +1272,7 @@ bool UWidget::HasAnyUserFocus() const
 
 	Params::Widget_HasAnyUserFocus Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasAnyUserFocus"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasAnyUserFocus", SDK_PARMS_SIZE(Params::Widget_HasAnyUserFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1300,7 +1300,7 @@ bool UWidget::HasFocusedDescendants() const
 
 	Params::Widget_HasFocusedDescendants Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasFocusedDescendants"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasFocusedDescendants", SDK_PARMS_SIZE(Params::Widget_HasFocusedDescendants, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1328,7 +1328,7 @@ bool UWidget::HasKeyboardFocus() const
 
 	Params::Widget_HasKeyboardFocus Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasKeyboardFocus"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasKeyboardFocus", SDK_PARMS_SIZE(Params::Widget_HasKeyboardFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1356,7 +1356,7 @@ bool UWidget::HasMouseCapture() const
 
 	Params::Widget_HasMouseCapture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasMouseCapture"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasMouseCapture", SDK_PARMS_SIZE(Params::Widget_HasMouseCapture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1389,7 +1389,7 @@ bool UWidget::HasMouseCaptureByUser(int32 UserIndex, int32 PointerIndex) const
 	Parms.UserIndex = UserIndex;
 	Parms.PointerIndex = PointerIndex;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasMouseCaptureByUser"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasMouseCaptureByUser", SDK_PARMS_SIZE(Params::Widget_HasMouseCaptureByUser, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1420,7 +1420,7 @@ bool UWidget::HasUserFocus(class APlayerController* PlayerController) const
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasUserFocus"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasUserFocus", SDK_PARMS_SIZE(Params::Widget_HasUserFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1451,7 +1451,7 @@ bool UWidget::HasUserFocusedDescendants(class APlayerController* PlayerControlle
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "Widget", "HasUserFocusedDescendants"))
+	if (InSDKUtils::CanCall(Func, "Widget", "HasUserFocusedDescendants", SDK_PARMS_SIZE(Params::Widget_HasUserFocusedDescendants, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1479,7 +1479,7 @@ bool UWidget::IsHovered() const
 
 	Params::Widget_IsHovered Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "IsHovered"))
+	if (InSDKUtils::CanCall(Func, "Widget", "IsHovered", SDK_PARMS_SIZE(Params::Widget_IsHovered, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1507,7 +1507,7 @@ bool UWidget::IsInViewport() const
 
 	Params::Widget_IsInViewport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "IsInViewport"))
+	if (InSDKUtils::CanCall(Func, "Widget", "IsInViewport", SDK_PARMS_SIZE(Params::Widget_IsInViewport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1535,7 +1535,7 @@ bool UWidget::IsRendered() const
 
 	Params::Widget_IsRendered Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "IsRendered"))
+	if (InSDKUtils::CanCall(Func, "Widget", "IsRendered", SDK_PARMS_SIZE(Params::Widget_IsRendered, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1563,7 +1563,7 @@ bool UWidget::IsVisible() const
 
 	Params::Widget_IsVisible Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Widget", "IsVisible"))
+	if (InSDKUtils::CanCall(Func, "Widget", "IsVisible", SDK_PARMS_SIZE(Params::Widget_IsVisible, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1594,7 +1594,7 @@ class UPanelSlot* UPanelWidget::AddChild(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "AddChild"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "AddChild", SDK_PARMS_SIZE(Params::PanelWidget_AddChild, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1618,7 +1618,7 @@ void UPanelWidget::ClearChildren()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PanelWidget", "ClearChildren");
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "ClearChildren"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "ClearChildren", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1647,7 +1647,7 @@ bool UPanelWidget::RemoveChild(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "RemoveChild"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "RemoveChild", SDK_PARMS_SIZE(Params::PanelWidget_RemoveChild, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1678,7 +1678,7 @@ bool UPanelWidget::RemoveChildAt(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "RemoveChildAt"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "RemoveChildAt", SDK_PARMS_SIZE(Params::PanelWidget_RemoveChildAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1706,7 +1706,7 @@ TArray<class UWidget*> UPanelWidget::GetAllChildren() const
 
 	Params::PanelWidget_GetAllChildren Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetAllChildren"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetAllChildren", SDK_PARMS_SIZE(Params::PanelWidget_GetAllChildren, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1737,7 +1737,7 @@ class UWidget* UPanelWidget::GetChildAt(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetChildAt"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetChildAt", SDK_PARMS_SIZE(Params::PanelWidget_GetChildAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1768,7 +1768,7 @@ int32 UPanelWidget::GetChildIndex(const class UWidget* Content) const
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetChildIndex"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetChildIndex", SDK_PARMS_SIZE(Params::PanelWidget_GetChildIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1796,7 +1796,7 @@ int32 UPanelWidget::GetChildrenCount() const
 
 	Params::PanelWidget_GetChildrenCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetChildrenCount"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "GetChildrenCount", SDK_PARMS_SIZE(Params::PanelWidget_GetChildrenCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1824,7 +1824,7 @@ bool UPanelWidget::HasAnyChildren() const
 
 	Params::PanelWidget_HasAnyChildren Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "HasAnyChildren"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "HasAnyChildren", SDK_PARMS_SIZE(Params::PanelWidget_HasAnyChildren, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1855,7 +1855,7 @@ bool UPanelWidget::HasChild(class UWidget* Content) const
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "PanelWidget", "HasChild"))
+	if (InSDKUtils::CanCall(Func, "PanelWidget", "HasChild", SDK_PARMS_SIZE(Params::PanelWidget_HasChild, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1886,7 +1886,7 @@ class UPanelSlot* UContentWidget::SetContent(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "ContentWidget", "SetContent"))
+	if (InSDKUtils::CanCall(Func, "ContentWidget", "SetContent", SDK_PARMS_SIZE(Params::ContentWidget_SetContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1914,7 +1914,7 @@ class UWidget* UContentWidget::GetContent() const
 
 	Params::ContentWidget_GetContent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContentWidget", "GetContent"))
+	if (InSDKUtils::CanCall(Func, "ContentWidget", "GetContent", SDK_PARMS_SIZE(Params::ContentWidget_GetContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1942,7 +1942,7 @@ class UPanelSlot* UContentWidget::GetContentSlot() const
 
 	Params::ContentWidget_GetContentSlot Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ContentWidget", "GetContentSlot"))
+	if (InSDKUtils::CanCall(Func, "ContentWidget", "GetContentSlot", SDK_PARMS_SIZE(Params::ContentWidget_GetContentSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1972,7 +1972,7 @@ void UButton::SetBackgroundColor(const struct FLinearColor& InBackgroundColor)
 
 	Parms.InBackgroundColor = std::move(InBackgroundColor);
 
-	if (InSDKUtils::CanCall(Func, "Button", "SetBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "Button", "SetBackgroundColor", SDK_PARMS_SIZE(Params::Button_SetBackgroundColor, InBackgroundColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2000,7 +2000,7 @@ void UButton::SetClickMethod(EButtonClickMethod InClickMethod)
 
 	Parms.InClickMethod = InClickMethod;
 
-	if (InSDKUtils::CanCall(Func, "Button", "SetClickMethod"))
+	if (InSDKUtils::CanCall(Func, "Button", "SetClickMethod", SDK_PARMS_SIZE(Params::Button_SetClickMethod, InClickMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2028,7 +2028,7 @@ void UButton::SetColorAndOpacity(const struct FLinearColor& InColorAndOpacity)
 
 	Parms.InColorAndOpacity = std::move(InColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "Button", "SetColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "Button", "SetColorAndOpacity", SDK_PARMS_SIZE(Params::Button_SetColorAndOpacity, InColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2056,7 +2056,7 @@ void UButton::SetPressMethod(EButtonPressMethod InPressMethod)
 
 	Parms.InPressMethod = InPressMethod;
 
-	if (InSDKUtils::CanCall(Func, "Button", "SetPressMethod"))
+	if (InSDKUtils::CanCall(Func, "Button", "SetPressMethod", SDK_PARMS_SIZE(Params::Button_SetPressMethod, InPressMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2084,7 +2084,7 @@ void UButton::SetStyle(const struct FButtonStyle& InStyle)
 
 	Parms.InStyle = std::move(InStyle);
 
-	if (InSDKUtils::CanCall(Func, "Button", "SetStyle"))
+	if (InSDKUtils::CanCall(Func, "Button", "SetStyle", SDK_PARMS_SIZE(Params::Button_SetStyle, InStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2112,7 +2112,7 @@ void UButton::SetTouchMethod(EButtonTouchMethod InTouchMethod)
 
 	Parms.InTouchMethod = InTouchMethod;
 
-	if (InSDKUtils::CanCall(Func, "Button", "SetTouchMethod"))
+	if (InSDKUtils::CanCall(Func, "Button", "SetTouchMethod", SDK_PARMS_SIZE(Params::Button_SetTouchMethod, InTouchMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2138,7 +2138,7 @@ bool UButton::IsPressed() const
 
 	Params::Button_IsPressed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Button", "IsPressed"))
+	if (InSDKUtils::CanCall(Func, "Button", "IsPressed", SDK_PARMS_SIZE(Params::Button_IsPressed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2166,7 +2166,7 @@ class UWidget* UPanelSlot::GetContent() const
 
 	Params::PanelSlot_GetContent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PanelSlot", "GetContent"))
+	if (InSDKUtils::CanCall(Func, "PanelSlot", "GetContent", SDK_PARMS_SIZE(Params::PanelSlot_GetContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2196,7 +2196,7 @@ void UButtonSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlignm
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ButtonSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "ButtonSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::ButtonSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2224,7 +2224,7 @@ void UButtonSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "ButtonSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "ButtonSlot", "SetPadding", SDK_PARMS_SIZE(Params::ButtonSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2252,7 +2252,7 @@ void UButtonSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ButtonSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "ButtonSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::ButtonSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2281,7 +2281,7 @@ class UCanvasPanelSlot* UCanvasPanel::AddChildToCanvas(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanel", "AddChildToCanvas"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanel", "AddChildToCanvas", SDK_PARMS_SIZE(Params::CanvasPanel_AddChildToCanvas, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2305,7 +2305,7 @@ void UListViewBase::EndInertialScrolling()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListViewBase", "EndInertialScrolling");
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "EndInertialScrolling"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "EndInertialScrolling", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2327,7 +2327,7 @@ void UListViewBase::RegenerateAllEntries()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListViewBase", "RegenerateAllEntries");
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "RegenerateAllEntries"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "RegenerateAllEntries", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2349,7 +2349,7 @@ void UListViewBase::RequestRefresh()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListViewBase", "RequestRefresh");
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "RequestRefresh"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "RequestRefresh", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2371,7 +2371,7 @@ void UListViewBase::ScrollToBottom()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListViewBase", "ScrollToBottom");
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "ScrollToBottom"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "ScrollToBottom", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2393,7 +2393,7 @@ void UListViewBase::ScrollToTop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListViewBase", "ScrollToTop");
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "ScrollToTop"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "ScrollToTop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2421,7 +2421,7 @@ void UListViewBase::SetIsGamepadScrollingEnabled(bool bInIsGamepadScrollingEnabl
 
 	Parms.bInIsGamepadScrollingEnabled = bInIsGamepadScrollingEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetIsGamepadScrollingEnabled"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetIsGamepadScrollingEnabled", SDK_PARMS_SIZE(Params::ListViewBase_SetIsGamepadScrollingEnabled, bInIsGamepadScrollingEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2449,7 +2449,7 @@ void UListViewBase::SetIsPointerScrollingEnabled(bool bInIsPointerScrollingEnabl
 
 	Parms.bInIsPointerScrollingEnabled = bInIsPointerScrollingEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetIsPointerScrollingEnabled"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetIsPointerScrollingEnabled", SDK_PARMS_SIZE(Params::ListViewBase_SetIsPointerScrollingEnabled, bInIsPointerScrollingEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2477,7 +2477,7 @@ void UListViewBase::SetScrollbarVisibility(ESlateVisibility InVisibility)
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetScrollbarVisibility"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetScrollbarVisibility", SDK_PARMS_SIZE(Params::ListViewBase_SetScrollbarVisibility, InVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2505,7 +2505,7 @@ void UListViewBase::SetScrollOffset(const float InScrollOffset)
 
 	Parms.InScrollOffset = InScrollOffset;
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetScrollOffset"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetScrollOffset", SDK_PARMS_SIZE(Params::ListViewBase_SetScrollOffset, InScrollOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2533,7 +2533,7 @@ void UListViewBase::SetWheelScrollMultiplier(float NewWheelScrollMultiplier)
 
 	Parms.NewWheelScrollMultiplier = NewWheelScrollMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetWheelScrollMultiplier"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "SetWheelScrollMultiplier", SDK_PARMS_SIZE(Params::ListViewBase_SetWheelScrollMultiplier, NewWheelScrollMultiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2559,7 +2559,7 @@ const TArray<class UUserWidget*> UListViewBase::GetDisplayedEntryWidgets() const
 
 	Params::ListViewBase_GetDisplayedEntryWidgets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "GetDisplayedEntryWidgets"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "GetDisplayedEntryWidgets", SDK_PARMS_SIZE(Params::ListViewBase_GetDisplayedEntryWidgets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2587,7 +2587,7 @@ float UListViewBase::GetScrollOffset() const
 
 	Params::ListViewBase_GetScrollOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListViewBase", "GetScrollOffset"))
+	if (InSDKUtils::CanCall(Func, "ListViewBase", "GetScrollOffset", SDK_PARMS_SIZE(Params::ListViewBase_GetScrollOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2617,7 +2617,7 @@ void UListView::AddItem(class UObject* Item)
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "AddItem"))
+	if (InSDKUtils::CanCall(Func, "ListView", "AddItem", SDK_PARMS_SIZE(Params::ListView_AddItem, Item)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2639,7 +2639,7 @@ void UListView::BP_CancelScrollIntoView()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListView", "BP_CancelScrollIntoView");
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_CancelScrollIntoView"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_CancelScrollIntoView", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2661,7 +2661,7 @@ void UListView::BP_ClearSelection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListView", "BP_ClearSelection");
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_ClearSelection"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_ClearSelection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2689,7 +2689,7 @@ void UListView::BP_NavigateToItem(class UObject* Item)
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_NavigateToItem"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_NavigateToItem", SDK_PARMS_SIZE(Params::ListView_BP_NavigateToItem, Item)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2717,7 +2717,7 @@ void UListView::BP_ScrollItemIntoView(class UObject* Item)
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_ScrollItemIntoView"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_ScrollItemIntoView", SDK_PARMS_SIZE(Params::ListView_BP_ScrollItemIntoView, Item)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2747,7 +2747,7 @@ void UListView::BP_SetItemSelection(class UObject* Item, bool bSelected)
 	Parms.Item = Item;
 	Parms.bSelected = bSelected;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_SetItemSelection"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_SetItemSelection", SDK_PARMS_SIZE(Params::ListView_BP_SetItemSelection, bSelected)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2775,7 +2775,7 @@ void UListView::BP_SetListItems(const TArray<class UObject*>& InListItems)
 
 	Parms.InListItems = std::move(InListItems);
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_SetListItems"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_SetListItems", SDK_PARMS_SIZE(Params::ListView_BP_SetListItems, InListItems)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2803,7 +2803,7 @@ void UListView::BP_SetSelectedItem(class UObject* Item)
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_SetSelectedItem"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_SetSelectedItem", SDK_PARMS_SIZE(Params::ListView_BP_SetSelectedItem, Item)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2825,7 +2825,7 @@ void UListView::ClearListItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ListView", "ClearListItems");
 
-	if (InSDKUtils::CanCall(Func, "ListView", "ClearListItems"))
+	if (InSDKUtils::CanCall(Func, "ListView", "ClearListItems", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2853,7 +2853,7 @@ void UListView::NavigateToIndex(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "NavigateToIndex"))
+	if (InSDKUtils::CanCall(Func, "ListView", "NavigateToIndex", SDK_PARMS_SIZE(Params::ListView_NavigateToIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2883,7 +2883,7 @@ void UListView::OnListItemEndPlayed(class AActor* Item, EEndPlayReason EndPlayRe
 	Parms.Item = Item;
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "OnListItemEndPlayed"))
+	if (InSDKUtils::CanCall(Func, "ListView", "OnListItemEndPlayed", SDK_PARMS_SIZE(Params::ListView_OnListItemEndPlayed, EndPlayReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2913,7 +2913,7 @@ void UListView::OnListItemOuterEndPlayed(class AActor* ItemOuter, EEndPlayReason
 	Parms.ItemOuter = ItemOuter;
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "OnListItemOuterEndPlayed"))
+	if (InSDKUtils::CanCall(Func, "ListView", "OnListItemOuterEndPlayed", SDK_PARMS_SIZE(Params::ListView_OnListItemOuterEndPlayed, EndPlayReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2941,7 +2941,7 @@ void UListView::RemoveItem(class UObject* Item)
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "RemoveItem"))
+	if (InSDKUtils::CanCall(Func, "ListView", "RemoveItem", SDK_PARMS_SIZE(Params::ListView_RemoveItem, Item)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2969,7 +2969,7 @@ void UListView::ScrollIndexIntoView(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "ScrollIndexIntoView"))
+	if (InSDKUtils::CanCall(Func, "ListView", "ScrollIndexIntoView", SDK_PARMS_SIZE(Params::ListView_ScrollIndexIntoView, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2997,7 +2997,7 @@ void UListView::SetScrollBarPadding(const struct FMargin& InScrollBarPadding)
 
 	Parms.InScrollBarPadding = std::move(InScrollBarPadding);
 
-	if (InSDKUtils::CanCall(Func, "ListView", "SetScrollBarPadding"))
+	if (InSDKUtils::CanCall(Func, "ListView", "SetScrollBarPadding", SDK_PARMS_SIZE(Params::ListView_SetScrollBarPadding, InScrollBarPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3025,7 +3025,7 @@ void UListView::SetScrollIntoViewAlignment(EScrollIntoViewAlignment NewScrollInt
 
 	Parms.NewScrollIntoViewAlignment = NewScrollIntoViewAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "SetScrollIntoViewAlignment"))
+	if (InSDKUtils::CanCall(Func, "ListView", "SetScrollIntoViewAlignment", SDK_PARMS_SIZE(Params::ListView_SetScrollIntoViewAlignment, NewScrollIntoViewAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3053,7 +3053,7 @@ void UListView::SetSelectedIndex(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "SetSelectedIndex"))
+	if (InSDKUtils::CanCall(Func, "ListView", "SetSelectedIndex", SDK_PARMS_SIZE(Params::ListView_SetSelectedIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3081,7 +3081,7 @@ void UListView::SetSelectionMode(ESelectionMode SelectionMode_0)
 
 	Parms.SelectionMode_0 = SelectionMode_0;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "SetSelectionMode"))
+	if (InSDKUtils::CanCall(Func, "ListView", "SetSelectionMode", SDK_PARMS_SIZE(Params::ListView_SetSelectionMode, SelectionMode_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3107,7 +3107,7 @@ int32 UListView::BP_GetNumItemsSelected() const
 
 	Params::ListView_BP_GetNumItemsSelected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_GetNumItemsSelected"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_GetNumItemsSelected", SDK_PARMS_SIZE(Params::ListView_BP_GetNumItemsSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3135,7 +3135,7 @@ class UObject* UListView::BP_GetSelectedItem() const
 
 	Params::ListView_BP_GetSelectedItem Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_GetSelectedItem"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_GetSelectedItem", SDK_PARMS_SIZE(Params::ListView_BP_GetSelectedItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3164,7 +3164,7 @@ bool UListView::BP_GetSelectedItems(TArray<class UObject*>* Items) const
 
 	Params::ListView_BP_GetSelectedItems Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_GetSelectedItems"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_GetSelectedItems", SDK_PARMS_SIZE(Params::ListView_BP_GetSelectedItems, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3198,7 +3198,7 @@ bool UListView::BP_IsItemVisible(class UObject* Item) const
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "BP_IsItemVisible"))
+	if (InSDKUtils::CanCall(Func, "ListView", "BP_IsItemVisible", SDK_PARMS_SIZE(Params::ListView_BP_IsItemVisible, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3226,7 +3226,7 @@ float UListView::GetHorizontalEntrySpacing() const
 
 	Params::ListView_GetHorizontalEntrySpacing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetHorizontalEntrySpacing"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetHorizontalEntrySpacing", SDK_PARMS_SIZE(Params::ListView_GetHorizontalEntrySpacing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3257,7 +3257,7 @@ int32 UListView::GetIndexForItem(const class UObject* Item) const
 
 	Parms.Item = Item;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetIndexForItem"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetIndexForItem", SDK_PARMS_SIZE(Params::ListView_GetIndexForItem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3288,7 +3288,7 @@ class UObject* UListView::GetItemAt(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetItemAt"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetItemAt", SDK_PARMS_SIZE(Params::ListView_GetItemAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3316,7 +3316,7 @@ const TArray<class UObject*> UListView::GetListItems() const
 
 	Params::ListView_GetListItems Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetListItems"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetListItems", SDK_PARMS_SIZE(Params::ListView_GetListItems, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3344,7 +3344,7 @@ int32 UListView::GetNumItems() const
 
 	Params::ListView_GetNumItems Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetNumItems"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetNumItems", SDK_PARMS_SIZE(Params::ListView_GetNumItems, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3372,7 +3372,7 @@ struct FMargin UListView::GetScrollBarPadding() const
 
 	Params::ListView_GetScrollBarPadding Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetScrollBarPadding"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetScrollBarPadding", SDK_PARMS_SIZE(Params::ListView_GetScrollBarPadding, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3400,7 +3400,7 @@ float UListView::GetVerticalEntrySpacing() const
 
 	Params::ListView_GetVerticalEntrySpacing Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "GetVerticalEntrySpacing"))
+	if (InSDKUtils::CanCall(Func, "ListView", "GetVerticalEntrySpacing", SDK_PARMS_SIZE(Params::ListView_GetVerticalEntrySpacing, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3428,7 +3428,7 @@ bool UListView::IsRefreshPending() const
 
 	Params::ListView_IsRefreshPending Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ListView", "IsRefreshPending"))
+	if (InSDKUtils::CanCall(Func, "ListView", "IsRefreshPending", SDK_PARMS_SIZE(Params::ListView_IsRefreshPending, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3459,7 +3459,7 @@ class UUserWidgetExtension* UUserWidget::AddExtension(TSubclassOf<class UUserWid
 
 	Parms.InExtensionType = InExtensionType;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "AddExtension"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "AddExtension", SDK_PARMS_SIZE(Params::UserWidget_AddExtension, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3490,7 +3490,7 @@ bool UUserWidget::AddToPlayerScreen(int32 ZOrder)
 
 	Parms.ZOrder = ZOrder;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "AddToPlayerScreen"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "AddToPlayerScreen", SDK_PARMS_SIZE(Params::UserWidget_AddToPlayerScreen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3520,7 +3520,7 @@ void UUserWidget::AddToViewport(int32 ZOrder)
 
 	Parms.ZOrder = ZOrder;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "AddToViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "AddToViewport", SDK_PARMS_SIZE(Params::UserWidget_AddToViewport, ZOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3554,7 +3554,7 @@ void UUserWidget::BindToAnimationEvent(class UWidgetAnimation* Animation, TDeleg
 	Parms.AnimationEvent = AnimationEvent;
 	Parms.UserTag = UserTag;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "BindToAnimationEvent"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "BindToAnimationEvent", SDK_PARMS_SIZE(Params::UserWidget_BindToAnimationEvent, UserTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3584,7 +3584,7 @@ void UUserWidget::BindToAnimationFinished(class UWidgetAnimation* Animation, TDe
 	Parms.Animation = Animation;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "BindToAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "BindToAnimationFinished", SDK_PARMS_SIZE(Params::UserWidget_BindToAnimationFinished, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3614,7 +3614,7 @@ void UUserWidget::BindToAnimationStarted(class UWidgetAnimation* Animation, TDel
 	Parms.Animation = Animation;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "BindToAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "BindToAnimationStarted", SDK_PARMS_SIZE(Params::UserWidget_BindToAnimationStarted, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3636,7 +3636,7 @@ void UUserWidget::CancelLatentActions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "CancelLatentActions");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "CancelLatentActions"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "CancelLatentActions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3656,7 +3656,7 @@ void UUserWidget::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "Construct"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -3671,7 +3671,7 @@ void UUserWidget::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "Destruct"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "Destruct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -3688,7 +3688,7 @@ void UUserWidget::FlushAnimations()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "FlushAnimations");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "FlushAnimations"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "FlushAnimations", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3717,7 +3717,7 @@ bool UUserWidget::IsAnimationPlayingForward(const class UWidgetAnimation* InAnim
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "IsAnimationPlayingForward"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "IsAnimationPlayingForward", SDK_PARMS_SIZE(Params::UserWidget_IsAnimationPlayingForward, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3753,7 +3753,7 @@ void UUserWidget::ListenForInputAction(class FName ActionName, EInputEvent Event
 	Parms.bConsume = bConsume;
 	Parms.Callback = Callback;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "ListenForInputAction"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "ListenForInputAction", SDK_PARMS_SIZE(Params::UserWidget_ListenForInputAction, Callback)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3779,7 +3779,7 @@ void UUserWidget::OnAddedToFocusPath(const struct FFocusEvent& InFocusEvent)
 
 	Parms.InFocusEvent = std::move(InFocusEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAddedToFocusPath"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAddedToFocusPath", SDK_PARMS_SIZE(Params::UserWidget_OnAddedToFocusPath, InFocusEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3803,7 +3803,7 @@ struct FEventReply UUserWidget::OnAnalogValueChanged(const struct FGeometry& MyG
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InAnalogInputEvent = std::move(InAnalogInputEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAnalogValueChanged"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAnalogValueChanged", SDK_PARMS_SIZE(Params::UserWidget_OnAnalogValueChanged, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3826,7 +3826,7 @@ void UUserWidget::OnAnimationFinished(const class UWidgetAnimation* Animation)
 
 	Parms.Animation = Animation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAnimationFinished", SDK_PARMS_SIZE(Params::UserWidget_OnAnimationFinished, Animation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3852,7 +3852,7 @@ void UUserWidget::OnAnimationStarted(const class UWidgetAnimation* Animation)
 
 	Parms.Animation = Animation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnAnimationStarted", SDK_PARMS_SIZE(Params::UserWidget_OnAnimationStarted, Animation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3880,7 +3880,7 @@ void UUserWidget::OnDragCancelled(const struct FPointerEvent& PointerEvent, clas
 	Parms.PointerEvent = std::move(PointerEvent);
 	Parms.Operation = Operation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragCancelled"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragCancelled", SDK_PARMS_SIZE(Params::UserWidget_OnDragCancelled, Operation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3904,7 +3904,7 @@ void UUserWidget::OnDragDetected(const struct FGeometry& MyGeometry, const struc
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.PointerEvent = std::move(PointerEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragDetected"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragDetected", SDK_PARMS_SIZE(Params::UserWidget_OnDragDetected, Operation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3932,7 +3932,7 @@ void UUserWidget::OnDragEnter(const struct FGeometry& MyGeometry, const struct F
 	Parms.PointerEvent = std::move(PointerEvent);
 	Parms.Operation = Operation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragEnter"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragEnter", SDK_PARMS_SIZE(Params::UserWidget_OnDragEnter, Operation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3955,7 +3955,7 @@ void UUserWidget::OnDragLeave(const struct FPointerEvent& PointerEvent, class UD
 	Parms.PointerEvent = std::move(PointerEvent);
 	Parms.Operation = Operation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragLeave"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragLeave", SDK_PARMS_SIZE(Params::UserWidget_OnDragLeave, Operation)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -3981,7 +3981,7 @@ bool UUserWidget::OnDragOver(const struct FGeometry& MyGeometry, const struct FP
 	Parms.PointerEvent = std::move(PointerEvent);
 	Parms.Operation = Operation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragOver"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDragOver", SDK_PARMS_SIZE(Params::UserWidget_OnDragOver, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4009,7 +4009,7 @@ bool UUserWidget::OnDrop(const struct FGeometry& MyGeometry, const struct FPoint
 	Parms.PointerEvent = std::move(PointerEvent);
 	Parms.Operation = Operation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDrop"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnDrop", SDK_PARMS_SIZE(Params::UserWidget_OnDrop, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4032,7 +4032,7 @@ void UUserWidget::OnFocusLost(const struct FFocusEvent& InFocusEvent)
 
 	Parms.InFocusEvent = std::move(InFocusEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnFocusLost"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnFocusLost", SDK_PARMS_SIZE(Params::UserWidget_OnFocusLost, InFocusEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4056,7 +4056,7 @@ struct FEventReply UUserWidget::OnFocusReceived(const struct FGeometry& MyGeomet
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InFocusEvent = std::move(InFocusEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnFocusReceived"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnFocusReceived", SDK_PARMS_SIZE(Params::UserWidget_OnFocusReceived, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4073,7 +4073,7 @@ void UUserWidget::OnInitialized()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInitialized", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnInitialized", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -4097,7 +4097,7 @@ struct FEventReply UUserWidget::OnKeyChar(const struct FGeometry& MyGeometry, co
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InCharacterEvent = std::move(InCharacterEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnKeyChar"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnKeyChar", SDK_PARMS_SIZE(Params::UserWidget_OnKeyChar, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4123,7 +4123,7 @@ struct FEventReply UUserWidget::OnKeyDown(const struct FGeometry& MyGeometry, co
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InKeyEvent = std::move(InKeyEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnKeyDown"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnKeyDown", SDK_PARMS_SIZE(Params::UserWidget_OnKeyDown, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4149,7 +4149,7 @@ struct FEventReply UUserWidget::OnKeyUp(const struct FGeometry& MyGeometry, cons
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InKeyEvent = std::move(InKeyEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnKeyUp"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnKeyUp", SDK_PARMS_SIZE(Params::UserWidget_OnKeyUp, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4175,7 +4175,7 @@ struct FEventReply UUserWidget::OnMotionDetected(const struct FGeometry& MyGeome
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InMotionEvent = std::move(InMotionEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMotionDetected"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMotionDetected", SDK_PARMS_SIZE(Params::UserWidget_OnMotionDetected, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4201,7 +4201,7 @@ struct FEventReply UUserWidget::OnMouseButtonDoubleClick(const struct FGeometry&
 	Parms.InMyGeometry = std::move(InMyGeometry);
 	Parms.InMouseEvent = std::move(InMouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseButtonDoubleClick"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseButtonDoubleClick", SDK_PARMS_SIZE(Params::UserWidget_OnMouseButtonDoubleClick, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4227,7 +4227,7 @@ struct FEventReply UUserWidget::OnMouseButtonDown(const struct FGeometry& MyGeom
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseButtonDown"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseButtonDown", SDK_PARMS_SIZE(Params::UserWidget_OnMouseButtonDown, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4253,7 +4253,7 @@ struct FEventReply UUserWidget::OnMouseButtonUp(const struct FGeometry& MyGeomet
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseButtonUp"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseButtonUp", SDK_PARMS_SIZE(Params::UserWidget_OnMouseButtonUp, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4270,7 +4270,7 @@ void UUserWidget::OnMouseCaptureLost()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMouseCaptureLost", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseCaptureLost"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseCaptureLost", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -4293,7 +4293,7 @@ void UUserWidget::OnMouseEnter(const struct FGeometry& MyGeometry, const struct 
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseEnter"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseEnter", SDK_PARMS_SIZE(Params::UserWidget_OnMouseEnter, MouseEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4314,7 +4314,7 @@ void UUserWidget::OnMouseLeave(const struct FPointerEvent& MouseEvent)
 
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseLeave"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseLeave", SDK_PARMS_SIZE(Params::UserWidget_OnMouseLeave, MouseEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4338,7 +4338,7 @@ struct FEventReply UUserWidget::OnMouseMove(const struct FGeometry& MyGeometry, 
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseMove"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseMove", SDK_PARMS_SIZE(Params::UserWidget_OnMouseMove, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4364,7 +4364,7 @@ struct FEventReply UUserWidget::OnMouseWheel(const struct FGeometry& MyGeometry,
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseWheel"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnMouseWheel", SDK_PARMS_SIZE(Params::UserWidget_OnMouseWheel, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4390,7 +4390,7 @@ struct FEventReply UUserWidget::OnPreviewKeyDown(const struct FGeometry& MyGeome
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InKeyEvent = std::move(InKeyEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnPreviewKeyDown"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnPreviewKeyDown", SDK_PARMS_SIZE(Params::UserWidget_OnPreviewKeyDown, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4416,7 +4416,7 @@ struct FEventReply UUserWidget::OnPreviewMouseButtonDown(const struct FGeometry&
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnPreviewMouseButtonDown"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnPreviewMouseButtonDown", SDK_PARMS_SIZE(Params::UserWidget_OnPreviewMouseButtonDown, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4439,7 +4439,7 @@ void UUserWidget::OnRemovedFromFocusPath(const struct FFocusEvent& InFocusEvent)
 
 	Parms.InFocusEvent = std::move(InFocusEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnRemovedFromFocusPath"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnRemovedFromFocusPath", SDK_PARMS_SIZE(Params::UserWidget_OnRemovedFromFocusPath, InFocusEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4463,7 +4463,7 @@ struct FEventReply UUserWidget::OnTouchEnded(const struct FGeometry& MyGeometry,
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InTouchEvent = std::move(InTouchEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchEnded"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchEnded", SDK_PARMS_SIZE(Params::UserWidget_OnTouchEnded, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4489,7 +4489,7 @@ struct FEventReply UUserWidget::OnTouchFirstMove(const struct FGeometry& MyGeome
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InTouchEvent = std::move(InTouchEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchFirstMove"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchFirstMove", SDK_PARMS_SIZE(Params::UserWidget_OnTouchFirstMove, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4515,7 +4515,7 @@ struct FEventReply UUserWidget::OnTouchForceChanged(const struct FGeometry& MyGe
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InTouchEvent = std::move(InTouchEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchForceChanged"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchForceChanged", SDK_PARMS_SIZE(Params::UserWidget_OnTouchForceChanged, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4541,7 +4541,7 @@ struct FEventReply UUserWidget::OnTouchGesture(const struct FGeometry& MyGeometr
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.GestureEvent = std::move(GestureEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchGesture"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchGesture", SDK_PARMS_SIZE(Params::UserWidget_OnTouchGesture, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4567,7 +4567,7 @@ struct FEventReply UUserWidget::OnTouchMoved(const struct FGeometry& MyGeometry,
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InTouchEvent = std::move(InTouchEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchMoved"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchMoved", SDK_PARMS_SIZE(Params::UserWidget_OnTouchMoved, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4593,7 +4593,7 @@ struct FEventReply UUserWidget::OnTouchStarted(const struct FGeometry& MyGeometr
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InTouchEvent = std::move(InTouchEvent);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchStarted"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnTouchStarted", SDK_PARMS_SIZE(Params::UserWidget_OnTouchStarted, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4619,7 +4619,7 @@ float UUserWidget::PauseAnimation(const class UWidgetAnimation* InAnimation)
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PauseAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PauseAnimation", SDK_PARMS_SIZE(Params::UserWidget_PauseAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4660,7 +4660,7 @@ struct FWidgetAnimationHandle UUserWidget::PlayAnimation(class UWidgetAnimation*
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimation", SDK_PARMS_SIZE(Params::UserWidget_PlayAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4695,7 +4695,7 @@ struct FWidgetAnimationHandle UUserWidget::PlayAnimationForward(class UWidgetAni
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimationForward"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimationForward", SDK_PARMS_SIZE(Params::UserWidget_PlayAnimationForward, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4730,7 +4730,7 @@ struct FWidgetAnimationHandle UUserWidget::PlayAnimationReverse(class UWidgetAni
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimationReverse"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimationReverse", SDK_PARMS_SIZE(Params::UserWidget_PlayAnimationReverse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4773,7 +4773,7 @@ struct FWidgetAnimationHandle UUserWidget::PlayAnimationTimeRange(class UWidgetA
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimationTimeRange"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PlayAnimationTimeRange", SDK_PARMS_SIZE(Params::UserWidget_PlayAnimationTimeRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4803,7 +4803,7 @@ void UUserWidget::PlaySound(class USoundBase* SoundToPlay)
 
 	Parms.SoundToPlay = SoundToPlay;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PlaySound"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PlaySound", SDK_PARMS_SIZE(Params::UserWidget_PlaySound, SoundToPlay)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4829,7 +4829,7 @@ void UUserWidget::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "PreConstruct"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "PreConstruct", SDK_PARMS_SIZE(Params::UserWidget_PreConstruct, IsDesignTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4853,7 +4853,7 @@ float UUserWidget::QueuePauseAnimation(const class UWidgetAnimation* InAnimation
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePauseAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePauseAnimation", SDK_PARMS_SIZE(Params::UserWidget_QueuePauseAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4893,7 +4893,7 @@ void UUserWidget::QueuePlayAnimation(class UWidgetAnimation* InAnimation, float 
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimation", SDK_PARMS_SIZE(Params::UserWidget_QueuePlayAnimation, bRestoreState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4925,7 +4925,7 @@ void UUserWidget::QueuePlayAnimationForward(class UWidgetAnimation* InAnimation,
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimationForward"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimationForward", SDK_PARMS_SIZE(Params::UserWidget_QueuePlayAnimationForward, bRestoreState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4957,7 +4957,7 @@ void UUserWidget::QueuePlayAnimationReverse(class UWidgetAnimation* InAnimation,
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimationReverse"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimationReverse", SDK_PARMS_SIZE(Params::UserWidget_QueuePlayAnimationReverse, bRestoreState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4997,7 +4997,7 @@ void UUserWidget::QueuePlayAnimationTimeRange(class UWidgetAnimation* InAnimatio
 	Parms.PlaybackSpeed = PlaybackSpeed;
 	Parms.bRestoreState = bRestoreState;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimationTimeRange"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueuePlayAnimationTimeRange", SDK_PARMS_SIZE(Params::UserWidget_QueuePlayAnimationTimeRange, bRestoreState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5019,7 +5019,7 @@ void UUserWidget::QueueStopAllAnimations()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "QueueStopAllAnimations");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueueStopAllAnimations"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueueStopAllAnimations", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5047,7 +5047,7 @@ void UUserWidget::QueueStopAnimation(const class UWidgetAnimation* InAnimation)
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "QueueStopAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "QueueStopAnimation", SDK_PARMS_SIZE(Params::UserWidget_QueueStopAnimation, InAnimation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5069,7 +5069,7 @@ void UUserWidget::RegisterInputComponent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "RegisterInputComponent");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "RegisterInputComponent"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "RegisterInputComponent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5097,7 +5097,7 @@ void UUserWidget::RemoveExtension(class UUserWidgetExtension* InExtension)
 
 	Parms.InExtension = InExtension;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "RemoveExtension"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "RemoveExtension", SDK_PARMS_SIZE(Params::UserWidget_RemoveExtension, InExtension)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5125,7 +5125,7 @@ void UUserWidget::RemoveExtensions(TSubclassOf<class UUserWidgetExtension> InExt
 
 	Parms.InExtensionType = InExtensionType;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "RemoveExtensions"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "RemoveExtensions", SDK_PARMS_SIZE(Params::UserWidget_RemoveExtensions, InExtensionType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5147,7 +5147,7 @@ void UUserWidget::RemoveFromViewport()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "RemoveFromViewport");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "RemoveFromViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "RemoveFromViewport", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5175,7 +5175,7 @@ void UUserWidget::ReverseAnimation(const class UWidgetAnimation* InAnimation)
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "ReverseAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "ReverseAnimation", SDK_PARMS_SIZE(Params::UserWidget_ReverseAnimation, InAnimation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5203,7 +5203,7 @@ void UUserWidget::SetAlignmentInViewport(const struct FVector2D& Alignment)
 
 	Parms.Alignment = std::move(Alignment);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetAlignmentInViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetAlignmentInViewport", SDK_PARMS_SIZE(Params::UserWidget_SetAlignmentInViewport, Alignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5231,7 +5231,7 @@ void UUserWidget::SetAnchorsInViewport(const struct FAnchors& Anchors)
 
 	Parms.Anchors = std::move(Anchors);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetAnchorsInViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetAnchorsInViewport", SDK_PARMS_SIZE(Params::UserWidget_SetAnchorsInViewport, Anchors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5261,7 +5261,7 @@ void UUserWidget::SetAnimationCurrentTime(const class UWidgetAnimation* InAnimat
 	Parms.InAnimation = InAnimation;
 	Parms.InTime = InTime;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetAnimationCurrentTime"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetAnimationCurrentTime", SDK_PARMS_SIZE(Params::UserWidget_SetAnimationCurrentTime, InTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5289,7 +5289,7 @@ void UUserWidget::SetColorAndOpacity(const struct FLinearColor& InColorAndOpacit
 
 	Parms.InColorAndOpacity = std::move(InColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetColorAndOpacity", SDK_PARMS_SIZE(Params::UserWidget_SetColorAndOpacity, InColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5318,7 +5318,7 @@ bool UUserWidget::SetDesiredFocusWidget(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetDesiredFocusWidget"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetDesiredFocusWidget", SDK_PARMS_SIZE(Params::UserWidget_SetDesiredFocusWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5348,7 +5348,7 @@ void UUserWidget::SetDesiredSizeInViewport(const struct FVector2D& Size)
 
 	Parms.Size = std::move(Size);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetDesiredSizeInViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetDesiredSizeInViewport", SDK_PARMS_SIZE(Params::UserWidget_SetDesiredSizeInViewport, Size)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5376,7 +5376,7 @@ void UUserWidget::SetForegroundColor(const struct FSlateColor& InForegroundColor
 
 	Parms.InForegroundColor = std::move(InForegroundColor);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetForegroundColor"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetForegroundColor", SDK_PARMS_SIZE(Params::UserWidget_SetForegroundColor, InForegroundColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5404,7 +5404,7 @@ void UUserWidget::SetInputActionBlocking(bool bShouldBlock)
 
 	Parms.bShouldBlock = bShouldBlock;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetInputActionBlocking"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetInputActionBlocking", SDK_PARMS_SIZE(Params::UserWidget_SetInputActionBlocking, bShouldBlock)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5432,7 +5432,7 @@ void UUserWidget::SetInputActionPriority(int32 NewPriority)
 
 	Parms.NewPriority = NewPriority;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetInputActionPriority"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetInputActionPriority", SDK_PARMS_SIZE(Params::UserWidget_SetInputActionPriority, NewPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5462,7 +5462,7 @@ void UUserWidget::SetNumLoopsToPlay(const class UWidgetAnimation* InAnimation, i
 	Parms.InAnimation = InAnimation;
 	Parms.NumLoopsToPlay = NumLoopsToPlay;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetNumLoopsToPlay"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetNumLoopsToPlay", SDK_PARMS_SIZE(Params::UserWidget_SetNumLoopsToPlay, NumLoopsToPlay)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5490,7 +5490,7 @@ void UUserWidget::SetOwningPlayer(class APlayerController* LocalPlayerController
 
 	Parms.LocalPlayerController = LocalPlayerController;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetOwningPlayer"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetOwningPlayer", SDK_PARMS_SIZE(Params::UserWidget_SetOwningPlayer, LocalPlayerController)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5518,7 +5518,7 @@ void UUserWidget::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetPadding", SDK_PARMS_SIZE(Params::UserWidget_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5548,7 +5548,7 @@ void UUserWidget::SetPlaybackSpeed(const class UWidgetAnimation* InAnimation, fl
 	Parms.InAnimation = InAnimation;
 	Parms.PlaybackSpeed = PlaybackSpeed;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetPlaybackSpeed"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetPlaybackSpeed", SDK_PARMS_SIZE(Params::UserWidget_SetPlaybackSpeed, PlaybackSpeed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5578,7 +5578,7 @@ void UUserWidget::SetPositionInViewport(const struct FVector2D& Position, bool b
 	Parms.Position = std::move(Position);
 	Parms.bRemoveDPIScale = bRemoveDPIScale;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "SetPositionInViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "SetPositionInViewport", SDK_PARMS_SIZE(Params::UserWidget_SetPositionInViewport, bRemoveDPIScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5600,7 +5600,7 @@ void UUserWidget::StopAllAnimations()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "StopAllAnimations");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "StopAllAnimations"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "StopAllAnimations", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5628,7 +5628,7 @@ void UUserWidget::StopAnimation(const class UWidgetAnimation* InAnimation)
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "StopAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "StopAnimation", SDK_PARMS_SIZE(Params::UserWidget_StopAnimation, InAnimation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5650,7 +5650,7 @@ void UUserWidget::StopAnimationsAndLatentActions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "StopAnimationsAndLatentActions");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "StopAnimationsAndLatentActions"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "StopAnimationsAndLatentActions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5672,7 +5672,7 @@ void UUserWidget::StopListeningForAllInputActions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "StopListeningForAllInputActions");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "StopListeningForAllInputActions"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "StopListeningForAllInputActions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5702,7 +5702,7 @@ void UUserWidget::StopListeningForInputAction(class FName ActionName, EInputEven
 	Parms.ActionName = ActionName;
 	Parms.EventType = EventType;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "StopListeningForInputAction"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "StopListeningForInputAction", SDK_PARMS_SIZE(Params::UserWidget_StopListeningForInputAction, EventType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5730,7 +5730,7 @@ void UUserWidget::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InDeltaTime = InDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "Tick"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "Tick", SDK_PARMS_SIZE(Params::UserWidget_Tick, InDeltaTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5753,7 +5753,7 @@ void UUserWidget::UnbindAllFromAnimationFinished(class UWidgetAnimation* Animati
 
 	Parms.Animation = Animation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindAllFromAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindAllFromAnimationFinished", SDK_PARMS_SIZE(Params::UserWidget_UnbindAllFromAnimationFinished, Animation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5781,7 +5781,7 @@ void UUserWidget::UnbindAllFromAnimationStarted(class UWidgetAnimation* Animatio
 
 	Parms.Animation = Animation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindAllFromAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindAllFromAnimationStarted", SDK_PARMS_SIZE(Params::UserWidget_UnbindAllFromAnimationStarted, Animation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5811,7 +5811,7 @@ void UUserWidget::UnbindFromAnimationFinished(class UWidgetAnimation* Animation,
 	Parms.Animation = Animation;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindFromAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindFromAnimationFinished", SDK_PARMS_SIZE(Params::UserWidget_UnbindFromAnimationFinished, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5841,7 +5841,7 @@ void UUserWidget::UnbindFromAnimationStarted(class UWidgetAnimation* Animation, 
 	Parms.Animation = Animation;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindFromAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "UnbindFromAnimationStarted", SDK_PARMS_SIZE(Params::UserWidget_UnbindFromAnimationStarted, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5863,7 +5863,7 @@ void UUserWidget::UnregisterInputComponent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("UserWidget", "UnregisterInputComponent");
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "UnregisterInputComponent"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "UnregisterInputComponent", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5889,7 +5889,7 @@ struct FVector2D UUserWidget::GetAlignmentInViewport() const
 
 	Params::UserWidget_GetAlignmentInViewport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetAlignmentInViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetAlignmentInViewport", SDK_PARMS_SIZE(Params::UserWidget_GetAlignmentInViewport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5917,7 +5917,7 @@ struct FAnchors UUserWidget::GetAnchorsInViewport() const
 
 	Params::UserWidget_GetAnchorsInViewport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetAnchorsInViewport"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetAnchorsInViewport", SDK_PARMS_SIZE(Params::UserWidget_GetAnchorsInViewport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5948,7 +5948,7 @@ float UUserWidget::GetAnimationCurrentTime(const class UWidgetAnimation* InAnima
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetAnimationCurrentTime"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetAnimationCurrentTime", SDK_PARMS_SIZE(Params::UserWidget_GetAnimationCurrentTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5979,7 +5979,7 @@ class UUserWidgetExtension* UUserWidget::GetExtension(TSubclassOf<class UUserWid
 
 	Parms.ExtensionType = ExtensionType;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetExtension"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetExtension", SDK_PARMS_SIZE(Params::UserWidget_GetExtension, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6010,7 +6010,7 @@ TArray<class UUserWidgetExtension*> UUserWidget::GetExtensions(TSubclassOf<class
 
 	Parms.ExtensionType = ExtensionType;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetExtensions"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetExtensions", SDK_PARMS_SIZE(Params::UserWidget_GetExtensions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6038,7 +6038,7 @@ bool UUserWidget::GetIsVisible() const
 
 	Params::UserWidget_GetIsVisible Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetIsVisible"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetIsVisible", SDK_PARMS_SIZE(Params::UserWidget_GetIsVisible, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6066,7 +6066,7 @@ class APlayerCameraManager* UUserWidget::GetOwningPlayerCameraManager() const
 
 	Params::UserWidget_GetOwningPlayerCameraManager Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetOwningPlayerCameraManager"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetOwningPlayerCameraManager", SDK_PARMS_SIZE(Params::UserWidget_GetOwningPlayerCameraManager, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6094,7 +6094,7 @@ class APawn* UUserWidget::GetOwningPlayerPawn() const
 
 	Params::UserWidget_GetOwningPlayerPawn Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "GetOwningPlayerPawn"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "GetOwningPlayerPawn", SDK_PARMS_SIZE(Params::UserWidget_GetOwningPlayerPawn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6125,7 +6125,7 @@ bool UUserWidget::IsAnimationPlaying(const class UWidgetAnimation* InAnimation) 
 
 	Parms.InAnimation = InAnimation;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "IsAnimationPlaying"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "IsAnimationPlaying", SDK_PARMS_SIZE(Params::UserWidget_IsAnimationPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6153,7 +6153,7 @@ bool UUserWidget::IsAnyAnimationPlaying() const
 
 	Params::UserWidget_IsAnyAnimationPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "IsAnyAnimationPlaying"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "IsAnyAnimationPlaying", SDK_PARMS_SIZE(Params::UserWidget_IsAnyAnimationPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6179,7 +6179,7 @@ bool UUserWidget::IsInteractable() const
 
 	Params::UserWidget_IsInteractable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "IsInteractable"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "IsInteractable", SDK_PARMS_SIZE(Params::UserWidget_IsInteractable, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -6205,7 +6205,7 @@ bool UUserWidget::IsListeningForInputAction(class FName ActionName) const
 
 	Parms.ActionName = ActionName;
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "IsListeningForInputAction"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "IsListeningForInputAction", SDK_PARMS_SIZE(Params::UserWidget_IsListeningForInputAction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6233,7 +6233,7 @@ bool UUserWidget::IsPlayingAnimation() const
 
 	Params::UserWidget_IsPlayingAnimation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "IsPlayingAnimation"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "IsPlayingAnimation", SDK_PARMS_SIZE(Params::UserWidget_IsPlayingAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6261,7 +6261,7 @@ void UUserWidget::OnPaint(struct FPaintContext& Context) const
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "UserWidget", "OnPaint"))
+	if (InSDKUtils::CanCall(Func, "UserWidget", "OnPaint", SDK_PARMS_SIZE(Params::UserWidget_OnPaint, Context)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -6287,7 +6287,7 @@ class FName UWidgetAnimationHandleFunctionLibrary::GetUserTag(const struct FWidg
 
 	Parms.Target = std::move(Target);
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimationHandleFunctionLibrary", "GetUserTag"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimationHandleFunctionLibrary", "GetUserTag", SDK_PARMS_SIZE(Params::WidgetAnimationHandleFunctionLibrary_GetUserTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6319,7 +6319,7 @@ void UWidgetAnimationHandleFunctionLibrary::SetUserTag(struct FWidgetAnimationHa
 	Parms.Target = std::move(Target);
 	Parms.InUserTag = InUserTag;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimationHandleFunctionLibrary", "SetUserTag"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimationHandleFunctionLibrary", "SetUserTag", SDK_PARMS_SIZE(Params::WidgetAnimationHandleFunctionLibrary_SetUserTag, InUserTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6349,7 +6349,7 @@ void UUMGSequencePlayer::SetUserTag(class FName InUserTag)
 
 	Parms.InUserTag = InUserTag;
 
-	if (InSDKUtils::CanCall(Func, "UMGSequencePlayer", "SetUserTag"))
+	if (InSDKUtils::CanCall(Func, "UMGSequencePlayer", "SetUserTag", SDK_PARMS_SIZE(Params::UMGSequencePlayer_SetUserTag, InUserTag)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6375,7 +6375,7 @@ class FName UUMGSequencePlayer::GetUserTag() const
 
 	Params::UMGSequencePlayer_GetUserTag Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UMGSequencePlayer", "GetUserTag"))
+	if (InSDKUtils::CanCall(Func, "UMGSequencePlayer", "GetUserTag", SDK_PARMS_SIZE(Params::UMGSequencePlayer_GetUserTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6407,7 +6407,7 @@ void UWidgetAnimation::BindToAnimationFinished(class UUserWidget* Widget, TDeleg
 	Parms.Widget = Widget;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "BindToAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "BindToAnimationFinished", SDK_PARMS_SIZE(Params::WidgetAnimation_BindToAnimationFinished, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6437,7 +6437,7 @@ void UWidgetAnimation::BindToAnimationStarted(class UUserWidget* Widget, TDelega
 	Parms.Widget = Widget;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "BindToAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "BindToAnimationStarted", SDK_PARMS_SIZE(Params::WidgetAnimation_BindToAnimationStarted, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6465,7 +6465,7 @@ void UWidgetAnimation::UnbindAllFromAnimationFinished(class UUserWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindAllFromAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindAllFromAnimationFinished", SDK_PARMS_SIZE(Params::WidgetAnimation_UnbindAllFromAnimationFinished, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6493,7 +6493,7 @@ void UWidgetAnimation::UnbindAllFromAnimationStarted(class UUserWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindAllFromAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindAllFromAnimationStarted", SDK_PARMS_SIZE(Params::WidgetAnimation_UnbindAllFromAnimationStarted, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6523,7 +6523,7 @@ void UWidgetAnimation::UnbindFromAnimationFinished(class UUserWidget* Widget, TD
 	Parms.Widget = Widget;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindFromAnimationFinished"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindFromAnimationFinished", SDK_PARMS_SIZE(Params::WidgetAnimation_UnbindFromAnimationFinished, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6553,7 +6553,7 @@ void UWidgetAnimation::UnbindFromAnimationStarted(class UUserWidget* Widget, TDe
 	Parms.Widget = Widget;
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindFromAnimationStarted"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "UnbindFromAnimationStarted", SDK_PARMS_SIZE(Params::WidgetAnimation_UnbindFromAnimationStarted, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6579,7 +6579,7 @@ float UWidgetAnimation::GetEndTime() const
 
 	Params::WidgetAnimation_GetEndTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "GetEndTime"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "GetEndTime", SDK_PARMS_SIZE(Params::WidgetAnimation_GetEndTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6607,7 +6607,7 @@ float UWidgetAnimation::GetStartTime() const
 
 	Params::WidgetAnimation_GetStartTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "GetStartTime"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimation", "GetStartTime", SDK_PARMS_SIZE(Params::WidgetAnimation_GetStartTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6649,7 +6649,7 @@ class UWidgetAnimationPlayCallbackProxy* UWidgetAnimationPlayCallbackProxy::Crea
 	Parms.PlayMode = PlayMode;
 	Parms.PlaybackSpeed = PlaybackSpeed;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "CreatePlayAnimationProxyObject"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "CreatePlayAnimationProxyObject", SDK_PARMS_SIZE(Params::WidgetAnimationPlayCallbackProxy_CreatePlayAnimationProxyObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6696,7 +6696,7 @@ class UWidgetAnimationPlayCallbackProxy* UWidgetAnimationPlayCallbackProxy::Crea
 	Parms.PlayMode = PlayMode;
 	Parms.PlaybackSpeed = PlaybackSpeed;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "CreatePlayAnimationTimeRangeProxyObject"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "CreatePlayAnimationTimeRangeProxyObject", SDK_PARMS_SIZE(Params::WidgetAnimationPlayCallbackProxy_CreatePlayAnimationTimeRangeProxyObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6741,7 +6741,7 @@ class UWidgetAnimationPlayCallbackProxy* UWidgetAnimationPlayCallbackProxy::NewP
 	Parms.PlayMode = PlayMode;
 	Parms.PlaybackSpeed = PlaybackSpeed;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "NewPlayAnimationProxyObject"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "NewPlayAnimationProxyObject", SDK_PARMS_SIZE(Params::WidgetAnimationPlayCallbackProxy_NewPlayAnimationProxyObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6788,7 +6788,7 @@ class UWidgetAnimationPlayCallbackProxy* UWidgetAnimationPlayCallbackProxy::NewP
 	Parms.PlayMode = PlayMode;
 	Parms.PlaybackSpeed = PlaybackSpeed;
 
-	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "NewPlayAnimationTimeRangeProxyObject"))
+	if (InSDKUtils::CanCall(Func, "WidgetAnimationPlayCallbackProxy", "NewPlayAnimationTimeRangeProxyObject", SDK_PARMS_SIZE(Params::WidgetAnimationPlayCallbackProxy_NewPlayAnimationTimeRangeProxyObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6819,7 +6819,7 @@ bool UBoolBinding::GetValue() const
 
 	Params::BoolBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BoolBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "BoolBinding", "GetValue", SDK_PARMS_SIZE(Params::BoolBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6847,7 +6847,7 @@ struct FSlateBrush UBrushBinding::GetValue() const
 
 	Params::BrushBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BrushBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "BrushBinding", "GetValue", SDK_PARMS_SIZE(Params::BrushBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6875,7 +6875,7 @@ ECheckBoxState UCheckedStateBinding::GetValue() const
 
 	Params::CheckedStateBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CheckedStateBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "CheckedStateBinding", "GetValue", SDK_PARMS_SIZE(Params::CheckedStateBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6903,7 +6903,7 @@ struct FLinearColor UColorBinding::GetLinearValue() const
 
 	Params::ColorBinding_GetLinearValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ColorBinding", "GetLinearValue"))
+	if (InSDKUtils::CanCall(Func, "ColorBinding", "GetLinearValue", SDK_PARMS_SIZE(Params::ColorBinding_GetLinearValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6931,7 +6931,7 @@ struct FSlateColor UColorBinding::GetSlateValue() const
 
 	Params::ColorBinding_GetSlateValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ColorBinding", "GetSlateValue"))
+	if (InSDKUtils::CanCall(Func, "ColorBinding", "GetSlateValue", SDK_PARMS_SIZE(Params::ColorBinding_GetSlateValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6959,7 +6959,7 @@ float UFloatBinding::GetValue() const
 
 	Params::FloatBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "FloatBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "FloatBinding", "GetValue", SDK_PARMS_SIZE(Params::FloatBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6987,7 +6987,7 @@ int32 UInt32Binding::GetValue() const
 
 	Params::Int32Binding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Int32Binding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "Int32Binding", "GetValue", SDK_PARMS_SIZE(Params::Int32Binding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7015,7 +7015,7 @@ EMouseCursor UMouseCursorBinding::GetValue() const
 
 	Params::MouseCursorBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MouseCursorBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "MouseCursorBinding", "GetValue", SDK_PARMS_SIZE(Params::MouseCursorBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7043,7 +7043,7 @@ class FString UTextBinding::GetStringValue() const
 
 	Params::TextBinding_GetStringValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TextBinding", "GetStringValue"))
+	if (InSDKUtils::CanCall(Func, "TextBinding", "GetStringValue", SDK_PARMS_SIZE(Params::TextBinding_GetStringValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7071,7 +7071,7 @@ class FText UTextBinding::GetTextValue() const
 
 	Params::TextBinding_GetTextValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TextBinding", "GetTextValue"))
+	if (InSDKUtils::CanCall(Func, "TextBinding", "GetTextValue", SDK_PARMS_SIZE(Params::TextBinding_GetTextValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7099,7 +7099,7 @@ ESlateVisibility UVisibilityBinding::GetValue() const
 
 	Params::VisibilityBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VisibilityBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "VisibilityBinding", "GetValue", SDK_PARMS_SIZE(Params::VisibilityBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7127,7 +7127,7 @@ class UWidget* UWidgetBinding::GetValue() const
 
 	Params::WidgetBinding_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetBinding", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "WidgetBinding", "GetValue", SDK_PARMS_SIZE(Params::WidgetBinding_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7158,7 +7158,7 @@ class UAsyncTaskDownloadImage* UAsyncTaskDownloadImage::DownloadImage(const clas
 
 	Parms.URL = std::move(URL);
 
-	if (InSDKUtils::CanCall(Func, "AsyncTaskDownloadImage", "DownloadImage"))
+	if (InSDKUtils::CanCall(Func, "AsyncTaskDownloadImage", "DownloadImage", SDK_PARMS_SIZE(Params::AsyncTaskDownloadImage_DownloadImage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7191,7 +7191,7 @@ struct FGameViewportWidgetSlot UGameViewportSubsystem::SetWidgetSlotDesiredSize(
 	Parms.Slot = std::move(Slot);
 	Parms.Size = std::move(Size);
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "SetWidgetSlotDesiredSize"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "SetWidgetSlotDesiredSize", SDK_PARMS_SIZE(Params::GameViewportSubsystem_SetWidgetSlotDesiredSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7228,7 +7228,7 @@ struct FGameViewportWidgetSlot UGameViewportSubsystem::SetWidgetSlotPosition(con
 	Parms.Position = std::move(Position);
 	Parms.bRemoveDPIScale = bRemoveDPIScale;
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "SetWidgetSlotPosition"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "SetWidgetSlotPosition", SDK_PARMS_SIZE(Params::GameViewportSubsystem_SetWidgetSlotPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7261,7 +7261,7 @@ bool UGameViewportSubsystem::AddWidget(class UWidget* Widget, const struct FGame
 	Parms.Widget = Widget;
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "AddWidget"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "AddWidget", SDK_PARMS_SIZE(Params::GameViewportSubsystem_AddWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7296,7 +7296,7 @@ bool UGameViewportSubsystem::AddWidgetForPlayer(class UWidget* Widget, class ULo
 	Parms.Player = Player;
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "AddWidgetForPlayer"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "AddWidgetForPlayer", SDK_PARMS_SIZE(Params::GameViewportSubsystem_AddWidgetForPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7326,7 +7326,7 @@ void UGameViewportSubsystem::RemoveWidget(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "RemoveWidget"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "RemoveWidget", SDK_PARMS_SIZE(Params::GameViewportSubsystem_RemoveWidget, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7356,7 +7356,7 @@ void UGameViewportSubsystem::SetWidgetSlot(class UWidget* Widget, const struct F
 	Parms.Widget = Widget;
 	Parms.Slot = std::move(Slot);
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "SetWidgetSlot"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "SetWidgetSlot", SDK_PARMS_SIZE(Params::GameViewportSubsystem_SetWidgetSlot, Slot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7385,7 +7385,7 @@ struct FGameViewportWidgetSlot UGameViewportSubsystem::GetWidgetSlot(const class
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "GetWidgetSlot"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "GetWidgetSlot", SDK_PARMS_SIZE(Params::GameViewportSubsystem_GetWidgetSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7416,7 +7416,7 @@ bool UGameViewportSubsystem::IsWidgetAdded(const class UWidget* Widget) const
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "IsWidgetAdded"))
+	if (InSDKUtils::CanCall(Func, "GameViewportSubsystem", "IsWidgetAdded", SDK_PARMS_SIZE(Params::GameViewportSubsystem_IsWidgetAdded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7438,7 +7438,7 @@ void IUserListEntry::BP_OnEntryReleased()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased", 0))
 	{
 		AsUObject()->ProcessEvent(Func, nullptr);
 	}
@@ -7459,7 +7459,7 @@ void IUserListEntry::BP_OnItemExpansionChanged(bool bIsExpanded)
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged", SDK_PARMS_SIZE(Params::UserListEntry_BP_OnItemExpansionChanged, bIsExpanded)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -7480,7 +7480,7 @@ void IUserListEntry::BP_OnItemSelectionChanged(bool bIsSelected)
 
 	Parms.bIsSelected = bIsSelected;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged", SDK_PARMS_SIZE(Params::UserListEntry_BP_OnItemSelectionChanged, bIsSelected)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -7504,7 +7504,7 @@ class UListViewBase* UUserListEntryLibrary::GetOwningListView(TScriptInterface<c
 
 	Parms.UserListEntry = UserListEntry;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntryLibrary", "GetOwningListView"))
+	if (InSDKUtils::CanCall(Func, "UserListEntryLibrary", "GetOwningListView", SDK_PARMS_SIZE(Params::UserListEntryLibrary_GetOwningListView, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7535,7 +7535,7 @@ bool UUserListEntryLibrary::IsListItemExpanded(TScriptInterface<class IUserListE
 
 	Parms.UserListEntry = UserListEntry;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntryLibrary", "IsListItemExpanded"))
+	if (InSDKUtils::CanCall(Func, "UserListEntryLibrary", "IsListItemExpanded", SDK_PARMS_SIZE(Params::UserListEntryLibrary_IsListItemExpanded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7566,7 +7566,7 @@ bool UUserListEntryLibrary::IsListItemSelected(TScriptInterface<class IUserListE
 
 	Parms.UserListEntry = UserListEntry;
 
-	if (InSDKUtils::CanCall(Func, "UserListEntryLibrary", "IsListItemSelected"))
+	if (InSDKUtils::CanCall(Func, "UserListEntryLibrary", "IsListItemSelected", SDK_PARMS_SIZE(Params::UserListEntryLibrary_IsListItemSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7594,7 +7594,7 @@ void IUserObjectListEntry::OnListItemObjectSet(class UObject* ListItemObject)
 
 	Parms.ListItemObject = ListItemObject;
 
-	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet", SDK_PARMS_SIZE(Params::UserObjectListEntry_OnListItemObjectSet, ListItemObject)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -7618,7 +7618,7 @@ class UObject* UUserObjectListEntryLibrary::GetListItemObject(TScriptInterface<c
 
 	Parms.UserObjectListEntry = UserObjectListEntry;
 
-	if (InSDKUtils::CanCall(Func, "UserObjectListEntryLibrary", "GetListItemObject"))
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntryLibrary", "GetListItemObject", SDK_PARMS_SIZE(Params::UserObjectListEntryLibrary_GetListItemObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7648,7 +7648,7 @@ void UBackgroundBlur::SetApplyAlphaToBlur(bool bInApplyAlphaToBlur)
 
 	Parms.bInApplyAlphaToBlur = bInApplyAlphaToBlur;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetApplyAlphaToBlur"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetApplyAlphaToBlur", SDK_PARMS_SIZE(Params::BackgroundBlur_SetApplyAlphaToBlur, bInApplyAlphaToBlur)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7676,7 +7676,7 @@ void UBackgroundBlur::SetBlurRadius(int32 InBlurRadius)
 
 	Parms.InBlurRadius = InBlurRadius;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetBlurRadius"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetBlurRadius", SDK_PARMS_SIZE(Params::BackgroundBlur_SetBlurRadius, InBlurRadius)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7704,7 +7704,7 @@ void UBackgroundBlur::SetBlurStrength(float InStrength)
 
 	Parms.InStrength = InStrength;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetBlurStrength"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetBlurStrength", SDK_PARMS_SIZE(Params::BackgroundBlur_SetBlurStrength, InStrength)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7732,7 +7732,7 @@ void UBackgroundBlur::SetCornerRadius(const struct FVector4& InCornerRadius)
 
 	Parms.InCornerRadius = std::move(InCornerRadius);
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetCornerRadius"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetCornerRadius", SDK_PARMS_SIZE(Params::BackgroundBlur_SetCornerRadius, InCornerRadius)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7760,7 +7760,7 @@ void UBackgroundBlur::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAl
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::BackgroundBlur_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7788,7 +7788,7 @@ void UBackgroundBlur::SetLowQualityFallbackBrush(const struct FSlateBrush& InBru
 
 	Parms.InBrush = std::move(InBrush);
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetLowQualityFallbackBrush"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetLowQualityFallbackBrush", SDK_PARMS_SIZE(Params::BackgroundBlur_SetLowQualityFallbackBrush, InBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7816,7 +7816,7 @@ void UBackgroundBlur::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetPadding", SDK_PARMS_SIZE(Params::BackgroundBlur_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7844,7 +7844,7 @@ void UBackgroundBlur::SetVerticalAlignment(EVerticalAlignment InVerticalAlignmen
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlur", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::BackgroundBlur_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7872,7 +7872,7 @@ void UBackgroundBlurSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizont
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlurSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlurSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::BackgroundBlurSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7900,7 +7900,7 @@ void UBackgroundBlurSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlurSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlurSlot", "SetPadding", SDK_PARMS_SIZE(Params::BackgroundBlurSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7928,7 +7928,7 @@ void UBackgroundBlurSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlig
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "BackgroundBlurSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "BackgroundBlurSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::BackgroundBlurSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7954,7 +7954,7 @@ class UMaterialInstanceDynamic* UBorder::GetDynamicMaterial()
 
 	Params::Border_GetDynamicMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Border", "GetDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "Border", "GetDynamicMaterial", SDK_PARMS_SIZE(Params::Border_GetDynamicMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7984,7 +7984,7 @@ void UBorder::SetBrush(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetBrush"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetBrush", SDK_PARMS_SIZE(Params::Border_SetBrush, InBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8012,7 +8012,7 @@ void UBorder::SetBrushColor(const struct FLinearColor& InBrushColor)
 
 	Parms.InBrushColor = std::move(InBrushColor);
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetBrushColor"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetBrushColor", SDK_PARMS_SIZE(Params::Border_SetBrushColor, InBrushColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8040,7 +8040,7 @@ void UBorder::SetBrushFromAsset(class USlateBrushAsset* Asset)
 
 	Parms.Asset = Asset;
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetBrushFromAsset"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetBrushFromAsset", SDK_PARMS_SIZE(Params::Border_SetBrushFromAsset, Asset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8068,7 +8068,7 @@ void UBorder::SetBrushFromMaterial(class UMaterialInterface* Material)
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetBrushFromMaterial"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetBrushFromMaterial", SDK_PARMS_SIZE(Params::Border_SetBrushFromMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8096,7 +8096,7 @@ void UBorder::SetBrushFromTexture(class UTexture2D* Texture)
 
 	Parms.Texture = Texture;
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetBrushFromTexture"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetBrushFromTexture", SDK_PARMS_SIZE(Params::Border_SetBrushFromTexture, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8124,7 +8124,7 @@ void UBorder::SetContentColorAndOpacity(const struct FLinearColor& InContentColo
 
 	Parms.InContentColorAndOpacity = std::move(InContentColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetContentColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetContentColorAndOpacity", SDK_PARMS_SIZE(Params::Border_SetContentColorAndOpacity, InContentColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8152,7 +8152,7 @@ void UBorder::SetDesiredSizeScale(const struct FVector2D& InScale)
 
 	Parms.InScale = std::move(InScale);
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetDesiredSizeScale"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetDesiredSizeScale", SDK_PARMS_SIZE(Params::Border_SetDesiredSizeScale, InScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8180,7 +8180,7 @@ void UBorder::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlignment)
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::Border_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8208,7 +8208,7 @@ void UBorder::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetPadding", SDK_PARMS_SIZE(Params::Border_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8236,7 +8236,7 @@ void UBorder::SetShowEffectWhenDisabled(bool bInShowEffectWhenDisabled)
 
 	Parms.bInShowEffectWhenDisabled = bInShowEffectWhenDisabled;
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetShowEffectWhenDisabled"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetShowEffectWhenDisabled", SDK_PARMS_SIZE(Params::Border_SetShowEffectWhenDisabled, bInShowEffectWhenDisabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8264,7 +8264,7 @@ void UBorder::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "Border", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "Border", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::Border_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8292,7 +8292,7 @@ void UBorderSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlignm
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "BorderSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "BorderSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::BorderSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8320,7 +8320,7 @@ void UBorderSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "BorderSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "BorderSlot", "SetPadding", SDK_PARMS_SIZE(Params::BorderSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8348,7 +8348,7 @@ void UBorderSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "BorderSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "BorderSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::BorderSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8376,7 +8376,7 @@ void UCanvasPanelSlot::SetAlignment(const struct FVector2D& InAlignment)
 
 	Parms.InAlignment = std::move(InAlignment);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetAlignment"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetAlignment", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetAlignment, InAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8404,7 +8404,7 @@ void UCanvasPanelSlot::SetAnchors(const struct FAnchors& InAnchors)
 
 	Parms.InAnchors = std::move(InAnchors);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetAnchors"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetAnchors", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetAnchors, InAnchors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8432,7 +8432,7 @@ void UCanvasPanelSlot::SetAutoSize(bool InbAutoSize)
 
 	Parms.InbAutoSize = InbAutoSize;
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetAutoSize"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetAutoSize", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetAutoSize, InbAutoSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8460,7 +8460,7 @@ void UCanvasPanelSlot::SetLayout(const struct FAnchorData& InLayoutData)
 
 	Parms.InLayoutData = std::move(InLayoutData);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetLayout"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetLayout", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetLayout, InLayoutData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8488,7 +8488,7 @@ void UCanvasPanelSlot::SetMaximum(const struct FVector2D& InMaximumAnchors)
 
 	Parms.InMaximumAnchors = std::move(InMaximumAnchors);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetMaximum"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetMaximum", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetMaximum, InMaximumAnchors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8516,7 +8516,7 @@ void UCanvasPanelSlot::SetMinimum(const struct FVector2D& InMinimumAnchors)
 
 	Parms.InMinimumAnchors = std::move(InMinimumAnchors);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetMinimum"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetMinimum", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetMinimum, InMinimumAnchors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8544,7 +8544,7 @@ void UCanvasPanelSlot::SetOffsets(const struct FMargin& InOffset)
 
 	Parms.InOffset = std::move(InOffset);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetOffsets"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetOffsets", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetOffsets, InOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8572,7 +8572,7 @@ void UCanvasPanelSlot::SetPosition(const struct FVector2D& InPosition)
 
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetPosition"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetPosition", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetPosition, InPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8600,7 +8600,7 @@ void UCanvasPanelSlot::SetSize(const struct FVector2D& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetSize"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetSize", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetSize, InSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8628,7 +8628,7 @@ void UCanvasPanelSlot::SetZOrder(int32 InZOrder)
 
 	Parms.InZOrder = InZOrder;
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetZOrder"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "SetZOrder", SDK_PARMS_SIZE(Params::CanvasPanelSlot_SetZOrder, InZOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8654,7 +8654,7 @@ struct FVector2D UCanvasPanelSlot::GetAlignment() const
 
 	Params::CanvasPanelSlot_GetAlignment Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetAlignment"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetAlignment", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetAlignment, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8682,7 +8682,7 @@ struct FAnchors UCanvasPanelSlot::GetAnchors() const
 
 	Params::CanvasPanelSlot_GetAnchors Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetAnchors"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetAnchors", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetAnchors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8710,7 +8710,7 @@ bool UCanvasPanelSlot::GetAutoSize() const
 
 	Params::CanvasPanelSlot_GetAutoSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetAutoSize"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetAutoSize", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetAutoSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8738,7 +8738,7 @@ struct FAnchorData UCanvasPanelSlot::GetLayout() const
 
 	Params::CanvasPanelSlot_GetLayout Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetLayout"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetLayout", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetLayout, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8766,7 +8766,7 @@ struct FMargin UCanvasPanelSlot::GetOffsets() const
 
 	Params::CanvasPanelSlot_GetOffsets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetOffsets"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetOffsets", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetOffsets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8794,7 +8794,7 @@ struct FVector2D UCanvasPanelSlot::GetPosition() const
 
 	Params::CanvasPanelSlot_GetPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetPosition"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetPosition", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8822,7 +8822,7 @@ struct FVector2D UCanvasPanelSlot::GetSize() const
 
 	Params::CanvasPanelSlot_GetSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetSize"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetSize", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8850,7 +8850,7 @@ int32 UCanvasPanelSlot::GetZOrder() const
 
 	Params::CanvasPanelSlot_GetZOrder Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetZOrder"))
+	if (InSDKUtils::CanCall(Func, "CanvasPanelSlot", "GetZOrder", SDK_PARMS_SIZE(Params::CanvasPanelSlot_GetZOrder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8880,7 +8880,7 @@ void UCheckBox::SetCheckedState(ECheckBoxState InCheckedState)
 
 	Parms.InCheckedState = InCheckedState;
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "SetCheckedState"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "SetCheckedState", SDK_PARMS_SIZE(Params::CheckBox_SetCheckedState, InCheckedState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8908,7 +8908,7 @@ void UCheckBox::SetClickMethod(EButtonClickMethod InClickMethod)
 
 	Parms.InClickMethod = InClickMethod;
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "SetClickMethod"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "SetClickMethod", SDK_PARMS_SIZE(Params::CheckBox_SetClickMethod, InClickMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8936,7 +8936,7 @@ void UCheckBox::SetIsChecked(bool InIsChecked)
 
 	Parms.InIsChecked = InIsChecked;
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "SetIsChecked"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "SetIsChecked", SDK_PARMS_SIZE(Params::CheckBox_SetIsChecked, InIsChecked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8964,7 +8964,7 @@ void UCheckBox::SetPressMethod(EButtonPressMethod InPressMethod)
 
 	Parms.InPressMethod = InPressMethod;
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "SetPressMethod"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "SetPressMethod", SDK_PARMS_SIZE(Params::CheckBox_SetPressMethod, InPressMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8992,7 +8992,7 @@ void UCheckBox::SetTouchMethod(EButtonTouchMethod InTouchMethod)
 
 	Parms.InTouchMethod = InTouchMethod;
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "SetTouchMethod"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "SetTouchMethod", SDK_PARMS_SIZE(Params::CheckBox_SetTouchMethod, InTouchMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9018,7 +9018,7 @@ ECheckBoxState UCheckBox::GetCheckedState() const
 
 	Params::CheckBox_GetCheckedState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "GetCheckedState"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "GetCheckedState", SDK_PARMS_SIZE(Params::CheckBox_GetCheckedState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9046,7 +9046,7 @@ bool UCheckBox::IsChecked() const
 
 	Params::CheckBox_IsChecked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "IsChecked"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "IsChecked", SDK_PARMS_SIZE(Params::CheckBox_IsChecked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9074,7 +9074,7 @@ bool UCheckBox::IsPressed() const
 
 	Params::CheckBox_IsPressed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CheckBox", "IsPressed"))
+	if (InSDKUtils::CanCall(Func, "CheckBox", "IsPressed", SDK_PARMS_SIZE(Params::CheckBox_IsPressed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9104,7 +9104,7 @@ void UCircularThrobber::SetNumberOfPieces(int32 InNumberOfPieces)
 
 	Parms.InNumberOfPieces = InNumberOfPieces;
 
-	if (InSDKUtils::CanCall(Func, "CircularThrobber", "SetNumberOfPieces"))
+	if (InSDKUtils::CanCall(Func, "CircularThrobber", "SetNumberOfPieces", SDK_PARMS_SIZE(Params::CircularThrobber_SetNumberOfPieces, InNumberOfPieces)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9132,7 +9132,7 @@ void UCircularThrobber::SetPeriod(float InPeriod)
 
 	Parms.InPeriod = InPeriod;
 
-	if (InSDKUtils::CanCall(Func, "CircularThrobber", "SetPeriod"))
+	if (InSDKUtils::CanCall(Func, "CircularThrobber", "SetPeriod", SDK_PARMS_SIZE(Params::CircularThrobber_SetPeriod, InPeriod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9160,7 +9160,7 @@ void UCircularThrobber::SetRadius(float InRadius)
 
 	Parms.InRadius = InRadius;
 
-	if (InSDKUtils::CanCall(Func, "CircularThrobber", "SetRadius"))
+	if (InSDKUtils::CanCall(Func, "CircularThrobber", "SetRadius", SDK_PARMS_SIZE(Params::CircularThrobber_SetRadius, InRadius)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9188,7 +9188,7 @@ void UComboBoxKey::AddOption(class FName Option)
 
 	Parms.Option = Option;
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "AddOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "AddOption", SDK_PARMS_SIZE(Params::ComboBoxKey_AddOption, Option)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9210,7 +9210,7 @@ void UComboBoxKey::ClearOptions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComboBoxKey", "ClearOptions");
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "ClearOptions"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "ClearOptions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9232,7 +9232,7 @@ void UComboBoxKey::ClearSelection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComboBoxKey", "ClearSelection");
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "ClearSelection"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "ClearSelection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9261,7 +9261,7 @@ bool UComboBoxKey::RemoveOption(class FName Option)
 
 	Parms.Option = Option;
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "RemoveOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "RemoveOption", SDK_PARMS_SIZE(Params::ComboBoxKey_RemoveOption, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9291,7 +9291,7 @@ void UComboBoxKey::SetSelectedOption(class FName Option)
 
 	Parms.Option = Option;
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "SetSelectedOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "SetSelectedOption", SDK_PARMS_SIZE(Params::ComboBoxKey_SetSelectedOption, Option)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9317,7 +9317,7 @@ class FName UComboBoxKey::GetSelectedOption() const
 
 	Params::ComboBoxKey_GetSelectedOption Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "GetSelectedOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "GetSelectedOption", SDK_PARMS_SIZE(Params::ComboBoxKey_GetSelectedOption, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9345,7 +9345,7 @@ bool UComboBoxKey::IsOpen() const
 
 	Params::ComboBoxKey_IsOpen Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "IsOpen"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxKey", "IsOpen", SDK_PARMS_SIZE(Params::ComboBoxKey_IsOpen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9375,7 +9375,7 @@ void UComboBoxString::AddOption(const class FString& Option)
 
 	Parms.Option = std::move(Option);
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "AddOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "AddOption", SDK_PARMS_SIZE(Params::ComboBoxString_AddOption, Option)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9397,7 +9397,7 @@ void UComboBoxString::ClearOptions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComboBoxString", "ClearOptions");
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "ClearOptions"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "ClearOptions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9419,7 +9419,7 @@ void UComboBoxString::ClearSelection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComboBoxString", "ClearSelection");
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "ClearSelection"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "ClearSelection", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9441,7 +9441,7 @@ void UComboBoxString::RefreshOptions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComboBoxString", "RefreshOptions");
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "RefreshOptions"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "RefreshOptions", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9470,7 +9470,7 @@ bool UComboBoxString::RemoveOption(const class FString& Option)
 
 	Parms.Option = std::move(Option);
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "RemoveOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "RemoveOption", SDK_PARMS_SIZE(Params::ComboBoxString_RemoveOption, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9500,7 +9500,7 @@ void UComboBoxString::SetSelectedIndex(const int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "SetSelectedIndex"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "SetSelectedIndex", SDK_PARMS_SIZE(Params::ComboBoxString_SetSelectedIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9528,7 +9528,7 @@ void UComboBoxString::SetSelectedOption(const class FString& Option)
 
 	Parms.Option = std::move(Option);
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "SetSelectedOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "SetSelectedOption", SDK_PARMS_SIZE(Params::ComboBoxString_SetSelectedOption, Option)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9557,7 +9557,7 @@ int32 UComboBoxString::FindOptionIndex(const class FString& Option) const
 
 	Parms.Option = std::move(Option);
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "FindOptionIndex"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "FindOptionIndex", SDK_PARMS_SIZE(Params::ComboBoxString_FindOptionIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9588,7 +9588,7 @@ class FString UComboBoxString::GetOptionAtIndex(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetOptionAtIndex"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetOptionAtIndex", SDK_PARMS_SIZE(Params::ComboBoxString_GetOptionAtIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9616,7 +9616,7 @@ int32 UComboBoxString::GetOptionCount() const
 
 	Params::ComboBoxString_GetOptionCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetOptionCount"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetOptionCount", SDK_PARMS_SIZE(Params::ComboBoxString_GetOptionCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9644,7 +9644,7 @@ int32 UComboBoxString::GetSelectedIndex() const
 
 	Params::ComboBoxString_GetSelectedIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetSelectedIndex"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetSelectedIndex", SDK_PARMS_SIZE(Params::ComboBoxString_GetSelectedIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9672,7 +9672,7 @@ class FString UComboBoxString::GetSelectedOption() const
 
 	Params::ComboBoxString_GetSelectedOption Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetSelectedOption"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "GetSelectedOption", SDK_PARMS_SIZE(Params::ComboBoxString_GetSelectedOption, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9700,7 +9700,7 @@ bool UComboBoxString::IsOpen() const
 
 	Params::ComboBoxString_IsOpen Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ComboBoxString", "IsOpen"))
+	if (InSDKUtils::CanCall(Func, "ComboBoxString", "IsOpen", SDK_PARMS_SIZE(Params::ComboBoxString_IsOpen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9730,7 +9730,7 @@ void UDynamicEntryBoxBase::SetEntrySpacing(const struct FVector2D& InEntrySpacin
 
 	Parms.InEntrySpacing = std::move(InEntrySpacing);
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "SetEntrySpacing"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "SetEntrySpacing", SDK_PARMS_SIZE(Params::DynamicEntryBoxBase_SetEntrySpacing, InEntrySpacing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9758,7 +9758,7 @@ void UDynamicEntryBoxBase::SetRadialSettings(const struct FRadialBoxSettings& In
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "SetRadialSettings"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "SetRadialSettings", SDK_PARMS_SIZE(Params::DynamicEntryBoxBase_SetRadialSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9784,7 +9784,7 @@ const TArray<class UUserWidget*> UDynamicEntryBoxBase::GetAllEntries() const
 
 	Params::DynamicEntryBoxBase_GetAllEntries Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "GetAllEntries"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "GetAllEntries", SDK_PARMS_SIZE(Params::DynamicEntryBoxBase_GetAllEntries, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9812,7 +9812,7 @@ int32 UDynamicEntryBoxBase::GetNumEntries() const
 
 	Params::DynamicEntryBoxBase_GetNumEntries Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "GetNumEntries"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBoxBase", "GetNumEntries", SDK_PARMS_SIZE(Params::DynamicEntryBoxBase_GetNumEntries, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9840,7 +9840,7 @@ class UUserWidget* UDynamicEntryBox::BP_CreateEntry()
 
 	Params::DynamicEntryBox_BP_CreateEntry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "BP_CreateEntry"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "BP_CreateEntry", SDK_PARMS_SIZE(Params::DynamicEntryBox_BP_CreateEntry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9871,7 +9871,7 @@ class UUserWidget* UDynamicEntryBox::BP_CreateEntryOfClass(TSubclassOf<class UUs
 
 	Parms.EntryClass = EntryClass;
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "BP_CreateEntryOfClass"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "BP_CreateEntryOfClass", SDK_PARMS_SIZE(Params::DynamicEntryBox_BP_CreateEntryOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9901,7 +9901,7 @@ void UDynamicEntryBox::RemoveEntry(class UUserWidget* EntryWidget)
 
 	Parms.EntryWidget = EntryWidget;
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "RemoveEntry"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "RemoveEntry", SDK_PARMS_SIZE(Params::DynamicEntryBox_RemoveEntry, EntryWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9929,7 +9929,7 @@ void UDynamicEntryBox::Reset(bool bDeleteWidgets)
 
 	Parms.bDeleteWidgets = bDeleteWidgets;
 
-	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "Reset"))
+	if (InSDKUtils::CanCall(Func, "DynamicEntryBox", "Reset", SDK_PARMS_SIZE(Params::DynamicEntryBox_Reset, bDeleteWidgets)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9957,7 +9957,7 @@ void UEditableText::SetFont(const struct FSlateFontInfo& InFontInfo)
 
 	Parms.InFontInfo = std::move(InFontInfo);
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetFont"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetFont", SDK_PARMS_SIZE(Params::EditableText_SetFont, InFontInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9985,7 +9985,7 @@ void UEditableText::SetFontMaterial(class UMaterialInterface* InMaterial)
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetFontMaterial"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetFontMaterial", SDK_PARMS_SIZE(Params::EditableText_SetFontMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10013,7 +10013,7 @@ void UEditableText::SetFontOutlineMaterial(class UMaterialInterface* InMaterial)
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetFontOutlineMaterial"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetFontOutlineMaterial", SDK_PARMS_SIZE(Params::EditableText_SetFontOutlineMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10041,7 +10041,7 @@ void UEditableText::SetHintText(const class FText& InHintText)
 
 	Parms.InHintText = std::move(InHintText);
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetHintText"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetHintText", SDK_PARMS_SIZE(Params::EditableText_SetHintText, InHintText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10069,7 +10069,7 @@ void UEditableText::SetIsPassword(bool InbIsPassword)
 
 	Parms.InbIsPassword = InbIsPassword;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetIsPassword"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetIsPassword", SDK_PARMS_SIZE(Params::EditableText_SetIsPassword, InbIsPassword)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10097,7 +10097,7 @@ void UEditableText::SetIsReadOnly(bool InbIsReadyOnly)
 
 	Parms.InbIsReadyOnly = InbIsReadyOnly;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetIsReadOnly"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetIsReadOnly", SDK_PARMS_SIZE(Params::EditableText_SetIsReadOnly, InbIsReadyOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10125,7 +10125,7 @@ void UEditableText::SetJustification(ETextJustify InJustification)
 
 	Parms.InJustification = InJustification;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetJustification"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetJustification", SDK_PARMS_SIZE(Params::EditableText_SetJustification, InJustification)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10153,7 +10153,7 @@ void UEditableText::SetMinimumDesiredWidth(float InMinDesiredWidth)
 
 	Parms.InMinDesiredWidth = InMinDesiredWidth;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetMinimumDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetMinimumDesiredWidth", SDK_PARMS_SIZE(Params::EditableText_SetMinimumDesiredWidth, InMinDesiredWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10181,7 +10181,7 @@ void UEditableText::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetText"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetText", SDK_PARMS_SIZE(Params::EditableText_SetText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10209,7 +10209,7 @@ void UEditableText::SetTextOverflowPolicy(ETextOverflowPolicy InOverflowPolicy)
 
 	Parms.InOverflowPolicy = InOverflowPolicy;
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "SetTextOverflowPolicy"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "SetTextOverflowPolicy", SDK_PARMS_SIZE(Params::EditableText_SetTextOverflowPolicy, InOverflowPolicy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10235,7 +10235,7 @@ const struct FSlateFontInfo UEditableText::GetFont() const
 
 	Params::EditableText_GetFont Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "GetFont"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "GetFont", SDK_PARMS_SIZE(Params::EditableText_GetFont, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10263,7 +10263,7 @@ class FText UEditableText::GetHintText() const
 
 	Params::EditableText_GetHintText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "GetHintText"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "GetHintText", SDK_PARMS_SIZE(Params::EditableText_GetHintText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10291,7 +10291,7 @@ ETextJustify UEditableText::GetJustification() const
 
 	Params::EditableText_GetJustification Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "GetJustification"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "GetJustification", SDK_PARMS_SIZE(Params::EditableText_GetJustification, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10319,7 +10319,7 @@ class FText UEditableText::GetText() const
 
 	Params::EditableText_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EditableText", "GetText"))
+	if (InSDKUtils::CanCall(Func, "EditableText", "GetText", SDK_PARMS_SIZE(Params::EditableText_GetText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10343,7 +10343,7 @@ void UEditableTextBox::ClearError()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EditableTextBox", "ClearError");
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "ClearError"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "ClearError", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10371,7 +10371,7 @@ void UEditableTextBox::SetError(const class FText& InError)
 
 	Parms.InError = std::move(InError);
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetError"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetError", SDK_PARMS_SIZE(Params::EditableTextBox_SetError, InError)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10399,7 +10399,7 @@ void UEditableTextBox::SetForegroundColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetForegroundColor"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetForegroundColor", SDK_PARMS_SIZE(Params::EditableTextBox_SetForegroundColor, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10427,7 +10427,7 @@ void UEditableTextBox::SetHintText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetHintText"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetHintText", SDK_PARMS_SIZE(Params::EditableTextBox_SetHintText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10455,7 +10455,7 @@ void UEditableTextBox::SetIsPassword(bool bIsPassword)
 
 	Parms.bIsPassword = bIsPassword;
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetIsPassword"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetIsPassword", SDK_PARMS_SIZE(Params::EditableTextBox_SetIsPassword, bIsPassword)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10483,7 +10483,7 @@ void UEditableTextBox::SetIsReadOnly(bool bReadOnly)
 
 	Parms.bReadOnly = bReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetIsReadOnly"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetIsReadOnly", SDK_PARMS_SIZE(Params::EditableTextBox_SetIsReadOnly, bReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10511,7 +10511,7 @@ void UEditableTextBox::SetJustification(ETextJustify InJustification)
 
 	Parms.InJustification = InJustification;
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetJustification"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetJustification", SDK_PARMS_SIZE(Params::EditableTextBox_SetJustification, InJustification)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10539,7 +10539,7 @@ void UEditableTextBox::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetText"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetText", SDK_PARMS_SIZE(Params::EditableTextBox_SetText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10567,7 +10567,7 @@ void UEditableTextBox::SetTextOverflowPolicy(ETextOverflowPolicy InOverflowPolic
 
 	Parms.InOverflowPolicy = InOverflowPolicy;
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetTextOverflowPolicy"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "SetTextOverflowPolicy", SDK_PARMS_SIZE(Params::EditableTextBox_SetTextOverflowPolicy, InOverflowPolicy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10593,7 +10593,7 @@ class FText UEditableTextBox::GetText() const
 
 	Params::EditableTextBox_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "GetText"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "GetText", SDK_PARMS_SIZE(Params::EditableTextBox_GetText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10621,7 +10621,7 @@ bool UEditableTextBox::HasError() const
 
 	Params::EditableTextBox_HasError Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EditableTextBox", "HasError"))
+	if (InSDKUtils::CanCall(Func, "EditableTextBox", "HasError", SDK_PARMS_SIZE(Params::EditableTextBox_HasError, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10651,7 +10651,7 @@ void UExpandableArea::SetIsExpanded(bool IsExpanded)
 
 	Parms.IsExpanded = IsExpanded;
 
-	if (InSDKUtils::CanCall(Func, "ExpandableArea", "SetIsExpanded"))
+	if (InSDKUtils::CanCall(Func, "ExpandableArea", "SetIsExpanded", SDK_PARMS_SIZE(Params::ExpandableArea_SetIsExpanded, IsExpanded)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10679,7 +10679,7 @@ void UExpandableArea::SetIsExpanded_Animated(bool IsExpanded)
 
 	Parms.IsExpanded = IsExpanded;
 
-	if (InSDKUtils::CanCall(Func, "ExpandableArea", "SetIsExpanded_Animated"))
+	if (InSDKUtils::CanCall(Func, "ExpandableArea", "SetIsExpanded_Animated", SDK_PARMS_SIZE(Params::ExpandableArea_SetIsExpanded_Animated, IsExpanded)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10705,7 +10705,7 @@ bool UExpandableArea::GetIsExpanded() const
 
 	Params::ExpandableArea_GetIsExpanded Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ExpandableArea", "GetIsExpanded"))
+	if (InSDKUtils::CanCall(Func, "ExpandableArea", "GetIsExpanded", SDK_PARMS_SIZE(Params::ExpandableArea_GetIsExpanded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10740,7 +10740,7 @@ class UGridSlot* UGridPanel::AddChildToGrid(class UWidget* Content, int32 InRow,
 	Parms.InRow = InRow;
 	Parms.InColumn = InColumn;
 
-	if (InSDKUtils::CanCall(Func, "GridPanel", "AddChildToGrid"))
+	if (InSDKUtils::CanCall(Func, "GridPanel", "AddChildToGrid", SDK_PARMS_SIZE(Params::GridPanel_AddChildToGrid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10772,7 +10772,7 @@ void UGridPanel::SetColumnFill(int32 ColumnIndex, float Coefficient)
 	Parms.ColumnIndex = ColumnIndex;
 	Parms.Coefficient = Coefficient;
 
-	if (InSDKUtils::CanCall(Func, "GridPanel", "SetColumnFill"))
+	if (InSDKUtils::CanCall(Func, "GridPanel", "SetColumnFill", SDK_PARMS_SIZE(Params::GridPanel_SetColumnFill, Coefficient)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10802,7 +10802,7 @@ void UGridPanel::SetRowFill(int32 RowIndex, float Coefficient)
 	Parms.RowIndex = RowIndex;
 	Parms.Coefficient = Coefficient;
 
-	if (InSDKUtils::CanCall(Func, "GridPanel", "SetRowFill"))
+	if (InSDKUtils::CanCall(Func, "GridPanel", "SetRowFill", SDK_PARMS_SIZE(Params::GridPanel_SetRowFill, Coefficient)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10830,7 +10830,7 @@ void UGridSlot::SetColumn(int32 InColumn)
 
 	Parms.InColumn = InColumn;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetColumn"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetColumn", SDK_PARMS_SIZE(Params::GridSlot_SetColumn, InColumn)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10858,7 +10858,7 @@ void UGridSlot::SetColumnSpan(int32 InColumnSpan)
 
 	Parms.InColumnSpan = InColumnSpan;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetColumnSpan"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetColumnSpan", SDK_PARMS_SIZE(Params::GridSlot_SetColumnSpan, InColumnSpan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10886,7 +10886,7 @@ void UGridSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlignmen
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::GridSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10914,7 +10914,7 @@ void UGridSlot::SetLayer(int32 InLayer)
 
 	Parms.InLayer = InLayer;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetLayer"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetLayer", SDK_PARMS_SIZE(Params::GridSlot_SetLayer, InLayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10942,7 +10942,7 @@ void UGridSlot::SetNudge(const struct FVector2D& InNudge)
 
 	Parms.InNudge = std::move(InNudge);
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetNudge"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetNudge", SDK_PARMS_SIZE(Params::GridSlot_SetNudge, InNudge)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10970,7 +10970,7 @@ void UGridSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetPadding", SDK_PARMS_SIZE(Params::GridSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10998,7 +10998,7 @@ void UGridSlot::SetRow(int32 InRow)
 
 	Parms.InRow = InRow;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetRow"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetRow", SDK_PARMS_SIZE(Params::GridSlot_SetRow, InRow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11026,7 +11026,7 @@ void UGridSlot::SetRowSpan(int32 InRowSpan)
 
 	Parms.InRowSpan = InRowSpan;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetRowSpan"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetRowSpan", SDK_PARMS_SIZE(Params::GridSlot_SetRowSpan, InRowSpan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11054,7 +11054,7 @@ void UGridSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "GridSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "GridSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::GridSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11083,7 +11083,7 @@ class UHorizontalBoxSlot* UHorizontalBox::AddChildToHorizontalBox(class UWidget*
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "HorizontalBox", "AddChildToHorizontalBox"))
+	if (InSDKUtils::CanCall(Func, "HorizontalBox", "AddChildToHorizontalBox", SDK_PARMS_SIZE(Params::HorizontalBox_AddChildToHorizontalBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11113,7 +11113,7 @@ void UHorizontalBoxSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizonta
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::HorizontalBoxSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11141,7 +11141,7 @@ void UHorizontalBoxSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetPadding", SDK_PARMS_SIZE(Params::HorizontalBoxSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11169,7 +11169,7 @@ void UHorizontalBoxSlot::SetSize(const struct FSlateChildSize& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetSize"))
+	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetSize", SDK_PARMS_SIZE(Params::HorizontalBoxSlot_SetSize, InSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11197,7 +11197,7 @@ void UHorizontalBoxSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlign
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "HorizontalBoxSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::HorizontalBoxSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11223,7 +11223,7 @@ class UMaterialInstanceDynamic* UImage::GetDynamicMaterial()
 
 	Params::Image_GetDynamicMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Image", "GetDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "Image", "GetDynamicMaterial", SDK_PARMS_SIZE(Params::Image_GetDynamicMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11253,7 +11253,7 @@ void UImage::SetBrush(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrush"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrush", SDK_PARMS_SIZE(Params::Image_SetBrush, InBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11281,7 +11281,7 @@ void UImage::SetBrushFromAsset(class USlateBrushAsset* Asset)
 
 	Parms.Asset = Asset;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromAsset"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromAsset", SDK_PARMS_SIZE(Params::Image_SetBrushFromAsset, Asset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11311,7 +11311,7 @@ void UImage::SetBrushFromAtlasInterface(TScriptInterface<class ISlateTextureAtla
 	Parms.AtlasRegion = AtlasRegion;
 	Parms.bMatchSize = bMatchSize;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromAtlasInterface"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromAtlasInterface", SDK_PARMS_SIZE(Params::Image_SetBrushFromAtlasInterface, bMatchSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11339,7 +11339,7 @@ void UImage::SetBrushFromMaterial(class UMaterialInterface* Material)
 
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromMaterial"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromMaterial", SDK_PARMS_SIZE(Params::Image_SetBrushFromMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11367,7 +11367,7 @@ void UImage::SetBrushFromSoftMaterial(TSoftObjectPtr<class UMaterialInterface> S
 
 	Parms.SoftMaterial = SoftMaterial;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromSoftMaterial"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromSoftMaterial", SDK_PARMS_SIZE(Params::Image_SetBrushFromSoftMaterial, SoftMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11397,7 +11397,7 @@ void UImage::SetBrushFromSoftTexture(TSoftObjectPtr<class UTexture2D> SoftTextur
 	Parms.SoftTexture = SoftTexture;
 	Parms.bMatchSize = bMatchSize;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromSoftTexture"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromSoftTexture", SDK_PARMS_SIZE(Params::Image_SetBrushFromSoftTexture, bMatchSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11427,7 +11427,7 @@ void UImage::SetBrushFromTexture(class UTexture2D* Texture, bool bMatchSize)
 	Parms.Texture = Texture;
 	Parms.bMatchSize = bMatchSize;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromTexture"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromTexture", SDK_PARMS_SIZE(Params::Image_SetBrushFromTexture, bMatchSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11457,7 +11457,7 @@ void UImage::SetBrushFromTextureDynamic(class UTexture2DDynamic* Texture, bool b
 	Parms.Texture = Texture;
 	Parms.bMatchSize = bMatchSize;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromTextureDynamic"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushFromTextureDynamic", SDK_PARMS_SIZE(Params::Image_SetBrushFromTextureDynamic, bMatchSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11485,7 +11485,7 @@ void UImage::SetBrushResourceObject(class UObject* ResourceObject)
 
 	Parms.ResourceObject = ResourceObject;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushResourceObject"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushResourceObject", SDK_PARMS_SIZE(Params::Image_SetBrushResourceObject, ResourceObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11513,7 +11513,7 @@ void UImage::SetBrushTintColor(const struct FSlateColor& TintColor)
 
 	Parms.TintColor = std::move(TintColor);
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetBrushTintColor"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetBrushTintColor", SDK_PARMS_SIZE(Params::Image_SetBrushTintColor, TintColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11541,7 +11541,7 @@ void UImage::SetColorAndOpacity(const struct FLinearColor& InColorAndOpacity)
 
 	Parms.InColorAndOpacity = std::move(InColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetColorAndOpacity", SDK_PARMS_SIZE(Params::Image_SetColorAndOpacity, InColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11569,7 +11569,7 @@ void UImage::SetDesiredSizeOverride(const struct FVector2D& DesiredSize)
 
 	Parms.DesiredSize = std::move(DesiredSize);
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetDesiredSizeOverride"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetDesiredSizeOverride", SDK_PARMS_SIZE(Params::Image_SetDesiredSizeOverride, DesiredSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11597,7 +11597,7 @@ void UImage::SetOpacity(float InOpacity)
 
 	Parms.InOpacity = InOpacity;
 
-	if (InSDKUtils::CanCall(Func, "Image", "SetOpacity"))
+	if (InSDKUtils::CanCall(Func, "Image", "SetOpacity", SDK_PARMS_SIZE(Params::Image_SetOpacity, InOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11625,7 +11625,7 @@ void UInputKeySelector::SetAllowGamepadKeys(bool bInAllowGamepadKeys)
 
 	Parms.bInAllowGamepadKeys = bInAllowGamepadKeys;
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetAllowGamepadKeys"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetAllowGamepadKeys", SDK_PARMS_SIZE(Params::InputKeySelector_SetAllowGamepadKeys, bInAllowGamepadKeys)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11653,7 +11653,7 @@ void UInputKeySelector::SetAllowModifierKeys(bool bInAllowModifierKeys)
 
 	Parms.bInAllowModifierKeys = bInAllowModifierKeys;
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetAllowModifierKeys"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetAllowModifierKeys", SDK_PARMS_SIZE(Params::InputKeySelector_SetAllowModifierKeys, bInAllowModifierKeys)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11681,7 +11681,7 @@ void UInputKeySelector::SetEscapeKeys(const TArray<struct FKey>& InKeys)
 
 	Parms.InKeys = std::move(InKeys);
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetEscapeKeys"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetEscapeKeys", SDK_PARMS_SIZE(Params::InputKeySelector_SetEscapeKeys, InKeys)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11709,7 +11709,7 @@ void UInputKeySelector::SetKeySelectionText(const class FText& InKeySelectionTex
 
 	Parms.InKeySelectionText = std::move(InKeySelectionText);
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetKeySelectionText"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetKeySelectionText", SDK_PARMS_SIZE(Params::InputKeySelector_SetKeySelectionText, InKeySelectionText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11737,7 +11737,7 @@ void UInputKeySelector::SetNoKeySpecifiedText(const class FText& InNoKeySpecifie
 
 	Parms.InNoKeySpecifiedText = std::move(InNoKeySpecifiedText);
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetNoKeySpecifiedText"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetNoKeySpecifiedText", SDK_PARMS_SIZE(Params::InputKeySelector_SetNoKeySpecifiedText, InNoKeySpecifiedText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11765,7 +11765,7 @@ void UInputKeySelector::SetSelectedKey(const struct FInputChord& InSelectedKey)
 
 	Parms.InSelectedKey = std::move(InSelectedKey);
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetSelectedKey"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetSelectedKey", SDK_PARMS_SIZE(Params::InputKeySelector_SetSelectedKey, InSelectedKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11793,7 +11793,7 @@ void UInputKeySelector::SetTextBlockVisibility(const ESlateVisibility InVisibili
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetTextBlockVisibility"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "SetTextBlockVisibility", SDK_PARMS_SIZE(Params::InputKeySelector_SetTextBlockVisibility, InVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11819,7 +11819,7 @@ bool UInputKeySelector::GetIsSelectingKey() const
 
 	Params::InputKeySelector_GetIsSelectingKey Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InputKeySelector", "GetIsSelectingKey"))
+	if (InSDKUtils::CanCall(Func, "InputKeySelector", "GetIsSelectingKey", SDK_PARMS_SIZE(Params::InputKeySelector_GetIsSelectingKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11843,7 +11843,7 @@ void UInvalidationBox::InvalidateCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InvalidationBox", "InvalidateCache");
 
-	if (InSDKUtils::CanCall(Func, "InvalidationBox", "InvalidateCache"))
+	if (InSDKUtils::CanCall(Func, "InvalidationBox", "InvalidateCache", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11871,7 +11871,7 @@ void UInvalidationBox::SetCanCache(bool CanCache)
 
 	Parms.CanCache = CanCache;
 
-	if (InSDKUtils::CanCall(Func, "InvalidationBox", "SetCanCache"))
+	if (InSDKUtils::CanCall(Func, "InvalidationBox", "SetCanCache", SDK_PARMS_SIZE(Params::InvalidationBox_SetCanCache, CanCache)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11897,7 +11897,7 @@ bool UInvalidationBox::GetCanCache() const
 
 	Params::InvalidationBox_GetCanCache Parms{};
 
-	if (InSDKUtils::CanCall(Func, "InvalidationBox", "GetCanCache"))
+	if (InSDKUtils::CanCall(Func, "InvalidationBox", "GetCanCache", SDK_PARMS_SIZE(Params::InvalidationBox_GetCanCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11921,7 +11921,7 @@ void UMenuAnchor::Close()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MenuAnchor", "Close");
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "Close"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "Close", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11949,7 +11949,7 @@ void UMenuAnchor::FitInWindow(bool bFit)
 
 	Parms.bFit = bFit;
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "FitInWindow"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "FitInWindow", SDK_PARMS_SIZE(Params::MenuAnchor_FitInWindow, bFit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11977,7 +11977,7 @@ void UMenuAnchor::Open(bool bFocusMenu)
 
 	Parms.bFocusMenu = bFocusMenu;
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "Open"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "Open", SDK_PARMS_SIZE(Params::MenuAnchor_Open, bFocusMenu)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12005,7 +12005,7 @@ void UMenuAnchor::SetPlacement(EMenuPlacement InPlacement)
 
 	Parms.InPlacement = InPlacement;
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "SetPlacement"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "SetPlacement", SDK_PARMS_SIZE(Params::MenuAnchor_SetPlacement, InPlacement)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12033,7 +12033,7 @@ void UMenuAnchor::ToggleOpen(bool bFocusOnOpen)
 
 	Parms.bFocusOnOpen = bFocusOnOpen;
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "ToggleOpen"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "ToggleOpen", SDK_PARMS_SIZE(Params::MenuAnchor_ToggleOpen, bFocusOnOpen)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12059,7 +12059,7 @@ struct FVector2D UMenuAnchor::GetMenuPosition() const
 
 	Params::MenuAnchor_GetMenuPosition Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "GetMenuPosition"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "GetMenuPosition", SDK_PARMS_SIZE(Params::MenuAnchor_GetMenuPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12087,7 +12087,7 @@ bool UMenuAnchor::HasOpenSubMenus() const
 
 	Params::MenuAnchor_HasOpenSubMenus Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "HasOpenSubMenus"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "HasOpenSubMenus", SDK_PARMS_SIZE(Params::MenuAnchor_HasOpenSubMenus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12115,7 +12115,7 @@ bool UMenuAnchor::IsOpen() const
 
 	Params::MenuAnchor_IsOpen Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "IsOpen"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "IsOpen", SDK_PARMS_SIZE(Params::MenuAnchor_IsOpen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12143,7 +12143,7 @@ bool UMenuAnchor::ShouldOpenDueToClick() const
 
 	Params::MenuAnchor_ShouldOpenDueToClick Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MenuAnchor", "ShouldOpenDueToClick"))
+	if (InSDKUtils::CanCall(Func, "MenuAnchor", "ShouldOpenDueToClick", SDK_PARMS_SIZE(Params::MenuAnchor_ShouldOpenDueToClick, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12173,7 +12173,7 @@ void UTextLayoutWidget::SetJustification(ETextJustify InJustification)
 
 	Parms.InJustification = InJustification;
 
-	if (InSDKUtils::CanCall(Func, "TextLayoutWidget", "SetJustification"))
+	if (InSDKUtils::CanCall(Func, "TextLayoutWidget", "SetJustification", SDK_PARMS_SIZE(Params::TextLayoutWidget_SetJustification, InJustification)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12201,7 +12201,7 @@ void UMultiLineEditableText::SetFont(const struct FSlateFontInfo& InFontInfo)
 
 	Parms.InFontInfo = std::move(InFontInfo);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetFont"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetFont", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetFont, InFontInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12229,7 +12229,7 @@ void UMultiLineEditableText::SetFontMaterial(class UMaterialInterface* InMateria
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetFontMaterial"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetFontMaterial", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetFontMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12257,7 +12257,7 @@ void UMultiLineEditableText::SetFontOutlineMaterial(class UMaterialInterface* In
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetFontOutlineMaterial"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetFontOutlineMaterial", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetFontOutlineMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12285,7 +12285,7 @@ void UMultiLineEditableText::SetHintText(const class FText& InHintText)
 
 	Parms.InHintText = std::move(InHintText);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetHintText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetHintText", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetHintText, InHintText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12313,7 +12313,7 @@ void UMultiLineEditableText::SetIsReadOnly(bool bReadOnly)
 
 	Parms.bReadOnly = bReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetIsReadOnly"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetIsReadOnly", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetIsReadOnly, bReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12341,7 +12341,7 @@ void UMultiLineEditableText::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetText", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12369,7 +12369,7 @@ void UMultiLineEditableText::SetWidgetStyle(const struct FTextBlockStyle& InWidg
 
 	Parms.InWidgetStyle = std::move(InWidgetStyle);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetWidgetStyle"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "SetWidgetStyle", SDK_PARMS_SIZE(Params::MultiLineEditableText_SetWidgetStyle, InWidgetStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12395,7 +12395,7 @@ const struct FSlateFontInfo UMultiLineEditableText::GetFont() const
 
 	Params::MultiLineEditableText_GetFont Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "GetFont"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "GetFont", SDK_PARMS_SIZE(Params::MultiLineEditableText_GetFont, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12423,7 +12423,7 @@ class FText UMultiLineEditableText::GetHintText() const
 
 	Params::MultiLineEditableText_GetHintText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "GetHintText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "GetHintText", SDK_PARMS_SIZE(Params::MultiLineEditableText_GetHintText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12451,7 +12451,7 @@ class FText UMultiLineEditableText::GetText() const
 
 	Params::MultiLineEditableText_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "GetText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableText", "GetText", SDK_PARMS_SIZE(Params::MultiLineEditableText_GetText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12481,7 +12481,7 @@ void UMultiLineEditableTextBox::SetError(const class FText& InError)
 
 	Parms.InError = std::move(InError);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetError"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetError", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_SetError, InError)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12509,7 +12509,7 @@ void UMultiLineEditableTextBox::SetForegroundColor(const struct FLinearColor& Co
 
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetForegroundColor"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetForegroundColor", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_SetForegroundColor, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12537,7 +12537,7 @@ void UMultiLineEditableTextBox::SetHintText(const class FText& InHintText)
 
 	Parms.InHintText = std::move(InHintText);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetHintText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetHintText", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_SetHintText, InHintText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12565,7 +12565,7 @@ void UMultiLineEditableTextBox::SetIsReadOnly(bool bReadOnly)
 
 	Parms.bReadOnly = bReadOnly;
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetIsReadOnly"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetIsReadOnly", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_SetIsReadOnly, bReadOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12593,7 +12593,7 @@ void UMultiLineEditableTextBox::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetText", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_SetText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12621,7 +12621,7 @@ void UMultiLineEditableTextBox::SetTextStyle(const struct FTextBlockStyle& InTex
 
 	Parms.InTextStyle = std::move(InTextStyle);
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetTextStyle"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "SetTextStyle", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_SetTextStyle, InTextStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12647,7 +12647,7 @@ class FText UMultiLineEditableTextBox::GetHintText() const
 
 	Params::MultiLineEditableTextBox_GetHintText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "GetHintText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "GetHintText", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_GetHintText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12675,7 +12675,7 @@ class FText UMultiLineEditableTextBox::GetText() const
 
 	Params::MultiLineEditableTextBox_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "GetText"))
+	if (InSDKUtils::CanCall(Func, "MultiLineEditableTextBox", "GetText", SDK_PARMS_SIZE(Params::MultiLineEditableTextBox_GetText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12706,7 +12706,7 @@ class UOverlaySlot* UOverlay::AddChildToOverlay(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "Overlay", "AddChildToOverlay"))
+	if (InSDKUtils::CanCall(Func, "Overlay", "AddChildToOverlay", SDK_PARMS_SIZE(Params::Overlay_AddChildToOverlay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12739,7 +12739,7 @@ bool UOverlay::ReplaceOverlayChildAt(int32 Index_0, class UWidget* Content)
 	Parms.Index_0 = Index_0;
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "Overlay", "ReplaceOverlayChildAt"))
+	if (InSDKUtils::CanCall(Func, "Overlay", "ReplaceOverlayChildAt", SDK_PARMS_SIZE(Params::Overlay_ReplaceOverlayChildAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12769,7 +12769,7 @@ void UOverlaySlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlign
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "OverlaySlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "OverlaySlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::OverlaySlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12797,7 +12797,7 @@ void UOverlaySlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "OverlaySlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "OverlaySlot", "SetPadding", SDK_PARMS_SIZE(Params::OverlaySlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12825,7 +12825,7 @@ void UOverlaySlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "OverlaySlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "OverlaySlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::OverlaySlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12853,7 +12853,7 @@ void UProgressBar::SetFillColorAndOpacity(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "ProgressBar", "SetFillColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "ProgressBar", "SetFillColorAndOpacity", SDK_PARMS_SIZE(Params::ProgressBar_SetFillColorAndOpacity, InColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12881,7 +12881,7 @@ void UProgressBar::SetIsMarquee(bool InbIsMarquee)
 
 	Parms.InbIsMarquee = InbIsMarquee;
 
-	if (InSDKUtils::CanCall(Func, "ProgressBar", "SetIsMarquee"))
+	if (InSDKUtils::CanCall(Func, "ProgressBar", "SetIsMarquee", SDK_PARMS_SIZE(Params::ProgressBar_SetIsMarquee, InbIsMarquee)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12909,7 +12909,7 @@ void UProgressBar::SetPercent(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	if (InSDKUtils::CanCall(Func, "ProgressBar", "SetPercent"))
+	if (InSDKUtils::CanCall(Func, "ProgressBar", "SetPercent", SDK_PARMS_SIZE(Params::ProgressBar_SetPercent, InPercent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12931,7 +12931,7 @@ void URetainerBox::RequestRender()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RetainerBox", "RequestRender");
 
-	if (InSDKUtils::CanCall(Func, "RetainerBox", "RequestRender"))
+	if (InSDKUtils::CanCall(Func, "RetainerBox", "RequestRender", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12959,7 +12959,7 @@ void URetainerBox::SetEffectMaterial(class UMaterialInterface* EffectMaterial_0)
 
 	Parms.EffectMaterial_0 = EffectMaterial_0;
 
-	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetEffectMaterial"))
+	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetEffectMaterial", SDK_PARMS_SIZE(Params::RetainerBox_SetEffectMaterial, EffectMaterial_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12989,7 +12989,7 @@ void URetainerBox::SetRenderingPhase(int32 RenderPhase, int32 TotalPhases)
 	Parms.RenderPhase = RenderPhase;
 	Parms.TotalPhases = TotalPhases;
 
-	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetRenderingPhase"))
+	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetRenderingPhase", SDK_PARMS_SIZE(Params::RetainerBox_SetRenderingPhase, TotalPhases)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13017,7 +13017,7 @@ void URetainerBox::SetRetainRendering(bool bInRetainRendering)
 
 	Parms.bInRetainRendering = bInRetainRendering;
 
-	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetRetainRendering"))
+	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetRetainRendering", SDK_PARMS_SIZE(Params::RetainerBox_SetRetainRendering, bInRetainRendering)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13045,7 +13045,7 @@ void URetainerBox::SetTextureParameter(class FName TextureParameter_0)
 
 	Parms.TextureParameter_0 = TextureParameter_0;
 
-	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetTextureParameter"))
+	if (InSDKUtils::CanCall(Func, "RetainerBox", "SetTextureParameter", SDK_PARMS_SIZE(Params::RetainerBox_SetTextureParameter, TextureParameter_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13071,7 +13071,7 @@ class UMaterialInstanceDynamic* URetainerBox::GetEffectMaterial() const
 
 	Params::RetainerBox_GetEffectMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RetainerBox", "GetEffectMaterial"))
+	if (InSDKUtils::CanCall(Func, "RetainerBox", "GetEffectMaterial", SDK_PARMS_SIZE(Params::RetainerBox_GetEffectMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13095,7 +13095,7 @@ void URichTextBlock::ClearAllDefaultStyleOverrides()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RichTextBlock", "ClearAllDefaultStyleOverrides");
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "ClearAllDefaultStyleOverrides"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "ClearAllDefaultStyleOverrides", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13124,7 +13124,7 @@ class URichTextBlockDecorator* URichTextBlock::GetDecoratorByClass(TSubclassOf<c
 
 	Parms.DecoratorClass = DecoratorClass;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetDecoratorByClass"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetDecoratorByClass", SDK_PARMS_SIZE(Params::RichTextBlock_GetDecoratorByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13152,7 +13152,7 @@ class UMaterialInstanceDynamic* URichTextBlock::GetDefaultDynamicMaterial()
 
 	Params::RichTextBlock_GetDefaultDynamicMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetDefaultDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetDefaultDynamicMaterial", SDK_PARMS_SIZE(Params::RichTextBlock_GetDefaultDynamicMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13176,7 +13176,7 @@ void URichTextBlock::RefreshTextLayout()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RichTextBlock", "RefreshTextLayout");
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "RefreshTextLayout"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "RefreshTextLayout", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13204,7 +13204,7 @@ void URichTextBlock::SetAutoWrapText(bool InAutoTextWrap)
 
 	Parms.InAutoTextWrap = InAutoTextWrap;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetAutoWrapText"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetAutoWrapText", SDK_PARMS_SIZE(Params::RichTextBlock_SetAutoWrapText, InAutoTextWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13232,7 +13232,7 @@ void URichTextBlock::SetDecorators(const TArray<TSubclassOf<class URichTextBlock
 
 	Parms.InDecoratorClasses = std::move(InDecoratorClasses);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDecorators"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDecorators", SDK_PARMS_SIZE(Params::RichTextBlock_SetDecorators, InDecoratorClasses)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13260,7 +13260,7 @@ void URichTextBlock::SetDefaultColorAndOpacity(const struct FSlateColor& InColor
 
 	Parms.InColorAndOpacity = std::move(InColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultColorAndOpacity", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultColorAndOpacity, InColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13288,7 +13288,7 @@ void URichTextBlock::SetDefaultFont(const struct FSlateFontInfo& InFontInfo)
 
 	Parms.InFontInfo = std::move(InFontInfo);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultFont"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultFont", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultFont, InFontInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13316,7 +13316,7 @@ void URichTextBlock::SetDefaultMaterial(class UMaterialInterface* InMaterial)
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultMaterial"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultMaterial", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13344,7 +13344,7 @@ void URichTextBlock::SetDefaultShadowColorAndOpacity(const struct FLinearColor& 
 
 	Parms.InShadowColorAndOpacity = std::move(InShadowColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultShadowColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultShadowColorAndOpacity", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultShadowColorAndOpacity, InShadowColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13372,7 +13372,7 @@ void URichTextBlock::SetDefaultShadowOffset(const struct FVector2D& InShadowOffs
 
 	Parms.InShadowOffset = std::move(InShadowOffset);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultShadowOffset"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultShadowOffset", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultShadowOffset, InShadowOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13400,7 +13400,7 @@ void URichTextBlock::SetDefaultStrikeBrush(const struct FSlateBrush& InStrikeBru
 
 	Parms.InStrikeBrush = std::move(InStrikeBrush);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultStrikeBrush"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultStrikeBrush", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultStrikeBrush, InStrikeBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13428,7 +13428,7 @@ void URichTextBlock::SetDefaultTextStyle(const struct FTextBlockStyle& InDefault
 
 	Parms.InDefaultTextStyle = std::move(InDefaultTextStyle);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultTextStyle"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetDefaultTextStyle", SDK_PARMS_SIZE(Params::RichTextBlock_SetDefaultTextStyle, InDefaultTextStyle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13456,7 +13456,7 @@ void URichTextBlock::SetMinDesiredWidth(float InMinDesiredWidth)
 
 	Parms.InMinDesiredWidth = InMinDesiredWidth;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetMinDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetMinDesiredWidth", SDK_PARMS_SIZE(Params::RichTextBlock_SetMinDesiredWidth, InMinDesiredWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13484,7 +13484,7 @@ void URichTextBlock::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetText"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetText", SDK_PARMS_SIZE(Params::RichTextBlock_SetText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13512,7 +13512,7 @@ void URichTextBlock::SetTextOverflowPolicy(ETextOverflowPolicy InOverflowPolicy)
 
 	Parms.InOverflowPolicy = InOverflowPolicy;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetTextOverflowPolicy"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetTextOverflowPolicy", SDK_PARMS_SIZE(Params::RichTextBlock_SetTextOverflowPolicy, InOverflowPolicy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13540,7 +13540,7 @@ void URichTextBlock::SetTextStyleSet(class UDataTable* NewTextStyleSet)
 
 	Parms.NewTextStyleSet = NewTextStyleSet;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetTextStyleSet"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetTextStyleSet", SDK_PARMS_SIZE(Params::RichTextBlock_SetTextStyleSet, NewTextStyleSet)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13568,7 +13568,7 @@ void URichTextBlock::SetTextTransformPolicy(ETextTransformPolicy InTransformPoli
 
 	Parms.InTransformPolicy = InTransformPolicy;
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetTextTransformPolicy"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "SetTextTransformPolicy", SDK_PARMS_SIZE(Params::RichTextBlock_SetTextTransformPolicy, InTransformPolicy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13594,7 +13594,7 @@ class FText URichTextBlock::GetText() const
 
 	Params::RichTextBlock_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetText"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetText", SDK_PARMS_SIZE(Params::RichTextBlock_GetText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13622,7 +13622,7 @@ class UDataTable* URichTextBlock::GetTextStyleSet() const
 
 	Params::RichTextBlock_GetTextStyleSet Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetTextStyleSet"))
+	if (InSDKUtils::CanCall(Func, "RichTextBlock", "GetTextStyleSet", SDK_PARMS_SIZE(Params::RichTextBlock_GetTextStyleSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13658,7 +13658,7 @@ void USafeZone::SetSidesToPad(bool InPadLeft, bool InPadRight, bool InPadTop, bo
 	Parms.InPadTop = InPadTop;
 	Parms.InPadBottom = InPadBottom;
 
-	if (InSDKUtils::CanCall(Func, "SafeZone", "SetSidesToPad"))
+	if (InSDKUtils::CanCall(Func, "SafeZone", "SetSidesToPad", SDK_PARMS_SIZE(Params::SafeZone_SetSidesToPad, InPadBottom)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13686,7 +13686,7 @@ void UScaleBox::SetIgnoreInheritedScale(bool bInIgnoreInheritedScale)
 
 	Parms.bInIgnoreInheritedScale = bInIgnoreInheritedScale;
 
-	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetIgnoreInheritedScale"))
+	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetIgnoreInheritedScale", SDK_PARMS_SIZE(Params::ScaleBox_SetIgnoreInheritedScale, bInIgnoreInheritedScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13714,7 +13714,7 @@ void UScaleBox::SetStretch(EStretch InStretch)
 
 	Parms.InStretch = InStretch;
 
-	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetStretch"))
+	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetStretch", SDK_PARMS_SIZE(Params::ScaleBox_SetStretch, InStretch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13742,7 +13742,7 @@ void UScaleBox::SetStretchDirection(EStretchDirection InStretchDirection)
 
 	Parms.InStretchDirection = InStretchDirection;
 
-	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetStretchDirection"))
+	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetStretchDirection", SDK_PARMS_SIZE(Params::ScaleBox_SetStretchDirection, InStretchDirection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13770,7 +13770,7 @@ void UScaleBox::SetUserSpecifiedScale(float InUserSpecifiedScale)
 
 	Parms.InUserSpecifiedScale = InUserSpecifiedScale;
 
-	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetUserSpecifiedScale"))
+	if (InSDKUtils::CanCall(Func, "ScaleBox", "SetUserSpecifiedScale", SDK_PARMS_SIZE(Params::ScaleBox_SetUserSpecifiedScale, InUserSpecifiedScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13798,7 +13798,7 @@ void UScaleBoxSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlig
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ScaleBoxSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "ScaleBoxSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::ScaleBoxSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13826,7 +13826,7 @@ void UScaleBoxSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "ScaleBoxSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "ScaleBoxSlot", "SetPadding", SDK_PARMS_SIZE(Params::ScaleBoxSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13854,7 +13854,7 @@ void UScaleBoxSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ScaleBoxSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "ScaleBoxSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::ScaleBoxSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13884,7 +13884,7 @@ void UScrollBar::SetState(float InOffsetFraction, float InThumbSizeFraction)
 	Parms.InOffsetFraction = InOffsetFraction;
 	Parms.InThumbSizeFraction = InThumbSizeFraction;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBar", "SetState"))
+	if (InSDKUtils::CanCall(Func, "ScrollBar", "SetState", SDK_PARMS_SIZE(Params::ScrollBar_SetState, InThumbSizeFraction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13906,7 +13906,7 @@ void UScrollBox::EndInertialScrolling()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ScrollBox", "EndInertialScrolling");
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "EndInertialScrolling"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "EndInertialScrolling", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13928,7 +13928,7 @@ void UScrollBox::ScrollToEnd()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ScrollBox", "ScrollToEnd");
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "ScrollToEnd"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "ScrollToEnd", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13950,7 +13950,7 @@ void UScrollBox::ScrollToStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ScrollBox", "ScrollToStart");
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "ScrollToStart"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "ScrollToStart", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -13984,7 +13984,7 @@ void UScrollBox::ScrollWidgetIntoView(class UWidget* WidgetToFind, bool AnimateS
 	Parms.ScrollDestination = ScrollDestination;
 	Parms.Padding = Padding;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "ScrollWidgetIntoView"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "ScrollWidgetIntoView", SDK_PARMS_SIZE(Params::ScrollBox_ScrollWidgetIntoView, Padding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14012,7 +14012,7 @@ void UScrollBox::SetAllowOverscroll(bool NewAllowOverscroll)
 
 	Parms.NewAllowOverscroll = NewAllowOverscroll;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAllowOverscroll"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAllowOverscroll", SDK_PARMS_SIZE(Params::ScrollBox_SetAllowOverscroll, NewAllowOverscroll)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14040,7 +14040,7 @@ void UScrollBox::SetAlwaysShowScrollbar(bool NewAlwaysShowScrollbar)
 
 	Parms.NewAlwaysShowScrollbar = NewAlwaysShowScrollbar;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAlwaysShowScrollbar"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAlwaysShowScrollbar", SDK_PARMS_SIZE(Params::ScrollBox_SetAlwaysShowScrollbar, NewAlwaysShowScrollbar)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14068,7 +14068,7 @@ void UScrollBox::SetAnalogMouseWheelKey(const struct FKey& InMouseWheelKey)
 
 	Parms.InMouseWheelKey = std::move(InMouseWheelKey);
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAnalogMouseWheelKey"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAnalogMouseWheelKey", SDK_PARMS_SIZE(Params::ScrollBox_SetAnalogMouseWheelKey, InMouseWheelKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14096,7 +14096,7 @@ void UScrollBox::SetAnimateWheelScrolling(bool bShouldAnimateWheelScrolling)
 
 	Parms.bShouldAnimateWheelScrolling = bShouldAnimateWheelScrolling;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAnimateWheelScrolling"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetAnimateWheelScrolling", SDK_PARMS_SIZE(Params::ScrollBox_SetAnimateWheelScrolling, bShouldAnimateWheelScrolling)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14124,7 +14124,7 @@ void UScrollBox::SetConsumeMouseWheel(EConsumeMouseWheel NewConsumeMouseWheel)
 
 	Parms.NewConsumeMouseWheel = NewConsumeMouseWheel;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetConsumeMouseWheel"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetConsumeMouseWheel", SDK_PARMS_SIZE(Params::ScrollBox_SetConsumeMouseWheel, NewConsumeMouseWheel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14152,7 +14152,7 @@ void UScrollBox::SetConsumePointerInput(bool bInConsumePointerInput)
 
 	Parms.bInConsumePointerInput = bInConsumePointerInput;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetConsumePointerInput"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetConsumePointerInput", SDK_PARMS_SIZE(Params::ScrollBox_SetConsumePointerInput, bInConsumePointerInput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14180,7 +14180,7 @@ void UScrollBox::SetIsFocusable(bool bInIsFocusable)
 
 	Parms.bInIsFocusable = bInIsFocusable;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetIsFocusable"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetIsFocusable", SDK_PARMS_SIZE(Params::ScrollBox_SetIsFocusable, bInIsFocusable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14208,7 +14208,7 @@ void UScrollBox::SetIsTouchScrollingEnabled(bool bInEnableTouchScrolling)
 
 	Parms.bInEnableTouchScrolling = bInEnableTouchScrolling;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetIsTouchScrollingEnabled"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetIsTouchScrollingEnabled", SDK_PARMS_SIZE(Params::ScrollBox_SetIsTouchScrollingEnabled, bInEnableTouchScrolling)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14236,7 +14236,7 @@ void UScrollBox::SetNavigationDestination(const EDescendantScrollDestination New
 
 	Parms.NewNavigationDestination = NewNavigationDestination;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetNavigationDestination"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetNavigationDestination", SDK_PARMS_SIZE(Params::ScrollBox_SetNavigationDestination, NewNavigationDestination)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14264,7 +14264,7 @@ void UScrollBox::SetOrientation(EOrientation NewOrientation)
 
 	Parms.NewOrientation = NewOrientation;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetOrientation"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetOrientation", SDK_PARMS_SIZE(Params::ScrollBox_SetOrientation, NewOrientation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14292,7 +14292,7 @@ void UScrollBox::SetScrollAnimationInterpolationSpeed(float NewScrollAnimationIn
 
 	Parms.NewScrollAnimationInterpolationSpeed = NewScrollAnimationInterpolationSpeed;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollAnimationInterpolationSpeed"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollAnimationInterpolationSpeed", SDK_PARMS_SIZE(Params::ScrollBox_SetScrollAnimationInterpolationSpeed, NewScrollAnimationInterpolationSpeed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14320,7 +14320,7 @@ void UScrollBox::SetScrollBarPadding(const struct FMargin& NewScrollbarPadding)
 
 	Parms.NewScrollbarPadding = std::move(NewScrollbarPadding);
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollBarPadding"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollBarPadding", SDK_PARMS_SIZE(Params::ScrollBox_SetScrollBarPadding, NewScrollbarPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14348,7 +14348,7 @@ void UScrollBox::SetScrollbarThickness(const struct FVector2D& NewScrollbarThick
 
 	Parms.NewScrollbarThickness = std::move(NewScrollbarThickness);
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollbarThickness"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollbarThickness", SDK_PARMS_SIZE(Params::ScrollBox_SetScrollbarThickness, NewScrollbarThickness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14376,7 +14376,7 @@ void UScrollBox::SetScrollbarVisibility(ESlateVisibility NewScrollBarVisibility)
 
 	Parms.NewScrollBarVisibility = NewScrollBarVisibility;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollbarVisibility"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollbarVisibility", SDK_PARMS_SIZE(Params::ScrollBox_SetScrollbarVisibility, NewScrollBarVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14404,7 +14404,7 @@ void UScrollBox::SetScrollOffset(float NewScrollOffset)
 
 	Parms.NewScrollOffset = NewScrollOffset;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollOffset"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollOffset", SDK_PARMS_SIZE(Params::ScrollBox_SetScrollOffset, NewScrollOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14432,7 +14432,7 @@ void UScrollBox::SetScrollWhenFocusChanges(EScrollWhenFocusChanges NewScrollWhen
 
 	Parms.NewScrollWhenFocusChanges = NewScrollWhenFocusChanges;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollWhenFocusChanges"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetScrollWhenFocusChanges", SDK_PARMS_SIZE(Params::ScrollBox_SetScrollWhenFocusChanges, NewScrollWhenFocusChanges)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14460,7 +14460,7 @@ void UScrollBox::SetWheelScrollMultiplier(float NewWheelScrollMultiplier)
 
 	Parms.NewWheelScrollMultiplier = NewWheelScrollMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetWheelScrollMultiplier"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "SetWheelScrollMultiplier", SDK_PARMS_SIZE(Params::ScrollBox_SetWheelScrollMultiplier, NewWheelScrollMultiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14486,7 +14486,7 @@ struct FKey UScrollBox::GetAnalogMouseWheelKey() const
 
 	Params::ScrollBox_GetAnalogMouseWheelKey Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetAnalogMouseWheelKey"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetAnalogMouseWheelKey", SDK_PARMS_SIZE(Params::ScrollBox_GetAnalogMouseWheelKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14514,7 +14514,7 @@ bool UScrollBox::GetConsumePointerInput() const
 
 	Params::ScrollBox_GetConsumePointerInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetConsumePointerInput"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetConsumePointerInput", SDK_PARMS_SIZE(Params::ScrollBox_GetConsumePointerInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14542,7 +14542,7 @@ bool UScrollBox::GetIsFocusable() const
 
 	Params::ScrollBox_GetIsFocusable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetIsFocusable"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetIsFocusable", SDK_PARMS_SIZE(Params::ScrollBox_GetIsFocusable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14570,7 +14570,7 @@ bool UScrollBox::GetIsScrolling() const
 
 	Params::ScrollBox_GetIsScrolling Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetIsScrolling"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetIsScrolling", SDK_PARMS_SIZE(Params::ScrollBox_GetIsScrolling, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14598,7 +14598,7 @@ float UScrollBox::GetOverscrollOffset() const
 
 	Params::ScrollBox_GetOverscrollOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetOverscrollOffset"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetOverscrollOffset", SDK_PARMS_SIZE(Params::ScrollBox_GetOverscrollOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14626,7 +14626,7 @@ float UScrollBox::GetOverscrollPercentage() const
 
 	Params::ScrollBox_GetOverscrollPercentage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetOverscrollPercentage"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetOverscrollPercentage", SDK_PARMS_SIZE(Params::ScrollBox_GetOverscrollPercentage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14654,7 +14654,7 @@ float UScrollBox::GetScrollOffset() const
 
 	Params::ScrollBox_GetScrollOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetScrollOffset"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetScrollOffset", SDK_PARMS_SIZE(Params::ScrollBox_GetScrollOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14682,7 +14682,7 @@ float UScrollBox::GetScrollOffsetOfEnd() const
 
 	Params::ScrollBox_GetScrollOffsetOfEnd Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetScrollOffsetOfEnd"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetScrollOffsetOfEnd", SDK_PARMS_SIZE(Params::ScrollBox_GetScrollOffsetOfEnd, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14710,7 +14710,7 @@ float UScrollBox::GetViewFraction() const
 
 	Params::ScrollBox_GetViewFraction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetViewFraction"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetViewFraction", SDK_PARMS_SIZE(Params::ScrollBox_GetViewFraction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14738,7 +14738,7 @@ float UScrollBox::GetViewOffsetFraction() const
 
 	Params::ScrollBox_GetViewOffsetFraction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetViewOffsetFraction"))
+	if (InSDKUtils::CanCall(Func, "ScrollBox", "GetViewOffsetFraction", SDK_PARMS_SIZE(Params::ScrollBox_GetViewOffsetFraction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14768,7 +14768,7 @@ void UScrollBoxSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAli
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBoxSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "ScrollBoxSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::ScrollBoxSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14796,7 +14796,7 @@ void UScrollBoxSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "ScrollBoxSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "ScrollBoxSlot", "SetPadding", SDK_PARMS_SIZE(Params::ScrollBoxSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14824,7 +14824,7 @@ void UScrollBoxSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "ScrollBoxSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "ScrollBoxSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::ScrollBoxSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14846,7 +14846,7 @@ void USizeBox::ClearHeightOverride()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearHeightOverride");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearHeightOverride"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearHeightOverride", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14868,7 +14868,7 @@ void USizeBox::ClearMaxAspectRatio()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearMaxAspectRatio");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMaxAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMaxAspectRatio", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14890,7 +14890,7 @@ void USizeBox::ClearMaxDesiredHeight()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearMaxDesiredHeight");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMaxDesiredHeight"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMaxDesiredHeight", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14912,7 +14912,7 @@ void USizeBox::ClearMaxDesiredWidth()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearMaxDesiredWidth");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMaxDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMaxDesiredWidth", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14934,7 +14934,7 @@ void USizeBox::ClearMinAspectRatio()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearMinAspectRatio");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMinAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMinAspectRatio", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14956,7 +14956,7 @@ void USizeBox::ClearMinDesiredHeight()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearMinDesiredHeight");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMinDesiredHeight"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMinDesiredHeight", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -14978,7 +14978,7 @@ void USizeBox::ClearMinDesiredWidth()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearMinDesiredWidth");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMinDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearMinDesiredWidth", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15000,7 +15000,7 @@ void USizeBox::ClearWidthOverride()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SizeBox", "ClearWidthOverride");
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearWidthOverride"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "ClearWidthOverride", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15028,7 +15028,7 @@ void USizeBox::SetHeightOverride(float InHeightOverride)
 
 	Parms.InHeightOverride = InHeightOverride;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetHeightOverride"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetHeightOverride", SDK_PARMS_SIZE(Params::SizeBox_SetHeightOverride, InHeightOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15056,7 +15056,7 @@ void USizeBox::SetMaxAspectRatio(float InMaxAspectRatio)
 
 	Parms.InMaxAspectRatio = InMaxAspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMaxAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMaxAspectRatio", SDK_PARMS_SIZE(Params::SizeBox_SetMaxAspectRatio, InMaxAspectRatio)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15084,7 +15084,7 @@ void USizeBox::SetMaxDesiredHeight(float InMaxDesiredHeight)
 
 	Parms.InMaxDesiredHeight = InMaxDesiredHeight;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMaxDesiredHeight"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMaxDesiredHeight", SDK_PARMS_SIZE(Params::SizeBox_SetMaxDesiredHeight, InMaxDesiredHeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15112,7 +15112,7 @@ void USizeBox::SetMaxDesiredWidth(float InMaxDesiredWidth)
 
 	Parms.InMaxDesiredWidth = InMaxDesiredWidth;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMaxDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMaxDesiredWidth", SDK_PARMS_SIZE(Params::SizeBox_SetMaxDesiredWidth, InMaxDesiredWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15140,7 +15140,7 @@ void USizeBox::SetMinAspectRatio(float InMinAspectRatio)
 
 	Parms.InMinAspectRatio = InMinAspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMinAspectRatio"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMinAspectRatio", SDK_PARMS_SIZE(Params::SizeBox_SetMinAspectRatio, InMinAspectRatio)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15168,7 +15168,7 @@ void USizeBox::SetMinDesiredHeight(float InMinDesiredHeight)
 
 	Parms.InMinDesiredHeight = InMinDesiredHeight;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMinDesiredHeight"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMinDesiredHeight", SDK_PARMS_SIZE(Params::SizeBox_SetMinDesiredHeight, InMinDesiredHeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15196,7 +15196,7 @@ void USizeBox::SetMinDesiredWidth(float InMinDesiredWidth)
 
 	Parms.InMinDesiredWidth = InMinDesiredWidth;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMinDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetMinDesiredWidth", SDK_PARMS_SIZE(Params::SizeBox_SetMinDesiredWidth, InMinDesiredWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15224,7 +15224,7 @@ void USizeBox::SetWidthOverride(float InWidthOverride)
 
 	Parms.InWidthOverride = InWidthOverride;
 
-	if (InSDKUtils::CanCall(Func, "SizeBox", "SetWidthOverride"))
+	if (InSDKUtils::CanCall(Func, "SizeBox", "SetWidthOverride", SDK_PARMS_SIZE(Params::SizeBox_SetWidthOverride, InWidthOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15252,7 +15252,7 @@ void USizeBoxSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlign
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "SizeBoxSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "SizeBoxSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::SizeBoxSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15280,7 +15280,7 @@ void USizeBoxSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "SizeBoxSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "SizeBoxSlot", "SetPadding", SDK_PARMS_SIZE(Params::SizeBoxSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15308,7 +15308,7 @@ void USizeBoxSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "SizeBoxSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "SizeBoxSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::SizeBoxSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15336,7 +15336,7 @@ void USlider::SetIndentHandle(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetIndentHandle"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetIndentHandle", SDK_PARMS_SIZE(Params::Slider_SetIndentHandle, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15364,7 +15364,7 @@ void USlider::SetLocked(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetLocked"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetLocked", SDK_PARMS_SIZE(Params::Slider_SetLocked, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15392,7 +15392,7 @@ void USlider::SetMaxValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetMaxValue"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetMaxValue", SDK_PARMS_SIZE(Params::Slider_SetMaxValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15420,7 +15420,7 @@ void USlider::SetMinValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetMinValue"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetMinValue", SDK_PARMS_SIZE(Params::Slider_SetMinValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15448,7 +15448,7 @@ void USlider::SetSliderBarColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetSliderBarColor"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetSliderBarColor", SDK_PARMS_SIZE(Params::Slider_SetSliderBarColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15476,7 +15476,7 @@ void USlider::SetSliderHandleColor(const struct FLinearColor& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetSliderHandleColor"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetSliderHandleColor", SDK_PARMS_SIZE(Params::Slider_SetSliderHandleColor, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15504,7 +15504,7 @@ void USlider::SetStepSize(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetStepSize"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetStepSize", SDK_PARMS_SIZE(Params::Slider_SetStepSize, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15532,7 +15532,7 @@ void USlider::SetValue(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Slider", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "Slider", "SetValue", SDK_PARMS_SIZE(Params::Slider_SetValue, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15558,7 +15558,7 @@ float USlider::GetNormalizedValue() const
 
 	Params::Slider_GetNormalizedValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Slider", "GetNormalizedValue"))
+	if (InSDKUtils::CanCall(Func, "Slider", "GetNormalizedValue", SDK_PARMS_SIZE(Params::Slider_GetNormalizedValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15586,7 +15586,7 @@ float USlider::GetValue() const
 
 	Params::Slider_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Slider", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "Slider", "GetValue", SDK_PARMS_SIZE(Params::Slider_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15616,7 +15616,7 @@ void USpacer::SetSize(const struct FVector2D& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	if (InSDKUtils::CanCall(Func, "Spacer", "SetSize"))
+	if (InSDKUtils::CanCall(Func, "Spacer", "SetSize", SDK_PARMS_SIZE(Params::Spacer_SetSize, InSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15638,7 +15638,7 @@ void USpinBox::ClearMaxSliderValue()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SpinBox", "ClearMaxSliderValue");
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMaxSliderValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMaxSliderValue", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15660,7 +15660,7 @@ void USpinBox::ClearMaxValue()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SpinBox", "ClearMaxValue");
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMaxValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMaxValue", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15682,7 +15682,7 @@ void USpinBox::ClearMinSliderValue()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SpinBox", "ClearMinSliderValue");
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMinSliderValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMinSliderValue", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15704,7 +15704,7 @@ void USpinBox::ClearMinValue()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SpinBox", "ClearMinValue");
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMinValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "ClearMinValue", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15732,7 +15732,7 @@ void USpinBox::SetAlwaysUsesDeltaSnap(bool bNewValue)
 
 	Parms.bNewValue = bNewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetAlwaysUsesDeltaSnap"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetAlwaysUsesDeltaSnap", SDK_PARMS_SIZE(Params::SpinBox_SetAlwaysUsesDeltaSnap, bNewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15760,7 +15760,7 @@ void USpinBox::SetDelta(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetDelta"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetDelta", SDK_PARMS_SIZE(Params::SpinBox_SetDelta, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15788,7 +15788,7 @@ void USpinBox::SetForegroundColor(const struct FSlateColor& InForegroundColor)
 
 	Parms.InForegroundColor = std::move(InForegroundColor);
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetForegroundColor"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetForegroundColor", SDK_PARMS_SIZE(Params::SpinBox_SetForegroundColor, InForegroundColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15816,7 +15816,7 @@ void USpinBox::SetMaxFractionalDigits(int32 NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMaxFractionalDigits"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMaxFractionalDigits", SDK_PARMS_SIZE(Params::SpinBox_SetMaxFractionalDigits, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15844,7 +15844,7 @@ void USpinBox::SetMaxSliderValue(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMaxSliderValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMaxSliderValue", SDK_PARMS_SIZE(Params::SpinBox_SetMaxSliderValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15872,7 +15872,7 @@ void USpinBox::SetMaxValue(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMaxValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMaxValue", SDK_PARMS_SIZE(Params::SpinBox_SetMaxValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15900,7 +15900,7 @@ void USpinBox::SetMinFractionalDigits(int32 NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMinFractionalDigits"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMinFractionalDigits", SDK_PARMS_SIZE(Params::SpinBox_SetMinFractionalDigits, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15928,7 +15928,7 @@ void USpinBox::SetMinSliderValue(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMinSliderValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMinSliderValue", SDK_PARMS_SIZE(Params::SpinBox_SetMinSliderValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15956,7 +15956,7 @@ void USpinBox::SetMinValue(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMinValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetMinValue", SDK_PARMS_SIZE(Params::SpinBox_SetMinValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -15984,7 +15984,7 @@ void USpinBox::SetValue(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "SetValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "SetValue", SDK_PARMS_SIZE(Params::SpinBox_SetValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16010,7 +16010,7 @@ bool USpinBox::GetAlwaysUsesDeltaSnap() const
 
 	Params::SpinBox_GetAlwaysUsesDeltaSnap Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetAlwaysUsesDeltaSnap"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetAlwaysUsesDeltaSnap", SDK_PARMS_SIZE(Params::SpinBox_GetAlwaysUsesDeltaSnap, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16038,7 +16038,7 @@ float USpinBox::GetDelta() const
 
 	Params::SpinBox_GetDelta Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetDelta"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetDelta", SDK_PARMS_SIZE(Params::SpinBox_GetDelta, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16066,7 +16066,7 @@ int32 USpinBox::GetMaxFractionalDigits() const
 
 	Params::SpinBox_GetMaxFractionalDigits Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMaxFractionalDigits"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMaxFractionalDigits", SDK_PARMS_SIZE(Params::SpinBox_GetMaxFractionalDigits, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16094,7 +16094,7 @@ float USpinBox::GetMaxSliderValue() const
 
 	Params::SpinBox_GetMaxSliderValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMaxSliderValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMaxSliderValue", SDK_PARMS_SIZE(Params::SpinBox_GetMaxSliderValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16122,7 +16122,7 @@ float USpinBox::GetMaxValue() const
 
 	Params::SpinBox_GetMaxValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMaxValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMaxValue", SDK_PARMS_SIZE(Params::SpinBox_GetMaxValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16150,7 +16150,7 @@ int32 USpinBox::GetMinFractionalDigits() const
 
 	Params::SpinBox_GetMinFractionalDigits Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMinFractionalDigits"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMinFractionalDigits", SDK_PARMS_SIZE(Params::SpinBox_GetMinFractionalDigits, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16178,7 +16178,7 @@ float USpinBox::GetMinSliderValue() const
 
 	Params::SpinBox_GetMinSliderValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMinSliderValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMinSliderValue", SDK_PARMS_SIZE(Params::SpinBox_GetMinSliderValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16206,7 +16206,7 @@ float USpinBox::GetMinValue() const
 
 	Params::SpinBox_GetMinValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMinValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetMinValue", SDK_PARMS_SIZE(Params::SpinBox_GetMinValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16234,7 +16234,7 @@ float USpinBox::GetValue() const
 
 	Params::SpinBox_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SpinBox", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "SpinBox", "GetValue", SDK_PARMS_SIZE(Params::SpinBox_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16265,7 +16265,7 @@ class UStackBoxSlot* UStackBox::AddChildToStackBox(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "StackBox", "AddChildToStackBox"))
+	if (InSDKUtils::CanCall(Func, "StackBox", "AddChildToStackBox", SDK_PARMS_SIZE(Params::StackBox_AddChildToStackBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16298,7 +16298,7 @@ bool UStackBox::ReplaceStackBoxChildAt(int32 Index_0, class UWidget* Content)
 	Parms.Index_0 = Index_0;
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "StackBox", "ReplaceStackBoxChildAt"))
+	if (InSDKUtils::CanCall(Func, "StackBox", "ReplaceStackBoxChildAt", SDK_PARMS_SIZE(Params::StackBox_ReplaceStackBoxChildAt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16326,7 +16326,7 @@ class UMaterialInstanceDynamic* UTextBlock::GetDynamicFontMaterial()
 
 	Params::TextBlock_GetDynamicFontMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "GetDynamicFontMaterial"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "GetDynamicFontMaterial", SDK_PARMS_SIZE(Params::TextBlock_GetDynamicFontMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16354,7 +16354,7 @@ class UMaterialInstanceDynamic* UTextBlock::GetDynamicOutlineMaterial()
 
 	Params::TextBlock_GetDynamicOutlineMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "GetDynamicOutlineMaterial"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "GetDynamicOutlineMaterial", SDK_PARMS_SIZE(Params::TextBlock_GetDynamicOutlineMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16384,7 +16384,7 @@ void UTextBlock::SetAutoWrapText(bool InAutoTextWrap)
 
 	Parms.InAutoTextWrap = InAutoTextWrap;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetAutoWrapText"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetAutoWrapText", SDK_PARMS_SIZE(Params::TextBlock_SetAutoWrapText, InAutoTextWrap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16412,7 +16412,7 @@ void UTextBlock::SetColorAndOpacity(const struct FSlateColor& InColorAndOpacity)
 
 	Parms.InColorAndOpacity = std::move(InColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetColorAndOpacity", SDK_PARMS_SIZE(Params::TextBlock_SetColorAndOpacity, InColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16440,7 +16440,7 @@ void UTextBlock::SetFont(const struct FSlateFontInfo& InFontInfo)
 
 	Parms.InFontInfo = std::move(InFontInfo);
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetFont"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetFont", SDK_PARMS_SIZE(Params::TextBlock_SetFont, InFontInfo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16468,7 +16468,7 @@ void UTextBlock::SetFontMaterial(class UMaterialInterface* InMaterial)
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetFontMaterial"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetFontMaterial", SDK_PARMS_SIZE(Params::TextBlock_SetFontMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16496,7 +16496,7 @@ void UTextBlock::SetFontOutlineMaterial(class UMaterialInterface* InMaterial)
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetFontOutlineMaterial"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetFontOutlineMaterial", SDK_PARMS_SIZE(Params::TextBlock_SetFontOutlineMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16524,7 +16524,7 @@ void UTextBlock::SetMinDesiredWidth(float InMinDesiredWidth)
 
 	Parms.InMinDesiredWidth = InMinDesiredWidth;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetMinDesiredWidth"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetMinDesiredWidth", SDK_PARMS_SIZE(Params::TextBlock_SetMinDesiredWidth, InMinDesiredWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16552,7 +16552,7 @@ void UTextBlock::SetOpacity(float InOpacity)
 
 	Parms.InOpacity = InOpacity;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetOpacity"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetOpacity", SDK_PARMS_SIZE(Params::TextBlock_SetOpacity, InOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16580,7 +16580,7 @@ void UTextBlock::SetShadowColorAndOpacity(const struct FLinearColor& InShadowCol
 
 	Parms.InShadowColorAndOpacity = std::move(InShadowColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetShadowColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetShadowColorAndOpacity", SDK_PARMS_SIZE(Params::TextBlock_SetShadowColorAndOpacity, InShadowColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16608,7 +16608,7 @@ void UTextBlock::SetShadowOffset(const struct FVector2D& InShadowOffset)
 
 	Parms.InShadowOffset = std::move(InShadowOffset);
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetShadowOffset"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetShadowOffset", SDK_PARMS_SIZE(Params::TextBlock_SetShadowOffset, InShadowOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16636,7 +16636,7 @@ void UTextBlock::SetStrikeBrush(const struct FSlateBrush& InStrikeBrush)
 
 	Parms.InStrikeBrush = std::move(InStrikeBrush);
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetStrikeBrush"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetStrikeBrush", SDK_PARMS_SIZE(Params::TextBlock_SetStrikeBrush, InStrikeBrush)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16664,7 +16664,7 @@ void UTextBlock::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetText"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetText", SDK_PARMS_SIZE(Params::TextBlock_SetText, InText)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16692,7 +16692,7 @@ void UTextBlock::SetTextOverflowPolicy(ETextOverflowPolicy InOverflowPolicy)
 
 	Parms.InOverflowPolicy = InOverflowPolicy;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetTextOverflowPolicy"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetTextOverflowPolicy", SDK_PARMS_SIZE(Params::TextBlock_SetTextOverflowPolicy, InOverflowPolicy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16720,7 +16720,7 @@ void UTextBlock::SetTextTransformPolicy(ETextTransformPolicy InTransformPolicy)
 
 	Parms.InTransformPolicy = InTransformPolicy;
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "SetTextTransformPolicy"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "SetTextTransformPolicy", SDK_PARMS_SIZE(Params::TextBlock_SetTextTransformPolicy, InTransformPolicy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16746,7 +16746,7 @@ class FText UTextBlock::GetText() const
 
 	Params::TextBlock_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TextBlock", "GetText"))
+	if (InSDKUtils::CanCall(Func, "TextBlock", "GetText", SDK_PARMS_SIZE(Params::TextBlock_GetText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16776,7 +16776,7 @@ void UThrobber::SetAnimateHorizontally(bool bInAnimateHorizontally)
 
 	Parms.bInAnimateHorizontally = bInAnimateHorizontally;
 
-	if (InSDKUtils::CanCall(Func, "Throbber", "SetAnimateHorizontally"))
+	if (InSDKUtils::CanCall(Func, "Throbber", "SetAnimateHorizontally", SDK_PARMS_SIZE(Params::Throbber_SetAnimateHorizontally, bInAnimateHorizontally)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16804,7 +16804,7 @@ void UThrobber::SetAnimateOpacity(bool bInAnimateOpacity)
 
 	Parms.bInAnimateOpacity = bInAnimateOpacity;
 
-	if (InSDKUtils::CanCall(Func, "Throbber", "SetAnimateOpacity"))
+	if (InSDKUtils::CanCall(Func, "Throbber", "SetAnimateOpacity", SDK_PARMS_SIZE(Params::Throbber_SetAnimateOpacity, bInAnimateOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16832,7 +16832,7 @@ void UThrobber::SetAnimateVertically(bool bInAnimateVertically)
 
 	Parms.bInAnimateVertically = bInAnimateVertically;
 
-	if (InSDKUtils::CanCall(Func, "Throbber", "SetAnimateVertically"))
+	if (InSDKUtils::CanCall(Func, "Throbber", "SetAnimateVertically", SDK_PARMS_SIZE(Params::Throbber_SetAnimateVertically, bInAnimateVertically)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16860,7 +16860,7 @@ void UThrobber::SetNumberOfPieces(int32 InNumberOfPieces)
 
 	Parms.InNumberOfPieces = InNumberOfPieces;
 
-	if (InSDKUtils::CanCall(Func, "Throbber", "SetNumberOfPieces"))
+	if (InSDKUtils::CanCall(Func, "Throbber", "SetNumberOfPieces", SDK_PARMS_SIZE(Params::Throbber_SetNumberOfPieces, InNumberOfPieces)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16888,7 +16888,7 @@ void UTileView::SetEntryHeight(float NewHeight)
 
 	Parms.NewHeight = NewHeight;
 
-	if (InSDKUtils::CanCall(Func, "TileView", "SetEntryHeight"))
+	if (InSDKUtils::CanCall(Func, "TileView", "SetEntryHeight", SDK_PARMS_SIZE(Params::TileView_SetEntryHeight, NewHeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16916,7 +16916,7 @@ void UTileView::SetEntryWidth(float NewWidth)
 
 	Parms.NewWidth = NewWidth;
 
-	if (InSDKUtils::CanCall(Func, "TileView", "SetEntryWidth"))
+	if (InSDKUtils::CanCall(Func, "TileView", "SetEntryWidth", SDK_PARMS_SIZE(Params::TileView_SetEntryWidth, NewWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16942,7 +16942,7 @@ float UTileView::GetEntryHeight() const
 
 	Params::TileView_GetEntryHeight Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TileView", "GetEntryHeight"))
+	if (InSDKUtils::CanCall(Func, "TileView", "GetEntryHeight", SDK_PARMS_SIZE(Params::TileView_GetEntryHeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16970,7 +16970,7 @@ float UTileView::GetEntryWidth() const
 
 	Params::TileView_GetEntryWidth Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TileView", "GetEntryWidth"))
+	if (InSDKUtils::CanCall(Func, "TileView", "GetEntryWidth", SDK_PARMS_SIZE(Params::TileView_GetEntryWidth, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -16998,7 +16998,7 @@ bool UTileView::IsAligned() const
 
 	Params::TileView_IsAligned Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TileView", "IsAligned"))
+	if (InSDKUtils::CanCall(Func, "TileView", "IsAligned", SDK_PARMS_SIZE(Params::TileView_IsAligned, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17022,7 +17022,7 @@ void UTreeView::CollapseAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("TreeView", "CollapseAll");
 
-	if (InSDKUtils::CanCall(Func, "TreeView", "CollapseAll"))
+	if (InSDKUtils::CanCall(Func, "TreeView", "CollapseAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17044,7 +17044,7 @@ void UTreeView::ExpandAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("TreeView", "ExpandAll");
 
-	if (InSDKUtils::CanCall(Func, "TreeView", "ExpandAll"))
+	if (InSDKUtils::CanCall(Func, "TreeView", "ExpandAll", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17074,7 +17074,7 @@ void UTreeView::SetItemExpansion(class UObject* Item, bool bExpandItem)
 	Parms.Item = Item;
 	Parms.bExpandItem = bExpandItem;
 
-	if (InSDKUtils::CanCall(Func, "TreeView", "SetItemExpansion"))
+	if (InSDKUtils::CanCall(Func, "TreeView", "SetItemExpansion", SDK_PARMS_SIZE(Params::TreeView_SetItemExpansion, bExpandItem)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17107,7 +17107,7 @@ class UUniformGridSlot* UUniformGridPanel::AddChildToUniformGrid(class UWidget* 
 	Parms.InRow = InRow;
 	Parms.InColumn = InColumn;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "AddChildToUniformGrid"))
+	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "AddChildToUniformGrid", SDK_PARMS_SIZE(Params::UniformGridPanel_AddChildToUniformGrid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17137,7 +17137,7 @@ void UUniformGridPanel::SetMinDesiredSlotHeight(float InMinDesiredSlotHeight)
 
 	Parms.InMinDesiredSlotHeight = InMinDesiredSlotHeight;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "SetMinDesiredSlotHeight"))
+	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "SetMinDesiredSlotHeight", SDK_PARMS_SIZE(Params::UniformGridPanel_SetMinDesiredSlotHeight, InMinDesiredSlotHeight)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17165,7 +17165,7 @@ void UUniformGridPanel::SetMinDesiredSlotWidth(float InMinDesiredSlotWidth)
 
 	Parms.InMinDesiredSlotWidth = InMinDesiredSlotWidth;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "SetMinDesiredSlotWidth"))
+	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "SetMinDesiredSlotWidth", SDK_PARMS_SIZE(Params::UniformGridPanel_SetMinDesiredSlotWidth, InMinDesiredSlotWidth)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17193,7 +17193,7 @@ void UUniformGridPanel::SetSlotPadding(const struct FMargin& InSlotPadding)
 
 	Parms.InSlotPadding = std::move(InSlotPadding);
 
-	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "SetSlotPadding"))
+	if (InSDKUtils::CanCall(Func, "UniformGridPanel", "SetSlotPadding", SDK_PARMS_SIZE(Params::UniformGridPanel_SetSlotPadding, InSlotPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17221,7 +17221,7 @@ void UUniformGridSlot::SetColumn(int32 InColumn)
 
 	Parms.InColumn = InColumn;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetColumn"))
+	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetColumn", SDK_PARMS_SIZE(Params::UniformGridSlot_SetColumn, InColumn)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17249,7 +17249,7 @@ void UUniformGridSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalA
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::UniformGridSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17277,7 +17277,7 @@ void UUniformGridSlot::SetRow(int32 InRow)
 
 	Parms.InRow = InRow;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetRow"))
+	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetRow", SDK_PARMS_SIZE(Params::UniformGridSlot_SetRow, InRow)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17305,7 +17305,7 @@ void UUniformGridSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignme
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "UniformGridSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::UniformGridSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17334,7 +17334,7 @@ class UVerticalBoxSlot* UVerticalBox::AddChildToVerticalBox(class UWidget* Conte
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "VerticalBox", "AddChildToVerticalBox"))
+	if (InSDKUtils::CanCall(Func, "VerticalBox", "AddChildToVerticalBox", SDK_PARMS_SIZE(Params::VerticalBox_AddChildToVerticalBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17364,7 +17364,7 @@ void UVerticalBoxSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalA
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::VerticalBoxSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17392,7 +17392,7 @@ void UVerticalBoxSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetPadding", SDK_PARMS_SIZE(Params::VerticalBoxSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17420,7 +17420,7 @@ void UVerticalBoxSlot::SetSize(const struct FSlateChildSize& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetSize"))
+	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetSize", SDK_PARMS_SIZE(Params::VerticalBoxSlot_SetSize, InSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17448,7 +17448,7 @@ void UVerticalBoxSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignme
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "VerticalBoxSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::VerticalBoxSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17476,7 +17476,7 @@ void UViewport::SetEnableAdvancedFeatures(bool InEnableAdvancedFeatures)
 
 	Parms.InEnableAdvancedFeatures = InEnableAdvancedFeatures;
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "SetEnableAdvancedFeatures"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "SetEnableAdvancedFeatures", SDK_PARMS_SIZE(Params::Viewport_SetEnableAdvancedFeatures, InEnableAdvancedFeatures)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17504,7 +17504,7 @@ void UViewport::SetLightIntensity(float LightIntensity)
 
 	Parms.LightIntensity = LightIntensity;
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "SetLightIntensity"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "SetLightIntensity", SDK_PARMS_SIZE(Params::Viewport_SetLightIntensity, LightIntensity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17534,7 +17534,7 @@ void UViewport::SetShowFlag(const class FString& InShowFlagName, bool InValue)
 	Parms.InShowFlagName = std::move(InShowFlagName);
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "SetShowFlag"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "SetShowFlag", SDK_PARMS_SIZE(Params::Viewport_SetShowFlag, InValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17562,7 +17562,7 @@ void UViewport::SetSkyIntensity(float LightIntensity)
 
 	Parms.LightIntensity = LightIntensity;
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "SetSkyIntensity"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "SetSkyIntensity", SDK_PARMS_SIZE(Params::Viewport_SetSkyIntensity, LightIntensity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17590,7 +17590,7 @@ void UViewport::SetViewLocation(const struct FVector& Location)
 
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "SetViewLocation"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "SetViewLocation", SDK_PARMS_SIZE(Params::Viewport_SetViewLocation, Location)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17618,7 +17618,7 @@ void UViewport::SetViewRotation(const struct FRotator& Rotation)
 
 	Parms.Rotation = std::move(Rotation);
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "SetViewRotation"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "SetViewRotation", SDK_PARMS_SIZE(Params::Viewport_SetViewRotation, Rotation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17647,7 +17647,7 @@ class AActor* UViewport::Spawn(TSubclassOf<class AActor> ActorClass)
 
 	Parms.ActorClass = ActorClass;
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "Spawn"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "Spawn", SDK_PARMS_SIZE(Params::Viewport_Spawn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17675,7 +17675,7 @@ struct FVector UViewport::GetViewLocation() const
 
 	Params::Viewport_GetViewLocation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewLocation"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewLocation", SDK_PARMS_SIZE(Params::Viewport_GetViewLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17703,7 +17703,7 @@ class UWorld* UViewport::GetViewportWorld() const
 
 	Params::Viewport_GetViewportWorld Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewportWorld"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewportWorld", SDK_PARMS_SIZE(Params::Viewport_GetViewportWorld, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17731,7 +17731,7 @@ struct FMatrix UViewport::GetViewProjectionMatrix() const
 
 	Params::Viewport_GetViewProjectionMatrix Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewProjectionMatrix"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewProjectionMatrix", SDK_PARMS_SIZE(Params::Viewport_GetViewProjectionMatrix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17759,7 +17759,7 @@ struct FRotator UViewport::GetViewRotation() const
 
 	Params::Viewport_GetViewRotation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewRotation"))
+	if (InSDKUtils::CanCall(Func, "Viewport", "GetViewRotation", SDK_PARMS_SIZE(Params::Viewport_GetViewRotation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17783,7 +17783,7 @@ void UWidgetComponent::RequestRedraw()
 	if (Func == nullptr)
 		Func = Class->GetFunction("WidgetComponent", "RequestRedraw");
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "RequestRedraw"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "RequestRedraw", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17805,7 +17805,7 @@ void UWidgetComponent::RequestRenderUpdate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("WidgetComponent", "RequestRenderUpdate");
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "RequestRenderUpdate"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "RequestRenderUpdate", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17833,7 +17833,7 @@ void UWidgetComponent::SetBackgroundColor(const struct FLinearColor& NewBackgrou
 
 	Parms.NewBackgroundColor = std::move(NewBackgroundColor);
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetBackgroundColor"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetBackgroundColor", SDK_PARMS_SIZE(Params::WidgetComponent_SetBackgroundColor, NewBackgroundColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17861,7 +17861,7 @@ void UWidgetComponent::SetCylinderArcAngle(const double InCylinderArcAngle)
 
 	Parms.InCylinderArcAngle = InCylinderArcAngle;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetCylinderArcAngle"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetCylinderArcAngle", SDK_PARMS_SIZE(Params::WidgetComponent_SetCylinderArcAngle, InCylinderArcAngle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17889,7 +17889,7 @@ void UWidgetComponent::SetDrawAtDesiredSize(bool bInDrawAtDesiredSize)
 
 	Parms.bInDrawAtDesiredSize = bInDrawAtDesiredSize;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetDrawAtDesiredSize"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetDrawAtDesiredSize", SDK_PARMS_SIZE(Params::WidgetComponent_SetDrawAtDesiredSize, bInDrawAtDesiredSize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17917,7 +17917,7 @@ void UWidgetComponent::SetDrawSize(const struct FVector2D& Size)
 
 	Parms.Size = std::move(Size);
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetDrawSize"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetDrawSize", SDK_PARMS_SIZE(Params::WidgetComponent_SetDrawSize, Size)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17945,7 +17945,7 @@ void UWidgetComponent::SetGeometryMode(EWidgetGeometryMode InGeometryMode)
 
 	Parms.InGeometryMode = InGeometryMode;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetGeometryMode"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetGeometryMode", SDK_PARMS_SIZE(Params::WidgetComponent_SetGeometryMode, InGeometryMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -17973,7 +17973,7 @@ void UWidgetComponent::SetManuallyRedraw(bool bUseManualRedraw)
 
 	Parms.bUseManualRedraw = bUseManualRedraw;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetManuallyRedraw"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetManuallyRedraw", SDK_PARMS_SIZE(Params::WidgetComponent_SetManuallyRedraw, bUseManualRedraw)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18001,7 +18001,7 @@ void UWidgetComponent::SetOwnerPlayer(class ULocalPlayer* LocalPlayer)
 
 	Parms.LocalPlayer = LocalPlayer;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetOwnerPlayer"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetOwnerPlayer", SDK_PARMS_SIZE(Params::WidgetComponent_SetOwnerPlayer, LocalPlayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18029,7 +18029,7 @@ void UWidgetComponent::SetPivot(const struct FVector2D& InPivot)
 
 	Parms.InPivot = std::move(InPivot);
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetPivot"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetPivot", SDK_PARMS_SIZE(Params::WidgetComponent_SetPivot, InPivot)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18057,7 +18057,7 @@ void UWidgetComponent::SetRedrawTime(float InRedrawTime)
 
 	Parms.InRedrawTime = InRedrawTime;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetRedrawTime"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetRedrawTime", SDK_PARMS_SIZE(Params::WidgetComponent_SetRedrawTime, InRedrawTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18085,7 +18085,7 @@ void UWidgetComponent::SetTickMode(ETickMode InTickMode)
 
 	Parms.InTickMode = InTickMode;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTickMode"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTickMode", SDK_PARMS_SIZE(Params::WidgetComponent_SetTickMode, InTickMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18113,7 +18113,7 @@ void UWidgetComponent::SetTickWhenOffscreen(const bool bWantTickWhenOffscreen)
 
 	Parms.bWantTickWhenOffscreen = bWantTickWhenOffscreen;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTickWhenOffscreen"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTickWhenOffscreen", SDK_PARMS_SIZE(Params::WidgetComponent_SetTickWhenOffscreen, bWantTickWhenOffscreen)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18141,7 +18141,7 @@ void UWidgetComponent::SetTintColorAndOpacity(const struct FLinearColor& NewTint
 
 	Parms.NewTintColorAndOpacity = std::move(NewTintColorAndOpacity);
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTintColorAndOpacity"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTintColorAndOpacity", SDK_PARMS_SIZE(Params::WidgetComponent_SetTintColorAndOpacity, NewTintColorAndOpacity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18169,7 +18169,7 @@ void UWidgetComponent::SetTwoSided(const bool bWantTwoSided)
 
 	Parms.bWantTwoSided = bWantTwoSided;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTwoSided"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetTwoSided", SDK_PARMS_SIZE(Params::WidgetComponent_SetTwoSided, bWantTwoSided)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18197,7 +18197,7 @@ void UWidgetComponent::SetWidget(class UUserWidget* Widget_0)
 
 	Parms.Widget_0 = Widget_0;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWidget", SDK_PARMS_SIZE(Params::WidgetComponent_SetWidget, Widget_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18225,7 +18225,7 @@ void UWidgetComponent::SetWidgetSpace(EWidgetSpace NewSpace)
 
 	Parms.NewSpace = NewSpace;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWidgetSpace"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWidgetSpace", SDK_PARMS_SIZE(Params::WidgetComponent_SetWidgetSpace, NewSpace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18253,7 +18253,7 @@ void UWidgetComponent::SetWindowFocusable(bool bInWindowFocusable)
 
 	Parms.bInWindowFocusable = bInWindowFocusable;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWindowFocusable"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWindowFocusable", SDK_PARMS_SIZE(Params::WidgetComponent_SetWindowFocusable, bInWindowFocusable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18281,7 +18281,7 @@ void UWidgetComponent::SetWindowVisibility(EWindowVisibility InVisibility)
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWindowVisibility"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "SetWindowVisibility", SDK_PARMS_SIZE(Params::WidgetComponent_SetWindowVisibility, InVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18307,7 +18307,7 @@ struct FVector2D UWidgetComponent::GetCurrentDrawSize() const
 
 	Params::WidgetComponent_GetCurrentDrawSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetCurrentDrawSize"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetCurrentDrawSize", SDK_PARMS_SIZE(Params::WidgetComponent_GetCurrentDrawSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18335,7 +18335,7 @@ double UWidgetComponent::GetCylinderArcAngle() const
 
 	Params::WidgetComponent_GetCylinderArcAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetCylinderArcAngle"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetCylinderArcAngle", SDK_PARMS_SIZE(Params::WidgetComponent_GetCylinderArcAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18363,7 +18363,7 @@ bool UWidgetComponent::GetDrawAtDesiredSize() const
 
 	Params::WidgetComponent_GetDrawAtDesiredSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetDrawAtDesiredSize"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetDrawAtDesiredSize", SDK_PARMS_SIZE(Params::WidgetComponent_GetDrawAtDesiredSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18391,7 +18391,7 @@ struct FVector2D UWidgetComponent::GetDrawSize() const
 
 	Params::WidgetComponent_GetDrawSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetDrawSize"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetDrawSize", SDK_PARMS_SIZE(Params::WidgetComponent_GetDrawSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18419,7 +18419,7 @@ EWidgetGeometryMode UWidgetComponent::GetGeometryMode() const
 
 	Params::WidgetComponent_GetGeometryMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetGeometryMode"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetGeometryMode", SDK_PARMS_SIZE(Params::WidgetComponent_GetGeometryMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18447,7 +18447,7 @@ bool UWidgetComponent::GetManuallyRedraw() const
 
 	Params::WidgetComponent_GetManuallyRedraw Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetManuallyRedraw"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetManuallyRedraw", SDK_PARMS_SIZE(Params::WidgetComponent_GetManuallyRedraw, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18475,7 +18475,7 @@ class UMaterialInstanceDynamic* UWidgetComponent::GetMaterialInstance() const
 
 	Params::WidgetComponent_GetMaterialInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetMaterialInstance"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetMaterialInstance", SDK_PARMS_SIZE(Params::WidgetComponent_GetMaterialInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18503,7 +18503,7 @@ class ULocalPlayer* UWidgetComponent::GetOwnerPlayer() const
 
 	Params::WidgetComponent_GetOwnerPlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetOwnerPlayer"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetOwnerPlayer", SDK_PARMS_SIZE(Params::WidgetComponent_GetOwnerPlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18531,7 +18531,7 @@ struct FVector2D UWidgetComponent::GetPivot() const
 
 	Params::WidgetComponent_GetPivot Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetPivot"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetPivot", SDK_PARMS_SIZE(Params::WidgetComponent_GetPivot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18559,7 +18559,7 @@ float UWidgetComponent::GetRedrawTime() const
 
 	Params::WidgetComponent_GetRedrawTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetRedrawTime"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetRedrawTime", SDK_PARMS_SIZE(Params::WidgetComponent_GetRedrawTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18587,7 +18587,7 @@ class UTextureRenderTarget2D* UWidgetComponent::GetRenderTarget() const
 
 	Params::WidgetComponent_GetRenderTarget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetRenderTarget"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetRenderTarget", SDK_PARMS_SIZE(Params::WidgetComponent_GetRenderTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18615,7 +18615,7 @@ bool UWidgetComponent::GetTickWhenOffscreen() const
 
 	Params::WidgetComponent_GetTickWhenOffscreen Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetTickWhenOffscreen"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetTickWhenOffscreen", SDK_PARMS_SIZE(Params::WidgetComponent_GetTickWhenOffscreen, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18643,7 +18643,7 @@ bool UWidgetComponent::GetTwoSided() const
 
 	Params::WidgetComponent_GetTwoSided Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetTwoSided"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetTwoSided", SDK_PARMS_SIZE(Params::WidgetComponent_GetTwoSided, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18671,7 +18671,7 @@ class UUserWidget* UWidgetComponent::GetUserWidgetObject() const
 
 	Params::WidgetComponent_GetUserWidgetObject Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetUserWidgetObject"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetUserWidgetObject", SDK_PARMS_SIZE(Params::WidgetComponent_GetUserWidgetObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18699,7 +18699,7 @@ class UUserWidget* UWidgetComponent::GetWidget() const
 
 	Params::WidgetComponent_GetWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWidget", SDK_PARMS_SIZE(Params::WidgetComponent_GetWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18727,7 +18727,7 @@ EWidgetSpace UWidgetComponent::GetWidgetSpace() const
 
 	Params::WidgetComponent_GetWidgetSpace Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWidgetSpace"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWidgetSpace", SDK_PARMS_SIZE(Params::WidgetComponent_GetWidgetSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18755,7 +18755,7 @@ bool UWidgetComponent::GetWindowFocusable() const
 
 	Params::WidgetComponent_GetWindowFocusable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWindowFocusable"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWindowFocusable", SDK_PARMS_SIZE(Params::WidgetComponent_GetWindowFocusable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18783,7 +18783,7 @@ EWindowVisibility UWidgetComponent::GetWindowVisiblility() const
 
 	Params::WidgetComponent_GetWindowVisiblility Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWindowVisiblility"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "GetWindowVisiblility", SDK_PARMS_SIZE(Params::WidgetComponent_GetWindowVisiblility, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18811,7 +18811,7 @@ bool UWidgetComponent::IsWidgetVisible() const
 
 	Params::WidgetComponent_IsWidgetVisible Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetComponent", "IsWidgetVisible"))
+	if (InSDKUtils::CanCall(Func, "WidgetComponent", "IsWidgetVisible", SDK_PARMS_SIZE(Params::WidgetComponent_IsWidgetVisible, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18842,7 +18842,7 @@ bool UWidgetInteractionComponent::PressAndReleaseKey(const struct FKey& Key)
 
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "PressAndReleaseKey"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "PressAndReleaseKey", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_PressAndReleaseKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18875,7 +18875,7 @@ bool UWidgetInteractionComponent::PressKey(const struct FKey& Key, bool bRepeat)
 	Parms.Key = std::move(Key);
 	Parms.bRepeat = bRepeat;
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "PressKey"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "PressKey", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_PressKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18905,7 +18905,7 @@ void UWidgetInteractionComponent::PressPointerKey(const struct FKey& Key)
 
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "PressPointerKey"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "PressPointerKey", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_PressPointerKey, Key)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18934,7 +18934,7 @@ bool UWidgetInteractionComponent::ReleaseKey(const struct FKey& Key)
 
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "ReleaseKey"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "ReleaseKey", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_ReleaseKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18964,7 +18964,7 @@ void UWidgetInteractionComponent::ReleasePointerKey(const struct FKey& Key)
 
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "ReleasePointerKey"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "ReleasePointerKey", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_ReleasePointerKey, Key)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -18992,7 +18992,7 @@ void UWidgetInteractionComponent::ScrollWheel(float ScrollDelta)
 
 	Parms.ScrollDelta = ScrollDelta;
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "ScrollWheel"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "ScrollWheel", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_ScrollWheel, ScrollDelta)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19023,7 +19023,7 @@ bool UWidgetInteractionComponent::SendKeyChar(const class FString& Characters, b
 	Parms.Characters = std::move(Characters);
 	Parms.bRepeat = bRepeat;
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "SendKeyChar"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "SendKeyChar", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_SendKeyChar, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19053,7 +19053,7 @@ void UWidgetInteractionComponent::SetCustomHitResult(const struct FHitResult& Hi
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "SetCustomHitResult"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "SetCustomHitResult", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_SetCustomHitResult, HitResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19081,7 +19081,7 @@ void UWidgetInteractionComponent::SetFocus(class UWidget* FocusWidget)
 
 	Parms.FocusWidget = FocusWidget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "SetFocus"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "SetFocus", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_SetFocus, FocusWidget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19107,7 +19107,7 @@ struct FVector2D UWidgetInteractionComponent::Get2DHitLocation() const
 
 	Params::WidgetInteractionComponent_Get2DHitLocation Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "Get2DHitLocation"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "Get2DHitLocation", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_Get2DHitLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19135,7 +19135,7 @@ class UWidgetComponent* UWidgetInteractionComponent::GetHoveredWidgetComponent()
 
 	Params::WidgetInteractionComponent_GetHoveredWidgetComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "GetHoveredWidgetComponent"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "GetHoveredWidgetComponent", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_GetHoveredWidgetComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19163,7 +19163,7 @@ const struct FHitResult UWidgetInteractionComponent::GetLastHitResult() const
 
 	Params::WidgetInteractionComponent_GetLastHitResult Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "GetLastHitResult"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "GetLastHitResult", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_GetLastHitResult, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19191,7 +19191,7 @@ bool UWidgetInteractionComponent::IsOverFocusableWidget() const
 
 	Params::WidgetInteractionComponent_IsOverFocusableWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "IsOverFocusableWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "IsOverFocusableWidget", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_IsOverFocusableWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19219,7 +19219,7 @@ bool UWidgetInteractionComponent::IsOverHitTestVisibleWidget() const
 
 	Params::WidgetInteractionComponent_IsOverHitTestVisibleWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "IsOverHitTestVisibleWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "IsOverHitTestVisibleWidget", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_IsOverHitTestVisibleWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19247,7 +19247,7 @@ bool UWidgetInteractionComponent::IsOverInteractableWidget() const
 
 	Params::WidgetInteractionComponent_IsOverInteractableWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "IsOverInteractableWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetInteractionComponent", "IsOverInteractableWidget", SDK_PARMS_SIZE(Params::WidgetInteractionComponent_IsOverInteractableWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19277,7 +19277,7 @@ void UWidgetSwitcher::SetActiveWidget(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "SetActiveWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "SetActiveWidget", SDK_PARMS_SIZE(Params::WidgetSwitcher_SetActiveWidget, Widget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19305,7 +19305,7 @@ void UWidgetSwitcher::SetActiveWidgetIndex(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "SetActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "SetActiveWidgetIndex", SDK_PARMS_SIZE(Params::WidgetSwitcher_SetActiveWidgetIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19331,7 +19331,7 @@ class UWidget* UWidgetSwitcher::GetActiveWidget() const
 
 	Params::WidgetSwitcher_GetActiveWidget Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetActiveWidget"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetActiveWidget", SDK_PARMS_SIZE(Params::WidgetSwitcher_GetActiveWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19359,7 +19359,7 @@ int32 UWidgetSwitcher::GetActiveWidgetIndex() const
 
 	Params::WidgetSwitcher_GetActiveWidgetIndex Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetActiveWidgetIndex"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetActiveWidgetIndex", SDK_PARMS_SIZE(Params::WidgetSwitcher_GetActiveWidgetIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19387,7 +19387,7 @@ int32 UWidgetSwitcher::GetNumWidgets() const
 
 	Params::WidgetSwitcher_GetNumWidgets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetNumWidgets"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetNumWidgets", SDK_PARMS_SIZE(Params::WidgetSwitcher_GetNumWidgets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19418,7 +19418,7 @@ class UWidget* UWidgetSwitcher::GetWidgetAtIndex(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetWidgetAtIndex"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcher", "GetWidgetAtIndex", SDK_PARMS_SIZE(Params::WidgetSwitcher_GetWidgetAtIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19448,7 +19448,7 @@ void UWidgetSwitcherSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizont
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcherSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcherSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::WidgetSwitcherSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19476,7 +19476,7 @@ void UWidgetSwitcherSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcherSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcherSlot", "SetPadding", SDK_PARMS_SIZE(Params::WidgetSwitcherSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19504,7 +19504,7 @@ void UWidgetSwitcherSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlig
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WidgetSwitcherSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WidgetSwitcherSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::WidgetSwitcherSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19532,7 +19532,7 @@ void UWindowTitleBarArea::SetHorizontalAlignment(EHorizontalAlignment InHorizont
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WindowTitleBarArea", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WindowTitleBarArea", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::WindowTitleBarArea_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19560,7 +19560,7 @@ void UWindowTitleBarArea::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "WindowTitleBarArea", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "WindowTitleBarArea", "SetPadding", SDK_PARMS_SIZE(Params::WindowTitleBarArea_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19588,7 +19588,7 @@ void UWindowTitleBarArea::SetVerticalAlignment(EVerticalAlignment InVerticalAlig
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WindowTitleBarArea", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WindowTitleBarArea", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::WindowTitleBarArea_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19616,7 +19616,7 @@ void UWindowTitleBarAreaSlot::SetHorizontalAlignment(EHorizontalAlignment InHori
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WindowTitleBarAreaSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WindowTitleBarAreaSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::WindowTitleBarAreaSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19644,7 +19644,7 @@ void UWindowTitleBarAreaSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "WindowTitleBarAreaSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "WindowTitleBarAreaSlot", "SetPadding", SDK_PARMS_SIZE(Params::WindowTitleBarAreaSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19672,7 +19672,7 @@ void UWindowTitleBarAreaSlot::SetVerticalAlignment(EVerticalAlignment InVertical
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WindowTitleBarAreaSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WindowTitleBarAreaSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::WindowTitleBarAreaSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19701,7 +19701,7 @@ class UWrapBoxSlot* UWrapBox::AddChildToWrapBox(class UWidget* Content)
 
 	Parms.Content = Content;
 
-	if (InSDKUtils::CanCall(Func, "WrapBox", "AddChildToWrapBox"))
+	if (InSDKUtils::CanCall(Func, "WrapBox", "AddChildToWrapBox", SDK_PARMS_SIZE(Params::WrapBox_AddChildToWrapBox, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19731,7 +19731,7 @@ void UWrapBox::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlignment
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WrapBox", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WrapBox", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::WrapBox_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19759,7 +19759,7 @@ void UWrapBox::SetInnerSlotPadding(const struct FVector2D& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "WrapBox", "SetInnerSlotPadding"))
+	if (InSDKUtils::CanCall(Func, "WrapBox", "SetInnerSlotPadding", SDK_PARMS_SIZE(Params::WrapBox_SetInnerSlotPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19787,7 +19787,7 @@ void UWrapBoxSlot::SetFillEmptySpace(bool InbFillEmptySpace)
 
 	Parms.InbFillEmptySpace = InbFillEmptySpace;
 
-	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetFillEmptySpace"))
+	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetFillEmptySpace", SDK_PARMS_SIZE(Params::WrapBoxSlot_SetFillEmptySpace, InbFillEmptySpace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19815,7 +19815,7 @@ void UWrapBoxSlot::SetFillSpanWhenLessThan(float InFillSpanWhenLessThan)
 
 	Parms.InFillSpanWhenLessThan = InFillSpanWhenLessThan;
 
-	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetFillSpanWhenLessThan"))
+	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetFillSpanWhenLessThan", SDK_PARMS_SIZE(Params::WrapBoxSlot_SetFillSpanWhenLessThan, InFillSpanWhenLessThan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19843,7 +19843,7 @@ void UWrapBoxSlot::SetHorizontalAlignment(EHorizontalAlignment InHorizontalAlign
 
 	Parms.InHorizontalAlignment = InHorizontalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetHorizontalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetHorizontalAlignment", SDK_PARMS_SIZE(Params::WrapBoxSlot_SetHorizontalAlignment, InHorizontalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19871,7 +19871,7 @@ void UWrapBoxSlot::SetNewLine(bool InForceNewLine)
 
 	Parms.InForceNewLine = InForceNewLine;
 
-	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetNewLine"))
+	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetNewLine", SDK_PARMS_SIZE(Params::WrapBoxSlot_SetNewLine, InForceNewLine)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19899,7 +19899,7 @@ void UWrapBoxSlot::SetPadding(const struct FMargin& InPadding)
 
 	Parms.InPadding = std::move(InPadding);
 
-	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetPadding"))
+	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetPadding", SDK_PARMS_SIZE(Params::WrapBoxSlot_SetPadding, InPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19927,7 +19927,7 @@ void UWrapBoxSlot::SetVerticalAlignment(EVerticalAlignment InVerticalAlignment)
 
 	Parms.InVerticalAlignment = InVerticalAlignment;
 
-	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetVerticalAlignment"))
+	if (InSDKUtils::CanCall(Func, "WrapBoxSlot", "SetVerticalAlignment", SDK_PARMS_SIZE(Params::WrapBoxSlot_SetVerticalAlignment, InVerticalAlignment)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19953,7 +19953,7 @@ void UDragDropOperation::DragCancelled(const struct FPointerEvent& PointerEvent)
 
 	Parms.PointerEvent = std::move(PointerEvent);
 
-	if (InSDKUtils::CanCall(Func, "DragDropOperation", "DragCancelled"))
+	if (InSDKUtils::CanCall(Func, "DragDropOperation", "DragCancelled", SDK_PARMS_SIZE(Params::DragDropOperation_DragCancelled, PointerEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -19979,7 +19979,7 @@ void UDragDropOperation::Dragged(const struct FPointerEvent& PointerEvent)
 
 	Parms.PointerEvent = std::move(PointerEvent);
 
-	if (InSDKUtils::CanCall(Func, "DragDropOperation", "Dragged"))
+	if (InSDKUtils::CanCall(Func, "DragDropOperation", "Dragged", SDK_PARMS_SIZE(Params::DragDropOperation_Dragged, PointerEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20005,7 +20005,7 @@ void UDragDropOperation::Drop(const struct FPointerEvent& PointerEvent)
 
 	Parms.PointerEvent = std::move(PointerEvent);
 
-	if (InSDKUtils::CanCall(Func, "DragDropOperation", "Drop"))
+	if (InSDKUtils::CanCall(Func, "DragDropOperation", "Drop", SDK_PARMS_SIZE(Params::DragDropOperation_Drop, PointerEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20036,7 +20036,7 @@ struct FVector2D USlateBlueprintLibrary::AbsoluteToLocal(const struct FGeometry&
 	Parms.Geometry = std::move(Geometry);
 	Parms.AbsoluteCoordinate = std::move(AbsoluteCoordinate);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "AbsoluteToLocal"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "AbsoluteToLocal", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_AbsoluteToLocal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20070,7 +20070,7 @@ void USlateBlueprintLibrary::AbsoluteToViewport(class UObject* WorldContextObjec
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AbsoluteDesktopCoordinate = std::move(AbsoluteDesktopCoordinate);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "AbsoluteToViewport"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "AbsoluteToViewport", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_AbsoluteToViewport, ViewportPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20107,7 +20107,7 @@ bool USlateBlueprintLibrary::EqualEqual_SlateBrush(const struct FSlateBrush& A, 
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "EqualEqual_SlateBrush"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "EqualEqual_SlateBrush", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_EqualEqual_SlateBrush, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20138,7 +20138,7 @@ struct FVector2D USlateBlueprintLibrary::GetAbsoluteSize(const struct FGeometry&
 
 	Parms.Geometry = std::move(Geometry);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "GetAbsoluteSize"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "GetAbsoluteSize", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_GetAbsoluteSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20169,7 +20169,7 @@ struct FVector2D USlateBlueprintLibrary::GetLocalSize(const struct FGeometry& Ge
 
 	Parms.Geometry = std::move(Geometry);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "GetLocalSize"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "GetLocalSize", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_GetLocalSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20200,7 +20200,7 @@ struct FVector2D USlateBlueprintLibrary::GetLocalTopLeft(const struct FGeometry&
 
 	Parms.Geometry = std::move(Geometry);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "GetLocalTopLeft"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "GetLocalTopLeft", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_GetLocalTopLeft, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20233,7 +20233,7 @@ bool USlateBlueprintLibrary::IsUnderLocation(const struct FGeometry& Geometry, c
 	Parms.Geometry = std::move(Geometry);
 	Parms.AbsoluteCoordinate = std::move(AbsoluteCoordinate);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "IsUnderLocation"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "IsUnderLocation", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_IsUnderLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20266,7 +20266,7 @@ struct FVector2D USlateBlueprintLibrary::LocalToAbsolute(const struct FGeometry&
 	Parms.Geometry = std::move(Geometry);
 	Parms.LocalCoordinate = std::move(LocalCoordinate);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "LocalToAbsolute"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "LocalToAbsolute", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_LocalToAbsolute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20302,7 +20302,7 @@ void USlateBlueprintLibrary::LocalToViewport(class UObject* WorldContextObject, 
 	Parms.Geometry = std::move(Geometry);
 	Parms.LocalCoordinate = std::move(LocalCoordinate);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "LocalToViewport"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "LocalToViewport", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_LocalToViewport, ViewportPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20339,7 +20339,7 @@ float USlateBlueprintLibrary::Scalar_AbsoluteToLocal(const struct FGeometry& Geo
 	Parms.Geometry = std::move(Geometry);
 	Parms.AbsoluteScalar = AbsoluteScalar;
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Scalar_AbsoluteToLocal"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Scalar_AbsoluteToLocal", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_Scalar_AbsoluteToLocal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20372,7 +20372,7 @@ float USlateBlueprintLibrary::Scalar_LocalToAbsolute(const struct FGeometry& Geo
 	Parms.Geometry = std::move(Geometry);
 	Parms.LocalScalar = LocalScalar;
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Scalar_LocalToAbsolute"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Scalar_LocalToAbsolute", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_Scalar_LocalToAbsolute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20405,7 +20405,7 @@ void USlateBlueprintLibrary::ScreenToViewport(class UObject* WorldContextObject,
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ScreenPosition = std::move(ScreenPosition);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "ScreenToViewport"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "ScreenToViewport", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_ScreenToViewport, ViewportPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20441,7 +20441,7 @@ void USlateBlueprintLibrary::ScreenToWidgetAbsolute(class UObject* WorldContextO
 	Parms.ScreenPosition = std::move(ScreenPosition);
 	Parms.bIncludeWindowPosition = bIncludeWindowPosition;
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "ScreenToWidgetAbsolute"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "ScreenToWidgetAbsolute", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_ScreenToWidgetAbsolute, bIncludeWindowPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20479,7 +20479,7 @@ void USlateBlueprintLibrary::ScreenToWidgetLocal(class UObject* WorldContextObje
 	Parms.ScreenPosition = std::move(ScreenPosition);
 	Parms.bIncludeWindowPosition = bIncludeWindowPosition;
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "ScreenToWidgetLocal"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "ScreenToWidgetLocal", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_ScreenToWidgetLocal, bIncludeWindowPosition)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20513,7 +20513,7 @@ float USlateBlueprintLibrary::TransformScalarAbsoluteToLocal(const struct FGeome
 	Parms.Geometry = std::move(Geometry);
 	Parms.AbsoluteScalar = AbsoluteScalar;
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformScalarAbsoluteToLocal"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformScalarAbsoluteToLocal", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_TransformScalarAbsoluteToLocal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20546,7 +20546,7 @@ float USlateBlueprintLibrary::TransformScalarLocalToAbsolute(const struct FGeome
 	Parms.Geometry = std::move(Geometry);
 	Parms.LocalScalar = LocalScalar;
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformScalarLocalToAbsolute"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformScalarLocalToAbsolute", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_TransformScalarLocalToAbsolute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20579,7 +20579,7 @@ struct FVector2D USlateBlueprintLibrary::TransformVectorAbsoluteToLocal(const st
 	Parms.Geometry = std::move(Geometry);
 	Parms.AbsoluteVector = std::move(AbsoluteVector);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformVectorAbsoluteToLocal"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformVectorAbsoluteToLocal", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_TransformVectorAbsoluteToLocal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20612,7 +20612,7 @@ struct FVector2D USlateBlueprintLibrary::TransformVectorLocalToAbsolute(const st
 	Parms.Geometry = std::move(Geometry);
 	Parms.LocalVector = std::move(LocalVector);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformVectorLocalToAbsolute"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "TransformVectorLocalToAbsolute", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_TransformVectorLocalToAbsolute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20645,7 +20645,7 @@ struct FVector2D USlateBlueprintLibrary::Vector_AbsoluteToLocal(const struct FGe
 	Parms.Geometry = std::move(Geometry);
 	Parms.AbsoluteVector = std::move(AbsoluteVector);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Vector_AbsoluteToLocal"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Vector_AbsoluteToLocal", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_Vector_AbsoluteToLocal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20678,7 +20678,7 @@ struct FVector2D USlateBlueprintLibrary::Vector_LocalToAbsolute(const struct FGe
 	Parms.Geometry = std::move(Geometry);
 	Parms.LocalVector = std::move(LocalVector);
 
-	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Vector_LocalToAbsolute"))
+	if (InSDKUtils::CanCall(Func, "SlateBlueprintLibrary", "Vector_LocalToAbsolute", SDK_PARMS_SIZE(Params::SlateBlueprintLibrary_Vector_LocalToAbsolute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20709,7 +20709,7 @@ class UUMGSequencePlayer* UUserWidgetFunctionLibrary::Conv_UMGSequencePlayer(con
 
 	Parms.WidgetAnimationHandle = std::move(WidgetAnimationHandle);
 
-	if (InSDKUtils::CanCall(Func, "UserWidgetFunctionLibrary", "Conv_UMGSequencePlayer"))
+	if (InSDKUtils::CanCall(Func, "UserWidgetFunctionLibrary", "Conv_UMGSequencePlayer", SDK_PARMS_SIZE(Params::UserWidgetFunctionLibrary_Conv_UMGSequencePlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20733,7 +20733,7 @@ void UWidgetBlueprintLibrary::CancelDragDrop()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("WidgetBlueprintLibrary", "CancelDragDrop");
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CancelDragDrop"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CancelDragDrop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20766,7 +20766,7 @@ struct FEventReply UWidgetBlueprintLibrary::CaptureJoystick(struct FEventReply& 
 	Parms.CapturingWidget = CapturingWidget;
 	Parms.bInAllJoysticks = bInAllJoysticks;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CaptureJoystick"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CaptureJoystick", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_CaptureJoystick, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20801,7 +20801,7 @@ struct FEventReply UWidgetBlueprintLibrary::CaptureMouse(struct FEventReply& Rep
 	Parms.Reply = std::move(Reply);
 	Parms.CapturingWidget = CapturingWidget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CaptureMouse"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CaptureMouse", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_CaptureMouse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20836,7 +20836,7 @@ struct FEventReply UWidgetBlueprintLibrary::ClearUserFocus(struct FEventReply& R
 	Parms.Reply = std::move(Reply);
 	Parms.bInAllUsers = bInAllUsers;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "ClearUserFocus"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "ClearUserFocus", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_ClearUserFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20873,7 +20873,7 @@ class UUserWidget* UWidgetBlueprintLibrary::Create(class UObject* WorldContextOb
 	Parms.WidgetType = WidgetType;
 	Parms.OwningPlayer = OwningPlayer;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "Create"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "Create", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_Create, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20904,7 +20904,7 @@ class UDragDropOperation* UWidgetBlueprintLibrary::CreateDragDropOperation(TSubc
 
 	Parms.OperationClass = OperationClass;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CreateDragDropOperation"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "CreateDragDropOperation", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_CreateDragDropOperation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20939,7 +20939,7 @@ struct FEventReply UWidgetBlueprintLibrary::DetectDrag(struct FEventReply& Reply
 	Parms.WidgetDetectingDrag = WidgetDetectingDrag;
 	Parms.DragKey = std::move(DragKey);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DetectDrag"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DetectDrag", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DetectDrag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -20976,7 +20976,7 @@ struct FEventReply UWidgetBlueprintLibrary::DetectDragIfPressed(const struct FPo
 	Parms.WidgetDetectingDrag = WidgetDetectingDrag;
 	Parms.DragKey = std::move(DragKey);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DetectDragIfPressed"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DetectDragIfPressed", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DetectDragIfPressed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21000,7 +21000,7 @@ void UWidgetBlueprintLibrary::DismissAllMenus()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("WidgetBlueprintLibrary", "DismissAllMenus");
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DismissAllMenus"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DismissAllMenus", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21036,7 +21036,7 @@ void UWidgetBlueprintLibrary::DrawBox(struct FPaintContext& Context, const struc
 	Parms.Brush = Brush;
 	Parms.Tint = std::move(Tint);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawBox"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawBox", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DrawBox, Tint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21076,7 +21076,7 @@ void UWidgetBlueprintLibrary::DrawLine(struct FPaintContext& Context, const stru
 	Parms.bAntiAlias = bAntiAlias;
 	Parms.Thickness = Thickness;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawLine"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawLine", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DrawLine, Thickness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21114,7 +21114,7 @@ void UWidgetBlueprintLibrary::DrawLines(struct FPaintContext& Context, const TAr
 	Parms.bAntiAlias = bAntiAlias;
 	Parms.Thickness = Thickness;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawLines"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawLines", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DrawLines, Thickness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21156,7 +21156,7 @@ void UWidgetBlueprintLibrary::DrawSpline(struct FPaintContext& Context, const st
 	Parms.Tint = std::move(Tint);
 	Parms.Thickness = Thickness;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawSpline"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawSpline", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DrawSpline, Thickness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21192,7 +21192,7 @@ void UWidgetBlueprintLibrary::DrawText(struct FPaintContext& Context, const clas
 	Parms.Position = std::move(Position);
 	Parms.Tint = std::move(Tint);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawText"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawText", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DrawText, Tint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21234,7 +21234,7 @@ void UWidgetBlueprintLibrary::DrawTextFormatted(struct FPaintContext& Context, c
 	Parms.FontTypeFace = FontTypeFace;
 	Parms.Tint = std::move(Tint);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawTextFormatted"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "DrawTextFormatted", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_DrawTextFormatted, Tint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21265,7 +21265,7 @@ struct FEventReply UWidgetBlueprintLibrary::EndDragDrop(struct FEventReply& Repl
 
 	Parms.Reply = std::move(Reply);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "EndDragDrop"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "EndDragDrop", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_EndDragDrop, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21302,7 +21302,7 @@ void UWidgetBlueprintLibrary::GetAllWidgetsOfClass(class UObject* WorldContextOb
 	Parms.WidgetClass = WidgetClass;
 	Parms.TopLevelOnly = TopLevelOnly;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetAllWidgetsOfClass"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetAllWidgetsOfClass", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetAllWidgetsOfClass, TopLevelOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21338,7 +21338,7 @@ void UWidgetBlueprintLibrary::GetAllWidgetsWithInterface(class UObject* WorldCon
 	Parms.Interface = Interface;
 	Parms.TopLevelOnly = TopLevelOnly;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetAllWidgetsWithInterface"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetAllWidgetsWithInterface", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetAllWidgetsWithInterface, TopLevelOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21370,7 +21370,7 @@ class UObject* UWidgetBlueprintLibrary::GetBrushResource(const struct FSlateBrus
 
 	Parms.Brush = std::move(Brush);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetBrushResource"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetBrushResource", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetBrushResource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21401,7 +21401,7 @@ class UMaterialInterface* UWidgetBlueprintLibrary::GetBrushResourceAsMaterial(co
 
 	Parms.Brush = std::move(Brush);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetBrushResourceAsMaterial"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetBrushResourceAsMaterial", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetBrushResourceAsMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21432,7 +21432,7 @@ class UTexture2D* UWidgetBlueprintLibrary::GetBrushResourceAsTexture2D(const str
 
 	Parms.Brush = std::move(Brush);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetBrushResourceAsTexture2D"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetBrushResourceAsTexture2D", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetBrushResourceAsTexture2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21460,7 +21460,7 @@ class UDragDropOperation* UWidgetBlueprintLibrary::GetDragDroppingContent()
 
 	Params::WidgetBlueprintLibrary_GetDragDroppingContent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetDragDroppingContent"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetDragDroppingContent", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetDragDroppingContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21491,7 +21491,7 @@ class UMaterialInstanceDynamic* UWidgetBlueprintLibrary::GetDynamicMaterial(stru
 
 	Parms.Brush = std::move(Brush);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetDynamicMaterial", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetDynamicMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21524,7 +21524,7 @@ struct FInputEvent UWidgetBlueprintLibrary::GetInputEventFromCharacterEvent(cons
 
 	Parms.Event = std::move(Event);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromCharacterEvent"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromCharacterEvent", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetInputEventFromCharacterEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21555,7 +21555,7 @@ struct FInputEvent UWidgetBlueprintLibrary::GetInputEventFromKeyEvent(const stru
 
 	Parms.Event = std::move(Event);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromKeyEvent"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromKeyEvent", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetInputEventFromKeyEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21586,7 +21586,7 @@ struct FInputEvent UWidgetBlueprintLibrary::GetInputEventFromNavigationEvent(con
 
 	Parms.Event = std::move(Event);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromNavigationEvent"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromNavigationEvent", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetInputEventFromNavigationEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21617,7 +21617,7 @@ struct FInputEvent UWidgetBlueprintLibrary::GetInputEventFromPointerEvent(const 
 
 	Parms.Event = std::move(Event);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromPointerEvent"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetInputEventFromPointerEvent", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetInputEventFromPointerEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21648,7 +21648,7 @@ struct FKeyEvent UWidgetBlueprintLibrary::GetKeyEventFromAnalogInputEvent(const 
 
 	Parms.Event = std::move(Event);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetKeyEventFromAnalogInputEvent"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetKeyEventFromAnalogInputEvent", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetKeyEventFromAnalogInputEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21681,7 +21681,7 @@ void UWidgetBlueprintLibrary::GetSafeZonePadding(class UObject* WorldContextObje
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetSafeZonePadding"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "GetSafeZonePadding", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_GetSafeZonePadding, SpillOverPadding)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21716,7 +21716,7 @@ struct FEventReply UWidgetBlueprintLibrary::Handled()
 
 	Params::WidgetBlueprintLibrary_Handled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "Handled"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "Handled", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_Handled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21744,7 +21744,7 @@ bool UWidgetBlueprintLibrary::IsDragDropping()
 
 	Params::WidgetBlueprintLibrary_IsDragDropping Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "IsDragDropping"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "IsDragDropping", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_IsDragDropping, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21777,7 +21777,7 @@ struct FEventReply UWidgetBlueprintLibrary::LockMouse(struct FEventReply& Reply,
 	Parms.Reply = std::move(Reply);
 	Parms.CapturingWidget = CapturingWidget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "LockMouse"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "LockMouse", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_LockMouse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21810,7 +21810,7 @@ struct FSlateBrush UWidgetBlueprintLibrary::MakeBrushFromAsset(class USlateBrush
 
 	Parms.BrushAsset = BrushAsset;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "MakeBrushFromAsset"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "MakeBrushFromAsset", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_MakeBrushFromAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21845,7 +21845,7 @@ struct FSlateBrush UWidgetBlueprintLibrary::MakeBrushFromMaterial(class UMateria
 	Parms.Width = Width;
 	Parms.Height = Height;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "MakeBrushFromMaterial"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "MakeBrushFromMaterial", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_MakeBrushFromMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21880,7 +21880,7 @@ struct FSlateBrush UWidgetBlueprintLibrary::MakeBrushFromTexture(class UTexture2
 	Parms.Width = Width;
 	Parms.Height = Height;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "MakeBrushFromTexture"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "MakeBrushFromTexture", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_MakeBrushFromTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21908,7 +21908,7 @@ struct FSlateBrush UWidgetBlueprintLibrary::NoResourceBrush()
 
 	Params::WidgetBlueprintLibrary_NoResourceBrush Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "NoResourceBrush"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "NoResourceBrush", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_NoResourceBrush, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21941,7 +21941,7 @@ struct FEventReply UWidgetBlueprintLibrary::ReleaseJoystickCapture(struct FEvent
 	Parms.Reply = std::move(Reply);
 	Parms.bInAllJoysticks = bInAllJoysticks;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "ReleaseJoystickCapture"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "ReleaseJoystickCapture", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_ReleaseJoystickCapture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -21974,7 +21974,7 @@ struct FEventReply UWidgetBlueprintLibrary::ReleaseMouseCapture(struct FEventRep
 
 	Parms.Reply = std::move(Reply);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "ReleaseMouseCapture"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "ReleaseMouseCapture", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_ReleaseMouseCapture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22000,7 +22000,7 @@ void UWidgetBlueprintLibrary::RestorePreviousWindowTitleBarState()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("WidgetBlueprintLibrary", "RestorePreviousWindowTitleBarState");
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "RestorePreviousWindowTitleBarState"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "RestorePreviousWindowTitleBarState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22030,7 +22030,7 @@ void UWidgetBlueprintLibrary::SetBrushResourceToMaterial(struct FSlateBrush& Bru
 	Parms.Brush = std::move(Brush);
 	Parms.Material = Material;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetBrushResourceToMaterial"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetBrushResourceToMaterial", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetBrushResourceToMaterial, Material)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22062,7 +22062,7 @@ void UWidgetBlueprintLibrary::SetBrushResourceToTexture(struct FSlateBrush& Brus
 	Parms.Brush = std::move(Brush);
 	Parms.Texture = Texture;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetBrushResourceToTexture"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetBrushResourceToTexture", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetBrushResourceToTexture, Texture)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22098,7 +22098,7 @@ void UWidgetBlueprintLibrary::SetColorVisionDeficiencyType(EColorVisionDeficienc
 	Parms.CorrectDeficiency = CorrectDeficiency;
 	Parms.ShowCorrectionWithDeficiency = ShowCorrectionWithDeficiency;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetColorVisionDeficiencyType"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetColorVisionDeficiencyType", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetColorVisionDeficiencyType, ShowCorrectionWithDeficiency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22120,7 +22120,7 @@ void UWidgetBlueprintLibrary::SetFocusToGameViewport()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("WidgetBlueprintLibrary", "SetFocusToGameViewport");
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetFocusToGameViewport"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetFocusToGameViewport", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22155,7 +22155,7 @@ bool UWidgetBlueprintLibrary::SetHardwareCursor(class UObject* WorldContextObjec
 	Parms.CursorName = CursorName;
 	Parms.HotSpot = std::move(HotSpot);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetHardwareCursor"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetHardwareCursor", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetHardwareCursor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22193,7 +22193,7 @@ void UWidgetBlueprintLibrary::SetInputMode_GameAndUIEx(class APlayerController* 
 	Parms.bHideCursorDuringCapture = bHideCursorDuringCapture;
 	Parms.bFlushInput = bFlushInput;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetInputMode_GameAndUIEx"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetInputMode_GameAndUIEx", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetInputMode_GameAndUIEx, bFlushInput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22223,7 +22223,7 @@ void UWidgetBlueprintLibrary::SetInputMode_GameOnly(class APlayerController* Pla
 	Parms.PlayerController = PlayerController;
 	Parms.bFlushInput = bFlushInput;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetInputMode_GameOnly"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetInputMode_GameOnly", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetInputMode_GameOnly, bFlushInput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22257,7 +22257,7 @@ void UWidgetBlueprintLibrary::SetInputMode_UIOnlyEx(class APlayerController* Pla
 	Parms.InMouseLockMode = InMouseLockMode;
 	Parms.bFlushInput = bFlushInput;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetInputMode_UIOnlyEx"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetInputMode_UIOnlyEx", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetInputMode_UIOnlyEx, bFlushInput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22288,7 +22288,7 @@ struct FEventReply UWidgetBlueprintLibrary::SetMousePosition(struct FEventReply&
 	Parms.Reply = std::move(Reply);
 	Parms.NewMousePosition = std::move(NewMousePosition);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetMousePosition"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetMousePosition", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetMousePosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22325,7 +22325,7 @@ struct FEventReply UWidgetBlueprintLibrary::SetUserFocus(struct FEventReply& Rep
 	Parms.FocusWidget = FocusWidget;
 	Parms.bInAllUsers = bInAllUsers;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetUserFocus"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetUserFocus", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetUserFocus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22357,7 +22357,7 @@ void UWidgetBlueprintLibrary::SetWindowTitleBarCloseButtonActive(bool bActive)
 
 	Parms.bActive = bActive;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetWindowTitleBarCloseButtonActive"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetWindowTitleBarCloseButtonActive", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetWindowTitleBarCloseButtonActive, bActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22385,7 +22385,7 @@ void UWidgetBlueprintLibrary::SetWindowTitleBarOnCloseClickedDelegate(TDelegate<
 
 	Parms.Delegate = Delegate;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetWindowTitleBarOnCloseClickedDelegate"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetWindowTitleBarOnCloseClickedDelegate", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetWindowTitleBarOnCloseClickedDelegate, Delegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22421,7 +22421,7 @@ void UWidgetBlueprintLibrary::SetWindowTitleBarState(class UWidget* TitleBarCont
 	Parms.bWindowButtonsVisible = bWindowButtonsVisible;
 	Parms.bTitleBarVisible = bTitleBarVisible;
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetWindowTitleBarState"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "SetWindowTitleBarState", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_SetWindowTitleBarState, bTitleBarVisible)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22447,7 +22447,7 @@ struct FEventReply UWidgetBlueprintLibrary::Unhandled()
 
 	Params::WidgetBlueprintLibrary_Unhandled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "Unhandled"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "Unhandled", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_Unhandled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22478,7 +22478,7 @@ struct FEventReply UWidgetBlueprintLibrary::UnlockMouse(struct FEventReply& Repl
 
 	Parms.Reply = std::move(Reply);
 
-	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "UnlockMouse"))
+	if (InSDKUtils::CanCall(Func, "WidgetBlueprintLibrary", "UnlockMouse", SDK_PARMS_SIZE(Params::WidgetBlueprintLibrary_UnlockMouse, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22508,7 +22508,7 @@ struct FVector2D UWidgetLayoutLibrary::GetMousePositionOnPlatform()
 
 	Params::WidgetLayoutLibrary_GetMousePositionOnPlatform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetMousePositionOnPlatform"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetMousePositionOnPlatform", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetMousePositionOnPlatform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22539,7 +22539,7 @@ struct FVector2D UWidgetLayoutLibrary::GetMousePositionOnViewport(class UObject*
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetMousePositionOnViewport"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetMousePositionOnViewport", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetMousePositionOnViewport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22572,7 +22572,7 @@ bool UWidgetLayoutLibrary::GetMousePositionScaledByDPI(class APlayerController* 
 
 	Parms.Player = Player;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetMousePositionScaledByDPI"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetMousePositionScaledByDPI", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetMousePositionScaledByDPI, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22609,7 +22609,7 @@ struct FGeometry UWidgetLayoutLibrary::GetPlayerScreenWidgetGeometry(class APlay
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetPlayerScreenWidgetGeometry"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetPlayerScreenWidgetGeometry", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetPlayerScreenWidgetGeometry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22640,7 +22640,7 @@ float UWidgetLayoutLibrary::GetViewportScale(const class UObject* WorldContextOb
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetViewportScale"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetViewportScale", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetViewportScale, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22671,7 +22671,7 @@ struct FVector2D UWidgetLayoutLibrary::GetViewportSize(class UObject* WorldConte
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetViewportSize"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetViewportSize", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetViewportSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22702,7 +22702,7 @@ struct FGeometry UWidgetLayoutLibrary::GetViewportWidgetGeometry(class UObject* 
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetViewportWidgetGeometry"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "GetViewportWidgetGeometry", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_GetViewportWidgetGeometry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22738,7 +22738,7 @@ bool UWidgetLayoutLibrary::ProjectWorldLocationToWidgetPosition(class APlayerCon
 	Parms.WorldLocation = std::move(WorldLocation);
 	Parms.bPlayerViewportRelative = bPlayerViewportRelative;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "ProjectWorldLocationToWidgetPosition"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "ProjectWorldLocationToWidgetPosition", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_ProjectWorldLocationToWidgetPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22771,7 +22771,7 @@ void UWidgetLayoutLibrary::RemoveAllWidgets(class UObject* WorldContextObject)
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "RemoveAllWidgets"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "RemoveAllWidgets", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_RemoveAllWidgets, WorldContextObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22800,7 +22800,7 @@ class UBorderSlot* UWidgetLayoutLibrary::SlotAsBorderSlot(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsBorderSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsBorderSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsBorderSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22831,7 +22831,7 @@ class UCanvasPanelSlot* UWidgetLayoutLibrary::SlotAsCanvasSlot(class UWidget* Wi
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsCanvasSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsCanvasSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsCanvasSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22862,7 +22862,7 @@ class UGridSlot* UWidgetLayoutLibrary::SlotAsGridSlot(class UWidget* Widget)
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsGridSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsGridSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsGridSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22893,7 +22893,7 @@ class UHorizontalBoxSlot* UWidgetLayoutLibrary::SlotAsHorizontalBoxSlot(class UW
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsHorizontalBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsHorizontalBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsHorizontalBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22924,7 +22924,7 @@ class UOverlaySlot* UWidgetLayoutLibrary::SlotAsOverlaySlot(class UWidget* Widge
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsOverlaySlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsOverlaySlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsOverlaySlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22955,7 +22955,7 @@ class USafeZoneSlot* UWidgetLayoutLibrary::SlotAsSafeBoxSlot(class UWidget* Widg
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsSafeBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsSafeBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsSafeBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -22986,7 +22986,7 @@ class UScaleBoxSlot* UWidgetLayoutLibrary::SlotAsScaleBoxSlot(class UWidget* Wid
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsScaleBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsScaleBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsScaleBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23017,7 +23017,7 @@ class UScrollBoxSlot* UWidgetLayoutLibrary::SlotAsScrollBoxSlot(class UWidget* W
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsScrollBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsScrollBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsScrollBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23048,7 +23048,7 @@ class USizeBoxSlot* UWidgetLayoutLibrary::SlotAsSizeBoxSlot(class UWidget* Widge
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsSizeBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsSizeBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsSizeBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23079,7 +23079,7 @@ class UStackBoxSlot* UWidgetLayoutLibrary::SlotAsStackBoxSlot(class UWidget* Wid
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsStackBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsStackBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsStackBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23110,7 +23110,7 @@ class UUniformGridSlot* UWidgetLayoutLibrary::SlotAsUniformGridSlot(class UWidge
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsUniformGridSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsUniformGridSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsUniformGridSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23141,7 +23141,7 @@ class UVerticalBoxSlot* UWidgetLayoutLibrary::SlotAsVerticalBoxSlot(class UWidge
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsVerticalBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsVerticalBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsVerticalBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23172,7 +23172,7 @@ class UWidgetSwitcherSlot* UWidgetLayoutLibrary::SlotAsWidgetSwitcherSlot(class 
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsWidgetSwitcherSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsWidgetSwitcherSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsWidgetSwitcherSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -23203,7 +23203,7 @@ class UWrapBoxSlot* UWidgetLayoutLibrary::SlotAsWrapBoxSlot(class UWidget* Widge
 
 	Parms.Widget = Widget;
 
-	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsWrapBoxSlot"))
+	if (InSDKUtils::CanCall(Func, "WidgetLayoutLibrary", "SlotAsWrapBoxSlot", SDK_PARMS_SIZE(Params::WidgetLayoutLibrary_SlotAsWrapBoxSlot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void ABP_GenericKineticWeaponProjectile_C::ExecuteUbergraph_BP_GenericKineticWea
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponProjectile_C", "ExecuteUbergraph_BP_GenericKineticWeaponProjectile"))
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponProjectile_C", "ExecuteUbergraph_BP_GenericKineticWeaponProjectile", SDK_PARMS_SIZE(Params::BP_GenericKineticWeaponProjectile_C_ExecuteUbergraph_BP_GenericKineticWeaponProjectile, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_GenericKineticWeaponProjectile_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponProjectile_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponProjectile_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_GenericKineticWeaponProjectile_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponProjectile_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponProjectile_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_GenericKineticWeaponProjectile_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

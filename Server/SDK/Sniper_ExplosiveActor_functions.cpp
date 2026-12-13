@@ -24,7 +24,7 @@ void ASniper_ExplosiveActor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ASniper_ExplosiveActor_C::Multicast_Explode()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multicast_Explode", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "Multicast_Explode"))
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "Multicast_Explode", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -61,7 +61,7 @@ void ASniper_ExplosiveActor_C::IsMultiDamageActor(class AActor* Actor, bool* New
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "IsMultiDamageActor"))
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "IsMultiDamageActor", SDK_PARMS_SIZE(Params::Sniper_ExplosiveActor_C_IsMultiDamageActor, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -79,7 +79,7 @@ void ASniper_ExplosiveActor_C::Explosion_logic_on_server_and_standalone()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Explosion logic on server and standalone", FnName));
 
-	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "Explosion logic on server and standalone"))
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "Explosion logic on server and standalone", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -100,7 +100,7 @@ void ASniper_ExplosiveActor_C::ExecuteUbergraph_Sniper_ExplosiveActor(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "ExecuteUbergraph_Sniper_ExplosiveActor"))
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "ExecuteUbergraph_Sniper_ExplosiveActor", SDK_PARMS_SIZE(Params::Sniper_ExplosiveActor_C_ExecuteUbergraph_Sniper_ExplosiveActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -122,7 +122,7 @@ void ASniper_ExplosiveActor_C::CheckOcclusion(const struct FVector& TraceEnd, bo
 
 	Parms.TraceEnd = std::move(TraceEnd);
 
-	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "CheckOcclusion"))
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "CheckOcclusion", SDK_PARMS_SIZE(Params::Sniper_ExplosiveActor_C_CheckOcclusion, IsOccluded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

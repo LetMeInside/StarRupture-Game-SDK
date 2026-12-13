@@ -31,7 +31,7 @@ bool UEyeTrackerFunctionLibrary::GetGazeData(struct FEyeTrackerGazeData* OutGaze
 
 	Params::EyeTrackerFunctionLibrary_GetGazeData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "GetGazeData"))
+	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "GetGazeData", SDK_PARMS_SIZE(Params::EyeTrackerFunctionLibrary_GetGazeData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -63,7 +63,7 @@ bool UEyeTrackerFunctionLibrary::GetStereoGazeData(struct FEyeTrackerStereoGazeD
 
 	Params::EyeTrackerFunctionLibrary_GetStereoGazeData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "GetStereoGazeData"))
+	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "GetStereoGazeData", SDK_PARMS_SIZE(Params::EyeTrackerFunctionLibrary_GetStereoGazeData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -94,7 +94,7 @@ bool UEyeTrackerFunctionLibrary::IsEyeTrackerConnected()
 
 	Params::EyeTrackerFunctionLibrary_IsEyeTrackerConnected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "IsEyeTrackerConnected"))
+	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "IsEyeTrackerConnected", SDK_PARMS_SIZE(Params::EyeTrackerFunctionLibrary_IsEyeTrackerConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ bool UEyeTrackerFunctionLibrary::IsStereoGazeDataAvailable()
 
 	Params::EyeTrackerFunctionLibrary_IsStereoGazeDataAvailable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "IsStereoGazeDataAvailable"))
+	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "IsStereoGazeDataAvailable", SDK_PARMS_SIZE(Params::EyeTrackerFunctionLibrary_IsStereoGazeDataAvailable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -152,7 +152,7 @@ void UEyeTrackerFunctionLibrary::SetEyeTrackedPlayer(class APlayerController* Pl
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "SetEyeTrackedPlayer"))
+	if (InSDKUtils::CanCall(Func, "EyeTrackerFunctionLibrary", "SetEyeTrackedPlayer", SDK_PARMS_SIZE(Params::EyeTrackerFunctionLibrary_SetEyeTrackedPlayer, PlayerController)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

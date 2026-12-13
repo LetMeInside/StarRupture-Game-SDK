@@ -30,7 +30,7 @@ void ABP_Exploder_Tier3_Prototype_ShellActor_C::DestroyShellPartClosestToPoint(c
 
 	Parms.Point = std::move(Point);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_ShellActor_C", "DestroyShellPartClosestToPoint"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_ShellActor_C", "DestroyShellPartClosestToPoint", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Prototype_ShellActor_C_DestroyShellPartClosestToPoint, Point)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

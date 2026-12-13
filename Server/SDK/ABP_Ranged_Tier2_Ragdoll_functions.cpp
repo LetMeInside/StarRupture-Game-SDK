@@ -28,7 +28,7 @@ void UABP_Ranged_Tier2_Ragdoll_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_Ranged_Tier2_Ragdoll_C_AnimGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ABP_Ranged_Tier2_Ragdoll_C", "AnimGraph"))
+	if (InSDKUtils::CanCall(Func, "ABP_Ranged_Tier2_Ragdoll_C", "AnimGraph", SDK_PARMS_SIZE(Params::ABP_Ranged_Tier2_Ragdoll_C_AnimGraph, AnimGraph_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

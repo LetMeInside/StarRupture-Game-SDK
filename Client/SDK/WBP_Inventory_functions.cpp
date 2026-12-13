@@ -31,7 +31,7 @@ void UWBP_Inventory_C::MakeButtonBrush(ETabIcon Icon, struct FSlateBrush* Brush)
 
 	Parms.Icon = Icon;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Inventory_C", "MakeButtonBrush"))
+	if (InSDKUtils::CanCall(Func, "WBP_Inventory_C", "MakeButtonBrush", SDK_PARMS_SIZE(Params::WBP_Inventory_C_MakeButtonBrush, Brush)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

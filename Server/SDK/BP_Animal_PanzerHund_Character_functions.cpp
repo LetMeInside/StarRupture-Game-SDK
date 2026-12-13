@@ -28,7 +28,7 @@ bool ABP_Animal_PanzerHund_Character_C::ShouldMossBeActive()
 
 	Params::BP_Animal_PanzerHund_Character_C_ShouldMossBeActive Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ShouldMossBeActive"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ShouldMossBeActive", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_ShouldMossBeActive, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Animal_PanzerHund_Character_C::SetRolledCollision(bool NewIsRolledColli
 
 	Parms.NewIsRolledCollision = NewIsRolledCollision;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetRolledCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetRolledCollision", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_SetRolledCollision, NewIsRolledCollision)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Animal_PanzerHund_Character_C::SetMossVisibility(bool Visible)
 
 	Parms.Visible = Visible;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetMossVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetMossVisibility", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_SetMossVisibility, Visible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_Animal_PanzerHund_Character_C::SetDustDamageActivity(bool Active)
 
 	Parms.Active = Active;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetDustDamageActivity"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetDustDamageActivity", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_SetDustDamageActivity, Active)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void ABP_Animal_PanzerHund_Character_C::SetAudioState(const struct FGameplayTag&
 
 	Parms.EventTag = std::move(EventTag);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetAudioState"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "SetAudioState", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_SetAudioState, EventTag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void ABP_Animal_PanzerHund_Character_C::ReceiveEndPlay(EEndPlayReason EndPlayRea
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_ReceiveEndPlay, EndPlayReason_ReceiveEndPlay)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void ABP_Animal_PanzerHund_Character_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -175,7 +175,7 @@ void ABP_Animal_PanzerHund_Character_C::OnWaveFadeoutSubstageChanged_Event(const
 	Parms.Substage = Substage;
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnWaveFadeoutSubstageChanged_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnWaveFadeoutSubstageChanged_Event", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_OnWaveFadeoutSubstageChanged_Event, Progress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -190,7 +190,7 @@ void ABP_Animal_PanzerHund_Character_C::OnRep_IsRolledCollision()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_IsRolledCollision", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnRep_IsRolledCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnRep_IsRolledCollision", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -205,7 +205,7 @@ void ABP_Animal_PanzerHund_Character_C::OnRep_IsMossVisible()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_IsMossVisible", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnRep_IsMossVisible"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnRep_IsMossVisible", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -220,7 +220,7 @@ void ABP_Animal_PanzerHund_Character_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnPrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnPrepareForPooling", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -235,7 +235,7 @@ void ABP_Animal_PanzerHund_Character_C::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnPrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnPrepareForGame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -254,7 +254,7 @@ class UCrAiAnimalPanzerHundUpdateStateComponent* ABP_Animal_PanzerHund_Character
 
 	Params::BP_Animal_PanzerHund_Character_C_GetPanzerHundUpdateStateComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "GetPanzerHundUpdateStateComponent"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "GetPanzerHundUpdateStateComponent", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_GetPanzerHundUpdateStateComponent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -277,7 +277,7 @@ void ABP_Animal_PanzerHund_Character_C::ExecuteUbergraph_BP_Animal_PanzerHund_Ch
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ExecuteUbergraph_BP_Animal_PanzerHund_Character"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ExecuteUbergraph_BP_Animal_PanzerHund_Character", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_ExecuteUbergraph_BP_Animal_PanzerHund_Character, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -292,7 +292,7 @@ void ABP_Animal_PanzerHund_Character_C::DeactivateDust()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeactivateDust", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "DeactivateDust"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "DeactivateDust", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -319,7 +319,7 @@ void ABP_Animal_PanzerHund_Character_C::BndEvt__BP_Animal_PanzerHund_Character_S
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "BndEvt__BP_Animal_PanzerHund_Character_Sphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "BndEvt__BP_Animal_PanzerHund_Character_Sphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_BndEvt__BP_Animal_PanzerHund_Character_Sphere_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -350,7 +350,7 @@ void ABP_Animal_PanzerHund_Character_C::BndEvt__BP_Animal_PanzerHund_Character_S
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "BndEvt__BP_Animal_PanzerHund_Character_Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "BndEvt__BP_Animal_PanzerHund_Character_Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_BndEvt__BP_Animal_PanzerHund_Character_Sphere_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -365,7 +365,7 @@ void ABP_Animal_PanzerHund_Character_C::ActivateDust()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ActivateDust", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ActivateDust"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "ActivateDust", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -386,7 +386,7 @@ void ABP_Animal_PanzerHund_Character_C::OnMeshVisibilityUpdated(bool bIsMeshHidd
 
 	Parms.bIsMeshHidden_OnMeshVisibilityUpdated = bIsMeshHidden_OnMeshVisibilityUpdated;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnMeshVisibilityUpdated"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Character_C", "OnMeshVisibilityUpdated", SDK_PARMS_SIZE(Params::BP_Animal_PanzerHund_Character_C_OnMeshVisibilityUpdated, bIsMeshHidden_OnMeshVisibilityUpdated)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

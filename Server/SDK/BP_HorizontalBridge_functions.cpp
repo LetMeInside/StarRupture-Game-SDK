@@ -24,7 +24,7 @@ void ABP_HorizontalBridge_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridge_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridge_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_HorizontalBridge_C::ExecuteUbergraph_BP_HorizontalBridge(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridge_C", "ExecuteUbergraph_BP_HorizontalBridge"))
+	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridge_C", "ExecuteUbergraph_BP_HorizontalBridge", SDK_PARMS_SIZE(Params::BP_HorizontalBridge_C_ExecuteUbergraph_BP_HorizontalBridge, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ void ABP_HorizontalBridge_C::GetBuildingMeshes(class UMeshComponent** MainBody, 
 
 	Params::BP_HorizontalBridge_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridge_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridge_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_HorizontalBridge_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

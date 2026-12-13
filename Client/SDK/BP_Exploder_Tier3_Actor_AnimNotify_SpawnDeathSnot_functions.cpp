@@ -35,7 +35,7 @@ bool UBP_Exploder_Tier3_Actor_AnimNotify_SpawnDeathSnot_C::Received_Notify(class
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_AnimNotify_SpawnDeathSnot_C", "Received_Notify"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_AnimNotify_SpawnDeathSnot_C", "Received_Notify", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Actor_AnimNotify_SpawnDeathSnot_C_Received_Notify, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

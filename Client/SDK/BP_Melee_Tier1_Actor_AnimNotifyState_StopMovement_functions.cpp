@@ -37,7 +37,7 @@ bool UBP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C::Received_NotifyBegin(
 	Parms.TotalDuration = TotalDuration;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C", "Received_NotifyBegin"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C", "Received_NotifyBegin", SDK_PARMS_SIZE(Params::BP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C_Received_NotifyBegin, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ bool UBP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C::Received_NotifyEnd(cl
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C", "Received_NotifyEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C", "Received_NotifyEnd", SDK_PARMS_SIZE(Params::BP_Melee_Tier1_Actor_AnimNotifyState_StopMovement_C_Received_NotifyEnd, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

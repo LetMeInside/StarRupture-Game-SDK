@@ -30,7 +30,7 @@ const struct FColor UAudioModulationStyle::GetControlBusColor()
 
 	Params::AudioModulationStyle_GetControlBusColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetControlBusColor"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetControlBusColor", SDK_PARMS_SIZE(Params::AudioModulationStyle_GetControlBusColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ const struct FColor UAudioModulationStyle::GetControlBusMixColor()
 
 	Params::AudioModulationStyle_GetControlBusMixColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetControlBusMixColor"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetControlBusMixColor", SDK_PARMS_SIZE(Params::AudioModulationStyle_GetControlBusMixColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ const struct FColor UAudioModulationStyle::GetModulationGeneratorColor()
 
 	Params::AudioModulationStyle_GetModulationGeneratorColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetModulationGeneratorColor"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetModulationGeneratorColor", SDK_PARMS_SIZE(Params::AudioModulationStyle_GetModulationGeneratorColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ const struct FColor UAudioModulationStyle::GetParameterColor()
 
 	Params::AudioModulationStyle_GetParameterColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetParameterColor"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetParameterColor", SDK_PARMS_SIZE(Params::AudioModulationStyle_GetParameterColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ const struct FColor UAudioModulationStyle::GetPatchColor()
 
 	Params::AudioModulationStyle_GetPatchColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetPatchColor"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStyle", "GetPatchColor", SDK_PARMS_SIZE(Params::AudioModulationStyle_GetPatchColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ bool UAudioModulationDestination::ClearModulator()
 
 	Params::AudioModulationDestination_ClearModulator Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "ClearModulator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "ClearModulator", SDK_PARMS_SIZE(Params::AudioModulationDestination_ClearModulator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ bool UAudioModulationDestination::SetModulator(const class USoundModulatorBase* 
 
 	Parms.InModulator = InModulator;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "SetModulator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "SetModulator", SDK_PARMS_SIZE(Params::AudioModulationDestination_SetModulator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -229,7 +229,7 @@ const class USoundModulatorBase* UAudioModulationDestination::GetModulator() con
 
 	Params::AudioModulationDestination_GetModulator Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "GetModulator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "GetModulator", SDK_PARMS_SIZE(Params::AudioModulationDestination_GetModulator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -257,7 +257,7 @@ float UAudioModulationDestination::GetValue() const
 
 	Params::AudioModulationDestination_GetValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "GetValue"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationDestination", "GetValue", SDK_PARMS_SIZE(Params::AudioModulationDestination_GetValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -289,7 +289,7 @@ void UAudioModulationStatics::ActivateBus(const class UObject* WorldContextObjec
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Bus = Bus;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ActivateBus"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ActivateBus", SDK_PARMS_SIZE(Params::AudioModulationStatics_ActivateBus, Bus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -319,7 +319,7 @@ void UAudioModulationStatics::ActivateBusMix(const class UObject* WorldContextOb
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Mix = Mix;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ActivateBusMix"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ActivateBusMix", SDK_PARMS_SIZE(Params::AudioModulationStatics_ActivateBusMix, Mix)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -349,7 +349,7 @@ void UAudioModulationStatics::ActivateGenerator(const class UObject* WorldContex
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Generator = Generator;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ActivateGenerator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ActivateGenerator", SDK_PARMS_SIZE(Params::AudioModulationStatics_ActivateGenerator, Generator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ void UAudioModulationStatics::ClearAllGlobalBusMixValues(const class UObject* Wo
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.FadeTime = FadeTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ClearAllGlobalBusMixValues"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ClearAllGlobalBusMixValues", SDK_PARMS_SIZE(Params::AudioModulationStatics_ClearAllGlobalBusMixValues, FadeTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -411,7 +411,7 @@ void UAudioModulationStatics::ClearGlobalBusMixValue(const class UObject* WorldC
 	Parms.Bus = Bus;
 	Parms.FadeTime = FadeTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ClearGlobalBusMixValue"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "ClearGlobalBusMixValue", SDK_PARMS_SIZE(Params::AudioModulationStatics_ClearGlobalBusMixValue, FadeTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -444,7 +444,7 @@ class USoundModulationGeneratorADEnvelope* UAudioModulationStatics::CreateADEnve
 	Parms.Name_0 = Name_0;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateADEnvelopeGenerator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateADEnvelopeGenerator", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateADEnvelopeGenerator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -481,7 +481,7 @@ class USoundControlBus* UAudioModulationStatics::CreateBus(class UObject* WorldC
 	Parms.Parameter = Parameter;
 	Parms.Activate = Activate;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBus"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBus", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateBus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -522,7 +522,7 @@ class USoundControlBusMix* UAudioModulationStatics::CreateBusMix(class UObject* 
 	Parms.Duration = Duration;
 	Parms.bRetriggerOnActivation = bRetriggerOnActivation;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBusMix"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBusMix", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateBusMix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -565,7 +565,7 @@ class USoundControlBusMix* UAudioModulationStatics::CreateBusMixFromValue(const 
 	Parms.ReleaseTime = ReleaseTime;
 	Parms.bActivate = bActivate;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBusMixFromValue"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBusMixFromValue", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateBusMixFromValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -604,7 +604,7 @@ struct FSoundControlBusMixStage UAudioModulationStatics::CreateBusMixStage(const
 	Parms.AttackTime = AttackTime;
 	Parms.ReleaseTime = ReleaseTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBusMixStage"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateBusMixStage", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateBusMixStage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -639,7 +639,7 @@ class USoundModulationGeneratorEnvelopeFollower* UAudioModulationStatics::Create
 	Parms.Name_0 = Name_0;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateEnvelopeFollowerGenerator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateEnvelopeFollowerGenerator", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateEnvelopeFollowerGenerator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -674,7 +674,7 @@ class USoundModulationGeneratorLFO* UAudioModulationStatics::CreateLFOGenerator(
 	Parms.Name_0 = Name_0;
 	Parms.Params_0 = std::move(Params_0);
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateLFOGenerator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateLFOGenerator", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateLFOGenerator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -709,7 +709,7 @@ class UAudioModulationDestination* UAudioModulationStatics::CreateModulationDest
 	Parms.Name_0 = Name_0;
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateModulationDestination"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateModulationDestination", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateModulationDestination, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -746,7 +746,7 @@ class USoundModulationParameter* UAudioModulationStatics::CreateModulationParame
 	Parms.ParamClass = ParamClass;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateModulationParameter"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "CreateModulationParameter", SDK_PARMS_SIZE(Params::AudioModulationStatics_CreateModulationParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -776,7 +776,7 @@ void UAudioModulationStatics::DeactivateAllBusMixes(const class UObject* WorldCo
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateAllBusMixes"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateAllBusMixes", SDK_PARMS_SIZE(Params::AudioModulationStatics_DeactivateAllBusMixes, WorldContextObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -806,7 +806,7 @@ void UAudioModulationStatics::DeactivateBus(const class UObject* WorldContextObj
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Bus = Bus;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateBus"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateBus", SDK_PARMS_SIZE(Params::AudioModulationStatics_DeactivateBus, Bus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -836,7 +836,7 @@ void UAudioModulationStatics::DeactivateBusMix(const class UObject* WorldContext
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Mix = Mix;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateBusMix"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateBusMix", SDK_PARMS_SIZE(Params::AudioModulationStatics_DeactivateBusMix, Mix)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -866,7 +866,7 @@ void UAudioModulationStatics::DeactivateGenerator(const class UObject* WorldCont
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Generator = Generator;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateGenerator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "DeactivateGenerator", SDK_PARMS_SIZE(Params::AudioModulationStatics_DeactivateGenerator, Generator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -895,7 +895,7 @@ TSet<class USoundModulatorBase*> UAudioModulationStatics::GetModulatorsFromDesti
 
 	Parms.Destination = std::move(Destination);
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "GetModulatorsFromDestination"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "GetModulatorsFromDestination", SDK_PARMS_SIZE(Params::AudioModulationStatics_GetModulatorsFromDestination, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -928,7 +928,7 @@ float UAudioModulationStatics::GetModulatorValue(const class UObject* WorldConte
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "GetModulatorValue"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "GetModulatorValue", SDK_PARMS_SIZE(Params::AudioModulationStatics_GetModulatorValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -961,7 +961,7 @@ bool UAudioModulationStatics::IsControlBusMixActive(const class UObject* WorldCo
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Mix = Mix;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "IsControlBusMixActive"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "IsControlBusMixActive", SDK_PARMS_SIZE(Params::AudioModulationStatics_IsControlBusMixActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -998,7 +998,7 @@ TArray<struct FSoundControlBusMixStage> UAudioModulationStatics::LoadMixFromProf
 	Parms.bActivate = bActivate;
 	Parms.ProfileIndex = ProfileIndex;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "LoadMixFromProfile"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "LoadMixFromProfile", SDK_PARMS_SIZE(Params::AudioModulationStatics_LoadMixFromProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1032,7 +1032,7 @@ void UAudioModulationStatics::SaveMixToProfile(const class UObject* WorldContext
 	Parms.Mix = Mix;
 	Parms.ProfileIndex = ProfileIndex;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "SaveMixToProfile"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "SaveMixToProfile", SDK_PARMS_SIZE(Params::AudioModulationStatics_SaveMixToProfile, ProfileIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1066,7 +1066,7 @@ void UAudioModulationStatics::SetGlobalBusMixValue(const class UObject* WorldCon
 	Parms.Value = Value;
 	Parms.FadeTime = FadeTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "SetGlobalBusMixValue"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "SetGlobalBusMixValue", SDK_PARMS_SIZE(Params::AudioModulationStatics_SetGlobalBusMixValue, FadeTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1104,7 +1104,7 @@ void UAudioModulationStatics::UpdateMix(const class UObject* WorldContextObject,
 	Parms.Duration = Duration;
 	Parms.bRetriggerOnActivation = bRetriggerOnActivation;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateMix"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateMix", SDK_PARMS_SIZE(Params::AudioModulationStatics_UpdateMix, bRetriggerOnActivation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1144,7 +1144,7 @@ void UAudioModulationStatics::UpdateMixByFilter(const class UObject* WorldContex
 	Parms.Value = Value;
 	Parms.FadeTime = FadeTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateMixByFilter"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateMixByFilter", SDK_PARMS_SIZE(Params::AudioModulationStatics_UpdateMixByFilter, FadeTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1176,7 +1176,7 @@ void UAudioModulationStatics::UpdateMixFromObject(const class UObject* WorldCont
 	Parms.Mix = Mix;
 	Parms.FadeTime = FadeTime;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateMixFromObject"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateMixFromObject", SDK_PARMS_SIZE(Params::AudioModulationStatics_UpdateMixFromObject, FadeTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1206,7 +1206,7 @@ void UAudioModulationStatics::UpdateModulator(const class UObject* WorldContextO
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Modulator = Modulator;
 
-	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateModulator"))
+	if (InSDKUtils::CanCall(Func, "AudioModulationStatics", "UpdateModulator", SDK_PARMS_SIZE(Params::AudioModulationStatics_UpdateModulator, Modulator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1228,7 +1228,7 @@ void USoundControlBusMix::ActivateMix()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SoundControlBusMix", "ActivateMix");
 
-	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "ActivateMix"))
+	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "ActivateMix", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1250,7 +1250,7 @@ void USoundControlBusMix::DeactivateAllMixes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SoundControlBusMix", "DeactivateAllMixes");
 
-	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "DeactivateAllMixes"))
+	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "DeactivateAllMixes", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1272,7 +1272,7 @@ void USoundControlBusMix::DeactivateMix()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SoundControlBusMix", "DeactivateMix");
 
-	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "DeactivateMix"))
+	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "DeactivateMix", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1294,7 +1294,7 @@ void USoundControlBusMix::LoadMixFromProfile()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SoundControlBusMix", "LoadMixFromProfile");
 
-	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "LoadMixFromProfile"))
+	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "LoadMixFromProfile", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1316,7 +1316,7 @@ void USoundControlBusMix::SaveMixToProfile()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SoundControlBusMix", "SaveMixToProfile");
 
-	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "SaveMixToProfile"))
+	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "SaveMixToProfile", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1338,7 +1338,7 @@ void USoundControlBusMix::SoloMix()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SoundControlBusMix", "SoloMix");
 
-	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "SoloMix"))
+	if (InSDKUtils::CanCall(Func, "SoundControlBusMix", "SoloMix", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

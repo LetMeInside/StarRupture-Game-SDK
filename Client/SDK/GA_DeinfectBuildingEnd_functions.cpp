@@ -30,7 +30,7 @@ void UGA_DeinfectBuildingEnd_C::ExecuteUbergraph_GA_DeinfectBuildingEnd(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "ExecuteUbergraph_GA_DeinfectBuildingEnd"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "ExecuteUbergraph_GA_DeinfectBuildingEnd", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_ExecuteUbergraph_GA_DeinfectBuildingEnd, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_DeinfectBuildingEnd_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UGA_DeinfectBuildingEnd_C::OnCancelled_ACD85B004247D12B651B33992C0271A3(cla
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnCancelled_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnCancelled_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnCancelled_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UGA_DeinfectBuildingEnd_C::OnFppMontageBlendOut_ACD85B004247D12B651B33992C0
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageBlendOut_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageBlendOut_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnFppMontageBlendOut_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UGA_DeinfectBuildingEnd_C::OnFppMontageEnded_ACD85B004247D12B651B33992C0271
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageEnded_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageEnded_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnFppMontageEnded_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void UGA_DeinfectBuildingEnd_C::OnFppMontageNotifyBegin_ACD85B004247D12B651B3399
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageNotifyBegin_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageNotifyBegin_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnFppMontageNotifyBegin_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void UGA_DeinfectBuildingEnd_C::OnFppMontageNotifyEnd_ACD85B004247D12B651B33992C
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageNotifyEnd_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnFppMontageNotifyEnd_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnFppMontageNotifyEnd_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -171,7 +171,7 @@ void UGA_DeinfectBuildingEnd_C::OnInterrupted_ACD85B004247D12B651B33992C0271A3(c
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnInterrupted_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnInterrupted_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnInterrupted_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -192,7 +192,7 @@ void UGA_DeinfectBuildingEnd_C::OnNotLocallyControlledTppMontageBlendOut_ACD85B0
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnNotLocallyControlledTppMontageBlendOut_ACD85B004247D12B651B33992C0271A3"))
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuildingEnd_C", "OnNotLocallyControlledTppMontageBlendOut_ACD85B004247D12B651B33992C0271A3", SDK_PARMS_SIZE(Params::GA_DeinfectBuildingEnd_C_OnNotLocallyControlledTppMontageBlendOut_ACD85B004247D12B651B33992C0271A3, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -28,7 +28,7 @@ bool IMassActorPoolableInterface::CanBePooled()
 
 	Params::MassActorPoolableInterface_CanBePooled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "CanBePooled"))
+	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "CanBePooled", SDK_PARMS_SIZE(Params::MassActorPoolableInterface_CanBePooled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -50,7 +50,7 @@ void IMassActorPoolableInterface::PrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"PrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForGame", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ void IMassActorPoolableInterface::PrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"PrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "MassActorPoolableInterface", "PrepareForPooling", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ void UMassAgentComponent::Disable()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassAgentComponent", "Disable");
 
-	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "Disable"))
+	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "Disable", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ void UMassAgentComponent::Enable()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassAgentComponent", "Enable");
 
-	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "Enable"))
+	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "Enable", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ void UMassAgentComponent::KillEntity(const bool bDestroyActor)
 
 	Parms.bDestroyActor = bDestroyActor;
 
-	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "KillEntity"))
+	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "KillEntity", SDK_PARMS_SIZE(Params::MassAgentComponent_KillEntity, bDestroyActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -164,7 +164,7 @@ void UMassAgentComponent::OnRep_NetID()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassAgentComponent", "OnRep_NetID");
 
-	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "OnRep_NetID"))
+	if (InSDKUtils::CanCall(Func, "MassAgentComponent", "OnRep_NetID", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

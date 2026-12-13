@@ -35,7 +35,7 @@ struct FAssetData UAssetRegistryHelpers::CreateAssetData(const class UObject* In
 	Parms.InAsset = InAsset;
 	Parms.bAllowBlueprintClass = bAllowBlueprintClass;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "CreateAssetData"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "CreateAssetData", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_CreateAssetData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ class UClass* UAssetRegistryHelpers::FindAssetNativeClass(const struct FAssetDat
 
 	Parms.AssetData = std::move(AssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "FindAssetNativeClass"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "FindAssetNativeClass", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_FindAssetNativeClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -97,7 +97,7 @@ class UObject* UAssetRegistryHelpers::GetAsset(const struct FAssetData& InAssetD
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetAsset"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetAsset", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -125,7 +125,7 @@ TScriptInterface<class IAssetRegistry> UAssetRegistryHelpers::GetAssetRegistry()
 
 	Params::AssetRegistryHelpers_GetAssetRegistry Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetAssetRegistry"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetAssetRegistry", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetAssetRegistry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -156,7 +156,7 @@ void UAssetRegistryHelpers::GetBlueprintAssets(const struct FARFilter& InFilter,
 
 	Parms.InFilter = std::move(InFilter);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetBlueprintAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetBlueprintAssets", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetBlueprintAssets, OutAssetData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -188,7 +188,7 @@ class UClass* UAssetRegistryHelpers::GetClass(const struct FAssetData& InAssetDa
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetClass"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetClass", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ class FString UAssetRegistryHelpers::GetExportTextName(const struct FAssetData& 
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetExportTextName"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetExportTextName", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetExportTextName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -250,7 +250,7 @@ class FString UAssetRegistryHelpers::GetFullName(const struct FAssetData& InAsse
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetFullName"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetFullName", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetFullName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -284,7 +284,7 @@ bool UAssetRegistryHelpers::GetTagValue(const struct FAssetData& InAssetData, co
 	Parms.InAssetData = std::move(InAssetData);
 	Parms.InTagName = InTagName;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetTagValue"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetTagValue", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_GetTagValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -318,7 +318,7 @@ bool UAssetRegistryHelpers::IsAssetLoaded(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsAssetLoaded"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsAssetLoaded", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_IsAssetLoaded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -349,7 +349,7 @@ bool UAssetRegistryHelpers::IsRedirector(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsRedirector"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsRedirector", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_IsRedirector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -380,7 +380,7 @@ bool UAssetRegistryHelpers::IsUAsset(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsUAsset"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsUAsset", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_IsUAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -411,7 +411,7 @@ bool UAssetRegistryHelpers::IsValid(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsValid", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -444,7 +444,7 @@ struct FARFilter UAssetRegistryHelpers::SetFilterTagsAndValues(const struct FARF
 	Parms.InFilter = std::move(InFilter);
 	Parms.InTagsAndValues = std::move(InTagsAndValues);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SetFilterTagsAndValues"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SetFilterTagsAndValues", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_SetFilterTagsAndValues, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -476,7 +476,7 @@ void UAssetRegistryHelpers::SortByAssetName(TArray<struct FAssetData>& Assets, E
 	Parms.Assets = std::move(Assets);
 	Parms.SortOrder = SortOrder;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SortByAssetName"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SortByAssetName", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_SortByAssetName, SortOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -510,7 +510,7 @@ void UAssetRegistryHelpers::SortByPredicate(TArray<struct FAssetData>& Assets, T
 	Parms.SortingPredicate = SortingPredicate;
 	Parms.SortOrder = SortOrder;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SortByPredicate"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SortByPredicate", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_SortByPredicate, SortOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -541,7 +541,7 @@ struct FSoftObjectPath UAssetRegistryHelpers::ToSoftObjectPath(const struct FAss
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "ToSoftObjectPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "ToSoftObjectPath", SDK_PARMS_SIZE(Params::AssetRegistryHelpers_ToSoftObjectPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -569,7 +569,7 @@ void IAssetRegistry::PrioritizeSearchPath(const class FString& PathToPrioritize)
 
 	Parms.PathToPrioritize = std::move(PathToPrioritize);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "PrioritizeSearchPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "PrioritizeSearchPath", SDK_PARMS_SIZE(Params::AssetRegistry_PrioritizeSearchPath, PathToPrioritize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -597,7 +597,7 @@ void IAssetRegistry::ScanFilesSynchronous(const TArray<class FString>& InFilePat
 	Parms.InFilePaths = std::move(InFilePaths);
 	Parms.bForceRescan = bForceRescan;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanFilesSynchronous"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanFilesSynchronous", SDK_PARMS_SIZE(Params::AssetRegistry_ScanFilesSynchronous, bForceRescan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -623,7 +623,7 @@ void IAssetRegistry::ScanModifiedAssetFiles(const TArray<class FString>& InFileP
 
 	Parms.InFilePaths = std::move(InFilePaths);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanModifiedAssetFiles"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanModifiedAssetFiles", SDK_PARMS_SIZE(Params::AssetRegistry_ScanModifiedAssetFiles, InFilePaths)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -653,7 +653,7 @@ void IAssetRegistry::ScanPathsSynchronous(const TArray<class FString>& InPaths, 
 	Parms.bForceRescan = bForceRescan;
 	Parms.bIgnoreDenyListScanFilters = bIgnoreDenyListScanFilters;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanPathsSynchronous"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanPathsSynchronous", SDK_PARMS_SIZE(Params::AssetRegistry_ScanPathsSynchronous, bIgnoreDenyListScanFilters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -679,7 +679,7 @@ void IAssetRegistry::SearchAllAssets(bool bSynchronousSearch)
 
 	Parms.bSynchronousSearch = bSynchronousSearch;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "SearchAllAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "SearchAllAssets", SDK_PARMS_SIZE(Params::AssetRegistry_SearchAllAssets, bSynchronousSearch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -699,7 +699,7 @@ void IAssetRegistry::WaitForCompletion()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"WaitForCompletion", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForCompletion"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForCompletion", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -725,7 +725,7 @@ void IAssetRegistry::WaitForPackage(const class FString& PackageName)
 
 	Parms.PackageName = std::move(PackageName);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForPackage"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForPackage", SDK_PARMS_SIZE(Params::AssetRegistry_WaitForPackage, PackageName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -753,7 +753,7 @@ bool IAssetRegistry::GetAllAssets(TArray<struct FAssetData>* OutAssetData, bool 
 
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllAssets", SDK_PARMS_SIZE(Params::AssetRegistry_GetAllAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -782,7 +782,7 @@ void IAssetRegistry::GetAllCachedPaths(TArray<class FString>* OutPathList) const
 
 	Params::AssetRegistry_GetAllCachedPaths Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllCachedPaths"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllCachedPaths", SDK_PARMS_SIZE(Params::AssetRegistry_GetAllCachedPaths, OutPathList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -813,7 +813,7 @@ bool IAssetRegistry::GetAncestorClassNames(const struct FTopLevelAssetPath& Clas
 
 	Parms.ClassPathName = std::move(ClassPathName);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAncestorClassNames"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAncestorClassNames", SDK_PARMS_SIZE(Params::AssetRegistry_GetAncestorClassNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -847,7 +847,7 @@ struct FAssetData IAssetRegistry::GetAssetByObjectPath(const class FName ObjectP
 	Parms.ObjectPath = ObjectPath;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetByObjectPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetByObjectPath", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetByObjectPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -879,7 +879,7 @@ bool IAssetRegistry::GetAssets(const struct FARFilter& Filter, TArray<struct FAs
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssets", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -914,7 +914,7 @@ bool IAssetRegistry::GetAssetsByClass(const struct FTopLevelAssetPath& ClassPath
 	Parms.ClassPathName = std::move(ClassPathName);
 	Parms.bSearchSubClasses = bSearchSubClasses;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByClass"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByClass", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -951,7 +951,7 @@ bool IAssetRegistry::GetAssetsByPackageName(class FName PackageName, TArray<stru
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPackageName"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPackageName", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByPackageName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -988,7 +988,7 @@ bool IAssetRegistry::GetAssetsByPath(class FName PackagePath, TArray<struct FAss
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPath", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1025,7 +1025,7 @@ bool IAssetRegistry::GetAssetsByPaths(const TArray<class FName>& PackagePaths, T
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPaths"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPaths", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByPaths, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1059,7 +1059,7 @@ void IAssetRegistry::GetDerivedClassNames(const TArray<struct FTopLevelAssetPath
 	Parms.ClassNames = std::move(ClassNames);
 	Parms.ExcludedClassNames = std::move(ExcludedClassNames);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetDerivedClassNames"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetDerivedClassNames", SDK_PARMS_SIZE(Params::AssetRegistry_GetDerivedClassNames, OutDerivedClassNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1092,7 +1092,7 @@ bool IAssetRegistry::GetInMemoryAssets(const struct FARFilter& Filter, TArray<st
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetInMemoryAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetInMemoryAssets", SDK_PARMS_SIZE(Params::AssetRegistry_GetInMemoryAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1126,7 +1126,7 @@ void IAssetRegistry::GetSubPaths(const class FString& InBasePath, TArray<class F
 	Parms.InBasePath = std::move(InBasePath);
 	Parms.bInRecurse = bInRecurse;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetSubPaths"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetSubPaths", SDK_PARMS_SIZE(Params::AssetRegistry_GetSubPaths, bInRecurse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1158,7 +1158,7 @@ bool IAssetRegistry::HasAssets(const class FName PackagePath, const bool bRecurs
 	Parms.PackagePath = PackagePath;
 	Parms.bRecursive = bRecursive;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "HasAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "HasAssets", SDK_PARMS_SIZE(Params::AssetRegistry_HasAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1184,7 +1184,7 @@ bool IAssetRegistry::IsLoadingAssets() const
 
 	Params::AssetRegistry_IsLoadingAssets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsLoadingAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsLoadingAssets", SDK_PARMS_SIZE(Params::AssetRegistry_IsLoadingAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1210,7 +1210,7 @@ bool IAssetRegistry::IsSearchAllAssets() const
 
 	Params::AssetRegistry_IsSearchAllAssets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAllAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAllAssets", SDK_PARMS_SIZE(Params::AssetRegistry_IsSearchAllAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1236,7 +1236,7 @@ bool IAssetRegistry::IsSearchAsync() const
 
 	Params::AssetRegistry_IsSearchAsync Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAsync"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAsync", SDK_PARMS_SIZE(Params::AssetRegistry_IsSearchAsync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1269,7 +1269,7 @@ struct FAssetData IAssetRegistry::K2_GetAssetByObjectPath(const struct FSoftObje
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetAssetByObjectPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetAssetByObjectPath", SDK_PARMS_SIZE(Params::AssetRegistry_K2_GetAssetByObjectPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1301,7 +1301,7 @@ bool IAssetRegistry::K2_GetDependencies(class FName PackageName, const struct FA
 	Parms.PackageName = PackageName;
 	Parms.DependencyOptions = std::move(DependencyOptions);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetDependencies"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetDependencies", SDK_PARMS_SIZE(Params::AssetRegistry_K2_GetDependencies, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1336,7 +1336,7 @@ bool IAssetRegistry::K2_GetReferencers(class FName PackageName, const struct FAs
 	Parms.PackageName = PackageName;
 	Parms.ReferenceOptions = std::move(ReferenceOptions);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetReferencers"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetReferencers", SDK_PARMS_SIZE(Params::AssetRegistry_K2_GetReferencers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1369,7 +1369,7 @@ void IAssetRegistry::RunAssetsThroughFilter(TArray<struct FAssetData>& AssetData
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "RunAssetsThroughFilter"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "RunAssetsThroughFilter", SDK_PARMS_SIZE(Params::AssetRegistry_RunAssetsThroughFilter, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1399,7 +1399,7 @@ void IAssetRegistry::UseFilterToExcludeAssets(TArray<struct FAssetData>& AssetDa
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "UseFilterToExcludeAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "UseFilterToExcludeAssets", SDK_PARMS_SIZE(Params::AssetRegistry_UseFilterToExcludeAssets, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1427,7 +1427,7 @@ void UAssetRegistryImpl::PrioritizeSearchPath(const class FString& PathToPriorit
 
 	Parms.PathToPrioritize = std::move(PathToPrioritize);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "PrioritizeSearchPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "PrioritizeSearchPath", SDK_PARMS_SIZE(Params::AssetRegistry_PrioritizeSearchPath, PathToPrioritize)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1455,7 +1455,7 @@ void UAssetRegistryImpl::ScanFilesSynchronous(const TArray<class FString>& InFil
 	Parms.InFilePaths = std::move(InFilePaths);
 	Parms.bForceRescan = bForceRescan;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanFilesSynchronous"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanFilesSynchronous", SDK_PARMS_SIZE(Params::AssetRegistry_ScanFilesSynchronous, bForceRescan)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1481,7 +1481,7 @@ void UAssetRegistryImpl::ScanModifiedAssetFiles(const TArray<class FString>& InF
 
 	Parms.InFilePaths = std::move(InFilePaths);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanModifiedAssetFiles"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanModifiedAssetFiles", SDK_PARMS_SIZE(Params::AssetRegistry_ScanModifiedAssetFiles, InFilePaths)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1511,7 +1511,7 @@ void UAssetRegistryImpl::ScanPathsSynchronous(const TArray<class FString>& InPat
 	Parms.bForceRescan = bForceRescan;
 	Parms.bIgnoreDenyListScanFilters = bIgnoreDenyListScanFilters;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanPathsSynchronous"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanPathsSynchronous", SDK_PARMS_SIZE(Params::AssetRegistry_ScanPathsSynchronous, bIgnoreDenyListScanFilters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1537,7 +1537,7 @@ void UAssetRegistryImpl::SearchAllAssets(bool bSynchronousSearch)
 
 	Parms.bSynchronousSearch = bSynchronousSearch;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "SearchAllAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "SearchAllAssets", SDK_PARMS_SIZE(Params::AssetRegistry_SearchAllAssets, bSynchronousSearch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1557,7 +1557,7 @@ void UAssetRegistryImpl::WaitForCompletion()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"WaitForCompletion", FnName));
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForCompletion"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForCompletion", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1583,7 +1583,7 @@ void UAssetRegistryImpl::WaitForPackage(const class FString& PackageName)
 
 	Parms.PackageName = std::move(PackageName);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForPackage"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForPackage", SDK_PARMS_SIZE(Params::AssetRegistry_WaitForPackage, PackageName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1611,7 +1611,7 @@ bool UAssetRegistryImpl::GetAllAssets(TArray<struct FAssetData>* OutAssetData, b
 
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllAssets", SDK_PARMS_SIZE(Params::AssetRegistry_GetAllAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1640,7 +1640,7 @@ void UAssetRegistryImpl::GetAllCachedPaths(TArray<class FString>* OutPathList) c
 
 	Params::AssetRegistry_GetAllCachedPaths Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllCachedPaths"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllCachedPaths", SDK_PARMS_SIZE(Params::AssetRegistry_GetAllCachedPaths, OutPathList)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1671,7 +1671,7 @@ bool UAssetRegistryImpl::GetAncestorClassNames(const struct FTopLevelAssetPath& 
 
 	Parms.ClassPathName = std::move(ClassPathName);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAncestorClassNames"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAncestorClassNames", SDK_PARMS_SIZE(Params::AssetRegistry_GetAncestorClassNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1705,7 +1705,7 @@ struct FAssetData UAssetRegistryImpl::GetAssetByObjectPath(const class FName Obj
 	Parms.ObjectPath = ObjectPath;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetByObjectPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetByObjectPath", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetByObjectPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1737,7 +1737,7 @@ bool UAssetRegistryImpl::GetAssets(const struct FARFilter& Filter, TArray<struct
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssets", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1772,7 +1772,7 @@ bool UAssetRegistryImpl::GetAssetsByClass(const struct FTopLevelAssetPath& Class
 	Parms.ClassPathName = std::move(ClassPathName);
 	Parms.bSearchSubClasses = bSearchSubClasses;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByClass"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByClass", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1809,7 +1809,7 @@ bool UAssetRegistryImpl::GetAssetsByPackageName(class FName PackageName, TArray<
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPackageName"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPackageName", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByPackageName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1846,7 +1846,7 @@ bool UAssetRegistryImpl::GetAssetsByPath(class FName PackagePath, TArray<struct 
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPath", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1883,7 +1883,7 @@ bool UAssetRegistryImpl::GetAssetsByPaths(const TArray<class FName>& PackagePath
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPaths"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPaths", SDK_PARMS_SIZE(Params::AssetRegistry_GetAssetsByPaths, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1917,7 +1917,7 @@ void UAssetRegistryImpl::GetDerivedClassNames(const TArray<struct FTopLevelAsset
 	Parms.ClassNames = std::move(ClassNames);
 	Parms.ExcludedClassNames = std::move(ExcludedClassNames);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetDerivedClassNames"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetDerivedClassNames", SDK_PARMS_SIZE(Params::AssetRegistry_GetDerivedClassNames, OutDerivedClassNames)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1950,7 +1950,7 @@ bool UAssetRegistryImpl::GetInMemoryAssets(const struct FARFilter& Filter, TArra
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetInMemoryAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetInMemoryAssets", SDK_PARMS_SIZE(Params::AssetRegistry_GetInMemoryAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1984,7 +1984,7 @@ void UAssetRegistryImpl::GetSubPaths(const class FString& InBasePath, TArray<cla
 	Parms.InBasePath = std::move(InBasePath);
 	Parms.bInRecurse = bInRecurse;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetSubPaths"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetSubPaths", SDK_PARMS_SIZE(Params::AssetRegistry_GetSubPaths, bInRecurse)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2016,7 +2016,7 @@ bool UAssetRegistryImpl::HasAssets(const class FName PackagePath, const bool bRe
 	Parms.PackagePath = PackagePath;
 	Parms.bRecursive = bRecursive;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "HasAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "HasAssets", SDK_PARMS_SIZE(Params::AssetRegistry_HasAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2042,7 +2042,7 @@ bool UAssetRegistryImpl::IsLoadingAssets() const
 
 	Params::AssetRegistry_IsLoadingAssets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsLoadingAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsLoadingAssets", SDK_PARMS_SIZE(Params::AssetRegistry_IsLoadingAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2068,7 +2068,7 @@ bool UAssetRegistryImpl::IsSearchAllAssets() const
 
 	Params::AssetRegistry_IsSearchAllAssets Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAllAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAllAssets", SDK_PARMS_SIZE(Params::AssetRegistry_IsSearchAllAssets, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2094,7 +2094,7 @@ bool UAssetRegistryImpl::IsSearchAsync() const
 
 	Params::AssetRegistry_IsSearchAsync Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAsync"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAsync", SDK_PARMS_SIZE(Params::AssetRegistry_IsSearchAsync, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2127,7 +2127,7 @@ struct FAssetData UAssetRegistryImpl::K2_GetAssetByObjectPath(const struct FSoft
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetAssetByObjectPath"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetAssetByObjectPath", SDK_PARMS_SIZE(Params::AssetRegistry_K2_GetAssetByObjectPath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2159,7 +2159,7 @@ bool UAssetRegistryImpl::K2_GetDependencies(class FName PackageName, const struc
 	Parms.PackageName = PackageName;
 	Parms.DependencyOptions = std::move(DependencyOptions);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetDependencies"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetDependencies", SDK_PARMS_SIZE(Params::AssetRegistry_K2_GetDependencies, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2194,7 +2194,7 @@ bool UAssetRegistryImpl::K2_GetReferencers(class FName PackageName, const struct
 	Parms.PackageName = PackageName;
 	Parms.ReferenceOptions = std::move(ReferenceOptions);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetReferencers"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetReferencers", SDK_PARMS_SIZE(Params::AssetRegistry_K2_GetReferencers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2227,7 +2227,7 @@ void UAssetRegistryImpl::RunAssetsThroughFilter(TArray<struct FAssetData>& Asset
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "RunAssetsThroughFilter"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "RunAssetsThroughFilter", SDK_PARMS_SIZE(Params::AssetRegistry_RunAssetsThroughFilter, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2257,7 +2257,7 @@ void UAssetRegistryImpl::UseFilterToExcludeAssets(TArray<struct FAssetData>& Ass
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	if (InSDKUtils::CanCall(Func, "AssetRegistry", "UseFilterToExcludeAssets"))
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "UseFilterToExcludeAssets", SDK_PARMS_SIZE(Params::AssetRegistry_UseFilterToExcludeAssets, Filter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

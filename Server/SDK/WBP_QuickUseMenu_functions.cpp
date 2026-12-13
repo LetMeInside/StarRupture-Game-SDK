@@ -24,7 +24,7 @@ void UWBP_QuickUseMenu_C::OnMenuOpened()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMenuOpened", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "OnMenuOpened"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "OnMenuOpened", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -49,7 +49,7 @@ void UWBP_QuickUseMenu_C::OnCurrentEntryIndexChange(int32 Index_OnCurrentEntryIn
 	Parms.NumberOfEntries_OnCurrentEntryIndexChange = NumberOfEntries_OnCurrentEntryIndexChange;
 	Parms.bActive_OnCurrentEntryIndexChange = bActive_OnCurrentEntryIndexChange;
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "OnCurrentEntryIndexChange"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "OnCurrentEntryIndexChange", SDK_PARMS_SIZE(Params::WBP_QuickUseMenu_C_OnCurrentEntryIndexChange, bActive_OnCurrentEntryIndexChange)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ void UWBP_QuickUseMenu_C::ExecuteUbergraph_WBP_QuickUseMenu(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "ExecuteUbergraph_WBP_QuickUseMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "ExecuteUbergraph_WBP_QuickUseMenu", SDK_PARMS_SIZE(Params::WBP_QuickUseMenu_C_ExecuteUbergraph_WBP_QuickUseMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

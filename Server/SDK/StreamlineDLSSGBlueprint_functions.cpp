@@ -30,7 +30,7 @@ EStreamlineDLSSGMode UStreamlineLibraryDLSSG::GetDefaultDLSSGMode()
 
 	Params::StreamlineLibraryDLSSG_GetDefaultDLSSGMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDefaultDLSSGMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDefaultDLSSGMode", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_GetDefaultDLSSGMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -59,7 +59,7 @@ void UStreamlineLibraryDLSSG::GetDLSSGFrameTiming(float* FrameRateInHertz, int32
 
 	Params::StreamlineLibraryDLSSG_GetDLSSGFrameTiming Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDLSSGFrameTiming"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDLSSGFrameTiming", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_GetDLSSGFrameTiming, FramesPresented)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -91,7 +91,7 @@ bool UStreamlineLibraryDLSSG::GetDLSSGIsVsyncSupportAvailable()
 
 	Params::StreamlineLibraryDLSSG_GetDLSSGIsVsyncSupportAvailable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDLSSGIsVsyncSupportAvailable"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDLSSGIsVsyncSupportAvailable", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_GetDLSSGIsVsyncSupportAvailable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -119,7 +119,7 @@ EStreamlineDLSSGMode UStreamlineLibraryDLSSG::GetDLSSGMode()
 
 	Params::StreamlineLibraryDLSSG_GetDLSSGMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDLSSGMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetDLSSGMode", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_GetDLSSGMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -147,7 +147,7 @@ TArray<EStreamlineDLSSGMode> UStreamlineLibraryDLSSG::GetSupportedDLSSGModes()
 
 	Params::StreamlineLibraryDLSSG_GetSupportedDLSSGModes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetSupportedDLSSGModes"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "GetSupportedDLSSGModes", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_GetSupportedDLSSGModes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -178,7 +178,7 @@ bool UStreamlineLibraryDLSSG::IsDLSSGModeSupported(EStreamlineDLSSGMode DLSSGMod
 
 	Parms.DLSSGMode = DLSSGMode;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "IsDLSSGModeSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "IsDLSSGModeSupported", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_IsDLSSGModeSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -206,7 +206,7 @@ bool UStreamlineLibraryDLSSG::IsDLSSGSupported()
 
 	Params::StreamlineLibraryDLSSG_IsDLSSGSupported Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "IsDLSSGSupported"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "IsDLSSGSupported", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_IsDLSSGSupported, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -234,7 +234,7 @@ EStreamlineFeatureSupport UStreamlineLibraryDLSSG::QueryDLSSGSupport()
 
 	Params::StreamlineLibraryDLSSG_QueryDLSSGSupport Parms{};
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "QueryDLSSGSupport"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "QueryDLSSGSupport", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_QueryDLSSGSupport, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -264,7 +264,7 @@ void UStreamlineLibraryDLSSG::SetDLSSGMode(EStreamlineDLSSGMode DLSSGMode)
 
 	Parms.DLSSGMode = DLSSGMode;
 
-	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "SetDLSSGMode"))
+	if (InSDKUtils::CanCall(Func, "StreamlineLibraryDLSSG", "SetDLSSGMode", SDK_PARMS_SIZE(Params::StreamlineLibraryDLSSG_SetDLSSGMode, DLSSGMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -33,7 +33,7 @@ bool UBTDecorator_IsDamageReceivedOverThreshold_C::PerformConditionCheckAI(class
 	Parms.OwnerController_PerformConditionCheckAI = OwnerController_PerformConditionCheckAI;
 	Parms.ControlledPawn_PerformConditionCheckAI = ControlledPawn_PerformConditionCheckAI;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_IsDamageReceivedOverThreshold_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_IsDamageReceivedOverThreshold_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_IsDamageReceivedOverThreshold_C_PerformConditionCheckAI, ReturnValue_PerformConditionCheckAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

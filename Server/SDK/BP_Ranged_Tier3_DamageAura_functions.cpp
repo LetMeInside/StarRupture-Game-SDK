@@ -30,7 +30,7 @@ void ABP_Ranged_Tier3_DamageAura_C::ReceiveActorEndOverlap(class AActor* OtherAc
 
 	Parms.OtherActor_ReceiveActorEndOverlap = OtherActor_ReceiveActorEndOverlap;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_DamageAura_C", "ReceiveActorEndOverlap"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_DamageAura_C", "ReceiveActorEndOverlap", SDK_PARMS_SIZE(Params::BP_Ranged_Tier3_DamageAura_C_ReceiveActorEndOverlap, OtherActor_ReceiveActorEndOverlap)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Ranged_Tier3_DamageAura_C::ReceiveActorBeginOverlap(class AActor* Other
 
 	Parms.OtherActor_ReceiveActorBeginOverlap = OtherActor_ReceiveActorBeginOverlap;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_DamageAura_C", "ReceiveActorBeginOverlap"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_DamageAura_C", "ReceiveActorBeginOverlap", SDK_PARMS_SIZE(Params::BP_Ranged_Tier3_DamageAura_C_ReceiveActorBeginOverlap, OtherActor_ReceiveActorBeginOverlap)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Ranged_Tier3_DamageAura_C::ExecuteUbergraph_BP_Ranged_Tier3_DamageAura(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_DamageAura_C", "ExecuteUbergraph_BP_Ranged_Tier3_DamageAura"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier3_DamageAura_C", "ExecuteUbergraph_BP_Ranged_Tier3_DamageAura", SDK_PARMS_SIZE(Params::BP_Ranged_Tier3_DamageAura_C_ExecuteUbergraph_BP_Ranged_Tier3_DamageAura, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

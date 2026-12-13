@@ -37,7 +37,7 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsData(cons
 	Parms.Data = Data;
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsData"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsData", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_K2_RegisterExtensionAsData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -74,7 +74,7 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsDataForCo
 	Parms.Data = Data;
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsDataForContext"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsDataForContext", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_K2_RegisterExtensionAsDataForContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -109,7 +109,7 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsWidget(co
 	Parms.WidgetClass = WidgetClass;
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsWidget"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsWidget", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_K2_RegisterExtensionAsWidget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -146,7 +146,7 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsWidgetFor
 	Parms.ContextObject = ContextObject;
 	Parms.Priority = Priority;
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsWidgetForContext"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsWidgetForContext", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_K2_RegisterExtensionAsWidgetForContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -183,7 +183,7 @@ struct FUIExtensionPointHandle UUIExtensionSubsystem::K2_RegisterExtensionPoint(
 	Parms.AllowedDataClasses = std::move(AllowedDataClasses);
 	Parms.ExtensionCallback = ExtensionCallback;
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionPoint"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionPoint", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_K2_RegisterExtensionPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -213,7 +213,7 @@ void UUIExtensionSubsystem::UnregisterExtension(const struct FUIExtensionHandle&
 
 	Parms.ExtensionHandle = std::move(ExtensionHandle);
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "UnregisterExtension"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "UnregisterExtension", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_UnregisterExtension, ExtensionHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -241,7 +241,7 @@ void UUIExtensionSubsystem::UnregisterExtensionPoint(const struct FUIExtensionPo
 
 	Parms.ExtensionPointHandle = std::move(ExtensionPointHandle);
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "UnregisterExtensionPoint"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "UnregisterExtensionPoint", SDK_PARMS_SIZE(Params::UIExtensionSubsystem_UnregisterExtensionPoint, ExtensionPointHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -270,7 +270,7 @@ bool UUIExtensionHandleFunctions::IsValid(struct FUIExtensionHandle& Handle)
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionHandleFunctions", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionHandleFunctions", "IsValid", SDK_PARMS_SIZE(Params::UIExtensionHandleFunctions_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -302,7 +302,7 @@ void UUIExtensionHandleFunctions::Unregister(struct FUIExtensionHandle& Handle)
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionHandleFunctions", "Unregister"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionHandleFunctions", "Unregister", SDK_PARMS_SIZE(Params::UIExtensionHandleFunctions_Unregister, Handle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -333,7 +333,7 @@ bool UUIExtensionPointHandleFunctions::IsValid(struct FUIExtensionPointHandle& H
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionPointHandleFunctions", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionPointHandleFunctions", "IsValid", SDK_PARMS_SIZE(Params::UIExtensionPointHandleFunctions_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -365,7 +365,7 @@ void UUIExtensionPointHandleFunctions::Unregister(struct FUIExtensionPointHandle
 
 	Parms.Handle = std::move(Handle);
 
-	if (InSDKUtils::CanCall(Func, "UIExtensionPointHandleFunctions", "Unregister"))
+	if (InSDKUtils::CanCall(Func, "UIExtensionPointHandleFunctions", "Unregister", SDK_PARMS_SIZE(Params::UIExtensionPointHandleFunctions_Unregister, Handle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

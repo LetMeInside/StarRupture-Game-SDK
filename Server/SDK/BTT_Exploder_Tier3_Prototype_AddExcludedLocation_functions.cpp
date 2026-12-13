@@ -32,7 +32,7 @@ void UBTT_Exploder_Tier3_Prototype_AddExcludedLocation_C::ReceiveExecuteAI(class
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_AddExcludedLocation_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_AddExcludedLocation_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_Prototype_AddExcludedLocation_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_Exploder_Tier3_Prototype_AddExcludedLocation_C::ExecuteUbergraph_BTT_E
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_AddExcludedLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_AddExcludedLocation"))
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_AddExcludedLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_AddExcludedLocation", SDK_PARMS_SIZE(Params::BTT_Exploder_Tier3_Prototype_AddExcludedLocation_C_ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_AddExcludedLocation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

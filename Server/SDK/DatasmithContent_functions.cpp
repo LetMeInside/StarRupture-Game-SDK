@@ -33,7 +33,7 @@ class UDatasmithAssetUserData* UDatasmithContentBlueprintLibrary::GetDatasmithUs
 
 	Parms.Object = Object;
 
-	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserData"))
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserData", SDK_PARMS_SIZE(Params::DatasmithContentBlueprintLibrary_GetDatasmithUserData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -67,7 +67,7 @@ void UDatasmithContentBlueprintLibrary::GetDatasmithUserDataKeysAndValuesForValu
 	Parms.Object = Object;
 	Parms.StringToMatch = std::move(StringToMatch);
 
-	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataKeysAndValuesForValue"))
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataKeysAndValuesForValue", SDK_PARMS_SIZE(Params::DatasmithContentBlueprintLibrary_GetDatasmithUserDataKeysAndValuesForValue, OutValues)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -106,7 +106,7 @@ class FString UDatasmithContentBlueprintLibrary::GetDatasmithUserDataValueForKey
 	Parms.Key = Key;
 	Parms.bPartialMatchKey = bPartialMatchKey;
 
-	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataValueForKey"))
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataValueForKey", SDK_PARMS_SIZE(Params::DatasmithContentBlueprintLibrary_GetDatasmithUserDataValueForKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -141,7 +141,7 @@ TArray<class FString> UDatasmithContentBlueprintLibrary::GetDatasmithUserDataVal
 	Parms.Key = Key;
 	Parms.bPartialMatchKey = bPartialMatchKey;
 
-	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataValuesForKey"))
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataValuesForKey", SDK_PARMS_SIZE(Params::DatasmithContentBlueprintLibrary_GetDatasmithUserDataValuesForKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -171,7 +171,7 @@ void ADatasmithImportedSequencesActor::PlayLevelSequence(class ULevelSequence* S
 
 	Parms.SequenceToPlay = SequenceToPlay;
 
-	if (InSDKUtils::CanCall(Func, "DatasmithImportedSequencesActor", "PlayLevelSequence"))
+	if (InSDKUtils::CanCall(Func, "DatasmithImportedSequencesActor", "PlayLevelSequence", SDK_PARMS_SIZE(Params::DatasmithImportedSequencesActor_PlayLevelSequence, SequenceToPlay)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ bool UDatasmithScene::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> 
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_AddAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -227,7 +227,7 @@ class UAssetUserData* UDatasmithScene::GetAssetUserDataOfClass(TSubclassOf<class
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_GetAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ bool UDatasmithScene::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> 
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_HasAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

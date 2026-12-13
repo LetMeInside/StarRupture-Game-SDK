@@ -30,7 +30,7 @@ void UGA_AutoFireProjectile_C::ClientSpawned_357236AE42483E8B996A34A84E2B18B5(cl
 
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "ClientSpawned_357236AE42483E8B996A34A84E2B18B5"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "ClientSpawned_357236AE42483E8B996A34A84E2B18B5", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_ClientSpawned_357236AE42483E8B996A34A84E2B18B5, SpawnedActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UGA_AutoFireProjectile_C::DidNotSpawn_357236AE42483E8B996A34A84E2B18B5(clas
 
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "DidNotSpawn_357236AE42483E8B996A34A84E2B18B5"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "DidNotSpawn_357236AE42483E8B996A34A84E2B18B5", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_DidNotSpawn_357236AE42483E8B996A34A84E2B18B5, SpawnedActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void UGA_AutoFireProjectile_C::EventReceived_131F8BF44E8615026E3577B82ED8AAA8(co
 
 	Parms.Payload = std::move(Payload);
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "EventReceived_131F8BF44E8615026E3577B82ED8AAA8"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "EventReceived_131F8BF44E8615026E3577B82ED8AAA8", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_EventReceived_131F8BF44E8615026E3577B82ED8AAA8, Payload)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void UGA_AutoFireProjectile_C::ExecuteUbergraph_GA_AutoFireProjectile(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "ExecuteUbergraph_GA_AutoFireProjectile"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "ExecuteUbergraph_GA_AutoFireProjectile", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_ExecuteUbergraph_GA_AutoFireProjectile, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UGA_AutoFireProjectile_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -129,7 +129,7 @@ void UGA_AutoFireProjectile_C::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "K2_OnEndAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "K2_OnEndAbility", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_K2_OnEndAbility, bWasCancelled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void UGA_AutoFireProjectile_C::OnCancelled_12930E1547281FAF768BD4902150F938(clas
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnCancelled_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnCancelled_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnCancelled_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -171,7 +171,7 @@ void UGA_AutoFireProjectile_C::OnCancelled_F1FD9FCA42A25121B4CEB3B9AAFFA578(clas
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnCancelled_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnCancelled_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnCancelled_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -194,7 +194,7 @@ void UGA_AutoFireProjectile_C::OnCostCheckFailed_624AB67B43EDAF50C0561F9AE198D23
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnCostCheckFailed_624AB67B43EDAF50C0561F9AE198D238"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnCostCheckFailed_624AB67B43EDAF50C0561F9AE198D238", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnCostCheckFailed_624AB67B43EDAF50C0561F9AE198D238, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -217,7 +217,7 @@ void UGA_AutoFireProjectile_C::OnEnded_624AB67B43EDAF50C0561F9AE198D238(float Ti
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnEnded_624AB67B43EDAF50C0561F9AE198D238"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnEnded_624AB67B43EDAF50C0561F9AE198D238", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnEnded_624AB67B43EDAF50C0561F9AE198D238, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -232,7 +232,7 @@ void UGA_AutoFireProjectile_C::OnFinish_E2B7B0EB45C508E58BADB19D358204A3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_E2B7B0EB45C508E58BADB19D358204A3", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFinish_E2B7B0EB45C508E58BADB19D358204A3"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFinish_E2B7B0EB45C508E58BADB19D358204A3", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -247,7 +247,7 @@ void UGA_AutoFireProjectile_C::OnFinish_E57BAA18469A736FF30CE5B27A4F1A4D()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_E57BAA18469A736FF30CE5B27A4F1A4D", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFinish_E57BAA18469A736FF30CE5B27A4F1A4D"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFinish_E57BAA18469A736FF30CE5B27A4F1A4D", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -268,7 +268,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageBlendOut_12930E1547281FAF768BD4902150
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageBlendOut_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageBlendOut_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageBlendOut_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -289,7 +289,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFF
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -310,7 +310,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageEnded_12930E1547281FAF768BD4902150F93
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageEnded_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageEnded_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageEnded_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -331,7 +331,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageEnded_F1FD9FCA42A25121B4CEB3B9AAFFA57
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageEnded_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageEnded_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageEnded_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -352,7 +352,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageNotifyBegin_12930E1547281FAF768BD4902
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyBegin_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyBegin_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageNotifyBegin_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -373,7 +373,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageNotifyBegin_F1FD9FCA42A25121B4CEB3B9A
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyBegin_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyBegin_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageNotifyBegin_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -394,7 +394,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageNotifyEnd_12930E1547281FAF768BD490215
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyEnd_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyEnd_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageNotifyEnd_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -415,7 +415,7 @@ void UGA_AutoFireProjectile_C::OnFppMontageNotifyEnd_F1FD9FCA42A25121B4CEB3B9AAF
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyEnd_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnFppMontageNotifyEnd_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnFppMontageNotifyEnd_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -436,7 +436,7 @@ void UGA_AutoFireProjectile_C::OnInterrupted_12930E1547281FAF768BD4902150F938(cl
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnInterrupted_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnInterrupted_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnInterrupted_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -457,7 +457,7 @@ void UGA_AutoFireProjectile_C::OnInterrupted_F1FD9FCA42A25121B4CEB3B9AAFFA578(cl
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnInterrupted_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnInterrupted_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnInterrupted_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -478,7 +478,7 @@ void UGA_AutoFireProjectile_C::OnNotLocallyControlledTppMontageBlendOut_12930E15
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnNotLocallyControlledTppMontageBlendOut_12930E1547281FAF768BD4902150F938"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnNotLocallyControlledTppMontageBlendOut_12930E1547281FAF768BD4902150F938", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnNotLocallyControlledTppMontageBlendOut_12930E1547281FAF768BD4902150F938, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -499,7 +499,7 @@ void UGA_AutoFireProjectile_C::OnNotLocallyControlledTppMontageBlendOut_F1FD9FCA
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnNotLocallyControlledTppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFFA578"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnNotLocallyControlledTppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFFA578", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnNotLocallyControlledTppMontageBlendOut_F1FD9FCA42A25121B4CEB3B9AAFFA578, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -522,7 +522,7 @@ void UGA_AutoFireProjectile_C::OnRelease_624AB67B43EDAF50C0561F9AE198D238(float 
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnRelease_624AB67B43EDAF50C0561F9AE198D238"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnRelease_624AB67B43EDAF50C0561F9AE198D238", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnRelease_624AB67B43EDAF50C0561F9AE198D238, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -545,7 +545,7 @@ void UGA_AutoFireProjectile_C::OnTick_624AB67B43EDAF50C0561F9AE198D238(float Tim
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnTick_624AB67B43EDAF50C0561F9AE198D238"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnTick_624AB67B43EDAF50C0561F9AE198D238", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnTick_624AB67B43EDAF50C0561F9AE198D238, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -568,7 +568,7 @@ void UGA_AutoFireProjectile_C::OnTickNotLocalPlayer_624AB67B43EDAF50C0561F9AE198
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnTickNotLocalPlayer_624AB67B43EDAF50C0561F9AE198D238"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "OnTickNotLocalPlayer_624AB67B43EDAF50C0561F9AE198D238", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_OnTickNotLocalPlayer_624AB67B43EDAF50C0561F9AE198D238, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -589,7 +589,7 @@ void UGA_AutoFireProjectile_C::Replicated_357236AE42483E8B996A34A84E2B18B5(class
 
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "Replicated_357236AE42483E8B996A34A84E2B18B5"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "Replicated_357236AE42483E8B996A34A84E2B18B5", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_Replicated_357236AE42483E8B996A34A84E2B18B5, SpawnedActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -610,7 +610,7 @@ void UGA_AutoFireProjectile_C::ServerSpawned_357236AE42483E8B996A34A84E2B18B5(cl
 
 	Parms.SpawnedActor = SpawnedActor;
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "ServerSpawned_357236AE42483E8B996A34A84E2B18B5"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "ServerSpawned_357236AE42483E8B996A34A84E2B18B5", SDK_PARMS_SIZE(Params::GA_AutoFireProjectile_C_ServerSpawned_357236AE42483E8B996A34A84E2B18B5, SpawnedActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -625,7 +625,7 @@ void UGA_AutoFireProjectile_C::SpawnProjectile()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnProjectile", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "SpawnProjectile"))
+	if (InSDKUtils::CanCall(Func, "GA_AutoFireProjectile_C", "SpawnProjectile", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

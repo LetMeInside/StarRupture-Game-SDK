@@ -28,7 +28,7 @@ bool ABP_Animal_Crab_Character_C::AreTentaclesHidden()
 
 	Params::BP_Animal_Crab_Character_C_AreTentaclesHidden Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "AreTentaclesHidden"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "AreTentaclesHidden", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_AreTentaclesHidden, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -59,7 +59,7 @@ void ABP_Animal_Crab_Character_C::BndEvt__BP_Animal_Crab_Character_CapsuleCompon
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "BndEvt__BP_Animal_Crab_Character_CapsuleComponent_K2Node_ComponentBoundEvent_0_ComponentHitSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "BndEvt__BP_Animal_Crab_Character_CapsuleComponent_K2Node_ComponentBoundEvent_0_ComponentHitSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_BndEvt__BP_Animal_Crab_Character_CapsuleComponent_K2Node_ComponentBoundEvent_0_ComponentHitSignature__DelegateSignature, Hit)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void ABP_Animal_Crab_Character_C::ExecuteUbergraph_BP_Animal_Crab_Character(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ExecuteUbergraph_BP_Animal_Crab_Character"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ExecuteUbergraph_BP_Animal_Crab_Character", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_ExecuteUbergraph_BP_Animal_Crab_Character, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -99,7 +99,7 @@ class UCrAiAnimalCrabUpdateStateComponent* ABP_Animal_Crab_Character_C::GetCrabU
 
 	Params::BP_Animal_Crab_Character_C_GetCrabUpdateStateComponent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "GetCrabUpdateStateComponent"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "GetCrabUpdateStateComponent", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_GetCrabUpdateStateComponent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -116,7 +116,7 @@ void ABP_Animal_Crab_Character_C::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnPrepareForGame"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnPrepareForGame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -131,7 +131,7 @@ void ABP_Animal_Crab_Character_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnPrepareForPooling"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnPrepareForPooling", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -146,7 +146,7 @@ void ABP_Animal_Crab_Character_C::OnRep_AreTentaclesHiddenState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_AreTentaclesHiddenState", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnRep_AreTentaclesHiddenState"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnRep_AreTentaclesHiddenState", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -161,7 +161,7 @@ void ABP_Animal_Crab_Character_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -182,7 +182,7 @@ void ABP_Animal_Crab_Character_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -203,7 +203,7 @@ void ABP_Animal_Crab_Character_C::ReceiveTick(float DeltaSeconds_0)
 
 	Parms.DeltaSeconds_0 = DeltaSeconds_0;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_ReceiveTick, DeltaSeconds_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -224,7 +224,7 @@ void ABP_Animal_Crab_Character_C::RegisterFXEvent(const struct FGameplayTag& FXE
 
 	Parms.FXEventTag = std::move(FXEventTag);
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "RegisterFXEvent"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "RegisterFXEvent", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_RegisterFXEvent, FXEventTag)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -245,7 +245,7 @@ void ABP_Animal_Crab_Character_C::SetNiagaraActivity(bool NewActive)
 
 	Parms.NewActive = NewActive;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SetNiagaraActivity"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SetNiagaraActivity", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_SetNiagaraActivity, NewActive)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -266,7 +266,7 @@ void ABP_Animal_Crab_Character_C::SetTentaclesHidden(bool bHidden_0)
 
 	Parms.bHidden_0 = bHidden_0;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SetTentaclesHidden"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SetTentaclesHidden", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_SetTentaclesHidden, bHidden_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -281,7 +281,7 @@ void ABP_Animal_Crab_Character_C::SimulateCatch()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SimulateCatch", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SimulateCatch"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SimulateCatch", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -296,7 +296,7 @@ void ABP_Animal_Crab_Character_C::SimulateCatchTimeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SimulateCatchTimeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SimulateCatchTimeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SimulateCatchTimeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -311,7 +311,7 @@ void ABP_Animal_Crab_Character_C::SimulateCatchTimeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SimulateCatchTimeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SimulateCatchTimeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "SimulateCatchTimeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -326,7 +326,7 @@ void ABP_Animal_Crab_Character_C::StopCatach()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopCatach", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "StopCatach"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "StopCatach", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -347,7 +347,7 @@ void ABP_Animal_Crab_Character_C::OnMeshVisibilityUpdated(bool bIsMeshHidden) co
 
 	Parms.bIsMeshHidden = bIsMeshHidden;
 
-	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnMeshVisibilityUpdated"))
+	if (InSDKUtils::CanCall(Func, "BP_Animal_Crab_Character_C", "OnMeshVisibilityUpdated", SDK_PARMS_SIZE(Params::BP_Animal_Crab_Character_C_OnMeshVisibilityUpdated, bIsMeshHidden)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

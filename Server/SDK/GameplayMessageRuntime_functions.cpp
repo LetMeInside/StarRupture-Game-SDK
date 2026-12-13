@@ -39,7 +39,7 @@ class UAsyncAction_ListenForGameplayMessage* UAsyncAction_ListenForGameplayMessa
 	Parms.PayloadType = PayloadType;
 	Parms.MatchType = MatchType;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForGameplayMessage", "ListenForGameplayMessages"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForGameplayMessage", "ListenForGameplayMessages", SDK_PARMS_SIZE(Params::AsyncAction_ListenForGameplayMessage_ListenForGameplayMessages, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -70,7 +70,7 @@ bool UAsyncAction_ListenForGameplayMessage::GetPayload(int32& OutPayload)
 
 	Parms.OutPayload = OutPayload;
 
-	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForGameplayMessage", "GetPayload"))
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForGameplayMessage", "GetPayload", SDK_PARMS_SIZE(Params::AsyncAction_ListenForGameplayMessage_GetPayload, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -104,7 +104,7 @@ void UGameplayMessageSubsystem::K2_BroadcastMessage(const struct FGameplayTag& C
 	Parms.Channel = std::move(Channel);
 	Parms.Message = Message;
 
-	if (InSDKUtils::CanCall(Func, "GameplayMessageSubsystem", "K2_BroadcastMessage"))
+	if (InSDKUtils::CanCall(Func, "GameplayMessageSubsystem", "K2_BroadcastMessage", SDK_PARMS_SIZE(Params::GameplayMessageSubsystem_K2_BroadcastMessage, Message)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

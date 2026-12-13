@@ -30,7 +30,7 @@ class UGameMapsSettings* UGameMapsSettings::GetGameMapsSettings()
 
 	Params::GameMapsSettings_GetGameMapsSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameMapsSettings", "GetGameMapsSettings"))
+	if (InSDKUtils::CanCall(Func, "GameMapsSettings", "GetGameMapsSettings", SDK_PARMS_SIZE(Params::GameMapsSettings_GetGameMapsSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UGameMapsSettings::SetSkipAssigningGamepadToPlayer1(bool bSkipFirstPlayer)
 
 	Parms.bSkipFirstPlayer = bSkipFirstPlayer;
 
-	if (InSDKUtils::CanCall(Func, "GameMapsSettings", "SetSkipAssigningGamepadToPlayer1"))
+	if (InSDKUtils::CanCall(Func, "GameMapsSettings", "SetSkipAssigningGamepadToPlayer1", SDK_PARMS_SIZE(Params::GameMapsSettings_SetSkipAssigningGamepadToPlayer1, bSkipFirstPlayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ bool UGameMapsSettings::GetSkipAssigningGamepadToPlayer1() const
 
 	Params::GameMapsSettings_GetSkipAssigningGamepadToPlayer1 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "GameMapsSettings", "GetSkipAssigningGamepadToPlayer1"))
+	if (InSDKUtils::CanCall(Func, "GameMapsSettings", "GetSkipAssigningGamepadToPlayer1", SDK_PARMS_SIZE(Params::GameMapsSettings_GetSkipAssigningGamepadToPlayer1, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

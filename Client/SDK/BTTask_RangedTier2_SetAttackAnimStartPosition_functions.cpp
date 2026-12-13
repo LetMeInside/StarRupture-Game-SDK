@@ -30,7 +30,7 @@ void UBTTask_RangedTier2_SetAttackAnimStartPosition_C::ExecuteUbergraph_BTTask_R
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_RangedTier2_SetAttackAnimStartPosition_C", "ExecuteUbergraph_BTTask_RangedTier2_SetAttackAnimStartPosition"))
+	if (InSDKUtils::CanCall(Func, "BTTask_RangedTier2_SetAttackAnimStartPosition_C", "ExecuteUbergraph_BTTask_RangedTier2_SetAttackAnimStartPosition", SDK_PARMS_SIZE(Params::BTTask_RangedTier2_SetAttackAnimStartPosition_C_ExecuteUbergraph_BTTask_RangedTier2_SetAttackAnimStartPosition, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_RangedTier2_SetAttackAnimStartPosition_C::ReceiveExecuteAI(class AA
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_RangedTier2_SetAttackAnimStartPosition_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_RangedTier2_SetAttackAnimStartPosition_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_RangedTier2_SetAttackAnimStartPosition_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void ABP_FE_SuitWorkshop_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE_SuitWorkshop_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE_SuitWorkshop_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_FE_SuitWorkshop_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_FE_SuitWorkshop_C_OnUIOpened, bOpened_OnUIOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -96,7 +96,7 @@ void ABP_FE_SuitWorkshop_C::OnBuildingStateChanged(ECrBuildingState InState_OnBu
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_FE_SuitWorkshop_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void ABP_FE_SuitWorkshop_C::ExecuteUbergraph_BP_FE_SuitWorkshop(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "ExecuteUbergraph_BP_FE_SuitWorkshop"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "ExecuteUbergraph_BP_FE_SuitWorkshop", SDK_PARMS_SIZE(Params::BP_FE_SuitWorkshop_C_ExecuteUbergraph_BP_FE_SuitWorkshop, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ void ABP_FE_SuitWorkshop_C::AttachMeshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachMeshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "AttachMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "AttachMeshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -147,7 +147,7 @@ void ABP_FE_SuitWorkshop_C::Arm_D_VFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Arm_D_VFX", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_D_VFX"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_D_VFX", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -162,7 +162,7 @@ void ABP_FE_SuitWorkshop_C::Arm_C_VFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Arm_C_VFX", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_C_VFX"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_C_VFX", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -177,7 +177,7 @@ void ABP_FE_SuitWorkshop_C::Arm_B_VFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Arm_B_VFX", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_B_VFX"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_B_VFX", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -192,7 +192,7 @@ void ABP_FE_SuitWorkshop_C::Arm_A_VFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Arm_A_VFX", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_A_VFX"))
+	if (InSDKUtils::CanCall(Func, "BP_FE_SuitWorkshop_C", "Arm_A_VFX", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

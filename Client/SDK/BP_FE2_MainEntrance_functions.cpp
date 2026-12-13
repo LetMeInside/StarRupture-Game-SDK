@@ -30,7 +30,7 @@ void ABP_FE2_MainEntrance_C::ExecuteUbergraph_BP_FE2_MainEntrance(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "ExecuteUbergraph_BP_FE2_MainEntrance"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "ExecuteUbergraph_BP_FE2_MainEntrance", SDK_PARMS_SIZE(Params::BP_FE2_MainEntrance_C_ExecuteUbergraph_BP_FE2_MainEntrance, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_FE2_MainEntrance_C::HideSkeletalMeshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSkeletalMeshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "HideSkeletalMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "HideSkeletalMeshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_FE2_MainEntrance_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_FE2_MainEntrance_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_FE2_MainEntrance_C::OpenTheDroor()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenTheDroor", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "OpenTheDroor"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "OpenTheDroor", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_FE2_MainEntrance_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -111,7 +111,7 @@ void ABP_FE2_MainEntrance_C::ReloadLights()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReloadLights", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "ReloadLights"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "ReloadLights", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -126,7 +126,7 @@ void ABP_FE2_MainEntrance_C::SetFE2_main_ref_OLD()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFE2_main_ref_OLD", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "SetFE2_main_ref_OLD"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "SetFE2_main_ref_OLD", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -141,7 +141,7 @@ void ABP_FE2_MainEntrance_C::SetupLights()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupLights", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "SetupLights"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "SetupLights", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -168,7 +168,7 @@ void ABP_FE2_MainEntrance_C::UpdateLights(int32 Corridor, int32 Energy, int32 Pi
 	Parms.Pillar_A = Pillar_A;
 	Parms.Pillar_B = Pillar_B;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "UpdateLights"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "UpdateLights", SDK_PARMS_SIZE(Params::BP_FE2_MainEntrance_C_UpdateLights, Pillar_B)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -183,7 +183,7 @@ void ABP_FE2_MainEntrance_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -207,7 +207,7 @@ void ABP_FE2_MainEntrance_C::Get_Meshes(class USceneComponent* Static, class USc
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_MainEntrance_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_FE2_MainEntrance_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

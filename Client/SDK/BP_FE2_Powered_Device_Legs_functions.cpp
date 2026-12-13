@@ -30,7 +30,7 @@ void ABP_FE2_Powered_Device_Legs_C::ExecuteUbergraph_BP_FE2_Powered_Device_Legs(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "ExecuteUbergraph_BP_FE2_Powered_Device_Legs"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "ExecuteUbergraph_BP_FE2_Powered_Device_Legs", SDK_PARMS_SIZE(Params::BP_FE2_Powered_Device_Legs_C_ExecuteUbergraph_BP_FE2_Powered_Device_Legs, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_FE2_Powered_Device_Legs_C::OnBuildingStateChanged(ECrBuildingState InSt
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_FE2_Powered_Device_Legs_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -75,7 +75,7 @@ void ABP_FE2_Powered_Device_Legs_C::Get_Meshes(class USceneComponent* Static_0, 
 	Parms.Static_0 = Static_0;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_FE2_Powered_Device_Legs_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

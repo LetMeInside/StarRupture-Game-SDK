@@ -30,7 +30,7 @@ void UWBP_ModIcon_C::ExecuteUbergraph_WBP_ModIcon(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "ExecuteUbergraph_WBP_ModIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "ExecuteUbergraph_WBP_ModIcon", SDK_PARMS_SIZE(Params::WBP_ModIcon_C_ExecuteUbergraph_WBP_ModIcon, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ class UUserWidget* UWBP_ModIcon_C::On_ModAnchor_GetUserMenuContent()
 
 	Params::WBP_ModIcon_C_On_ModAnchor_GetUserMenuContent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "On_ModAnchor_GetUserMenuContent"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "On_ModAnchor_GetUserMenuContent", SDK_PARMS_SIZE(Params::WBP_ModIcon_C_On_ModAnchor_GetUserMenuContent, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -74,7 +74,7 @@ void UWBP_ModIcon_C::OnMouseEnter(const struct FGeometry& MyGeometry, const stru
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "OnMouseEnter"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "OnMouseEnter", SDK_PARMS_SIZE(Params::WBP_ModIcon_C_OnMouseEnter, MouseEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ void UWBP_ModIcon_C::OnMouseLeave(const struct FPointerEvent& MouseEvent)
 
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "OnMouseLeave"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "OnMouseLeave", SDK_PARMS_SIZE(Params::WBP_ModIcon_C_OnMouseLeave, MouseEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -116,7 +116,7 @@ void UWBP_ModIcon_C::SetData(class UCrWeaponModDataAsset* Data)
 
 	Parms.Data = Data;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "SetData"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "SetData", SDK_PARMS_SIZE(Params::WBP_ModIcon_C_SetData, Data)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -137,7 +137,7 @@ void UWBP_ModIcon_C::SetIcon(TSoftObjectPtr<class UTexture2D> Brush)
 
 	Parms.Brush = Brush;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "SetIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "SetIcon", SDK_PARMS_SIZE(Params::WBP_ModIcon_C_SetIcon, Brush)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -152,7 +152,7 @@ void UWBP_ModIcon_C::ShowTooltip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowTooltip", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "ShowTooltip"))
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "ShowTooltip", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

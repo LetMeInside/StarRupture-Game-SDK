@@ -40,7 +40,7 @@ void UMassComponentHitSubsystem::OnHitCallback(class UPrimitiveComponent* HitCom
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	if (InSDKUtils::CanCall(Func, "MassComponentHitSubsystem", "OnHitCallback"))
+	if (InSDKUtils::CanCall(Func, "MassComponentHitSubsystem", "OnHitCallback", SDK_PARMS_SIZE(Params::MassComponentHitSubsystem_OnHitCallback, Hit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -77,7 +77,7 @@ struct FMassLookAtRequestHandle UMassLookAtSubsystem::CreateLookAtActorRequest(c
 	Parms.InterpolationSpeed = InterpolationSpeed;
 	Parms.CustomInterpolationSpeed = CustomInterpolationSpeed;
 
-	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "CreateLookAtActorRequest"))
+	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "CreateLookAtActorRequest", SDK_PARMS_SIZE(Params::MassLookAtSubsystem_CreateLookAtActorRequest, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ struct FMassLookAtRequestHandle UMassLookAtSubsystem::CreateLookAtPositionReques
 	Parms.InterpolationSpeed = InterpolationSpeed;
 	Parms.CustomInterpolationSpeed = CustomInterpolationSpeed;
 
-	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "CreateLookAtPositionRequest"))
+	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "CreateLookAtPositionRequest", SDK_PARMS_SIZE(Params::MassLookAtSubsystem_CreateLookAtPositionRequest, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -146,7 +146,7 @@ void UMassLookAtSubsystem::DeleteRequest(const struct FMassLookAtRequestHandle& 
 
 	Parms.RequestHandle = std::move(RequestHandle);
 
-	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "DeleteRequest"))
+	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "DeleteRequest", SDK_PARMS_SIZE(Params::MassLookAtSubsystem_DeleteRequest, RequestHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

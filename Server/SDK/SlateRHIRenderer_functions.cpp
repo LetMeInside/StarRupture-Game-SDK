@@ -33,7 +33,7 @@ class USlateRHIPostBufferProcessor* USlateFXSubsystem::GetSlatePostProcessor(ESl
 
 	Parms.InPostBufferBit = InPostBufferBit;
 
-	if (InSDKUtils::CanCall(Func, "SlateFXSubsystem", "GetSlatePostProcessor"))
+	if (InSDKUtils::CanCall(Func, "SlateFXSubsystem", "GetSlatePostProcessor", SDK_PARMS_SIZE(Params::SlateFXSubsystem_GetSlatePostProcessor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ struct FSlatePostSettings USlateRHIRendererSettings::GetMutableSlatePostSetting(
 
 	Parms.InPostBufferBit = InPostBufferBit;
 
-	if (InSDKUtils::CanCall(Func, "SlateRHIRendererSettings", "GetMutableSlatePostSetting"))
+	if (InSDKUtils::CanCall(Func, "SlateRHIRendererSettings", "GetMutableSlatePostSetting", SDK_PARMS_SIZE(Params::SlateRHIRendererSettings_GetMutableSlatePostSetting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ const struct FSlatePostSettings USlateRHIRendererSettings::GetSlatePostSetting(E
 
 	Parms.InPostBufferBit = InPostBufferBit;
 
-	if (InSDKUtils::CanCall(Func, "SlateRHIRendererSettings", "GetSlatePostSetting"))
+	if (InSDKUtils::CanCall(Func, "SlateRHIRendererSettings", "GetSlatePostSetting", SDK_PARMS_SIZE(Params::SlateRHIRendererSettings_GetSlatePostSetting, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

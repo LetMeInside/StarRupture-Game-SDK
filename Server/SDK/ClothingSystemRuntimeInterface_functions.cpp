@@ -26,7 +26,7 @@ void UClothingSimulationInteractor::ClothConfigUpdated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ClothingSimulationInteractor", "ClothConfigUpdated");
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "ClothConfigUpdated"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "ClothConfigUpdated", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -48,7 +48,7 @@ void UClothingSimulationInteractor::DisableGravityOverride()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ClothingSimulationInteractor", "DisableGravityOverride");
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "DisableGravityOverride"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "DisableGravityOverride", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -76,7 +76,7 @@ void UClothingSimulationInteractor::EnableGravityOverride(const struct FVector& 
 
 	Parms.InVector = std::move(InVector);
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "EnableGravityOverride"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "EnableGravityOverride", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_EnableGravityOverride, InVector)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ void UClothingSimulationInteractor::PhysicsAssetUpdated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ClothingSimulationInteractor", "PhysicsAssetUpdated");
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "PhysicsAssetUpdated"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "PhysicsAssetUpdated", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ void UClothingSimulationInteractor::SetAnimDriveSpringStiffness(float InStiffnes
 
 	Parms.InStiffness = InStiffness;
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetAnimDriveSpringStiffness"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetAnimDriveSpringStiffness", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_SetAnimDriveSpringStiffness, InStiffness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -154,7 +154,7 @@ void UClothingSimulationInteractor::SetMaxNumIterations(int32 MaxNumIterations)
 
 	Parms.MaxNumIterations = MaxNumIterations;
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetMaxNumIterations"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetMaxNumIterations", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_SetMaxNumIterations, MaxNumIterations)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -182,7 +182,7 @@ void UClothingSimulationInteractor::SetNumIterations(int32 NumIterations)
 
 	Parms.NumIterations = NumIterations;
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetNumIterations"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetNumIterations", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_SetNumIterations, NumIterations)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -210,7 +210,7 @@ void UClothingSimulationInteractor::SetNumSubsteps(int32 NumSubSteps)
 
 	Parms.NumSubSteps = NumSubSteps;
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetNumSubsteps"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "SetNumSubsteps", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_SetNumSubsteps, NumSubSteps)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ class UClothingInteractor* UClothingSimulationInteractor::GetClothingInteractor(
 
 	Parms.ClothingAssetName = std::move(ClothingAssetName);
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetClothingInteractor"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetClothingInteractor", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetClothingInteractor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -267,7 +267,7 @@ int32 UClothingSimulationInteractor::GetNumCloths() const
 
 	Params::ClothingSimulationInteractor_GetNumCloths Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumCloths"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumCloths", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetNumCloths, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -295,7 +295,7 @@ int32 UClothingSimulationInteractor::GetNumDynamicParticles() const
 
 	Params::ClothingSimulationInteractor_GetNumDynamicParticles Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumDynamicParticles"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumDynamicParticles", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetNumDynamicParticles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -323,7 +323,7 @@ int32 UClothingSimulationInteractor::GetNumIterations() const
 
 	Params::ClothingSimulationInteractor_GetNumIterations Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumIterations"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumIterations", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetNumIterations, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -351,7 +351,7 @@ int32 UClothingSimulationInteractor::GetNumKinematicParticles() const
 
 	Params::ClothingSimulationInteractor_GetNumKinematicParticles Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumKinematicParticles"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumKinematicParticles", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetNumKinematicParticles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ int32 UClothingSimulationInteractor::GetNumSubsteps() const
 
 	Params::ClothingSimulationInteractor_GetNumSubsteps Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumSubsteps"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetNumSubsteps", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetNumSubsteps, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -407,7 +407,7 @@ float UClothingSimulationInteractor::GetSimulationTime() const
 
 	Params::ClothingSimulationInteractor_GetSimulationTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetSimulationTime"))
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractor", "GetSimulationTime", SDK_PARMS_SIZE(Params::ClothingSimulationInteractor_GetSimulationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

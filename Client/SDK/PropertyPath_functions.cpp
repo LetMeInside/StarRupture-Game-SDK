@@ -32,7 +32,7 @@ void UPropertyPathTestObject::SetFloat(float InFloat)
 
 	Parms.InFloat = InFloat;
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetFloat"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetFloat", SDK_PARMS_SIZE(Params::PropertyPathTestObject_SetFloat, InFloat)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UPropertyPathTestObject::SetStruct(const struct FPropertyPathTestStruct& In
 
 	Parms.InStruct = std::move(InStruct);
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetStruct"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetStruct", SDK_PARMS_SIZE(Params::PropertyPathTestObject_SetStruct, InStruct)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UPropertyPathTestObject::SetStructConstRef(const struct FPropertyPathTestSt
 
 	Parms.InStruct = std::move(InStruct);
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetStructConstRef"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetStructConstRef", SDK_PARMS_SIZE(Params::PropertyPathTestObject_SetStructConstRef, InStruct)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UPropertyPathTestObject::SetStructRef(const struct FPropertyPathTestStruct&
 
 	Parms.InStruct = std::move(InStruct);
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetStructRef"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "SetStructRef", SDK_PARMS_SIZE(Params::PropertyPathTestObject_SetStructRef, InStruct)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ float UPropertyPathTestObject::GetFloat() const
 
 	Params::PropertyPathTestObject_GetFloat Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetFloat"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetFloat", SDK_PARMS_SIZE(Params::PropertyPathTestObject_GetFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ struct FPropertyPathTestStruct UPropertyPathTestObject::GetStruct() const
 
 	Params::PropertyPathTestObject_GetStruct Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetStruct"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetStruct", SDK_PARMS_SIZE(Params::PropertyPathTestObject_GetStruct, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ const struct FPropertyPathTestStruct UPropertyPathTestObject::GetStructConstRef(
 
 	Params::PropertyPathTestObject_GetStructConstRef Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetStructConstRef"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetStructConstRef", SDK_PARMS_SIZE(Params::PropertyPathTestObject_GetStructConstRef, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -226,7 +226,7 @@ struct FPropertyPathTestStruct UPropertyPathTestObject::GetStructRef() const
 
 	Params::PropertyPathTestObject_GetStructRef Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetStructRef"))
+	if (InSDKUtils::CanCall(Func, "PropertyPathTestObject", "GetStructRef", SDK_PARMS_SIZE(Params::PropertyPathTestObject_GetStructRef, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -35,7 +35,7 @@ bool UBP_AnimNotifyState_SetYawRotationRate_C::Received_NotifyEnd(class USkeleta
 	Parms.Animation_Received_NotifyEnd = Animation_Received_NotifyEnd;
 	Parms.EventReference_Received_NotifyEnd = std::move(EventReference_Received_NotifyEnd);
 
-	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetYawRotationRate_C", "Received_NotifyEnd"))
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetYawRotationRate_C", "Received_NotifyEnd", SDK_PARMS_SIZE(Params::BP_AnimNotifyState_SetYawRotationRate_C_Received_NotifyEnd, ReturnValue_Received_NotifyEnd)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ bool UBP_AnimNotifyState_SetYawRotationRate_C::Received_NotifyBegin(class USkele
 	Parms.TotalDuration_Received_NotifyBegin = TotalDuration_Received_NotifyBegin;
 	Parms.EventReference_Received_NotifyBegin = std::move(EventReference_Received_NotifyBegin);
 
-	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetYawRotationRate_C", "Received_NotifyBegin"))
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetYawRotationRate_C", "Received_NotifyBegin", SDK_PARMS_SIZE(Params::BP_AnimNotifyState_SetYawRotationRate_C_Received_NotifyBegin, ReturnValue_Received_NotifyBegin)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

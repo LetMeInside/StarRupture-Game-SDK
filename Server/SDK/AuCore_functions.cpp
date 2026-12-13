@@ -49,7 +49,7 @@ class UNiagaraComponent* UAuNiagaraFL::SpawnSystemAtLocation(const class UObject
 	Parms.PoolingMethod = PoolingMethod;
 	Parms.bPreCullCheck = bPreCullCheck;
 
-	if (InSDKUtils::CanCall(Func, "AuNiagaraFL", "SpawnSystemAtLocation"))
+	if (InSDKUtils::CanCall(Func, "AuNiagaraFL", "SpawnSystemAtLocation", SDK_PARMS_SIZE(Params::AuNiagaraFL_SpawnSystemAtLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ class UNiagaraComponent* UAuNiagaraFL::SpawnSystemAttached(const struct FAuNiaga
 	Parms.PoolingMethod = PoolingMethod;
 	Parms.bPreCullCheck = bPreCullCheck;
 
-	if (InSDKUtils::CanCall(Func, "AuNiagaraFL", "SpawnSystemAttached"))
+	if (InSDKUtils::CanCall(Func, "AuNiagaraFL", "SpawnSystemAttached", SDK_PARMS_SIZE(Params::AuNiagaraFL_SpawnSystemAttached, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

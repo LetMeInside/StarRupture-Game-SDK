@@ -33,7 +33,7 @@ TSet<class USoundModulatorBase*> USynthComponent::GetModulators(const EModulatio
 
 	Parms.Destination = Destination;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "GetModulators"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "GetModulators", SDK_PARMS_SIZE(Params::SynthComponent_GetModulators, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ void USynthComponent::SetAudioBusSendPostEffect(class UAudioBus* AudioBus, float
 	Parms.AudioBus = AudioBus;
 	Parms.AudioBusSendLevel = AudioBusSendLevel;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetAudioBusSendPostEffect"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetAudioBusSendPostEffect", SDK_PARMS_SIZE(Params::SynthComponent_SetAudioBusSendPostEffect, AudioBusSendLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ void USynthComponent::SetAudioBusSendPreEffect(class UAudioBus* AudioBus, float 
 	Parms.AudioBus = AudioBus;
 	Parms.AudioBusSendLevel = AudioBusSendLevel;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetAudioBusSendPreEffect"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetAudioBusSendPreEffect", SDK_PARMS_SIZE(Params::SynthComponent_SetAudioBusSendPreEffect, AudioBusSendLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ void USynthComponent::SetLowPassFilterEnabled(bool InLowPassFilterEnabled)
 
 	Parms.InLowPassFilterEnabled = InLowPassFilterEnabled;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetLowPassFilterEnabled"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetLowPassFilterEnabled", SDK_PARMS_SIZE(Params::SynthComponent_SetLowPassFilterEnabled, InLowPassFilterEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -151,7 +151,7 @@ void USynthComponent::SetLowPassFilterFrequency(float InLowPassFilterFrequency)
 
 	Parms.InLowPassFilterFrequency = InLowPassFilterFrequency;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetLowPassFilterFrequency"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetLowPassFilterFrequency", SDK_PARMS_SIZE(Params::SynthComponent_SetLowPassFilterFrequency, InLowPassFilterFrequency)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -183,7 +183,7 @@ void USynthComponent::SetModulationRouting(const TSet<class USoundModulatorBase*
 	Parms.Destination = Destination;
 	Parms.RoutingMethod = RoutingMethod;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetModulationRouting"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetModulationRouting", SDK_PARMS_SIZE(Params::SynthComponent_SetModulationRouting, RoutingMethod)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -211,7 +211,7 @@ void USynthComponent::SetOutputToBusOnly(bool bInOutputToBusOnly)
 
 	Parms.bInOutputToBusOnly = bInOutputToBusOnly;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetOutputToBusOnly"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetOutputToBusOnly", SDK_PARMS_SIZE(Params::SynthComponent_SetOutputToBusOnly, bInOutputToBusOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -241,7 +241,7 @@ void USynthComponent::SetSourceBusSendPostEffect(class USoundSourceBus* SoundSou
 	Parms.SoundSourceBus = SoundSourceBus;
 	Parms.SourceBusSendLevel = SourceBusSendLevel;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSourceBusSendPostEffect"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSourceBusSendPostEffect", SDK_PARMS_SIZE(Params::SynthComponent_SetSourceBusSendPostEffect, SourceBusSendLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -271,7 +271,7 @@ void USynthComponent::SetSourceBusSendPreEffect(class USoundSourceBus* SoundSour
 	Parms.SoundSourceBus = SoundSourceBus;
 	Parms.SourceBusSendLevel = SourceBusSendLevel;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSourceBusSendPreEffect"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSourceBusSendPreEffect", SDK_PARMS_SIZE(Params::SynthComponent_SetSourceBusSendPreEffect, SourceBusSendLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -301,7 +301,7 @@ void USynthComponent::SetSubmixSend(class USoundSubmixBase* Submix, float SendLe
 	Parms.Submix = Submix;
 	Parms.SendLevel = SendLevel;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSubmixSend"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSubmixSend", SDK_PARMS_SIZE(Params::SynthComponent_SetSubmixSend, SendLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -329,7 +329,7 @@ void USynthComponent::SetVolumeMultiplier(float VolumeMultiplier)
 
 	Parms.VolumeMultiplier = VolumeMultiplier;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetVolumeMultiplier"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetVolumeMultiplier", SDK_PARMS_SIZE(Params::SynthComponent_SetVolumeMultiplier, VolumeMultiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -351,7 +351,7 @@ void USynthComponent::Start()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SynthComponent", "Start");
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "Start"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "Start", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -373,7 +373,7 @@ void USynthComponent::Stop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SynthComponent", "Stop");
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "Stop"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "Stop", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -405,7 +405,7 @@ void USynthComponent::AdjustVolume(float AdjustVolumeDuration, float AdjustVolum
 	Parms.AdjustVolumeLevel = AdjustVolumeLevel;
 	Parms.FadeCurve = FadeCurve;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "AdjustVolume"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "AdjustVolume", SDK_PARMS_SIZE(Params::SynthComponent_AdjustVolume, FadeCurve)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -439,7 +439,7 @@ void USynthComponent::FadeIn(float FadeInDuration, float FadeVolumeLevel, float 
 	Parms.StartTime = StartTime;
 	Parms.FadeCurve = FadeCurve;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "FadeIn"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "FadeIn", SDK_PARMS_SIZE(Params::SynthComponent_FadeIn, FadeCurve)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -471,7 +471,7 @@ void USynthComponent::FadeOut(float FadeOutDuration, float FadeVolumeLevel, cons
 	Parms.FadeVolumeLevel = FadeVolumeLevel;
 	Parms.FadeCurve = FadeCurve;
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "FadeOut"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "FadeOut", SDK_PARMS_SIZE(Params::SynthComponent_FadeOut, FadeCurve)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -497,7 +497,7 @@ bool USynthComponent::IsPlaying() const
 
 	Params::SynthComponent_IsPlaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynthComponent", "IsPlaying"))
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "IsPlaying", SDK_PARMS_SIZE(Params::SynthComponent_IsPlaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -521,7 +521,7 @@ void USubmixEffectDynamicsProcessorPreset::ResetKey()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SubmixEffectDynamicsProcessorPreset", "ResetKey");
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "ResetKey"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "ResetKey", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -549,7 +549,7 @@ void USubmixEffectDynamicsProcessorPreset::SetAudioBus(class UAudioBus* AudioBus
 
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetAudioBus"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetAudioBus", SDK_PARMS_SIZE(Params::SubmixEffectDynamicsProcessorPreset_SetAudioBus, AudioBus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -577,7 +577,7 @@ void USubmixEffectDynamicsProcessorPreset::SetExternalSubmix(class USoundSubmix*
 
 	Parms.Submix = Submix;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetExternalSubmix"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetExternalSubmix", SDK_PARMS_SIZE(Params::SubmixEffectDynamicsProcessorPreset_SetExternalSubmix, Submix)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -605,7 +605,7 @@ void USubmixEffectDynamicsProcessorPreset::SetSettings(const struct FSubmixEffec
 
 	Parms.Settings_0 = std::move(Settings_0);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectDynamicsProcessorPreset_SetSettings, Settings_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -633,7 +633,7 @@ void UScrubbedSound::SetGrainDurationRange(const struct FVector2D& InGrainDurati
 
 	Parms.InGrainDurationRangeSeconds = std::move(InGrainDurationRangeSeconds);
 
-	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetGrainDurationRange"))
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetGrainDurationRange", SDK_PARMS_SIZE(Params::ScrubbedSound_SetGrainDurationRange, InGrainDurationRangeSeconds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -661,7 +661,7 @@ void UScrubbedSound::SetIsScrubbing(bool bInIsScrubbing)
 
 	Parms.bInIsScrubbing = bInIsScrubbing;
 
-	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetIsScrubbing"))
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetIsScrubbing", SDK_PARMS_SIZE(Params::ScrubbedSound_SetIsScrubbing, bInIsScrubbing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -689,7 +689,7 @@ void UScrubbedSound::SetIsScrubbingWhileStationary(bool bInScrubWhileStationary)
 
 	Parms.bInScrubWhileStationary = bInScrubWhileStationary;
 
-	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetIsScrubbingWhileStationary"))
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetIsScrubbingWhileStationary", SDK_PARMS_SIZE(Params::ScrubbedSound_SetIsScrubbingWhileStationary, bInScrubWhileStationary)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -717,7 +717,7 @@ void UScrubbedSound::SetPlayheadTime(float InPlayheadTimeSeconds)
 
 	Parms.InPlayheadTimeSeconds = InPlayheadTimeSeconds;
 
-	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetPlayheadTime"))
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetPlayheadTime", SDK_PARMS_SIZE(Params::ScrubbedSound_SetPlayheadTime, InPlayheadTimeSeconds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -745,7 +745,7 @@ void UScrubbedSound::SetSoundWave(class USoundWave* InSoundWave)
 
 	Parms.InSoundWave = InSoundWave;
 
-	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetSoundWave"))
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetSoundWave", SDK_PARMS_SIZE(Params::ScrubbedSound_SetSoundWave, InSoundWave)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ float UScrubbedSound::GetPlayheadTime() const
 
 	Params::ScrubbedSound_GetPlayheadTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "GetPlayheadTime"))
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "GetPlayheadTime", SDK_PARMS_SIZE(Params::ScrubbedSound_GetPlayheadTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -801,7 +801,7 @@ void USubmixEffectSubmixEQPreset::SetSettings(const struct FSubmixEffectSubmixEQ
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectSubmixEQPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectSubmixEQPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectSubmixEQPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -831,7 +831,7 @@ void UAudioMixerBlueprintLibrary::AddMasterSubmixEffect(const class UObject* Wor
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddMasterSubmixEffect"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddMasterSubmixEffect", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_AddMasterSubmixEffect, SubmixEffectPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -863,7 +863,7 @@ void UAudioMixerBlueprintLibrary::AddSourceEffectToPresetChain(const class UObje
 	Parms.PresetChain = PresetChain;
 	Parms.Entry = std::move(Entry);
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddSourceEffectToPresetChain"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddSourceEffectToPresetChain", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_AddSourceEffectToPresetChain, Entry)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -896,7 +896,7 @@ int32 UAudioMixerBlueprintLibrary::AddSubmixEffect(const class UObject* WorldCon
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddSubmixEffect"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddSubmixEffect", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_AddSubmixEffect, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -926,7 +926,7 @@ void UAudioMixerBlueprintLibrary::ClearMasterSubmixEffects(const class UObject* 
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearMasterSubmixEffects"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearMasterSubmixEffects", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_ClearMasterSubmixEffects, WorldContextObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -958,7 +958,7 @@ void UAudioMixerBlueprintLibrary::ClearSubmixEffectChainOverride(const class UOb
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.FadeTimeSec = FadeTimeSec;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearSubmixEffectChainOverride"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearSubmixEffectChainOverride", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_ClearSubmixEffectChainOverride, FadeTimeSec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -988,7 +988,7 @@ void UAudioMixerBlueprintLibrary::ClearSubmixEffects(const class UObject* WorldC
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SoundSubmix = SoundSubmix;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearSubmixEffects"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearSubmixEffects", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_ClearSubmixEffects, SoundSubmix)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1017,7 +1017,7 @@ class FString UAudioMixerBlueprintLibrary::Conv_AudioOutputDeviceInfoToString(co
 
 	Parms.Info = std::move(Info);
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "Conv_AudioOutputDeviceInfoToString"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "Conv_AudioOutputDeviceInfoToString", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_Conv_AudioOutputDeviceInfoToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1049,7 +1049,7 @@ void UAudioMixerBlueprintLibrary::GetAvailableAudioOutputDevices(const class UOb
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnObtainDevicesEvent = OnObtainDevicesEvent;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetAvailableAudioOutputDevices"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetAvailableAudioOutputDevices", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_GetAvailableAudioOutputDevices, OnObtainDevicesEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1079,7 +1079,7 @@ void UAudioMixerBlueprintLibrary::GetCurrentAudioOutputDeviceName(const class UO
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnObtainCurrentDeviceEvent = OnObtainCurrentDeviceEvent;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetCurrentAudioOutputDeviceName"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetCurrentAudioOutputDeviceName", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_GetCurrentAudioOutputDeviceName, OnObtainCurrentDeviceEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1112,7 +1112,7 @@ void UAudioMixerBlueprintLibrary::GetMagnitudeForFrequencies(const class UObject
 	Parms.Frequencies = std::move(Frequencies);
 	Parms.SubmixToAnalyze = SubmixToAnalyze;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetMagnitudeForFrequencies"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetMagnitudeForFrequencies", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_GetMagnitudeForFrequencies, SubmixToAnalyze)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1146,7 +1146,7 @@ int32 UAudioMixerBlueprintLibrary::GetNumberOfEntriesInSourceEffectChain(const c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PresetChain = PresetChain;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetNumberOfEntriesInSourceEffectChain"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetNumberOfEntriesInSourceEffectChain", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_GetNumberOfEntriesInSourceEffectChain, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1181,7 +1181,7 @@ void UAudioMixerBlueprintLibrary::GetPhaseForFrequencies(const class UObject* Wo
 	Parms.Frequencies = std::move(Frequencies);
 	Parms.SubmixToAnalyze = SubmixToAnalyze;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetPhaseForFrequencies"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetPhaseForFrequencies", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_GetPhaseForFrequencies, SubmixToAnalyze)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1215,7 +1215,7 @@ bool UAudioMixerBlueprintLibrary::IsAudioBusActive(const class UObject* WorldCon
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "IsAudioBusActive"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "IsAudioBusActive", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_IsAudioBusActive, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1254,7 +1254,7 @@ TArray<struct FSoundSubmixSpectralAnalysisBandSettings> UAudioMixerBlueprintLibr
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakeFullSpectrumSpectralAnalysisBandSettings"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakeFullSpectrumSpectralAnalysisBandSettings", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_MakeFullSpectrumSpectralAnalysisBandSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1293,7 +1293,7 @@ TArray<struct FSoundSubmixSpectralAnalysisBandSettings> UAudioMixerBlueprintLibr
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakeMusicalSpectralAnalysisBandSettings"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakeMusicalSpectralAnalysisBandSettings", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_MakeMusicalSpectralAnalysisBandSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1330,7 +1330,7 @@ TArray<struct FSoundSubmixSpectralAnalysisBandSettings> UAudioMixerBlueprintLibr
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakePresetSpectralAnalysisBandSettings"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakePresetSpectralAnalysisBandSettings", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_MakePresetSpectralAnalysisBandSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1362,7 +1362,7 @@ void UAudioMixerBlueprintLibrary::PauseRecordingOutput(const class UObject* Worl
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixToPause = SubmixToPause;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PauseRecordingOutput"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PauseRecordingOutput", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_PauseRecordingOutput, SubmixToPause)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1390,7 +1390,7 @@ void UAudioMixerBlueprintLibrary::PrimeSoundCueForPlayback(class USoundCue* Soun
 
 	Parms.SoundCue = SoundCue;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PrimeSoundCueForPlayback"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PrimeSoundCueForPlayback", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_PrimeSoundCueForPlayback, SoundCue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1420,7 +1420,7 @@ void UAudioMixerBlueprintLibrary::PrimeSoundForPlayback(class USoundWave* SoundW
 	Parms.SoundWave = SoundWave;
 	Parms.OnLoadCompletion = OnLoadCompletion;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PrimeSoundForPlayback"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PrimeSoundForPlayback", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_PrimeSoundForPlayback, OnLoadCompletion)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1452,7 +1452,7 @@ void UAudioMixerBlueprintLibrary::RegisterAudioBusToSubmix(const class UObject* 
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RegisterAudioBusToSubmix"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RegisterAudioBusToSubmix", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RegisterAudioBusToSubmix, AudioBus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1482,7 +1482,7 @@ void UAudioMixerBlueprintLibrary::RemoveMasterSubmixEffect(const class UObject* 
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveMasterSubmixEffect"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveMasterSubmixEffect", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RemoveMasterSubmixEffect, SubmixEffectPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1514,7 +1514,7 @@ void UAudioMixerBlueprintLibrary::RemoveSourceEffectFromPresetChain(const class 
 	Parms.PresetChain = PresetChain;
 	Parms.EntryIndex = EntryIndex;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSourceEffectFromPresetChain"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSourceEffectFromPresetChain", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RemoveSourceEffectFromPresetChain, EntryIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1546,7 +1546,7 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffect(const class UObject* WorldC
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffect"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffect", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RemoveSubmixEffect, SubmixEffectPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1578,7 +1578,7 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffectAtIndex(const class UObject*
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixChainIndex = SubmixChainIndex;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectAtIndex"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectAtIndex", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RemoveSubmixEffectAtIndex, SubmixChainIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1610,7 +1610,7 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffectPreset(const class UObject* 
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectPreset"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectPreset", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RemoveSubmixEffectPreset, SubmixEffectPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1642,7 +1642,7 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffectPresetAtIndex(const class UO
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixChainIndex = SubmixChainIndex;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectPresetAtIndex"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectPresetAtIndex", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_RemoveSubmixEffectPresetAtIndex, SubmixChainIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1676,7 +1676,7 @@ void UAudioMixerBlueprintLibrary::ReplaceSoundEffectSubmix(const class UObject* 
 	Parms.SubmixChainIndex = SubmixChainIndex;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ReplaceSoundEffectSubmix"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ReplaceSoundEffectSubmix", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_ReplaceSoundEffectSubmix, SubmixEffectPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1710,7 +1710,7 @@ void UAudioMixerBlueprintLibrary::ReplaceSubmixEffect(const class UObject* World
 	Parms.SubmixChainIndex = SubmixChainIndex;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ReplaceSubmixEffect"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ReplaceSubmixEffect", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_ReplaceSubmixEffect, SubmixEffectPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1740,7 +1740,7 @@ void UAudioMixerBlueprintLibrary::ResumeRecordingOutput(const class UObject* Wor
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixToPause = SubmixToPause;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ResumeRecordingOutput"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ResumeRecordingOutput", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_ResumeRecordingOutput, SubmixToPause)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1774,7 +1774,7 @@ void UAudioMixerBlueprintLibrary::SetBypassSourceEffectChainEntry(const class UO
 	Parms.EntryIndex = EntryIndex;
 	Parms.bBypassed = bBypassed;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SetBypassSourceEffectChainEntry"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SetBypassSourceEffectChainEntry", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_SetBypassSourceEffectChainEntry, bBypassed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1808,7 +1808,7 @@ void UAudioMixerBlueprintLibrary::SetSubmixEffectChainOverride(const class UObje
 	Parms.SubmixEffectPresetChain = std::move(SubmixEffectPresetChain);
 	Parms.FadeTimeSec = FadeTimeSec;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SetSubmixEffectChainOverride"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SetSubmixEffectChainOverride", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_SetSubmixEffectChainOverride, FadeTimeSec)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1848,7 +1848,7 @@ void UAudioMixerBlueprintLibrary::StartAnalyzingOutput(const class UObject* Worl
 	Parms.HopSize = HopSize;
 	Parms.SpectrumType = SpectrumType;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartAnalyzingOutput"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartAnalyzingOutput", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_StartAnalyzingOutput, SpectrumType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1878,7 +1878,7 @@ void UAudioMixerBlueprintLibrary::StartAudioBus(const class UObject* WorldContex
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartAudioBus"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartAudioBus", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_StartAudioBus, AudioBus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1910,7 +1910,7 @@ void UAudioMixerBlueprintLibrary::StartRecordingOutput(const class UObject* Worl
 	Parms.ExpectedDuration = ExpectedDuration;
 	Parms.SubmixToRecord = SubmixToRecord;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartRecordingOutput"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartRecordingOutput", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_StartRecordingOutput, SubmixToRecord)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1940,7 +1940,7 @@ void UAudioMixerBlueprintLibrary::StopAnalyzingOutput(const class UObject* World
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixToStopAnalyzing = SubmixToStopAnalyzing;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopAnalyzingOutput"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopAnalyzingOutput", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_StopAnalyzingOutput, SubmixToStopAnalyzing)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1970,7 +1970,7 @@ void UAudioMixerBlueprintLibrary::StopAudioBus(const class UObject* WorldContext
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopAudioBus"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopAudioBus", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_StopAudioBus, AudioBus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2009,7 +2009,7 @@ class USoundWave* UAudioMixerBlueprintLibrary::StopRecordingOutput(const class U
 	Parms.SubmixToRecord = SubmixToRecord;
 	Parms.ExistingSoundWaveToOverwrite = ExistingSoundWaveToOverwrite;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopRecordingOutput"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopRecordingOutput", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_StopRecordingOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2043,7 +2043,7 @@ void UAudioMixerBlueprintLibrary::SwapAudioOutputDevice(const class UObject* Wor
 	Parms.NewDeviceId = std::move(NewDeviceId);
 	Parms.OnCompletedDeviceSwap = OnCompletedDeviceSwap;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SwapAudioOutputDevice"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SwapAudioOutputDevice", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_SwapAudioOutputDevice, OnCompletedDeviceSwap)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2072,7 +2072,7 @@ float UAudioMixerBlueprintLibrary::TrimAudioCache(float InMegabytesToFree)
 
 	Parms.InMegabytesToFree = InMegabytesToFree;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "TrimAudioCache"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "TrimAudioCache", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_TrimAudioCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2106,7 +2106,7 @@ void UAudioMixerBlueprintLibrary::UnregisterAudioBusFromSubmix(const class UObje
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.AudioBus = AudioBus;
 
-	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "UnregisterAudioBusFromSubmix"))
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "UnregisterAudioBusFromSubmix", SDK_PARMS_SIZE(Params::AudioMixerBlueprintLibrary_UnregisterAudioBusFromSubmix, AudioBus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2134,7 +2134,7 @@ void USubmixEffectReverbPreset::SetSettings(const struct FSubmixEffectReverbSett
 
 	Parms.InSettings = std::move(InSettings);
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectReverbPreset", "SetSettings"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectReverbPreset", "SetSettings", SDK_PARMS_SIZE(Params::SubmixEffectReverbPreset_SetSettings, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2166,7 +2166,7 @@ void USubmixEffectReverbPreset::SetSettingsWithReverbEffect(const class UReverbE
 	Parms.WetLevel = WetLevel;
 	Parms.DryLevel = DryLevel;
 
-	if (InSDKUtils::CanCall(Func, "SubmixEffectReverbPreset", "SetSettingsWithReverbEffect"))
+	if (InSDKUtils::CanCall(Func, "SubmixEffectReverbPreset", "SetSettingsWithReverbEffect", SDK_PARMS_SIZE(Params::SubmixEffectReverbPreset_SetSettingsWithReverbEffect, DryLevel)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2199,7 +2199,7 @@ float UQuartzClockHandle::GetBeatProgressPercent(EQuartzCommandQuantization Quan
 	Parms.PhaseOffset = PhaseOffset;
 	Parms.MsOffset = MsOffset;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetBeatProgressPercent"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetBeatProgressPercent", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetBeatProgressPercent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2230,7 +2230,7 @@ struct FQuartzTransportTimeStamp UQuartzClockHandle::GetCurrentTimestamp(const c
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetCurrentTimestamp"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetCurrentTimestamp", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetCurrentTimestamp, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2265,7 +2265,7 @@ float UQuartzClockHandle::GetDurationOfQuantizationTypeInSeconds(const class UOb
 	Parms.QuantizationType = QuantizationType;
 	Parms.Multiplier = Multiplier;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetDurationOfQuantizationTypeInSeconds"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetDurationOfQuantizationTypeInSeconds", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetDurationOfQuantizationTypeInSeconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2296,7 +2296,7 @@ float UQuartzClockHandle::GetEstimatedRunTime(const class UObject* WorldContextO
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetEstimatedRunTime"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetEstimatedRunTime", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetEstimatedRunTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2327,7 +2327,7 @@ bool UQuartzClockHandle::IsClockRunning(const class UObject* WorldContextObject)
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "IsClockRunning"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "IsClockRunning", SDK_PARMS_SIZE(Params::QuartzClockHandle_IsClockRunning, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2363,7 +2363,7 @@ void UQuartzClockHandle::NotifyOnQuantizationBoundary(const class UObject* World
 	Parms.InDelegate = InDelegate;
 	Parms.InMsOffset = InMsOffset;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "NotifyOnQuantizationBoundary"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "NotifyOnQuantizationBoundary", SDK_PARMS_SIZE(Params::QuartzClockHandle_NotifyOnQuantizationBoundary, InMsOffset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2392,7 +2392,7 @@ void UQuartzClockHandle::PauseClock(const class UObject* WorldContextObject, cla
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "PauseClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "PauseClock", SDK_PARMS_SIZE(Params::QuartzClockHandle_PauseClock, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2425,7 +2425,7 @@ void UQuartzClockHandle::ResetTransport(const class UObject* WorldContextObject,
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InDelegate = InDelegate;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResetTransport"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResetTransport", SDK_PARMS_SIZE(Params::QuartzClockHandle_ResetTransport, InDelegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2458,7 +2458,7 @@ void UQuartzClockHandle::ResetTransportQuantized(const class UObject* WorldConte
 	Parms.InQuantizationBoundary = std::move(InQuantizationBoundary);
 	Parms.InDelegate = InDelegate;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResetTransportQuantized"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResetTransportQuantized", SDK_PARMS_SIZE(Params::QuartzClockHandle_ResetTransportQuantized, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2490,7 +2490,7 @@ void UQuartzClockHandle::ResumeClock(const class UObject* WorldContextObject, cl
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResumeClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResumeClock", SDK_PARMS_SIZE(Params::QuartzClockHandle_ResumeClock, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2528,7 +2528,7 @@ void UQuartzClockHandle::SetBeatsPerMinute(const class UObject* WorldContextObje
 	Parms.Delegate = Delegate;
 	Parms.BeatsPerMinute = BeatsPerMinute;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetBeatsPerMinute"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetBeatsPerMinute", SDK_PARMS_SIZE(Params::QuartzClockHandle_SetBeatsPerMinute, BeatsPerMinute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2566,7 +2566,7 @@ void UQuartzClockHandle::SetMillisecondsPerTick(const class UObject* WorldContex
 	Parms.Delegate = Delegate;
 	Parms.MillisecondsPerTick = MillisecondsPerTick;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetMillisecondsPerTick"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetMillisecondsPerTick", SDK_PARMS_SIZE(Params::QuartzClockHandle_SetMillisecondsPerTick, MillisecondsPerTick)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2604,7 +2604,7 @@ void UQuartzClockHandle::SetSecondsPerTick(const class UObject* WorldContextObje
 	Parms.Delegate = Delegate;
 	Parms.SecondsPerTick = SecondsPerTick;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetSecondsPerTick"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetSecondsPerTick", SDK_PARMS_SIZE(Params::QuartzClockHandle_SetSecondsPerTick, SecondsPerTick)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2642,7 +2642,7 @@ void UQuartzClockHandle::SetThirtySecondNotesPerMinute(const class UObject* Worl
 	Parms.Delegate = Delegate;
 	Parms.ThirtySecondsNotesPerMinute = ThirtySecondsNotesPerMinute;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetThirtySecondNotesPerMinute"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetThirtySecondNotesPerMinute", SDK_PARMS_SIZE(Params::QuartzClockHandle_SetThirtySecondNotesPerMinute, ThirtySecondsNotesPerMinute)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2680,7 +2680,7 @@ void UQuartzClockHandle::SetTicksPerSecond(const class UObject* WorldContextObje
 	Parms.Delegate = Delegate;
 	Parms.TicksPerSecond = TicksPerSecond;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetTicksPerSecond"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetTicksPerSecond", SDK_PARMS_SIZE(Params::QuartzClockHandle_SetTicksPerSecond, TicksPerSecond)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2712,7 +2712,7 @@ void UQuartzClockHandle::StartClock(const class UObject* WorldContextObject, cla
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StartClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StartClock", SDK_PARMS_SIZE(Params::QuartzClockHandle_StartClock, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2749,7 +2749,7 @@ void UQuartzClockHandle::StartOtherClock(const class UObject* WorldContextObject
 	Parms.InQuantizationBoundary = std::move(InQuantizationBoundary);
 	Parms.InDelegate = InDelegate;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StartOtherClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StartOtherClock", SDK_PARMS_SIZE(Params::QuartzClockHandle_StartOtherClock, InDelegate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2780,7 +2780,7 @@ void UQuartzClockHandle::StopClock(const class UObject* WorldContextObject, bool
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.CancelPendingEvents = CancelPendingEvents;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StopClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StopClock", SDK_PARMS_SIZE(Params::QuartzClockHandle_StopClock, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2814,7 +2814,7 @@ void UQuartzClockHandle::SubscribeToAllQuantizationEvents(const class UObject* W
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnQuantizationEvent = OnQuantizationEvent;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SubscribeToAllQuantizationEvents"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SubscribeToAllQuantizationEvents", SDK_PARMS_SIZE(Params::QuartzClockHandle_SubscribeToAllQuantizationEvents, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2850,7 +2850,7 @@ void UQuartzClockHandle::SubscribeToQuantizationEvent(const class UObject* World
 	Parms.InQuantizationBoundary = InQuantizationBoundary;
 	Parms.OnQuantizationEvent = OnQuantizationEvent;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SubscribeToQuantizationEvent"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SubscribeToQuantizationEvent", SDK_PARMS_SIZE(Params::QuartzClockHandle_SubscribeToQuantizationEvent, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2882,7 +2882,7 @@ void UQuartzClockHandle::UnsubscribeFromAllTimeDivisions(const class UObject* Wo
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "UnsubscribeFromAllTimeDivisions"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "UnsubscribeFromAllTimeDivisions", SDK_PARMS_SIZE(Params::QuartzClockHandle_UnsubscribeFromAllTimeDivisions, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2916,7 +2916,7 @@ void UQuartzClockHandle::UnsubscribeFromTimeDivision(const class UObject* WorldC
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InQuantizationBoundary = InQuantizationBoundary;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "UnsubscribeFromTimeDivision"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "UnsubscribeFromTimeDivision", SDK_PARMS_SIZE(Params::QuartzClockHandle_UnsubscribeFromTimeDivision, ClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2948,7 +2948,7 @@ float UQuartzClockHandle::GetBeatsPerMinute(const class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetBeatsPerMinute"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetBeatsPerMinute", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetBeatsPerMinute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2979,7 +2979,7 @@ float UQuartzClockHandle::GetMillisecondsPerTick(const class UObject* WorldConte
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetMillisecondsPerTick"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetMillisecondsPerTick", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetMillisecondsPerTick, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3010,7 +3010,7 @@ float UQuartzClockHandle::GetSecondsPerTick(const class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetSecondsPerTick"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetSecondsPerTick", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetSecondsPerTick, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3041,7 +3041,7 @@ float UQuartzClockHandle::GetThirtySecondNotesPerMinute(const class UObject* Wor
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetThirtySecondNotesPerMinute"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetThirtySecondNotesPerMinute", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetThirtySecondNotesPerMinute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3072,7 +3072,7 @@ float UQuartzClockHandle::GetTicksPerSecond(const class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetTicksPerSecond"))
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetTicksPerSecond", SDK_PARMS_SIZE(Params::QuartzClockHandle_GetTicksPerSecond, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3111,7 +3111,7 @@ class UQuartzClockHandle* UQuartzSubsystem::CreateNewClock(const class UObject* 
 	Parms.bOverrideSettingsIfClockExists = bOverrideSettingsIfClockExists;
 	Parms.bUseAudioEngineClockManager = bUseAudioEngineClockManager;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "CreateNewClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "CreateNewClock", SDK_PARMS_SIZE(Params::QuartzSubsystem_CreateNewClock, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3143,7 +3143,7 @@ void UQuartzSubsystem::DeleteClockByHandle(const class UObject* WorldContextObje
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InClockHandle = InClockHandle;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DeleteClockByHandle"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DeleteClockByHandle", SDK_PARMS_SIZE(Params::QuartzSubsystem_DeleteClockByHandle, InClockHandle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3175,7 +3175,7 @@ void UQuartzSubsystem::DeleteClockByName(const class UObject* WorldContextObject
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DeleteClockByName"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DeleteClockByName", SDK_PARMS_SIZE(Params::QuartzSubsystem_DeleteClockByName, ClockName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3206,7 +3206,7 @@ bool UQuartzSubsystem::DoesClockExist(const class UObject* WorldContextObject, c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DoesClockExist"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DoesClockExist", SDK_PARMS_SIZE(Params::QuartzSubsystem_DoesClockExist, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3234,7 +3234,7 @@ float UQuartzSubsystem::GetAudioRenderThreadToGameThreadAverageLatency()
 
 	Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadAverageLatency Parms{};
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadAverageLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadAverageLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadAverageLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3262,7 +3262,7 @@ float UQuartzSubsystem::GetAudioRenderThreadToGameThreadMaxLatency()
 
 	Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadMaxLatency Parms{};
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadMaxLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadMaxLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadMaxLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3290,7 +3290,7 @@ float UQuartzSubsystem::GetAudioRenderThreadToGameThreadMinLatency()
 
 	Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadMinLatency Parms{};
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadMinLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadMinLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadMinLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3323,7 +3323,7 @@ struct FQuartzTransportTimeStamp UQuartzSubsystem::GetCurrentClockTimestamp(cons
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InClockName = InClockName;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetCurrentClockTimestamp"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetCurrentClockTimestamp", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetCurrentClockTimestamp, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3360,7 +3360,7 @@ float UQuartzSubsystem::GetDurationOfQuantizationTypeInSeconds(const class UObje
 	Parms.QuantizationType = QuantizationType;
 	Parms.Multiplier = Multiplier;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetDurationOfQuantizationTypeInSeconds"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetDurationOfQuantizationTypeInSeconds", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetDurationOfQuantizationTypeInSeconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3393,7 +3393,7 @@ float UQuartzSubsystem::GetEstimatedClockRunTime(const class UObject* WorldConte
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InClockName = InClockName;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetEstimatedClockRunTime"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetEstimatedClockRunTime", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetEstimatedClockRunTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3424,7 +3424,7 @@ float UQuartzSubsystem::GetGameThreadToAudioRenderThreadAverageLatency(const cla
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadAverageLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadAverageLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetGameThreadToAudioRenderThreadAverageLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3455,7 +3455,7 @@ float UQuartzSubsystem::GetGameThreadToAudioRenderThreadMaxLatency(const class U
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadMaxLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadMaxLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetGameThreadToAudioRenderThreadMaxLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3486,7 +3486,7 @@ float UQuartzSubsystem::GetGameThreadToAudioRenderThreadMinLatency(const class U
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadMinLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadMinLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetGameThreadToAudioRenderThreadMinLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3519,7 +3519,7 @@ class UQuartzClockHandle* UQuartzSubsystem::GetHandleForClock(const class UObjec
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetHandleForClock"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetHandleForClock", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetHandleForClock, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3550,7 +3550,7 @@ float UQuartzSubsystem::GetRoundTripAverageLatency(const class UObject* WorldCon
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripAverageLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripAverageLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetRoundTripAverageLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3581,7 +3581,7 @@ float UQuartzSubsystem::GetRoundTripMaxLatency(const class UObject* WorldContext
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripMaxLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripMaxLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetRoundTripMaxLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3612,7 +3612,7 @@ float UQuartzSubsystem::GetRoundTripMinLatency(const class UObject* WorldContext
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripMinLatency"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripMinLatency", SDK_PARMS_SIZE(Params::QuartzSubsystem_GetRoundTripMinLatency, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3645,7 +3645,7 @@ bool UQuartzSubsystem::IsClockRunning(const class UObject* WorldContextObject, c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "IsClockRunning"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "IsClockRunning", SDK_PARMS_SIZE(Params::QuartzSubsystem_IsClockRunning, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3673,7 +3673,7 @@ bool UQuartzSubsystem::IsQuartzEnabled()
 
 	Params::QuartzSubsystem_IsQuartzEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "IsQuartzEnabled"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "IsQuartzEnabled", SDK_PARMS_SIZE(Params::QuartzSubsystem_IsQuartzEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3703,7 +3703,7 @@ void UQuartzSubsystem::SetQuartzSubsystemTickableWhenPaused(const bool bInTickab
 
 	Parms.bInTickableWhenPaused = bInTickableWhenPaused;
 
-	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "SetQuartzSubsystemTickableWhenPaused"))
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "SetQuartzSubsystemTickableWhenPaused", SDK_PARMS_SIZE(Params::QuartzSubsystem_SetQuartzSubsystemTickableWhenPaused, bInTickableWhenPaused)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void UWBP_ActionBoundTextBlockIcon_C::ExecuteUbergraph_WBP_ActionBoundTextBlockI
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "ExecuteUbergraph_WBP_ActionBoundTextBlockIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "ExecuteUbergraph_WBP_ActionBoundTextBlockIcon", SDK_PARMS_SIZE(Params::WBP_ActionBoundTextBlockIcon_C_ExecuteUbergraph_WBP_ActionBoundTextBlockIcon, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ void UWBP_ActionBoundTextBlockIcon_C::GetHeightSize(double* Height)
 
 	Params::WBP_ActionBoundTextBlockIcon_C_GetHeightSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "GetHeightSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "GetHeightSize", SDK_PARMS_SIZE(Params::WBP_ActionBoundTextBlockIcon_C_GetHeightSize, Height)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -73,7 +73,7 @@ void UWBP_ActionBoundTextBlockIcon_C::SetButtonImageVisibility(ESlateVisibility 
 
 	Parms.InVisibility = InVisibility;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetButtonImageVisibility"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetButtonImageVisibility", SDK_PARMS_SIZE(Params::WBP_ActionBoundTextBlockIcon_C_SetButtonImageVisibility, InVisibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -94,7 +94,7 @@ void UWBP_ActionBoundTextBlockIcon_C::SetLongIconText(bool bLong)
 
 	Parms.bLong = bLong;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetLongIconText"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetLongIconText", SDK_PARMS_SIZE(Params::WBP_ActionBoundTextBlockIcon_C_SetLongIconText, bLong)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -115,7 +115,7 @@ void UWBP_ActionBoundTextBlockIcon_C::SetTemporaryIconKey(const class FText& InT
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetTemporaryIconKey"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetTemporaryIconKey", SDK_PARMS_SIZE(Params::WBP_ActionBoundTextBlockIcon_C_SetTemporaryIconKey, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -136,7 +136,7 @@ void UWBP_ActionBoundTextBlockIcon_C::SetTemporaryIconVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetTemporaryIconVisibility"))
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundTextBlockIcon_C", "SetTemporaryIconVisibility", SDK_PARMS_SIZE(Params::WBP_ActionBoundTextBlockIcon_C_SetTemporaryIconVisibility, bVisible)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

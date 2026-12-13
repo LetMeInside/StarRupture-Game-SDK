@@ -53,7 +53,7 @@ class UCrAiActionDealDamageAndSpawnEntity* UCrAiActionDealDamageAndSpawnEntity::
 	Parms.FailureEntityType_0 = std::move(FailureEntityType_0);
 	Parms.SpawnTransform_0 = std::move(SpawnTransform_0);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionDealDamageAndSpawnEntity", "Create_CrAiDealDamageAndSpawnEntity"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionDealDamageAndSpawnEntity", "Create_CrAiDealDamageAndSpawnEntity", SDK_PARMS_SIZE(Params::CrAiActionDealDamageAndSpawnEntity_Create_CrAiDealDamageAndSpawnEntity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ class UCrAiActionExploderSpawnCyst* UCrAiActionExploderSpawnCyst::Create_CrAiAct
 	Parms.NewMaxLifetimeS = NewMaxLifetimeS;
 	Parms.NewLocomotionState = NewLocomotionState;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionExploderSpawnCyst", "Create_CrAiActionExploderSpawnCyst"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionExploderSpawnCyst", "Create_CrAiActionExploderSpawnCyst", SDK_PARMS_SIZE(Params::CrAiActionExploderSpawnCyst_Create_CrAiActionExploderSpawnCyst, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -125,7 +125,7 @@ class UCrAiActionExploderStartTimer* UCrAiActionExploderStartTimer::Create_CrAiA
 	Parms.bStartActivationTimer_0 = bStartActivationTimer_0;
 	Parms.bStartExplosionTimer_0 = bStartExplosionTimer_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionExploderStartTimer", "Create_CrAiActionExploderStartTimer"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionExploderStartTimer", "Create_CrAiActionExploderStartTimer", SDK_PARMS_SIZE(Params::CrAiActionExploderStartTimer_Create_CrAiActionExploderStartTimer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -160,7 +160,7 @@ class UCrAiActionExploderT3DigIn* UCrAiActionExploderT3DigIn::Create_CrAiActionE
 	Parms.NewMaxLifetimeS = NewMaxLifetimeS;
 	Parms.bDigOut_0 = bDigOut_0;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionExploderT3DigIn", "Create_CrAiActionExploderT3DigIn"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionExploderT3DigIn", "Create_CrAiActionExploderT3DigIn", SDK_PARMS_SIZE(Params::CrAiActionExploderT3DigIn_Create_CrAiActionExploderT3DigIn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -217,7 +217,7 @@ class UCrAiActionShootPreparedProjectile* UCrAiActionShootPreparedProjectile::Cr
 	Parms.NewAllowedAttackDistance = NewAllowedAttackDistance;
 	Parms.NewAllowedAttackConeHalfAngle = NewAllowedAttackConeHalfAngle;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShootPreparedProjectile", "Create_CrAiActionShootPreparedProjectile"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShootPreparedProjectile", "Create_CrAiActionShootPreparedProjectile", SDK_PARMS_SIZE(Params::CrAiActionShootPreparedProjectile_Create_CrAiActionShootPreparedProjectile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -256,7 +256,7 @@ class UCrAiActionShowProjectileAndPrepareForLaunch* UCrAiActionShowProjectileAnd
 	Parms.ProjectileAttachMeshSlotName_0 = ProjectileAttachMeshSlotName_0;
 	Parms.NewAttackType = NewAttackType;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShowProjectileAndPrepareForLaunch", "Create_CrAiActionShowProjectileAndPrepareForLaunch"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShowProjectileAndPrepareForLaunch", "Create_CrAiActionShowProjectileAndPrepareForLaunch", SDK_PARMS_SIZE(Params::CrAiActionShowProjectileAndPrepareForLaunch_Create_CrAiActionShowProjectileAndPrepareForLaunch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -292,7 +292,7 @@ void UCrAiActionShowProjectileAndPrepareForLaunch::OnAnimFinished(class AActor* 
 	Parms.CrEnemyAttack = CrEnemyAttack;
 	Parms.CrEnemyJumpState = CrEnemyJumpState;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShowProjectileAndPrepareForLaunch", "OnAnimFinished"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShowProjectileAndPrepareForLaunch", "OnAnimFinished", SDK_PARMS_SIZE(Params::CrAiActionShowProjectileAndPrepareForLaunch_OnAnimFinished, CrEnemyJumpState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -322,7 +322,7 @@ void UCrAiActionShowProjectileAndPrepareForLaunch::OnShootAnimEvent(class AActor
 	Parms.AiActor = AiActor;
 	Parms.OverrideSocketName = std::move(OverrideSocketName);
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionShowProjectileAndPrepareForLaunch", "OnShootAnimEvent"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionShowProjectileAndPrepareForLaunch", "OnShootAnimEvent", SDK_PARMS_SIZE(Params::CrAiActionShowProjectileAndPrepareForLaunch_OnShootAnimEvent, OverrideSocketName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -348,7 +348,7 @@ void ICrAiExploder::OnProjectileDestroyed(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "OnProjectileDestroyed"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "OnProjectileDestroyed", SDK_PARMS_SIZE(Params::CrAiExploder_OnProjectileDestroyed, SocketName)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -369,7 +369,7 @@ void ICrAiExploder::OnProjectileLaunched(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "OnProjectileLaunched"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "OnProjectileLaunched", SDK_PARMS_SIZE(Params::CrAiExploder_OnProjectileLaunched, SocketName)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -392,7 +392,7 @@ void ICrAiExploder::OnProjectileLoaded(class FName SocketName, class AActor* Pro
 	Parms.SocketName = SocketName;
 	Parms.Projectile = Projectile;
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "OnProjectileLoaded"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "OnProjectileLoaded", SDK_PARMS_SIZE(Params::CrAiExploder_OnProjectileLoaded, Projectile)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -407,7 +407,7 @@ void ICrAiExploder::StartActivationTimer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StartActivationTimer", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "StartActivationTimer"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "StartActivationTimer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -427,7 +427,7 @@ void ICrAiExploder::StartExplosionTimer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StartExplosionTimer", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "StartExplosionTimer"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "StartExplosionTimer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -451,7 +451,7 @@ bool ICrAiExploder::IsExploderDead() const
 
 	Params::CrAiExploder_IsExploderDead Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "IsExploderDead"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "IsExploderDead", SDK_PARMS_SIZE(Params::CrAiExploder_IsExploderDead, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -477,7 +477,7 @@ bool ICrAiExploder::ShouldSpawnHugeCollision() const
 
 	Params::CrAiExploder_ShouldSpawnHugeCollision Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiExploder", "ShouldSpawnHugeCollision"))
+	if (InSDKUtils::CanCall(Func, "CrAiExploder", "ShouldSpawnHugeCollision", SDK_PARMS_SIZE(Params::CrAiExploder_ShouldSpawnHugeCollision, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -501,7 +501,7 @@ void UExploderStateSyncComponent::Reset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ExploderStateSyncComponent", "Reset");
 
-	if (InSDKUtils::CanCall(Func, "ExploderStateSyncComponent", "Reset"))
+	if (InSDKUtils::CanCall(Func, "ExploderStateSyncComponent", "Reset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -523,7 +523,7 @@ void AExploderT3CystActor::KillCystManually()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ExploderT3CystActor", "KillCystManually");
 
-	if (InSDKUtils::CanCall(Func, "ExploderT3CystActor", "KillCystManually"))
+	if (InSDKUtils::CanCall(Func, "ExploderT3CystActor", "KillCystManually", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -551,7 +551,7 @@ void AExploderT3CystActor::SetIsImmortal(bool bIsImmortal)
 
 	Parms.bIsImmortal = bIsImmortal;
 
-	if (InSDKUtils::CanCall(Func, "ExploderT3CystActor", "SetIsImmortal"))
+	if (InSDKUtils::CanCall(Func, "ExploderT3CystActor", "SetIsImmortal", SDK_PARMS_SIZE(Params::ExploderT3CystActor_SetIsImmortal, bIsImmortal)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -577,7 +577,7 @@ float AExploderT3CystActor::GetHealthValue() const
 
 	Params::ExploderT3CystActor_GetHealthValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ExploderT3CystActor", "GetHealthValue"))
+	if (InSDKUtils::CanCall(Func, "ExploderT3CystActor", "GetHealthValue", SDK_PARMS_SIZE(Params::ExploderT3CystActor_GetHealthValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -34,7 +34,7 @@ void UAudioAnalyzer::StartAnalyzing(const class UObject* WorldContextObject, cla
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBusToAnalyze = AudioBusToAnalyze;
 
-	if (InSDKUtils::CanCall(Func, "AudioAnalyzer", "StartAnalyzing"))
+	if (InSDKUtils::CanCall(Func, "AudioAnalyzer", "StartAnalyzing", SDK_PARMS_SIZE(Params::AudioAnalyzer_StartAnalyzing, AudioBusToAnalyze)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void UAudioAnalyzer::StopAnalyzing(const class UObject* WorldContextObject)
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "AudioAnalyzer", "StopAnalyzing"))
+	if (InSDKUtils::CanCall(Func, "AudioAnalyzer", "StopAnalyzing", SDK_PARMS_SIZE(Params::AudioAnalyzer_StopAnalyzing, WorldContextObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

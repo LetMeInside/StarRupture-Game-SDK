@@ -32,7 +32,7 @@ void UMovieGraphNode::PromotePropertyToPin(const class FName& PropertyName)
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "PromotePropertyToPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "PromotePropertyToPin", SDK_PARMS_SIZE(Params::MovieGraphNode_PromotePropertyToPin, PropertyName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UMovieGraphNode::SetDisabled(const bool bNewDisableState)
 
 	Parms.bNewDisableState = bNewDisableState;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "SetDisabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "SetDisabled", SDK_PARMS_SIZE(Params::MovieGraphNode_SetDisabled, bNewDisableState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UMovieGraphNode::TogglePromotePropertyToPin(const class FName& PropertyName
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "TogglePromotePropertyToPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "TogglePromotePropertyToPin", SDK_PARMS_SIZE(Params::MovieGraphNode_TogglePromotePropertyToPin, PropertyName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UMovieGraphNode::UnpromotePropertyFromPin(const class FName& PropertyName)
 
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "UnpromotePropertyFromPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "UnpromotePropertyFromPin", SDK_PARMS_SIZE(Params::MovieGraphNode_UnpromotePropertyFromPin, PropertyName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ bool UMovieGraphNode::CanBeAddedByUser() const
 
 	Params::MovieGraphNode_CanBeAddedByUser Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "CanBeAddedByUser"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "CanBeAddedByUser", SDK_PARMS_SIZE(Params::MovieGraphNode_CanBeAddedByUser, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ bool UMovieGraphNode::CanBeDisabled() const
 
 	Params::MovieGraphNode_CanBeDisabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "CanBeDisabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "CanBeDisabled", SDK_PARMS_SIZE(Params::MovieGraphNode_CanBeDisabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ EMovieGraphBranchRestriction UMovieGraphNode::GetBranchRestriction() const
 
 	Params::MovieGraphNode_GetBranchRestriction Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetBranchRestriction"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetBranchRestriction", SDK_PARMS_SIZE(Params::MovieGraphNode_GetBranchRestriction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -226,7 +226,7 @@ TArray<struct FMovieGraphPropertyInfo> UMovieGraphNode::GetExposedProperties() c
 
 	Params::MovieGraphNode_GetExposedProperties Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetExposedProperties"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetExposedProperties", SDK_PARMS_SIZE(Params::MovieGraphNode_GetExposedProperties, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -254,7 +254,7 @@ class UMovieGraphPin* UMovieGraphNode::GetFirstConnectedInputPin() const
 
 	Params::MovieGraphNode_GetFirstConnectedInputPin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetFirstConnectedInputPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetFirstConnectedInputPin", SDK_PARMS_SIZE(Params::MovieGraphNode_GetFirstConnectedInputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -282,7 +282,7 @@ class UMovieGraphPin* UMovieGraphNode::GetFirstConnectedOutputPin() const
 
 	Params::MovieGraphNode_GetFirstConnectedOutputPin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetFirstConnectedOutputPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetFirstConnectedOutputPin", SDK_PARMS_SIZE(Params::MovieGraphNode_GetFirstConnectedOutputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -315,7 +315,7 @@ class UMovieGraphPin* UMovieGraphNode::GetInputPin(const class FName& InPinLabel
 	Parms.InPinLabel = InPinLabel;
 	Parms.PinRequirement = PinRequirement;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetInputPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetInputPin", SDK_PARMS_SIZE(Params::MovieGraphNode_GetInputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -343,7 +343,7 @@ TArray<struct FMovieGraphPinProperties> UMovieGraphNode::GetInputPinProperties()
 
 	Params::MovieGraphNode_GetInputPinProperties Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetInputPinProperties"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetInputPinProperties", SDK_PARMS_SIZE(Params::MovieGraphNode_GetInputPinProperties, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -371,7 +371,7 @@ const TArray<class UMovieGraphPin*> UMovieGraphNode::GetInputPins() const
 
 	Params::MovieGraphNode_GetInputPins Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetInputPins"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetInputPins", SDK_PARMS_SIZE(Params::MovieGraphNode_GetInputPins, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -402,7 +402,7 @@ class UMovieGraphPin* UMovieGraphNode::GetOutputPin(const class FName& InPinLabe
 
 	Parms.InPinLabel = InPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOutputPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOutputPin", SDK_PARMS_SIZE(Params::MovieGraphNode_GetOutputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -430,7 +430,7 @@ TArray<struct FMovieGraphPinProperties> UMovieGraphNode::GetOutputPinProperties(
 
 	Params::MovieGraphNode_GetOutputPinProperties Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOutputPinProperties"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOutputPinProperties", SDK_PARMS_SIZE(Params::MovieGraphNode_GetOutputPinProperties, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -458,7 +458,7 @@ const TArray<class UMovieGraphPin*> UMovieGraphNode::GetOutputPins() const
 
 	Params::MovieGraphNode_GetOutputPins Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOutputPins"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOutputPins", SDK_PARMS_SIZE(Params::MovieGraphNode_GetOutputPins, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -486,7 +486,7 @@ TArray<struct FMovieGraphPropertyInfo> UMovieGraphNode::GetOverrideablePropertyI
 
 	Params::MovieGraphNode_GetOverrideablePropertyInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOverrideablePropertyInfo"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "GetOverrideablePropertyInfo", SDK_PARMS_SIZE(Params::MovieGraphNode_GetOverrideablePropertyInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -514,7 +514,7 @@ bool UMovieGraphNode::IsDisabled() const
 
 	Params::MovieGraphNode_IsDisabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "IsDisabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphNode", "IsDisabled", SDK_PARMS_SIZE(Params::MovieGraphNode_IsDisabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -545,7 +545,7 @@ class UMoviePipelineExecutorJob* UMoviePipelineQueue::AllocateNewJob(TSubclassOf
 
 	Parms.InJobType = InJobType;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "AllocateNewJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "AllocateNewJob", SDK_PARMS_SIZE(Params::MoviePipelineQueue_AllocateNewJob, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -576,7 +576,7 @@ class UMoviePipelineQueue* UMoviePipelineQueue::CopyFrom(class UMoviePipelineQue
 
 	Parms.InQueue = InQueue;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "CopyFrom"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "CopyFrom", SDK_PARMS_SIZE(Params::MoviePipelineQueue_CopyFrom, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -600,7 +600,7 @@ void UMoviePipelineQueue::DeleteAllJobs()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MoviePipelineQueue", "DeleteAllJobs");
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "DeleteAllJobs"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "DeleteAllJobs", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -628,7 +628,7 @@ void UMoviePipelineQueue::DeleteJob(class UMoviePipelineExecutorJob* InJob)
 
 	Parms.InJob = InJob;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "DeleteJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "DeleteJob", SDK_PARMS_SIZE(Params::MoviePipelineQueue_DeleteJob, InJob)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -657,7 +657,7 @@ class UMoviePipelineExecutorJob* UMoviePipelineQueue::DuplicateJob(class UMovieP
 
 	Parms.InJob = InJob;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "DuplicateJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "DuplicateJob", SDK_PARMS_SIZE(Params::MoviePipelineQueue_DuplicateJob, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -689,7 +689,7 @@ void UMoviePipelineQueue::SetJobIndex(class UMoviePipelineExecutorJob* InJob, in
 	Parms.InJob = InJob;
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "SetJobIndex"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "SetJobIndex", SDK_PARMS_SIZE(Params::MoviePipelineQueue_SetJobIndex, Index_0)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -717,7 +717,7 @@ void UMoviePipelineQueue::SetQueueOrigin(class UMoviePipelineQueue* InConfig)
 
 	Parms.InConfig = InConfig;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "SetQueueOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "SetQueueOrigin", SDK_PARMS_SIZE(Params::MoviePipelineQueue_SetQueueOrigin, InConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -743,7 +743,7 @@ TArray<class UMoviePipelineExecutorJob*> UMoviePipelineQueue::GetJobs() const
 
 	Params::MoviePipelineQueue_GetJobs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "GetJobs"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "GetJobs", SDK_PARMS_SIZE(Params::MoviePipelineQueue_GetJobs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ class UMoviePipelineQueue* UMoviePipelineQueue::GetQueueOrigin() const
 
 	Params::MoviePipelineQueue_GetQueueOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "GetQueueOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueue", "GetQueueOrigin", SDK_PARMS_SIZE(Params::MoviePipelineQueue_GetQueueOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -806,7 +806,7 @@ struct FIntPoint UMovieGraphBlueprintLibrary::GetBackbufferResolution(class UMov
 	Parms.DefaultOverscan = DefaultOverscan;
 	Parms.CameraAspectRatio = CameraAspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetBackbufferResolution"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetBackbufferResolution", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetBackbufferResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -837,7 +837,7 @@ float UMovieGraphBlueprintLibrary::GetCompletionPercentage(const class UMovieGra
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCompletionPercentage"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCompletionPercentage", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCompletionPercentage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -870,7 +870,7 @@ float UMovieGraphBlueprintLibrary::GetCurrentAperture(const class UMovieGraphPip
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 	Parms.InCameraIndex = InCameraIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentAperture"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentAperture", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentAperture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -903,7 +903,7 @@ class UCineCameraComponent* UMovieGraphBlueprintLibrary::GetCurrentCineCamera(co
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 	Parms.InCameraIndex = InCameraIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentCineCamera"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentCineCamera", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentCineCamera, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -934,7 +934,7 @@ class UMoviePipelineExecutorShot* UMovieGraphBlueprintLibrary::GetCurrentExecuto
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentExecutorShot"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentExecutorShot", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentExecutorShot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -967,7 +967,7 @@ float UMovieGraphBlueprintLibrary::GetCurrentFocalLength(const class UMovieGraph
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 	Parms.InCameraIndex = InCameraIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentFocalLength"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentFocalLength", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentFocalLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1000,7 +1000,7 @@ float UMovieGraphBlueprintLibrary::GetCurrentFocusDistance(const class UMovieGra
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 	Parms.InCameraIndex = InCameraIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentFocusDistance"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentFocusDistance", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentFocusDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1032,7 +1032,7 @@ void UMovieGraphBlueprintLibrary::GetCurrentSegmentName(const class UMovieGraphP
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentSegmentName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentSegmentName", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentSegmentName, OutInnerName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1067,7 +1067,7 @@ EMovieRenderShotState UMovieGraphBlueprintLibrary::GetCurrentSegmentState(const 
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentSegmentState"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentSegmentState", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentSegmentState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1098,7 +1098,7 @@ struct FMoviePipelineSegmentWorkMetrics UMovieGraphBlueprintLibrary::GetCurrentS
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentSegmentWorkMetrics"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentSegmentWorkMetrics", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentSegmentWorkMetrics, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1129,7 +1129,7 @@ struct FFrameNumber UMovieGraphBlueprintLibrary::GetCurrentShotFrameNumber(const
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentShotFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentShotFrameNumber", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentShotFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1160,7 +1160,7 @@ struct FTimecode UMovieGraphBlueprintLibrary::GetCurrentShotTimecode(const class
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentShotTimecode"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentShotTimecode", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentShotTimecode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1191,7 +1191,7 @@ int32 UMovieGraphBlueprintLibrary::GetCurrentVersionNumber(const class UMovieGra
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentVersionNumber"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetCurrentVersionNumber", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetCurrentVersionNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1224,7 +1224,7 @@ struct FIntPoint UMovieGraphBlueprintLibrary::GetDesiredOutputResolution(class U
 	Parms.InEvaluatedGraph = InEvaluatedGraph;
 	Parms.CameraAspectRatio = CameraAspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetDesiredOutputResolution"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetDesiredOutputResolution", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetDesiredOutputResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1257,7 +1257,7 @@ struct FFrameRate UMovieGraphBlueprintLibrary::GetEffectiveFrameRate(class UMovi
 	Parms.InNode = InNode;
 	Parms.InDefaultRate = std::move(InDefaultRate);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetEffectiveFrameRate"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetEffectiveFrameRate", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetEffectiveFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1290,7 +1290,7 @@ struct FIntPoint UMovieGraphBlueprintLibrary::GetEffectiveOutputResolution(class
 	Parms.InEvaluatedGraph = InEvaluatedGraph;
 	Parms.DefaultOverscan = DefaultOverscan;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetEffectiveOutputResolution"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetEffectiveOutputResolution", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetEffectiveOutputResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1322,7 +1322,7 @@ bool UMovieGraphBlueprintLibrary::GetEstimatedTimeRemaining(const class UMovieGr
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetEstimatedTimeRemaining"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetEstimatedTimeRemaining", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetEstimatedTimeRemaining, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1356,7 +1356,7 @@ class FText UMovieGraphBlueprintLibrary::GetJobAuthor(const class UMovieGraphPip
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetJobAuthor"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetJobAuthor", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetJobAuthor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1387,7 +1387,7 @@ struct FDateTime UMovieGraphBlueprintLibrary::GetJobInitializationTime(const cla
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetJobInitializationTime"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetJobInitializationTime", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetJobInitializationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1418,7 +1418,7 @@ class FText UMovieGraphBlueprintLibrary::GetJobName(const class UMovieGraphPipel
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetJobName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetJobName", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetJobName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1450,7 +1450,7 @@ void UMovieGraphBlueprintLibrary::GetOverallOutputFrames(const class UMovieGraph
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverallOutputFrames"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverallOutputFrames", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetOverallOutputFrames, OutTotalCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1486,7 +1486,7 @@ void UMovieGraphBlueprintLibrary::GetOverallSegmentCounts(const class UMovieGrap
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverallSegmentCounts"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverallSegmentCounts", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetOverallSegmentCounts, OutTotalCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1525,7 +1525,7 @@ struct FIntRect UMovieGraphBlueprintLibrary::GetOverscanCropRectangle(class UMov
 	Parms.DefaultOverscan = DefaultOverscan;
 	Parms.CameraAspectRatio = CameraAspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverscanCropRectangle"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverscanCropRectangle", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetOverscanCropRectangle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1560,7 +1560,7 @@ struct FIntPoint UMovieGraphBlueprintLibrary::GetOverscannedResolution(class UMo
 	Parms.DefaultOverscan = DefaultOverscan;
 	Parms.CameraAspectRatio = CameraAspectRatio;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverscannedResolution"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetOverscannedResolution", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetOverscannedResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1591,7 +1591,7 @@ EMovieRenderPipelineState UMovieGraphBlueprintLibrary::GetPipelineState(const cl
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetPipelineState"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetPipelineState", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetPipelineState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1622,7 +1622,7 @@ struct FFrameNumber UMovieGraphBlueprintLibrary::GetRootFrameNumber(const class 
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetRootFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetRootFrameNumber", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetRootFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1653,7 +1653,7 @@ struct FTimecode UMovieGraphBlueprintLibrary::GetRootTimecode(const class UMovie
 
 	Parms.InMovieGraphPipeline = InMovieGraphPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetRootTimecode"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "GetRootTimecode", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_GetRootTimecode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1684,7 +1684,7 @@ bool UMovieGraphBlueprintLibrary::IsNamedResolutionValid(const class FName& InRe
 
 	Parms.InResolutionProfileName = InResolutionProfileName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "IsNamedResolutionValid"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "IsNamedResolutionValid", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_IsNamedResolutionValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1715,7 +1715,7 @@ struct FMovieGraphNamedResolution UMovieGraphBlueprintLibrary::NamedResolutionFr
 
 	Parms.InResolutionProfileName = InResolutionProfileName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "NamedResolutionFromProfile"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "NamedResolutionFromProfile", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_NamedResolutionFromProfile, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1748,7 +1748,7 @@ struct FMovieGraphNamedResolution UMovieGraphBlueprintLibrary::NamedResolutionFr
 	Parms.InResX = InResX;
 	Parms.InResY = InResY;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "NamedResolutionFromSize"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "NamedResolutionFromSize", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_NamedResolutionFromSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1782,7 +1782,7 @@ class FString UMovieGraphBlueprintLibrary::ResolveFilenameFormatArguments(const 
 	Parms.InFormatString = std::move(InFormatString);
 	Parms.InParams = std::move(InParams);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "ResolveFilenameFormatArguments"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "ResolveFilenameFormatArguments", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_ResolveFilenameFormatArguments, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1818,7 +1818,7 @@ int32 UMovieGraphBlueprintLibrary::ResolveVersionNumber(const struct FMovieGraph
 	Parms.InParams = std::move(InParams);
 	Parms.bGetNextVersion = bGetNextVersion;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "ResolveVersionNumber"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBlueprintLibrary", "ResolveVersionNumber", SDK_PARMS_SIZE(Params::MovieGraphBlueprintLibrary_ResolveVersionNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1849,7 +1849,7 @@ class UMoviePipelineShotConfig* UMoviePipelineExecutorShot::AllocateNewShotOverr
 
 	Parms.InConfigType = InConfigType;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "AllocateNewShotOverrideConfig"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "AllocateNewShotOverrideConfig", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_AllocateNewShotOverrideConfig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1882,7 +1882,7 @@ class UMovieJobVariableAssignmentContainer* UMoviePipelineExecutorShot::GetOrCre
 	Parms.InGraph = InGraph;
 	Parms.bIsForPrimaryOverrides = bIsForPrimaryOverrides;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetOrCreateJobVariableAssignmentsForGraph"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetOrCreateJobVariableAssignmentsForGraph", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetOrCreateJobVariableAssignmentsForGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1914,7 +1914,7 @@ void UMoviePipelineExecutorShot::SetGraphPreset(const class UMovieGraphConfig* I
 	Parms.InGraphPreset = InGraphPreset;
 	Parms.bUpdateVariableAssignments = bUpdateVariableAssignments;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetGraphPreset"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetGraphPreset", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_SetGraphPreset, bUpdateVariableAssignments)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1942,7 +1942,7 @@ void UMoviePipelineExecutorShot::SetShotOverrideConfiguration(class UMoviePipeli
 
 	Parms.InPreset = InPreset;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetShotOverrideConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetShotOverrideConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_SetShotOverrideConfiguration, InPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1970,7 +1970,7 @@ void UMoviePipelineExecutorShot::SetShotOverridePresetOrigin(class UMoviePipelin
 
 	Parms.InPreset = InPreset;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetShotOverridePresetOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetShotOverridePresetOrigin", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_SetShotOverridePresetOrigin, InPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1996,7 +1996,7 @@ void UMoviePipelineExecutorShot::SetStatusMessage(const class FString& InStatus)
 
 	Parms.InStatus = std::move(InStatus);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetStatusMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetStatusMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_SetStatusMessage, InStatus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2022,7 +2022,7 @@ void UMoviePipelineExecutorShot::SetStatusProgress(const float InProgress)
 
 	Parms.InProgress = InProgress;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetStatusProgress"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "SetStatusProgress", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_SetStatusProgress, InProgress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2051,7 +2051,7 @@ class FString UMoviePipelineExecutorShot::GetCameraName(int32 InCameraIndex) con
 
 	Parms.InCameraIndex = InCameraIndex;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetCameraName"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetCameraName", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetCameraName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2079,7 +2079,7 @@ class UMovieGraphConfig* UMoviePipelineExecutorShot::GetGraphPreset() const
 
 	Params::MoviePipelineExecutorShot_GetGraphPreset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetGraphPreset"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetGraphPreset", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetGraphPreset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2107,7 +2107,7 @@ class UMoviePipelineShotConfig* UMoviePipelineExecutorShot::GetShotOverrideConfi
 
 	Params::MoviePipelineExecutorShot_GetShotOverrideConfiguration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetShotOverrideConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetShotOverrideConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetShotOverrideConfiguration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2135,7 +2135,7 @@ class UMoviePipelineShotConfig* UMoviePipelineExecutorShot::GetShotOverridePrese
 
 	Params::MoviePipelineExecutorShot_GetShotOverridePresetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetShotOverridePresetOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetShotOverridePresetOrigin", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetShotOverridePresetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2161,7 +2161,7 @@ class FString UMoviePipelineExecutorShot::GetStatusMessage() const
 
 	Params::MoviePipelineExecutorShot_GetStatusMessage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetStatusMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetStatusMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetStatusMessage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2187,7 +2187,7 @@ float UMoviePipelineExecutorShot::GetStatusProgress() const
 
 	Params::MoviePipelineExecutorShot_GetStatusProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetStatusProgress"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "GetStatusProgress", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_GetStatusProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2215,7 +2215,7 @@ bool UMoviePipelineExecutorShot::IsUsingGraphConfiguration() const
 
 	Params::MoviePipelineExecutorShot_IsUsingGraphConfiguration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "IsUsingGraphConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "IsUsingGraphConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_IsUsingGraphConfiguration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2243,7 +2243,7 @@ bool UMoviePipelineExecutorShot::ShouldRender() const
 
 	Params::MoviePipelineExecutorShot_ShouldRender Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "ShouldRender"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorShot", "ShouldRender", SDK_PARMS_SIZE(Params::MoviePipelineExecutorShot_ShouldRender, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2277,7 +2277,7 @@ void UMovieGraphBurnInWidget::UpdateForGraph(class UMovieGraphPipeline* InGraphP
 	Parms.InCameraIndex = InCameraIndex;
 	Parms.CameraName = std::move(CameraName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphBurnInWidget", "UpdateForGraph"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphBurnInWidget", "UpdateForGraph", SDK_PARMS_SIZE(Params::MovieGraphBurnInWidget_UpdateForGraph, CameraName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -2298,7 +2298,7 @@ class FString UMovieGraphValueContainer::GetValueSerializedString()
 
 	Params::MovieGraphValueContainer_GetValueSerializedString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueSerializedString"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueSerializedString", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueSerializedString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2329,7 +2329,7 @@ bool UMovieGraphValueContainer::SetValueBool(const bool bInValue)
 
 	Parms.bInValue = bInValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueBool"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueBool", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2360,7 +2360,7 @@ bool UMovieGraphValueContainer::SetValueByte(const uint8 InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueByte"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueByte", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueByte, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2391,7 +2391,7 @@ bool UMovieGraphValueContainer::SetValueClass(class UClass* InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueClass"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueClass", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2421,7 +2421,7 @@ void UMovieGraphValueContainer::SetValueContainerType(EMovieGraphContainerType C
 
 	Parms.ContainerType = ContainerType;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueContainerType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueContainerType", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueContainerType, ContainerType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2450,7 +2450,7 @@ bool UMovieGraphValueContainer::SetValueDouble(const double InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueDouble"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueDouble", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2483,7 +2483,7 @@ bool UMovieGraphValueContainer::SetValueEnum(const uint8 InValue, const class UE
 	Parms.InValue = InValue;
 	Parms.Enum = Enum;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueEnum"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueEnum", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2514,7 +2514,7 @@ bool UMovieGraphValueContainer::SetValueFloat(const float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueFloat"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueFloat", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2545,7 +2545,7 @@ bool UMovieGraphValueContainer::SetValueInt32(const int32 InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueInt32"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueInt32", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2576,7 +2576,7 @@ bool UMovieGraphValueContainer::SetValueInt64(const int64 InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueInt64"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueInt64", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueInt64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2607,7 +2607,7 @@ bool UMovieGraphValueContainer::SetValueName(const class FName InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueName", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2638,7 +2638,7 @@ bool UMovieGraphValueContainer::SetValueObject(class UObject* InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueObject"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueObject", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2669,7 +2669,7 @@ bool UMovieGraphValueContainer::SetValueSerializedString(const class FString& Ne
 
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueSerializedString"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueSerializedString", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueSerializedString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2700,7 +2700,7 @@ bool UMovieGraphValueContainer::SetValueString(const class FString& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueString"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueString", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2731,7 +2731,7 @@ bool UMovieGraphValueContainer::SetValueText(const class FText& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueText"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueText", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2763,7 +2763,7 @@ void UMovieGraphValueContainer::SetValueType(EMovieGraphValueType ValueType, cla
 	Parms.ValueType = ValueType;
 	Parms.InValueTypeObject = InValueTypeObject;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueType", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueType, InValueTypeObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2791,7 +2791,7 @@ void UMovieGraphValueContainer::SetValueTypeObject(const class UObject* ValueTyp
 
 	Parms.ValueTypeObject = ValueTypeObject;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueTypeObject"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "SetValueTypeObject", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_SetValueTypeObject, ValueTypeObject)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2818,7 +2818,7 @@ bool UMovieGraphValueContainer::GetValueBool(bool* bOutValue) const
 
 	Params::MovieGraphValueContainer_GetValueBool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueBool"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueBool", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2850,7 +2850,7 @@ bool UMovieGraphValueContainer::GetValueByte(uint8* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueByte Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueByte"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueByte", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueByte, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2882,7 +2882,7 @@ bool UMovieGraphValueContainer::GetValueClass(class UClass** OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueClass Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueClass"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueClass", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2913,7 +2913,7 @@ EMovieGraphContainerType UMovieGraphValueContainer::GetValueContainerType() cons
 
 	Params::MovieGraphValueContainer_GetValueContainerType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueContainerType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueContainerType", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueContainerType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2942,7 +2942,7 @@ bool UMovieGraphValueContainer::GetValueDouble(double* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueDouble Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueDouble"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueDouble", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2977,7 +2977,7 @@ bool UMovieGraphValueContainer::GetValueEnum(uint8* OutValue, const class UEnum*
 
 	Parms.RequestedEnum = RequestedEnum;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueEnum"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueEnum", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3009,7 +3009,7 @@ bool UMovieGraphValueContainer::GetValueFloat(float* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueFloat Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueFloat"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueFloat", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3041,7 +3041,7 @@ bool UMovieGraphValueContainer::GetValueInt32(int32* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueInt32 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueInt32"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueInt32", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3073,7 +3073,7 @@ bool UMovieGraphValueContainer::GetValueInt64(int64* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueInt64 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueInt64"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueInt64", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueInt64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3105,7 +3105,7 @@ bool UMovieGraphValueContainer::GetValueName(class FName* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueName", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3141,7 +3141,7 @@ bool UMovieGraphValueContainer::GetValueObject(class UObject* OutValue, const cl
 	Parms.OutValue = OutValue;
 	Parms.RequestedClass = RequestedClass;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueObject"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueObject", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3170,7 +3170,7 @@ bool UMovieGraphValueContainer::GetValueString(class FString* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueString"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueString", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3202,7 +3202,7 @@ bool UMovieGraphValueContainer::GetValueText(class FText* OutValue) const
 
 	Params::MovieGraphValueContainer_GetValueText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueText"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueText", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3233,7 +3233,7 @@ EMovieGraphValueType UMovieGraphValueContainer::GetValueType() const
 
 	Params::MovieGraphValueContainer_GetValueType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueType", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3261,7 +3261,7 @@ const class UObject* UMovieGraphValueContainer::GetValueTypeObject() const
 
 	Params::MovieGraphValueContainer_GetValueTypeObject Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueTypeObject"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphValueContainer", "GetValueTypeObject", SDK_PARMS_SIZE(Params::MovieGraphValueContainer_GetValueTypeObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3292,7 +3292,7 @@ bool UMovieGraphMember::SetMemberName(const class FString& InNewName)
 
 	Parms.InNewName = std::move(InNewName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "SetMemberName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "SetMemberName", SDK_PARMS_SIZE(Params::MovieGraphMember_SetMemberName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3324,7 +3324,7 @@ bool UMovieGraphMember::CanRename(const class FText& InNewName, class FText* Out
 
 	Parms.InNewName = std::move(InNewName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "CanRename"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "CanRename", SDK_PARMS_SIZE(Params::MovieGraphMember_CanRename, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3355,7 +3355,7 @@ const struct FGuid UMovieGraphMember::GetGuid() const
 
 	Params::MovieGraphMember_GetGuid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "GetGuid"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "GetGuid", SDK_PARMS_SIZE(Params::MovieGraphMember_GetGuid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3383,7 +3383,7 @@ class FString UMovieGraphMember::GetMemberName() const
 
 	Params::MovieGraphMember_GetMemberName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "GetMemberName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "GetMemberName", SDK_PARMS_SIZE(Params::MovieGraphMember_GetMemberName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3411,7 +3411,7 @@ bool UMovieGraphMember::IsDeletable() const
 
 	Params::MovieGraphMember_IsDeletable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "IsDeletable"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "IsDeletable", SDK_PARMS_SIZE(Params::MovieGraphMember_IsDeletable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3439,7 +3439,7 @@ bool UMovieGraphMember::IsEditable() const
 
 	Params::MovieGraphMember_IsEditable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "IsEditable"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMember", "IsEditable", SDK_PARMS_SIZE(Params::MovieGraphMember_IsEditable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3469,7 +3469,7 @@ void UMovieGraphVariable::SetCategory(const class FString& InNewCategory)
 
 	Parms.InNewCategory = std::move(InNewCategory);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphVariable", "SetCategory"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphVariable", "SetCategory", SDK_PARMS_SIZE(Params::MovieGraphVariable_SetCategory, InNewCategory)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3495,7 +3495,7 @@ class FString UMovieGraphVariable::GetCategory() const
 
 	Params::MovieGraphVariable_GetCategory Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphVariable", "GetCategory"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphVariable", "GetCategory", SDK_PARMS_SIZE(Params::MovieGraphVariable_GetCategory, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3523,7 +3523,7 @@ bool UMovieGraphVariable::IsGlobal() const
 
 	Params::MovieGraphVariable_IsGlobal Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphVariable", "IsGlobal"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphVariable", "IsGlobal", SDK_PARMS_SIZE(Params::MovieGraphVariable_IsGlobal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3551,7 +3551,7 @@ const TArray<class FName> UMovieGraphEvaluatedConfig::GetBranchNames() const
 
 	Params::MovieGraphEvaluatedConfig_GetBranchNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphEvaluatedConfig", "GetBranchNames"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphEvaluatedConfig", "GetBranchNames", SDK_PARMS_SIZE(Params::MovieGraphEvaluatedConfig_GetBranchNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3588,7 +3588,7 @@ class UMovieGraphSettingNode* UMovieGraphEvaluatedConfig::GetSettingForBranch(cl
 	Parms.bIncludeCDOs = bIncludeCDOs;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphEvaluatedConfig", "GetSettingForBranch"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphEvaluatedConfig", "GetSettingForBranch", SDK_PARMS_SIZE(Params::MovieGraphEvaluatedConfig_GetSettingForBranch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3625,7 +3625,7 @@ TArray<class UMovieGraphSettingNode*> UMovieGraphEvaluatedConfig::GetSettingsFor
 	Parms.bIncludeCDOs = bIncludeCDOs;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphEvaluatedConfig", "GetSettingsForBranch"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphEvaluatedConfig", "GetSettingsForBranch", SDK_PARMS_SIZE(Params::MovieGraphEvaluatedConfig_GetSettingsForBranch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3656,7 +3656,7 @@ class UMovieGraphInput* UMovieGraphConfig::AddInput(const class FText& InBaseNam
 
 	Parms.InBaseName = std::move(InBaseName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddInput"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddInput", SDK_PARMS_SIZE(Params::MovieGraphConfig_AddInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3693,7 +3693,7 @@ bool UMovieGraphConfig::AddLabeledEdge(class UMovieGraphNode* FromNode, const cl
 	Parms.ToNode = ToNode;
 	Parms.ToPinLabel = ToPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddLabeledEdge"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddLabeledEdge", SDK_PARMS_SIZE(Params::MovieGraphConfig_AddLabeledEdge, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3724,7 +3724,7 @@ class UMovieGraphOutput* UMovieGraphConfig::AddOutput(const class FText& InBaseN
 
 	Parms.InBaseName = std::move(InBaseName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddOutput"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddOutput", SDK_PARMS_SIZE(Params::MovieGraphConfig_AddOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3755,7 +3755,7 @@ class UMovieGraphVariable* UMovieGraphConfig::AddVariable(const class FName InCu
 
 	Parms.InCustomBaseName = InCustomBaseName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddVariable"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "AddVariable", SDK_PARMS_SIZE(Params::MovieGraphConfig_AddVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3787,7 +3787,7 @@ class UMovieGraphEvaluatedConfig* UMovieGraphConfig::CreateFlattenedGraph(const 
 
 	Parms.InContext = std::move(InContext);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "CreateFlattenedGraph"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "CreateFlattenedGraph", SDK_PARMS_SIZE(Params::MovieGraphConfig_CreateFlattenedGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3821,7 +3821,7 @@ class UMovieGraphNode* UMovieGraphConfig::CreateNodeByClass(const TSubclassOf<cl
 
 	Parms.InClass = InClass;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "CreateNodeByClass"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "CreateNodeByClass", SDK_PARMS_SIZE(Params::MovieGraphConfig_CreateNodeByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3852,7 +3852,7 @@ bool UMovieGraphConfig::DeleteMember(class UMovieGraphMember* MemberToDelete)
 
 	Parms.MemberToDelete = MemberToDelete;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "DeleteMember"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "DeleteMember", SDK_PARMS_SIZE(Params::MovieGraphConfig_DeleteMember, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3883,7 +3883,7 @@ class UMovieGraphVariable* UMovieGraphConfig::DuplicateVariable(class UMovieGrap
 
 	Parms.InVariableToDuplicate = InVariableToDuplicate;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "DuplicateVariable"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "DuplicateVariable", SDK_PARMS_SIZE(Params::MovieGraphConfig_DuplicateVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3915,7 +3915,7 @@ void UMovieGraphConfig::MoveCategoryBefore(const class FString& InCategoryToMove
 	Parms.InCategoryToMove = std::move(InCategoryToMove);
 	Parms.InCategoryBefore = std::move(InCategoryBefore);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "MoveCategoryBefore"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "MoveCategoryBefore", SDK_PARMS_SIZE(Params::MovieGraphConfig_MoveCategoryBefore, InCategoryBefore)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3945,7 +3945,7 @@ void UMovieGraphConfig::MoveVariableBefore(class UMovieGraphVariable* InTargetVa
 	Parms.InTargetVariable = InTargetVariable;
 	Parms.InBeforeVariable = InBeforeVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "MoveVariableBefore"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "MoveVariableBefore", SDK_PARMS_SIZE(Params::MovieGraphConfig_MoveVariableBefore, InBeforeVariable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3975,7 +3975,7 @@ void UMovieGraphConfig::MoveVariableToIndex(class UMovieGraphVariable* InTargetV
 	Parms.InTargetVariable = InTargetVariable;
 	Parms.NewIndex = NewIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "MoveVariableToIndex"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "MoveVariableToIndex", SDK_PARMS_SIZE(Params::MovieGraphConfig_MoveVariableToIndex, NewIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4004,7 +4004,7 @@ bool UMovieGraphConfig::RemoveAllInboundEdges(class UMovieGraphNode* InNode)
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveAllInboundEdges"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveAllInboundEdges", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveAllInboundEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4035,7 +4035,7 @@ bool UMovieGraphConfig::RemoveAllOutboundEdges(class UMovieGraphNode* InNode)
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveAllOutboundEdges"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveAllOutboundEdges", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveAllOutboundEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4068,7 +4068,7 @@ bool UMovieGraphConfig::RemoveInboundEdges(class UMovieGraphNode* InNode, const 
 	Parms.InNode = InNode;
 	Parms.InPinName = InPinName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveInboundEdges"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveInboundEdges", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveInboundEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4105,7 +4105,7 @@ bool UMovieGraphConfig::RemoveLabeledEdge(class UMovieGraphNode* FromNode, const
 	Parms.ToNode = ToNode;
 	Parms.ToPinName = ToPinName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveLabeledEdge"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveLabeledEdge", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveLabeledEdge, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4136,7 +4136,7 @@ bool UMovieGraphConfig::RemoveNode(class UMovieGraphNode* InNode)
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveNode"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveNode", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4167,7 +4167,7 @@ bool UMovieGraphConfig::RemoveNodes(const TArray<class UMovieGraphNode*>& InNode
 
 	Parms.InNodes = std::move(InNodes);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveNodes"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveNodes", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4200,7 +4200,7 @@ bool UMovieGraphConfig::RemoveOutboundEdges(class UMovieGraphNode* InNode, const
 	Parms.InNode = InNode;
 	Parms.InPinName = InPinName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveOutboundEdges"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "RemoveOutboundEdges", SDK_PARMS_SIZE(Params::MovieGraphConfig_RemoveOutboundEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4230,7 +4230,7 @@ void UMovieGraphConfig::UpdateGlobalVariableValues(const class UMovieGraphPipeli
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "UpdateGlobalVariableValues"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "UpdateGlobalVariableValues", SDK_PARMS_SIZE(Params::MovieGraphConfig_UpdateGlobalVariableValues, InPipeline)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4256,7 +4256,7 @@ void UMovieGraphConfig::GetAllContainedSubgraphs(TSet<class UMovieGraphConfig*>*
 
 	Params::MovieGraphConfig_GetAllContainedSubgraphs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetAllContainedSubgraphs"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetAllContainedSubgraphs", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetAllContainedSubgraphs, OutSubgraphs)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4285,7 +4285,7 @@ TArray<class FName> UMovieGraphConfig::GetBranchNames() const
 
 	Params::MovieGraphConfig_GetBranchNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetBranchNames"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetBranchNames", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetBranchNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4320,7 +4320,7 @@ TArray<class FString> UMovieGraphConfig::GetDownstreamBranchNames(class UMovieGr
 	Parms.FromPin = FromPin;
 	Parms.bStopAtSubgraph = bStopAtSubgraph;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetDownstreamBranchNames"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetDownstreamBranchNames", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetDownstreamBranchNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4348,7 +4348,7 @@ class UMovieGraphNode* UMovieGraphConfig::GetInputNode() const
 
 	Params::MovieGraphConfig_GetInputNode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetInputNode"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetInputNode", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetInputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4376,7 +4376,7 @@ TArray<class UMovieGraphInput*> UMovieGraphConfig::GetInputs() const
 
 	Params::MovieGraphConfig_GetInputs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetInputs"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetInputs", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetInputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4411,7 +4411,7 @@ class UMovieGraphNode* UMovieGraphConfig::GetNodeForBranch(class UClass* InClass
 	Parms.InBranchName = InBranchName;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodeForBranch"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodeForBranch", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetNodeForBranch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4448,7 +4448,7 @@ class UMovieGraphNode* UMovieGraphConfig::GetNodeForTag(const class FString& Scr
 	Parms.OptionalBranchFilter = OptionalBranchFilter;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodeForTag"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodeForTag", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetNodeForTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4483,7 +4483,7 @@ TArray<class UMovieGraphNode*> UMovieGraphConfig::GetNodesForBranch(class UClass
 	Parms.InBranchName = InBranchName;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodesForBranch"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodesForBranch", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetNodesForBranch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4520,7 +4520,7 @@ TArray<class UMovieGraphNode*> UMovieGraphConfig::GetNodesForTag(const class FSt
 	Parms.OptionalBranchFilter = OptionalBranchFilter;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodesForTag"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetNodesForTag", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetNodesForTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4548,7 +4548,7 @@ void UMovieGraphConfig::GetOutputDirectory(class FString* OutOutputDirectory) co
 
 	Params::MovieGraphConfig_GetOutputDirectory Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetOutputDirectory"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetOutputDirectory", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetOutputDirectory, OutOutputDirectory)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4577,7 +4577,7 @@ class UMovieGraphNode* UMovieGraphConfig::GetOutputNode() const
 
 	Params::MovieGraphConfig_GetOutputNode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetOutputNode"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetOutputNode", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetOutputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4605,7 +4605,7 @@ TArray<class UMovieGraphOutput*> UMovieGraphConfig::GetOutputs() const
 
 	Params::MovieGraphConfig_GetOutputs Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetOutputs"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetOutputs", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetOutputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4640,7 +4640,7 @@ TArray<class FString> UMovieGraphConfig::GetUpstreamBranchNames(class UMovieGrap
 	Parms.FromPin = FromPin;
 	Parms.bStopAtSubgraph = bStopAtSubgraph;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetUpstreamBranchNames"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetUpstreamBranchNames", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetUpstreamBranchNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4671,7 +4671,7 @@ class UMovieGraphVariable* UMovieGraphConfig::GetVariableByGuid(const struct FGu
 
 	Parms.InGuid = std::move(InGuid);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetVariableByGuid"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetVariableByGuid", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetVariableByGuid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4702,7 +4702,7 @@ class UMovieGraphVariable* UMovieGraphConfig::GetVariableByName(const class FStr
 
 	Parms.InVariableName = std::move(InVariableName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetVariableByName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetVariableByName", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetVariableByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4733,7 +4733,7 @@ TArray<class UMovieGraphVariable*> UMovieGraphConfig::GetVariables(const bool bI
 
 	Parms.bIncludeGlobal = bIncludeGlobal;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetVariables"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConfig", "GetVariables", SDK_PARMS_SIZE(Params::MovieGraphConfig_GetVariables, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4761,7 +4761,7 @@ struct FMovieGraphTimeStepData UMovieGraphTimeStepBase::GetCalculatedTimeData() 
 
 	Params::MovieGraphTimeStepBase_GetCalculatedTimeData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphTimeStepBase", "GetCalculatedTimeData"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphTimeStepBase", "GetCalculatedTimeData", SDK_PARMS_SIZE(Params::MovieGraphTimeStepBase_GetCalculatedTimeData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4789,7 +4789,7 @@ TArray<struct FMovieGraphImagePreviewData> UMovieGraphRendererBase::GetPreviewDa
 
 	Params::MovieGraphRendererBase_GetPreviewData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRendererBase", "GetPreviewData"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRendererBase", "GetPreviewData", SDK_PARMS_SIZE(Params::MovieGraphRendererBase_GetPreviewData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4819,7 +4819,7 @@ void UMovieGraphScriptBase::OnJobFinished(class UMoviePipelineExecutorJob* InJob
 	Parms.InJobCopy = InJobCopy;
 	Parms.InOutputData = std::move(InOutputData);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnJobFinished"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnJobFinished", SDK_PARMS_SIZE(Params::MovieGraphScriptBase_OnJobFinished, InOutputData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4845,7 +4845,7 @@ void UMovieGraphScriptBase::OnJobStart(class UMoviePipelineExecutorJob* InJobCop
 
 	Parms.InJobCopy = InJobCopy;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnJobStart"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnJobStart", SDK_PARMS_SIZE(Params::MovieGraphScriptBase_OnJobStart, InJobCopy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4875,7 +4875,7 @@ void UMovieGraphScriptBase::OnShotFinished(class UMoviePipelineExecutorJob* InJo
 	Parms.InShotCopy = InShotCopy;
 	Parms.OutputData = std::move(OutputData);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnShotFinished"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnShotFinished", SDK_PARMS_SIZE(Params::MovieGraphScriptBase_OnShotFinished, OutputData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4903,7 +4903,7 @@ void UMovieGraphScriptBase::OnShotStart(class UMoviePipelineExecutorJob* InJobCo
 	Parms.InJobCopy = InJobCopy;
 	Parms.InShotCopy = InShotCopy;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnShotStart"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "OnShotStart", SDK_PARMS_SIZE(Params::MovieGraphScriptBase_OnShotStart, InShotCopy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4927,7 +4927,7 @@ bool UMovieGraphScriptBase::IsPerShotCallbackNeeded() const
 
 	Params::MovieGraphScriptBase_IsPerShotCallbackNeeded Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "IsPerShotCallbackNeeded"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphScriptBase", "IsPerShotCallbackNeeded", SDK_PARMS_SIZE(Params::MovieGraphScriptBase_IsPerShotCallbackNeeded, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4957,7 +4957,7 @@ void UMovieGraphModifierNode::AddCollection(const class FName& InCollectionName)
 
 	Parms.InCollectionName = InCollectionName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "AddCollection"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "AddCollection", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_AddCollection, InCollectionName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4986,7 +4986,7 @@ class UMovieGraphCollectionModifier* UMovieGraphModifierNode::AddModifier(TSubcl
 
 	Parms.ModifierType = ModifierType;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "AddModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "AddModifier", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_AddModifier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5017,7 +5017,7 @@ bool UMovieGraphModifierNode::RemoveCollection(const class FName& InCollectionNa
 
 	Parms.InCollectionName = InCollectionName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "RemoveCollection"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "RemoveCollection", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_RemoveCollection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5048,7 +5048,7 @@ bool UMovieGraphModifierNode::RemoveModifier(TSubclassOf<class UMovieGraphCollec
 
 	Parms.ModifierType = ModifierType;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "RemoveModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "RemoveModifier", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_RemoveModifier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5080,7 +5080,7 @@ void UMovieGraphModifierNode::SetCollectionEnabled(const class FName& InCollecti
 	Parms.InCollectionName = InCollectionName;
 	Parms.bIsCollectionEnabled = bIsCollectionEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "SetCollectionEnabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "SetCollectionEnabled", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_SetCollectionEnabled, bIsCollectionEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5106,7 +5106,7 @@ const TArray<class FName> UMovieGraphModifierNode::GetCollections() const
 
 	Params::MovieGraphModifierNode_GetCollections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "GetCollections"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "GetCollections", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_GetCollections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5137,7 +5137,7 @@ class UMovieGraphCollectionModifier* UMovieGraphModifierNode::GetModifier(TSubcl
 
 	Parms.ModifierType = ModifierType;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "GetModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "GetModifier", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_GetModifier, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5165,7 +5165,7 @@ const TArray<class UMovieGraphCollectionModifier*> UMovieGraphModifierNode::GetM
 
 	Params::MovieGraphModifierNode_GetModifiers Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "GetModifiers"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "GetModifiers", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_GetModifiers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5196,7 +5196,7 @@ bool UMovieGraphModifierNode::IsCollectionEnabled(const class FName& InCollectio
 
 	Parms.InCollectionName = InCollectionName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "IsCollectionEnabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphModifierNode", "IsCollectionEnabled", SDK_PARMS_SIZE(Params::MovieGraphModifierNode_IsCollectionEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5224,7 +5224,7 @@ bool UMovieGraphPin::AllowsMultipleConnections() const
 
 	Params::MovieGraphPin_AllowsMultipleConnections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "AllowsMultipleConnections"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "AllowsMultipleConnections", SDK_PARMS_SIZE(Params::MovieGraphPin_AllowsMultipleConnections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5255,7 +5255,7 @@ bool UMovieGraphPin::CanCreateConnection(const class UMovieGraphPin* InOtherPin)
 
 	Parms.InOtherPin = InOtherPin;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "CanCreateConnection"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "CanCreateConnection", SDK_PARMS_SIZE(Params::MovieGraphPin_CanCreateConnection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5283,7 +5283,7 @@ int32 UMovieGraphPin::EdgeCount() const
 
 	Params::MovieGraphPin_EdgeCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "EdgeCount"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "EdgeCount", SDK_PARMS_SIZE(Params::MovieGraphPin_EdgeCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5311,7 +5311,7 @@ TArray<class UMovieGraphPin*> UMovieGraphPin::GetAllConnectedPins() const
 
 	Params::MovieGraphPin_GetAllConnectedPins Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "GetAllConnectedPins"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "GetAllConnectedPins", SDK_PARMS_SIZE(Params::MovieGraphPin_GetAllConnectedPins, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5339,7 +5339,7 @@ TArray<class UMovieGraphNode*> UMovieGraphPin::GetConnectedNodes() const
 
 	Params::MovieGraphPin_GetConnectedNodes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "GetConnectedNodes"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "GetConnectedNodes", SDK_PARMS_SIZE(Params::MovieGraphPin_GetConnectedNodes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5370,7 +5370,7 @@ class UMovieGraphPin* UMovieGraphPin::GetFirstConnectedPin(const bool bFollowRer
 
 	Parms.bFollowRerouteConnections = bFollowRerouteConnections;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "GetFirstConnectedPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "GetFirstConnectedPin", SDK_PARMS_SIZE(Params::MovieGraphPin_GetFirstConnectedPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5398,7 +5398,7 @@ bool UMovieGraphPin::IsConnected() const
 
 	Params::MovieGraphPin_IsConnected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsConnected"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsConnected", SDK_PARMS_SIZE(Params::MovieGraphPin_IsConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5430,7 +5430,7 @@ bool UMovieGraphPin::IsConnectionToBranchAllowed(const class UMovieGraphPin* Oth
 
 	Parms.OtherPin = OtherPin;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsConnectionToBranchAllowed"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsConnectionToBranchAllowed", SDK_PARMS_SIZE(Params::MovieGraphPin_IsConnectionToBranchAllowed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5461,7 +5461,7 @@ bool UMovieGraphPin::IsInputPin() const
 
 	Params::MovieGraphPin_IsInputPin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsInputPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsInputPin", SDK_PARMS_SIZE(Params::MovieGraphPin_IsInputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5489,7 +5489,7 @@ bool UMovieGraphPin::IsOutputPin() const
 
 	Params::MovieGraphPin_IsOutputPin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsOutputPin"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsOutputPin", SDK_PARMS_SIZE(Params::MovieGraphPin_IsOutputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5520,7 +5520,7 @@ bool UMovieGraphPin::IsPinDirectionCompatibleWith(const class UMovieGraphPin* Ot
 
 	Parms.OtherPin = OtherPin;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsPinDirectionCompatibleWith"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsPinDirectionCompatibleWith", SDK_PARMS_SIZE(Params::MovieGraphPin_IsPinDirectionCompatibleWith, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5551,7 +5551,7 @@ bool UMovieGraphPin::IsTypeCompatibleWith(const class UMovieGraphPin* InOtherPin
 
 	Parms.InOtherPin = InOtherPin;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsTypeCompatibleWith"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPin", "IsTypeCompatibleWith", SDK_PARMS_SIZE(Params::MovieGraphPin_IsTypeCompatibleWith, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5581,7 +5581,7 @@ void UMoviePipelineBase::RequestShutdown(bool bIsError)
 
 	Parms.bIsError = bIsError;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "RequestShutdown"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "RequestShutdown", SDK_PARMS_SIZE(Params::MoviePipelineBase_RequestShutdown, bIsError)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5609,7 +5609,7 @@ void UMoviePipelineBase::Shutdown(bool bIsError)
 
 	Parms.bIsError = bIsError;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "Shutdown"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "Shutdown", SDK_PARMS_SIZE(Params::MoviePipelineBase_Shutdown, bIsError)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5635,7 +5635,7 @@ EMovieRenderPipelineState UMoviePipelineBase::GetPipelineState() const
 
 	Params::MoviePipelineBase_GetPipelineState Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "GetPipelineState"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "GetPipelineState", SDK_PARMS_SIZE(Params::MoviePipelineBase_GetPipelineState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5663,7 +5663,7 @@ bool UMoviePipelineBase::IsShutdownRequested() const
 
 	Params::MoviePipelineBase_IsShutdownRequested Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "IsShutdownRequested"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBase", "IsShutdownRequested", SDK_PARMS_SIZE(Params::MoviePipelineBase_IsShutdownRequested, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5695,7 +5695,7 @@ void UMovieGraphPipeline::Initialize(class UMoviePipelineExecutorJob* InJob, con
 	Parms.InJob = InJob;
 	Parms.InitConfig = std::move(InitConfig);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "Initialize", SDK_PARMS_SIZE(Params::MovieGraphPipeline_Initialize, InitConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5717,7 +5717,7 @@ void UMovieGraphPipeline::OnMoviePipelineFinishedImpl()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieGraphPipeline", "OnMoviePipelineFinishedImpl");
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "OnMoviePipelineFinishedImpl"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "OnMoviePipelineFinishedImpl", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5745,7 +5745,7 @@ void UMovieGraphPipeline::SetInitializationTime(const struct FDateTime& InDateTi
 
 	Parms.InDateTime = std::move(InDateTime);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "SetInitializationTime"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "SetInitializationTime", SDK_PARMS_SIZE(Params::MovieGraphPipeline_SetInitializationTime, InDateTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5771,7 +5771,7 @@ class UMoviePipelineExecutorJob* UMovieGraphPipeline::GetCurrentJob() const
 
 	Params::MovieGraphPipeline_GetCurrentJob Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetCurrentJob"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetCurrentJob", SDK_PARMS_SIZE(Params::MovieGraphPipeline_GetCurrentJob, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5802,7 +5802,7 @@ struct FMovieGraphTraversalContext UMovieGraphPipeline::GetCurrentTraversalConte
 
 	Parms.bForShot = bForShot;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetCurrentTraversalContext"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetCurrentTraversalContext", SDK_PARMS_SIZE(Params::MovieGraphPipeline_GetCurrentTraversalContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5830,7 +5830,7 @@ struct FDateTime UMovieGraphPipeline::GetInitializationTime() const
 
 	Params::MovieGraphPipeline_GetInitializationTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetInitializationTime"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetInitializationTime", SDK_PARMS_SIZE(Params::MovieGraphPipeline_GetInitializationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5858,7 +5858,7 @@ struct FTimespan UMovieGraphPipeline::GetInitializationTimeOffset() const
 
 	Params::MovieGraphPipeline_GetInitializationTimeOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetInitializationTimeOffset"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetInitializationTimeOffset", SDK_PARMS_SIZE(Params::MovieGraphPipeline_GetInitializationTimeOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5886,7 +5886,7 @@ class UMovieGraphRendererBase* UMovieGraphPipeline::GetRendererInstance() const
 
 	Params::MovieGraphPipeline_GetRendererInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetRendererInstance"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetRendererInstance", SDK_PARMS_SIZE(Params::MovieGraphPipeline_GetRendererInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5914,7 +5914,7 @@ class UMovieGraphTimeStepBase* UMovieGraphPipeline::GetTimeStepInstance() const
 
 	Params::MovieGraphPipeline_GetTimeStepInstance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetTimeStepInstance"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphPipeline", "GetTimeStepInstance", SDK_PARMS_SIZE(Params::MovieGraphPipeline_GetTimeStepInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5945,7 +5945,7 @@ class UMovieGraphQuickRenderModeSettings* UMovieGraphQuickRenderSettings::GetSav
 
 	Parms.SettingsMode = SettingsMode;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphQuickRenderSettings", "GetSavedQuickRenderModeSettings"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphQuickRenderSettings", "GetSavedQuickRenderModeSettings", SDK_PARMS_SIZE(Params::MovieGraphQuickRenderSettings_GetSavedQuickRenderModeSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5975,7 +5975,7 @@ void UMovieGraphQuickRenderModeSettings::RefreshVariableAssignments(class UMovie
 
 	Parms.InSettings = InSettings;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphQuickRenderModeSettings", "RefreshVariableAssignments"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphQuickRenderModeSettings", "RefreshVariableAssignments", SDK_PARMS_SIZE(Params::MovieGraphQuickRenderModeSettings_RefreshVariableAssignments, InSettings)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6004,7 +6004,7 @@ class UMovieJobVariableAssignmentContainer* UMovieGraphQuickRenderModeSettings::
 
 	Parms.InGraphConfigPath = InGraphConfigPath;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphQuickRenderModeSettings", "GetVariableAssignmentsForGraph"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphQuickRenderModeSettings", "GetVariableAssignmentsForGraph", SDK_PARMS_SIZE(Params::MovieGraphQuickRenderModeSettings_GetVariableAssignmentsForGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6034,7 +6034,7 @@ void UMovieGraphRerouteNode::SetPinProperties(const struct FMovieGraphPinPropert
 
 	Parms.InPinProperties = std::move(InPinProperties);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRerouteNode", "SetPinProperties"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRerouteNode", "SetPinProperties", SDK_PARMS_SIZE(Params::MovieGraphRerouteNode_SetPinProperties, InPinProperties)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6060,7 +6060,7 @@ struct FMovieGraphPinProperties UMovieGraphRerouteNode::GetPinProperties() const
 
 	Params::MovieGraphRerouteNode_GetPinProperties Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRerouteNode", "GetPinProperties"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRerouteNode", "GetPinProperties", SDK_PARMS_SIZE(Params::MovieGraphRerouteNode_GetPinProperties, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6090,7 +6090,7 @@ void UMoviePipelineSetting::SetIsEnabled(bool bInEnabled)
 
 	Parms.bInEnabled = bInEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting", "SetIsEnabled"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting", "SetIsEnabled", SDK_PARMS_SIZE(Params::MoviePipelineSetting_SetIsEnabled, bInEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6124,7 +6124,7 @@ void UMoviePipelineSetting::BuildNewProcessCommandLineArgs(TArray<class FString>
 	Parms.InOutDeviceProfileCvars = std::move(InOutDeviceProfileCvars);
 	Parms.InOutExecCmds = std::move(InOutExecCmds);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting", "BuildNewProcessCommandLineArgs"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting", "BuildNewProcessCommandLineArgs", SDK_PARMS_SIZE(Params::MoviePipelineSetting_BuildNewProcessCommandLineArgs, InOutExecCmds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6155,7 +6155,7 @@ bool UMoviePipelineSetting::IsEnabled() const
 
 	Params::MoviePipelineSetting_IsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting", "IsEnabled"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting", "IsEnabled", SDK_PARMS_SIZE(Params::MoviePipelineSetting_IsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6185,7 +6185,7 @@ void UMoviePipelineConfigBase::CopyFrom(class UMoviePipelineConfigBase* InConfig
 
 	Parms.InConfig = InConfig;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "CopyFrom"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "CopyFrom", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_CopyFrom, InConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6218,7 +6218,7 @@ class UMoviePipelineSetting* UMoviePipelineConfigBase::FindOrAddSettingByClass(T
 	Parms.bIncludeDisabledSettings = bIncludeDisabledSettings;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "FindOrAddSettingByClass"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "FindOrAddSettingByClass", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_FindOrAddSettingByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6248,7 +6248,7 @@ void UMoviePipelineConfigBase::RemoveSetting(class UMoviePipelineSetting* InSett
 
 	Parms.InSetting = InSetting;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "RemoveSetting"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "RemoveSetting", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_RemoveSetting, InSetting)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6276,7 +6276,7 @@ void UMoviePipelineConfigBase::SetConfigOrigin(class UMoviePipelineConfigBase* I
 
 	Parms.InConfig = InConfig;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "SetConfigOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "SetConfigOrigin", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_SetConfigOrigin, InConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6309,7 +6309,7 @@ class UMoviePipelineSetting* UMoviePipelineConfigBase::FindSettingByClass(TSubcl
 	Parms.bIncludeDisabledSettings = bIncludeDisabledSettings;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "FindSettingByClass"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "FindSettingByClass", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_FindSettingByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6344,7 +6344,7 @@ TArray<class UMoviePipelineSetting*> UMoviePipelineConfigBase::FindSettingsByCla
 	Parms.bIncludeDisabledSettings = bIncludeDisabledSettings;
 	Parms.bExactMatch = bExactMatch;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "FindSettingsByClass"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "FindSettingsByClass", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_FindSettingsByClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6372,7 +6372,7 @@ class UMoviePipelineConfigBase* UMoviePipelineConfigBase::GetConfigOrigin() cons
 
 	Params::MoviePipelineConfigBase_GetConfigOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "GetConfigOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "GetConfigOrigin", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_GetConfigOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6400,7 +6400,7 @@ TArray<class UMoviePipelineSetting*> UMoviePipelineConfigBase::GetUserSettings()
 
 	Params::MoviePipelineConfigBase_GetUserSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "GetUserSettings"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConfigBase", "GetUserSettings", SDK_PARMS_SIZE(Params::MoviePipelineConfigBase_GetUserSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6424,7 +6424,7 @@ void UMoviePipelinePrimaryConfig::InitializeTransientSettings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MoviePipelinePrimaryConfig", "InitializeTransientSettings");
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "InitializeTransientSettings"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "InitializeTransientSettings", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6455,7 +6455,7 @@ TArray<class UMoviePipelineSetting*> UMoviePipelinePrimaryConfig::GetAllSettings
 	Parms.bIncludeDisabledSettings = bIncludeDisabledSettings;
 	Parms.bIncludeTransientSettings = bIncludeTransientSettings;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "GetAllSettings"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "GetAllSettings", SDK_PARMS_SIZE(Params::MoviePipelinePrimaryConfig_GetAllSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6486,7 +6486,7 @@ struct FFrameRate UMoviePipelinePrimaryConfig::GetEffectiveFrameRate(const class
 
 	Parms.InSequence = InSequence;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "GetEffectiveFrameRate"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "GetEffectiveFrameRate", SDK_PARMS_SIZE(Params::MoviePipelinePrimaryConfig_GetEffectiveFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6514,7 +6514,7 @@ TArray<class UMoviePipelineSetting*> UMoviePipelinePrimaryConfig::GetTransientSe
 
 	Params::MoviePipelinePrimaryConfig_GetTransientSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "GetTransientSettings"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePrimaryConfig", "GetTransientSettings", SDK_PARMS_SIZE(Params::MoviePipelinePrimaryConfig_GetTransientSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6536,7 +6536,7 @@ void UMoviePipelineExecutorBase::CancelAllJobs()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelAllJobs", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "CancelAllJobs"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "CancelAllJobs", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6556,7 +6556,7 @@ void UMoviePipelineExecutorBase::CancelCurrentJob()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CancelCurrentJob", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "CancelCurrentJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "CancelCurrentJob", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6587,7 +6587,7 @@ bool UMoviePipelineExecutorBase::ConnectSocket(const class FString& InHostName, 
 	Parms.InHostName = std::move(InHostName);
 	Parms.InPort = InPort;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "ConnectSocket"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "ConnectSocket", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_ConnectSocket, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6611,7 +6611,7 @@ void UMoviePipelineExecutorBase::DisconnectSocket()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MoviePipelineExecutorBase", "DisconnectSocket");
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "DisconnectSocket"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "DisconnectSocket", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6637,7 +6637,7 @@ void UMoviePipelineExecutorBase::Execute(class UMoviePipelineQueue* InPipelineQu
 
 	Parms.InPipelineQueue = InPipelineQueue;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "Execute"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "Execute", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_Execute, InPipelineQueue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6657,7 +6657,7 @@ void UMoviePipelineExecutorBase::OnBeginFrame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBeginFrame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "OnBeginFrame"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "OnBeginFrame", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6689,7 +6689,7 @@ void UMoviePipelineExecutorBase::OnExecutorErroredImpl(class UMoviePipeline* Err
 	Parms.bFatal = bFatal;
 	Parms.ErrorReason = std::move(ErrorReason);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "OnExecutorErroredImpl"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "OnExecutorErroredImpl", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_OnExecutorErroredImpl, ErrorReason)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6711,7 +6711,7 @@ void UMoviePipelineExecutorBase::OnExecutorFinishedImpl()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MoviePipelineExecutorBase", "OnExecutorFinishedImpl");
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "OnExecutorFinishedImpl"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "OnExecutorFinishedImpl", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6746,7 +6746,7 @@ int32 UMoviePipelineExecutorBase::SendHTTPRequest(const class FString& InUrl, co
 	Parms.InMessage = std::move(InMessage);
 	Parms.InHeaders = std::move(InHeaders);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SendHTTPRequest"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SendHTTPRequest", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_SendHTTPRequest, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6777,7 +6777,7 @@ bool UMoviePipelineExecutorBase::SendSocketMessage(const class FString& InMessag
 
 	Parms.InMessage = std::move(InMessage);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SendSocketMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SendSocketMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_SendSocketMessage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6807,7 +6807,7 @@ void UMoviePipelineExecutorBase::SetMoviePipelineClass(class UClass* InPipelineC
 
 	Parms.InPipelineClass = InPipelineClass;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SetMoviePipelineClass"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SetMoviePipelineClass", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_SetMoviePipelineClass, InPipelineClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6833,7 +6833,7 @@ void UMoviePipelineExecutorBase::SetStatusMessage(const class FString& InStatus)
 
 	Parms.InStatus = std::move(InStatus);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SetStatusMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SetStatusMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_SetStatusMessage, InStatus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6859,7 +6859,7 @@ void UMoviePipelineExecutorBase::SetStatusProgress(const float InProgress)
 
 	Parms.InProgress = InProgress;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SetStatusProgress"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "SetStatusProgress", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_SetStatusProgress, InProgress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6883,7 +6883,7 @@ class FString UMoviePipelineExecutorBase::GetStatusMessage() const
 
 	Params::MoviePipelineExecutorBase_GetStatusMessage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "GetStatusMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "GetStatusMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_GetStatusMessage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6909,7 +6909,7 @@ float UMoviePipelineExecutorBase::GetStatusProgress() const
 
 	Params::MoviePipelineExecutorBase_GetStatusProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "GetStatusProgress"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "GetStatusProgress", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_GetStatusProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6935,7 +6935,7 @@ bool UMoviePipelineExecutorBase::IsRendering() const
 
 	Params::MoviePipelineExecutorBase_IsRendering Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "IsRendering"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "IsRendering", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_IsRendering, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6963,7 +6963,7 @@ bool UMoviePipelineExecutorBase::IsSocketConnected() const
 
 	Params::MoviePipelineExecutorBase_IsSocketConnected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "IsSocketConnected"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorBase", "IsSocketConnected", SDK_PARMS_SIZE(Params::MoviePipelineExecutorBase_IsSocketConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6993,7 +6993,7 @@ void UMovieGraphSubgraphNode::SetSubGraphAsset(const TSoftObjectPtr<class UMovie
 
 	Parms.InSubgraphAsset = InSubgraphAsset;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphSubgraphNode", "SetSubGraphAsset"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphSubgraphNode", "SetSubGraphAsset", SDK_PARMS_SIZE(Params::MovieGraphSubgraphNode_SetSubGraphAsset, InSubgraphAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7019,7 +7019,7 @@ class UMovieGraphConfig* UMovieGraphSubgraphNode::GetSubgraphAsset() const
 
 	Params::MovieGraphSubgraphNode_GetSubgraphAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphSubgraphNode", "GetSubgraphAsset"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphSubgraphNode", "GetSubgraphAsset", SDK_PARMS_SIZE(Params::MovieGraphSubgraphNode_GetSubgraphAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7049,7 +7049,7 @@ void UMovieGraphVariableNode::SetVariable(class UMovieGraphVariable* InVariable)
 
 	Parms.InVariable = InVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphVariableNode", "SetVariable"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphVariableNode", "SetVariable", SDK_PARMS_SIZE(Params::MovieGraphVariableNode_SetVariable, InVariable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7075,7 +7075,7 @@ class UMovieGraphVariable* UMovieGraphVariableNode::GetVariable() const
 
 	Params::MovieGraphVariableNode_GetVariable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphVariableNode", "GetVariable"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphVariableNode", "GetVariable", SDK_PARMS_SIZE(Params::MovieGraphVariableNode_GetVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7106,7 +7106,7 @@ class FString UMovieJobVariableAssignmentContainer::GetValueSerializedString(con
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueSerializedString"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueSerializedString", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueSerializedString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7138,7 +7138,7 @@ bool UMovieJobVariableAssignmentContainer::GetVariableAssignmentEnableState(cons
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetVariableAssignmentEnableState"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetVariableAssignmentEnableState", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetVariableAssignmentEnableState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7171,7 +7171,7 @@ void UMovieJobVariableAssignmentContainer::SetGraphConfig(const TSoftObjectPtr<c
 
 	Parms.InGraphConfig = InGraphConfig;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetGraphConfig"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetGraphConfig", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetGraphConfig, InGraphConfig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7202,7 +7202,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueBool(const class UMovieGraphV
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.bInValue = bInValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueBool"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueBool", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7235,7 +7235,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueByte(const class UMovieGraphV
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueByte"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueByte", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueByte, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7268,7 +7268,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueClass(const class UMovieGraph
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueClass"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueClass", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7301,7 +7301,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueDouble(const class UMovieGrap
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueDouble"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueDouble", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7336,7 +7336,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueEnum(const class UMovieGraphV
 	Parms.InValue = InValue;
 	Parms.Enum = Enum;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueEnum"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueEnum", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7369,7 +7369,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueFloat(const class UMovieGraph
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueFloat"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueFloat", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7402,7 +7402,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueInt32(const class UMovieGraph
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueInt32"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueInt32", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7435,7 +7435,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueInt64(const class UMovieGraph
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueInt64"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueInt64", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueInt64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7468,7 +7468,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueName(const class UMovieGraphV
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueName"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueName", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7501,7 +7501,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueObject(const class UMovieGrap
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueObject"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueObject", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7534,7 +7534,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueSerializedString(const class 
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.NewValue = std::move(NewValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueSerializedString"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueSerializedString", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueSerializedString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7567,7 +7567,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueString(const class UMovieGrap
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueString"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueString", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7600,7 +7600,7 @@ bool UMovieJobVariableAssignmentContainer::SetValueText(const class UMovieGraphV
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueText"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetValueText", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetValueText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7633,7 +7633,7 @@ bool UMovieJobVariableAssignmentContainer::SetVariableAssignmentEnableState(cons
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetVariableAssignmentEnableState"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "SetVariableAssignmentEnableState", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_SetVariableAssignmentEnableState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7661,7 +7661,7 @@ TSoftObjectPtr<class UMovieGraphConfig> UMovieJobVariableAssignmentContainer::Ge
 
 	Params::MovieJobVariableAssignmentContainer_GetGraphConfig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetGraphConfig"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetGraphConfig", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetGraphConfig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7693,7 +7693,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueBool(const class UMovieGraphV
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueBool"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueBool", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7728,7 +7728,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueByte(const class UMovieGraphV
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueByte"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueByte", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueByte, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7763,7 +7763,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueClass(const class UMovieGraph
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueClass"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueClass", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7797,7 +7797,7 @@ EMovieGraphContainerType UMovieJobVariableAssignmentContainer::GetValueContainer
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueContainerType"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueContainerType", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueContainerType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7829,7 +7829,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueDouble(const class UMovieGrap
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueDouble"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueDouble", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7866,7 +7866,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueEnum(const class UMovieGraphV
 	Parms.InGraphVariable = InGraphVariable;
 	Parms.RequestedEnum = RequestedEnum;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueEnum"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueEnum", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueEnum, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7901,7 +7901,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueFloat(const class UMovieGraph
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueFloat"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueFloat", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7936,7 +7936,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueInt32(const class UMovieGraph
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueInt32"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueInt32", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7971,7 +7971,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueInt64(const class UMovieGraph
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueInt64"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueInt64", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueInt64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8006,7 +8006,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueName(const class UMovieGraphV
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueName"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueName", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8044,7 +8044,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueObject(const class UMovieGrap
 	Parms.OutValue = OutValue;
 	Parms.RequestedClass = RequestedClass;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueObject"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueObject", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8076,7 +8076,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueString(const class UMovieGrap
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueString"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueString", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8111,7 +8111,7 @@ bool UMovieJobVariableAssignmentContainer::GetValueText(const class UMovieGraphV
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueText"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueText", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8145,7 +8145,7 @@ EMovieGraphValueType UMovieJobVariableAssignmentContainer::GetValueType(const cl
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueType"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueType", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8176,7 +8176,7 @@ const class UObject* UMovieJobVariableAssignmentContainer::GetValueTypeObject(co
 
 	Parms.InGraphVariable = InGraphVariable;
 
-	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueTypeObject"))
+	if (InSDKUtils::CanCall(Func, "MovieJobVariableAssignmentContainer", "GetValueTypeObject", SDK_PARMS_SIZE(Params::MovieJobVariableAssignmentContainer_GetValueTypeObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8198,7 +8198,7 @@ void UMoviePipelineSetting_BlueprintBase::OnEngineTickBeginFrame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEngineTickBeginFrame", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "OnEngineTickBeginFrame"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "OnEngineTickBeginFrame", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -8219,7 +8219,7 @@ void UMoviePipelineSetting_BlueprintBase::ReceiveSetupForPipelineImpl(class UMov
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "ReceiveSetupForPipelineImpl"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "ReceiveSetupForPipelineImpl", SDK_PARMS_SIZE(Params::MoviePipelineSetting_BlueprintBase_ReceiveSetupForPipelineImpl, InPipeline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8240,7 +8240,7 @@ void UMoviePipelineSetting_BlueprintBase::ReceiveTeardownForPipelineImpl(class U
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "ReceiveTeardownForPipelineImpl"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "ReceiveTeardownForPipelineImpl", SDK_PARMS_SIZE(Params::MoviePipelineSetting_BlueprintBase_ReceiveTeardownForPipelineImpl, InPipeline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8262,7 +8262,7 @@ struct FMoviePipelineFormatArgs UMoviePipelineSetting_BlueprintBase::ReceiveGetF
 
 	Parms.InOutFormatArgs = std::move(InOutFormatArgs);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "ReceiveGetFormatArguments"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineSetting_BlueprintBase", "ReceiveGetFormatArguments", SDK_PARMS_SIZE(Params::MoviePipelineSetting_BlueprintBase_ReceiveGetFormatArguments, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8292,7 +8292,7 @@ void UMovieRenderDebugWidget::OnInitializedForPipeline(class UMoviePipeline* For
 
 	Parms.ForPipeline = ForPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieRenderDebugWidget", "OnInitializedForPipeline"))
+	if (InSDKUtils::CanCall(Func, "MovieRenderDebugWidget", "OnInitializedForPipeline", SDK_PARMS_SIZE(Params::MovieRenderDebugWidget_OnInitializedForPipeline, ForPipeline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8313,7 +8313,7 @@ void UMovieGraphRenderPreviewWidget::OnInitializedForPipeline(class UMovieGraphP
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPreviewWidget", "OnInitializedForPipeline"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPreviewWidget", "OnInitializedForPipeline", SDK_PARMS_SIZE(Params::MovieGraphRenderPreviewWidget_OnInitializedForPipeline, InPipeline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8336,7 +8336,7 @@ void UMovieGraphConditionGroupQueryBase::SetEnabled(const bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "SetEnabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "SetEnabled", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_SetEnabled, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8364,7 +8364,7 @@ void UMovieGraphConditionGroupQueryBase::SetOperationType(const EMovieGraphCondi
 
 	Parms.OperationType = OperationType;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "SetOperationType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "SetOperationType", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_SetOperationType, OperationType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8395,7 +8395,7 @@ void UMovieGraphConditionGroupQueryBase::Evaluate(const TArray<class AActor*>& I
 	Parms.InActorsToQuery = std::move(InActorsToQuery);
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "Evaluate"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "Evaluate", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_Evaluate, OutMatchingActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8430,7 +8430,7 @@ void UMovieGraphConditionGroupQueryBase::EvaluateActorsAndComponents(const TArra
 	Parms.InActorsToQuery = std::move(InActorsToQuery);
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "EvaluateActorsAndComponents"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "EvaluateActorsAndComponents", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_EvaluateActorsAndComponents, OutMatchingComponents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8462,7 +8462,7 @@ EMovieGraphConditionGroupQueryOpType UMovieGraphConditionGroupQueryBase::GetOper
 
 	Params::MovieGraphConditionGroupQueryBase_GetOperationType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "GetOperationType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "GetOperationType", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_GetOperationType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8490,7 +8490,7 @@ bool UMovieGraphConditionGroupQueryBase::IsEditorOnlyQuery() const
 
 	Params::MovieGraphConditionGroupQueryBase_IsEditorOnlyQuery Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "IsEditorOnlyQuery"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "IsEditorOnlyQuery", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_IsEditorOnlyQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8518,7 +8518,7 @@ bool UMovieGraphConditionGroupQueryBase::IsEnabled() const
 
 	Params::MovieGraphConditionGroupQueryBase_IsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "IsEnabled"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "IsEnabled", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_IsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8546,7 +8546,7 @@ bool UMovieGraphConditionGroupQueryBase::IsFirstConditionGroupQuery() const
 
 	Params::MovieGraphConditionGroupQueryBase_IsFirstConditionGroupQuery Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "IsFirstConditionGroupQuery"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "IsFirstConditionGroupQuery", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_IsFirstConditionGroupQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8574,7 +8574,7 @@ bool UMovieGraphConditionGroupQueryBase::ShouldEvaluateComponents() const
 
 	Params::MovieGraphConditionGroupQueryBase_ShouldEvaluateComponents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "ShouldEvaluateComponents"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "ShouldEvaluateComponents", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_ShouldEvaluateComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8602,7 +8602,7 @@ bool UMovieGraphConditionGroupQueryBase::ShouldHidePropertyNames() const
 
 	Params::MovieGraphConditionGroupQueryBase_ShouldHidePropertyNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "ShouldHidePropertyNames"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroupQueryBase", "ShouldHidePropertyNames", SDK_PARMS_SIZE(Params::MovieGraphConditionGroupQueryBase_ShouldHidePropertyNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8635,7 +8635,7 @@ class UMovieGraphConditionGroupQueryBase* UMovieGraphConditionGroup::AddQuery(co
 	Parms.InQueryType = InQueryType;
 	Parms.InsertIndex = InsertIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "AddQuery"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "AddQuery", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_AddQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8666,7 +8666,7 @@ class UMovieGraphConditionGroupQueryBase* UMovieGraphConditionGroup::DuplicateQu
 
 	Parms.QueryIndex = QueryIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "DuplicateQuery"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "DuplicateQuery", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_DuplicateQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8699,7 +8699,7 @@ bool UMovieGraphConditionGroup::MoveQueryToIndex(class UMovieGraphConditionGroup
 	Parms.InQuery = InQuery;
 	Parms.NewIndex = NewIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "MoveQueryToIndex"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "MoveQueryToIndex", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_MoveQueryToIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8730,7 +8730,7 @@ bool UMovieGraphConditionGroup::RemoveQuery(class UMovieGraphConditionGroupQuery
 
 	Parms.InQuery = InQuery;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "RemoveQuery"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "RemoveQuery", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_RemoveQuery, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8760,7 +8760,7 @@ void UMovieGraphConditionGroup::SetOperationType(const EMovieGraphConditionGroup
 
 	Parms.OperationType = OperationType;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "SetOperationType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "SetOperationType", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_SetOperationType, OperationType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8789,7 +8789,7 @@ TSet<class AActor*> UMovieGraphConditionGroup::Evaluate(const class UWorld* InWo
 
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "Evaluate"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "Evaluate", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_Evaluate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8820,7 +8820,7 @@ struct FMovieGraphEvaluationResult UMovieGraphConditionGroup::EvaluateActorsAndC
 
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "EvaluateActorsAndComponents"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "EvaluateActorsAndComponents", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_EvaluateActorsAndComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8848,7 +8848,7 @@ EMovieGraphConditionGroupOpType UMovieGraphConditionGroup::GetOperationType() co
 
 	Params::MovieGraphConditionGroup_GetOperationType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "GetOperationType"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "GetOperationType", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_GetOperationType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8876,7 +8876,7 @@ const TArray<class UMovieGraphConditionGroupQueryBase*> UMovieGraphConditionGrou
 
 	Params::MovieGraphConditionGroup_GetQueries Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "GetQueries"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "GetQueries", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_GetQueries, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8904,7 +8904,7 @@ bool UMovieGraphConditionGroup::IsFirstConditionGroup() const
 
 	Params::MovieGraphConditionGroup_IsFirstConditionGroup Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "IsFirstConditionGroup"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphConditionGroup", "IsFirstConditionGroup", SDK_PARMS_SIZE(Params::MovieGraphConditionGroup_IsFirstConditionGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8932,7 +8932,7 @@ class UMovieGraphConditionGroup* UMovieGraphCollection::AddConditionGroup()
 
 	Params::MovieGraphCollection_AddConditionGroup Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "AddConditionGroup"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "AddConditionGroup", SDK_PARMS_SIZE(Params::MovieGraphCollection_AddConditionGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8965,7 +8965,7 @@ bool UMovieGraphCollection::MoveConditionGroupToIndex(class UMovieGraphCondition
 	Parms.InConditionGroup = InConditionGroup;
 	Parms.NewIndex = NewIndex;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "MoveConditionGroupToIndex"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "MoveConditionGroupToIndex", SDK_PARMS_SIZE(Params::MovieGraphCollection_MoveConditionGroupToIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8996,7 +8996,7 @@ bool UMovieGraphCollection::RemoveConditionGroup(class UMovieGraphConditionGroup
 
 	Parms.InConditionGroup = InConditionGroup;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "RemoveConditionGroup"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "RemoveConditionGroup", SDK_PARMS_SIZE(Params::MovieGraphCollection_RemoveConditionGroup, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9026,7 +9026,7 @@ void UMovieGraphCollection::SetCollectionName(const class FString& InName)
 
 	Parms.InName = std::move(InName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "SetCollectionName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "SetCollectionName", SDK_PARMS_SIZE(Params::MovieGraphCollection_SetCollectionName, InName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9055,7 +9055,7 @@ TSet<class AActor*> UMovieGraphCollection::Evaluate(const class UWorld* InWorld)
 
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "Evaluate"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "Evaluate", SDK_PARMS_SIZE(Params::MovieGraphCollection_Evaluate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9086,7 +9086,7 @@ struct FMovieGraphEvaluationResult UMovieGraphCollection::EvaluateActorsAndCompo
 
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "EvaluateActorsAndComponents"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "EvaluateActorsAndComponents", SDK_PARMS_SIZE(Params::MovieGraphCollection_EvaluateActorsAndComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9114,7 +9114,7 @@ class FString UMovieGraphCollection::GetCollectionName() const
 
 	Params::MovieGraphCollection_GetCollectionName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "GetCollectionName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "GetCollectionName", SDK_PARMS_SIZE(Params::MovieGraphCollection_GetCollectionName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9142,7 +9142,7 @@ const TArray<class UMovieGraphConditionGroup*> UMovieGraphCollection::GetConditi
 
 	Params::MovieGraphCollection_GetConditionGroups Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "GetConditionGroups"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollection", "GetConditionGroups", SDK_PARMS_SIZE(Params::MovieGraphCollection_GetConditionGroups, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9172,7 +9172,7 @@ void UMovieGraphCollectionModifier::AddCollection(class UMovieGraphCollection* C
 
 	Parms.Collection = Collection;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollectionModifier", "AddCollection"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollectionModifier", "AddCollection", SDK_PARMS_SIZE(Params::MovieGraphCollectionModifier_AddCollection, Collection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9200,7 +9200,7 @@ void UMovieGraphCollectionModifier::SetCollections(const TArray<class UMovieGrap
 
 	Parms.InCollections = std::move(InCollections);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollectionModifier", "SetCollections"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollectionModifier", "SetCollections", SDK_PARMS_SIZE(Params::MovieGraphCollectionModifier_SetCollections, InCollections)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9226,7 +9226,7 @@ TArray<class UMovieGraphCollection*> UMovieGraphCollectionModifier::GetCollectio
 
 	Params::MovieGraphCollectionModifier_GetCollections Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphCollectionModifier", "GetCollections"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphCollectionModifier", "GetCollections", SDK_PARMS_SIZE(Params::MovieGraphCollectionModifier_GetCollections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9256,7 +9256,7 @@ void UMovieGraphMaterialModifier::ApplyModifier(const class UWorld* World)
 
 	Parms.World = World;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMaterialModifier", "ApplyModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMaterialModifier", "ApplyModifier", SDK_PARMS_SIZE(Params::MovieGraphMaterialModifier_ApplyModifier, World)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9284,7 +9284,7 @@ void UMovieGraphMaterialModifier::SetMaterial(TSoftObjectPtr<class UMaterialInte
 
 	Parms.InMaterial = InMaterial;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMaterialModifier", "SetMaterial"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMaterialModifier", "SetMaterial", SDK_PARMS_SIZE(Params::MovieGraphMaterialModifier_SetMaterial, InMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9306,7 +9306,7 @@ void UMovieGraphMaterialModifier::UndoModifier()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieGraphMaterialModifier", "UndoModifier");
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphMaterialModifier", "UndoModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphMaterialModifier", "UndoModifier", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9334,7 +9334,7 @@ void UMovieGraphRenderPropertyModifier::ApplyModifier(const class UWorld* World)
 
 	Parms.World = World;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "ApplyModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "ApplyModifier", SDK_PARMS_SIZE(Params::MovieGraphRenderPropertyModifier_ApplyModifier, World)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9362,7 +9362,7 @@ void UMovieGraphRenderPropertyModifier::SetHidden(const bool bInIsHidden)
 
 	Parms.bInIsHidden = bInIsHidden;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "SetHidden"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "SetHidden", SDK_PARMS_SIZE(Params::MovieGraphRenderPropertyModifier_SetHidden, bInIsHidden)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9384,7 +9384,7 @@ void UMovieGraphRenderPropertyModifier::UndoModifier()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieGraphRenderPropertyModifier", "UndoModifier");
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "UndoModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "UndoModifier", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9410,7 +9410,7 @@ bool UMovieGraphRenderPropertyModifier::IsHidden() const
 
 	Params::MovieGraphRenderPropertyModifier_IsHidden Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "IsHidden"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderPropertyModifier", "IsHidden", SDK_PARMS_SIZE(Params::MovieGraphRenderPropertyModifier_IsHidden, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9440,7 +9440,7 @@ void UMovieGraphRenderLayer::AddModifier(class UMovieGraphCollectionModifier* Mo
 
 	Parms.Modifier = Modifier;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "AddModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "AddModifier", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_AddModifier, Modifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9468,7 +9468,7 @@ void UMovieGraphRenderLayer::Apply(const class UWorld* World)
 
 	Parms.World = World;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "Apply"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "Apply", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_Apply, World)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9496,7 +9496,7 @@ void UMovieGraphRenderLayer::RemoveModifier(class UMovieGraphCollectionModifier*
 
 	Parms.Modifier = Modifier;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "RemoveModifier"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "RemoveModifier", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_RemoveModifier, Modifier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9518,7 +9518,7 @@ void UMovieGraphRenderLayer::Revert()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieGraphRenderLayer", "Revert");
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "Revert"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "Revert", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9546,7 +9546,7 @@ void UMovieGraphRenderLayer::SetRenderLayerName(const class FName& NewName)
 
 	Parms.NewName = NewName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "SetRenderLayerName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "SetRenderLayerName", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_SetRenderLayerName, NewName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9575,7 +9575,7 @@ class UMovieGraphCollection* UMovieGraphRenderLayer::GetCollectionByName(const c
 
 	Parms.Name_0 = std::move(Name_0);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "GetCollectionByName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "GetCollectionByName", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_GetCollectionByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9603,7 +9603,7 @@ TArray<class UMovieGraphCollectionModifier*> UMovieGraphRenderLayer::GetModifier
 
 	Params::MovieGraphRenderLayer_GetModifiers Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "GetModifiers"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "GetModifiers", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_GetModifiers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9631,7 +9631,7 @@ class FName UMovieGraphRenderLayer::GetRenderLayerName() const
 
 	Params::MovieGraphRenderLayer_GetRenderLayerName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "GetRenderLayerName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayer", "GetRenderLayerName", SDK_PARMS_SIZE(Params::MovieGraphRenderLayer_GetRenderLayerName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9662,7 +9662,7 @@ class UMovieGraphRenderLayerSubsystem* UMovieGraphRenderLayerSubsystem::GetFromW
 
 	Parms.World = World;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "GetFromWorld"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "GetFromWorld", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_GetFromWorld, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9693,7 +9693,7 @@ bool UMovieGraphRenderLayerSubsystem::AddRenderLayer(class UMovieGraphRenderLaye
 
 	Parms.RenderLayer = RenderLayer;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "AddRenderLayer"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "AddRenderLayer", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_AddRenderLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9717,7 +9717,7 @@ void UMovieGraphRenderLayerSubsystem::ClearActiveRenderLayer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieGraphRenderLayerSubsystem", "ClearActiveRenderLayer");
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "ClearActiveRenderLayer"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "ClearActiveRenderLayer", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9743,7 +9743,7 @@ const TArray<class UMovieGraphRenderLayer*> UMovieGraphRenderLayerSubsystem::Get
 
 	Params::MovieGraphRenderLayerSubsystem_GetRenderLayers Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "GetRenderLayers"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "GetRenderLayers", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_GetRenderLayers, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9773,7 +9773,7 @@ void UMovieGraphRenderLayerSubsystem::RemoveRenderLayer(const class FString& Ren
 
 	Parms.RenderLayerName = std::move(RenderLayerName);
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "RemoveRenderLayer"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "RemoveRenderLayer", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_RemoveRenderLayer, RenderLayerName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9795,7 +9795,7 @@ void UMovieGraphRenderLayerSubsystem::Reset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MovieGraphRenderLayerSubsystem", "Reset");
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "Reset"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "Reset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9823,7 +9823,7 @@ void UMovieGraphRenderLayerSubsystem::SetActiveRenderLayerByName(const class FNa
 
 	Parms.RenderLayerName = RenderLayerName;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "SetActiveRenderLayerByName"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "SetActiveRenderLayerByName", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_SetActiveRenderLayerByName, RenderLayerName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9851,7 +9851,7 @@ void UMovieGraphRenderLayerSubsystem::SetActiveRenderLayerByObj(class UMovieGrap
 
 	Parms.RenderLayer = RenderLayer;
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "SetActiveRenderLayerByObj"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "SetActiveRenderLayerByObj", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_SetActiveRenderLayerByObj, RenderLayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9877,7 +9877,7 @@ class UMovieGraphRenderLayer* UMovieGraphRenderLayerSubsystem::GetActiveRenderLa
 
 	Params::MovieGraphRenderLayerSubsystem_GetActiveRenderLayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "GetActiveRenderLayer"))
+	if (InSDKUtils::CanCall(Func, "MovieGraphRenderLayerSubsystem", "GetActiveRenderLayer", SDK_PARMS_SIZE(Params::MovieGraphRenderLayerSubsystem_GetActiveRenderLayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9907,7 +9907,7 @@ void UMoviePipeline::Initialize(class UMoviePipelineExecutorJob* InJob)
 
 	Parms.InJob = InJob;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "Initialize", SDK_PARMS_SIZE(Params::MoviePipeline_Initialize, InJob)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9929,7 +9929,7 @@ void UMoviePipeline::OnMoviePipelineFinishedImpl()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MoviePipeline", "OnMoviePipelineFinishedImpl");
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "OnMoviePipelineFinishedImpl"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "OnMoviePipelineFinishedImpl", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9957,7 +9957,7 @@ void UMoviePipeline::SetInitializationTime(const struct FDateTime& InDateTime)
 
 	Parms.InDateTime = std::move(InDateTime);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "SetInitializationTime"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "SetInitializationTime", SDK_PARMS_SIZE(Params::MoviePipeline_SetInitializationTime, InDateTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9983,7 +9983,7 @@ class UMoviePipelineExecutorJob* UMoviePipeline::GetCurrentJob() const
 
 	Params::MoviePipeline_GetCurrentJob Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetCurrentJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetCurrentJob", SDK_PARMS_SIZE(Params::MoviePipeline_GetCurrentJob, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10011,7 +10011,7 @@ struct FDateTime UMoviePipeline::GetInitializationTime() const
 
 	Params::MoviePipeline_GetInitializationTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetInitializationTime"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetInitializationTime", SDK_PARMS_SIZE(Params::MoviePipeline_GetInitializationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10039,7 +10039,7 @@ struct FTimespan UMoviePipeline::GetInitializationTimeOffset() const
 
 	Params::MoviePipeline_GetInitializationTimeOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetInitializationTimeOffset"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetInitializationTimeOffset", SDK_PARMS_SIZE(Params::MoviePipeline_GetInitializationTimeOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10067,7 +10067,7 @@ class UMoviePipelinePrimaryConfig* UMoviePipeline::GetPipelinePrimaryConfig() co
 
 	Params::MoviePipeline_GetPipelinePrimaryConfig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetPipelinePrimaryConfig"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetPipelinePrimaryConfig", SDK_PARMS_SIZE(Params::MoviePipeline_GetPipelinePrimaryConfig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10095,7 +10095,7 @@ class UTexture* UMoviePipeline::GetPreviewTexture() const
 
 	Params::MoviePipeline_GetPreviewTexture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetPreviewTexture"))
+	if (InSDKUtils::CanCall(Func, "MoviePipeline", "GetPreviewTexture", SDK_PARMS_SIZE(Params::MoviePipeline_GetPreviewTexture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10128,7 +10128,7 @@ class UMovieSceneSequence* UMoviePipelineBlueprintLibrary::DuplicateSequence(cla
 	Parms.Outer_0 = Outer_0;
 	Parms.InSequence = InSequence;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "DuplicateSequence"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "DuplicateSequence", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_DuplicateSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10163,7 +10163,7 @@ class UMoviePipelineSetting* UMoviePipelineBlueprintLibrary::FindOrGetDefaultSet
 	Parms.InPrimaryConfig = InPrimaryConfig;
 	Parms.InShot = InShot;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "FindOrGetDefaultSettingForShot"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "FindOrGetDefaultSettingForShot", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_FindOrGetDefaultSettingForShot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10198,7 +10198,7 @@ struct FIntPoint UMoviePipelineBlueprintLibrary::GetBackbufferResolution(const c
 	Parms.InPipelineExecutorShot = InPipelineExecutorShot;
 	Parms.InDefaultOverscan = InDefaultOverscan;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetBackbufferResolution"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetBackbufferResolution", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetBackbufferResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10229,7 +10229,7 @@ float UMoviePipelineBlueprintLibrary::GetCompletionPercentage(const class UMovie
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCompletionPercentage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCompletionPercentage", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCompletionPercentage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10260,7 +10260,7 @@ float UMoviePipelineBlueprintLibrary::GetCurrentAperture(const class UMoviePipel
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentAperture"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentAperture", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentAperture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10291,7 +10291,7 @@ class UMoviePipelineExecutorShot* UMoviePipelineBlueprintLibrary::GetCurrentExec
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentExecutorShot"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentExecutorShot", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentExecutorShot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10322,7 +10322,7 @@ float UMoviePipelineBlueprintLibrary::GetCurrentFocalLength(const class UMoviePi
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentFocalLength"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentFocalLength", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentFocalLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10353,7 +10353,7 @@ float UMoviePipelineBlueprintLibrary::GetCurrentFocusDistance(const class UMovie
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentFocusDistance"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentFocusDistance", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentFocusDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10385,7 +10385,7 @@ void UMoviePipelineBlueprintLibrary::GetCurrentSegmentName(class UMoviePipeline*
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSegmentName"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSegmentName", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentSegmentName, OutInnerName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10420,7 +10420,7 @@ EMovieRenderShotState UMoviePipelineBlueprintLibrary::GetCurrentSegmentState(cla
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSegmentState"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSegmentState", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentSegmentState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10451,7 +10451,7 @@ struct FMoviePipelineSegmentWorkMetrics UMoviePipelineBlueprintLibrary::GetCurre
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSegmentWorkMetrics"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSegmentWorkMetrics", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentSegmentWorkMetrics, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10482,7 +10482,7 @@ class ULevelSequence* UMoviePipelineBlueprintLibrary::GetCurrentSequence(const c
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSequence"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentSequence", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10513,7 +10513,7 @@ struct FFrameNumber UMoviePipelineBlueprintLibrary::GetCurrentShotFrameNumber(co
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentShotFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentShotFrameNumber", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentShotFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10544,7 +10544,7 @@ struct FTimecode UMoviePipelineBlueprintLibrary::GetCurrentShotTimecode(const cl
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentShotTimecode"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentShotTimecode", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentShotTimecode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10575,7 +10575,7 @@ int32 UMoviePipelineBlueprintLibrary::GetCurrentVersionNumber(const class UMovie
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentVersionNumber"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetCurrentVersionNumber", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetCurrentVersionNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10606,7 +10606,7 @@ struct FIntPoint UMoviePipelineBlueprintLibrary::GetDesiredOutputResolution(cons
 
 	Parms.InPrimaryConfig = InPrimaryConfig;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetDesiredOutputResolution"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetDesiredOutputResolution", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetDesiredOutputResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10641,7 +10641,7 @@ struct FIntPoint UMoviePipelineBlueprintLibrary::GetEffectiveOutputResolution(cl
 	Parms.InPipelineExecutorShot = InPipelineExecutorShot;
 	Parms.DefaultOverscan = DefaultOverscan;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetEffectiveOutputResolution"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetEffectiveOutputResolution", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetEffectiveOutputResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10673,7 +10673,7 @@ bool UMoviePipelineBlueprintLibrary::GetEstimatedTimeRemaining(const class UMovi
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetEstimatedTimeRemaining"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetEstimatedTimeRemaining", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetEstimatedTimeRemaining, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10707,7 +10707,7 @@ class FText UMoviePipelineBlueprintLibrary::GetJobAuthor(class UMoviePipeline* I
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetJobAuthor"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetJobAuthor", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetJobAuthor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10738,7 +10738,7 @@ struct FDateTime UMoviePipelineBlueprintLibrary::GetJobInitializationTime(const 
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetJobInitializationTime"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetJobInitializationTime", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetJobInitializationTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10769,7 +10769,7 @@ class FText UMoviePipelineBlueprintLibrary::GetJobName(class UMoviePipeline* InM
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetJobName"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetJobName", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetJobName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10800,7 +10800,7 @@ class FString UMoviePipelineBlueprintLibrary::GetMapPackageName(class UMoviePipe
 
 	Parms.InJob = InJob;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetMapPackageName"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetMapPackageName", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetMapPackageName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10831,7 +10831,7 @@ class FText UMoviePipelineBlueprintLibrary::GetMoviePipelineEngineChangelistLabe
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetMoviePipelineEngineChangelistLabel"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetMoviePipelineEngineChangelistLabel", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetMoviePipelineEngineChangelistLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10863,7 +10863,7 @@ void UMoviePipelineBlueprintLibrary::GetOverallOutputFrames(const class UMoviePi
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverallOutputFrames"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverallOutputFrames", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetOverallOutputFrames, OutTotalCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10899,7 +10899,7 @@ void UMoviePipelineBlueprintLibrary::GetOverallSegmentCounts(const class UMovieP
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverallSegmentCounts"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverallSegmentCounts", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetOverallSegmentCounts, OutTotalCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10938,7 +10938,7 @@ struct FIntRect UMoviePipelineBlueprintLibrary::GetOverscanCropRectangle(const c
 	Parms.InPipelineExecutorShot = InPipelineExecutorShot;
 	Parms.DefaultOverscan = DefaultOverscan;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverscanCropRectangle"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverscanCropRectangle", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetOverscanCropRectangle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10973,7 +10973,7 @@ struct FIntPoint UMoviePipelineBlueprintLibrary::GetOverscannedResolution(const 
 	Parms.InPipelineExecutorShot = InPipelineExecutorShot;
 	Parms.InDefaultOverscan = InDefaultOverscan;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverscannedResolution"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetOverscannedResolution", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetOverscannedResolution, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11004,7 +11004,7 @@ EMovieRenderPipelineState UMoviePipelineBlueprintLibrary::GetPipelineState(const
 
 	Parms.InPipeline = InPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetPipelineState"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetPipelineState", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetPipelineState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11035,7 +11035,7 @@ struct FFrameNumber UMoviePipelineBlueprintLibrary::GetRootFrameNumber(const cla
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetRootFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetRootFrameNumber", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetRootFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11066,7 +11066,7 @@ struct FTimecode UMoviePipelineBlueprintLibrary::GetRootTimecode(const class UMo
 
 	Parms.InMoviePipeline = InMoviePipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetRootTimecode"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "GetRootTimecode", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_GetRootTimecode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11097,7 +11097,7 @@ class UMoviePipelineQueue* UMoviePipelineBlueprintLibrary::LoadManifestFileFromS
 
 	Parms.InManifestFilePath = std::move(InManifestFilePath);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "LoadManifestFileFromString"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "LoadManifestFileFromString", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_LoadManifestFileFromString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11131,7 +11131,7 @@ void UMoviePipelineBlueprintLibrary::ResolveFilenameFormatArguments(const class 
 	Parms.InFormatString = std::move(InFormatString);
 	Parms.InParams = std::move(InParams);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "ResolveFilenameFormatArguments"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "ResolveFilenameFormatArguments", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_ResolveFilenameFormatArguments, OutMergedFormatArgs)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11168,7 +11168,7 @@ int32 UMoviePipelineBlueprintLibrary::ResolveVersionNumber(const struct FMoviePi
 	Parms.InParams = std::move(InParams);
 	Parms.bGetNextVersion = bGetNextVersion;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "ResolveVersionNumber"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "ResolveVersionNumber", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_ResolveVersionNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11201,7 +11201,7 @@ void UMoviePipelineBlueprintLibrary::UpdateJobShotListFromSequence(class ULevelS
 	Parms.InSequence = InSequence;
 	Parms.InJob = InJob;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "UpdateJobShotListFromSequence"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBlueprintLibrary", "UpdateJobShotListFromSequence", SDK_PARMS_SIZE(Params::MoviePipelineBlueprintLibrary_UpdateJobShotListFromSequence, bShotsChanged)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11230,7 +11230,7 @@ void UMoviePipelinePythonHostExecutor::ExecuteDelayed(class UMoviePipelineQueue*
 
 	Parms.InPipelineQueue = InPipelineQueue;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePythonHostExecutor", "ExecuteDelayed"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePythonHostExecutor", "ExecuteDelayed", SDK_PARMS_SIZE(Params::MoviePipelinePythonHostExecutor_ExecuteDelayed, InPipelineQueue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11256,7 +11256,7 @@ void UMoviePipelinePythonHostExecutor::OnMapLoad(class UWorld* InWorld)
 
 	Parms.InWorld = InWorld;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePythonHostExecutor", "OnMapLoad"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePythonHostExecutor", "OnMapLoad", SDK_PARMS_SIZE(Params::MoviePipelinePythonHostExecutor_OnMapLoad, InWorld)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11282,7 +11282,7 @@ class UWorld* UMoviePipelinePythonHostExecutor::GetLastLoadedWorld() const
 
 	Params::MoviePipelinePythonHostExecutor_GetLastLoadedWorld Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelinePythonHostExecutor", "GetLastLoadedWorld"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelinePythonHostExecutor", "GetLastLoadedWorld", SDK_PARMS_SIZE(Params::MoviePipelinePythonHostExecutor_GetLastLoadedWorld, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11313,7 +11313,7 @@ class UMovieJobVariableAssignmentContainer* UMoviePipelineExecutorJob::GetOrCrea
 
 	Parms.InGraph = InGraph;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetOrCreateJobVariableAssignmentsForGraph"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetOrCreateJobVariableAssignmentsForGraph", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_GetOrCreateJobVariableAssignmentsForGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11335,7 +11335,7 @@ void UMoviePipelineExecutorJob::OnDuplicated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDuplicated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "OnDuplicated"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "OnDuplicated", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11363,7 +11363,7 @@ void UMoviePipelineExecutorJob::SetConfiguration(class UMoviePipelinePrimaryConf
 
 	Parms.InPreset = InPreset;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetConfiguration, InPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11389,7 +11389,7 @@ void UMoviePipelineExecutorJob::SetConsumed(const bool bInConsumed)
 
 	Parms.bInConsumed = bInConsumed;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetConsumed"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetConsumed", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetConsumed, bInConsumed)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11419,7 +11419,7 @@ void UMoviePipelineExecutorJob::SetGraphPreset(const class UMovieGraphConfig* In
 	Parms.InGraphPreset = InGraphPreset;
 	Parms.bUpdateVariableAssignments = bUpdateVariableAssignments;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetGraphPreset"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetGraphPreset", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetGraphPreset, bUpdateVariableAssignments)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11445,7 +11445,7 @@ void UMoviePipelineExecutorJob::SetIsEnabled(const bool bInEnabled)
 
 	Parms.bInEnabled = bInEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetIsEnabled"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetIsEnabled", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetIsEnabled, bInEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11473,7 +11473,7 @@ void UMoviePipelineExecutorJob::SetPresetOrigin(class UMoviePipelinePrimaryConfi
 
 	Parms.InPreset = InPreset;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetPresetOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetPresetOrigin", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetPresetOrigin, InPreset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11501,7 +11501,7 @@ void UMoviePipelineExecutorJob::SetSequence(const struct FSoftObjectPath& InSequ
 
 	Parms.InSequence = std::move(InSequence);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetSequence"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetSequence", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetSequence, InSequence)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11527,7 +11527,7 @@ void UMoviePipelineExecutorJob::SetStatusMessage(const class FString& InStatus)
 
 	Parms.InStatus = std::move(InStatus);
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetStatusMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetStatusMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetStatusMessage, InStatus)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11553,7 +11553,7 @@ void UMoviePipelineExecutorJob::SetStatusProgress(const float InProgress)
 
 	Parms.InProgress = InProgress;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetStatusProgress"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "SetStatusProgress", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_SetStatusProgress, InProgress)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11579,7 +11579,7 @@ class UMoviePipelinePrimaryConfig* UMoviePipelineExecutorJob::GetConfiguration()
 
 	Params::MoviePipelineExecutorJob_GetConfiguration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_GetConfiguration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11607,7 +11607,7 @@ class UMovieGraphConfig* UMoviePipelineExecutorJob::GetGraphPreset() const
 
 	Params::MoviePipelineExecutorJob_GetGraphPreset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetGraphPreset"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetGraphPreset", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_GetGraphPreset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11635,7 +11635,7 @@ class UMoviePipelinePrimaryConfig* UMoviePipelineExecutorJob::GetPresetOrigin() 
 
 	Params::MoviePipelineExecutorJob_GetPresetOrigin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetPresetOrigin"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetPresetOrigin", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_GetPresetOrigin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11661,7 +11661,7 @@ class FString UMoviePipelineExecutorJob::GetStatusMessage() const
 
 	Params::MoviePipelineExecutorJob_GetStatusMessage Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetStatusMessage"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetStatusMessage", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_GetStatusMessage, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11687,7 +11687,7 @@ float UMoviePipelineExecutorJob::GetStatusProgress() const
 
 	Params::MoviePipelineExecutorJob_GetStatusProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetStatusProgress"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "GetStatusProgress", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_GetStatusProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11713,7 +11713,7 @@ bool UMoviePipelineExecutorJob::IsConsumed() const
 
 	Params::MoviePipelineExecutorJob_IsConsumed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "IsConsumed"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "IsConsumed", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_IsConsumed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11739,7 +11739,7 @@ bool UMoviePipelineExecutorJob::IsEnabled() const
 
 	Params::MoviePipelineExecutorJob_IsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "IsEnabled"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "IsEnabled", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_IsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11767,7 +11767,7 @@ bool UMoviePipelineExecutorJob::IsUsingGraphConfiguration() const
 
 	Params::MoviePipelineExecutorJob_IsUsingGraphConfiguration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "IsUsingGraphConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineExecutorJob", "IsUsingGraphConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineExecutorJob_IsUsingGraphConfiguration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11798,7 +11798,7 @@ class UMoviePipelineExecutorJob* UMoviePipelineQueueEngineSubsystem::AllocateJob
 
 	Parms.InSequence = InSequence;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "AllocateJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "AllocateJob", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_AllocateJob, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11828,7 +11828,7 @@ void UMoviePipelineQueueEngineSubsystem::RenderJob(class UMoviePipelineExecutorJ
 
 	Parms.InJob = InJob;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "RenderJob"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "RenderJob", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_RenderJob, InJob)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11857,7 +11857,7 @@ class UMoviePipelineExecutorBase* UMoviePipelineQueueEngineSubsystem::RenderQueu
 
 	Parms.InExecutorType = InExecutorType;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "RenderQueueWithExecutor"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "RenderQueueWithExecutor", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_RenderQueueWithExecutor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11887,7 +11887,7 @@ void UMoviePipelineQueueEngineSubsystem::RenderQueueWithExecutorInstance(class U
 
 	Parms.InExecutor = InExecutor;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "RenderQueueWithExecutorInstance"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "RenderQueueWithExecutorInstance", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_RenderQueueWithExecutorInstance, InExecutor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11917,7 +11917,7 @@ void UMoviePipelineQueueEngineSubsystem::SetConfiguration(TSubclassOf<class UMov
 	Parms.InProgressWidgetClass = InProgressWidgetClass;
 	Parms.bRenderPlayerViewport = bRenderPlayerViewport;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "SetConfiguration"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "SetConfiguration", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_SetConfiguration, bRenderPlayerViewport)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11943,7 +11943,7 @@ class UMoviePipelineExecutorBase* UMoviePipelineQueueEngineSubsystem::GetActiveE
 
 	Params::MoviePipelineQueueEngineSubsystem_GetActiveExecutor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "GetActiveExecutor"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "GetActiveExecutor", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_GetActiveExecutor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11971,7 +11971,7 @@ class UMoviePipelineQueue* UMoviePipelineQueueEngineSubsystem::GetQueue() const
 
 	Params::MoviePipelineQueueEngineSubsystem_GetQueue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "GetQueue"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "GetQueue", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_GetQueue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11999,7 +11999,7 @@ bool UMoviePipelineQueueEngineSubsystem::IsRendering() const
 
 	Params::MoviePipelineQueueEngineSubsystem_IsRendering Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "IsRendering"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineQueueEngineSubsystem", "IsRendering", SDK_PARMS_SIZE(Params::MoviePipelineQueueEngineSubsystem_IsRendering, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

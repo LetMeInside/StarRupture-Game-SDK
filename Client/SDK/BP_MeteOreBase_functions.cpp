@@ -36,7 +36,7 @@ void ABP_MeteOreBase_C::BP_OnEnviroWaveStarted(EEnviroWave InWaveType, EEnviroWa
 	Parms.InWaveSettings = std::move(InWaveSettings);
 	Parms.InWaveProgress = InWaveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnEnviroWaveStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnEnviroWaveStarted", SDK_PARMS_SIZE(Params::BP_MeteOreBase_C_BP_OnEnviroWaveStarted, InWaveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_MeteOreBase_C::BP_OnOreActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnOreActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnOreActivated"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnOreActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void ABP_MeteOreBase_C::BP_OnPostBecameInsignificant()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPostBecameInsignificant", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnPostBecameInsignificant"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnPostBecameInsignificant", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_MeteOreBase_C::BP_OnPostBecameSignificant()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPostBecameSignificant", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnPostBecameSignificant"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnPostBecameSignificant", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_MeteOreBase_C::BP_OnSpawnedWithResourceDepleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSpawnedWithResourceDepleted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnSpawnedWithResourceDepleted"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "BP_OnSpawnedWithResourceDepleted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -111,7 +111,7 @@ void ABP_MeteOreBase_C::CheckIfStreamingIsComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckIfStreamingIsComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "CheckIfStreamingIsComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "CheckIfStreamingIsComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -132,7 +132,7 @@ void ABP_MeteOreBase_C::ExecuteUbergraph_BP_MeteOreBase(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ExecuteUbergraph_BP_MeteOreBase"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ExecuteUbergraph_BP_MeteOreBase", SDK_PARMS_SIZE(Params::BP_MeteOreBase_C_ExecuteUbergraph_BP_MeteOreBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -153,7 +153,7 @@ void ABP_MeteOreBase_C::OnMiningWeakSpotDepletedCosmeticsStart(const struct FTra
 
 	Parms.CosmeticTransform = std::move(CosmeticTransform);
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "OnMiningWeakSpotDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "OnMiningWeakSpotDepletedCosmeticsStart", SDK_PARMS_SIZE(Params::BP_MeteOreBase_C_OnMiningWeakSpotDepletedCosmeticsStart, CosmeticTransform)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -168,7 +168,7 @@ void ABP_MeteOreBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "OnResourceDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "OnResourceDepletedCosmeticsStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -189,7 +189,7 @@ void ABP_MeteOreBase_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_MeteOreBase_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -210,7 +210,7 @@ void ABP_MeteOreBase_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_MeteOreBase_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -229,7 +229,7 @@ void ABP_MeteOreBase_C::ShouldSpawnForListenServer(bool* bShouldSpawnForLS)
 
 	Params::BP_MeteOreBase_C_ShouldSpawnForListenServer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ShouldSpawnForListenServer"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "ShouldSpawnForListenServer", SDK_PARMS_SIZE(Params::BP_MeteOreBase_C_ShouldSpawnForListenServer, bShouldSpawnForLS)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -247,7 +247,7 @@ void ABP_MeteOreBase_C::TurnOffWalkableCollision()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOffWalkableCollision", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "TurnOffWalkableCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_MeteOreBase_C", "TurnOffWalkableCollision", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

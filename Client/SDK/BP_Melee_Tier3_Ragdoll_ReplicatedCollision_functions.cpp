@@ -30,7 +30,7 @@ void ABP_Melee_Tier3_Ragdoll_ReplicatedCollision_C::AttachToRagdoll(class ABP_De
 
 	Parms.Ragdoll = Ragdoll;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C", "AttachToRagdoll"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C", "AttachToRagdoll", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C_AttachToRagdoll, Ragdoll)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Melee_Tier3_Ragdoll_ReplicatedCollision_C::ExecuteUbergraph_BP_Melee_Ti
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C", "ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_ReplicatedCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C", "ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_ReplicatedCollision", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C_ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_ReplicatedCollision, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Melee_Tier3_Ragdoll_ReplicatedCollision_C::ReceiveTick(float DeltaSecon
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Melee_Tier3_Ragdoll_ReplicatedCollision_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

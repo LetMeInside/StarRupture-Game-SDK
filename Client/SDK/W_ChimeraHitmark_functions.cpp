@@ -24,7 +24,7 @@ void UW_ChimeraHitmark_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UW_ChimeraHitmark_C::ExecuteUbergraph_W_ChimeraHitmark(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "ExecuteUbergraph_W_ChimeraHitmark"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "ExecuteUbergraph_W_ChimeraHitmark", SDK_PARMS_SIZE(Params::W_ChimeraHitmark_C_ExecuteUbergraph_W_ChimeraHitmark, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void UW_ChimeraHitmark_C::OnAnimShowFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimShowFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "OnAnimShowFinished"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "OnAnimShowFinished", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void UW_ChimeraHitmark_C::OnLoaded_EBCC1DA0D442DF17FBC7149AE1073925(class UObjec
 
 	Parms.Loaded = Loaded;
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "OnLoaded_EBCC1DA0D442DF17FBC7149AE1073925"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "OnLoaded_EBCC1DA0D442DF17FBC7149AE1073925", SDK_PARMS_SIZE(Params::W_ChimeraHitmark_C_OnLoaded_EBCC1DA0D442DF17FBC7149AE1073925, Loaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UW_ChimeraHitmark_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "PreConstruct"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "PreConstruct", SDK_PARMS_SIZE(Params::W_ChimeraHitmark_C_PreConstruct, IsDesignTime)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void UW_ChimeraHitmark_C::ResetAnim()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetAnim", FnName));
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "ResetAnim"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "ResetAnim", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -138,7 +138,7 @@ void UW_ChimeraHitmark_C::StopSound(double Fade_Out_Duration)
 
 	Parms.Fade_Out_Duration = Fade_Out_Duration;
 
-	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "StopSound"))
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "StopSound", SDK_PARMS_SIZE(Params::W_ChimeraHitmark_C_StopSound, Fade_Out_Duration)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void UWBP_Watermark_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_Watermark_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_Watermark_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_Watermark_C::ExecuteUbergraph_WBP_Watermark(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Watermark_C", "ExecuteUbergraph_WBP_Watermark"))
+	if (InSDKUtils::CanCall(Func, "WBP_Watermark_C", "ExecuteUbergraph_WBP_Watermark", SDK_PARMS_SIZE(Params::WBP_Watermark_C_ExecuteUbergraph_WBP_Watermark, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -69,7 +69,7 @@ struct FEventReply UWBP_Watermark_C::OnMouseButtonDown(const struct FGeometry& M
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_Watermark_C", "OnMouseButtonDown"))
+	if (InSDKUtils::CanCall(Func, "WBP_Watermark_C", "OnMouseButtonDown", SDK_PARMS_SIZE(Params::WBP_Watermark_C_OnMouseButtonDown, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

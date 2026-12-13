@@ -30,7 +30,7 @@ class FString UKiBLIIFunctionLibrary::GetKeyboardLayoutsChars()
 
 	Params::KiBLIIFunctionLibrary_GetKeyboardLayoutsChars Parms{};
 
-	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "GetKeyboardLayoutsChars"))
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "GetKeyboardLayoutsChars", SDK_PARMS_SIZE(Params::KiBLIIFunctionLibrary_GetKeyboardLayoutsChars, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -61,7 +61,7 @@ struct FKey UKiBLIIFunctionLibrary::RemapKey_QwertyToSystem(const struct FKey& K
 
 	Parms.Key = std::move(Key);
 
-	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKey_QwertyToSystem"))
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKey_QwertyToSystem", SDK_PARMS_SIZE(Params::KiBLIIFunctionLibrary_RemapKey_QwertyToSystem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ struct FKeyEvent UKiBLIIFunctionLibrary::RemapKeyEvent_QwertyToSystem(const stru
 
 	Parms.KeyEvent = std::move(KeyEvent);
 
-	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKeyEvent_QwertyToSystem"))
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKeyEvent_QwertyToSystem", SDK_PARMS_SIZE(Params::KiBLIIFunctionLibrary_RemapKeyEvent_QwertyToSystem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ struct FKeyEvent UKiBLIIFunctionLibrary::RemapKeyEvent_SystemToQwerty(const stru
 
 	Parms.KeyEvent = std::move(KeyEvent);
 
-	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKeyEvent_SystemToQwerty"))
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKeyEvent_SystemToQwerty", SDK_PARMS_SIZE(Params::KiBLIIFunctionLibrary_RemapKeyEvent_SystemToQwerty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

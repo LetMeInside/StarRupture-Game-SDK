@@ -33,7 +33,7 @@ int32 UHandKeypointConversion::Conv_HandKeypointToInt32(EHandKeypoint Input)
 
 	Parms.Input = Input;
 
-	if (InSDKUtils::CanCall(Func, "HandKeypointConversion", "Conv_HandKeypointToInt32"))
+	if (InSDKUtils::CanCall(Func, "HandKeypointConversion", "Conv_HandKeypointToInt32", SDK_PARMS_SIZE(Params::HandKeypointConversion_Conv_HandKeypointToInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ struct FVector UMotionControllerComponent::GetHandJointPosition(int32 jointIndex
 
 	Parms.jointIndex = jointIndex;
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetHandJointPosition"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetHandJointPosition", SDK_PARMS_SIZE(Params::MotionControllerComponent_GetHandJointPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -100,7 +100,7 @@ float UMotionControllerComponent::GetParameterValue(class FName InName, bool* bV
 
 	Parms.InName = InName;
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetParameterValue"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetParameterValue", SDK_PARMS_SIZE(Params::MotionControllerComponent_GetParameterValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -125,7 +125,7 @@ void UMotionControllerComponent::OnMotionControllerUpdated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMotionControllerUpdated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "OnMotionControllerUpdated"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "OnMotionControllerUpdated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -148,7 +148,7 @@ void UMotionControllerComponent::SetAssociatedPlayerIndex(const int32 NewPlayer)
 
 	Parms.NewPlayer = NewPlayer;
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "SetAssociatedPlayerIndex"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "SetAssociatedPlayerIndex", SDK_PARMS_SIZE(Params::MotionControllerComponent_SetAssociatedPlayerIndex, NewPlayer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -176,7 +176,7 @@ void UMotionControllerComponent::SetTrackingMotionSource(const class FName NewSo
 
 	Parms.NewSource = NewSource;
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "SetTrackingMotionSource"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "SetTrackingMotionSource", SDK_PARMS_SIZE(Params::MotionControllerComponent_SetTrackingMotionSource, NewSource)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -204,7 +204,7 @@ void UMotionControllerComponent::SetTrackingSource(const EControllerHand NewSour
 
 	Parms.NewSource = NewSource;
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "SetTrackingSource"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "SetTrackingSource", SDK_PARMS_SIZE(Params::MotionControllerComponent_SetTrackingSource, NewSource)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -231,7 +231,7 @@ bool UMotionControllerComponent::GetAngularVelocity(struct FRotator* OutAngularV
 
 	Params::MotionControllerComponent_GetAngularVelocity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetAngularVelocity"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetAngularVelocity", SDK_PARMS_SIZE(Params::MotionControllerComponent_GetAngularVelocity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -263,7 +263,7 @@ bool UMotionControllerComponent::GetLinearAcceleration(struct FVector* OutLinear
 
 	Params::MotionControllerComponent_GetLinearAcceleration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetLinearAcceleration"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetLinearAcceleration", SDK_PARMS_SIZE(Params::MotionControllerComponent_GetLinearAcceleration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -295,7 +295,7 @@ bool UMotionControllerComponent::GetLinearVelocity(struct FVector* OutLinearVelo
 
 	Params::MotionControllerComponent_GetLinearVelocity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetLinearVelocity"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetLinearVelocity", SDK_PARMS_SIZE(Params::MotionControllerComponent_GetLinearVelocity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -326,7 +326,7 @@ EControllerHand UMotionControllerComponent::GetTrackingSource() const
 
 	Params::MotionControllerComponent_GetTrackingSource Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetTrackingSource"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "GetTrackingSource", SDK_PARMS_SIZE(Params::MotionControllerComponent_GetTrackingSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -354,7 +354,7 @@ bool UMotionControllerComponent::IsTracked() const
 
 	Params::MotionControllerComponent_IsTracked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "IsTracked"))
+	if (InSDKUtils::CanCall(Func, "MotionControllerComponent", "IsTracked", SDK_PARMS_SIZE(Params::MotionControllerComponent_IsTracked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

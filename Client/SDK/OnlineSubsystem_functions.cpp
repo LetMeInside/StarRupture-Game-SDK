@@ -30,7 +30,7 @@ void ITurnBasedMatchInterface::OnMatchEnded(const class FString& Match)
 
 	Parms.Match = std::move(Match);
 
-	if (InSDKUtils::CanCall(Func, "TurnBasedMatchInterface", "OnMatchEnded"))
+	if (InSDKUtils::CanCall(Func, "TurnBasedMatchInterface", "OnMatchEnded", SDK_PARMS_SIZE(Params::TurnBasedMatchInterface_OnMatchEnded, Match)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void ITurnBasedMatchInterface::OnMatchReceivedTurn(const class FString& Match, b
 	Parms.Match = std::move(Match);
 	Parms.bDidBecomeActive = bDidBecomeActive;
 
-	if (InSDKUtils::CanCall(Func, "TurnBasedMatchInterface", "OnMatchReceivedTurn"))
+	if (InSDKUtils::CanCall(Func, "TurnBasedMatchInterface", "OnMatchReceivedTurn", SDK_PARMS_SIZE(Params::TurnBasedMatchInterface_OnMatchReceivedTurn, bDidBecomeActive)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}

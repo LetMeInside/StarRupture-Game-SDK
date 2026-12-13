@@ -32,7 +32,7 @@ void UChaosVehicleMovementComponent::DecreaseThrottleInput(float ThrottleDelta)
 
 	Parms.ThrottleDelta = ThrottleDelta;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "DecreaseThrottleInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "DecreaseThrottleInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_DecreaseThrottleInput, ThrottleDelta)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UChaosVehicleMovementComponent::EnableSelfRighting(bool InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "EnableSelfRighting"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "EnableSelfRighting", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_EnableSelfRighting, InState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ float UChaosVehicleMovementComponent::GetBrakeInput()
 
 	Params::ChaosVehicleMovementComponent_GetBrakeInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetBrakeInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetBrakeInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetBrakeInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -114,7 +114,7 @@ float UChaosVehicleMovementComponent::GetSteeringInput()
 
 	Params::ChaosVehicleMovementComponent_GetSteeringInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetSteeringInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetSteeringInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetSteeringInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ float UChaosVehicleMovementComponent::GetThrottleInput()
 
 	Params::ChaosVehicleMovementComponent_GetThrottleInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetThrottleInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetThrottleInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetThrottleInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ void UChaosVehicleMovementComponent::IncreaseThrottleInput(float ThrottleDelta)
 
 	Parms.ThrottleDelta = ThrottleDelta;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "IncreaseThrottleInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "IncreaseThrottleInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_IncreaseThrottleInput, ThrottleDelta)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -194,7 +194,7 @@ void UChaosVehicleMovementComponent::ResetVehicle()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosVehicleMovementComponent", "ResetVehicle");
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "ResetVehicle"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "ResetVehicle", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -236,7 +236,7 @@ void UChaosVehicleMovementComponent::ServerUpdateState(float InSteeringInput, fl
 	Parms.InPitchInput = InPitchInput;
 	Parms.InYawInput = InYawInput;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "ServerUpdateState"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "ServerUpdateState", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_ServerUpdateState, InYawInput)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -264,7 +264,7 @@ void UChaosVehicleMovementComponent::SetBrakeInput(float Brake)
 
 	Parms.Brake = Brake;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetBrakeInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetBrakeInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetBrakeInput, Brake)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -292,7 +292,7 @@ void UChaosVehicleMovementComponent::SetChangeDownInput(bool bNewGearDown)
 
 	Parms.bNewGearDown = bNewGearDown;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetChangeDownInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetChangeDownInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetChangeDownInput, bNewGearDown)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -320,7 +320,7 @@ void UChaosVehicleMovementComponent::SetChangeUpInput(bool bNewGearUp)
 
 	Parms.bNewGearUp = bNewGearUp;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetChangeUpInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetChangeUpInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetChangeUpInput, bNewGearUp)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -348,7 +348,7 @@ void UChaosVehicleMovementComponent::SetHandbrakeInput(bool bNewHandbrake)
 
 	Parms.bNewHandbrake = bNewHandbrake;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetHandbrakeInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetHandbrakeInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetHandbrakeInput, bNewHandbrake)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -376,7 +376,7 @@ void UChaosVehicleMovementComponent::SetParked(bool bParked)
 
 	Parms.bParked = bParked;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetParked"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetParked", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetParked, bParked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -404,7 +404,7 @@ void UChaosVehicleMovementComponent::SetPitchInput(float Pitch)
 
 	Parms.Pitch = Pitch;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetPitchInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetPitchInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetPitchInput, Pitch)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -432,7 +432,7 @@ void UChaosVehicleMovementComponent::SetRequiresControllerForInputs(bool bRequir
 
 	Parms.bRequiresController = bRequiresController;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetRequiresControllerForInputs"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetRequiresControllerForInputs", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetRequiresControllerForInputs, bRequiresController)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -460,7 +460,7 @@ void UChaosVehicleMovementComponent::SetRollInput(float Roll)
 
 	Parms.Roll = Roll;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetRollInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetRollInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetRollInput, Roll)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -488,7 +488,7 @@ void UChaosVehicleMovementComponent::SetSleeping(bool bEnableSleep)
 
 	Parms.bEnableSleep = bEnableSleep;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetSleeping"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetSleeping", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetSleeping, bEnableSleep)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -516,7 +516,7 @@ void UChaosVehicleMovementComponent::SetSteeringInput(float Steering)
 
 	Parms.Steering = Steering;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetSteeringInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetSteeringInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetSteeringInput, Steering)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -546,7 +546,7 @@ void UChaosVehicleMovementComponent::SetTargetGear(int32 GearNum, bool bImmediat
 	Parms.GearNum = GearNum;
 	Parms.bImmediate = bImmediate;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetTargetGear"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetTargetGear", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetTargetGear, bImmediate)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -574,7 +574,7 @@ void UChaosVehicleMovementComponent::SetThrottleInput(float Throttle)
 
 	Parms.Throttle = Throttle;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetThrottleInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetThrottleInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetThrottleInput, Throttle)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -602,7 +602,7 @@ void UChaosVehicleMovementComponent::SetUseAutomaticGears(bool bUseAuto)
 
 	Parms.bUseAuto = bUseAuto;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetUseAutomaticGears"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetUseAutomaticGears", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetUseAutomaticGears, bUseAuto)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -630,7 +630,7 @@ void UChaosVehicleMovementComponent::SetYawInput(float Yaw)
 
 	Parms.Yaw = Yaw;
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetYawInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetYawInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_SetYawInput, Yaw)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -656,7 +656,7 @@ int32 UChaosVehicleMovementComponent::GetCurrentGear() const
 
 	Params::ChaosVehicleMovementComponent_GetCurrentGear Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetCurrentGear"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetCurrentGear", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetCurrentGear, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -684,7 +684,7 @@ float UChaosVehicleMovementComponent::GetForwardSpeed() const
 
 	Params::ChaosVehicleMovementComponent_GetForwardSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetForwardSpeed"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetForwardSpeed", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetForwardSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -712,7 +712,7 @@ float UChaosVehicleMovementComponent::GetForwardSpeedMPH() const
 
 	Params::ChaosVehicleMovementComponent_GetForwardSpeedMPH Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetForwardSpeedMPH"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetForwardSpeedMPH", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetForwardSpeedMPH, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -740,7 +740,7 @@ bool UChaosVehicleMovementComponent::GetHandbrakeInput() const
 
 	Params::ChaosVehicleMovementComponent_GetHandbrakeInput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetHandbrakeInput"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetHandbrakeInput", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetHandbrakeInput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -768,7 +768,7 @@ int32 UChaosVehicleMovementComponent::GetTargetGear() const
 
 	Params::ChaosVehicleMovementComponent_GetTargetGear Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetTargetGear"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetTargetGear", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetTargetGear, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -796,7 +796,7 @@ bool UChaosVehicleMovementComponent::GetUseAutoGears() const
 
 	Params::ChaosVehicleMovementComponent_GetUseAutoGears Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetUseAutoGears"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetUseAutoGears", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_GetUseAutoGears, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -824,7 +824,7 @@ bool UChaosVehicleMovementComponent::IsParked() const
 
 	Params::ChaosVehicleMovementComponent_IsParked Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "IsParked"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "IsParked", SDK_PARMS_SIZE(Params::ChaosVehicleMovementComponent_IsParked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -852,7 +852,7 @@ EAxleType UChaosVehicleWheel::GetAxleType()
 
 	Params::ChaosVehicleWheel_GetAxleType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetAxleType"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetAxleType", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetAxleType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -880,7 +880,7 @@ float UChaosVehicleWheel::GetRotationAngle() const
 
 	Params::ChaosVehicleWheel_GetRotationAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetRotationAngle"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetRotationAngle", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetRotationAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -908,7 +908,7 @@ float UChaosVehicleWheel::GetRotationAngularVelocity() const
 
 	Params::ChaosVehicleWheel_GetRotationAngularVelocity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetRotationAngularVelocity"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetRotationAngularVelocity", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetRotationAngularVelocity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -936,7 +936,7 @@ float UChaosVehicleWheel::GetSteerAngle() const
 
 	Params::ChaosVehicleWheel_GetSteerAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSteerAngle"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSteerAngle", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetSteerAngle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -964,7 +964,7 @@ struct FVector UChaosVehicleWheel::GetSuspensionAxis() const
 
 	Params::ChaosVehicleWheel_GetSuspensionAxis Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSuspensionAxis"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSuspensionAxis", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetSuspensionAxis, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -992,7 +992,7 @@ float UChaosVehicleWheel::GetSuspensionOffset() const
 
 	Params::ChaosVehicleWheel_GetSuspensionOffset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSuspensionOffset"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSuspensionOffset", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetSuspensionOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1020,7 +1020,7 @@ float UChaosVehicleWheel::GetWheelAngularVelocity() const
 
 	Params::ChaosVehicleWheel_GetWheelAngularVelocity Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetWheelAngularVelocity"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetWheelAngularVelocity", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetWheelAngularVelocity, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1048,7 +1048,7 @@ float UChaosVehicleWheel::GetWheelRadius() const
 
 	Params::ChaosVehicleWheel_GetWheelRadius Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetWheelRadius"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetWheelRadius", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_GetWheelRadius, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1076,7 +1076,7 @@ bool UChaosVehicleWheel::IsInAir() const
 
 	Params::ChaosVehicleWheel_IsInAir Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "IsInAir"))
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "IsInAir", SDK_PARMS_SIZE(Params::ChaosVehicleWheel_IsInAir, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1112,7 +1112,7 @@ void UChaosWheeledVehicleMovementComponent::BreakWheeledSnapshot(const struct FW
 
 	Parms.Snapshot = std::move(Snapshot);
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheeledSnapshot"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheeledSnapshot", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_BreakWheeledSnapshot, WheelSnapshots)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1163,7 +1163,7 @@ void UChaosWheeledVehicleMovementComponent::BreakWheelSnapshot(const struct FWhe
 
 	Parms.Snapshot = std::move(Snapshot);
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheelSnapshot"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheelSnapshot", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_BreakWheelSnapshot, WheelAngularVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1220,7 +1220,7 @@ void UChaosWheeledVehicleMovementComponent::BreakWheelStatus(const struct FWheel
 
 	Parms.Status = std::move(Status);
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheelStatus"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheelStatus", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_BreakWheelStatus, bABSActivated)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1301,7 +1301,7 @@ struct FWheeledSnaphotData UChaosWheeledVehicleMovementComponent::MakeWheeledSna
 	Parms.EngineRPM = EngineRPM;
 	Parms.WheelSnapshots = std::move(WheelSnapshots);
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheeledSnapshot"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheeledSnapshot", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_MakeWheeledSnapshot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1340,7 +1340,7 @@ struct FWheelSnapshot UChaosWheeledVehicleMovementComponent::MakeWheelSnapshot(f
 	Parms.WheelRadius = WheelRadius;
 	Parms.WheelAngularVelocity = WheelAngularVelocity;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheelSnapshot"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheelSnapshot", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_MakeWheelSnapshot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1395,7 +1395,7 @@ struct FWheelStatus UChaosWheeledVehicleMovementComponent::MakeWheelStatus(bool 
 	Parms.BrakeTorque = BrakeTorque;
 	Parms.bABSActivated = bABSActivated;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheelStatus"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheelStatus", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_MakeWheelStatus, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1431,7 +1431,7 @@ void UChaosWheeledVehicleMovementComponent::EnableMechanicalSim(bool InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableMechanicalSim"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableMechanicalSim", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_EnableMechanicalSim, InState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1459,7 +1459,7 @@ void UChaosWheeledVehicleMovementComponent::EnableSuspension(bool InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableSuspension"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableSuspension", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_EnableSuspension, InState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1487,7 +1487,7 @@ void UChaosWheeledVehicleMovementComponent::EnableWheelFriction(bool InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableWheelFriction"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableWheelFriction", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_EnableWheelFriction, InState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1517,7 +1517,7 @@ void UChaosWheeledVehicleMovementComponent::SetABSEnabled(int32 WheelIndex, bool
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetABSEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetABSEnabled", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetABSEnabled, Enabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1547,7 +1547,7 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedByBrake(int32 WheelIndex,
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByBrake"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByBrake", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetAffectedByBrake, Enabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1577,7 +1577,7 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedByEngine(int32 WheelIndex
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByEngine"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByEngine", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetAffectedByEngine, Enabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1607,7 +1607,7 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedByHandbrake(int32 WheelIn
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByHandbrake"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByHandbrake", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetAffectedByHandbrake, Enabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1637,7 +1637,7 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedBySteering(int32 WheelInd
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedBySteering"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedBySteering", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetAffectedBySteering, Enabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1667,7 +1667,7 @@ void UChaosWheeledVehicleMovementComponent::SetBrakeTorque(float BrakeTorque, in
 	Parms.BrakeTorque = BrakeTorque;
 	Parms.WheelIndex = WheelIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetBrakeTorque"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetBrakeTorque", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetBrakeTorque, WheelIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1695,7 +1695,7 @@ void UChaosWheeledVehicleMovementComponent::SetDifferentialFrontRearSplit(float 
 
 	Parms.FrontRearSlpit = FrontRearSlpit;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDifferentialFrontRearSplit"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDifferentialFrontRearSplit", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetDifferentialFrontRearSplit, FrontRearSlpit)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1723,7 +1723,7 @@ void UChaosWheeledVehicleMovementComponent::SetDownforceCoefficient(float Downfo
 
 	Parms.DownforceCoeff = DownforceCoeff;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDownforceCoefficient"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDownforceCoefficient", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetDownforceCoefficient, DownforceCoeff)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1751,7 +1751,7 @@ void UChaosWheeledVehicleMovementComponent::SetDragCoefficient(float DragCoeff)
 
 	Parms.DragCoeff = DragCoeff;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDragCoefficient"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDragCoefficient", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetDragCoefficient, DragCoeff)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1781,7 +1781,7 @@ void UChaosWheeledVehicleMovementComponent::SetDriveTorque(float DriveTorque, in
 	Parms.DriveTorque = DriveTorque;
 	Parms.WheelIndex = WheelIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDriveTorque"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDriveTorque", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetDriveTorque, WheelIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1809,7 +1809,7 @@ void UChaosWheeledVehicleMovementComponent::SetMaxEngineTorque(float Torque)
 
 	Parms.Torque = Torque;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetMaxEngineTorque"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetMaxEngineTorque", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetMaxEngineTorque, Torque)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1837,7 +1837,7 @@ void UChaosWheeledVehicleMovementComponent::SetSnapshot(const struct FWheeledSna
 
 	Parms.SnapshotIn = std::move(SnapshotIn);
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetSnapshot"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetSnapshot", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetSnapshot, SnapshotIn)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1875,7 +1875,7 @@ void UChaosWheeledVehicleMovementComponent::SetSuspensionParams(float Rate, floa
 	Parms.MaxDrop = MaxDrop;
 	Parms.WheelIndex = WheelIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetSuspensionParams"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetSuspensionParams", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetSuspensionParams, WheelIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1905,7 +1905,7 @@ void UChaosWheeledVehicleMovementComponent::SetTorqueCombineMethod(ETorqueCombin
 	Parms.InCombineMethod = InCombineMethod;
 	Parms.WheelIndex = WheelIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetTorqueCombineMethod"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetTorqueCombineMethod", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetTorqueCombineMethod, WheelIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1935,7 +1935,7 @@ void UChaosWheeledVehicleMovementComponent::SetTractionControlEnabled(int32 Whee
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetTractionControlEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetTractionControlEnabled", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetTractionControlEnabled, Enabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1965,7 +1965,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelClass(int32 WheelIndex, TSub
 	Parms.WheelIndex = WheelIndex;
 	Parms.InWheelClass = InWheelClass;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelClass"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelClass", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelClass, InWheelClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1995,7 +1995,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelFrictionMultiplier(int32 Whe
 	Parms.WheelIndex = WheelIndex;
 	Parms.Friction = Friction;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelFrictionMultiplier"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelFrictionMultiplier", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelFrictionMultiplier, Friction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2025,7 +2025,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelHandbrakeTorque(int32 WheelI
 	Parms.WheelIndex = WheelIndex;
 	Parms.Torque = Torque;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelHandbrakeTorque"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelHandbrakeTorque", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelHandbrakeTorque, Torque)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2055,7 +2055,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelMaxBrakeTorque(int32 WheelIn
 	Parms.WheelIndex = WheelIndex;
 	Parms.Torque = Torque;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelMaxBrakeTorque"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelMaxBrakeTorque", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelMaxBrakeTorque, Torque)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2085,7 +2085,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelMaxSteerAngle(int32 WheelInd
 	Parms.WheelIndex = WheelIndex;
 	Parms.AngleDegrees = AngleDegrees;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelMaxSteerAngle"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelMaxSteerAngle", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelMaxSteerAngle, AngleDegrees)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2115,7 +2115,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelRadius(int32 WheelIndex, flo
 	Parms.WheelIndex = WheelIndex;
 	Parms.Radius = Radius;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelRadius"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelRadius", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelRadius, Radius)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2145,7 +2145,7 @@ void UChaosWheeledVehicleMovementComponent::SetWheelSlipGraphMultiplier(int32 Wh
 	Parms.WheelIndex = WheelIndex;
 	Parms.Multiplier = Multiplier;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelSlipGraphMultiplier"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelSlipGraphMultiplier", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_SetWheelSlipGraphMultiplier, Multiplier)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2171,7 +2171,7 @@ float UChaosWheeledVehicleMovementComponent::GetEngineMaxRotationSpeed() const
 
 	Params::ChaosWheeledVehicleMovementComponent_GetEngineMaxRotationSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetEngineMaxRotationSpeed"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetEngineMaxRotationSpeed", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_GetEngineMaxRotationSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2199,7 +2199,7 @@ float UChaosWheeledVehicleMovementComponent::GetEngineRotationSpeed() const
 
 	Params::ChaosWheeledVehicleMovementComponent_GetEngineRotationSpeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetEngineRotationSpeed"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetEngineRotationSpeed", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_GetEngineRotationSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2227,7 +2227,7 @@ int32 UChaosWheeledVehicleMovementComponent::GetNumWheels() const
 
 	Params::ChaosWheeledVehicleMovementComponent_GetNumWheels Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetNumWheels"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetNumWheels", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_GetNumWheels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2255,7 +2255,7 @@ struct FWheeledSnaphotData UChaosWheeledVehicleMovementComponent::GetSnapshot() 
 
 	Params::ChaosWheeledVehicleMovementComponent_GetSnapshot Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetSnapshot"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetSnapshot", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_GetSnapshot, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2286,7 +2286,7 @@ const struct FWheelStatus UChaosWheeledVehicleMovementComponent::GetWheelState(i
 
 	Parms.WheelIndex = WheelIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetWheelState"))
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetWheelState", SDK_PARMS_SIZE(Params::ChaosWheeledVehicleMovementComponent_GetWheelState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2314,7 +2314,7 @@ class AWheeledVehiclePawn* UVehicleAnimationInstance::GetVehicle()
 
 	Params::VehicleAnimationInstance_GetVehicle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "VehicleAnimationInstance", "GetVehicle"))
+	if (InSDKUtils::CanCall(Func, "VehicleAnimationInstance", "GetVehicle", SDK_PARMS_SIZE(Params::VehicleAnimationInstance_GetVehicle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

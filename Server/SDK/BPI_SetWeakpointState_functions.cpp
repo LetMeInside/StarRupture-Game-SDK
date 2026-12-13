@@ -30,7 +30,7 @@ void IBPI_SetWeakpointState_C::SetWeakpointState(bool InIsActive)
 
 	Parms.InIsActive = InIsActive;
 
-	if (InSDKUtils::CanCall(Func, "BPI_SetWeakpointState_C", "SetWeakpointState"))
+	if (InSDKUtils::CanCall(Func, "BPI_SetWeakpointState_C", "SetWeakpointState", SDK_PARMS_SIZE(Params::BPI_SetWeakpointState_C_SetWeakpointState, InIsActive)))
 	{
 		AsUObject()->ProcessEvent(Func, &Parms);
 	}

@@ -32,7 +32,7 @@ void UElRtBrushComponent::SetBrushPriority(int32 InBrushPriority)
 
 	Parms.InBrushPriority = InBrushPriority;
 
-	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "SetBrushPriority"))
+	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "SetBrushPriority", SDK_PARMS_SIZE(Params::ElRtBrushComponent_SetBrushPriority, InBrushPriority)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ int32 UElRtBrushComponent::GetBrushPriority() const
 
 	Params::ElRtBrushComponent_GetBrushPriority Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "GetBrushPriority"))
+	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "GetBrushPriority", SDK_PARMS_SIZE(Params::ElRtBrushComponent_GetBrushPriority, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -82,7 +82,7 @@ void UElRtBrushComponent::UpdateLandscape() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtBrushComponent", "UpdateLandscape");
 
-	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "UpdateLandscape"))
+	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "UpdateLandscape", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UElRtDataTransferComponent::ClientEndTransfer(const struct FIntPoint& Lands
 
 	Parms.LandscapeCompIdx = std::move(LandscapeCompIdx);
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientEndTransfer"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientEndTransfer", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_ClientEndTransfer, LandscapeCompIdx)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -140,7 +140,7 @@ void UElRtDataTransferComponent::ClientNotifyOfAllTransfers(int32 TotalDataSize,
 	Parms.TotalDataSize = TotalDataSize;
 	Parms.TransferCount = TransferCount;
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientNotifyOfAllTransfers"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientNotifyOfAllTransfers", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_ClientNotifyOfAllTransfers, TransferCount)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ void UElRtDataTransferComponent::ClientStartTransfer(const struct FIntPoint& Lan
 	Parms.LandscapeCompIdx = std::move(LandscapeCompIdx);
 	Parms.WeightmapName = std::move(WeightmapName);
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientStartTransfer"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientStartTransfer", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_ClientStartTransfer, WeightmapName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -198,7 +198,7 @@ void UElRtDataTransferComponent::ClientTransferDataChunk(const TArray<uint8>& Da
 
 	Parms.Data = std::move(Data);
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientTransferDataChunk"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientTransferDataChunk", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_ClientTransferDataChunk, Data)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -220,7 +220,7 @@ void UElRtDataTransferComponent::ServerRequestData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtDataTransferComponent", "ServerRequestData");
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerRequestData"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerRequestData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -252,7 +252,7 @@ void UElRtDataTransferComponent::ServerTransferData(const struct FIntPoint& Land
 	Parms.WeightmapName = std::move(WeightmapName);
 	Parms.Data = std::move(Data);
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerTransferData"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerTransferData", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_ServerTransferData, Data)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -274,7 +274,7 @@ void UElRtDataTransferComponent::ServerTransferDataForAllStaticLayerComponents()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtDataTransferComponent", "ServerTransferDataForAllStaticLayerComponents");
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerTransferDataForAllStaticLayerComponents"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerTransferDataForAllStaticLayerComponents", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -300,7 +300,7 @@ int32 UElRtDataTransferComponent::GetRemainingBytesToTransfer() const
 
 	Params::ElRtDataTransferComponent_GetRemainingBytesToTransfer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetRemainingBytesToTransfer"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetRemainingBytesToTransfer", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_GetRemainingBytesToTransfer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -328,7 +328,7 @@ int32 UElRtDataTransferComponent::GetRemainingTransferCount() const
 
 	Params::ElRtDataTransferComponent_GetRemainingTransferCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetRemainingTransferCount"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetRemainingTransferCount", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_GetRemainingTransferCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -356,7 +356,7 @@ int32 UElRtDataTransferComponent::GetTotalBytesToTransfer() const
 
 	Params::ElRtDataTransferComponent_GetTotalBytesToTransfer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTotalBytesToTransfer"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTotalBytesToTransfer", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_GetTotalBytesToTransfer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -384,7 +384,7 @@ int32 UElRtDataTransferComponent::GetTotalTransferCount() const
 
 	Params::ElRtDataTransferComponent_GetTotalTransferCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTotalTransferCount"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTotalTransferCount", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_GetTotalTransferCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -412,7 +412,7 @@ float UElRtDataTransferComponent::GetTransferProgress() const
 
 	Params::ElRtDataTransferComponent_GetTransferProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTransferProgress"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTransferProgress", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_GetTransferProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -440,7 +440,7 @@ bool UElRtDataTransferComponent::IsTransferInProgress() const
 
 	Params::ElRtDataTransferComponent_IsTransferInProgress Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "IsTransferInProgress"))
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "IsTransferInProgress", SDK_PARMS_SIZE(Params::ElRtDataTransferComponent_IsTransferInProgress, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -464,7 +464,7 @@ void UElRtTextureStampBrushComponent::NotifySplineChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtTextureStampBrushComponent", "NotifySplineChanged");
 
-	if (InSDKUtils::CanCall(Func, "ElRtTextureStampBrushComponent", "NotifySplineChanged"))
+	if (InSDKUtils::CanCall(Func, "ElRtTextureStampBrushComponent", "NotifySplineChanged", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -492,7 +492,7 @@ void UElRtTextureStampBrushComponent::SetBrushLandscape(TSoftObjectPtr<class ALa
 
 	Parms.InLandscape = InLandscape;
 
-	if (InSDKUtils::CanCall(Func, "ElRtTextureStampBrushComponent", "SetBrushLandscape"))
+	if (InSDKUtils::CanCall(Func, "ElRtTextureStampBrushComponent", "SetBrushLandscape", SDK_PARMS_SIZE(Params::ElRtTextureStampBrushComponent_SetBrushLandscape, InLandscape)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -520,7 +520,7 @@ void UElRtWorldSubsystem::QueueRender(const struct FBox2D& InWorldUpdateBounds)
 
 	Parms.InWorldUpdateBounds = std::move(InWorldUpdateBounds);
 
-	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "QueueRender"))
+	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "QueueRender", SDK_PARMS_SIZE(Params::ElRtWorldSubsystem_QueueRender, InWorldUpdateBounds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -548,7 +548,7 @@ void UElRtWorldSubsystem::SetDefaultLandscape(class ALandscape* InLandscape)
 
 	Parms.InLandscape = InLandscape;
 
-	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "SetDefaultLandscape"))
+	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "SetDefaultLandscape", SDK_PARMS_SIZE(Params::ElRtWorldSubsystem_SetDefaultLandscape, InLandscape)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -574,7 +574,7 @@ class ALandscape* UElRtWorldSubsystem::GetDefaultLandscape() const
 
 	Params::ElRtWorldSubsystem_GetDefaultLandscape Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "GetDefaultLandscape"))
+	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "GetDefaultLandscape", SDK_PARMS_SIZE(Params::ElRtWorldSubsystem_GetDefaultLandscape, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

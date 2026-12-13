@@ -30,7 +30,7 @@ void ABP_ViewportStencil_C::ExecuteUbergraph_BP_ViewportStencil(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "ExecuteUbergraph_BP_ViewportStencil"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "ExecuteUbergraph_BP_ViewportStencil", SDK_PARMS_SIZE(Params::BP_ViewportStencil_C_ExecuteUbergraph_BP_ViewportStencil, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void ABP_ViewportStencil_C::OnEnviroWaveCanceled(EEnviroWave WaveType, EEnviroWa
 	Parms.WaveStage = WaveStage;
 	Parms.WaveSettings = std::move(WaveSettings);
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveCanceled"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveCanceled", SDK_PARMS_SIZE(Params::BP_ViewportStencil_C_OnEnviroWaveCanceled, WaveSettings)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -78,7 +78,7 @@ void ABP_ViewportStencil_C::OnEnviroWaveFinished(EEnviroWave WaveType, const str
 	Parms.WaveType = WaveType;
 	Parms.WaveSettings = std::move(WaveSettings);
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveFinished"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveFinished", SDK_PARMS_SIZE(Params::BP_ViewportStencil_C_OnEnviroWaveFinished, WaveSettings)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void ABP_ViewportStencil_C::OnEnviroWaveForced(EEnviroWave WaveType, EEnviroWave
 	Parms.WaveSettings = std::move(WaveSettings);
 	Parms.WaveProgress = WaveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveForced"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveForced", SDK_PARMS_SIZE(Params::BP_ViewportStencil_C_OnEnviroWaveForced, WaveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -132,7 +132,7 @@ void ABP_ViewportStencil_C::OnEnviroWaveStarted(EEnviroWave WaveType, EEnviroWav
 	Parms.WaveSettings = std::move(WaveSettings);
 	Parms.WaveProgress = WaveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveStarted", SDK_PARMS_SIZE(Params::BP_ViewportStencil_C_OnEnviroWaveStarted, WaveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -159,7 +159,7 @@ void ABP_ViewportStencil_C::OnEnviroWaveTick(EEnviroWave WaveType, EEnviroWaveSt
 	Parms.WaveSettings = std::move(WaveSettings);
 	Parms.WaveProgress = WaveProgress;
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "OnEnviroWaveTick", SDK_PARMS_SIZE(Params::BP_ViewportStencil_C_OnEnviroWaveTick, WaveProgress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -174,7 +174,7 @@ void ABP_ViewportStencil_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -189,7 +189,7 @@ void ABP_ViewportStencil_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportStencil_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

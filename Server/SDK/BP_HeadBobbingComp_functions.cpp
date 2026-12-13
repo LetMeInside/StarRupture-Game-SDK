@@ -24,7 +24,7 @@ void UBP_HeadBobbingComp_C::ColdWave()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ColdWave", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ColdWave"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ColdWave", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UBP_HeadBobbingComp_C::Crouch_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Crouch_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Crouch_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Crouch_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void UBP_HeadBobbingComp_C::Dash()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Dash", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Dash"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Dash", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void UBP_HeadBobbingComp_C::DoubleJump_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoubleJump_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "DoubleJump_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "DoubleJump_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void UBP_HeadBobbingComp_C::ExecuteUbergraph_BP_HeadBobbingComp(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ExecuteUbergraph_BP_HeadBobbingComp"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ExecuteUbergraph_BP_HeadBobbingComp", SDK_PARMS_SIZE(Params::BP_HeadBobbingComp_C_ExecuteUbergraph_BP_HeadBobbingComp, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void UBP_HeadBobbingComp_C::HeatWave()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HeatWave", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "HeatWave"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "HeatWave", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void UBP_HeadBobbingComp_C::HitReaction()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HitReaction", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "HitReaction"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "HitReaction", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void UBP_HeadBobbingComp_C::Idle_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Idle_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Idle_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Idle_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -150,7 +150,7 @@ void UBP_HeadBobbingComp_C::Jump_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Jump_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Jump_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Jump_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -165,7 +165,7 @@ void UBP_HeadBobbingComp_C::Landed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Landed", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Landed"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Landed", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -186,7 +186,7 @@ void UBP_HeadBobbingComp_C::ManageCameraShake(class UClass* Add_CS)
 
 	Parms.Add_CS = Add_CS;
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ManageCameraShake"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ManageCameraShake", SDK_PARMS_SIZE(Params::BP_HeadBobbingComp_C_ManageCameraShake, Add_CS)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -201,7 +201,7 @@ void UBP_HeadBobbingComp_C::PushBack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PushBack", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "PushBack"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "PushBack", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -216,7 +216,7 @@ void UBP_HeadBobbingComp_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -231,7 +231,7 @@ void UBP_HeadBobbingComp_C::ResetIdle_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetIdle_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ResetIdle_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "ResetIdle_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -246,7 +246,7 @@ void UBP_HeadBobbingComp_C::Run_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Run_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Run_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Run_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -261,7 +261,7 @@ void UBP_HeadBobbingComp_C::Shoot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Shoot", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Shoot"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Shoot", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -276,7 +276,7 @@ void UBP_HeadBobbingComp_C::StartIdle_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartIdle_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "StartIdle_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "StartIdle_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -291,7 +291,7 @@ void UBP_HeadBobbingComp_C::SwitchCameraState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchCameraState", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "SwitchCameraState"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "SwitchCameraState", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -306,7 +306,7 @@ void UBP_HeadBobbingComp_C::Walk_CS()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Walk_CS", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Walk_CS"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Walk_CS", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -321,7 +321,7 @@ void UBP_HeadBobbingComp_C::Zipline()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Zipline", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Zipline"))
+	if (InSDKUtils::CanCall(Func, "BP_HeadBobbingComp_C", "Zipline", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

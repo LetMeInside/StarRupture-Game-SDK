@@ -43,7 +43,7 @@ class UCrAiActionModifyMeleeT3AnimData* UCrAiActionModifyMeleeT3AnimData::Create
 	Parms.NewIsUpCover = NewIsUpCover;
 	Parms.NewIsInSlowRotationRange = NewIsInSlowRotationRange;
 
-	if (InSDKUtils::CanCall(Func, "CrAiActionModifyMeleeT3AnimData", "Create_CrAiActionModifyMeleeT3AnimData"))
+	if (InSDKUtils::CanCall(Func, "CrAiActionModifyMeleeT3AnimData", "Create_CrAiActionModifyMeleeT3AnimData", SDK_PARMS_SIZE(Params::CrAiActionModifyMeleeT3AnimData_Create_CrAiActionModifyMeleeT3AnimData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -71,7 +71,7 @@ void ICrAiMeleeT3::CacheLongAoePoints(const TArray<struct FVector>& Points)
 
 	Parms.Points = std::move(Points);
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "CacheLongAoePoints"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "CacheLongAoePoints", SDK_PARMS_SIZE(Params::CrAiMeleeT3_CacheLongAoePoints, Points)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ TArray<struct FVector> ICrAiMeleeT3::GetCachedLongAoePoints()
 
 	Params::CrAiMeleeT3_GetCachedLongAoePoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "GetCachedLongAoePoints"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "GetCachedLongAoePoints", SDK_PARMS_SIZE(Params::CrAiMeleeT3_GetCachedLongAoePoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -123,7 +123,7 @@ void ICrAiMeleeT3::SetHasAggroTarget(bool bNewHasAggroTarget)
 
 	Parms.bNewHasAggroTarget = bNewHasAggroTarget;
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetHasAggroTarget"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetHasAggroTarget", SDK_PARMS_SIZE(Params::CrAiMeleeT3_SetHasAggroTarget, bNewHasAggroTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -149,7 +149,7 @@ void ICrAiMeleeT3::SetIsCoverActive(bool bNewIsCoverActive)
 
 	Parms.bNewIsCoverActive = bNewIsCoverActive;
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsCoverActive"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsCoverActive", SDK_PARMS_SIZE(Params::CrAiMeleeT3_SetIsCoverActive, bNewIsCoverActive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ void ICrAiMeleeT3::SetIsInSlowRotationRange(bool bNewIsInSlowRotationRange)
 
 	Parms.bNewIsInSlowRotationRange = bNewIsInSlowRotationRange;
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsInSlowRotationRange"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsInSlowRotationRange", SDK_PARMS_SIZE(Params::CrAiMeleeT3_SetIsInSlowRotationRange, bNewIsInSlowRotationRange)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -201,7 +201,7 @@ void ICrAiMeleeT3::SetIsUpCover(bool bNewIsUpCover)
 
 	Parms.bNewIsUpCover = bNewIsUpCover;
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsUpCover"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsUpCover", SDK_PARMS_SIZE(Params::CrAiMeleeT3_SetIsUpCover, bNewIsUpCover)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -221,7 +221,7 @@ void ICrAiMeleeT3::ShowLongAoeAttackEffect()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ShowLongAoeAttackEffect", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "ShowLongAoeAttackEffect"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "ShowLongAoeAttackEffect", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -241,7 +241,7 @@ void ICrAiMeleeT3::UpdateAnimState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateAnimState", FnName));
 
-	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "UpdateAnimState"))
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "UpdateAnimState", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -269,7 +269,7 @@ void ACrMeleeT3MoveTargetActor::LockOnTargetForDuration(float Duration)
 
 	Parms.Duration = Duration;
 
-	if (InSDKUtils::CanCall(Func, "CrMeleeT3MoveTargetActor", "LockOnTargetForDuration"))
+	if (InSDKUtils::CanCall(Func, "CrMeleeT3MoveTargetActor", "LockOnTargetForDuration", SDK_PARMS_SIZE(Params::CrMeleeT3MoveTargetActor_LockOnTargetForDuration, Duration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

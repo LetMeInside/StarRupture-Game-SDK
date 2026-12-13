@@ -30,7 +30,7 @@ void ABP_Ranged_Tier2_PooledProjectilePiece_C::AddInstantHeatToCharacter(class A
 
 	Parms.InCharacter = InCharacter;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "AddInstantHeatToCharacter"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "AddInstantHeatToCharacter", SDK_PARMS_SIZE(Params::BP_Ranged_Tier2_PooledProjectilePiece_C_AddInstantHeatToCharacter, InCharacter)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Ranged_Tier2_PooledProjectilePiece_C::ExecuteUbergraph_BP_Ranged_Tier2_
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "ExecuteUbergraph_BP_Ranged_Tier2_PooledProjectilePiece"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "ExecuteUbergraph_BP_Ranged_Tier2_PooledProjectilePiece", SDK_PARMS_SIZE(Params::BP_Ranged_Tier2_PooledProjectilePiece_C_ExecuteUbergraph_BP_Ranged_Tier2_PooledProjectilePiece, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Ranged_Tier2_PooledProjectilePiece_C::OnHit(const struct FHitResult& Hi
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "OnHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "OnHit", SDK_PARMS_SIZE(Params::BP_Ranged_Tier2_PooledProjectilePiece_C_OnHit, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_Ranged_Tier2_PooledProjectilePiece_C::OnProjectileShot(const struct FCr
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "OnProjectileShot"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectilePiece_C", "OnProjectileShot", SDK_PARMS_SIZE(Params::BP_Ranged_Tier2_PooledProjectilePiece_C_OnProjectileShot, InProjectileParameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

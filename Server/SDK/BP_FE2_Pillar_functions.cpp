@@ -30,7 +30,7 @@ void ABP_FE2_Pillar_C::ExecuteUbergraph_BP_FE2_Pillar(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "ExecuteUbergraph_BP_FE2_Pillar"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "ExecuteUbergraph_BP_FE2_Pillar", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_ExecuteUbergraph_BP_FE2_Pillar, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_FE2_Pillar_C::SetLightError()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightError", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SetLightError"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SetLightError", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_FE2_Pillar_C::SetLightON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLightON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SetLightON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SetLightON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_FE2_Pillar_C::FixedFuel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FixedFuel", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "FixedFuel"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "FixedFuel", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_FE2_Pillar_C::FuelError()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FuelError", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "FuelError"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "FuelError", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_FE2_Pillar_C::OpenPillar()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OpenPillar", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OpenPillar"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OpenPillar", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_FE2_Pillar_C::SlideDown()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SlideDown", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SlideDown"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SlideDown", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -135,7 +135,7 @@ void ABP_FE2_Pillar_C::SlideUp()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SlideUp", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SlideUp"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SlideUp", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -156,7 +156,7 @@ void ABP_FE2_Pillar_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -177,7 +177,7 @@ void ABP_FE2_Pillar_C::OnStateChanged(ECrAntennaState NewState)
 
 	Parms.NewState = NewState;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnStateChanged", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_OnStateChanged, NewState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -192,7 +192,7 @@ void ABP_FE2_Pillar_C::OnActivatedFromLoad()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivatedFromLoad", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnActivatedFromLoad"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnActivatedFromLoad", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -207,7 +207,7 @@ void ABP_FE2_Pillar_C::OnInfectionTaken()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInfectionTaken", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnInfectionTaken"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnInfectionTaken", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -230,7 +230,7 @@ void ABP_FE2_Pillar_C::SetUI(ECrAntennaState InState, const struct FLinearColor&
 	Parms.InState = InState;
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SetUI"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "SetUI", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_SetUI, InColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -245,7 +245,7 @@ void ABP_FE2_Pillar_C::StopLoopSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopLoopSound", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "StopLoopSound"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "StopLoopSound", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -266,7 +266,7 @@ void ABP_FE2_Pillar_C::OnChargingProgressUpdate(float Progress)
 
 	Parms.Progress = Progress;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnChargingProgressUpdate"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnChargingProgressUpdate", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_OnChargingProgressUpdate, Progress)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -281,7 +281,7 @@ void ABP_FE2_Pillar_C::OnActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnActivated"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "OnActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -296,7 +296,7 @@ void ABP_FE2_Pillar_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -311,7 +311,7 @@ void ABP_FE2_Pillar_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -326,7 +326,7 @@ void ABP_FE2_Pillar_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -341,7 +341,7 @@ void ABP_FE2_Pillar_C::Finalization_progress__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finalization_progress__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Finalization_progress__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Finalization_progress__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -356,7 +356,7 @@ void ABP_FE2_Pillar_C::Finalization_progress__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finalization_progress__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Finalization_progress__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Finalization_progress__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -371,7 +371,7 @@ void ABP_FE2_Pillar_C::Activation_progress__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activation_progress__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Activation_progress__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Activation_progress__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -386,7 +386,7 @@ void ABP_FE2_Pillar_C::Activation_progress__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activation_progress__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Activation_progress__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Activation_progress__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -405,7 +405,7 @@ bool ABP_FE2_Pillar_C::PlayInteractionSuccessfulSound()
 
 	Params::BP_FE2_Pillar_C_PlayInteractionSuccessfulSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "PlayInteractionSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "PlayInteractionSuccessfulSound", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_PlayInteractionSuccessfulSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -426,7 +426,7 @@ bool ABP_FE2_Pillar_C::PlayInteractionUnSuccessfulSound()
 
 	Params::BP_FE2_Pillar_C_PlayInteractionUnSuccessfulSound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "PlayInteractionUnSuccessfulSound"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "PlayInteractionUnSuccessfulSound", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_PlayInteractionUnSuccessfulSound, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -451,7 +451,7 @@ void ABP_FE2_Pillar_C::Set_Display_State(ECrAntennaState AntennaState, const str
 	Parms.AntennaState = AntennaState;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Set_Display_State"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillar_C", "Set_Display_State", SDK_PARMS_SIZE(Params::BP_FE2_Pillar_C_Set_Display_State, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

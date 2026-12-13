@@ -34,7 +34,7 @@ void ATemplateSequenceActor::SetBinding(class AActor* Actor, bool bOverridesDefa
 	Parms.Actor = Actor;
 	Parms.bOverridesDefault = bOverridesDefault;
 
-	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "SetBinding"))
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "SetBinding", SDK_PARMS_SIZE(Params::TemplateSequenceActor_SetBinding, bOverridesDefault)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void ATemplateSequenceActor::SetSequence(class UTemplateSequence* InSequence)
 
 	Parms.InSequence = InSequence;
 
-	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "SetSequence"))
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "SetSequence", SDK_PARMS_SIZE(Params::TemplateSequenceActor_SetSequence, InSequence)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ class UTemplateSequence* ATemplateSequenceActor::GetSequence() const
 
 	Params::TemplateSequenceActor_GetSequence Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "GetSequence"))
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "GetSequence", SDK_PARMS_SIZE(Params::TemplateSequenceActor_GetSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ class UTemplateSequencePlayer* ATemplateSequenceActor::GetSequencePlayer() const
 
 	Params::TemplateSequenceActor_GetSequencePlayer Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "GetSequencePlayer"))
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "GetSequencePlayer", SDK_PARMS_SIZE(Params::TemplateSequenceActor_GetSequencePlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ class UTemplateSequence* ATemplateSequenceActor::LoadSequence() const
 
 	Params::TemplateSequenceActor_LoadSequence Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "LoadSequence"))
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "LoadSequence", SDK_PARMS_SIZE(Params::TemplateSequenceActor_LoadSequence, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -180,7 +180,7 @@ class UTemplateSequencePlayer* UTemplateSequencePlayer::CreateTemplateSequencePl
 	Parms.TemplateSequence = TemplateSequence;
 	Parms.Settings = std::move(Settings);
 
-	if (InSDKUtils::CanCall(Func, "TemplateSequencePlayer", "CreateTemplateSequencePlayer"))
+	if (InSDKUtils::CanCall(Func, "TemplateSequencePlayer", "CreateTemplateSequencePlayer", SDK_PARMS_SIZE(Params::TemplateSequencePlayer_CreateTemplateSequencePlayer, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -214,7 +214,7 @@ struct FMinimalViewInfo USequenceCameraShakeTestUtil::GetCameraCachePOV(class AP
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetCameraCachePOV"))
+	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetCameraCachePOV", SDK_PARMS_SIZE(Params::SequenceCameraShakeTestUtil_GetCameraCachePOV, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -245,7 +245,7 @@ struct FMinimalViewInfo USequenceCameraShakeTestUtil::GetLastFrameCameraCachePOV
 
 	Parms.PlayerController = PlayerController;
 
-	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetLastFrameCameraCachePOV"))
+	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetLastFrameCameraCachePOV", SDK_PARMS_SIZE(Params::SequenceCameraShakeTestUtil_GetLastFrameCameraCachePOV, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -280,7 +280,7 @@ bool USequenceCameraShakeTestUtil::GetPostProcessBlendCache(class APlayerControl
 	Parms.PlayerController = PlayerController;
 	Parms.PPIndex = PPIndex;
 
-	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetPostProcessBlendCache"))
+	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetPostProcessBlendCache", SDK_PARMS_SIZE(Params::SequenceCameraShakeTestUtil_GetPostProcessBlendCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

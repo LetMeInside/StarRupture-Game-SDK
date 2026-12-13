@@ -30,7 +30,7 @@ void UBTTask_Animal_Crab_SetTentaclesState_C::ExecuteUbergraph_BTTask_Animal_Cra
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_SetTentaclesState_C", "ExecuteUbergraph_BTTask_Animal_Crab_SetTentaclesState"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_SetTentaclesState_C", "ExecuteUbergraph_BTTask_Animal_Crab_SetTentaclesState", SDK_PARMS_SIZE(Params::BTTask_Animal_Crab_SetTentaclesState_C_ExecuteUbergraph_BTTask_Animal_Crab_SetTentaclesState, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Animal_Crab_SetTentaclesState_C::ReceiveExecuteAI(class AAIControll
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_SetTentaclesState_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_SetTentaclesState_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Animal_Crab_SetTentaclesState_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

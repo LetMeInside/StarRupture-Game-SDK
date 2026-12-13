@@ -30,7 +30,7 @@ void ABP_WeaponActor_C::ExecuteUbergraph_BP_WeaponActor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "ExecuteUbergraph_BP_WeaponActor"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "ExecuteUbergraph_BP_WeaponActor", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_ExecuteUbergraph_BP_WeaponActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -49,7 +49,7 @@ struct FTransform ABP_WeaponActor_C::GetAimSocketTransformForADS()
 
 	Params::BP_WeaponActor_C_GetAimSocketTransformForADS Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetAimSocketTransformForADS"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetAimSocketTransformForADS", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_GetAimSocketTransformForADS, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ int32 ABP_WeaponActor_C::GetAmmoCount()
 
 	Params::BP_WeaponActor_C_GetAmmoCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetAmmoCount"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetAmmoCount", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_GetAmmoCount, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -95,7 +95,7 @@ bool ABP_WeaponActor_C::GetLeftHandIKSocketTransform(class FName SocketName, str
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetLeftHandIKSocketTransform"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetLeftHandIKSocketTransform", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_GetLeftHandIKSocketTransform, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -119,7 +119,7 @@ int32 ABP_WeaponActor_C::GetMagAmmoCount()
 
 	Params::BP_WeaponActor_C_GetMagAmmoCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetMagAmmoCount"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetMagAmmoCount", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_GetMagAmmoCount, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -140,7 +140,7 @@ int32 ABP_WeaponActor_C::GetMagMaxAmmoCount()
 
 	Params::BP_WeaponActor_C_GetMagMaxAmmoCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetMagMaxAmmoCount"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetMagMaxAmmoCount", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_GetMagMaxAmmoCount, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -161,7 +161,7 @@ void ABP_WeaponActor_C::HasAmmo(bool* Result)
 
 	Params::BP_WeaponActor_C_HasAmmo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "HasAmmo"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "HasAmmo", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_HasAmmo, Result)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -179,7 +179,7 @@ void ABP_WeaponActor_C::OnBPWeaponPostEquip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPostEquip", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "OnBPWeaponPostEquip"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "OnBPWeaponPostEquip", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -194,7 +194,7 @@ void ABP_WeaponActor_C::OnBPWeaponPreUnequip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPreUnequip", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "OnBPWeaponPreUnequip"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "OnBPWeaponPreUnequip", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -213,7 +213,7 @@ bool ABP_WeaponActor_C::UpdateWeaponVisualsForMods()
 
 	Params::BP_WeaponActor_C_UpdateWeaponVisualsForMods Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "UpdateWeaponVisualsForMods"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "UpdateWeaponVisualsForMods", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_UpdateWeaponVisualsForMods, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -230,7 +230,7 @@ void ABP_WeaponActor_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -249,7 +249,7 @@ void ABP_WeaponActor_C::GetRateOfFireInSeconds(double* ROFInSeconds) const
 
 	Params::BP_WeaponActor_C_GetRateOfFireInSeconds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetRateOfFireInSeconds"))
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetRateOfFireInSeconds", SDK_PARMS_SIZE(Params::BP_WeaponActor_C_GetRateOfFireInSeconds, ROFInSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

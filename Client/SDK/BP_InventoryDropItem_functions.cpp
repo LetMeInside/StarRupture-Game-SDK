@@ -28,7 +28,7 @@ void ABP_InventoryDropItem_C::CanPlaySound(bool* bRet)
 
 	Params::BP_InventoryDropItem_C_CanPlaySound Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "CanPlaySound"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "CanPlaySound", SDK_PARMS_SIZE(Params::BP_InventoryDropItem_C_CanPlaySound, bRet)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -52,7 +52,7 @@ void ABP_InventoryDropItem_C::ExecuteUbergraph_BP_InventoryDropItem(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ExecuteUbergraph_BP_InventoryDropItem"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ExecuteUbergraph_BP_InventoryDropItem", SDK_PARMS_SIZE(Params::BP_InventoryDropItem_C_ExecuteUbergraph_BP_InventoryDropItem, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void ABP_InventoryDropItem_C::InitItemTextureInDynamicMaterial()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitItemTextureInDynamicMaterial", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "InitItemTextureInDynamicMaterial"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "InitItemTextureInDynamicMaterial", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -82,7 +82,7 @@ void ABP_InventoryDropItem_C::OnItemAddedToStorage()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemAddedToStorage", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "OnItemAddedToStorage"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "OnItemAddedToStorage", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -101,7 +101,7 @@ bool ABP_InventoryDropItem_C::OnStorageEmptied()
 
 	Params::BP_InventoryDropItem_C_OnStorageEmptied Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "OnStorageEmptied"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "OnStorageEmptied", SDK_PARMS_SIZE(Params::BP_InventoryDropItem_C_OnStorageEmptied, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -118,7 +118,7 @@ void ABP_InventoryDropItem_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -139,7 +139,7 @@ void ABP_InventoryDropItem_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ReceiveEndPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ReceiveEndPlay", SDK_PARMS_SIZE(Params::BP_InventoryDropItem_C_ReceiveEndPlay, EndPlayReason)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

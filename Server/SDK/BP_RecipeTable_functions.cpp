@@ -24,7 +24,7 @@ void ABP_RecipeTable_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_RecipeTable_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_RecipeTable_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_RecipeTable_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_RecipeTable_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_RecipeTable_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_RecipeTable_C_OnUIOpened, bOpened_OnUIOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_RecipeTable_C::ExecuteUbergraph_BP_RecipeTable(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_RecipeTable_C", "ExecuteUbergraph_BP_RecipeTable"))
+	if (InSDKUtils::CanCall(Func, "BP_RecipeTable_C", "ExecuteUbergraph_BP_RecipeTable", SDK_PARMS_SIZE(Params::BP_RecipeTable_C_ExecuteUbergraph_BP_RecipeTable, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

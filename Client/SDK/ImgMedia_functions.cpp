@@ -32,7 +32,7 @@ void UImgMediaSource::AddTargetObject(class AActor* InActor)
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "AddTargetObject"))
+	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "AddTargetObject", SDK_PARMS_SIZE(Params::ImgMediaSource_AddTargetObject, InActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UImgMediaSource::RemoveTargetObject(class AActor* InActor)
 
 	Parms.InActor = InActor;
 
-	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "RemoveTargetObject"))
+	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "RemoveTargetObject", SDK_PARMS_SIZE(Params::ImgMediaSource_RemoveTargetObject, InActor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UImgMediaSource::SetSequencePath(const class FString& Path)
 
 	Parms.Path = std::move(Path);
 
-	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "SetSequencePath"))
+	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "SetSequencePath", SDK_PARMS_SIZE(Params::ImgMediaSource_SetSequencePath, Path)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ void UImgMediaSource::SetTokenizedSequencePath(const class FString& Path)
 
 	Parms.Path = std::move(Path);
 
-	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "SetTokenizedSequencePath"))
+	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "SetTokenizedSequencePath", SDK_PARMS_SIZE(Params::ImgMediaSource_SetTokenizedSequencePath, Path)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -142,7 +142,7 @@ void UImgMediaSource::GetProxies(TArray<class FString>* OutProxies) const
 
 	Params::ImgMediaSource_GetProxies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "GetProxies"))
+	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "GetProxies", SDK_PARMS_SIZE(Params::ImgMediaSource_GetProxies, OutProxies)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -171,7 +171,7 @@ const class FString UImgMediaSource::GetSequencePath() const
 
 	Params::ImgMediaSource_GetSequencePath Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "GetSequencePath"))
+	if (InSDKUtils::CanCall(Func, "ImgMediaSource", "GetSequencePath", SDK_PARMS_SIZE(Params::ImgMediaSource_GetSequencePath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

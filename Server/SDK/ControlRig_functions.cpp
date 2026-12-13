@@ -32,7 +32,7 @@ void UControlRigShapeLibraryLink::SetShapeLibrary(TSoftObjectPtr<class UControlR
 
 	Parms.InShapeLibrary = InShapeLibrary;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeLibraryLink", "SetShapeLibrary"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeLibraryLink", "SetShapeLibrary", SDK_PARMS_SIZE(Params::ControlRigShapeLibraryLink_SetShapeLibrary, InShapeLibrary)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ TSoftObjectPtr<class UControlRigShapeLibrary> UControlRigShapeLibraryLink::GetSh
 
 	Params::ControlRigShapeLibraryLink_GetShapeLibrary Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeLibraryLink", "GetShapeLibrary"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeLibraryLink", "GetShapeLibrary", SDK_PARMS_SIZE(Params::ControlRigShapeLibraryLink_GetShapeLibrary, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -91,7 +91,7 @@ TArray<class UControlRig*> UControlRig::FindControlRigs(class UObject* Outer_0, 
 	Parms.Outer_0 = Outer_0;
 	Parms.OptionalClass = OptionalClass;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "FindControlRigs"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "FindControlRigs", SDK_PARMS_SIZE(Params::ControlRig_FindControlRigs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ bool UControlRig::ClearControlSelection(bool bSetupUndo)
 
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "ClearControlSelection"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "ClearControlSelection", SDK_PARMS_SIZE(Params::ControlRig_ClearControlSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -150,7 +150,7 @@ class URigHierarchy* UControlRig::GetHierarchy()
 
 	Params::ControlRig_GetHierarchy Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "GetHierarchy"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "GetHierarchy", SDK_PARMS_SIZE(Params::ControlRig_GetHierarchy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -174,7 +174,7 @@ void UControlRig::RequestConstruction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ControlRig", "RequestConstruction");
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "RequestConstruction"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "RequestConstruction", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -206,7 +206,7 @@ void UControlRig::SelectControl(const class FName& InControlName, bool bSelect, 
 	Parms.bSelect = bSelect;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "SelectControl"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "SelectControl", SDK_PARMS_SIZE(Params::ControlRig_SelectControl, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -234,7 +234,7 @@ void UControlRig::SetInteractionRig(class UControlRig* InInteractionRig)
 
 	Parms.InInteractionRig = InInteractionRig;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "SetInteractionRig"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "SetInteractionRig", SDK_PARMS_SIZE(Params::ControlRig_SetInteractionRig, InInteractionRig)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -262,7 +262,7 @@ void UControlRig::SetInteractionRigClass(TSubclassOf<class UControlRig> InIntera
 
 	Parms.InInteractionRigClass = InInteractionRigClass;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "SetInteractionRigClass"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "SetInteractionRigClass", SDK_PARMS_SIZE(Params::ControlRig_SetInteractionRigClass, InInteractionRigClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -291,7 +291,7 @@ class UTransformableControlHandle* UControlRig::CreateTransformableControlHandle
 
 	Parms.ControlName = ControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "CreateTransformableControlHandle"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "CreateTransformableControlHandle", SDK_PARMS_SIZE(Params::ControlRig_CreateTransformableControlHandle, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -319,7 +319,7 @@ TArray<class FName> UControlRig::CurrentControlSelection() const
 
 	Params::ControlRig_CurrentControlSelection Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "CurrentControlSelection"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "CurrentControlSelection", SDK_PARMS_SIZE(Params::ControlRig_CurrentControlSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -347,7 +347,7 @@ class AActor* UControlRig::GetHostingActor() const
 
 	Params::ControlRig_GetHostingActor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "GetHostingActor"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "GetHostingActor", SDK_PARMS_SIZE(Params::ControlRig_GetHostingActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -375,7 +375,7 @@ class UControlRig* UControlRig::GetInteractionRig() const
 
 	Params::ControlRig_GetInteractionRig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "GetInteractionRig"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "GetInteractionRig", SDK_PARMS_SIZE(Params::ControlRig_GetInteractionRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -403,7 +403,7 @@ TSubclassOf<class UControlRig> UControlRig::GetInteractionRigClass() const
 
 	Params::ControlRig_GetInteractionRigClass Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "GetInteractionRigClass"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "GetInteractionRigClass", SDK_PARMS_SIZE(Params::ControlRig_GetInteractionRigClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -434,7 +434,7 @@ bool UControlRig::IsControlSelected(const class FName& InControlName) const
 
 	Parms.InControlName = InControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "IsControlSelected"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "IsControlSelected", SDK_PARMS_SIZE(Params::ControlRig_IsControlSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -462,7 +462,7 @@ bool UControlRig::SupportsBackwardsSolve() const
 
 	Params::ControlRig_SupportsBackwardsSolve Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRig", "SupportsBackwardsSolve"))
+	if (InSDKUtils::CanCall(Func, "ControlRig", "SupportsBackwardsSolve", SDK_PARMS_SIZE(Params::ControlRig_SupportsBackwardsSolve, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -493,7 +493,7 @@ TArray<class FName> UModularRig::ExecuteEventOnAllModules(class FName InEvent)
 
 	Parms.InEvent = InEvent;
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "ExecuteEventOnAllModules"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "ExecuteEventOnAllModules", SDK_PARMS_SIZE(Params::ModularRig_ExecuteEventOnAllModules, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -526,7 +526,7 @@ bool UModularRig::ExecuteEventOnModuleByNameForBP(class FName InEvent, class FNa
 	Parms.InEvent = InEvent;
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "ExecuteEventOnModuleByNameForBP"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "ExecuteEventOnModuleByNameForBP", SDK_PARMS_SIZE(Params::ModularRig_ExecuteEventOnModuleByNameForBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -559,7 +559,7 @@ bool UModularRig::ExecuteEventOnModuleForBP(class FName InEvent, const class FSt
 	Parms.InEvent = InEvent;
 	Parms.InModulePath = std::move(InModulePath);
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "ExecuteEventOnModuleForBP"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "ExecuteEventOnModuleForBP", SDK_PARMS_SIZE(Params::ModularRig_ExecuteEventOnModuleForBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -590,7 +590,7 @@ class UControlRig* UModularRig::GetModuleRig(const class FString& InModulePath)
 
 	Parms.InModulePath = std::move(InModulePath);
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModuleRig"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModuleRig", SDK_PARMS_SIZE(Params::ModularRig_GetModuleRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -621,7 +621,7 @@ class UControlRig* UModularRig::GetModuleRigByName(class FName InModuleName)
 
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModuleRigByName"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModuleRigByName", SDK_PARMS_SIZE(Params::ModularRig_GetModuleRigByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -649,7 +649,7 @@ TArray<class FName> UModularRig::GetEventsForAllModules() const
 
 	Params::ModularRig_GetEventsForAllModules Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetEventsForAllModules"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetEventsForAllModules", SDK_PARMS_SIZE(Params::ModularRig_GetEventsForAllModules, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -680,7 +680,7 @@ TArray<class FName> UModularRig::GetEventsForModule(const class FString& InModul
 
 	Parms.InModulePath = std::move(InModulePath);
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetEventsForModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetEventsForModule", SDK_PARMS_SIZE(Params::ModularRig_GetEventsForModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -711,7 +711,7 @@ TArray<class FName> UModularRig::GetEventsForModuleByName(class FName InModuleNa
 
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetEventsForModuleByName"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetEventsForModuleByName", SDK_PARMS_SIZE(Params::ModularRig_GetEventsForModuleByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -739,7 +739,7 @@ TArray<class FName> UModularRig::GetModuleNames() const
 
 	Params::ModularRig_GetModuleNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModuleNames"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModuleNames", SDK_PARMS_SIZE(Params::ModularRig_GetModuleNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -767,7 +767,7 @@ TArray<class FString> UModularRig::GetModulePaths() const
 
 	Params::ModularRig_GetModulePaths Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModulePaths"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetModulePaths", SDK_PARMS_SIZE(Params::ModularRig_GetModulePaths, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -798,7 +798,7 @@ class FName UModularRig::GetParentModuleNameForBP(class FName InModuleName) cons
 
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetParentModuleNameForBP"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetParentModuleNameForBP", SDK_PARMS_SIZE(Params::ModularRig_GetParentModuleNameForBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -829,7 +829,7 @@ class FString UModularRig::GetParentPathForBP(const class FString& InModulePath)
 
 	Parms.InModulePath = std::move(InModulePath);
 
-	if (InSDKUtils::CanCall(Func, "ModularRig", "GetParentPathForBP"))
+	if (InSDKUtils::CanCall(Func, "ModularRig", "GetParentPathForBP", SDK_PARMS_SIZE(Params::ModularRig_GetParentPathForBP, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -860,7 +860,7 @@ struct FEulerTransform URigHierarchy::GetEulerTransformFromControlValue(const st
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetEulerTransformFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetEulerTransformFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetEulerTransformFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -891,7 +891,7 @@ float URigHierarchy::GetFloatFromControlValue(const struct FRigControlValue& InV
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFloatFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFloatFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetFloatFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -922,7 +922,7 @@ int32 URigHierarchy::GetIntFromControlValue(const struct FRigControlValue& InVal
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetIntFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetIntFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetIntFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -953,7 +953,7 @@ struct FRotator URigHierarchy::GetRotatorFromControlValue(const struct FRigContr
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRotatorFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRotatorFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetRotatorFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -984,7 +984,7 @@ struct FTransform URigHierarchy::GetTransformFromControlValue(const struct FRigC
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetTransformFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1015,7 +1015,7 @@ struct FTransformNoScale URigHierarchy::GetTransformNoScaleFromControlValue(cons
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformNoScaleFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformNoScaleFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetTransformNoScaleFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1046,7 +1046,7 @@ struct FVector2D URigHierarchy::GetVector2DFromControlValue(const struct FRigCon
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVector2DFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVector2DFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetVector2DFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1077,7 +1077,7 @@ struct FVector URigHierarchy::GetVectorFromControlValue(const struct FRigControl
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVectorFromControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVectorFromControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetVectorFromControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1108,7 +1108,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromBool(bool InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromBool"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromBool", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1139,7 +1139,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromEulerTransform(const 
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromEulerTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromEulerTransform", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromEulerTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1170,7 +1170,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromFloat(float InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromFloat"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromFloat", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1201,7 +1201,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromInt(int32 InValue)
 
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromInt"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromInt", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1232,7 +1232,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromRotator(const struct 
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromRotator"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromRotator", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1263,7 +1263,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromTransform(const struc
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromTransform", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1294,7 +1294,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromTransformNoScale(cons
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromTransformNoScale"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromTransformNoScale", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromTransformNoScale, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1325,7 +1325,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromVector(const struct F
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromVector"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromVector", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1356,7 +1356,7 @@ struct FRigControlValue URigHierarchy::MakeControlValueFromVector2D(const struct
 
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromVector2D"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "MakeControlValueFromVector2D", SDK_PARMS_SIZE(Params::RigHierarchy_MakeControlValueFromVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1386,7 +1386,7 @@ void URigHierarchy::CopyHierarchy(class URigHierarchy* InHierarchy)
 
 	Parms.InHierarchy = InHierarchy;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "CopyHierarchy"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "CopyHierarchy", SDK_PARMS_SIZE(Params::RigHierarchy_CopyHierarchy, InHierarchy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1422,7 +1422,7 @@ void URigHierarchy::CopyPose(class URigHierarchy* InHierarchy, bool bCurrent, bo
 	Parms.bWeights = bWeights;
 	Parms.bMatchPoseInGlobalIfNeeded = bMatchPoseInGlobalIfNeeded;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "CopyPose"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "CopyPose", SDK_PARMS_SIZE(Params::RigHierarchy_CopyPose, bMatchPoseInGlobalIfNeeded)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1451,7 +1451,7 @@ class URigHierarchyController* URigHierarchy::GetController(bool bCreateIfNeeded
 
 	Parms.bCreateIfNeeded = bCreateIfNeeded;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetController"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetController", SDK_PARMS_SIZE(Params::RigHierarchy_GetController, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1482,7 +1482,7 @@ class UModularRigRuleManager* URigHierarchy::GetRuleManager(bool bCreateIfNeeded
 
 	Parms.bCreateIfNeeded = bCreateIfNeeded;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRuleManager"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRuleManager", SDK_PARMS_SIZE(Params::RigHierarchy_GetRuleManager, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1513,7 +1513,7 @@ bool URigHierarchy::RemoveAllMetadata(const struct FRigElementKey& InItem)
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RemoveAllMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RemoveAllMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_RemoveAllMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1546,7 +1546,7 @@ bool URigHierarchy::RemoveMetadata(const struct FRigElementKey& InItem, class FN
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RemoveMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RemoveMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_RemoveMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1570,7 +1570,7 @@ void URigHierarchy::Reset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RigHierarchy", "Reset");
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "Reset"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "Reset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1592,7 +1592,7 @@ void URigHierarchy::ResetCurveValues()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RigHierarchy", "ResetCurveValues");
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "ResetCurveValues"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "ResetCurveValues", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1620,7 +1620,7 @@ void URigHierarchy::ResetPoseToInitial(ERigElementType InTypeFilter)
 
 	Parms.InTypeFilter = InTypeFilter;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "ResetPoseToInitial"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "ResetPoseToInitial", SDK_PARMS_SIZE(Params::RigHierarchy_ResetPoseToInitial, InTypeFilter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1642,7 +1642,7 @@ void URigHierarchy::ResetToDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RigHierarchy", "ResetToDefault");
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "ResetToDefault"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "ResetToDefault", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1673,7 +1673,7 @@ TArray<struct FRigElementKey> URigHierarchy::RestoreConnectorsFromStates(const T
 	Parms.InStates = std::move(InStates);
 	Parms.bSetupUndoRedo = bSetupUndoRedo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RestoreConnectorsFromStates"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RestoreConnectorsFromStates", SDK_PARMS_SIZE(Params::RigHierarchy_RestoreConnectorsFromStates, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1706,7 +1706,7 @@ TArray<struct FRigElementKey> URigHierarchy::RestoreSocketsFromStates(const TArr
 	Parms.InStates = std::move(InStates);
 	Parms.bSetupUndoRedo = bSetupUndoRedo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RestoreSocketsFromStates"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "RestoreSocketsFromStates", SDK_PARMS_SIZE(Params::RigHierarchy_RestoreSocketsFromStates, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1740,7 +1740,7 @@ void URigHierarchy::SendAutoKeyEvent(const struct FRigElementKey& InElement, flo
 	Parms.InOffsetInSeconds = InOffsetInSeconds;
 	Parms.bAsynchronous = bAsynchronous;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SendAutoKeyEvent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SendAutoKeyEvent", SDK_PARMS_SIZE(Params::RigHierarchy_SendAutoKeyEvent, bAsynchronous)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1773,7 +1773,7 @@ bool URigHierarchy::SetBoolArrayMetadata(const struct FRigElementKey& InItem, cl
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetBoolArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetBoolArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetBoolArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1808,7 +1808,7 @@ bool URigHierarchy::SetBoolMetadata(const struct FRigElementKey& InItem, class F
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetBoolMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetBoolMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetBoolMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1846,7 +1846,7 @@ void URigHierarchy::SetConnectorSettings(const struct FRigElementKey& InKey, con
 	Parms.bForce = bForce;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetConnectorSettings"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetConnectorSettings", SDK_PARMS_SIZE(Params::RigHierarchy_SetConnectorSettings, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1882,7 +1882,7 @@ void URigHierarchy::SetConnectorSettingsByIndex(int32 InElementIndex, const stru
 	Parms.bForce = bForce;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetConnectorSettingsByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetConnectorSettingsByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetConnectorSettingsByIndex, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1920,7 +1920,7 @@ void URigHierarchy::SetControlOffsetTransform(const struct FRigElementKey& InKey
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlOffsetTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlOffsetTransform", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlOffsetTransform, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1958,7 +1958,7 @@ void URigHierarchy::SetControlOffsetTransformByIndex(int32 InElementIndex, const
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlOffsetTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlOffsetTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlOffsetTransformByIndex, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1994,7 +1994,7 @@ void URigHierarchy::SetControlPreferredEulerAngles(const struct FRigElementKey& 
 	Parms.bInitial = bInitial;
 	Parms.bFixEulerFlips = bFixEulerFlips;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredEulerAngles"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredEulerAngles", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlPreferredEulerAngles, bFixEulerFlips)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2030,7 +2030,7 @@ void URigHierarchy::SetControlPreferredEulerAnglesByIndex(int32 InElementIndex, 
 	Parms.bInitial = bInitial;
 	Parms.bFixEulerFlips = bFixEulerFlips;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredEulerAnglesByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredEulerAnglesByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlPreferredEulerAnglesByIndex, bFixEulerFlips)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2060,7 +2060,7 @@ void URigHierarchy::SetControlPreferredRotationOrder(const struct FRigElementKey
 	Parms.InKey = std::move(InKey);
 	Parms.InRotationOrder = InRotationOrder;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotationOrder"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotationOrder", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlPreferredRotationOrder, InRotationOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2090,7 +2090,7 @@ void URigHierarchy::SetControlPreferredRotationOrderByIndex(int32 InElementIndex
 	Parms.InElementIndex = InElementIndex;
 	Parms.InRotationOrder = InRotationOrder;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotationOrderByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotationOrderByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlPreferredRotationOrderByIndex, InRotationOrder)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2124,7 +2124,7 @@ void URigHierarchy::SetControlPreferredRotator(const struct FRigElementKey& InKe
 	Parms.bInitial = bInitial;
 	Parms.bFixEulerFlips = bFixEulerFlips;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotator"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotator", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlPreferredRotator, bFixEulerFlips)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2158,7 +2158,7 @@ void URigHierarchy::SetControlPreferredRotatorByIndex(int32 InElementIndex, cons
 	Parms.bInitial = bInitial;
 	Parms.bFixEulerFlips = bFixEulerFlips;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotatorByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlPreferredRotatorByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlPreferredRotatorByIndex, bFixEulerFlips)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2194,7 +2194,7 @@ void URigHierarchy::SetControlSettings(const struct FRigElementKey& InKey, const
 	Parms.bForce = bForce;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlSettings"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlSettings", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlSettings, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2230,7 +2230,7 @@ void URigHierarchy::SetControlSettingsByIndex(int32 InElementIndex, const struct
 	Parms.bForce = bForce;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlSettingsByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlSettingsByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlSettingsByIndex, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2264,7 +2264,7 @@ void URigHierarchy::SetControlShapeTransform(const struct FRigElementKey& InKey,
 	Parms.bInitial = bInitial;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlShapeTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlShapeTransform", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlShapeTransform, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2298,7 +2298,7 @@ void URigHierarchy::SetControlShapeTransformByIndex(int32 InElementIndex, const 
 	Parms.bInitial = bInitial;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlShapeTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlShapeTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlShapeTransformByIndex, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2334,7 +2334,7 @@ void URigHierarchy::SetControlValue(const struct FRigElementKey& InKey, const st
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlValue, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2370,7 +2370,7 @@ void URigHierarchy::SetControlValueByIndex(int32 InElementIndex, const struct FR
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlValueByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlValueByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlValueByIndex, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2400,7 +2400,7 @@ void URigHierarchy::SetControlVisibility(const struct FRigElementKey& InKey, boo
 	Parms.InKey = std::move(InKey);
 	Parms.bVisibility = bVisibility;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlVisibility"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlVisibility", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlVisibility, bVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2430,7 +2430,7 @@ void URigHierarchy::SetControlVisibilityByIndex(int32 InElementIndex, bool bVisi
 	Parms.InElementIndex = InElementIndex;
 	Parms.bVisibility = bVisibility;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlVisibilityByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetControlVisibilityByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetControlVisibilityByIndex, bVisibility)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2462,7 +2462,7 @@ void URigHierarchy::SetCurveValue(const struct FRigElementKey& InKey, float InVa
 	Parms.InValue = InValue;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetCurveValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetCurveValue", SDK_PARMS_SIZE(Params::RigHierarchy_SetCurveValue, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2494,7 +2494,7 @@ void URigHierarchy::SetCurveValueByIndex(int32 InElementIndex, float InValue, bo
 	Parms.InValue = InValue;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetCurveValueByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetCurveValueByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetCurveValueByIndex, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2527,7 +2527,7 @@ bool URigHierarchy::SetFloatArrayMetadata(const struct FRigElementKey& InItem, c
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetFloatArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetFloatArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetFloatArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2562,7 +2562,7 @@ bool URigHierarchy::SetFloatMetadata(const struct FRigElementKey& InItem, class 
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetFloatMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetFloatMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetFloatMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2602,7 +2602,7 @@ void URigHierarchy::SetGlobalTransform(const struct FRigElementKey& InKey, const
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetGlobalTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetGlobalTransform", SDK_PARMS_SIZE(Params::RigHierarchy_SetGlobalTransform, bPrintPythonCommand)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2640,7 +2640,7 @@ void URigHierarchy::SetGlobalTransformByIndex(int32 InElementIndex, const struct
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetGlobalTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetGlobalTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetGlobalTransformByIndex, bPrintPythonCommand)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2673,7 +2673,7 @@ bool URigHierarchy::SetInt32ArrayMetadata(const struct FRigElementKey& InItem, c
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetInt32ArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetInt32ArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetInt32ArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2708,7 +2708,7 @@ bool URigHierarchy::SetInt32Metadata(const struct FRigElementKey& InItem, class 
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetInt32Metadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetInt32Metadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetInt32Metadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2743,7 +2743,7 @@ bool URigHierarchy::SetLinearColorArrayMetadata(const struct FRigElementKey& InI
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLinearColorArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLinearColorArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetLinearColorArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2778,7 +2778,7 @@ bool URigHierarchy::SetLinearColorMetadata(const struct FRigElementKey& InItem, 
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLinearColorMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLinearColorMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetLinearColorMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2818,7 +2818,7 @@ void URigHierarchy::SetLocalTransform(const struct FRigElementKey& InKey, const 
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLocalTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLocalTransform", SDK_PARMS_SIZE(Params::RigHierarchy_SetLocalTransform, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2856,7 +2856,7 @@ void URigHierarchy::SetLocalTransformByIndex(int32 InElementIndex, const struct 
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLocalTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetLocalTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_SetLocalTransformByIndex, bPrintPythonCommands)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2889,7 +2889,7 @@ bool URigHierarchy::SetNameArrayMetadata(const struct FRigElementKey& InItem, cl
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetNameArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetNameArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetNameArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2924,7 +2924,7 @@ bool URigHierarchy::SetNameMetadata(const struct FRigElementKey& InItem, class F
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = InValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetNameMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetNameMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetNameMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2963,7 +2963,7 @@ bool URigHierarchy::SetParentWeight(const struct FRigElementKey& InChild, const 
 	Parms.bInitial = bInitial;
 	Parms.bAffectChildren = bAffectChildren;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetParentWeight"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetParentWeight", SDK_PARMS_SIZE(Params::RigHierarchy_SetParentWeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3000,7 +3000,7 @@ bool URigHierarchy::SetParentWeightArray(const struct FRigElementKey& InChild, c
 	Parms.bInitial = bInitial;
 	Parms.bAffectChildren = bAffectChildren;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetParentWeightArray"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetParentWeightArray", SDK_PARMS_SIZE(Params::RigHierarchy_SetParentWeightArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3030,7 +3030,7 @@ void URigHierarchy::SetPose_ForBlueprint(const struct FRigPose& InPose)
 
 	Parms.InPose = std::move(InPose);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetPose_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetPose_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchy_SetPose_ForBlueprint, InPose)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3063,7 +3063,7 @@ bool URigHierarchy::SetQuatArrayMetadata(const struct FRigElementKey& InItem, cl
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetQuatArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetQuatArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetQuatArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3098,7 +3098,7 @@ bool URigHierarchy::SetQuatMetadata(const struct FRigElementKey& InItem, class F
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetQuatMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetQuatMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetQuatMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3133,7 +3133,7 @@ bool URigHierarchy::SetRigElementKeyArrayMetadata(const struct FRigElementKey& I
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRigElementKeyArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRigElementKeyArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetRigElementKeyArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3168,7 +3168,7 @@ bool URigHierarchy::SetRigElementKeyMetadata(const struct FRigElementKey& InItem
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRigElementKeyMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRigElementKeyMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetRigElementKeyMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3203,7 +3203,7 @@ bool URigHierarchy::SetRotatorArrayMetadata(const struct FRigElementKey& InItem,
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRotatorArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRotatorArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetRotatorArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3238,7 +3238,7 @@ bool URigHierarchy::SetRotatorMetadata(const struct FRigElementKey& InItem, clas
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRotatorMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetRotatorMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetRotatorMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3271,7 +3271,7 @@ bool URigHierarchy::SetTag(const struct FRigElementKey& InItem, class FName InTa
 	Parms.InItem = std::move(InItem);
 	Parms.InTag = InTag;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetTag"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetTag", SDK_PARMS_SIZE(Params::RigHierarchy_SetTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3306,7 +3306,7 @@ bool URigHierarchy::SetTransformArrayMetadata(const struct FRigElementKey& InIte
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetTransformArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetTransformArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetTransformArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3341,7 +3341,7 @@ bool URigHierarchy::SetTransformMetadata(const struct FRigElementKey& InItem, cl
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetTransformMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetTransformMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetTransformMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3376,7 +3376,7 @@ bool URigHierarchy::SetVectorArrayMetadata(const struct FRigElementKey& InItem, 
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetVectorArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetVectorArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetVectorArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3411,7 +3411,7 @@ bool URigHierarchy::SetVectorMetadata(const struct FRigElementKey& InItem, class
 	Parms.InMetadataName = InMetadataName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetVectorMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SetVectorMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_SetVectorMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3446,7 +3446,7 @@ bool URigHierarchy::SwitchToDefaultParent(const struct FRigElementKey& InChild, 
 	Parms.bInitial = bInitial;
 	Parms.bAffectChildren = bAffectChildren;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SwitchToDefaultParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SwitchToDefaultParent", SDK_PARMS_SIZE(Params::RigHierarchy_SwitchToDefaultParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3483,7 +3483,7 @@ bool URigHierarchy::SwitchToParent(const struct FRigElementKey& InChild, const s
 	Parms.bInitial = bInitial;
 	Parms.bAffectChildren = bAffectChildren;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SwitchToParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SwitchToParent", SDK_PARMS_SIZE(Params::RigHierarchy_SwitchToParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3518,7 +3518,7 @@ bool URigHierarchy::SwitchToWorldSpace(const struct FRigElementKey& InChild, boo
 	Parms.bInitial = bInitial;
 	Parms.bAffectChildren = bAffectChildren;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SwitchToWorldSpace"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SwitchToWorldSpace", SDK_PARMS_SIZE(Params::RigHierarchy_SwitchToWorldSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3550,7 +3550,7 @@ void URigHierarchy::UnsetCurveValue(const struct FRigElementKey& InKey, bool bSe
 	Parms.InKey = std::move(InKey);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "UnsetCurveValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "UnsetCurveValue", SDK_PARMS_SIZE(Params::RigHierarchy_UnsetCurveValue, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3580,7 +3580,7 @@ void URigHierarchy::UnsetCurveValueByIndex(int32 InElementIndex, bool bSetupUndo
 	Parms.InElementIndex = InElementIndex;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "UnsetCurveValueByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "UnsetCurveValueByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_UnsetCurveValueByIndex, bSetupUndo)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3609,7 +3609,7 @@ bool URigHierarchy::Contains_ForBlueprint(const struct FRigElementKey& InKey) co
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "Contains_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "Contains_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchy_Contains_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3640,7 +3640,7 @@ struct FRigBoneElement URigHierarchy::FindBone_ForBlueprintOnly(const struct FRi
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "FindBone_ForBlueprintOnly"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "FindBone_ForBlueprintOnly", SDK_PARMS_SIZE(Params::RigHierarchy_FindBone_ForBlueprintOnly, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3671,7 +3671,7 @@ struct FRigControlElement URigHierarchy::FindControl_ForBlueprintOnly(const stru
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "FindControl_ForBlueprintOnly"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "FindControl_ForBlueprintOnly", SDK_PARMS_SIZE(Params::RigHierarchy_FindControl_ForBlueprintOnly, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3702,7 +3702,7 @@ struct FRigNullElement URigHierarchy::FindNull_ForBlueprintOnly(const struct FRi
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "FindNull_ForBlueprintOnly"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "FindNull_ForBlueprintOnly", SDK_PARMS_SIZE(Params::RigHierarchy_FindNull_ForBlueprintOnly, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3730,7 +3730,7 @@ TArray<struct FRigComponentKey> URigHierarchy::GetAllComponentKeys() const
 
 	Params::RigHierarchy_GetAllComponentKeys Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetAllComponentKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetAllComponentKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetAllComponentKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3761,7 +3761,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetAllKeys_ForBlueprint(bool bTrave
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetAllKeys_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetAllKeys_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchy_GetAllKeys_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3792,7 +3792,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetBoneKeys(bool bTraverse) const
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetBoneKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetBoneKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetBoneKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3825,7 +3825,7 @@ TArray<bool> URigHierarchy::GetBoolArrayMetadata(const struct FRigElementKey& In
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetBoolArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetBoolArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetBoolArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3860,7 +3860,7 @@ bool URigHierarchy::GetBoolMetadata(const struct FRigElementKey& InItem, class F
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetBoolMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetBoolMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetBoolMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3893,7 +3893,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetChildren(const struct FRigElemen
 	Parms.InKey = std::move(InKey);
 	Parms.bRecursive = bRecursive;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetChildren"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetChildren", SDK_PARMS_SIZE(Params::RigHierarchy_GetChildren, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3926,7 +3926,7 @@ class FString URigHierarchy::GetComponentContent(const struct FRigElementKey& In
 	Parms.InElement = std::move(InElement);
 	Parms.InComponentIndex = InComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentContent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentContent", SDK_PARMS_SIZE(Params::RigHierarchy_GetComponentContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3959,7 +3959,7 @@ struct FRigComponentKey URigHierarchy::GetComponentKey(const struct FRigElementK
 	Parms.InElement = std::move(InElement);
 	Parms.InComponentIndex = InComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentKey"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentKey", SDK_PARMS_SIZE(Params::RigHierarchy_GetComponentKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3990,7 +3990,7 @@ TArray<struct FRigComponentKey> URigHierarchy::GetComponentKeys(const struct FRi
 
 	Parms.InElement = std::move(InElement);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetComponentKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4023,7 +4023,7 @@ class FName URigHierarchy::GetComponentName(const struct FRigElementKey& InEleme
 	Parms.InElement = std::move(InElement);
 	Parms.InComponentIndex = InComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentName", SDK_PARMS_SIZE(Params::RigHierarchy_GetComponentName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4056,7 +4056,7 @@ class UScriptStruct* URigHierarchy::GetComponentType(const struct FRigElementKey
 	Parms.InElement = std::move(InElement);
 	Parms.InComponentIndex = InComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentType"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetComponentType", SDK_PARMS_SIZE(Params::RigHierarchy_GetComponentType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4087,7 +4087,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetConnectorKeys(bool bTraverse) co
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetConnectorKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetConnectorKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetConnectorKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4115,7 +4115,7 @@ TArray<struct FRigConnectorState> URigHierarchy::GetConnectorStates() const
 
 	Params::RigHierarchy_GetConnectorStates Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetConnectorStates"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetConnectorStates", SDK_PARMS_SIZE(Params::RigHierarchy_GetConnectorStates, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4146,7 +4146,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetControlKeys(bool bTraverse) cons
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4181,7 +4181,7 @@ struct FVector URigHierarchy::GetControlPreferredEulerAngles(const struct FRigEl
 	Parms.InRotationOrder = InRotationOrder;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerAngles"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerAngles", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlPreferredEulerAngles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4216,7 +4216,7 @@ struct FVector URigHierarchy::GetControlPreferredEulerAnglesByIndex(int32 InElem
 	Parms.InRotationOrder = InRotationOrder;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerAnglesByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerAnglesByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlPreferredEulerAnglesByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4249,7 +4249,7 @@ EEulerRotationOrder URigHierarchy::GetControlPreferredEulerRotationOrder(const s
 	Parms.InKey = std::move(InKey);
 	Parms.bFromSettings = bFromSettings;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerRotationOrder"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerRotationOrder", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlPreferredEulerRotationOrder, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4282,7 +4282,7 @@ EEulerRotationOrder URigHierarchy::GetControlPreferredEulerRotationOrderByIndex(
 	Parms.InElementIndex = InElementIndex;
 	Parms.bFromSettings = bFromSettings;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerRotationOrderByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredEulerRotationOrderByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlPreferredEulerRotationOrderByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4315,7 +4315,7 @@ struct FRotator URigHierarchy::GetControlPreferredRotator(const struct FRigEleme
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredRotator"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredRotator", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlPreferredRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4348,7 +4348,7 @@ struct FRotator URigHierarchy::GetControlPreferredRotatorByIndex(int32 InElement
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredRotatorByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlPreferredRotatorByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlPreferredRotatorByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4381,7 +4381,7 @@ struct FRigControlValue URigHierarchy::GetControlValue(const struct FRigElementK
 	Parms.InKey = std::move(InKey);
 	Parms.InValueType = InValueType;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4414,7 +4414,7 @@ struct FRigControlValue URigHierarchy::GetControlValueByIndex(int32 InElementInd
 	Parms.InElementIndex = InElementIndex;
 	Parms.InValueType = InValueType;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlValueByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetControlValueByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetControlValueByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4442,7 +4442,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetCurveKeys() const
 
 	Params::RigHierarchy_GetCurveKeys Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetCurveKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetCurveKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetCurveKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4473,7 +4473,7 @@ float URigHierarchy::GetCurveValue(const struct FRigElementKey& InKey) const
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetCurveValue"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetCurveValue", SDK_PARMS_SIZE(Params::RigHierarchy_GetCurveValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4504,7 +4504,7 @@ float URigHierarchy::GetCurveValueByIndex(int32 InElementIndex) const
 
 	Parms.InElementIndex = InElementIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetCurveValueByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetCurveValueByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetCurveValueByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4535,7 +4535,7 @@ struct FRigElementKey URigHierarchy::GetDefaultParent(const struct FRigElementKe
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetDefaultParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetDefaultParent", SDK_PARMS_SIZE(Params::RigHierarchy_GetDefaultParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4566,7 +4566,7 @@ struct FRigElementKey URigHierarchy::GetFirstParent(const struct FRigElementKey&
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFirstParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFirstParent", SDK_PARMS_SIZE(Params::RigHierarchy_GetFirstParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4599,7 +4599,7 @@ TArray<float> URigHierarchy::GetFloatArrayMetadata(const struct FRigElementKey& 
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFloatArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFloatArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetFloatArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4634,7 +4634,7 @@ float URigHierarchy::GetFloatMetadata(const struct FRigElementKey& InItem, class
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFloatMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetFloatMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetFloatMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4667,7 +4667,7 @@ struct FTransform URigHierarchy::GetGlobalControlOffsetTransform(const struct FR
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlOffsetTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlOffsetTransform", SDK_PARMS_SIZE(Params::RigHierarchy_GetGlobalControlOffsetTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4700,7 +4700,7 @@ struct FTransform URigHierarchy::GetGlobalControlOffsetTransformByIndex(int32 In
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlOffsetTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlOffsetTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetGlobalControlOffsetTransformByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4733,7 +4733,7 @@ struct FTransform URigHierarchy::GetGlobalControlShapeTransform(const struct FRi
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlShapeTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlShapeTransform", SDK_PARMS_SIZE(Params::RigHierarchy_GetGlobalControlShapeTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4766,7 +4766,7 @@ struct FTransform URigHierarchy::GetGlobalControlShapeTransformByIndex(int32 InE
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlShapeTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalControlShapeTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetGlobalControlShapeTransformByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4799,7 +4799,7 @@ struct FTransform URigHierarchy::GetGlobalTransform(const struct FRigElementKey&
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalTransform", SDK_PARMS_SIZE(Params::RigHierarchy_GetGlobalTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4832,7 +4832,7 @@ struct FTransform URigHierarchy::GetGlobalTransformByIndex(int32 InElementIndex,
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetGlobalTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetGlobalTransformByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4863,7 +4863,7 @@ int32 URigHierarchy::GetIndex_ForBlueprint(const struct FRigElementKey& InKey) c
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetIndex_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetIndex_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchy_GetIndex_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4896,7 +4896,7 @@ TArray<int32> URigHierarchy::GetInt32ArrayMetadata(const struct FRigElementKey& 
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetInt32ArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetInt32ArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetInt32ArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4931,7 +4931,7 @@ int32 URigHierarchy::GetInt32Metadata(const struct FRigElementKey& InItem, class
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetInt32Metadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetInt32Metadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetInt32Metadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4962,7 +4962,7 @@ struct FRigElementKey URigHierarchy::GetKey(int32 InElementIndex) const
 
 	Parms.InElementIndex = InElementIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetKey"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetKey", SDK_PARMS_SIZE(Params::RigHierarchy_GetKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4993,7 +4993,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetKeys(const TArray<int32>& InElem
 
 	Parms.InElementIndices = std::move(InElementIndices);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5026,7 +5026,7 @@ TArray<struct FLinearColor> URigHierarchy::GetLinearColorArrayMetadata(const str
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLinearColorArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLinearColorArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetLinearColorArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5061,7 +5061,7 @@ struct FLinearColor URigHierarchy::GetLinearColorMetadata(const struct FRigEleme
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLinearColorMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLinearColorMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetLinearColorMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5094,7 +5094,7 @@ struct FTransform URigHierarchy::GetLocalControlShapeTransform(const struct FRig
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalControlShapeTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalControlShapeTransform", SDK_PARMS_SIZE(Params::RigHierarchy_GetLocalControlShapeTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5127,7 +5127,7 @@ struct FTransform URigHierarchy::GetLocalControlShapeTransformByIndex(int32 InEl
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalControlShapeTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalControlShapeTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetLocalControlShapeTransformByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5158,7 +5158,7 @@ int32 URigHierarchy::GetLocalIndex_ForBlueprint(const struct FRigElementKey& InK
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalIndex_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalIndex_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchy_GetLocalIndex_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5191,7 +5191,7 @@ struct FTransform URigHierarchy::GetLocalTransform(const struct FRigElementKey& 
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalTransform", SDK_PARMS_SIZE(Params::RigHierarchy_GetLocalTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5224,7 +5224,7 @@ struct FTransform URigHierarchy::GetLocalTransformByIndex(int32 InElementIndex, 
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetLocalTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetLocalTransformByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5255,7 +5255,7 @@ TArray<class FName> URigHierarchy::GetMetadataNames(const struct FRigElementKey&
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetMetadataNames"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetMetadataNames", SDK_PARMS_SIZE(Params::RigHierarchy_GetMetadataNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5288,7 +5288,7 @@ ERigMetadataType URigHierarchy::GetMetadataType(const struct FRigElementKey& InI
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetMetadataType"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetMetadataType", SDK_PARMS_SIZE(Params::RigHierarchy_GetMetadataType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5319,7 +5319,7 @@ class FName URigHierarchy::GetModuleFName(const struct FRigElementKey& InItem) c
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModuleFName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModuleFName", SDK_PARMS_SIZE(Params::RigHierarchy_GetModuleFName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5350,7 +5350,7 @@ class FString URigHierarchy::GetModuleName(const struct FRigElementKey& InItem) 
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModuleName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModuleName", SDK_PARMS_SIZE(Params::RigHierarchy_GetModuleName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5381,7 +5381,7 @@ class FString URigHierarchy::GetModulePath(const struct FRigElementKey& InItem) 
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModulePath"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModulePath", SDK_PARMS_SIZE(Params::RigHierarchy_GetModulePath, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5412,7 +5412,7 @@ class FName URigHierarchy::GetModulePathFName(const struct FRigElementKey& InIte
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModulePathFName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModulePathFName", SDK_PARMS_SIZE(Params::RigHierarchy_GetModulePathFName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5443,7 +5443,7 @@ class FString URigHierarchy::GetModulePrefix(const struct FRigElementKey& InItem
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModulePrefix"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetModulePrefix", SDK_PARMS_SIZE(Params::RigHierarchy_GetModulePrefix, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5476,7 +5476,7 @@ TArray<class FName> URigHierarchy::GetNameArrayMetadata(const struct FRigElement
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetNameArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5511,7 +5511,7 @@ class FName URigHierarchy::GetNameMetadata(const struct FRigElementKey& InItem, 
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetNameMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5542,7 +5542,7 @@ class FString URigHierarchy::GetNameSpace(const struct FRigElementKey& InItem) c
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameSpace"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameSpace", SDK_PARMS_SIZE(Params::RigHierarchy_GetNameSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5573,7 +5573,7 @@ class FName URigHierarchy::GetNameSpaceFName(const struct FRigElementKey& InItem
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameSpaceFName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNameSpaceFName", SDK_PARMS_SIZE(Params::RigHierarchy_GetNameSpaceFName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5604,7 +5604,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetNullKeys(bool bTraverse) const
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNullKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNullKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetNullKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5635,7 +5635,7 @@ int32 URigHierarchy::GetNumberOfParents(const struct FRigElementKey& InKey) cons
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNumberOfParents"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetNumberOfParents", SDK_PARMS_SIZE(Params::RigHierarchy_GetNumberOfParents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5668,7 +5668,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetParents(const struct FRigElement
 	Parms.InKey = std::move(InKey);
 	Parms.bRecursive = bRecursive;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParents"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParents", SDK_PARMS_SIZE(Params::RigHierarchy_GetParents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5701,7 +5701,7 @@ struct FTransform URigHierarchy::GetParentTransform(const struct FRigElementKey&
 	Parms.InKey = std::move(InKey);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentTransform"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentTransform", SDK_PARMS_SIZE(Params::RigHierarchy_GetParentTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5734,7 +5734,7 @@ struct FTransform URigHierarchy::GetParentTransformByIndex(int32 InElementIndex,
 	Parms.InElementIndex = InElementIndex;
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentTransformByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentTransformByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_GetParentTransformByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5769,7 +5769,7 @@ struct FRigElementWeight URigHierarchy::GetParentWeight(const struct FRigElement
 	Parms.InParent = std::move(InParent);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentWeight"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentWeight", SDK_PARMS_SIZE(Params::RigHierarchy_GetParentWeight, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5802,7 +5802,7 @@ TArray<struct FRigElementWeight> URigHierarchy::GetParentWeightArray(const struc
 	Parms.InChild = std::move(InChild);
 	Parms.bInitial = bInitial;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentWeightArray"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetParentWeightArray", SDK_PARMS_SIZE(Params::RigHierarchy_GetParentWeightArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5835,7 +5835,7 @@ struct FRigPose URigHierarchy::GetPose(bool bInitial, bool bIncludeTransientCont
 	Parms.bInitial = bInitial;
 	Parms.bIncludeTransientControls = bIncludeTransientControls;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPose"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPose", SDK_PARMS_SIZE(Params::RigHierarchy_GetPose, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5866,7 +5866,7 @@ class FName URigHierarchy::GetPreviousHierarchyName(const struct FRigHierarchyKe
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousHierarchyName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousHierarchyName", SDK_PARMS_SIZE(Params::RigHierarchy_GetPreviousHierarchyName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5897,7 +5897,7 @@ struct FRigHierarchyKey URigHierarchy::GetPreviousHierarchyParent(const struct F
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousHierarchyParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousHierarchyParent", SDK_PARMS_SIZE(Params::RigHierarchy_GetPreviousHierarchyParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5928,7 +5928,7 @@ class FName URigHierarchy::GetPreviousName(const struct FRigElementKey& InKey) c
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousName", SDK_PARMS_SIZE(Params::RigHierarchy_GetPreviousName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5959,7 +5959,7 @@ struct FRigElementKey URigHierarchy::GetPreviousParent(const struct FRigElementK
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetPreviousParent", SDK_PARMS_SIZE(Params::RigHierarchy_GetPreviousParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5992,7 +5992,7 @@ TArray<struct FQuat> URigHierarchy::GetQuatArrayMetadata(const struct FRigElemen
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetQuatArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetQuatArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetQuatArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6027,7 +6027,7 @@ struct FQuat URigHierarchy::GetQuatMetadata(const struct FRigElementKey& InItem,
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetQuatMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetQuatMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetQuatMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6058,7 +6058,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetReferenceKeys(bool bTraverse) co
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetReferenceKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetReferenceKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetReferenceKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6091,7 +6091,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetRigElementKeyArrayMetadata(const
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRigElementKeyArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRigElementKeyArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetRigElementKeyArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6126,7 +6126,7 @@ struct FRigElementKey URigHierarchy::GetRigElementKeyMetadata(const struct FRigE
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRigElementKeyMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRigElementKeyMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetRigElementKeyMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6154,7 +6154,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetRootElementKeys() const
 
 	Params::RigHierarchy_GetRootElementKeys Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRootElementKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRootElementKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetRootElementKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6187,7 +6187,7 @@ TArray<struct FRotator> URigHierarchy::GetRotatorArrayMetadata(const struct FRig
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRotatorArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRotatorArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetRotatorArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6222,7 +6222,7 @@ struct FRotator URigHierarchy::GetRotatorMetadata(const struct FRigElementKey& I
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRotatorMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetRotatorMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetRotatorMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6250,7 +6250,7 @@ TArray<struct FRigHierarchyKey> URigHierarchy::GetSelectedHierarchyKeys_ForBluep
 
 	Params::RigHierarchy_GetSelectedHierarchyKeys_ForBlueprint Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSelectedHierarchyKeys_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSelectedHierarchyKeys_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchy_GetSelectedHierarchyKeys_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6281,7 +6281,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetSelectedKeys(ERigElementType InT
 
 	Parms.InTypeFilter = InTypeFilter;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSelectedKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSelectedKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetSelectedKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6312,7 +6312,7 @@ TArray<struct FRigElementKey> URigHierarchy::GetSocketKeys(bool bTraverse) const
 
 	Parms.bTraverse = bTraverse;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSocketKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSocketKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetSocketKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6340,7 +6340,7 @@ TArray<struct FRigSocketState> URigHierarchy::GetSocketStates() const
 
 	Params::RigHierarchy_GetSocketStates Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSocketStates"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetSocketStates", SDK_PARMS_SIZE(Params::RigHierarchy_GetSocketStates, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6371,7 +6371,7 @@ TArray<class FName> URigHierarchy::GetTags(const struct FRigElementKey& InItem) 
 
 	Parms.InItem = std::move(InItem);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTags"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTags", SDK_PARMS_SIZE(Params::RigHierarchy_GetTags, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6402,7 +6402,7 @@ class FString URigHierarchy::GetTopLevelComponentContent(int32 InTopLevelCompone
 
 	Parms.InTopLevelComponentIndex = InTopLevelComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentContent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentContent", SDK_PARMS_SIZE(Params::RigHierarchy_GetTopLevelComponentContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6433,7 +6433,7 @@ struct FRigComponentKey URigHierarchy::GetTopLevelComponentKey(int32 InTopLevelC
 
 	Parms.InTopLevelComponentIndex = InTopLevelComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentKey"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentKey", SDK_PARMS_SIZE(Params::RigHierarchy_GetTopLevelComponentKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6461,7 +6461,7 @@ TArray<struct FRigComponentKey> URigHierarchy::GetTopLevelComponentKeys() const
 
 	Params::RigHierarchy_GetTopLevelComponentKeys Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentKeys", SDK_PARMS_SIZE(Params::RigHierarchy_GetTopLevelComponentKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6492,7 +6492,7 @@ class FName URigHierarchy::GetTopLevelComponentName(int32 InTopLevelComponentInd
 
 	Parms.InTopLevelComponentIndex = InTopLevelComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentName", SDK_PARMS_SIZE(Params::RigHierarchy_GetTopLevelComponentName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6523,7 +6523,7 @@ class UScriptStruct* URigHierarchy::GetTopLevelComponentType(int32 InTopLevelCom
 
 	Parms.InTopLevelComponentIndex = InTopLevelComponentIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentType"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTopLevelComponentType", SDK_PARMS_SIZE(Params::RigHierarchy_GetTopLevelComponentType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6556,7 +6556,7 @@ TArray<struct FTransform> URigHierarchy::GetTransformArrayMetadata(const struct 
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetTransformArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6591,7 +6591,7 @@ struct FTransform URigHierarchy::GetTransformMetadata(const struct FRigElementKe
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetTransformMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetTransformMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6624,7 +6624,7 @@ TArray<struct FVector> URigHierarchy::GetVectorArrayMetadata(const struct FRigEl
 	Parms.InItem = std::move(InItem);
 	Parms.InMetadataName = InMetadataName;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVectorArrayMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVectorArrayMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetVectorArrayMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6659,7 +6659,7 @@ struct FVector URigHierarchy::GetVectorMetadata(const struct FRigElementKey& InI
 	Parms.InMetadataName = InMetadataName;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVectorMetadata"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "GetVectorMetadata", SDK_PARMS_SIZE(Params::RigHierarchy_GetVectorMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6692,7 +6692,7 @@ bool URigHierarchy::HasTag(const struct FRigElementKey& InItem, class FName InTa
 	Parms.InItem = std::move(InItem);
 	Parms.InTag = InTag;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "HasTag"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "HasTag", SDK_PARMS_SIZE(Params::RigHierarchy_HasTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6723,7 +6723,7 @@ bool URigHierarchy::IsComponentSelected(const struct FRigComponentKey& InKey) co
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsComponentSelected"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsComponentSelected", SDK_PARMS_SIZE(Params::RigHierarchy_IsComponentSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6751,7 +6751,7 @@ bool URigHierarchy::IsControllerAvailable() const
 
 	Params::RigHierarchy_IsControllerAvailable Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsControllerAvailable"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsControllerAvailable", SDK_PARMS_SIZE(Params::RigHierarchy_IsControllerAvailable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6782,7 +6782,7 @@ bool URigHierarchy::IsCurveValueSet(const struct FRigElementKey& InKey) const
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsCurveValueSet"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsCurveValueSet", SDK_PARMS_SIZE(Params::RigHierarchy_IsCurveValueSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6813,7 +6813,7 @@ bool URigHierarchy::IsCurveValueSetByIndex(int32 InElementIndex) const
 
 	Parms.InElementIndex = InElementIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsCurveValueSetByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsCurveValueSetByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_IsCurveValueSetByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6846,7 +6846,7 @@ bool URigHierarchy::IsParentedTo(const struct FRigElementKey& InChild, const str
 	Parms.InChild = std::move(InChild);
 	Parms.InParent = std::move(InParent);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsParentedTo"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsParentedTo", SDK_PARMS_SIZE(Params::RigHierarchy_IsParentedTo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6877,7 +6877,7 @@ bool URigHierarchy::IsProcedural(const struct FRigElementKey& InKey) const
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsProcedural"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsProcedural", SDK_PARMS_SIZE(Params::RigHierarchy_IsProcedural, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6908,7 +6908,7 @@ bool URigHierarchy::IsSelected(const struct FRigElementKey& InKey) const
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsSelected"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsSelected", SDK_PARMS_SIZE(Params::RigHierarchy_IsSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6939,7 +6939,7 @@ bool URigHierarchy::IsSelectedByIndex(int32 InIndex) const
 
 	Parms.InIndex = InIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsSelectedByIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsSelectedByIndex", SDK_PARMS_SIZE(Params::RigHierarchy_IsSelectedByIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6970,7 +6970,7 @@ bool URigHierarchy::IsValidIndex(int32 InElementIndex) const
 
 	Parms.InElementIndex = InElementIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsValidIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "IsValidIndex", SDK_PARMS_SIZE(Params::RigHierarchy_IsValidIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6998,7 +6998,7 @@ int32 URigHierarchy::Num() const
 
 	Params::RigHierarchy_Num Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "Num"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "Num", SDK_PARMS_SIZE(Params::RigHierarchy_Num, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7029,7 +7029,7 @@ int32 URigHierarchy::NumComponents(const struct FRigElementKey& InElement) const
 
 	Parms.InElement = std::move(InElement);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "NumComponents"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "NumComponents", SDK_PARMS_SIZE(Params::RigHierarchy_NumComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7057,7 +7057,7 @@ int32 URigHierarchy::NumTopLevelComponents() const
 
 	Params::RigHierarchy_NumTopLevelComponents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "NumTopLevelComponents"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "NumTopLevelComponents", SDK_PARMS_SIZE(Params::RigHierarchy_NumTopLevelComponents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7088,7 +7088,7 @@ TArray<struct FRigElementKey> URigHierarchy::SortKeys(const TArray<struct FRigEl
 
 	Parms.InKeys = std::move(InKeys);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SortKeys"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchy", "SortKeys", SDK_PARMS_SIZE(Params::RigHierarchy_SortKeys, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7120,7 +7120,7 @@ struct FControlRigReference UAnimNodeControlRigLibrary::ConvertToControlRig(cons
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimNodeControlRigLibrary", "ConvertToControlRig"))
+	if (InSDKUtils::CanCall(Func, "AnimNodeControlRigLibrary", "ConvertToControlRig", SDK_PARMS_SIZE(Params::AnimNodeControlRigLibrary_ConvertToControlRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7155,7 +7155,7 @@ void UAnimNodeControlRigLibrary::ConvertToControlRigPure(const struct FAnimNodeR
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimNodeControlRigLibrary", "ConvertToControlRigPure"))
+	if (InSDKUtils::CanCall(Func, "AnimNodeControlRigLibrary", "ConvertToControlRigPure", SDK_PARMS_SIZE(Params::AnimNodeControlRigLibrary_ConvertToControlRigPure, Result)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7192,7 +7192,7 @@ struct FControlRigReference UAnimNodeControlRigLibrary::SetControlRigClass(const
 	Parms.Node = std::move(Node);
 	Parms.ControlRigClass = ControlRigClass;
 
-	if (InSDKUtils::CanCall(Func, "AnimNodeControlRigLibrary", "SetControlRigClass"))
+	if (InSDKUtils::CanCall(Func, "AnimNodeControlRigLibrary", "SetControlRigClass", SDK_PARMS_SIZE(Params::AnimNodeControlRigLibrary_SetControlRigClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7224,7 +7224,7 @@ void UControlRigComponent::AddMappedCompleteSkeletalMesh(class USkeletalMeshComp
 	Parms.SkeletalMeshComponent = SkeletalMeshComponent;
 	Parms.InDirection = InDirection;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedCompleteSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedCompleteSkeletalMesh", SDK_PARMS_SIZE(Params::ControlRigComponent_AddMappedCompleteSkeletalMesh, InDirection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7252,7 +7252,7 @@ void UControlRigComponent::AddMappedComponents(const TArray<struct FControlRigCo
 
 	Parms.Components = std::move(Components);
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedComponents"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedComponents", SDK_PARMS_SIZE(Params::ControlRigComponent_AddMappedComponents, Components)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7280,7 +7280,7 @@ void UControlRigComponent::AddMappedElements(const TArray<struct FControlRigComp
 
 	Parms.NewMappedElements = std::move(NewMappedElements);
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedElements"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedElements", SDK_PARMS_SIZE(Params::ControlRigComponent_AddMappedElements, NewMappedElements)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7314,7 +7314,7 @@ void UControlRigComponent::AddMappedSkeletalMesh(class USkeletalMeshComponent* S
 	Parms.Curves = std::move(Curves);
 	Parms.InDirection = InDirection;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "AddMappedSkeletalMesh", SDK_PARMS_SIZE(Params::ControlRigComponent_AddMappedSkeletalMesh, InDirection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7340,7 +7340,7 @@ bool UControlRigComponent::CanExecute()
 
 	Params::ControlRigComponent_CanExecute Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "CanExecute"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "CanExecute", SDK_PARMS_SIZE(Params::ControlRigComponent_CanExecute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7364,7 +7364,7 @@ void UControlRigComponent::ClearMappedElements()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ControlRigComponent", "ClearMappedElements");
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "ClearMappedElements"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "ClearMappedElements", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7395,7 +7395,7 @@ bool UControlRigComponent::DoesElementExist(class FName Name_0, ERigElementType 
 	Parms.Name_0 = Name_0;
 	Parms.ElementType = ElementType;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "DoesElementExist"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "DoesElementExist", SDK_PARMS_SIZE(Params::ControlRigComponent_DoesElementExist, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7428,7 +7428,7 @@ struct FTransform UControlRigComponent::GetBoneTransform(class FName BoneName, E
 	Parms.BoneName = BoneName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetBoneTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetBoneTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_GetBoneTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7459,7 +7459,7 @@ bool UControlRigComponent::GetControlBool(class FName ControlName)
 
 	Parms.ControlName = ControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlBool"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlBool", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7490,7 +7490,7 @@ float UControlRigComponent::GetControlFloat(class FName ControlName)
 
 	Parms.ControlName = ControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlFloat"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlFloat", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7521,7 +7521,7 @@ int32 UControlRigComponent::GetControlInt(class FName ControlName)
 
 	Parms.ControlName = ControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlInt"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlInt", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7554,7 +7554,7 @@ struct FTransform UControlRigComponent::GetControlOffset(class FName ControlName
 	Parms.ControlName = ControlName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlOffset"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlOffset", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlOffset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7587,7 +7587,7 @@ struct FVector UControlRigComponent::GetControlPosition(class FName ControlName,
 	Parms.ControlName = ControlName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlPosition"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlPosition", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7615,7 +7615,7 @@ class UControlRig* UControlRigComponent::GetControlRig()
 
 	Params::ControlRigComponent_GetControlRig Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlRig"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlRig", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlRig, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7648,7 +7648,7 @@ struct FRotator UControlRigComponent::GetControlRotator(class FName ControlName,
 	Parms.ControlName = ControlName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlRotator"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlRotator", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7681,7 +7681,7 @@ struct FVector UControlRigComponent::GetControlScale(class FName ControlName, EC
 	Parms.ControlName = ControlName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlScale"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlScale", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlScale, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7714,7 +7714,7 @@ struct FTransform UControlRigComponent::GetControlTransform(class FName ControlN
 	Parms.ControlName = ControlName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7745,7 +7745,7 @@ struct FVector2D UControlRigComponent::GetControlVector2D(class FName ControlNam
 
 	Parms.ControlName = ControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlVector2D"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetControlVector2D", SDK_PARMS_SIZE(Params::ControlRigComponent_GetControlVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7776,7 +7776,7 @@ TArray<class FName> UControlRigComponent::GetElementNames(ERigElementType Elemen
 
 	Parms.ElementType = ElementType;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetElementNames"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetElementNames", SDK_PARMS_SIZE(Params::ControlRigComponent_GetElementNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7809,7 +7809,7 @@ struct FTransform UControlRigComponent::GetInitialBoneTransform(class FName Bone
 	Parms.BoneName = BoneName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetInitialBoneTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetInitialBoneTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_GetInitialBoneTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7842,7 +7842,7 @@ struct FTransform UControlRigComponent::GetInitialSpaceTransform(class FName Spa
 	Parms.SpaceName = SpaceName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetInitialSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetInitialSpaceTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_GetInitialSpaceTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7875,7 +7875,7 @@ struct FTransform UControlRigComponent::GetSpaceTransform(class FName SpaceName,
 	Parms.SpaceName = SpaceName;
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetSpaceTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_GetSpaceTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7899,7 +7899,7 @@ void UControlRigComponent::Initialize()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ControlRigComponent", "Initialize");
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "Initialize", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7925,7 +7925,7 @@ void UControlRigComponent::OnPostConstruction(class UControlRigComponent* Compon
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPostConstruction"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPostConstruction", SDK_PARMS_SIZE(Params::ControlRigComponent_OnPostConstruction, Component)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7951,7 +7951,7 @@ void UControlRigComponent::OnPostForwardsSolve(class UControlRigComponent* Compo
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPostForwardsSolve"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPostForwardsSolve", SDK_PARMS_SIZE(Params::ControlRigComponent_OnPostForwardsSolve, Component)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7977,7 +7977,7 @@ void UControlRigComponent::OnPostInitialize(class UControlRigComponent* Componen
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPostInitialize"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPostInitialize", SDK_PARMS_SIZE(Params::ControlRigComponent_OnPostInitialize, Component)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8003,7 +8003,7 @@ void UControlRigComponent::OnPreConstruction(class UControlRigComponent* Compone
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPreConstruction"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPreConstruction", SDK_PARMS_SIZE(Params::ControlRigComponent_OnPreConstruction, Component)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8029,7 +8029,7 @@ void UControlRigComponent::OnPreForwardsSolve(class UControlRigComponent* Compon
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPreForwardsSolve"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPreForwardsSolve", SDK_PARMS_SIZE(Params::ControlRigComponent_OnPreForwardsSolve, Component)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8055,7 +8055,7 @@ void UControlRigComponent::OnPreInitialize(class UControlRigComponent* Component
 
 	Parms.Component = Component;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPreInitialize"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "OnPreInitialize", SDK_PARMS_SIZE(Params::ControlRigComponent_OnPreInitialize, Component)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8083,7 +8083,7 @@ void UControlRigComponent::SetBoneInitialTransformsFromSkeletalMesh(class USkele
 
 	Parms.InSkeletalMesh = InSkeletalMesh;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetBoneInitialTransformsFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetBoneInitialTransformsFromSkeletalMesh", SDK_PARMS_SIZE(Params::ControlRigComponent_SetBoneInitialTransformsFromSkeletalMesh, InSkeletalMesh)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8119,7 +8119,7 @@ void UControlRigComponent::SetBoneTransform(class FName BoneName, const struct F
 	Parms.Weight = Weight;
 	Parms.bPropagateToChildren = bPropagateToChildren;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetBoneTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetBoneTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_SetBoneTransform, bPropagateToChildren)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8149,7 +8149,7 @@ void UControlRigComponent::SetControlBool(class FName ControlName, bool Value)
 	Parms.ControlName = ControlName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlBool"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlBool", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlBool, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8179,7 +8179,7 @@ void UControlRigComponent::SetControlFloat(class FName ControlName, float Value)
 	Parms.ControlName = ControlName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlFloat"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlFloat", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlFloat, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8209,7 +8209,7 @@ void UControlRigComponent::SetControlInt(class FName ControlName, int32 Value)
 	Parms.ControlName = ControlName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlInt"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlInt", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlInt, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8241,7 +8241,7 @@ void UControlRigComponent::SetControlOffset(class FName ControlName, const struc
 	Parms.OffsetTransform = std::move(OffsetTransform);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlOffset"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlOffset", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlOffset, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8273,7 +8273,7 @@ void UControlRigComponent::SetControlPosition(class FName ControlName, const str
 	Parms.Value = std::move(Value);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlPosition"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlPosition", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlPosition, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8301,7 +8301,7 @@ void UControlRigComponent::SetControlRigClass(TSubclassOf<class UControlRig> InC
 
 	Parms.InControlRigClass = InControlRigClass;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlRigClass"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlRigClass", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlRigClass, InControlRigClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8333,7 +8333,7 @@ void UControlRigComponent::SetControlRotator(class FName ControlName, const stru
 	Parms.Value = std::move(Value);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlRotator"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlRotator", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlRotator, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8365,7 +8365,7 @@ void UControlRigComponent::SetControlScale(class FName ControlName, const struct
 	Parms.Value = std::move(Value);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlScale"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlScale", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlScale, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8397,7 +8397,7 @@ void UControlRigComponent::SetControlTransform(class FName ControlName, const st
 	Parms.Value = std::move(Value);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlTransform, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8427,7 +8427,7 @@ void UControlRigComponent::SetControlVector2D(class FName ControlName, const str
 	Parms.ControlName = ControlName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlVector2D"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetControlVector2D", SDK_PARMS_SIZE(Params::ControlRigComponent_SetControlVector2D, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8461,7 +8461,7 @@ void UControlRigComponent::SetInitialBoneTransform(class FName BoneName, const s
 	Parms.Space = Space;
 	Parms.bPropagateToChildren = bPropagateToChildren;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetInitialBoneTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetInitialBoneTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_SetInitialBoneTransform, bPropagateToChildren)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8493,7 +8493,7 @@ void UControlRigComponent::SetInitialSpaceTransform(class FName SpaceName, const
 	Parms.InitialTransform = std::move(InitialTransform);
 	Parms.Space = Space;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetInitialSpaceTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetInitialSpaceTransform", SDK_PARMS_SIZE(Params::ControlRigComponent_SetInitialSpaceTransform, Space)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8521,7 +8521,7 @@ void UControlRigComponent::SetMappedElements(const TArray<struct FControlRigComp
 
 	Parms.NewMappedElements = std::move(NewMappedElements);
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetMappedElements"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetMappedElements", SDK_PARMS_SIZE(Params::ControlRigComponent_SetMappedElements, NewMappedElements)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8549,7 +8549,7 @@ void UControlRigComponent::SetObjectBinding(class UObject* InObjectToBind)
 
 	Parms.InObjectToBind = InObjectToBind;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetObjectBinding"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "SetObjectBinding", SDK_PARMS_SIZE(Params::ControlRigComponent_SetObjectBinding, InObjectToBind)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8577,7 +8577,7 @@ void UControlRigComponent::Update(float DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "Update"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "Update", SDK_PARMS_SIZE(Params::ControlRigComponent_Update, DeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8603,7 +8603,7 @@ float UControlRigComponent::GetAbsoluteTime() const
 
 	Params::ControlRigComponent_GetAbsoluteTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetAbsoluteTime"))
+	if (InSDKUtils::CanCall(Func, "ControlRigComponent", "GetAbsoluteTime", SDK_PARMS_SIZE(Params::ControlRigComponent_GetAbsoluteTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8627,7 +8627,7 @@ void AControlRigControlActor::Clear()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ControlRigControlActor", "Clear");
 
-	if (InSDKUtils::CanCall(Func, "ControlRigControlActor", "Clear"))
+	if (InSDKUtils::CanCall(Func, "ControlRigControlActor", "Clear", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8649,7 +8649,7 @@ void AControlRigControlActor::Refresh()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ControlRigControlActor", "Refresh");
 
-	if (InSDKUtils::CanCall(Func, "ControlRigControlActor", "Refresh"))
+	if (InSDKUtils::CanCall(Func, "ControlRigControlActor", "Refresh", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8671,7 +8671,7 @@ void AControlRigControlActor::ResetControlActor()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ControlRigControlActor", "ResetControlActor");
 
-	if (InSDKUtils::CanCall(Func, "ControlRigControlActor", "ResetControlActor"))
+	if (InSDKUtils::CanCall(Func, "ControlRigControlActor", "ResetControlActor", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8697,7 +8697,7 @@ void AControlRigShapeActor::OnEnabledChanged(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnEnabledChanged"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnEnabledChanged", SDK_PARMS_SIZE(Params::ControlRigShapeActor_OnEnabledChanged, bIsEnabled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8718,7 +8718,7 @@ void AControlRigShapeActor::OnHoveredChanged(bool bIsSelected)
 
 	Parms.bIsSelected = bIsSelected;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnHoveredChanged"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnHoveredChanged", SDK_PARMS_SIZE(Params::ControlRigShapeActor_OnHoveredChanged, bIsSelected)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8739,7 +8739,7 @@ void AControlRigShapeActor::OnManipulatingChanged(bool bIsManipulating)
 
 	Parms.bIsManipulating = bIsManipulating;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnManipulatingChanged"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnManipulatingChanged", SDK_PARMS_SIZE(Params::ControlRigShapeActor_OnManipulatingChanged, bIsManipulating)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8760,7 +8760,7 @@ void AControlRigShapeActor::OnSelectionChanged(bool bIsSelected)
 
 	Parms.bIsSelected = bIsSelected;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnSelectionChanged"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnSelectionChanged", SDK_PARMS_SIZE(Params::ControlRigShapeActor_OnSelectionChanged, bIsSelected)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8781,7 +8781,7 @@ void AControlRigShapeActor::OnTransformChanged(const struct FTransform& NewTrans
 
 	Parms.NewTransform = std::move(NewTransform);
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnTransformChanged"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "OnTransformChanged", SDK_PARMS_SIZE(Params::ControlRigShapeActor_OnTransformChanged, NewTransform)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -8804,7 +8804,7 @@ void AControlRigShapeActor::SetEnabled(bool bInEnabled)
 
 	Parms.bInEnabled = bInEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetEnabled"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetEnabled", SDK_PARMS_SIZE(Params::ControlRigShapeActor_SetEnabled, bInEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8832,7 +8832,7 @@ void AControlRigShapeActor::SetGlobalTransform(const struct FTransform& InTransf
 
 	Parms.InTransform = std::move(InTransform);
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetGlobalTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetGlobalTransform", SDK_PARMS_SIZE(Params::ControlRigShapeActor_SetGlobalTransform, InTransform)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8860,7 +8860,7 @@ void AControlRigShapeActor::SetHovered(bool bInHovered)
 
 	Parms.bInHovered = bInHovered;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetHovered"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetHovered", SDK_PARMS_SIZE(Params::ControlRigShapeActor_SetHovered, bInHovered)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8888,7 +8888,7 @@ void AControlRigShapeActor::SetSelectable(bool bInSelectable)
 
 	Parms.bInSelectable = bInSelectable;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetSelectable"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetSelectable", SDK_PARMS_SIZE(Params::ControlRigShapeActor_SetSelectable, bInSelectable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8916,7 +8916,7 @@ void AControlRigShapeActor::SetSelected(bool bInSelected)
 
 	Parms.bInSelected = bInSelected;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetSelected"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "SetSelected", SDK_PARMS_SIZE(Params::ControlRigShapeActor_SetSelected, bInSelected)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8942,7 +8942,7 @@ struct FTransform AControlRigShapeActor::GetGlobalTransform() const
 
 	Params::ControlRigShapeActor_GetGlobalTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "GetGlobalTransform"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "GetGlobalTransform", SDK_PARMS_SIZE(Params::ControlRigShapeActor_GetGlobalTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8970,7 +8970,7 @@ bool AControlRigShapeActor::IsEnabled() const
 
 	Params::ControlRigShapeActor_IsEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "IsEnabled"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "IsEnabled", SDK_PARMS_SIZE(Params::ControlRigShapeActor_IsEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8998,7 +8998,7 @@ bool AControlRigShapeActor::IsHovered() const
 
 	Params::ControlRigShapeActor_IsHovered Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "IsHovered"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "IsHovered", SDK_PARMS_SIZE(Params::ControlRigShapeActor_IsHovered, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9026,7 +9026,7 @@ bool AControlRigShapeActor::IsSelectedInEditor() const
 
 	Params::ControlRigShapeActor_IsSelectedInEditor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "IsSelectedInEditor"))
+	if (InSDKUtils::CanCall(Func, "ControlRigShapeActor", "IsSelectedInEditor", SDK_PARMS_SIZE(Params::ControlRigShapeActor_IsSelectedInEditor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9061,7 +9061,7 @@ class UControlRigReplay* UControlRigReplay::CreateNewAsset(const class FString& 
 	Parms.InBlueprintPathName = std::move(InBlueprintPathName);
 	Parms.InAssetClass = InAssetClass;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "CreateNewAsset"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "CreateNewAsset", SDK_PARMS_SIZE(Params::ControlRigReplay_CreateNewAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9089,7 +9089,7 @@ bool UControlRigReplay::PauseReplay()
 
 	Params::ControlRigReplay_PauseReplay Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "PauseReplay"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "PauseReplay", SDK_PARMS_SIZE(Params::ControlRigReplay_PauseReplay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9119,7 +9119,7 @@ void UControlRigReplay::SetPlaybackMode(EControlRigReplayPlaybackMode InMode)
 
 	Parms.InMode = InMode;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "SetPlaybackMode"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "SetPlaybackMode", SDK_PARMS_SIZE(Params::ControlRigReplay_SetPlaybackMode, InMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9148,7 +9148,7 @@ bool UControlRigReplay::StartRecording(class UControlRig* InControlRig)
 
 	Parms.InControlRig = InControlRig;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StartRecording"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StartRecording", SDK_PARMS_SIZE(Params::ControlRigReplay_StartRecording, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9181,7 +9181,7 @@ bool UControlRigReplay::StartReplay(class UControlRig* InControlRig, EControlRig
 	Parms.InControlRig = InControlRig;
 	Parms.InMode = InMode;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StartReplay"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StartReplay", SDK_PARMS_SIZE(Params::ControlRigReplay_StartReplay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9209,7 +9209,7 @@ bool UControlRigReplay::StopRecording()
 
 	Params::ControlRigReplay_StopRecording Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StopRecording"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StopRecording", SDK_PARMS_SIZE(Params::ControlRigReplay_StopRecording, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9237,7 +9237,7 @@ bool UControlRigReplay::StopReplay()
 
 	Params::ControlRigReplay_StopReplay Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StopReplay"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "StopReplay", SDK_PARMS_SIZE(Params::ControlRigReplay_StopReplay, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9265,7 +9265,7 @@ EControlRigReplayPlaybackMode UControlRigReplay::GetPlaybackMode() const
 
 	Params::ControlRigReplay_GetPlaybackMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "GetPlaybackMode"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "GetPlaybackMode", SDK_PARMS_SIZE(Params::ControlRigReplay_GetPlaybackMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9293,7 +9293,7 @@ struct FVector2D UControlRigReplay::GetTimeRange() const
 
 	Params::ControlRigReplay_GetTimeRange Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "GetTimeRange"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "GetTimeRange", SDK_PARMS_SIZE(Params::ControlRigReplay_GetTimeRange, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9321,7 +9321,7 @@ bool UControlRigReplay::IsPaused() const
 
 	Params::ControlRigReplay_IsPaused Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "IsPaused"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "IsPaused", SDK_PARMS_SIZE(Params::ControlRigReplay_IsPaused, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9349,7 +9349,7 @@ bool UControlRigReplay::IsRecording() const
 
 	Params::ControlRigReplay_IsRecording Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "IsRecording"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "IsRecording", SDK_PARMS_SIZE(Params::ControlRigReplay_IsRecording, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9377,7 +9377,7 @@ bool UControlRigReplay::IsReplaying() const
 
 	Params::ControlRigReplay_IsReplaying Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "IsReplaying"))
+	if (InSDKUtils::CanCall(Func, "ControlRigReplay", "IsReplaying", SDK_PARMS_SIZE(Params::ControlRigReplay_IsReplaying, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9410,7 +9410,7 @@ int32 UControlRigTestData::GetFrameIndexForTime(double InSeconds, bool bInput) c
 	Parms.InSeconds = InSeconds;
 	Parms.bInput = bInput;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigTestData", "GetFrameIndexForTime"))
+	if (InSDKUtils::CanCall(Func, "ControlRigTestData", "GetFrameIndexForTime", SDK_PARMS_SIZE(Params::ControlRigTestData_GetFrameIndexForTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9447,7 +9447,7 @@ class FName UModularRigController::AddModule(const class FName& InModuleName, TS
 	Parms.InParentModuleName = InParentModuleName;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "AddModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "AddModule", SDK_PARMS_SIZE(Params::ModularRigController_AddModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9486,7 +9486,7 @@ bool UModularRigController::AddTargetToArrayConnector(const struct FRigElementKe
 	Parms.bAutoResolveOtherConnectors = bAutoResolveOtherConnectors;
 	Parms.bCheckValidConnection = bCheckValidConnection;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "AddTargetToArrayConnector"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "AddTargetToArrayConnector", SDK_PARMS_SIZE(Params::ModularRigController_AddTargetToArrayConnector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9521,7 +9521,7 @@ bool UModularRigController::AutoConnectModules(const TArray<class FName>& InModu
 	Parms.bReplaceExistingConnections = bReplaceExistingConnections;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "AutoConnectModules"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "AutoConnectModules", SDK_PARMS_SIZE(Params::ModularRigController_AutoConnectModules, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9556,7 +9556,7 @@ bool UModularRigController::AutoConnectSecondaryConnectors(const TArray<struct F
 	Parms.bReplaceExistingConnections = bReplaceExistingConnections;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "AutoConnectSecondaryConnectors"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "AutoConnectSecondaryConnectors", SDK_PARMS_SIZE(Params::ModularRigController_AutoConnectSecondaryConnectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9593,7 +9593,7 @@ bool UModularRigController::BindModuleVariable(const class FName& InModuleName, 
 	Parms.InSourcePath = std::move(InSourcePath);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "BindModuleVariable"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "BindModuleVariable", SDK_PARMS_SIZE(Params::ModularRigController_BindModuleVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9627,7 +9627,7 @@ bool UModularRigController::CanConnectConnectorToElement(const struct FRigElemen
 	Parms.InConnectorKey = std::move(InConnectorKey);
 	Parms.InTargetKey = std::move(InTargetKey);
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "CanConnectConnectorToElement"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "CanConnectConnectorToElement", SDK_PARMS_SIZE(Params::ModularRigController_CanConnectConnectorToElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9664,7 +9664,7 @@ bool UModularRigController::CanConnectConnectorToElements(const struct FRigEleme
 	Parms.InConnectorKey = std::move(InConnectorKey);
 	Parms.InTargetKeys = std::move(InTargetKeys);
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "CanConnectConnectorToElements"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "CanConnectConnectorToElements", SDK_PARMS_SIZE(Params::ModularRigController_CanConnectConnectorToElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9706,7 +9706,7 @@ bool UModularRigController::ConnectConnectorToElement(const struct FRigElementKe
 	Parms.bAutoResolveOtherConnectors = bAutoResolveOtherConnectors;
 	Parms.bCheckValidConnection = bCheckValidConnection;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "ConnectConnectorToElement"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "ConnectConnectorToElement", SDK_PARMS_SIZE(Params::ModularRigController_ConnectConnectorToElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9745,7 +9745,7 @@ bool UModularRigController::ConnectConnectorToElements(const struct FRigElementK
 	Parms.bAutoResolveOtherConnectors = bAutoResolveOtherConnectors;
 	Parms.bCheckValidConnection = bCheckValidConnection;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "ConnectConnectorToElements"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "ConnectConnectorToElements", SDK_PARMS_SIZE(Params::ModularRigController_ConnectConnectorToElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9778,7 +9778,7 @@ bool UModularRigController::DeleteModule(const class FName& InModuleName, bool b
 	Parms.InModuleName = InModuleName;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "DeleteModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "DeleteModule", SDK_PARMS_SIZE(Params::ModularRigController_DeleteModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9809,7 +9809,7 @@ bool UModularRigController::DeselectModule(const class FName& InModuleName)
 
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "DeselectModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "DeselectModule", SDK_PARMS_SIZE(Params::ModularRigController_DeselectModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9844,7 +9844,7 @@ bool UModularRigController::DisconnectConnector(const struct FRigElementKey& InC
 	Parms.bDisconnectSubModules = bDisconnectSubModules;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "DisconnectConnector"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "DisconnectConnector", SDK_PARMS_SIZE(Params::ModularRigController_DisconnectConnector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9875,7 +9875,7 @@ TArray<struct FRigElementKey> UModularRigController::DisconnectCyclicConnectors(
 
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "DisconnectCyclicConnectors"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "DisconnectCyclicConnectors", SDK_PARMS_SIZE(Params::ModularRigController_DisconnectCyclicConnectors, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9910,7 +9910,7 @@ bool UModularRigController::ImportModuleSettingsFromString(const class FString& 
 	Parms.InOptionalModuleNames = std::move(InOptionalModuleNames);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "ImportModuleSettingsFromString"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "ImportModuleSettingsFromString", SDK_PARMS_SIZE(Params::ModularRigController_ImportModuleSettingsFromString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9945,7 +9945,7 @@ class FName UModularRigController::MirrorModule(const class FName& InModuleName,
 	Parms.InSettings = std::move(InSettings);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "MirrorModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "MirrorModule", SDK_PARMS_SIZE(Params::ModularRigController_MirrorModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9980,7 +9980,7 @@ class FName UModularRigController::RenameModule(const class FName& InModuleName,
 	Parms.InNewName = InNewName;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "RenameModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "RenameModule", SDK_PARMS_SIZE(Params::ModularRigController_RenameModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10015,7 +10015,7 @@ bool UModularRigController::ReparentModule(const class FName& InModuleName, cons
 	Parms.InNewParentModuleName = InNewParentModuleName;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "ReparentModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "ReparentModule", SDK_PARMS_SIZE(Params::ModularRigController_ReparentModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10052,7 +10052,7 @@ bool UModularRigController::ResetConfigValueInModule(const class FName& InModule
 	Parms.bClearOverride = bClearOverride;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "ResetConfigValueInModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "ResetConfigValueInModule", SDK_PARMS_SIZE(Params::ModularRigController_ResetConfigValueInModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10085,7 +10085,7 @@ bool UModularRigController::SelectModule(const class FName& InModuleName, const 
 	Parms.InModuleName = InModuleName;
 	Parms.InSelected = InSelected;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "SelectModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "SelectModule", SDK_PARMS_SIZE(Params::ModularRigController_SelectModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10122,7 +10122,7 @@ bool UModularRigController::SetConfigValueInModule(const class FName& InModuleNa
 	Parms.InValue = std::move(InValue);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "SetConfigValueInModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "SetConfigValueInModule", SDK_PARMS_SIZE(Params::ModularRigController_SetConfigValueInModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10153,7 +10153,7 @@ bool UModularRigController::SetModuleSelection(const TArray<class FName>& InModu
 
 	Parms.InModuleNames = std::move(InModuleNames);
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "SetModuleSelection"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "SetModuleSelection", SDK_PARMS_SIZE(Params::ModularRigController_SetModuleSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10188,7 +10188,7 @@ bool UModularRigController::SwapModuleClass(const class FName& InModuleName, TSu
 	Parms.InNewClass = InNewClass;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "SwapModuleClass"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "SwapModuleClass", SDK_PARMS_SIZE(Params::ModularRigController_SwapModuleClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10223,7 +10223,7 @@ bool UModularRigController::SwapModulesOfClass(TSubclassOf<class UControlRig> In
 	Parms.InNewClass = InNewClass;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "SwapModulesOfClass"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "SwapModulesOfClass", SDK_PARMS_SIZE(Params::ModularRigController_SwapModulesOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10258,7 +10258,7 @@ bool UModularRigController::UnBindModuleVariable(const class FName& InModuleName
 	Parms.InVariableName = InVariableName;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "UnBindModuleVariable"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "UnBindModuleVariable", SDK_PARMS_SIZE(Params::ModularRigController_UnBindModuleVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10289,7 +10289,7 @@ class FString UModularRigController::ExportModuleSettingsToString(const TArray<c
 
 	Parms.InModuleNames = std::move(InModuleNames);
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "ExportModuleSettingsToString"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "ExportModuleSettingsToString", SDK_PARMS_SIZE(Params::ModularRigController_ExportModuleSettingsToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10317,7 +10317,7 @@ TArray<class FName> UModularRigController::GetAllModules() const
 
 	Params::ModularRigController_GetAllModules Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetAllModules"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetAllModules", SDK_PARMS_SIZE(Params::ModularRigController_GetAllModules, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10348,7 +10348,7 @@ TArray<struct FRigElementKey> UModularRigController::GetConnectorsForModule(clas
 
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetConnectorsForModule"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetConnectorsForModule", SDK_PARMS_SIZE(Params::ModularRigController_GetConnectorsForModule, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10379,7 +10379,7 @@ struct FRigModuleReference UModularRigController::GetModuleReference(class FName
 
 	Parms.InModuleName = InModuleName;
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetModuleReference"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetModuleReference", SDK_PARMS_SIZE(Params::ModularRigController_GetModuleReference, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10407,7 +10407,7 @@ TArray<class FName> UModularRigController::GetSelectedModules() const
 
 	Params::ModularRigController_GetSelectedModules Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetSelectedModules"))
+	if (InSDKUtils::CanCall(Func, "ModularRigController", "GetSelectedModules", SDK_PARMS_SIZE(Params::ModularRigController_GetSelectedModules, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10446,7 +10446,7 @@ struct FRigElementKey URigHierarchyController::AddAnimationChannel_ForBlueprint(
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddAnimationChannel_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddAnimationChannel_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchyController_AddAnimationChannel_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10485,7 +10485,7 @@ bool URigHierarchyController::AddAvailableSpace(const struct FRigElementKey& InC
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddAvailableSpace"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddAvailableSpace", SDK_PARMS_SIZE(Params::RigHierarchyController_AddAvailableSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10528,7 +10528,7 @@ struct FRigElementKey URigHierarchyController::AddBone(class FName InName, const
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddBone"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddBone", SDK_PARMS_SIZE(Params::RigHierarchyController_AddBone, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10565,7 +10565,7 @@ bool URigHierarchyController::AddChannelHost(const struct FRigElementKey& InChan
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddChannelHost"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddChannelHost", SDK_PARMS_SIZE(Params::RigHierarchyController_AddChannelHost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10606,7 +10606,7 @@ struct FRigComponentKey URigHierarchyController::AddComponent(class UScriptStruc
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_AddComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10643,7 +10643,7 @@ struct FRigElementKey URigHierarchyController::AddConnector(class FName InName, 
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddConnector"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddConnector", SDK_PARMS_SIZE(Params::RigHierarchyController_AddConnector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10684,7 +10684,7 @@ struct FRigElementKey URigHierarchyController::AddControl_ForBlueprint(class FNa
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddControl_ForBlueprint"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddControl_ForBlueprint", SDK_PARMS_SIZE(Params::RigHierarchyController_AddControl_ForBlueprint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10721,7 +10721,7 @@ struct FRigElementKey URigHierarchyController::AddCurve(class FName InName, floa
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddCurve"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddCurve", SDK_PARMS_SIZE(Params::RigHierarchyController_AddCurve, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10762,7 +10762,7 @@ struct FRigElementKey URigHierarchyController::AddNull(class FName InName, const
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddNull"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddNull", SDK_PARMS_SIZE(Params::RigHierarchyController_AddNull, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10803,7 +10803,7 @@ bool URigHierarchyController::AddParent(const struct FRigElementKey& InChild, co
 	Parms.InDisplayLabel = InDisplayLabel;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddParent", SDK_PARMS_SIZE(Params::RigHierarchyController_AddParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10848,7 +10848,7 @@ struct FRigElementKey URigHierarchyController::AddSocket(class FName InName, con
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddSocket"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddSocket", SDK_PARMS_SIZE(Params::RigHierarchyController_AddSocket, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10887,7 +10887,7 @@ struct FRigComponentKey URigHierarchyController::AddTopLevelComponent(class UScr
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddTopLevelComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "AddTopLevelComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_AddTopLevelComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10918,7 +10918,7 @@ bool URigHierarchyController::ClearSelection(bool bSetupUndo)
 
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ClearSelection"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ClearSelection", SDK_PARMS_SIZE(Params::RigHierarchyController_ClearSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10949,7 +10949,7 @@ bool URigHierarchyController::DeselectComponent(const struct FRigComponentKey& I
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DeselectComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DeselectComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_DeselectComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10980,7 +10980,7 @@ bool URigHierarchyController::DeselectElement(const struct FRigElementKey& InKey
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DeselectElement"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DeselectElement", SDK_PARMS_SIZE(Params::RigHierarchyController_DeselectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11013,7 +11013,7 @@ bool URigHierarchyController::DeselectHierarchyKey(const struct FRigHierarchyKey
 	Parms.InKey = std::move(InKey);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DeselectHierarchyKey"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DeselectHierarchyKey", SDK_PARMS_SIZE(Params::RigHierarchyController_DeselectHierarchyKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11050,7 +11050,7 @@ TArray<struct FRigElementKey> URigHierarchyController::DuplicateElements(const T
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DuplicateElements"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "DuplicateElements", SDK_PARMS_SIZE(Params::RigHierarchyController_DuplicateElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11093,7 +11093,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportBones(class USkelet
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportBones"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportBones", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportBones, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11136,7 +11136,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportBonesFromSkeletalMe
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportBonesFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportBonesFromSkeletalMesh", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportBonesFromSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11175,7 +11175,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportCurves(class USkele
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportCurves"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportCurves", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportCurves, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11214,7 +11214,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportCurvesFromSkeletalM
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportCurvesFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportCurvesFromSkeletalMesh", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportCurvesFromSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11253,7 +11253,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportFromText(const clas
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportFromText"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportFromText", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportFromText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11292,7 +11292,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportPreviewSkeletalMesh
 	Parms.bSelectBones = bSelectBones;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportPreviewSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportPreviewSkeletalMesh", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportPreviewSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11335,7 +11335,7 @@ TArray<struct FRigElementKey> URigHierarchyController::ImportSocketsFromSkeletal
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportSocketsFromSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ImportSocketsFromSkeletalMesh", SDK_PARMS_SIZE(Params::RigHierarchyController_ImportSocketsFromSkeletalMesh, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11374,7 +11374,7 @@ TArray<struct FRigElementKey> URigHierarchyController::MirrorElements(const TArr
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommands = bPrintPythonCommands;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "MirrorElements"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "MirrorElements", SDK_PARMS_SIZE(Params::RigHierarchyController_MirrorElements, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11411,7 +11411,7 @@ bool URigHierarchyController::RemoveAllParents(const struct FRigElementKey& InCh
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveAllParents"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveAllParents", SDK_PARMS_SIZE(Params::RigHierarchyController_RemoveAllParents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11448,7 +11448,7 @@ bool URigHierarchyController::RemoveAvailableSpace(const struct FRigElementKey& 
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveAvailableSpace"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveAvailableSpace", SDK_PARMS_SIZE(Params::RigHierarchyController_RemoveAvailableSpace, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11485,7 +11485,7 @@ bool URigHierarchyController::RemoveChannelHost(const struct FRigElementKey& InC
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveChannelHost"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveChannelHost", SDK_PARMS_SIZE(Params::RigHierarchyController_RemoveChannelHost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11520,7 +11520,7 @@ bool URigHierarchyController::RemoveComponent(const struct FRigComponentKey& InC
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_RemoveComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11555,7 +11555,7 @@ bool URigHierarchyController::RemoveElement(const struct FRigElementKey& InEleme
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveElement"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveElement", SDK_PARMS_SIZE(Params::RigHierarchyController_RemoveElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11594,7 +11594,7 @@ bool URigHierarchyController::RemoveParent(const struct FRigElementKey& InChild,
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RemoveParent", SDK_PARMS_SIZE(Params::RigHierarchyController_RemoveParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11633,7 +11633,7 @@ struct FRigComponentKey URigHierarchyController::RenameComponent(const struct FR
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 	Parms.bClearSelection = bClearSelection;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RenameComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RenameComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_RenameComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11672,7 +11672,7 @@ struct FRigElementKey URigHierarchyController::RenameElement(const struct FRigEl
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 	Parms.bClearSelection = bClearSelection;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RenameElement"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "RenameElement", SDK_PARMS_SIZE(Params::RigHierarchyController_RenameElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11709,7 +11709,7 @@ bool URigHierarchyController::ReorderElement(const struct FRigElementKey& InElem
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ReorderElement"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ReorderElement", SDK_PARMS_SIZE(Params::RigHierarchyController_ReorderElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11748,7 +11748,7 @@ struct FRigComponentKey URigHierarchyController::ReparentComponent(const struct 
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 	Parms.bClearSelection = bClearSelection;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ReparentComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ReparentComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_ReparentComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11785,7 +11785,7 @@ bool URigHierarchyController::SelectComponent(const struct FRigComponentKey& InK
 	Parms.bClearSelection = bClearSelection;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SelectComponent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SelectComponent", SDK_PARMS_SIZE(Params::RigHierarchyController_SelectComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11822,7 +11822,7 @@ bool URigHierarchyController::SelectElement(const struct FRigElementKey& InKey, 
 	Parms.bClearSelection = bClearSelection;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SelectElement"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SelectElement", SDK_PARMS_SIZE(Params::RigHierarchyController_SelectElement, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11859,7 +11859,7 @@ bool URigHierarchyController::SelectHierarchyKey(const struct FRigHierarchyKey& 
 	Parms.bClearSelection = bClearSelection;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SelectHierarchyKey"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SelectHierarchyKey", SDK_PARMS_SIZE(Params::RigHierarchyController_SelectHierarchyKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11898,7 +11898,7 @@ bool URigHierarchyController::SetAvailableSpaceIndex(const struct FRigElementKey
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetAvailableSpaceIndex"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetAvailableSpaceIndex", SDK_PARMS_SIZE(Params::RigHierarchyController_SetAvailableSpaceIndex, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11937,7 +11937,7 @@ bool URigHierarchyController::SetAvailableSpaceLabel(const struct FRigElementKey
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetAvailableSpaceLabel"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetAvailableSpaceLabel", SDK_PARMS_SIZE(Params::RigHierarchyController_SetAvailableSpaceLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11974,7 +11974,7 @@ bool URigHierarchyController::SetComponentContent(const struct FRigComponentKey&
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetComponentContent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetComponentContent", SDK_PARMS_SIZE(Params::RigHierarchyController_SetComponentContent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12007,7 +12007,7 @@ bool URigHierarchyController::SetComponentSelection(const TArray<struct FRigComp
 	Parms.InKeys = std::move(InKeys);
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetComponentSelection"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetComponentSelection", SDK_PARMS_SIZE(Params::RigHierarchyController_SetComponentSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12046,7 +12046,7 @@ class FName URigHierarchyController::SetDisplayName(const struct FRigElementKey&
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetDisplayName"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetDisplayName", SDK_PARMS_SIZE(Params::RigHierarchyController_SetDisplayName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12076,7 +12076,7 @@ void URigHierarchyController::SetHierarchy(class URigHierarchy* InHierarchy)
 
 	Parms.InHierarchy = InHierarchy;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetHierarchy"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetHierarchy", SDK_PARMS_SIZE(Params::RigHierarchyController_SetHierarchy, InHierarchy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12109,7 +12109,7 @@ bool URigHierarchyController::SetHierarchySelection(const TArray<struct FRigHier
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetHierarchySelection"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetHierarchySelection", SDK_PARMS_SIZE(Params::RigHierarchyController_SetHierarchySelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12148,7 +12148,7 @@ bool URigHierarchyController::SetParent(const struct FRigElementKey& InChild, co
 	Parms.bSetupUndo = bSetupUndo;
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetParent"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetParent", SDK_PARMS_SIZE(Params::RigHierarchyController_SetParent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12183,7 +12183,7 @@ bool URigHierarchyController::SetSelection(const TArray<struct FRigElementKey>& 
 	Parms.bPrintPythonCommand = bPrintPythonCommand;
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetSelection"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetSelection", SDK_PARMS_SIZE(Params::RigHierarchyController_SetSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12211,7 +12211,7 @@ class FString URigHierarchyController::ExportSelectionToText() const
 
 	Params::RigHierarchyController_ExportSelectionToText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ExportSelectionToText"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ExportSelectionToText", SDK_PARMS_SIZE(Params::RigHierarchyController_ExportSelectionToText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12242,7 +12242,7 @@ class FString URigHierarchyController::ExportToText(const TArray<struct FRigElem
 
 	Parms.InKeys = std::move(InKeys);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ExportToText"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "ExportToText", SDK_PARMS_SIZE(Params::RigHierarchyController_ExportToText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12273,7 +12273,7 @@ struct FRigControlSettings URigHierarchyController::GetControlSettings(const str
 
 	Parms.InKey = std::move(InKey);
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "GetControlSettings"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "GetControlSettings", SDK_PARMS_SIZE(Params::RigHierarchyController_GetControlSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12301,7 +12301,7 @@ class URigHierarchy* URigHierarchyController::GetHierarchy() const
 
 	Params::RigHierarchyController_GetHierarchy Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "GetHierarchy"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "GetHierarchy", SDK_PARMS_SIZE(Params::RigHierarchyController_GetHierarchy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12336,7 +12336,7 @@ bool URigHierarchyController::SetControlSettings(const struct FRigElementKey& In
 	Parms.InSettings = std::move(InSettings);
 	Parms.bSetupUndo = bSetupUndo;
 
-	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetControlSettings"))
+	if (InSDKUtils::CanCall(Func, "RigHierarchyController", "SetControlSettings", SDK_PARMS_SIZE(Params::RigHierarchyController_SetControlSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12367,7 +12367,7 @@ void UControlRigPoseAsset::GetCurrentPose(class UControlRig* InControlRig, struc
 
 	Parms.InControlRig = InControlRig;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "GetCurrentPose"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "GetCurrentPose", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_GetCurrentPose, OutPose)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12404,7 +12404,7 @@ void UControlRigPoseAsset::PastePose(class UControlRig* InControlRig, bool bDoKe
 	Parms.bDoMirror = bDoMirror;
 	Parms.bDoAdditive = bDoAdditive;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "PastePose"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "PastePose", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_PastePose, bDoAdditive)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12434,7 +12434,7 @@ void UControlRigPoseAsset::ReplaceControlName(const class FName& CurrentName, co
 	Parms.CurrentName = CurrentName;
 	Parms.NewName = NewName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "ReplaceControlName"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "ReplaceControlName", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_ReplaceControlName, NewName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12464,7 +12464,7 @@ void UControlRigPoseAsset::SavePose(class UControlRig* InControlRig, bool bUseAl
 	Parms.InControlRig = InControlRig;
 	Parms.bUseAll = bUseAll;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "SavePose"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "SavePose", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_SavePose, bUseAll)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12496,7 +12496,7 @@ void UControlRigPoseAsset::SelectControls(class UControlRig* InControlRig, bool 
 	Parms.bDoMirror = bDoMirror;
 	Parms.bClearSelection = bClearSelection;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "SelectControls"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "SelectControls", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_SelectControls, bClearSelection)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12527,7 +12527,7 @@ bool UControlRigPoseAsset::DoesMirrorMatch(class UControlRig* ControlRig, const 
 	Parms.ControlRig = ControlRig;
 	Parms.ControlName = ControlName;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "DoesMirrorMatch"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "DoesMirrorMatch", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_DoesMirrorMatch, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12555,7 +12555,7 @@ TArray<class FName> UControlRigPoseAsset::GetControlNames() const
 
 	Params::ControlRigPoseAsset_GetControlNames Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "GetControlNames"))
+	if (InSDKUtils::CanCall(Func, "ControlRigPoseAsset", "GetControlNames", SDK_PARMS_SIZE(Params::ControlRigPoseAsset_GetControlNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12583,7 +12583,7 @@ bool UControlRigWorkflowOptions::EnsureAtLeastOneRigElementSelected() const
 
 	Params::ControlRigWorkflowOptions_EnsureAtLeastOneRigElementSelected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ControlRigWorkflowOptions", "EnsureAtLeastOneRigElementSelected"))
+	if (InSDKUtils::CanCall(Func, "ControlRigWorkflowOptions", "EnsureAtLeastOneRigElementSelected", SDK_PARMS_SIZE(Params::ControlRigWorkflowOptions_EnsureAtLeastOneRigElementSelected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12614,7 +12614,7 @@ TArray<struct FRigVMUserWorkflow> UControlRigTransformWorkflowOptions::ProvideWo
 
 	Parms.InSubject = InSubject;
 
-	if (InSDKUtils::CanCall(Func, "ControlRigTransformWorkflowOptions", "ProvideWorkflows"))
+	if (InSDKUtils::CanCall(Func, "ControlRigTransformWorkflowOptions", "ProvideWorkflows", SDK_PARMS_SIZE(Params::ControlRigTransformWorkflowOptions_ProvideWorkflows, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

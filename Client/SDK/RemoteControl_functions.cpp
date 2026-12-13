@@ -33,7 +33,7 @@ bool URCVirtualPropertyBase::SetValueBool(const bool InBoolValue)
 
 	Parms.InBoolValue = InBoolValue;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueBool"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueBool", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -64,7 +64,7 @@ bool URCVirtualPropertyBase::SetValueByte(const uint8 InByte)
 
 	Parms.InByte = InByte;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueByte"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueByte", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueByte, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -95,7 +95,7 @@ bool URCVirtualPropertyBase::SetValueColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueColor"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueColor", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ bool URCVirtualPropertyBase::SetValueDouble(const double InDouble)
 
 	Parms.InDouble = InDouble;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueDouble"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueDouble", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -157,7 +157,7 @@ bool URCVirtualPropertyBase::SetValueFloat(const float InFloat)
 
 	Parms.InFloat = InFloat;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueFloat"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueFloat", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -188,7 +188,7 @@ bool URCVirtualPropertyBase::SetValueInt16(const int16 InInt16)
 
 	Parms.InInt16 = InInt16;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt16"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt16", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueInt16, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -219,7 +219,7 @@ bool URCVirtualPropertyBase::SetValueInt32(const int32 InInt32)
 
 	Parms.InInt32 = InInt32;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt32"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt32", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -250,7 +250,7 @@ bool URCVirtualPropertyBase::SetValueInt64(const int64 InInt64)
 
 	Parms.InInt64 = InInt64;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt64"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt64", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueInt64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -281,7 +281,7 @@ bool URCVirtualPropertyBase::SetValueInt8(const int8 InInt8)
 
 	Parms.InInt8 = InInt8;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt8"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt8", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueInt8, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -312,7 +312,7 @@ bool URCVirtualPropertyBase::SetValueLinearColor(const struct FLinearColor& InLi
 
 	Parms.InLinearColor = std::move(InLinearColor);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueLinearColor"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueLinearColor", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueLinearColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -343,7 +343,7 @@ bool URCVirtualPropertyBase::SetValueName(const class FName& InNameValue)
 
 	Parms.InNameValue = InNameValue;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueName"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueName", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -374,7 +374,7 @@ bool URCVirtualPropertyBase::SetValueNumericInteger(const int64 InInt64Value)
 
 	Parms.InInt64Value = InInt64Value;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueNumericInteger"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueNumericInteger", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueNumericInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -405,7 +405,7 @@ bool URCVirtualPropertyBase::SetValueRotator(const struct FRotator& InRotator)
 
 	Parms.InRotator = std::move(InRotator);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueRotator"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueRotator", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -436,7 +436,7 @@ bool URCVirtualPropertyBase::SetValueString(const class FString& InStringValue)
 
 	Parms.InStringValue = std::move(InStringValue);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueString"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueString", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -467,7 +467,7 @@ bool URCVirtualPropertyBase::SetValueText(const class FText& InTextValue)
 
 	Parms.InTextValue = std::move(InTextValue);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueText"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueText", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -498,7 +498,7 @@ bool URCVirtualPropertyBase::SetValueUint16(const uint16 InUInt16)
 
 	Parms.InUInt16 = InUInt16;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUint16"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUint16", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueUint16, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -529,7 +529,7 @@ bool URCVirtualPropertyBase::SetValueUInt32(const uint32 InUInt32)
 
 	Parms.InUInt32 = InUInt32;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUInt32"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUInt32", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueUInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -560,7 +560,7 @@ bool URCVirtualPropertyBase::SetValueUint64(const uint64 InUInt64)
 
 	Parms.InUInt64 = InUInt64;
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUint64"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUint64", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueUint64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -591,7 +591,7 @@ bool URCVirtualPropertyBase::SetValueVector(const struct FVector& InVector)
 
 	Parms.InVector = std::move(InVector);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueVector"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueVector", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -622,7 +622,7 @@ bool URCVirtualPropertyBase::SetValueVector2D(const struct FVector2D& InVector2D
 
 	Parms.InVector2D = std::move(InVector2D);
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueVector2D"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueVector2D", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_SetValueVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -650,7 +650,7 @@ class FString URCVirtualPropertyBase::GetDisplayValueAsString() const
 
 	Params::RCVirtualPropertyBase_GetDisplayValueAsString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetDisplayValueAsString"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetDisplayValueAsString", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetDisplayValueAsString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -678,7 +678,7 @@ class FName URCVirtualPropertyBase::GetPropertyName() const
 
 	Params::RCVirtualPropertyBase_GetPropertyName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetPropertyName"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetPropertyName", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetPropertyName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -707,7 +707,7 @@ bool URCVirtualPropertyBase::GetValueBool(bool* OutBoolValue) const
 
 	Params::RCVirtualPropertyBase_GetValueBool Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueBool"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueBool", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -739,7 +739,7 @@ bool URCVirtualPropertyBase::GetValueByte(uint8* OutByte) const
 
 	Params::RCVirtualPropertyBase_GetValueByte Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueByte"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueByte", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueByte, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -771,7 +771,7 @@ bool URCVirtualPropertyBase::GetValueColor(struct FColor* OutColor) const
 
 	Params::RCVirtualPropertyBase_GetValueColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueColor"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueColor", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -803,7 +803,7 @@ bool URCVirtualPropertyBase::GetValueDouble(double* OutDouble) const
 
 	Params::RCVirtualPropertyBase_GetValueDouble Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueDouble"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueDouble", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -835,7 +835,7 @@ bool URCVirtualPropertyBase::GetValueFloat(float* OutFloat) const
 
 	Params::RCVirtualPropertyBase_GetValueFloat Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueFloat"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueFloat", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -867,7 +867,7 @@ bool URCVirtualPropertyBase::GetValueInt16(int16* OutInt16) const
 
 	Params::RCVirtualPropertyBase_GetValueInt16 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt16"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt16", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueInt16, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -899,7 +899,7 @@ bool URCVirtualPropertyBase::GetValueInt32(int32* OutInt32) const
 
 	Params::RCVirtualPropertyBase_GetValueInt32 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt32"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt32", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -931,7 +931,7 @@ bool URCVirtualPropertyBase::GetValueInt64(int64* OuyInt64) const
 
 	Params::RCVirtualPropertyBase_GetValueInt64 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt64"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt64", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueInt64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -963,7 +963,7 @@ bool URCVirtualPropertyBase::GetValueInt8(int8* OutInt8) const
 
 	Params::RCVirtualPropertyBase_GetValueInt8 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt8"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt8", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueInt8, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -995,7 +995,7 @@ bool URCVirtualPropertyBase::GetValueLinearColor(struct FLinearColor* OutLinearC
 
 	Params::RCVirtualPropertyBase_GetValueLinearColor Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueLinearColor"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueLinearColor", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueLinearColor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1027,7 +1027,7 @@ bool URCVirtualPropertyBase::GetValueName(class FName* OutNameValue) const
 
 	Params::RCVirtualPropertyBase_GetValueName Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueName"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueName", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1059,7 +1059,7 @@ bool URCVirtualPropertyBase::GetValueNumericInteger(int64* OutInt64Value) const
 
 	Params::RCVirtualPropertyBase_GetValueNumericInteger Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueNumericInteger"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueNumericInteger", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueNumericInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1090,7 +1090,7 @@ class UObject* URCVirtualPropertyBase::GetValueObject() const
 
 	Params::RCVirtualPropertyBase_GetValueObject Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueObject"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueObject", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1119,7 +1119,7 @@ bool URCVirtualPropertyBase::GetValueRotator(struct FRotator* OutRotator) const
 
 	Params::RCVirtualPropertyBase_GetValueRotator Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueRotator"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueRotator", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueRotator, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1151,7 +1151,7 @@ bool URCVirtualPropertyBase::GetValueString(class FString* OutStringValue) const
 
 	Params::RCVirtualPropertyBase_GetValueString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueString"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueString", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1183,7 +1183,7 @@ bool URCVirtualPropertyBase::GetValueText(class FText* OutTextValue) const
 
 	Params::RCVirtualPropertyBase_GetValueText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueText"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueText", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueText, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1215,7 +1215,7 @@ bool URCVirtualPropertyBase::GetValueUint16(uint16* OutUInt16) const
 
 	Params::RCVirtualPropertyBase_GetValueUint16 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUint16"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUint16", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueUint16, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1247,7 +1247,7 @@ bool URCVirtualPropertyBase::GetValueUInt32(uint32* OutUInt32) const
 
 	Params::RCVirtualPropertyBase_GetValueUInt32 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUInt32"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUInt32", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueUInt32, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1279,7 +1279,7 @@ bool URCVirtualPropertyBase::GetValueUint64(uint64* OuyUInt64) const
 
 	Params::RCVirtualPropertyBase_GetValueUint64 Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUint64"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUint64", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueUint64, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1311,7 +1311,7 @@ bool URCVirtualPropertyBase::GetValueVector(struct FVector* OutVector) const
 
 	Params::RCVirtualPropertyBase_GetValueVector Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueVector"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueVector", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1343,7 +1343,7 @@ bool URCVirtualPropertyBase::GetValueVector2D(struct FVector2D* OutVector2D) con
 
 	Params::RCVirtualPropertyBase_GetValueVector2D Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueVector2D"))
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueVector2D", SDK_PARMS_SIZE(Params::RCVirtualPropertyBase_GetValueVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1374,7 +1374,7 @@ int32 URemoteControlDeltaAPITestObject::GetInt32WithSetterValue()
 
 	Params::RemoteControlDeltaAPITestObject_GetInt32WithSetterValue Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlDeltaAPITestObject", "GetInt32WithSetterValue"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlDeltaAPITestObject", "GetInt32WithSetterValue", SDK_PARMS_SIZE(Params::RemoteControlDeltaAPITestObject_GetInt32WithSetterValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1404,7 +1404,7 @@ void URemoteControlDeltaAPITestObject::SetInt32WithSetterValue(const int32 NewVa
 
 	Parms.NewValue = NewValue;
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlDeltaAPITestObject", "SetInt32WithSetterValue"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlDeltaAPITestObject", "SetInt32WithSetterValue", SDK_PARMS_SIZE(Params::RemoteControlDeltaAPITestObject_SetInt32WithSetterValue, NewValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1445,7 +1445,7 @@ bool URemoteControlFunctionLibrary::ApplyColorGradingWheelDelta(class UObject* T
 	Parms.MinValue = MinValue;
 	Parms.MaxValue = MaxValue;
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ApplyColorGradingWheelDelta"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ApplyColorGradingWheelDelta", SDK_PARMS_SIZE(Params::RemoteControlFunctionLibrary_ApplyColorGradingWheelDelta, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1484,7 +1484,7 @@ bool URemoteControlFunctionLibrary::ApplyColorWheelDelta(class UObject* TargetOb
 	Parms.ReferenceColor = std::move(ReferenceColor);
 	Parms.bIsInteractive = bIsInteractive;
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ApplyColorWheelDelta"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ApplyColorWheelDelta", SDK_PARMS_SIZE(Params::RemoteControlFunctionLibrary_ApplyColorWheelDelta, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1519,7 +1519,7 @@ bool URemoteControlFunctionLibrary::ExposeActor(class URemoteControlPreset* Pres
 	Parms.Actor = Actor;
 	Parms.Args = std::move(Args);
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeActor"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeActor", SDK_PARMS_SIZE(Params::RemoteControlFunctionLibrary_ExposeActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1556,7 +1556,7 @@ bool URemoteControlFunctionLibrary::ExposeFunction(class URemoteControlPreset* P
 	Parms.Function = std::move(Function);
 	Parms.Args = std::move(Args);
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeFunction"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeFunction", SDK_PARMS_SIZE(Params::RemoteControlFunctionLibrary_ExposeFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1593,7 +1593,7 @@ bool URemoteControlFunctionLibrary::ExposeProperty(class URemoteControlPreset* P
 	Parms.Property = std::move(Property);
 	Parms.Args = std::move(Args);
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeProperty"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeProperty", SDK_PARMS_SIZE(Params::RemoteControlFunctionLibrary_ExposeProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1626,7 +1626,7 @@ struct FRemoteControlInterceptionFunctionParamStruct URemoteControlInterceptionT
 	Parms.InStruct = std::move(InStruct);
 	Parms.InTestFactor = InTestFactor;
 
-	if (InSDKUtils::CanCall(Func, "RemoteControlInterceptionTestObject", "TestFunction"))
+	if (InSDKUtils::CanCall(Func, "RemoteControlInterceptionTestObject", "TestFunction", SDK_PARMS_SIZE(Params::RemoteControlInterceptionTestObject_TestFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -30,7 +30,7 @@ void UWBP_EncyclopediaDatapadInfoMenu_C::ExecuteUbergraph_WBP_EncyclopediaDatapa
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaDatapadInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaDatapadInfoMenu"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaDatapadInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaDatapadInfoMenu", SDK_PARMS_SIZE(Params::WBP_EncyclopediaDatapadInfoMenu_C_ExecuteUbergraph_WBP_EncyclopediaDatapadInfoMenu, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void UWBP_EncyclopediaDatapadInfoMenu_C::SetEntryAuthorTextBP(const class FText&
 
 	Parms.Author = std::move(Author);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaDatapadInfoMenu_C", "SetEntryAuthorTextBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaDatapadInfoMenu_C", "SetEntryAuthorTextBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaDatapadInfoMenu_C_SetEntryAuthorTextBP, Author)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void UWBP_EncyclopediaDatapadInfoMenu_C::SetEntryTitleBP(const class FText& Titl
 
 	Parms.Title = std::move(Title);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaDatapadInfoMenu_C", "SetEntryTitleBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaDatapadInfoMenu_C", "SetEntryTitleBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaDatapadInfoMenu_C_SetEntryTitleBP, Title)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

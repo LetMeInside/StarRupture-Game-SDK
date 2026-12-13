@@ -38,7 +38,7 @@ bool UAnimationWarpingLibrary::GetCurveValueFromAnimation(const class UAnimSeque
 	Parms.CurveName = CurveName;
 	Parms.Time = Time;
 
-	if (InSDKUtils::CanCall(Func, "AnimationWarpingLibrary", "GetCurveValueFromAnimation"))
+	if (InSDKUtils::CanCall(Func, "AnimationWarpingLibrary", "GetCurveValueFromAnimation", SDK_PARMS_SIZE(Params::AnimationWarpingLibrary_GetCurveValueFromAnimation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -72,7 +72,7 @@ struct FTransform UAnimationWarpingLibrary::GetOffsetRootTransform(const struct 
 
 	Parms.Node = std::move(Node);
 
-	if (InSDKUtils::CanCall(Func, "AnimationWarpingLibrary", "GetOffsetRootTransform"))
+	if (InSDKUtils::CanCall(Func, "AnimationWarpingLibrary", "GetOffsetRootTransform", SDK_PARMS_SIZE(Params::AnimationWarpingLibrary_GetOffsetRootTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

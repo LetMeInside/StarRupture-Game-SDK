@@ -30,7 +30,7 @@ bool UUVEditorTexelDensitySettings::InSamplingMode() const
 
 	Params::UVEditorTexelDensitySettings_InSamplingMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "UVEditorTexelDensitySettings", "InSamplingMode"))
+	if (InSDKUtils::CanCall(Func, "UVEditorTexelDensitySettings", "InSamplingMode", SDK_PARMS_SIZE(Params::UVEditorTexelDensitySettings_InSamplingMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

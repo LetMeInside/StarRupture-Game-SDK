@@ -30,7 +30,7 @@ void UGA_GenericSingleFire_C::ExecuteUbergraph_GA_GenericSingleFire(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "ExecuteUbergraph_GA_GenericSingleFire"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "ExecuteUbergraph_GA_GenericSingleFire", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_ExecuteUbergraph_GA_GenericSingleFire, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_GenericSingleFire_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UGA_GenericSingleFire_C::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "K2_OnEndAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "K2_OnEndAbility", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_K2_OnEndAbility, bWasCancelled)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UGA_GenericSingleFire_C::OnCancelled_B1E1E9F340FBFC71E52E289425F5E751(class
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnCancelled_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnCancelled_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnCancelled_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UGA_GenericSingleFire_C::OnCancelled_FDDBB4E34BD7FC4A4E8DF4933B401C9F(class
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnCancelled_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnCancelled_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnCancelled_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -133,7 +133,7 @@ void UGA_GenericSingleFire_C::OnClientTraceResult(const struct FAuTargetData& Ou
 	Parms.RawHits = std::move(RawHits);
 	Parms.bServerConfirmed = bServerConfirmed;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnClientTraceResult"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnClientTraceResult", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnClientTraceResult, bServerConfirmed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -156,7 +156,7 @@ void UGA_GenericSingleFire_C::OnCostCheckFailed_2220CBB047BB92D4524E8D950865484A
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnCostCheckFailed_2220CBB047BB92D4524E8D950865484A"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnCostCheckFailed_2220CBB047BB92D4524E8D950865484A", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnCostCheckFailed_2220CBB047BB92D4524E8D950865484A, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -171,7 +171,7 @@ void UGA_GenericSingleFire_C::OnFinish_034E95FB421434F06CDA9A89213525F9()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_034E95FB421434F06CDA9A89213525F9", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFinish_034E95FB421434F06CDA9A89213525F9"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFinish_034E95FB421434F06CDA9A89213525F9", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -186,7 +186,7 @@ void UGA_GenericSingleFire_C::OnFinish_CBFA205B42B565A5FB1AC9AEC2BFB0A9()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_CBFA205B42B565A5FB1AC9AEC2BFB0A9", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFinish_CBFA205B42B565A5FB1AC9AEC2BFB0A9"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFinish_CBFA205B42B565A5FB1AC9AEC2BFB0A9", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -207,7 +207,7 @@ void UGA_GenericSingleFire_C::OnFppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -228,7 +228,7 @@ void UGA_GenericSingleFire_C::OnFppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -249,7 +249,7 @@ void UGA_GenericSingleFire_C::OnFppMontageEnded_B1E1E9F340FBFC71E52E289425F5E751
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageEnded_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageEnded_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageEnded_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -270,7 +270,7 @@ void UGA_GenericSingleFire_C::OnFppMontageEnded_FDDBB4E34BD7FC4A4E8DF4933B401C9F
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageEnded_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageEnded_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageEnded_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -291,7 +291,7 @@ void UGA_GenericSingleFire_C::OnFppMontageNotifyBegin_B1E1E9F340FBFC71E52E289425
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyBegin_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyBegin_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageNotifyBegin_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -312,7 +312,7 @@ void UGA_GenericSingleFire_C::OnFppMontageNotifyBegin_FDDBB4E34BD7FC4A4E8DF4933B
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyBegin_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyBegin_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageNotifyBegin_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -333,7 +333,7 @@ void UGA_GenericSingleFire_C::OnFppMontageNotifyEnd_B1E1E9F340FBFC71E52E289425F5
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyEnd_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyEnd_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageNotifyEnd_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -354,7 +354,7 @@ void UGA_GenericSingleFire_C::OnFppMontageNotifyEnd_FDDBB4E34BD7FC4A4E8DF4933B40
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyEnd_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnFppMontageNotifyEnd_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnFppMontageNotifyEnd_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -375,7 +375,7 @@ void UGA_GenericSingleFire_C::OnInterrupted_B1E1E9F340FBFC71E52E289425F5E751(cla
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnInterrupted_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnInterrupted_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnInterrupted_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -396,7 +396,7 @@ void UGA_GenericSingleFire_C::OnInterrupted_FDDBB4E34BD7FC4A4E8DF4933B401C9F(cla
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnInterrupted_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnInterrupted_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnInterrupted_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -417,7 +417,7 @@ void UGA_GenericSingleFire_C::OnNotLocallyControlledTppMontageBlendOut_B1E1E9F34
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnNotLocallyControlledTppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E751"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnNotLocallyControlledTppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E751", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnNotLocallyControlledTppMontageBlendOut_B1E1E9F340FBFC71E52E289425F5E751, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -438,7 +438,7 @@ void UGA_GenericSingleFire_C::OnNotLocallyControlledTppMontageBlendOut_FDDBB4E34
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnNotLocallyControlledTppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401C9F"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnNotLocallyControlledTppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401C9F", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnNotLocallyControlledTppMontageBlendOut_FDDBB4E34BD7FC4A4E8DF4933B401C9F, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -461,7 +461,7 @@ void UGA_GenericSingleFire_C::OnPressed_2220CBB047BB92D4524E8D950865484A(float T
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnPressed_2220CBB047BB92D4524E8D950865484A"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnPressed_2220CBB047BB92D4524E8D950865484A", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnPressed_2220CBB047BB92D4524E8D950865484A, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -484,7 +484,7 @@ void UGA_GenericSingleFire_C::OnRelease_2220CBB047BB92D4524E8D950865484A(float T
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnRelease_2220CBB047BB92D4524E8D950865484A"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnRelease_2220CBB047BB92D4524E8D950865484A", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnRelease_2220CBB047BB92D4524E8D950865484A, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -509,7 +509,7 @@ void UGA_GenericSingleFire_C::OnServerTraceResult(const struct FAuTargetData& Ou
 	Parms.RawHits = std::move(RawHits);
 	Parms.bServerConfirmed = bServerConfirmed;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnServerTraceResult"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "OnServerTraceResult", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_OnServerTraceResult, bServerConfirmed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -532,7 +532,7 @@ void UGA_GenericSingleFire_C::ShootCooldownEnd_2220CBB047BB92D4524E8D950865484A(
 	Parms.TimeHeld = TimeHeld;
 	Parms.bEnded = bEnded;
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "ShootCooldownEnd_2220CBB047BB92D4524E8D950865484A"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "ShootCooldownEnd_2220CBB047BB92D4524E8D950865484A", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_ShootCooldownEnd_2220CBB047BB92D4524E8D950865484A, bEnded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -554,7 +554,7 @@ void UGA_GenericSingleFire_C::CreateTraceDataBasedOnConfig(const struct FAuCusto
 
 	Parms.InCustomTargetHandle = std::move(InCustomTargetHandle);
 
-	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "CreateTraceDataBasedOnConfig"))
+	if (InSDKUtils::CanCall(Func, "GA_GenericSingleFire_C", "CreateTraceDataBasedOnConfig", SDK_PARMS_SIZE(Params::GA_GenericSingleFire_C_CreateTraceDataBasedOnConfig, OutTraceData)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -32,7 +32,7 @@ void AQosBeaconClient::ClientQosResponse(EQosResponseType Response)
 
 	Parms.Response = Response;
 
-	if (InSDKUtils::CanCall(Func, "QosBeaconClient", "ClientQosResponse"))
+	if (InSDKUtils::CanCall(Func, "QosBeaconClient", "ClientQosResponse", SDK_PARMS_SIZE(Params::QosBeaconClient_ClientQosResponse, Response)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void AQosBeaconClient::ServerQosRequest(const class FString& InSessionId)
 
 	Parms.InSessionId = std::move(InSessionId);
 
-	if (InSDKUtils::CanCall(Func, "QosBeaconClient", "ServerQosRequest"))
+	if (InSDKUtils::CanCall(Func, "QosBeaconClient", "ServerQosRequest", SDK_PARMS_SIZE(Params::QosBeaconClient_ServerQosRequest, InSessionId)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -36,7 +36,7 @@ void UChaosClothComponent::AddCollisionSource(class USkinnedMeshComponent* Sourc
 	Parms.SourcePhysicsAsset = SourcePhysicsAsset;
 	Parms.bUseSphylsOnly = bUseSphylsOnly;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "AddCollisionSource"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "AddCollisionSource", SDK_PARMS_SIZE(Params::ChaosClothComponent_AddCollisionSource, bUseSphylsOnly)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ void UChaosClothComponent::ForceNextUpdateTeleport()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "ForceNextUpdateTeleport");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ForceNextUpdateTeleport"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ForceNextUpdateTeleport", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -80,7 +80,7 @@ void UChaosClothComponent::ForceNextUpdateTeleportAndReset()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "ForceNextUpdateTeleportAndReset");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ForceNextUpdateTeleportAndReset"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ForceNextUpdateTeleportAndReset", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -111,7 +111,7 @@ class UChaosClothAssetInteractor* UChaosClothComponent::GetClothOutfitInteractor
 	Parms.ModelIndex = ModelIndex;
 	Parms.ClothSimulationModelName = ClothSimulationModelName;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetClothOutfitInteractor"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetClothOutfitInteractor", SDK_PARMS_SIZE(Params::ChaosClothComponent_GetClothOutfitInteractor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -135,7 +135,7 @@ void UChaosClothComponent::RecreateClothSimulationProxy()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "RecreateClothSimulationProxy");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "RecreateClothSimulationProxy"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "RecreateClothSimulationProxy", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -165,7 +165,7 @@ void UChaosClothComponent::RemoveCollisionSource(const class USkinnedMeshCompone
 	Parms.SourceComponent = SourceComponent;
 	Parms.SourcePhysicsAsset = SourcePhysicsAsset;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "RemoveCollisionSource"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "RemoveCollisionSource", SDK_PARMS_SIZE(Params::ChaosClothComponent_RemoveCollisionSource, SourcePhysicsAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -193,7 +193,7 @@ void UChaosClothComponent::RemoveCollisionSources(const class USkinnedMeshCompon
 
 	Parms.SourceComponent = SourceComponent;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "RemoveCollisionSources"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "RemoveCollisionSources", SDK_PARMS_SIZE(Params::ChaosClothComponent_RemoveCollisionSources, SourceComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -215,7 +215,7 @@ void UChaosClothComponent::ResetCollisionSources()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "ResetCollisionSources");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResetCollisionSources"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResetCollisionSources", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -237,7 +237,7 @@ void UChaosClothComponent::ResetConfigProperties()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "ResetConfigProperties");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResetConfigProperties"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResetConfigProperties", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -259,7 +259,7 @@ void UChaosClothComponent::ResetTeleportMode()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "ResetTeleportMode");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResetTeleportMode"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResetTeleportMode", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -281,7 +281,7 @@ void UChaosClothComponent::ResumeSimulation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "ResumeSimulation");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResumeSimulation"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "ResumeSimulation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -309,7 +309,7 @@ void UChaosClothComponent::SetAsset(class UChaosClothAssetBase* InAsset)
 
 	Parms.InAsset = InAsset;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetAsset"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetAsset", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetAsset, InAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -337,7 +337,7 @@ void UChaosClothComponent::SetClothAsset(class UChaosClothAsset* InClothAsset)
 
 	Parms.InClothAsset = InClothAsset;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetClothAsset"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetClothAsset", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetClothAsset, InClothAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -365,7 +365,7 @@ void UChaosClothComponent::SetCollideWithEnvironment(bool bCollide)
 
 	Parms.bCollide = bCollide;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetCollideWithEnvironment"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetCollideWithEnvironment", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetCollideWithEnvironment, bCollide)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -393,7 +393,7 @@ void UChaosClothComponent::SetEnableSimulation(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetEnableSimulation"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetEnableSimulation", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetEnableSimulation, bEnable)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -421,7 +421,7 @@ void UChaosClothComponent::SetSimulateInEditor(const bool bNewSimulateState)
 
 	Parms.bNewSimulateState = bNewSimulateState;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetSimulateInEditor"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetSimulateInEditor", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetSimulateInEditor, bNewSimulateState)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -449,7 +449,7 @@ void UChaosClothComponent::SetTeleportDistanceThreshold(float Threshold)
 
 	Parms.Threshold = Threshold;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetTeleportDistanceThreshold"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetTeleportDistanceThreshold", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetTeleportDistanceThreshold, Threshold)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -477,7 +477,7 @@ void UChaosClothComponent::SetTeleportRotationThreshold(float Threshold)
 
 	Parms.Threshold = Threshold;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetTeleportRotationThreshold"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SetTeleportRotationThreshold", SDK_PARMS_SIZE(Params::ChaosClothComponent_SetTeleportRotationThreshold, Threshold)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -499,7 +499,7 @@ void UChaosClothComponent::SuspendSimulation()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosClothComponent", "SuspendSimulation");
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SuspendSimulation"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "SuspendSimulation", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -525,7 +525,7 @@ class UChaosClothAssetBase* UChaosClothComponent::GetAsset() const
 
 	Params::ChaosClothComponent_GetAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetAsset"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetAsset", SDK_PARMS_SIZE(Params::ChaosClothComponent_GetAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -553,7 +553,7 @@ class UChaosClothAsset* UChaosClothComponent::GetClothAsset() const
 
 	Params::ChaosClothComponent_GetClothAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetClothAsset"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetClothAsset", SDK_PARMS_SIZE(Params::ChaosClothComponent_GetClothAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -581,7 +581,7 @@ bool UChaosClothComponent::GetCollideWithEnvironment() const
 
 	Params::ChaosClothComponent_GetCollideWithEnvironment Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetCollideWithEnvironment"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetCollideWithEnvironment", SDK_PARMS_SIZE(Params::ChaosClothComponent_GetCollideWithEnvironment, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -609,7 +609,7 @@ float UChaosClothComponent::GetTeleportDistanceThreshold() const
 
 	Params::ChaosClothComponent_GetTeleportDistanceThreshold Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetTeleportDistanceThreshold"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetTeleportDistanceThreshold", SDK_PARMS_SIZE(Params::ChaosClothComponent_GetTeleportDistanceThreshold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -637,7 +637,7 @@ float UChaosClothComponent::GetTeleportRotationThreshold() const
 
 	Params::ChaosClothComponent_GetTeleportRotationThreshold Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetTeleportRotationThreshold"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "GetTeleportRotationThreshold", SDK_PARMS_SIZE(Params::ChaosClothComponent_GetTeleportRotationThreshold, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -665,7 +665,7 @@ bool UChaosClothComponent::IsSimulationEnabled() const
 
 	Params::ChaosClothComponent_IsSimulationEnabled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "IsSimulationEnabled"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "IsSimulationEnabled", SDK_PARMS_SIZE(Params::ChaosClothComponent_IsSimulationEnabled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -693,7 +693,7 @@ bool UChaosClothComponent::IsSimulationSuspended() const
 
 	Params::ChaosClothComponent_IsSimulationSuspended Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "IsSimulationSuspended"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothComponent", "IsSimulationSuspended", SDK_PARMS_SIZE(Params::ChaosClothComponent_IsSimulationSuspended, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -723,7 +723,7 @@ void UChaosClothAssetBase::SetOverlayMaterial(class UMaterialInterface* NewOverl
 
 	Parms.NewOverlayMaterial = NewOverlayMaterial;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "SetOverlayMaterial"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "SetOverlayMaterial", SDK_PARMS_SIZE(Params::ChaosClothAssetBase_SetOverlayMaterial, NewOverlayMaterial)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -751,7 +751,7 @@ void UChaosClothAssetBase::SetOverlayMaterialMaxDrawDistance(float InMaxDrawDist
 
 	Parms.InMaxDrawDistance = InMaxDrawDistance;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "SetOverlayMaterialMaxDrawDistance"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "SetOverlayMaterialMaxDrawDistance", SDK_PARMS_SIZE(Params::ChaosClothAssetBase_SetOverlayMaterialMaxDrawDistance, InMaxDrawDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -777,7 +777,7 @@ class UMaterialInterface* UChaosClothAssetBase::GetOverlayMaterial() const
 
 	Params::ChaosClothAssetBase_GetOverlayMaterial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "GetOverlayMaterial"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "GetOverlayMaterial", SDK_PARMS_SIZE(Params::ChaosClothAssetBase_GetOverlayMaterial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -805,7 +805,7 @@ float UChaosClothAssetBase::GetOverlayMaterialMaxDrawDistance() const
 
 	Params::ChaosClothAssetBase_GetOverlayMaterialMaxDrawDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "GetOverlayMaterialMaxDrawDistance"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "GetOverlayMaterialMaxDrawDistance", SDK_PARMS_SIZE(Params::ChaosClothAssetBase_GetOverlayMaterialMaxDrawDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -833,7 +833,7 @@ class UPhysicsAsset* UChaosClothAssetBase::GetShadowPhysicsAsset() const
 
 	Params::ChaosClothAssetBase_GetShadowPhysicsAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "GetShadowPhysicsAsset"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetBase", "GetShadowPhysicsAsset", SDK_PARMS_SIZE(Params::ChaosClothAssetBase_GetShadowPhysicsAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -867,7 +867,7 @@ void UChaosClothAssetInteractor::SetFloatValue(const class FString& PropertyName
 	Parms.LODIndex = LODIndex;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetFloatValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -899,7 +899,7 @@ void UChaosClothAssetInteractor::SetHighFloatValue(const class FString& Property
 	Parms.LODIndex = LODIndex;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetHighFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetHighFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetHighFloatValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -931,7 +931,7 @@ void UChaosClothAssetInteractor::SetIntValue(const class FString& PropertyName, 
 	Parms.LODIndex = LODIndex;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetIntValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetIntValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetIntValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -963,7 +963,7 @@ void UChaosClothAssetInteractor::SetLowFloatValue(const class FString& PropertyN
 	Parms.LODIndex = LODIndex;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetLowFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetLowFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetLowFloatValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -995,7 +995,7 @@ void UChaosClothAssetInteractor::SetStringValue(const class FString& PropertyNam
 	Parms.LODIndex = LODIndex;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetStringValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetStringValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetStringValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1027,7 +1027,7 @@ void UChaosClothAssetInteractor::SetVectorValue(const class FString& PropertyNam
 	Parms.LODIndex = LODIndex;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetVectorValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetVectorValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetVectorValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1059,7 +1059,7 @@ void UChaosClothAssetInteractor::SetWeightedFloatValue(const class FString& Prop
 	Parms.LODIndex = LODIndex;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetWeightedFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "SetWeightedFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_SetWeightedFloatValue, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1088,7 +1088,7 @@ TArray<class FString> UChaosClothAssetInteractor::GetAllProperties(int32 LODInde
 
 	Parms.LODIndex = LODIndex;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetAllProperties"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetAllProperties", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetAllProperties, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1123,7 +1123,7 @@ float UChaosClothAssetInteractor::GetFloatValue(const class FString& PropertyNam
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetFloatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1158,7 +1158,7 @@ float UChaosClothAssetInteractor::GetHighFloatValue(const class FString& Propert
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetHighFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetHighFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetHighFloatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1193,7 +1193,7 @@ int32 UChaosClothAssetInteractor::GetIntValue(const class FString& PropertyName,
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetIntValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetIntValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetIntValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1228,7 +1228,7 @@ float UChaosClothAssetInteractor::GetLowFloatValue(const class FString& Property
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = DefaultValue;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetLowFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetLowFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetLowFloatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1263,7 +1263,7 @@ class FString UChaosClothAssetInteractor::GetStringValue(const class FString& Pr
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetStringValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetStringValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetStringValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1298,7 +1298,7 @@ struct FVector UChaosClothAssetInteractor::GetVectorValue(const class FString& P
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetVectorValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetVectorValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetVectorValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1333,7 +1333,7 @@ struct FVector2D UChaosClothAssetInteractor::GetWeightedFloatValue(const class F
 	Parms.LODIndex = LODIndex;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetWeightedFloatValue"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothAssetInteractor", "GetWeightedFloatValue", SDK_PARMS_SIZE(Params::ChaosClothAssetInteractor_GetWeightedFloatValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

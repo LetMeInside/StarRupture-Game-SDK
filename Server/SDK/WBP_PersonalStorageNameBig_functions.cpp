@@ -31,7 +31,7 @@ class FText UWBP_PersonalStorageNameBig_C::UpdateName(class ACrBuildingActorBase
 
 	Parms.Owning_Building = Owning_Building;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PersonalStorageNameBig_C", "UpdateName"))
+	if (InSDKUtils::CanCall(Func, "WBP_PersonalStorageNameBig_C", "UpdateName", SDK_PARMS_SIZE(Params::WBP_PersonalStorageNameBig_C_UpdateName, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -54,7 +54,7 @@ void UWBP_PersonalStorageNameBig_C::SetHeight(int32 InHeight)
 
 	Parms.InHeight = InHeight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PersonalStorageNameBig_C", "SetHeight"))
+	if (InSDKUtils::CanCall(Func, "WBP_PersonalStorageNameBig_C", "SetHeight", SDK_PARMS_SIZE(Params::WBP_PersonalStorageNameBig_C_SetHeight, InHeight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -73,7 +73,7 @@ class FText UWBP_PersonalStorageNameBig_C::GetText()
 
 	Params::WBP_PersonalStorageNameBig_C_GetText Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_PersonalStorageNameBig_C", "GetText"))
+	if (InSDKUtils::CanCall(Func, "WBP_PersonalStorageNameBig_C", "GetText", SDK_PARMS_SIZE(Params::WBP_PersonalStorageNameBig_C_GetText, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

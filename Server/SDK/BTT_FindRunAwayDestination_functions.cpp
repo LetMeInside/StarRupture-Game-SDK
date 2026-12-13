@@ -32,7 +32,7 @@ void UBTT_FindRunAwayDestination_C::ReceiveExecuteAI(class AAIController* OwnerC
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTT_FindRunAwayDestination_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_FindRunAwayDestination_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_FindRunAwayDestination_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_FindRunAwayDestination_C::ExecuteUbergraph_BTT_FindRunAwayDestination(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_FindRunAwayDestination_C", "ExecuteUbergraph_BTT_FindRunAwayDestination"))
+	if (InSDKUtils::CanCall(Func, "BTT_FindRunAwayDestination_C", "ExecuteUbergraph_BTT_FindRunAwayDestination", SDK_PARMS_SIZE(Params::BTT_FindRunAwayDestination_C_ExecuteUbergraph_BTT_FindRunAwayDestination, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

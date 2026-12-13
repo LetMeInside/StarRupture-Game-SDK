@@ -24,7 +24,7 @@ void UWBP_MenuPopupSave_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_MenuPopupSave_C::ExecuteUbergraph_WBP_MenuPopupSave(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "ExecuteUbergraph_WBP_MenuPopupSave"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "ExecuteUbergraph_WBP_MenuPopupSave", SDK_PARMS_SIZE(Params::WBP_MenuPopupSave_C_ExecuteUbergraph_WBP_MenuPopupSave, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -69,7 +69,7 @@ struct FEventReply UWBP_MenuPopupSave_C::OnMouseButtonDown_0(const struct FGeome
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "OnMouseButtonDown_0"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "OnMouseButtonDown_0", SDK_PARMS_SIZE(Params::WBP_MenuPopupSave_C_OnMouseButtonDown_0, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -92,7 +92,7 @@ void UWBP_MenuPopupSave_C::SetColors(const struct FLinearColor& Orange)
 
 	Parms.Orange = std::move(Orange);
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "SetColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "SetColors", SDK_PARMS_SIZE(Params::WBP_MenuPopupSave_C_SetColors, Orange)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -113,7 +113,7 @@ void UWBP_MenuPopupSave_C::SetSaveImage(ECrSlotIconType IconType)
 
 	Parms.IconType = IconType;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "SetSaveImage"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "SetSaveImage", SDK_PARMS_SIZE(Params::WBP_MenuPopupSave_C_SetSaveImage, IconType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

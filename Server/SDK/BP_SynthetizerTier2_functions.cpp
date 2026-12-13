@@ -30,7 +30,7 @@ void ABP_SynthetizerTier2_C::OnBuildingStateChanged(ECrBuildingState InState_OnB
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_SynthetizerTier2_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_SynthetizerTier2_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_SynthetizerTier2_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_SynthetizerTier2_C::ExecuteUbergraph_BP_SynthetizerTier2(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_SynthetizerTier2_C", "ExecuteUbergraph_BP_SynthetizerTier2"))
+	if (InSDKUtils::CanCall(Func, "BP_SynthetizerTier2_C", "ExecuteUbergraph_BP_SynthetizerTier2", SDK_PARMS_SIZE(Params::BP_SynthetizerTier2_C_ExecuteUbergraph_BP_SynthetizerTier2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

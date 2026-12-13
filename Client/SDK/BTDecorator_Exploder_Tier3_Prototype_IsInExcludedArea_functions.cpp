@@ -33,7 +33,7 @@ bool UBTDecorator_Exploder_Tier3_Prototype_IsInExcludedArea_C::PerformConditionC
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_Exploder_Tier3_Prototype_IsInExcludedArea_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Exploder_Tier3_Prototype_IsInExcludedArea_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_Exploder_Tier3_Prototype_IsInExcludedArea_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

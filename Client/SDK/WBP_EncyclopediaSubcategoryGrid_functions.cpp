@@ -24,7 +24,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::BndEvt__WBP_EncyclopediaSubcategoryGrid
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_EncyclopediaSubcategoryGrid_DropDownButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "BndEvt__WBP_EncyclopediaSubcategoryGrid_DropDownButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "BndEvt__WBP_EncyclopediaSubcategoryGrid_DropDownButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::BndEvt__WBP_EncyclopediaSubcategoryGrid
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_EncyclopediaSubcategoryGrid_LevelButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "BndEvt__WBP_EncyclopediaSubcategoryGrid_LevelButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "BndEvt__WBP_EncyclopediaSubcategoryGrid_LevelButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::ExecuteUbergraph_WBP_EncyclopediaSubcat
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "ExecuteUbergraph_WBP_EncyclopediaSubcategoryGrid"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "ExecuteUbergraph_WBP_EncyclopediaSubcategoryGrid", SDK_PARMS_SIZE(Params::WBP_EncyclopediaSubcategoryGrid_C_ExecuteUbergraph_WBP_EncyclopediaSubcategoryGrid, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::SetGridExpanded(bool Expanded_0)
 
 	Parms.Expanded_0 = Expanded_0;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetGridExpanded"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetGridExpanded", SDK_PARMS_SIZE(Params::WBP_EncyclopediaSubcategoryGrid_C_SetGridExpanded, Expanded_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::SetSubCategoryTitleBP(const class FText
 
 	Parms.Title = std::move(Title);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetSubCategoryTitleBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetSubCategoryTitleBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaSubcategoryGrid_C_SetSubCategoryTitleBP, Title)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -123,7 +123,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::SetSubcategoryTitleStyleBP(const bool i
 
 	Parms.isHighlight = isHighlight;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetSubcategoryTitleStyleBP"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetSubcategoryTitleStyleBP", SDK_PARMS_SIZE(Params::WBP_EncyclopediaSubcategoryGrid_C_SetSubcategoryTitleStyleBP, isHighlight)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -144,7 +144,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::SetUnreadStatusIcons(bool Unread)
 
 	Parms.Unread = Unread;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetUnreadStatusIcons"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SetUnreadStatusIcons", SDK_PARMS_SIZE(Params::WBP_EncyclopediaSubcategoryGrid_C_SetUnreadStatusIcons, Unread)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -159,7 +159,7 @@ void UWBP_EncyclopediaSubcategoryGrid_C::SwitchExpand()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchExpand", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SwitchExpand"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaSubcategoryGrid_C", "SwitchExpand", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

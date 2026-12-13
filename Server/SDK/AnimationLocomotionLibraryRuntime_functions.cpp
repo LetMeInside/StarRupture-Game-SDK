@@ -37,7 +37,7 @@ struct FVector UAnimCharacterMovementLibrary::PredictGroundMovementPivotLocation
 	Parms.Velocity = std::move(Velocity);
 	Parms.GroundFriction = GroundFriction;
 
-	if (InSDKUtils::CanCall(Func, "AnimCharacterMovementLibrary", "PredictGroundMovementPivotLocation"))
+	if (InSDKUtils::CanCall(Func, "AnimCharacterMovementLibrary", "PredictGroundMovementPivotLocation", SDK_PARMS_SIZE(Params::AnimCharacterMovementLibrary_PredictGroundMovementPivotLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -78,7 +78,7 @@ struct FVector UAnimCharacterMovementLibrary::PredictGroundMovementStopLocation(
 	Parms.BrakingFrictionFactor = BrakingFrictionFactor;
 	Parms.BrakingDecelerationWalking = BrakingDecelerationWalking;
 
-	if (InSDKUtils::CanCall(Func, "AnimCharacterMovementLibrary", "PredictGroundMovementStopLocation"))
+	if (InSDKUtils::CanCall(Func, "AnimCharacterMovementLibrary", "PredictGroundMovementStopLocation", SDK_PARMS_SIZE(Params::AnimCharacterMovementLibrary_PredictGroundMovementStopLocation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ struct FSequenceEvaluatorReference UAnimDistanceMatchingLibrary::AdvanceTimeByDi
 	Parms.DistanceCurveName = DistanceCurveName;
 	Parms.PlayRateClamp = std::move(PlayRateClamp);
 
-	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "AdvanceTimeByDistanceMatching"))
+	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "AdvanceTimeByDistanceMatching", SDK_PARMS_SIZE(Params::AnimDistanceMatchingLibrary_AdvanceTimeByDistanceMatching, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -152,7 +152,7 @@ struct FSequenceEvaluatorReference UAnimDistanceMatchingLibrary::DistanceMatchTo
 	Parms.DistanceToTarget = DistanceToTarget;
 	Parms.DistanceCurveName = DistanceCurveName;
 
-	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "DistanceMatchToTarget"))
+	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "DistanceMatchToTarget", SDK_PARMS_SIZE(Params::AnimDistanceMatchingLibrary_DistanceMatchToTarget, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -187,7 +187,7 @@ struct FSequencePlayerReference UAnimDistanceMatchingLibrary::SetPlayrateToMatch
 	Parms.SpeedToMatch = SpeedToMatch;
 	Parms.PlayRateClamp = std::move(PlayRateClamp);
 
-	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "SetPlayrateToMatchSpeed"))
+	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "SetPlayrateToMatchSpeed", SDK_PARMS_SIZE(Params::AnimDistanceMatchingLibrary_SetPlayrateToMatchSpeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

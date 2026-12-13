@@ -24,7 +24,7 @@ void UWBP_HeaderLine_C::HideItemType()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideItemType", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLine_C", "HideItemType"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLine_C", "HideItemType", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -53,7 +53,7 @@ void UWBP_HeaderLine_C::Set_Item_Data(const class FText& InName, int32 InNumber,
 	Parms.UIType = std::move(UIType);
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "WBP_HeaderLine_C", "Set Item Data"))
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLine_C", "Set Item Data", SDK_PARMS_SIZE(Params::WBP_HeaderLine_C_Set_Item_Data, Color)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

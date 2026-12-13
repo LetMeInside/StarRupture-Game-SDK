@@ -36,7 +36,7 @@ void UHttpBlueprintFunctionLibrary::AddHeader(struct FHttpHeader& HeaderObject, 
 	Parms.NewHeader = std::move(NewHeader);
 	Parms.NewHeaderValue = std::move(NewHeaderValue);
 
-	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "AddHeader"))
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "AddHeader", SDK_PARMS_SIZE(Params::HttpBlueprintFunctionLibrary_AddHeader, NewHeaderValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -67,7 +67,7 @@ TArray<class FString> UHttpBlueprintFunctionLibrary::GetAllHeaders(const struct 
 
 	Parms.HeaderObject = std::move(HeaderObject);
 
-	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetAllHeaders"))
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetAllHeaders", SDK_PARMS_SIZE(Params::HttpBlueprintFunctionLibrary_GetAllHeaders, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -98,7 +98,7 @@ TMap<class FString, class FString> UHttpBlueprintFunctionLibrary::GetAllHeaders_
 
 	Parms.HeaderObject = std::move(HeaderObject);
 
-	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetAllHeaders_Map"))
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetAllHeaders_Map", SDK_PARMS_SIZE(Params::HttpBlueprintFunctionLibrary_GetAllHeaders_Map, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -132,7 +132,7 @@ bool UHttpBlueprintFunctionLibrary::GetHeaderValue(const struct FHttpHeader& Hea
 	Parms.HeaderObject = std::move(HeaderObject);
 	Parms.HeaderName = std::move(HeaderName);
 
-	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetHeaderValue"))
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetHeaderValue", SDK_PARMS_SIZE(Params::HttpBlueprintFunctionLibrary_GetHeaderValue, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -166,7 +166,7 @@ void UHttpBlueprintFunctionLibrary::MakeRequestHeader(const TMap<class FString, 
 
 	Parms.Headers = std::move(Headers);
 
-	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "MakeRequestHeader"))
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "MakeRequestHeader", SDK_PARMS_SIZE(Params::HttpBlueprintFunctionLibrary_MakeRequestHeader, OutHeader)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ bool UHttpBlueprintFunctionLibrary::RemoveHeader(struct FHttpHeader& HeaderObjec
 	Parms.HeaderObject = std::move(HeaderObject);
 	Parms.HeaderToRemove = std::move(HeaderToRemove);
 
-	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "RemoveHeader"))
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "RemoveHeader", SDK_PARMS_SIZE(Params::HttpBlueprintFunctionLibrary_RemoveHeader, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -239,7 +239,7 @@ class UHttpRequestProxyObject* UHttpRequestProxyObject::CreateHttpRequestProxyOb
 	Parms.InHeader = std::move(InHeader);
 	Parms.InBody = std::move(InBody);
 
-	if (InSDKUtils::CanCall(Func, "HttpRequestProxyObject", "CreateHttpRequestProxyObject"))
+	if (InSDKUtils::CanCall(Func, "HttpRequestProxyObject", "CreateHttpRequestProxyObject", SDK_PARMS_SIZE(Params::HttpRequestProxyObject_CreateHttpRequestProxyObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

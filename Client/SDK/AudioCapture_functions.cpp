@@ -31,7 +31,7 @@ bool UAudioCapture::GetAudioCaptureDeviceInfo(struct FAudioCaptureDeviceInfo* Ou
 
 	Params::AudioCapture_GetAudioCaptureDeviceInfo Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioCapture", "GetAudioCaptureDeviceInfo"))
+	if (InSDKUtils::CanCall(Func, "AudioCapture", "GetAudioCaptureDeviceInfo", SDK_PARMS_SIZE(Params::AudioCapture_GetAudioCaptureDeviceInfo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ bool UAudioCapture::IsCapturingAudio()
 
 	Params::AudioCapture_IsCapturingAudio Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioCapture", "IsCapturingAudio"))
+	if (InSDKUtils::CanCall(Func, "AudioCapture", "IsCapturingAudio", SDK_PARMS_SIZE(Params::AudioCapture_IsCapturingAudio, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -86,7 +86,7 @@ void UAudioCapture::StartCapturingAudio()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioCapture", "StartCapturingAudio");
 
-	if (InSDKUtils::CanCall(Func, "AudioCapture", "StartCapturingAudio"))
+	if (InSDKUtils::CanCall(Func, "AudioCapture", "StartCapturingAudio", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -108,7 +108,7 @@ void UAudioCapture::StopCapturingAudio()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioCapture", "StopCapturingAudio");
 
-	if (InSDKUtils::CanCall(Func, "AudioCapture", "StopCapturingAudio"))
+	if (InSDKUtils::CanCall(Func, "AudioCapture", "StopCapturingAudio", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -134,7 +134,7 @@ class UAudioCapture* UAudioCaptureFunctionLibrary::CreateAudioCapture()
 
 	Params::AudioCaptureFunctionLibrary_CreateAudioCapture Parms{};
 
-	if (InSDKUtils::CanCall(Func, "AudioCaptureFunctionLibrary", "CreateAudioCapture"))
+	if (InSDKUtils::CanCall(Func, "AudioCaptureFunctionLibrary", "CreateAudioCapture", SDK_PARMS_SIZE(Params::AudioCaptureFunctionLibrary_CreateAudioCapture, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -165,7 +165,7 @@ class FString UAudioCaptureBlueprintLibrary::Conv_AudioInputDeviceInfoToString(c
 
 	Parms.Info = std::move(Info);
 
-	if (InSDKUtils::CanCall(Func, "AudioCaptureBlueprintLibrary", "Conv_AudioInputDeviceInfoToString"))
+	if (InSDKUtils::CanCall(Func, "AudioCaptureBlueprintLibrary", "Conv_AudioInputDeviceInfoToString", SDK_PARMS_SIZE(Params::AudioCaptureBlueprintLibrary_Conv_AudioInputDeviceInfoToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -197,7 +197,7 @@ void UAudioCaptureBlueprintLibrary::GetAvailableAudioInputDevices(const class UO
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnObtainDevicesEvent = OnObtainDevicesEvent;
 
-	if (InSDKUtils::CanCall(Func, "AudioCaptureBlueprintLibrary", "GetAvailableAudioInputDevices"))
+	if (InSDKUtils::CanCall(Func, "AudioCaptureBlueprintLibrary", "GetAvailableAudioInputDevices", SDK_PARMS_SIZE(Params::AudioCaptureBlueprintLibrary_GetAvailableAudioInputDevices, OnObtainDevicesEvent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

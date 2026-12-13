@@ -30,7 +30,7 @@ void ABP_CombatEncounter_ExtractionActor_C::ExecuteUbergraph_BP_CombatEncounter_
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "ExecuteUbergraph_BP_CombatEncounter_ExtractionActor"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "ExecuteUbergraph_BP_CombatEncounter_ExtractionActor", SDK_PARMS_SIZE(Params::BP_CombatEncounter_ExtractionActor_C_ExecuteUbergraph_BP_CombatEncounter_ExtractionActor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_CombatEncounter_ExtractionActor_C::EvacuateAnim__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvacuateAnim__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "EvacuateAnim__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "EvacuateAnim__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_CombatEncounter_ExtractionActor_C::EvacuateAnim__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvacuateAnim__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "EvacuateAnim__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "EvacuateAnim__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_CombatEncounter_ExtractionActor_C::ArriveAnim__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ArriveAnim__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "ArriveAnim__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "ArriveAnim__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_CombatEncounter_ExtractionActor_C::ArriveAnim__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ArriveAnim__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "ArriveAnim__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "ArriveAnim__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_CombatEncounter_ExtractionActor_C::PlayEvacuationAnim() const
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEvacuationAnim", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "PlayEvacuationAnim"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "PlayEvacuationAnim", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void ABP_CombatEncounter_ExtractionActor_C::PlayArriveAnim() const
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayArriveAnim", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "PlayArriveAnim"))
+	if (InSDKUtils::CanCall(Func, "BP_CombatEncounter_ExtractionActor_C", "PlayArriveAnim", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

@@ -30,7 +30,7 @@ void UMoviePipelineBurnInWidget::OnOutputFrameStarted(class UMoviePipeline* ForP
 
 	Parms.ForPipeline = ForPipeline;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineBurnInWidget", "OnOutputFrameStarted"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineBurnInWidget", "OnOutputFrameStarted", SDK_PARMS_SIZE(Params::MoviePipelineBurnInWidget_OnOutputFrameStarted, ForPipeline)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -56,7 +56,7 @@ bool UMoviePipelineConsoleVariableSetting::AddConsoleVariable(const class FStrin
 	Parms.Name_0 = std::move(Name_0);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "AddConsoleVariable"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "AddConsoleVariable", SDK_PARMS_SIZE(Params::MoviePipelineConsoleVariableSetting_AddConsoleVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ bool UMoviePipelineConsoleVariableSetting::AddOrUpdateConsoleVariable(const clas
 	Parms.Name_0 = std::move(Name_0);
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "AddOrUpdateConsoleVariable"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "AddOrUpdateConsoleVariable", SDK_PARMS_SIZE(Params::MoviePipelineConsoleVariableSetting_AddOrUpdateConsoleVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -122,7 +122,7 @@ bool UMoviePipelineConsoleVariableSetting::RemoveConsoleVariable(const class FSt
 	Parms.Name_0 = std::move(Name_0);
 	Parms.bRemoveAllInstances = bRemoveAllInstances;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "RemoveConsoleVariable"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "RemoveConsoleVariable", SDK_PARMS_SIZE(Params::MoviePipelineConsoleVariableSetting_RemoveConsoleVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -155,7 +155,7 @@ bool UMoviePipelineConsoleVariableSetting::UpdateConsoleVariableEnableState(cons
 	Parms.Name_0 = std::move(Name_0);
 	Parms.bIsEnabled = bIsEnabled;
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "UpdateConsoleVariableEnableState"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "UpdateConsoleVariableEnableState", SDK_PARMS_SIZE(Params::MoviePipelineConsoleVariableSetting_UpdateConsoleVariableEnableState, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -183,7 +183,7 @@ TArray<struct FMoviePipelineConsoleVariableEntry> UMoviePipelineConsoleVariableS
 
 	Params::MoviePipelineConsoleVariableSetting_GetConsoleVariables Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "GetConsoleVariables"))
+	if (InSDKUtils::CanCall(Func, "MoviePipelineConsoleVariableSetting", "GetConsoleVariables", SDK_PARMS_SIZE(Params::MoviePipelineConsoleVariableSetting_GetConsoleVariables, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

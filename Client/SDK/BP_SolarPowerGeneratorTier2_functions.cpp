@@ -30,7 +30,7 @@ void ABP_SolarPowerGeneratorTier2_C::ExecuteUbergraph_BP_SolarPowerGeneratorTier
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "ExecuteUbergraph_BP_SolarPowerGeneratorTier2"))
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "ExecuteUbergraph_BP_SolarPowerGeneratorTier2", SDK_PARMS_SIZE(Params::BP_SolarPowerGeneratorTier2_C_ExecuteUbergraph_BP_SolarPowerGeneratorTier2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_SolarPowerGeneratorTier2_C::PostPlayBuildingEffect(bool bWasBuildingEff
 
 	Parms.bWasBuildingEffectPlayed = bWasBuildingEffectPlayed;
 
-	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_SolarPowerGeneratorTier2_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_SolarPowerGeneratorTier2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_SolarPowerGeneratorTier2_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_SolarPowerGeneratorTier2_C::Get_Meshes(class USceneComponent* Static_0,
 	Parms.Static_0 = Static_0;
 	Parms.Animated_0 = Animated_0;
 
-	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_SolarPowerGeneratorTier2_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

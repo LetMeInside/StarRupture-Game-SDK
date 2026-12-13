@@ -30,7 +30,7 @@ void UWBP_RecipeDetails_C::AddOrderName(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "AddOrderName"))
+	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "AddOrderName", SDK_PARMS_SIZE(Params::WBP_RecipeDetails_C_AddOrderName, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_RecipeDetails_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UWBP_RecipeDetails_C::ExecuteUbergraph_WBP_RecipeDetails(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "ExecuteUbergraph_WBP_RecipeDetails"))
+	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "ExecuteUbergraph_WBP_RecipeDetails", SDK_PARMS_SIZE(Params::WBP_RecipeDetails_C_ExecuteUbergraph_WBP_RecipeDetails, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UWBP_RecipeDetails_C::SetRecipeName(const class FText& InName)
 
 	Parms.InName = std::move(InName);
 
-	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "SetRecipeName"))
+	if (InSDKUtils::CanCall(Func, "WBP_RecipeDetails_C", "SetRecipeName", SDK_PARMS_SIZE(Params::WBP_RecipeDetails_C_SetRecipeName, InName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

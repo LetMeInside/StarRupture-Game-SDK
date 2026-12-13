@@ -38,7 +38,7 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawBox(const class UObject* Wo
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawBox"))
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawBox", SDK_PARMS_SIZE(Params::ChaosVDRuntimeBlueprintLibrary_RecordDebugDrawBox, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -74,7 +74,7 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawLine(const class UObject* W
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawLine"))
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawLine", SDK_PARMS_SIZE(Params::ChaosVDRuntimeBlueprintLibrary_RecordDebugDrawLine, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -110,7 +110,7 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawSphere(const class UObject*
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawSphere"))
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawSphere", SDK_PARMS_SIZE(Params::ChaosVDRuntimeBlueprintLibrary_RecordDebugDrawSphere, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -146,7 +146,7 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawVector(const class UObject*
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawVector"))
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawVector", SDK_PARMS_SIZE(Params::ChaosVDRuntimeBlueprintLibrary_RecordDebugDrawVector, Color)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

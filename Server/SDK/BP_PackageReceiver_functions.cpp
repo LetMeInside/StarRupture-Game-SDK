@@ -24,7 +24,7 @@ void ABP_PackageReceiver_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_PackageReceiver_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_PackageReceiver_C::Timeline_0__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline_0__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline_0__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_PackageReceiver_C::Timeline_0__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline_0__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Timeline_0__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_PackageReceiver_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_PackageReceiver_C::PostPlayBuildingEffect(bool bWasBuildingEffectPlayed
 
 	Parms.bWasBuildingEffectPlayed_PostPlayBuildingEffect = bWasBuildingEffectPlayed_PostPlayBuildingEffect;
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "PostPlayBuildingEffect"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "PostPlayBuildingEffect", SDK_PARMS_SIZE(Params::BP_PackageReceiver_C_PostPlayBuildingEffect, bWasBuildingEffectPlayed_PostPlayBuildingEffect)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -120,7 +120,7 @@ void ABP_PackageReceiver_C::OnItemsReceived()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemsReceived", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "OnItemsReceived"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "OnItemsReceived", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -141,7 +141,7 @@ void ABP_PackageReceiver_C::OnBuildingStateChanged(ECrBuildingState InState_OnBu
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_PackageReceiver_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -162,7 +162,7 @@ void ABP_PackageReceiver_C::ExecuteUbergraph_BP_PackageReceiver(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "ExecuteUbergraph_BP_PackageReceiver"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "ExecuteUbergraph_BP_PackageReceiver", SDK_PARMS_SIZE(Params::BP_PackageReceiver_C_ExecuteUbergraph_BP_PackageReceiver, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -177,7 +177,7 @@ void ABP_PackageReceiver_C::Drone_land()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Drone_land", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Drone_land"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "Drone_land", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -192,7 +192,7 @@ void ABP_PackageReceiver_C::DoorsOpen()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoorsOpen", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "DoorsOpen"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "DoorsOpen", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -207,7 +207,7 @@ void ABP_PackageReceiver_C::DoorsClose()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DoorsClose", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "DoorsClose"))
+	if (InSDKUtils::CanCall(Func, "BP_PackageReceiver_C", "DoorsClose", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

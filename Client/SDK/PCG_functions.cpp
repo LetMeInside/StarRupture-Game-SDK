@@ -30,7 +30,7 @@ class UPCGMetadata* UPCGData::MutableMetadata()
 
 	Params::PCGData_MutableMetadata Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGData", "MutableMetadata"))
+	if (InSDKUtils::CanCall(Func, "PCGData", "MutableMetadata", SDK_PARMS_SIZE(Params::PCGData_MutableMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -58,7 +58,7 @@ const class UPCGMetadata* UPCGData::ConstMetadata() const
 
 	Params::PCGData_ConstMetadata Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGData", "ConstMetadata"))
+	if (InSDKUtils::CanCall(Func, "PCGData", "ConstMetadata", SDK_PARMS_SIZE(Params::PCGData_ConstMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -89,7 +89,7 @@ int32 UPCGSettings::BP_GetTypeUnionOfIncidentEdges(const class FName& PinLabel) 
 
 	Parms.PinLabel = PinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGSettings", "BP_GetTypeUnionOfIncidentEdges"))
+	if (InSDKUtils::CanCall(Func, "PCGSettings", "BP_GetTypeUnionOfIncidentEdges", SDK_PARMS_SIZE(Params::PCGSettings_BP_GetTypeUnionOfIncidentEdges, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ bool UPCGSettings::UseSeed() const
 
 	Params::PCGSettings_UseSeed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSettings", "UseSeed"))
+	if (InSDKUtils::CanCall(Func, "PCGSettings", "UseSeed", SDK_PARMS_SIZE(Params::PCGSettings_UseSeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -146,7 +146,7 @@ bool UPCGAssetExporter::BP_ExportToAsset(class UPCGDataAsset* Asset)
 
 	Parms.Asset = Asset;
 
-	if (InSDKUtils::CanCall(Func, "PCGAssetExporter", "BP_ExportToAsset"))
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporter", "BP_ExportToAsset", SDK_PARMS_SIZE(Params::PCGAssetExporter_BP_ExportToAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ TSubclassOf<class UPCGDataAsset> UPCGAssetExporter::BP_GetAssetType() const
 
 	Params::PCGAssetExporter_BP_GetAssetType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGAssetExporter", "BP_GetAssetType"))
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporter", "BP_GetAssetType", SDK_PARMS_SIZE(Params::PCGAssetExporter_BP_GetAssetType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -205,7 +205,7 @@ class UPackage* UPCGAssetExporterUtils::CreateAsset(class UPCGAssetExporter* Exp
 	Parms.Exporter = Exporter;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "PCGAssetExporterUtils", "CreateAsset"))
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporterUtils", "CreateAsset", SDK_PARMS_SIZE(Params::PCGAssetExporterUtils_CreateAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -237,7 +237,7 @@ void UPCGAssetExporterUtils::UpdateAssets(const TArray<struct FAssetData>& PCGAs
 	Parms.PCGAssets = std::move(PCGAssets);
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "PCGAssetExporterUtils", "UpdateAssets"))
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporterUtils", "UpdateAssets", SDK_PARMS_SIZE(Params::PCGAssetExporterUtils_UpdateAssets, Parameters)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -265,7 +265,7 @@ void UPCGDeterminismTestBlueprintBase::ExecuteTest(const class UPCGNode* InPCGNo
 	Parms.InPCGNode = InPCGNode;
 	Parms.InOutTestResult = std::move(InOutTestResult);
 
-	if (InSDKUtils::CanCall(Func, "PCGDeterminismTestBlueprintBase", "ExecuteTest"))
+	if (InSDKUtils::CanCall(Func, "PCGDeterminismTestBlueprintBase", "ExecuteTest", SDK_PARMS_SIZE(Params::PCGDeterminismTestBlueprintBase_ExecuteTest, InOutTestResult)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -298,7 +298,7 @@ struct FPCGAttributePropertyInputSelector UPCGAttributePropertySelectorBlueprint
 	Parms.Selector = std::move(Selector);
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "CopyAndFixLast"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "CopyAndFixLast", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_CopyAndFixLast, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -333,7 +333,7 @@ struct FPCGAttributePropertyOutputSelector UPCGAttributePropertySelectorBlueprin
 	Parms.InputSelector = std::move(InputSelector);
 	Parms.InOptionalData = InOptionalData;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "CopyAndFixSource"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "CopyAndFixSource", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_CopyAndFixSource, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -364,7 +364,7 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetAttributeName(cons
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetAttributeName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetAttributeName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetAttributeName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -395,7 +395,7 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetDomainName(const s
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetDomainName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetDomainName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetDomainName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -426,7 +426,7 @@ const TArray<class FString> UPCGAttributePropertySelectorBlueprintHelpers::GetEx
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetExtraNames"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetExtraNames", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetExtraNames, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -457,7 +457,7 @@ EPCGExtraProperties UPCGAttributePropertySelectorBlueprintHelpers::GetExtraPrope
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetExtraProperty"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetExtraProperty", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetExtraProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -488,7 +488,7 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetName(const struct 
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -519,7 +519,7 @@ EPCGPointProperties UPCGAttributePropertySelectorBlueprintHelpers::GetPointPrope
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetPointProperty"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetPointProperty", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetPointProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -550,7 +550,7 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetPropertyName(const
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetPropertyName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetPropertyName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetPropertyName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -581,7 +581,7 @@ EPCGAttributePropertySelection UPCGAttributePropertySelectorBlueprintHelpers::Ge
 
 	Parms.Selector = std::move(Selector);
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetSelection"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetSelection", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_GetSelection, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -616,7 +616,7 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetAttributeName(struct FPCG
 	Parms.InAttributeName = InAttributeName;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetAttributeName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetAttributeName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_SetAttributeName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -653,7 +653,7 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetDomainName(struct FPCGAtt
 	Parms.InDomainName = InDomainName;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetDomainName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetDomainName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_SetDomainName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -690,7 +690,7 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetExtraProperty(struct FPCG
 	Parms.InExtraProperty = InExtraProperty;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetExtraProperty"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetExtraProperty", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_SetExtraProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -727,7 +727,7 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetPointProperty(struct FPCG
 	Parms.InPointProperty = InPointProperty;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetPointProperty"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetPointProperty", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_SetPointProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -764,7 +764,7 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetPropertyName(struct FPCGA
 	Parms.InPropertyName = InPropertyName;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetPropertyName"))
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetPropertyName", SDK_PARMS_SIZE(Params::PCGAttributePropertySelectorBlueprintHelpers_SetPropertyName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -794,7 +794,7 @@ TArray<class FName> UPCGMetadataSettingsBase::GetOutputDataFromPinOptions() cons
 
 	Params::PCGMetadataSettingsBase_GetOutputDataFromPinOptions Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataSettingsBase", "GetOutputDataFromPinOptions"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataSettingsBase", "GetOutputDataFromPinOptions", SDK_PARMS_SIZE(Params::PCGMetadataSettingsBase_GetOutputDataFromPinOptions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -822,7 +822,7 @@ class UPCGMetadata* UPCGSpatialData::CreateEmptyMetadata()
 
 	Params::PCGSpatialData_CreateEmptyMetadata Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "CreateEmptyMetadata"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "CreateEmptyMetadata", SDK_PARMS_SIZE(Params::PCGSpatialData_CreateEmptyMetadata, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -858,7 +858,7 @@ void UPCGSpatialData::InitializeFromData(const class UPCGSpatialData* InSource, 
 	Parms.bInheritMetadata = bInheritMetadata;
 	Parms.bInheritAttributes = bInheritAttributes;
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "InitializeFromData"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "InitializeFromData", SDK_PARMS_SIZE(Params::PCGSpatialData_InitializeFromData, bInheritAttributes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -886,7 +886,7 @@ void UPCGSpatialData::InitializeFromDataWithParams(const struct FPCGInitializeFr
 
 	Parms.InParams = std::move(InParams);
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "InitializeFromDataWithParams"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "InitializeFromDataWithParams", SDK_PARMS_SIZE(Params::PCGSpatialData_InitializeFromDataWithParams, InParams)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -912,7 +912,7 @@ struct FBox UPCGSpatialData::GetBounds() const
 
 	Params::PCGSpatialData_GetBounds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetBounds", SDK_PARMS_SIZE(Params::PCGSpatialData_GetBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -943,7 +943,7 @@ float UPCGSpatialData::GetDensityAtPosition(const struct FVector& InPosition) co
 
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetDensityAtPosition"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetDensityAtPosition", SDK_PARMS_SIZE(Params::PCGSpatialData_GetDensityAtPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -971,7 +971,7 @@ int32 UPCGSpatialData::GetDimension() const
 
 	Params::PCGSpatialData_GetDimension Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetDimension"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetDimension", SDK_PARMS_SIZE(Params::PCGSpatialData_GetDimension, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -999,7 +999,7 @@ struct FVector UPCGSpatialData::GetNormal() const
 
 	Params::PCGSpatialData_GetNormal Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetNormal"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetNormal", SDK_PARMS_SIZE(Params::PCGSpatialData_GetNormal, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1027,7 +1027,7 @@ struct FBox UPCGSpatialData::GetStrictBounds() const
 
 	Params::PCGSpatialData_GetStrictBounds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetStrictBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetStrictBounds", SDK_PARMS_SIZE(Params::PCGSpatialData_GetStrictBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1055,7 +1055,7 @@ bool UPCGSpatialData::HasNonTrivialTransform() const
 
 	Params::PCGSpatialData_HasNonTrivialTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "HasNonTrivialTransform"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "HasNonTrivialTransform", SDK_PARMS_SIZE(Params::PCGSpatialData_HasNonTrivialTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1086,7 +1086,7 @@ class UPCGIntersectionData* UPCGSpatialData::K2_IntersectWith(const class UPCGSp
 
 	Parms.InOther = InOther;
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_IntersectWith"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_IntersectWith", SDK_PARMS_SIZE(Params::PCGSpatialData_K2_IntersectWith, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1119,7 +1119,7 @@ class UPCGSpatialData* UPCGSpatialData::K2_ProjectOn(const class UPCGSpatialData
 	Parms.InOther = InOther;
 	Parms.InParams = std::move(InParams);
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_ProjectOn"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_ProjectOn", SDK_PARMS_SIZE(Params::PCGSpatialData_K2_ProjectOn, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1157,7 +1157,7 @@ bool UPCGSpatialData::K2_ProjectPoint(const struct FTransform& InTransform, cons
 	Parms.InParams = std::move(InParams);
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_ProjectPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_ProjectPoint", SDK_PARMS_SIZE(Params::PCGSpatialData_K2_ProjectPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1196,7 +1196,7 @@ bool UPCGSpatialData::K2_SamplePoint(const struct FTransform& Transform, const s
 	Parms.Bounds = std::move(Bounds);
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_SamplePoint"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_SamplePoint", SDK_PARMS_SIZE(Params::PCGSpatialData_K2_SamplePoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1230,7 +1230,7 @@ class UPCGDifferenceData* UPCGSpatialData::K2_Subtract(const class UPCGSpatialDa
 
 	Parms.InOther = InOther;
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_Subtract"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_Subtract", SDK_PARMS_SIZE(Params::PCGSpatialData_K2_Subtract, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1261,7 +1261,7 @@ class UPCGUnionData* UPCGSpatialData::K2_UnionWith(const class UPCGSpatialData* 
 
 	Parms.InOther = InOther;
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_UnionWith"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_UnionWith", SDK_PARMS_SIZE(Params::PCGSpatialData_K2_UnionWith, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1289,7 +1289,7 @@ const class UPCGPointData* UPCGSpatialData::ToPointData() const
 
 	Params::PCGSpatialData_ToPointData Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "ToPointData"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "ToPointData", SDK_PARMS_SIZE(Params::PCGSpatialData_ToPointData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1320,7 +1320,7 @@ const class UPCGPointData* UPCGSpatialData::ToPointDataWithContext(struct FPCGCo
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "ToPointDataWithContext"))
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "ToPointDataWithContext", SDK_PARMS_SIZE(Params::PCGSpatialData_ToPointDataWithContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1354,7 +1354,7 @@ void UPCGBasePointData::BP_SetPointsFrom(const class UPCGBasePointData* InData, 
 	Parms.InData = InData;
 	Parms.InDataIndices = std::move(InDataIndices);
 
-	if (InSDKUtils::CanCall(Func, "PCGBasePointData", "BP_SetPointsFrom"))
+	if (InSDKUtils::CanCall(Func, "PCGBasePointData", "BP_SetPointsFrom", SDK_PARMS_SIZE(Params::PCGBasePointData_BP_SetPointsFrom, InDataIndices)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1382,7 +1382,7 @@ void UPCGManagedComponent::SetGeneratedComponentFromBP(TSoftObjectPtr<class UAct
 
 	Parms.InGeneratedComponent = InGeneratedComponent;
 
-	if (InSDKUtils::CanCall(Func, "PCGManagedComponent", "SetGeneratedComponentFromBP"))
+	if (InSDKUtils::CanCall(Func, "PCGManagedComponent", "SetGeneratedComponentFromBP", SDK_PARMS_SIZE(Params::PCGManagedComponent_SetGeneratedComponentFromBP, InGeneratedComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1404,7 +1404,7 @@ void UPCGProceduralISMComponent::ClearInstances()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGProceduralISMComponent", "ClearInstances");
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "ClearInstances"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "ClearInstances", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1430,7 +1430,7 @@ void UPCGProceduralISMComponent::GetBounds(struct FBox* OutWorldBounds)
 
 	Params::PCGProceduralISMComponent_GetBounds Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetBounds", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_GetBounds, OutWorldBounds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1461,7 +1461,7 @@ void UPCGProceduralISMComponent::SetBounds(const struct FBox& InWorldBounds)
 
 	Parms.InWorldBounds = std::move(InWorldBounds);
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetBounds", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_SetBounds, InWorldBounds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1491,7 +1491,7 @@ void UPCGProceduralISMComponent::SetCullDistances(int32 InStartCullDistance, int
 	Parms.InStartCullDistance = InStartCullDistance;
 	Parms.InEndCullDistance = InEndCullDistance;
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetCullDistances"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetCullDistances", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_SetCullDistances, InEndCullDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1519,7 +1519,7 @@ void UPCGProceduralISMComponent::SetLocalBounds(const struct FBox& InWorldBounds
 
 	Parms.InWorldBounds = std::move(InWorldBounds);
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetLocalBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetLocalBounds", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_SetLocalBounds, InWorldBounds)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1547,7 +1547,7 @@ void UPCGProceduralISMComponent::SetMinDrawDistance(int32 InMinDrawDistance)
 
 	Parms.InMinDrawDistance = InMinDrawDistance;
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetMinDrawDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetMinDrawDistance", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_SetMinDrawDistance, InMinDrawDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1575,7 +1575,7 @@ void UPCGProceduralISMComponent::SetNumCustomDataFloats(int32 InNumCustomDataFlo
 
 	Parms.InNumCustomDataFloats = InNumCustomDataFloats;
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetNumCustomDataFloats"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetNumCustomDataFloats", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_SetNumCustomDataFloats, InNumCustomDataFloats)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1603,7 +1603,7 @@ void UPCGProceduralISMComponent::SetNumInstances(int32 InNumInstances)
 
 	Parms.InNumInstances = InNumInstances;
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetNumInstances"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetNumInstances", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_SetNumInstances, InNumInstances)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1630,7 +1630,7 @@ void UPCGProceduralISMComponent::GetCullDistances(int32* OutStartCullDistance, i
 
 	Params::PCGProceduralISMComponent_GetCullDistances Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetCullDistances"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetCullDistances", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_GetCullDistances, OutEndCullDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1662,7 +1662,7 @@ void UPCGProceduralISMComponent::GetMinDrawDistance(int32* OutMinDrawDistance) c
 
 	Params::PCGProceduralISMComponent_GetMinDrawDistance Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetMinDrawDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetMinDrawDistance", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_GetMinDrawDistance, OutMinDrawDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1691,7 +1691,7 @@ int32 UPCGProceduralISMComponent::GetNumCustomDataFloats() const
 
 	Params::PCGProceduralISMComponent_GetNumCustomDataFloats Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetNumCustomDataFloats"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetNumCustomDataFloats", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_GetNumCustomDataFloats, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1719,7 +1719,7 @@ int32 UPCGProceduralISMComponent::GetNumInstances() const
 
 	Params::PCGProceduralISMComponent_GetNumInstances Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetNumInstances"))
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetNumInstances", SDK_PARMS_SIZE(Params::PCGProceduralISMComponent_GetNumInstances, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1752,7 +1752,7 @@ float UPCGPolyLineData::GetAlphaAtDistance(int32 SegmentIndex, double Distance) 
 	Parms.SegmentIndex = SegmentIndex;
 	Parms.Distance = Distance;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetAlphaAtDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetAlphaAtDistance", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetAlphaAtDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1785,7 +1785,7 @@ double UPCGPolyLineData::GetCurvatureAtDistance(int32 SegmentIndex, double Dista
 	Parms.SegmentIndex = SegmentIndex;
 	Parms.Distance = Distance;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetCurvatureAtDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetCurvatureAtDistance", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetCurvatureAtDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1816,7 +1816,7 @@ double UPCGPolyLineData::GetDistanceAtSegmentStart(int32 SegmentIndex) const
 
 	Parms.SegmentIndex = SegmentIndex;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetDistanceAtSegmentStart"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetDistanceAtSegmentStart", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetDistanceAtSegmentStart, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1847,7 +1847,7 @@ float UPCGPolyLineData::GetInputKeyAtAlpha(float Alpha) const
 
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetInputKeyAtAlpha"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetInputKeyAtAlpha", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetInputKeyAtAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1880,7 +1880,7 @@ float UPCGPolyLineData::GetInputKeyAtDistance(int32 SegmentIndex, double Distanc
 	Parms.SegmentIndex = SegmentIndex;
 	Parms.Distance = Distance;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetInputKeyAtDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetInputKeyAtDistance", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetInputKeyAtDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1908,7 +1908,7 @@ double UPCGPolyLineData::GetLength() const
 
 	Params::PCGPolyLineData_GetLength Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLength"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLength", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1939,7 +1939,7 @@ struct FVector UPCGPolyLineData::GetLocationAtAlpha(float Alpha) const
 
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLocationAtAlpha"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLocationAtAlpha", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetLocationAtAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1974,7 +1974,7 @@ struct FVector UPCGPolyLineData::GetLocationAtDistance(int32 SegmentIndex, doubl
 	Parms.Distance = Distance;
 	Parms.bWorldSpace = bWorldSpace;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLocationAtDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLocationAtDistance", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetLocationAtDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2002,7 +2002,7 @@ int32 UPCGPolyLineData::GetNumSegments() const
 
 	Params::PCGPolyLineData_GetNumSegments Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetNumSegments"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetNumSegments", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetNumSegments, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2033,7 +2033,7 @@ double UPCGPolyLineData::GetSegmentLength(int32 SegmentIndex) const
 
 	Parms.SegmentIndex = SegmentIndex;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetSegmentLength"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetSegmentLength", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetSegmentLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2065,7 +2065,7 @@ void UPCGPolyLineData::GetTangentsAtSegmentStart(int32 SegmentIndex, struct FVec
 
 	Parms.SegmentIndex = SegmentIndex;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTangentsAtSegmentStart"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTangentsAtSegmentStart", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetTangentsAtSegmentStart, OutLeaveTangent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2097,7 +2097,7 @@ struct FTransform UPCGPolyLineData::GetTransform() const
 
 	Params::PCGPolyLineData_GetTransform Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTransform"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTransform", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2128,7 +2128,7 @@ struct FTransform UPCGPolyLineData::GetTransformAtAlpha(float Alpha) const
 
 	Parms.Alpha = Alpha;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTransformAtAlpha"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTransformAtAlpha", SDK_PARMS_SIZE(Params::PCGPolyLineData_GetTransformAtAlpha, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2156,7 +2156,7 @@ bool UPCGPolyLineData::IsClosed() const
 
 	Params::PCGPolyLineData_IsClosed Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "IsClosed"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "IsClosed", SDK_PARMS_SIZE(Params::PCGPolyLineData_IsClosed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2193,7 +2193,7 @@ struct FTransform UPCGPolyLineData::K2_GetTransformAtDistance(int32 SegmentIndex
 	Parms.OutBounds = std::move(OutBounds);
 	Parms.bWorldSpace = bWorldSpace;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "K2_GetTransformAtDistance"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "K2_GetTransformAtDistance", SDK_PARMS_SIZE(Params::PCGPolyLineData_K2_GetTransformAtDistance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2228,7 +2228,7 @@ void UPCGPolyLineData::WriteMetadataToPoint(float InputKey, struct FPCGPoint* Ou
 	Parms.InputKey = InputKey;
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "WriteMetadataToPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "WriteMetadataToPoint", SDK_PARMS_SIZE(Params::PCGPolyLineData_WriteMetadataToPoint, OutMetadata)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2259,7 +2259,7 @@ void UPCGBaseTextureData::SetDensityFunctionEquivalent(EPCGTextureDensityFunctio
 
 	Parms.DensityFunction = DensityFunction;
 
-	if (InSDKUtils::CanCall(Func, "PCGBaseTextureData", "SetDensityFunctionEquivalent"))
+	if (InSDKUtils::CanCall(Func, "PCGBaseTextureData", "SetDensityFunctionEquivalent", SDK_PARMS_SIZE(Params::PCGBaseTextureData_SetDensityFunctionEquivalent, DensityFunction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2285,7 +2285,7 @@ EPCGTextureDensityFunction UPCGBaseTextureData::GetDensityFunctionEquivalent() c
 
 	Params::PCGBaseTextureData_GetDensityFunctionEquivalent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBaseTextureData", "GetDensityFunctionEquivalent"))
+	if (InSDKUtils::CanCall(Func, "PCGBaseTextureData", "GetDensityFunctionEquivalent", SDK_PARMS_SIZE(Params::PCGBaseTextureData_GetDensityFunctionEquivalent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2315,7 +2315,7 @@ void UPCGUnionData::AddData(const class UPCGSpatialData* InData)
 
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "PCGUnionData", "AddData"))
+	if (InSDKUtils::CanCall(Func, "PCGUnionData", "AddData", SDK_PARMS_SIZE(Params::PCGUnionData_AddData, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2345,7 +2345,7 @@ void UPCGUnionData::Initialize(const class UPCGSpatialData* InA, const class UPC
 	Parms.InA = InA;
 	Parms.InB = InB;
 
-	if (InSDKUtils::CanCall(Func, "PCGUnionData", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGUnionData", "Initialize", SDK_PARMS_SIZE(Params::PCGUnionData_Initialize, InB)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2376,7 +2376,7 @@ bool UPCGGraphParametersHelpers::GetBoolParameter(const class UPCGGraphInterface
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetBoolParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetBoolParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2409,7 +2409,7 @@ uint8 UPCGGraphParametersHelpers::GetByteParameter(const class UPCGGraphInterfac
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetByteParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetByteParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetByteParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2442,7 +2442,7 @@ class UClass* UPCGGraphParametersHelpers::GetClassParameter(const class UPCGGrap
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetClassParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetClassParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetClassParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2475,7 +2475,7 @@ double UPCGGraphParametersHelpers::GetDoubleParameter(const class UPCGGraphInter
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetDoubleParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetDoubleParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetDoubleParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2508,7 +2508,7 @@ uint8 UPCGGraphParametersHelpers::GetEnumParameter(const class UPCGGraphInterfac
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetEnumParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetEnumParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetEnumParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2541,7 +2541,7 @@ float UPCGGraphParametersHelpers::GetFloatParameter(const class UPCGGraphInterfa
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetFloatParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetFloatParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2574,7 +2574,7 @@ int32 UPCGGraphParametersHelpers::GetInt32Parameter(const class UPCGGraphInterfa
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetInt32Parameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetInt32Parameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetInt32Parameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2607,7 +2607,7 @@ int64 UPCGGraphParametersHelpers::GetInt64Parameter(const class UPCGGraphInterfa
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetInt64Parameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetInt64Parameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetInt64Parameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2640,7 +2640,7 @@ class FName UPCGGraphParametersHelpers::GetNameParameter(const class UPCGGraphIn
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetNameParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetNameParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetNameParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2673,7 +2673,7 @@ class UObject* UPCGGraphParametersHelpers::GetObjectParameter(const class UPCGGr
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetObjectParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetObjectParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetObjectParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2706,7 +2706,7 @@ struct FQuat UPCGGraphParametersHelpers::GetQuaternionParameter(const class UPCG
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetQuaternionParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetQuaternionParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetQuaternionParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2739,7 +2739,7 @@ struct FRotator UPCGGraphParametersHelpers::GetRotatorParameter(const class UPCG
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetRotatorParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetRotatorParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetRotatorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2772,7 +2772,7 @@ TSoftClassPtr<class UClass> UPCGGraphParametersHelpers::GetSoftClassParameter(co
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftClassParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftClassParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetSoftClassParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2805,7 +2805,7 @@ TSoftObjectPtr<class UObject> UPCGGraphParametersHelpers::GetSoftObjectParameter
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftObjectParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftObjectParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetSoftObjectParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2838,7 +2838,7 @@ struct FSoftObjectPath UPCGGraphParametersHelpers::GetSoftObjectPathParameter(co
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftObjectPathParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftObjectPathParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetSoftObjectPathParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2871,7 +2871,7 @@ class FString UPCGGraphParametersHelpers::GetStringParameter(const class UPCGGra
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetStringParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetStringParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetStringParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2904,7 +2904,7 @@ struct FTransform UPCGGraphParametersHelpers::GetTransformParameter(const class 
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetTransformParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetTransformParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetTransformParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2937,7 +2937,7 @@ struct FVector2D UPCGGraphParametersHelpers::GetVector2DParameter(const class UP
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVector2DParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVector2DParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetVector2DParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -2970,7 +2970,7 @@ struct FVector4 UPCGGraphParametersHelpers::GetVector4Parameter(const class UPCG
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVector4Parameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVector4Parameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetVector4Parameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3003,7 +3003,7 @@ struct FVector UPCGGraphParametersHelpers::GetVectorParameter(const class UPCGGr
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVectorParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVectorParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_GetVectorParameter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3036,7 +3036,7 @@ bool UPCGGraphParametersHelpers::IsOverridden(const class UPCGGraphInterface* Gr
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "IsOverridden"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "IsOverridden", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_IsOverridden, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3070,7 +3070,7 @@ void UPCGGraphParametersHelpers::SetBoolParameter(class UPCGGraphInterface* Grap
 	Parms.Name_0 = Name_0;
 	Parms.bValue = bValue;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetBoolParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetBoolParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetBoolParameter, bValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3102,7 +3102,7 @@ void UPCGGraphParametersHelpers::SetByteParameter(class UPCGGraphInterface* Grap
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetByteParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetByteParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetByteParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3134,7 +3134,7 @@ void UPCGGraphParametersHelpers::SetClassParameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetClassParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetClassParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetClassParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3166,7 +3166,7 @@ void UPCGGraphParametersHelpers::SetDoubleParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetDoubleParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetDoubleParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetDoubleParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3200,7 +3200,7 @@ void UPCGGraphParametersHelpers::SetEnumParameter(class UPCGGraphInterface* Grap
 	Parms.Value = Value;
 	Parms.Enum = Enum;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetEnumParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetEnumParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetEnumParameter, Enum)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3232,7 +3232,7 @@ void UPCGGraphParametersHelpers::SetFloatParameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetFloatParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetFloatParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetFloatParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3264,7 +3264,7 @@ void UPCGGraphParametersHelpers::SetInt32Parameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetInt32Parameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetInt32Parameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetInt32Parameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3296,7 +3296,7 @@ void UPCGGraphParametersHelpers::SetInt64Parameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetInt64Parameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetInt64Parameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetInt64Parameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3328,7 +3328,7 @@ void UPCGGraphParametersHelpers::SetNameParameter(class UPCGGraphInterface* Grap
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetNameParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetNameParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetNameParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3360,7 +3360,7 @@ void UPCGGraphParametersHelpers::SetObjectParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetObjectParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetObjectParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetObjectParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3392,7 +3392,7 @@ void UPCGGraphParametersHelpers::SetQuaternionParameter(class UPCGGraphInterface
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetQuaternionParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetQuaternionParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetQuaternionParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3424,7 +3424,7 @@ void UPCGGraphParametersHelpers::SetRotatorParameter(class UPCGGraphInterface* G
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetRotatorParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetRotatorParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetRotatorParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3456,7 +3456,7 @@ void UPCGGraphParametersHelpers::SetSoftClassParameter(class UPCGGraphInterface*
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftClassParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftClassParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetSoftClassParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3488,7 +3488,7 @@ void UPCGGraphParametersHelpers::SetSoftObjectParameter(class UPCGGraphInterface
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftObjectParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftObjectParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetSoftObjectParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3520,7 +3520,7 @@ void UPCGGraphParametersHelpers::SetSoftObjectPathParameter(class UPCGGraphInter
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftObjectPathParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftObjectPathParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetSoftObjectPathParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3552,7 +3552,7 @@ void UPCGGraphParametersHelpers::SetStringParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetStringParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetStringParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetStringParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3584,7 +3584,7 @@ void UPCGGraphParametersHelpers::SetTransformParameter(class UPCGGraphInterface*
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetTransformParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetTransformParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetTransformParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3616,7 +3616,7 @@ void UPCGGraphParametersHelpers::SetVector2DParameter(class UPCGGraphInterface* 
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVector2DParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVector2DParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetVector2DParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3648,7 +3648,7 @@ void UPCGGraphParametersHelpers::SetVector4Parameter(class UPCGGraphInterface* G
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVector4Parameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVector4Parameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetVector4Parameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3680,7 +3680,7 @@ void UPCGGraphParametersHelpers::SetVectorParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVectorParameter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVectorParameter", SDK_PARMS_SIZE(Params::PCGGraphParametersHelpers_SetVectorParameter, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3702,7 +3702,7 @@ void UPCGFunctionPrototypes::PrototypeWithNoParams()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGFunctionPrototypes", "PrototypeWithNoParams");
 
-	if (InSDKUtils::CanCall(Func, "PCGFunctionPrototypes", "PrototypeWithNoParams"))
+	if (InSDKUtils::CanCall(Func, "PCGFunctionPrototypes", "PrototypeWithNoParams", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3732,7 +3732,7 @@ void UPCGFunctionPrototypes::PrototypeWithPointAndMetadata(const struct FPCGPoin
 	Parms.Point = std::move(Point);
 	Parms.MetaData = MetaData;
 
-	if (InSDKUtils::CanCall(Func, "PCGFunctionPrototypes", "PrototypeWithPointAndMetadata"))
+	if (InSDKUtils::CanCall(Func, "PCGFunctionPrototypes", "PrototypeWithPointAndMetadata", SDK_PARMS_SIZE(Params::PCGFunctionPrototypes_PrototypeWithPointAndMetadata, MetaData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3768,7 +3768,7 @@ void UPCGOctreeQueries::GetClosestPoint(const class UPCGPointData* InPointData, 
 	Parms.bInDiscardCenter = bInDiscardCenter;
 	Parms.InSearchDistance = InSearchDistance;
 
-	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetClosestPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetClosestPoint", SDK_PARMS_SIZE(Params::PCGOctreeQueries_GetClosestPoint, InSearchDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3808,7 +3808,7 @@ void UPCGOctreeQueries::GetClosestPointFromOtherPoint(const class UPCGPointData*
 	Parms.InPointIndex = InPointIndex;
 	Parms.InSearchDistance = InSearchDistance;
 
-	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetClosestPointFromOtherPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetClosestPointFromOtherPoint", SDK_PARMS_SIZE(Params::PCGOctreeQueries_GetClosestPointFromOtherPoint, InSearchDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3848,7 +3848,7 @@ void UPCGOctreeQueries::GetFarthestPoint(const class UPCGPointData* InPointData,
 	Parms.InCenter = std::move(InCenter);
 	Parms.InSearchDistance = InSearchDistance;
 
-	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetFarthestPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetFarthestPoint", SDK_PARMS_SIZE(Params::PCGOctreeQueries_GetFarthestPoint, InSearchDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3888,7 +3888,7 @@ void UPCGOctreeQueries::GetFarthestPointFromOtherPoint(const class UPCGPointData
 	Parms.InPointIndex = InPointIndex;
 	Parms.InSearchDistance = InSearchDistance;
 
-	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetFarthestPointFromOtherPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetFarthestPointFromOtherPoint", SDK_PARMS_SIZE(Params::PCGOctreeQueries_GetFarthestPointFromOtherPoint, InSearchDistance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3925,7 +3925,7 @@ TArray<struct FPCGPoint> UPCGOctreeQueries::GetPointsInsideBounds(const class UP
 	Parms.InPointData = InPointData;
 	Parms.InBounds = std::move(InBounds);
 
-	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetPointsInsideBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetPointsInsideBounds", SDK_PARMS_SIZE(Params::PCGOctreeQueries_GetPointsInsideBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3960,7 +3960,7 @@ TArray<struct FPCGPoint> UPCGOctreeQueries::GetPointsInsideSphere(const class UP
 	Parms.InCenter = std::move(InCenter);
 	Parms.InRadius = InRadius;
 
-	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetPointsInsideSphere"))
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetPointsInsideSphere", SDK_PARMS_SIZE(Params::PCGOctreeQueries_GetPointsInsideSphere, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -3990,7 +3990,7 @@ void UPCGDifferenceData::Initialize(const class UPCGSpatialData* InData)
 
 	Parms.InData = InData;
 
-	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "Initialize", SDK_PARMS_SIZE(Params::PCGDifferenceData_Initialize, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4018,7 +4018,7 @@ void UPCGDifferenceData::K2_AddDifference(const class UPCGSpatialData* InDiffere
 
 	Parms.InDifference = InDifference;
 
-	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "K2_AddDifference"))
+	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "K2_AddDifference", SDK_PARMS_SIZE(Params::PCGDifferenceData_K2_AddDifference, InDifference)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4046,7 +4046,7 @@ void UPCGDifferenceData::SetDensityFunction(EPCGDifferenceDensityFunction InDens
 
 	Parms.InDensityFunction = InDensityFunction;
 
-	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "SetDensityFunction"))
+	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "SetDensityFunction", SDK_PARMS_SIZE(Params::PCGDifferenceData_SetDensityFunction, InDensityFunction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4076,7 +4076,7 @@ void UPCGIntersectionData::Initialize(const class UPCGSpatialData* InA, const cl
 	Parms.InA = InA;
 	Parms.InB = InB;
 
-	if (InSDKUtils::CanCall(Func, "PCGIntersectionData", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGIntersectionData", "Initialize", SDK_PARMS_SIZE(Params::PCGIntersectionData_Initialize, InB)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4104,7 +4104,7 @@ void UPCGPointData::SetPoints(const TArray<struct FPCGPoint>& InPoints)
 
 	Parms.InPoints = std::move(InPoints);
 
-	if (InSDKUtils::CanCall(Func, "PCGPointData", "SetPoints"))
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "SetPoints", SDK_PARMS_SIZE(Params::PCGPointData_SetPoints, InPoints)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4130,7 +4130,7 @@ int32 UPCGPointData::GetNumPoints() const
 
 	Params::PCGPointData_GetNumPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetNumPoints"))
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetNumPoints", SDK_PARMS_SIZE(Params::PCGPointData_GetNumPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4161,7 +4161,7 @@ struct FPCGPoint UPCGPointData::GetPoint(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPoint", SDK_PARMS_SIZE(Params::PCGPointData_GetPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4189,7 +4189,7 @@ const TArray<struct FPCGPoint> UPCGPointData::GetPoints() const
 
 	Params::PCGPointData_GetPoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPoints"))
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPoints", SDK_PARMS_SIZE(Params::PCGPointData_GetPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4217,7 +4217,7 @@ TArray<struct FPCGPoint> UPCGPointData::GetPointsCopy() const
 
 	Params::PCGPointData_GetPointsCopy Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPointsCopy"))
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPointsCopy", SDK_PARMS_SIZE(Params::PCGPointData_GetPointsCopy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4245,7 +4245,7 @@ bool UPCGPointData::IsEmpty() const
 
 	Params::PCGPointData_IsEmpty Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPointData", "IsEmpty"))
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "IsEmpty", SDK_PARMS_SIZE(Params::PCGPointData_IsEmpty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4281,7 +4281,7 @@ void UPCGRenderTargetData::Initialize(class UTextureRenderTarget2D* InRenderTarg
 	Parms.bInSkipReadbackToCPU = bInSkipReadbackToCPU;
 	Parms.bInTakeOwnershipOfRenderTarget = bInTakeOwnershipOfRenderTarget;
 
-	if (InSDKUtils::CanCall(Func, "PCGRenderTargetData", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGRenderTargetData", "Initialize", SDK_PARMS_SIZE(Params::PCGRenderTargetData_Initialize, bInTakeOwnershipOfRenderTarget)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4309,7 +4309,7 @@ void UPCGSplineData::Initialize(const class USplineComponent* InSpline)
 
 	Parms.InSpline = InSpline;
 
-	if (InSDKUtils::CanCall(Func, "PCGSplineData", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "Initialize", SDK_PARMS_SIZE(Params::PCGSplineData_Initialize, InSpline)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4343,7 +4343,7 @@ void UPCGSplineData::K2_Initialize(const TArray<struct FSplinePoint>& InSplinePo
 	Parms.InTransform = std::move(InTransform);
 	Parms.InOptionalEntryKeys = std::move(InOptionalEntryKeys);
 
-	if (InSDKUtils::CanCall(Func, "PCGSplineData", "K2_Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "K2_Initialize", SDK_PARMS_SIZE(Params::PCGSplineData_K2_Initialize, InOptionalEntryKeys)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4369,7 +4369,7 @@ TArray<int64> UPCGSplineData::GetMetadataEntryKeysForSplinePoints() const
 
 	Params::PCGSplineData_GetMetadataEntryKeysForSplinePoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSplineData", "GetMetadataEntryKeysForSplinePoints"))
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "GetMetadataEntryKeysForSplinePoints", SDK_PARMS_SIZE(Params::PCGSplineData_GetMetadataEntryKeysForSplinePoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4397,7 +4397,7 @@ TArray<struct FSplinePoint> UPCGSplineData::GetSplinePoints() const
 
 	Params::PCGSplineData_GetSplinePoints Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGSplineData", "GetSplinePoints"))
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "GetSplinePoints", SDK_PARMS_SIZE(Params::PCGSplineData_GetSplinePoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4425,7 +4425,7 @@ void UPCGBlueprintElement::ApplyPreconfiguredSettings(const struct FPCGPreConfig
 
 	Parms.InPreconfigureInfo = std::move(InPreconfigureInfo);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "ApplyPreconfiguredSettings"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "ApplyPreconfiguredSettings", SDK_PARMS_SIZE(Params::PCGBlueprintElement_ApplyPreconfiguredSettings, InPreconfigureInfo)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4447,7 +4447,7 @@ void UPCGBlueprintElement::Execute(const struct FPCGDataCollection& Input, struc
 
 	Parms.Input = std::move(Input);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "Execute"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "Execute", SDK_PARMS_SIZE(Params::PCGBlueprintElement_Execute, Output)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4474,7 +4474,7 @@ void UPCGBlueprintElement::ExecuteWithContext(struct FPCGContext& InContext, con
 	Parms.InContext = std::move(InContext);
 	Parms.Input = std::move(Input);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "ExecuteWithContext"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "ExecuteWithContext", SDK_PARMS_SIZE(Params::PCGBlueprintElement_ExecuteWithContext, Output)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4505,7 +4505,7 @@ TSet<class FName> UPCGBlueprintElement::CustomInputLabels() const
 
 	Params::PCGBlueprintElement_CustomInputLabels Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "CustomInputLabels"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "CustomInputLabels", SDK_PARMS_SIZE(Params::PCGBlueprintElement_CustomInputLabels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4533,7 +4533,7 @@ TSet<class FName> UPCGBlueprintElement::CustomOutputLabels() const
 
 	Params::PCGBlueprintElement_CustomOutputLabels Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "CustomOutputLabels"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "CustomOutputLabels", SDK_PARMS_SIZE(Params::PCGBlueprintElement_CustomOutputLabels, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4564,7 +4564,7 @@ int32 UPCGBlueprintElement::DynamicPinTypesOverride(const class UPCGSettings* In
 	Parms.InSettings = InSettings;
 	Parms.InPin = InPin;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "DynamicPinTypesOverride"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "DynamicPinTypesOverride", SDK_PARMS_SIZE(Params::PCGBlueprintElement_DynamicPinTypesOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4592,7 +4592,7 @@ struct FPCGContext UPCGBlueprintElement::GetContext() const
 
 	Params::PCGBlueprintElement_GetContext Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetContext"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetContext", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4624,7 +4624,7 @@ bool UPCGBlueprintElement::GetInputPinByLabel(class FName InPinLabel, struct FPC
 
 	Parms.InPinLabel = InPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetInputPinByLabel"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetInputPinByLabel", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetInputPinByLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4655,7 +4655,7 @@ TArray<struct FPCGPinProperties> UPCGBlueprintElement::GetInputPins() const
 
 	Params::PCGBlueprintElement_GetInputPins Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetInputPins"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetInputPins", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetInputPins, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4687,7 +4687,7 @@ bool UPCGBlueprintElement::GetOutputPinByLabel(class FName InPinLabel, struct FP
 
 	Parms.InPinLabel = InPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetOutputPinByLabel"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetOutputPinByLabel", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetOutputPinByLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4718,7 +4718,7 @@ TArray<struct FPCGPinProperties> UPCGBlueprintElement::GetOutputPins() const
 
 	Params::PCGBlueprintElement_GetOutputPins Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetOutputPins"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetOutputPins", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetOutputPins, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4749,7 +4749,7 @@ struct FRandomStream UPCGBlueprintElement::GetRandomStream(struct FPCGContext& I
 
 	Parms.InContext = std::move(InContext);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetRandomStream"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetRandomStream", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetRandomStream, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4782,7 +4782,7 @@ int32 UPCGBlueprintElement::GetSeed(struct FPCGContext& InContext) const
 
 	Parms.InContext = std::move(InContext);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetSeed"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetSeed", SDK_PARMS_SIZE(Params::PCGBlueprintElement_GetSeed, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4810,7 +4810,7 @@ bool UPCGBlueprintElement::IsCacheableOverride() const
 
 	Params::PCGBlueprintElement_IsCacheableOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IsCacheableOverride"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IsCacheableOverride", SDK_PARMS_SIZE(Params::PCGBlueprintElement_IsCacheableOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4849,7 +4849,7 @@ void UPCGBlueprintElement::IterationLoop(struct FPCGContext& InContext, int64 Nu
 	Parms.OptionalB = OptionalB;
 	Parms.OptionalOutData = OptionalOutData;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IterationLoop"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IterationLoop", SDK_PARMS_SIZE(Params::PCGBlueprintElement_IterationLoop, OptionalOutData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4890,7 +4890,7 @@ bool UPCGBlueprintElement::IterationLoopBody(const struct FPCGContext& InContext
 	Parms.InB = InB;
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IterationLoopBody"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IterationLoopBody", SDK_PARMS_SIZE(Params::PCGBlueprintElement_IterationLoopBody, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4925,7 +4925,7 @@ void UPCGBlueprintElement::NestedLoop(struct FPCGContext& InContext, const class
 	Parms.InInnerData = InInnerData;
 	Parms.OptionalOutData = OptionalOutData;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NestedLoop"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NestedLoop", SDK_PARMS_SIZE(Params::PCGBlueprintElement_NestedLoop, OptionalOutData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -4972,7 +4972,7 @@ bool UPCGBlueprintElement::NestedLoopBody(const struct FPCGContext& InContext, c
 	Parms.OuterIteration = OuterIteration;
 	Parms.InnerIteration = InnerIteration;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NestedLoopBody"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NestedLoopBody", SDK_PARMS_SIZE(Params::PCGBlueprintElement_NestedLoopBody, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -4996,7 +4996,7 @@ struct FLinearColor UPCGBlueprintElement::NodeColorOverride() const
 
 	Params::PCGBlueprintElement_NodeColorOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeColorOverride"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeColorOverride", SDK_PARMS_SIZE(Params::PCGBlueprintElement_NodeColorOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5022,7 +5022,7 @@ class FName UPCGBlueprintElement::NodeTitleOverride() const
 
 	Params::PCGBlueprintElement_NodeTitleOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeTitleOverride"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeTitleOverride", SDK_PARMS_SIZE(Params::PCGBlueprintElement_NodeTitleOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5048,7 +5048,7 @@ EPCGSettingsType UPCGBlueprintElement::NodeTypeOverride() const
 
 	Params::PCGBlueprintElement_NodeTypeOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeTypeOverride"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeTypeOverride", SDK_PARMS_SIZE(Params::PCGBlueprintElement_NodeTypeOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5083,7 +5083,7 @@ void UPCGBlueprintElement::PointLoop(struct FPCGContext& InContext, const class 
 	Parms.InData = InData;
 	Parms.OptionalOutData = OptionalOutData;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "PointLoop"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "PointLoop", SDK_PARMS_SIZE(Params::PCGBlueprintElement_PointLoop, OptionalOutData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5124,7 +5124,7 @@ bool UPCGBlueprintElement::PointLoopBody(const struct FPCGContext& InContext, co
 	Parms.OutMetadata = OutMetadata;
 	Parms.Iteration = Iteration;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "PointLoopBody"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "PointLoopBody", SDK_PARMS_SIZE(Params::PCGBlueprintElement_PointLoopBody, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5157,7 +5157,7 @@ void UPCGBlueprintElement::VariableLoop(struct FPCGContext& InContext, const cla
 	Parms.InData = InData;
 	Parms.OptionalOutData = OptionalOutData;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "VariableLoop"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "VariableLoop", SDK_PARMS_SIZE(Params::PCGBlueprintElement_VariableLoop, OptionalOutData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5197,7 +5197,7 @@ TArray<struct FPCGPoint> UPCGBlueprintElement::VariableLoopBody(const struct FPC
 	Parms.OutMetadata = OutMetadata;
 	Parms.Iteration = Iteration;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "VariableLoopBody"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "VariableLoopBody", SDK_PARMS_SIZE(Params::PCGBlueprintElement_VariableLoopBody, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -5223,7 +5223,7 @@ void UPCGBlueprintSettings::SetElementType(TSubclassOf<class UPCGBlueprintElemen
 
 	Parms.InElementType = InElementType;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintSettings", "SetElementType"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintSettings", "SetElementType", SDK_PARMS_SIZE(Params::PCGBlueprintSettings_SetElementType, ElementInstance)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5252,7 +5252,7 @@ TSubclassOf<class UPCGBlueprintElement> UPCGBlueprintSettings::GetElementType() 
 
 	Params::PCGBlueprintSettings_GetElementType Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintSettings", "GetElementType"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintSettings", "GetElementType", SDK_PARMS_SIZE(Params::PCGBlueprintSettings_GetElementType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5283,7 +5283,7 @@ bool UPCGSubgraphSettings::SubgraphAssetFilter(const struct FAssetData& AssetDat
 
 	Parms.AssetData = std::move(AssetData);
 
-	if (InSDKUtils::CanCall(Func, "PCGSubgraphSettings", "SubgraphAssetFilter"))
+	if (InSDKUtils::CanCall(Func, "PCGSubgraphSettings", "SubgraphAssetFilter", SDK_PARMS_SIZE(Params::PCGSubgraphSettings_SubgraphAssetFilter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5313,7 +5313,7 @@ void UPCGPointMatchAndSetSettings::SetMatchAndSetType(TSubclassOf<class UPCGMatc
 
 	Parms.InMatchAndSetType = InMatchAndSetType;
 
-	if (InSDKUtils::CanCall(Func, "PCGPointMatchAndSetSettings", "SetMatchAndSetType"))
+	if (InSDKUtils::CanCall(Func, "PCGPointMatchAndSetSettings", "SetMatchAndSetType", SDK_PARMS_SIZE(Params::PCGPointMatchAndSetSettings_SetMatchAndSetType, InMatchAndSetType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5341,7 +5341,7 @@ void UPCGSkinnedMeshSpawnerSettings::SetInstancePackerType(TSubclassOf<class UPC
 
 	Parms.InInstancePackerType = InInstancePackerType;
 
-	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshSpawnerSettings", "SetInstancePackerType"))
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshSpawnerSettings", "SetInstancePackerType", SDK_PARMS_SIZE(Params::PCGSkinnedMeshSpawnerSettings_SetInstancePackerType, InInstancePackerType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5374,7 +5374,7 @@ class UPCGNode* UPCGNode::AddEdgeTo(class FName FromPinLabel, class UPCGNode* To
 	Parms.To = To;
 	Parms.ToPinLabel = ToPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGNode", "AddEdgeTo"))
+	if (InSDKUtils::CanCall(Func, "PCGNode", "AddEdgeTo", SDK_PARMS_SIZE(Params::PCGNode_AddEdgeTo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5409,7 +5409,7 @@ bool UPCGNode::RemoveEdgeTo(class FName FromPinLable, class UPCGNode* To, class 
 	Parms.To = To;
 	Parms.ToPinLabel = ToPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGNode", "RemoveEdgeTo"))
+	if (InSDKUtils::CanCall(Func, "PCGNode", "RemoveEdgeTo", SDK_PARMS_SIZE(Params::PCGNode_RemoveEdgeTo, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5437,7 +5437,7 @@ class UPCGGraph* UPCGNode::GetGraph() const
 
 	Params::PCGNode_GetGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGNode", "GetGraph"))
+	if (InSDKUtils::CanCall(Func, "PCGNode", "GetGraph", SDK_PARMS_SIZE(Params::PCGNode_GetGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5465,7 +5465,7 @@ class UPCGSettings* UPCGNode::GetSettings() const
 
 	Params::PCGNode_GetSettings Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGNode", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "PCGNode", "GetSettings", SDK_PARMS_SIZE(Params::PCGNode_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5495,7 +5495,7 @@ void UPCGStaticMeshSpawnerSettings::SetInstancePackerType(TSubclassOf<class UPCG
 
 	Parms.InInstancePackerType = InInstancePackerType;
 
-	if (InSDKUtils::CanCall(Func, "PCGStaticMeshSpawnerSettings", "SetInstancePackerType"))
+	if (InSDKUtils::CanCall(Func, "PCGStaticMeshSpawnerSettings", "SetInstancePackerType", SDK_PARMS_SIZE(Params::PCGStaticMeshSpawnerSettings_SetInstancePackerType, InInstancePackerType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5523,7 +5523,7 @@ void UPCGStaticMeshSpawnerSettings::SetMeshSelectorType(TSubclassOf<class UPCGMe
 
 	Parms.InMeshSelectorType = InMeshSelectorType;
 
-	if (InSDKUtils::CanCall(Func, "PCGStaticMeshSpawnerSettings", "SetMeshSelectorType"))
+	if (InSDKUtils::CanCall(Func, "PCGStaticMeshSpawnerSettings", "SetMeshSelectorType", SDK_PARMS_SIZE(Params::PCGStaticMeshSpawnerSettings_SetMeshSelectorType, InMeshSelectorType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5551,7 +5551,7 @@ void UPCGTextureSamplerSettings::SetDensityFunctionEquivalent(EPCGTextureDensity
 
 	Parms.DensityFunction = DensityFunction;
 
-	if (InSDKUtils::CanCall(Func, "PCGTextureSamplerSettings", "SetDensityFunctionEquivalent"))
+	if (InSDKUtils::CanCall(Func, "PCGTextureSamplerSettings", "SetDensityFunctionEquivalent", SDK_PARMS_SIZE(Params::PCGTextureSamplerSettings_SetDensityFunctionEquivalent, DensityFunction)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5577,7 +5577,7 @@ EPCGTextureDensityFunction UPCGTextureSamplerSettings::GetDensityFunctionEquival
 
 	Params::PCGTextureSamplerSettings_GetDensityFunctionEquivalent Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGTextureSamplerSettings", "GetDensityFunctionEquivalent"))
+	if (InSDKUtils::CanCall(Func, "PCGTextureSamplerSettings", "GetDensityFunctionEquivalent", SDK_PARMS_SIZE(Params::PCGTextureSamplerSettings_GetDensityFunctionEquivalent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5601,7 +5601,7 @@ void UPCGLandscapeCache::ClearCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGLandscapeCache", "ClearCache");
 
-	if (InSDKUtils::CanCall(Func, "PCGLandscapeCache", "ClearCache"))
+	if (InSDKUtils::CanCall(Func, "PCGLandscapeCache", "ClearCache", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5623,7 +5623,7 @@ void UPCGLandscapeCache::PrimeCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGLandscapeCache", "PrimeCache");
 
-	if (InSDKUtils::CanCall(Func, "PCGLandscapeCache", "PrimeCache"))
+	if (InSDKUtils::CanCall(Func, "PCGLandscapeCache", "PrimeCache", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5649,7 +5649,7 @@ int64 APCGPartitionActor::BP_GetPCGGridSize() const
 
 	Params::PCGPartitionActor_BP_GetPCGGridSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "BP_GetPCGGridSize"))
+	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "BP_GetPCGGridSize", SDK_PARMS_SIZE(Params::PCGPartitionActor_BP_GetPCGGridSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5680,7 +5680,7 @@ class UPCGComponent* APCGPartitionActor::GetLocalComponent(const class UPCGCompo
 
 	Parms.OriginalComponent = OriginalComponent;
 
-	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "GetLocalComponent"))
+	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "GetLocalComponent", SDK_PARMS_SIZE(Params::PCGPartitionActor_GetLocalComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5711,7 +5711,7 @@ class UPCGComponent* APCGPartitionActor::GetOriginalComponent(const class UPCGCo
 
 	Parms.LocalComponent = LocalComponent;
 
-	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "GetOriginalComponent"))
+	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "GetOriginalComponent", SDK_PARMS_SIZE(Params::PCGPartitionActor_GetOriginalComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5742,7 +5742,7 @@ int32 UPCGBlueprintHelpers::ComputeSeedFromPosition(const struct FVector& InPosi
 
 	Parms.InPosition = std::move(InPosition);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "ComputeSeedFromPosition"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "ComputeSeedFromPosition", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_ComputeSeedFromPosition, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5775,7 +5775,7 @@ class UPCGData* UPCGBlueprintHelpers::CreatePCGDataFromActor(class AActor* InAct
 	Parms.InActor = InActor;
 	Parms.bParseActor = bParseActor;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "CreatePCGDataFromActor"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "CreatePCGDataFromActor", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_CreatePCGDataFromActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5810,7 +5810,7 @@ class UPCGData* UPCGBlueprintHelpers::DuplicateData(const class UPCGData* InData
 	Parms.Context = std::move(Context);
 	Parms.bInitializeMetadata = bInitializeMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "DuplicateData"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "DuplicateData", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_DuplicateData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5840,7 +5840,7 @@ bool UPCGBlueprintHelpers::FlushPCGCache()
 
 	Params::PCGBlueprintHelpers_FlushPCGCache Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "FlushPCGCache"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "FlushPCGCache", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_FlushPCGCache, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5873,7 +5873,7 @@ struct FBox UPCGBlueprintHelpers::GetActorBoundsPCG(class AActor* InActor, bool 
 	Parms.InActor = InActor;
 	Parms.bIgnorePCGCreatedComponents = bIgnorePCGCreatedComponents;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorBoundsPCG"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorBoundsPCG", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetActorBoundsPCG, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5904,7 +5904,7 @@ class UPCGData* UPCGBlueprintHelpers::GetActorData(struct FPCGContext& Context)
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorData"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorData", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetActorData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5939,7 +5939,7 @@ struct FBox UPCGBlueprintHelpers::GetActorLocalBoundsPCG(class AActor* InActor, 
 	Parms.InActor = InActor;
 	Parms.bIgnorePCGCreatedComponents = bIgnorePCGCreatedComponents;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorLocalBoundsPCG"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorLocalBoundsPCG", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetActorLocalBoundsPCG, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -5970,7 +5970,7 @@ class UPCGComponent* UPCGBlueprintHelpers::GetComponent(struct FPCGContext& Cont
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetComponent"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetComponent", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6003,7 +6003,7 @@ struct FVector UPCGBlueprintHelpers::GetExtents(const struct FPCGPoint& InPoint)
 
 	Parms.InPoint = std::move(InPoint);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetExtents"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetExtents", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetExtents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6034,7 +6034,7 @@ class UPCGData* UPCGBlueprintHelpers::GetInputData(struct FPCGContext& Context)
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetInputData"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetInputData", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetInputData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6069,7 +6069,7 @@ TArray<struct FPCGLandscapeLayerWeight> UPCGBlueprintHelpers::GetInterpolatedPCG
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Location = std::move(Location);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetInterpolatedPCGLandscapeLayerWeights"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetInterpolatedPCGLandscapeLayerWeights", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetInterpolatedPCGLandscapeLayerWeights, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6100,7 +6100,7 @@ struct FVector UPCGBlueprintHelpers::GetLocalCenter(const struct FPCGPoint& InPo
 
 	Parms.InPoint = std::move(InPoint);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetLocalCenter"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetLocalCenter", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetLocalCenter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6131,7 +6131,7 @@ class UPCGComponent* UPCGBlueprintHelpers::GetOriginalComponent(struct FPCGConte
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetOriginalComponent"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetOriginalComponent", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetOriginalComponent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6168,7 +6168,7 @@ struct FRandomStream UPCGBlueprintHelpers::GetRandomStreamFromPoint(const struct
 	Parms.OptionalSettings = OptionalSettings;
 	Parms.OptionalComponent = OptionalComponent;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetRandomStreamFromPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetRandomStreamFromPoint", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetRandomStreamFromPoint, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6205,7 +6205,7 @@ struct FRandomStream UPCGBlueprintHelpers::GetRandomStreamFromTwoPoints(const st
 	Parms.OptionalSettings = OptionalSettings;
 	Parms.OptionalComponent = OptionalComponent;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetRandomStreamFromTwoPoints"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetRandomStreamFromTwoPoints", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetRandomStreamFromTwoPoints, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6236,7 +6236,7 @@ const class UPCGSettings* UPCGBlueprintHelpers::GetSettings(struct FPCGContext& 
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetSettings"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetSettings", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6271,7 +6271,7 @@ class AActor* UPCGBlueprintHelpers::GetTargetActor(struct FPCGContext& Context, 
 	Parms.Context = std::move(Context);
 	Parms.SpatialData = SpatialData;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTargetActor"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTargetActor", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetTargetActor, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6304,7 +6304,7 @@ int64 UPCGBlueprintHelpers::GetTaskId(struct FPCGContext& Context)
 
 	Parms.Context = std::move(Context);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTaskId"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTaskId", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetTaskId, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6337,7 +6337,7 @@ struct FBox UPCGBlueprintHelpers::GetTransformedBounds(const struct FPCGPoint& I
 
 	Parms.InPoint = std::move(InPoint);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTransformedBounds"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTransformedBounds", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_GetTransformedBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6369,7 +6369,7 @@ void UPCGBlueprintHelpers::RefreshPCGRuntimeComponent(class UPCGComponent* InCom
 	Parms.InComponent = InComponent;
 	Parms.bFlushCache = bFlushCache;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "RefreshPCGRuntimeComponent"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "RefreshPCGRuntimeComponent", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_RefreshPCGRuntimeComponent, bFlushCache)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6399,7 +6399,7 @@ void UPCGBlueprintHelpers::SetExtents(struct FPCGPoint& InPoint, const struct FV
 	Parms.InPoint = std::move(InPoint);
 	Parms.InExtents = std::move(InExtents);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetExtents"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetExtents", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_SetExtents, InExtents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6431,7 +6431,7 @@ void UPCGBlueprintHelpers::SetLocalCenter(struct FPCGPoint& InPoint, const struc
 	Parms.InPoint = std::move(InPoint);
 	Parms.InLocalCenter = std::move(InLocalCenter);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetLocalCenter"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetLocalCenter", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_SetLocalCenter, InLocalCenter)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6461,7 +6461,7 @@ void UPCGBlueprintHelpers::SetSeedFromPosition(struct FPCGPoint& InPoint)
 
 	Parms.InPoint = std::move(InPoint);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetSeedFromPosition"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetSeedFromPosition", SDK_PARMS_SIZE(Params::PCGBlueprintHelpers_SetSeedFromPosition, InPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6493,7 +6493,7 @@ bool UPCGInstanceDataPackerBase::AddTypeToPacking(int32 TypeID, struct FPCGPacke
 
 	Parms.TypeID = TypeID;
 
-	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "AddTypeToPacking"))
+	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "AddTypeToPacking", SDK_PARMS_SIZE(Params::PCGInstanceDataPackerBase_AddTypeToPacking, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6531,7 +6531,7 @@ void UPCGInstanceDataPackerBase::PackCustomDataFromAttributes(const struct FPCGM
 	Parms.MetaData = MetaData;
 	Parms.AttributeNames = std::move(AttributeNames);
 
-	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "PackCustomDataFromAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "PackCustomDataFromAttributes", SDK_PARMS_SIZE(Params::PCGInstanceDataPackerBase_PackCustomDataFromAttributes, OutPackedCustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6564,7 +6564,7 @@ void UPCGInstanceDataPackerBase::PackInstances(struct FPCGContext* Context, cons
 	Parms.InSpatialData = InSpatialData;
 	Parms.InstanceList = std::move(InstanceList);
 
-	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "PackInstances"))
+	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "PackInstances", SDK_PARMS_SIZE(Params::PCGInstanceDataPackerBase_PackInstances, OutPackedCustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6600,7 +6600,7 @@ bool UPCGSkinnedMeshInstanceDataPackerBase::AddTypeToPacking(int32 TypeID, struc
 
 	Parms.TypeID = TypeID;
 
-	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "AddTypeToPacking"))
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "AddTypeToPacking", SDK_PARMS_SIZE(Params::PCGSkinnedMeshInstanceDataPackerBase_AddTypeToPacking, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6638,7 +6638,7 @@ void UPCGSkinnedMeshInstanceDataPackerBase::PackCustomDataFromAttributes(const s
 	Parms.MetaData = MetaData;
 	Parms.AttributeNames = std::move(AttributeNames);
 
-	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "PackCustomDataFromAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "PackCustomDataFromAttributes", SDK_PARMS_SIZE(Params::PCGSkinnedMeshInstanceDataPackerBase_PackCustomDataFromAttributes, OutPackedCustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6671,7 +6671,7 @@ void UPCGSkinnedMeshInstanceDataPackerBase::PackInstances(struct FPCGContext* Co
 	Parms.InSpatialData = InSpatialData;
 	Parms.InstanceList = std::move(InstanceList);
 
-	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "PackInstances"))
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "PackInstances", SDK_PARMS_SIZE(Params::PCGSkinnedMeshInstanceDataPackerBase_PackInstances, OutPackedCustomData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6709,7 +6709,7 @@ void UPCGMatchAndSetBase::MatchAndSet(struct FPCGContext& Context, const class U
 	Parms.InPointData = InPointData;
 	Parms.OutPointData = OutPointData;
 
-	if (InSDKUtils::CanCall(Func, "PCGMatchAndSetBase", "MatchAndSet"))
+	if (InSDKUtils::CanCall(Func, "PCGMatchAndSetBase", "MatchAndSet", SDK_PARMS_SIZE(Params::PCGMatchAndSetBase_MatchAndSet, OutPointData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6738,7 +6738,7 @@ bool UPCGMatchAndSetBase::ValidatePreconditions(const class UPCGPointData* InPoi
 
 	Parms.InPointData = InPointData;
 
-	if (InSDKUtils::CanCall(Func, "PCGMatchAndSetBase", "ValidatePreconditions"))
+	if (InSDKUtils::CanCall(Func, "PCGMatchAndSetBase", "ValidatePreconditions", SDK_PARMS_SIZE(Params::PCGMatchAndSetBase_ValidatePreconditions, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6776,7 +6776,7 @@ void UPCGMetadata::AccumulatePointWeightedAttributes(const struct FPCGPoint& InP
 	Parms.bSetNonInterpolableAttributes = bSetNonInterpolableAttributes;
 	Parms.OutPoint = std::move(OutPoint);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AccumulatePointWeightedAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AccumulatePointWeightedAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_AccumulatePointWeightedAttributes, OutPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6815,7 +6815,7 @@ void UPCGMetadata::AccumulateWeightedAttributesByKey(int64 Key, const class UPCG
 	Parms.bSetNonInterpolableAttributes = bSetNonInterpolableAttributes;
 	Parms.TargetKey = TargetKey;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AccumulateWeightedAttributesByKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AccumulateWeightedAttributesByKey", SDK_PARMS_SIZE(Params::PCGMetadata_AccumulateWeightedAttributesByKey, OutKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6846,7 +6846,7 @@ void UPCGMetadata::AddAttributes(const class UPCGMetadata* InOther)
 
 	Parms.InOther = InOther;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_AddAttributes, InOther)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6880,7 +6880,7 @@ void UPCGMetadata::AddAttributesFiltered(const class UPCGMetadata* InOther, cons
 	Parms.InFilterMode = InFilterMode;
 	Parms.InMatchOperator = InMatchOperator;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddAttributesFiltered"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddAttributesFiltered", SDK_PARMS_SIZE(Params::PCGMetadata_AddAttributesFiltered, InMatchOperator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6909,7 +6909,7 @@ int64 UPCGMetadata::AddEntry(int64 ParentEntryKey)
 
 	Parms.ParentEntryKey = ParentEntryKey;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddEntry"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddEntry", SDK_PARMS_SIZE(Params::PCGMetadata_AddEntry, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6941,7 +6941,7 @@ void UPCGMetadata::BP_AddAttribute(const class UPCGMetadata* InOther, class FNam
 	Parms.InOther = InOther;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_AddAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_AddAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_AddAttribute, AttributeName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -6969,7 +6969,7 @@ void UPCGMetadata::BP_ClearAttribute(class FName AttributeToClear)
 
 	Parms.AttributeToClear = AttributeToClear;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_ClearAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_ClearAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_ClearAttribute, AttributeToClear)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7001,7 +7001,7 @@ void UPCGMetadata::BP_CopyAttribute(const class UPCGMetadata* InOther, class FNa
 	Parms.AttributeToCopy = AttributeToCopy;
 	Parms.NewAttributeName = NewAttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_CopyAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_CopyAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_CopyAttribute, NewAttributeName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7034,7 +7034,7 @@ bool UPCGMetadata::BP_CopyExistingAttribute(class FName AttributeToCopy, class F
 	Parms.NewAttributeName = NewAttributeName;
 	Parms.bKeepParent = bKeepParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_CopyExistingAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_CopyExistingAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_CopyExistingAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7064,7 +7064,7 @@ void UPCGMetadata::BP_DeleteAttribute(class FName AttributeName)
 
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_DeleteAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_DeleteAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_DeleteAttribute, AttributeName)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7095,7 +7095,7 @@ bool UPCGMetadata::BP_RenameAttribute(class FName AttributeToRename, class FName
 	Parms.AttributeToRename = AttributeToRename;
 	Parms.NewAttributeName = NewAttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_RenameAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_RenameAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_RenameAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7125,7 +7125,7 @@ void UPCGMetadata::CopyAttributes(const class UPCGMetadata* InOther)
 
 	Parms.InOther = InOther;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CopyAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CopyAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_CopyAttributes, InOther)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7160,7 +7160,7 @@ class UPCGMetadata* UPCGMetadata::CreateBoolAttribute(class FName AttributeName,
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateBoolAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateBoolAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateBoolAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7197,7 +7197,7 @@ class UPCGMetadata* UPCGMetadata::CreateDoubleAttribute(class FName AttributeNam
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateDoubleAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateDoubleAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateDoubleAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7234,7 +7234,7 @@ class UPCGMetadata* UPCGMetadata::CreateFloatAttribute(class FName AttributeName
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateFloatAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateFloatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7271,7 +7271,7 @@ class UPCGMetadata* UPCGMetadata::CreateInteger32Attribute(class FName Attribute
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateInteger32Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateInteger32Attribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateInteger32Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7308,7 +7308,7 @@ class UPCGMetadata* UPCGMetadata::CreateInteger64Attribute(class FName Attribute
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateInteger64Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateInteger64Attribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateInteger64Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7345,7 +7345,7 @@ class UPCGMetadata* UPCGMetadata::CreateNameAttribute(class FName AttributeName,
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateNameAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateNameAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateNameAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7382,7 +7382,7 @@ class UPCGMetadata* UPCGMetadata::CreateQuatAttribute(class FName AttributeName,
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateQuatAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateQuatAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateQuatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7419,7 +7419,7 @@ class UPCGMetadata* UPCGMetadata::CreateRotatorAttribute(class FName AttributeNa
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateRotatorAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateRotatorAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateRotatorAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7456,7 +7456,7 @@ class UPCGMetadata* UPCGMetadata::CreateSoftClassPathAttribute(class FName Attri
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateSoftClassPathAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateSoftClassPathAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateSoftClassPathAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7493,7 +7493,7 @@ class UPCGMetadata* UPCGMetadata::CreateSoftObjectPathAttribute(class FName Attr
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateSoftObjectPathAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateSoftObjectPathAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateSoftObjectPathAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7530,7 +7530,7 @@ class UPCGMetadata* UPCGMetadata::CreateStringAttribute(class FName AttributeNam
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateStringAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateStringAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateStringAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7567,7 +7567,7 @@ class UPCGMetadata* UPCGMetadata::CreateTransformAttribute(class FName Attribute
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateTransformAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateTransformAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateTransformAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7604,7 +7604,7 @@ class UPCGMetadata* UPCGMetadata::CreateVector2Attribute(class FName AttributeNa
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVector2Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVector2Attribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateVector2Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7641,7 +7641,7 @@ class UPCGMetadata* UPCGMetadata::CreateVector4Attribute(class FName AttributeNa
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVector4Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVector4Attribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateVector4Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7678,7 +7678,7 @@ class UPCGMetadata* UPCGMetadata::CreateVectorAttribute(class FName AttributeNam
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVectorAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVectorAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_CreateVectorAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7702,7 +7702,7 @@ void UPCGMetadata::Flatten()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGMetadata", "Flatten");
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "Flatten"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "Flatten", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7730,7 +7730,7 @@ void UPCGMetadata::Initialize(const class UPCGMetadata* InParent)
 
 	Parms.InParent = InParent;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "Initialize"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "Initialize", SDK_PARMS_SIZE(Params::PCGMetadata_Initialize, InParent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7764,7 +7764,7 @@ void UPCGMetadata::InitializeWithAttributeFilter(const class UPCGMetadata* InPar
 	Parms.InFilterMode = InFilterMode;
 	Parms.InMatchOperator = InMatchOperator;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "InitializeWithAttributeFilter"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "InitializeWithAttributeFilter", SDK_PARMS_SIZE(Params::PCGMetadata_InitializeWithAttributeFilter, InMatchOperator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7794,7 +7794,7 @@ void UPCGMetadata::K2_InitializeAsCopy(const class UPCGMetadata* InMetadataToCop
 	Parms.InMetadataToCopy = InMetadataToCopy;
 	Parms.InOptionalEntriesToCopy = std::move(InOptionalEntriesToCopy);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "K2_InitializeAsCopy"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "K2_InitializeAsCopy", SDK_PARMS_SIZE(Params::PCGMetadata_K2_InitializeAsCopy, InOptionalEntriesToCopy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7830,7 +7830,7 @@ void UPCGMetadata::K2_InitializeAsCopyWithAttributeFilter(const class UPCGMetada
 	Parms.InFilterMode = InFilterMode;
 	Parms.InMatchOperator = InMatchOperator;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "K2_InitializeAsCopyWithAttributeFilter"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "K2_InitializeAsCopyWithAttributeFilter", SDK_PARMS_SIZE(Params::PCGMetadata_K2_InitializeAsCopyWithAttributeFilter, InMatchOperator)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7869,7 +7869,7 @@ void UPCGMetadata::MergeAttributesByKey(int64 KeyA, const class UPCGMetadata* Me
 	Parms.TargetKey = TargetKey;
 	Parms.Op = Op;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "MergeAttributesByKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "MergeAttributesByKey", SDK_PARMS_SIZE(Params::PCGMetadata_MergeAttributesByKey, OutKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7910,7 +7910,7 @@ void UPCGMetadata::MergePointAttributes(const struct FPCGPoint& PointA, const cl
 	Parms.TargetPoint = std::move(TargetPoint);
 	Parms.Op = Op;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "MergePointAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "MergePointAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_MergePointAttributes, Op)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7938,7 +7938,7 @@ void UPCGMetadata::ResetPointWeightedAttributes(struct FPCGPoint* OutPoint)
 
 	Params::PCGMetadata_ResetPointWeightedAttributes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "ResetPointWeightedAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "ResetPointWeightedAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_ResetPointWeightedAttributes, OutPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -7970,7 +7970,7 @@ void UPCGMetadata::ResetWeightedAttributesByKey(int64 TargetKey, int64* OutKey)
 
 	Parms.TargetKey = TargetKey;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "ResetWeightedAttributesByKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "ResetWeightedAttributesByKey", SDK_PARMS_SIZE(Params::PCGMetadata_ResetWeightedAttributesByKey, OutKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8006,7 +8006,7 @@ void UPCGMetadata::SetAttributesByKey(int64 Key, const class UPCGMetadata* InMet
 	Parms.InMetaData = InMetaData;
 	Parms.TargetKey = TargetKey;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "SetAttributesByKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "SetAttributesByKey", SDK_PARMS_SIZE(Params::PCGMetadata_SetAttributesByKey, OutKey)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8041,7 +8041,7 @@ void UPCGMetadata::SetPointAttributes(const struct FPCGPoint& Point, const class
 	Parms.MetaData = MetaData;
 	Parms.OutPoint = std::move(OutPoint);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "SetPointAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "SetPointAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_SetPointAttributes, OutPoint)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8072,7 +8072,7 @@ bool UPCGMetadata::BP_HasAttribute(class FName AttributeName) const
 
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_HasAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_HasAttribute", SDK_PARMS_SIZE(Params::PCGMetadata_BP_HasAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8100,7 +8100,7 @@ int32 UPCGMetadata::GetAttributeCount() const
 
 	Params::PCGMetadata_GetAttributeCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetAttributeCount"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetAttributeCount", SDK_PARMS_SIZE(Params::PCGMetadata_GetAttributeCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8129,7 +8129,7 @@ void UPCGMetadata::GetAttributes(TArray<class FName>* AttributeNames, TArray<EPC
 
 	Params::PCGMetadata_GetAttributes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_GetAttributes, AttributeTypes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8161,7 +8161,7 @@ int64 UPCGMetadata::GetItemCountForChild() const
 
 	Params::PCGMetadata_GetItemCountForChild Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetItemCountForChild"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetItemCountForChild", SDK_PARMS_SIZE(Params::PCGMetadata_GetItemCountForChild, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8192,7 +8192,7 @@ bool UPCGMetadata::HasCommonAttributes(const class UPCGMetadata* InMetaData) con
 
 	Parms.InMetaData = InMetaData;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadata", "HasCommonAttributes"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "HasCommonAttributes", SDK_PARMS_SIZE(Params::PCGMetadata_HasCommonAttributes, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8229,7 +8229,7 @@ void UPCGMetadataAccessorHelpers::CopyPoint(const struct FPCGPoint& InPoint, str
 	Parms.InMetaData = InMetaData;
 	Parms.OutMetadata = OutMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "CopyPoint"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "CopyPoint", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_CopyPoint, OutMetadata)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8265,7 +8265,7 @@ bool UPCGMetadataAccessorHelpers::GetBoolAttribute(const struct FPCGPoint& Point
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetBoolAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetBoolAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetBoolAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8300,7 +8300,7 @@ bool UPCGMetadataAccessorHelpers::GetBoolAttributeByMetadataKey(int64 Key, const
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetBoolAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetBoolAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetBoolAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8335,7 +8335,7 @@ double UPCGMetadataAccessorHelpers::GetDoubleAttribute(const struct FPCGPoint& P
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetDoubleAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetDoubleAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetDoubleAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8370,7 +8370,7 @@ double UPCGMetadataAccessorHelpers::GetDoubleAttributeByMetadataKey(int64 Key, c
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetDoubleAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetDoubleAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetDoubleAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8405,7 +8405,7 @@ float UPCGMetadataAccessorHelpers::GetFloatAttribute(const struct FPCGPoint& Poi
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetFloatAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetFloatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8440,7 +8440,7 @@ float UPCGMetadataAccessorHelpers::GetFloatAttributeByMetadataKey(int64 Key, con
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetFloatAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetFloatAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetFloatAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8475,7 +8475,7 @@ int32 UPCGMetadataAccessorHelpers::GetInteger32Attribute(const struct FPCGPoint&
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger32Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger32Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetInteger32Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8510,7 +8510,7 @@ int32 UPCGMetadataAccessorHelpers::GetInteger32AttributeByMetadataKey(int64 Key,
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger32AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger32AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetInteger32AttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8545,7 +8545,7 @@ int64 UPCGMetadataAccessorHelpers::GetInteger64Attribute(const struct FPCGPoint&
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger64Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger64Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetInteger64Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8580,7 +8580,7 @@ int64 UPCGMetadataAccessorHelpers::GetInteger64AttributeByMetadataKey(int64 Key,
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger64AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger64AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetInteger64AttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8615,7 +8615,7 @@ class FName UPCGMetadataAccessorHelpers::GetNameAttribute(const struct FPCGPoint
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetNameAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetNameAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetNameAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8650,7 +8650,7 @@ struct FQuat UPCGMetadataAccessorHelpers::GetQuatAttribute(const struct FPCGPoin
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetQuatAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetQuatAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetQuatAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8685,7 +8685,7 @@ struct FQuat UPCGMetadataAccessorHelpers::GetQuatAttributeByMetadataKey(int64 Ke
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetQuatAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetQuatAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetQuatAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8720,7 +8720,7 @@ struct FRotator UPCGMetadataAccessorHelpers::GetRotatorAttribute(const struct FP
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetRotatorAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetRotatorAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetRotatorAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8755,7 +8755,7 @@ struct FRotator UPCGMetadataAccessorHelpers::GetRotatorAttributeByMetadataKey(in
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetRotatorAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetRotatorAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetRotatorAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8790,7 +8790,7 @@ struct FSoftClassPath UPCGMetadataAccessorHelpers::GetSoftClassPathAttribute(con
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftClassPathAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftClassPathAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetSoftClassPathAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8825,7 +8825,7 @@ struct FSoftClassPath UPCGMetadataAccessorHelpers::GetSoftClassPathAttributeByMe
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftClassPathAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftClassPathAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetSoftClassPathAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8860,7 +8860,7 @@ struct FSoftObjectPath UPCGMetadataAccessorHelpers::GetSoftObjectPathAttribute(c
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftObjectPathAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftObjectPathAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetSoftObjectPathAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8895,7 +8895,7 @@ struct FSoftObjectPath UPCGMetadataAccessorHelpers::GetSoftObjectPathAttributeBy
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftObjectPathAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftObjectPathAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetSoftObjectPathAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8930,7 +8930,7 @@ class FString UPCGMetadataAccessorHelpers::GetStringAttribute(const struct FPCGP
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetStringAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetStringAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetStringAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -8965,7 +8965,7 @@ class FString UPCGMetadataAccessorHelpers::GetStringAttributeByMetadataKey(int64
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetStringAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetStringAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetStringAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9000,7 +9000,7 @@ struct FTransform UPCGMetadataAccessorHelpers::GetTransformAttribute(const struc
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetTransformAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetTransformAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetTransformAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9035,7 +9035,7 @@ struct FTransform UPCGMetadataAccessorHelpers::GetTransformAttributeByMetadataKe
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetTransformAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetTransformAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetTransformAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9070,7 +9070,7 @@ struct FVector2D UPCGMetadataAccessorHelpers::GetVector2Attribute(const struct F
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector2Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector2Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetVector2Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9105,7 +9105,7 @@ struct FVector2D UPCGMetadataAccessorHelpers::GetVector2AttributeByMetadataKey(i
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector2AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector2AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetVector2AttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9140,7 +9140,7 @@ struct FVector4 UPCGMetadataAccessorHelpers::GetVector4Attribute(const struct FP
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector4Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector4Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetVector4Attribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9175,7 +9175,7 @@ struct FVector4 UPCGMetadataAccessorHelpers::GetVector4AttributeByMetadataKey(in
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector4AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector4AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetVector4AttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9210,7 +9210,7 @@ struct FVector UPCGMetadataAccessorHelpers::GetVectorAttribute(const struct FPCG
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVectorAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVectorAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetVectorAttribute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9245,7 +9245,7 @@ struct FVector UPCGMetadataAccessorHelpers::GetVectorAttributeByMetadataKey(int6
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVectorAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVectorAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_GetVectorAttributeByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9280,7 +9280,7 @@ bool UPCGMetadataAccessorHelpers::HasAttributeSet(const struct FPCGPoint& Point,
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "HasAttributeSet"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "HasAttributeSet", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_HasAttributeSet, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9315,7 +9315,7 @@ bool UPCGMetadataAccessorHelpers::HasAttributeSetByMetadataKey(int64 Key, const 
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "HasAttributeSetByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "HasAttributeSetByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_HasAttributeSetByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9351,7 +9351,7 @@ void UPCGMetadataAccessorHelpers::InitializeMetadata(struct FPCGPoint& Point, cl
 	Parms.ParentPoint = std::move(ParentPoint);
 	Parms.ParentMetadata = ParentMetadata;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "InitializeMetadata"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "InitializeMetadata", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_InitializeMetadata, ParentMetadata)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9390,7 +9390,7 @@ bool UPCGMetadataAccessorHelpers::SetAttributeFromPropertyByMetadataKey(int64& K
 	Parms.Object = Object;
 	Parms.PropertyName = PropertyName;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetAttributeFromPropertyByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetAttributeFromPropertyByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetAttributeFromPropertyByMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9428,7 +9428,7 @@ void UPCGMetadataAccessorHelpers::SetBoolAttribute(struct FPCGPoint& Point, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetBoolAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetBoolAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetBoolAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9464,7 +9464,7 @@ void UPCGMetadataAccessorHelpers::SetBoolAttributeByMetadataKey(int64& Key, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetBoolAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetBoolAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetBoolAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9500,7 +9500,7 @@ void UPCGMetadataAccessorHelpers::SetDoubleAttribute(struct FPCGPoint& Point, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetDoubleAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetDoubleAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetDoubleAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9536,7 +9536,7 @@ void UPCGMetadataAccessorHelpers::SetDoubleAttributeByMetadataKey(int64& Key, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetDoubleAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetDoubleAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetDoubleAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9572,7 +9572,7 @@ void UPCGMetadataAccessorHelpers::SetFloatAttribute(struct FPCGPoint& Point, cla
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetFloatAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetFloatAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetFloatAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9608,7 +9608,7 @@ void UPCGMetadataAccessorHelpers::SetFloatAttributeByMetadataKey(int64& Key, cla
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetFloatAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetFloatAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetFloatAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9644,7 +9644,7 @@ void UPCGMetadataAccessorHelpers::SetInteger32Attribute(struct FPCGPoint& Point,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger32Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger32Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetInteger32Attribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9680,7 +9680,7 @@ void UPCGMetadataAccessorHelpers::SetInteger32AttributeByMetadataKey(int64& Key,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger32AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger32AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetInteger32AttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9716,7 +9716,7 @@ void UPCGMetadataAccessorHelpers::SetInteger64Attribute(struct FPCGPoint& Point,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger64Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger64Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetInteger64Attribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9752,7 +9752,7 @@ void UPCGMetadataAccessorHelpers::SetInteger64AttributeByMetadataKey(int64& Key,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger64AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger64AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetInteger64AttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9788,7 +9788,7 @@ void UPCGMetadataAccessorHelpers::SetNameAttribute(struct FPCGPoint& Point, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetNameAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetNameAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetNameAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9824,7 +9824,7 @@ void UPCGMetadataAccessorHelpers::SetQuatAttribute(struct FPCGPoint& Point, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetQuatAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetQuatAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetQuatAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9860,7 +9860,7 @@ void UPCGMetadataAccessorHelpers::SetQuatAttributeByMetadataKey(int64& Key, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetQuatAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetQuatAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetQuatAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9896,7 +9896,7 @@ void UPCGMetadataAccessorHelpers::SetRotatorAttribute(struct FPCGPoint& Point, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetRotatorAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetRotatorAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetRotatorAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9932,7 +9932,7 @@ void UPCGMetadataAccessorHelpers::SetRotatorAttributeByMetadataKey(int64& Key, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetRotatorAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetRotatorAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetRotatorAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -9968,7 +9968,7 @@ void UPCGMetadataAccessorHelpers::SetSoftClassPathAttribute(struct FPCGPoint& Po
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftClassPathAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftClassPathAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetSoftClassPathAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10004,7 +10004,7 @@ void UPCGMetadataAccessorHelpers::SetSoftClassPathAttributeByMetadataKey(int64& 
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftClassPathAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftClassPathAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetSoftClassPathAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10040,7 +10040,7 @@ void UPCGMetadataAccessorHelpers::SetSoftObjectPathAttribute(struct FPCGPoint& P
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftObjectPathAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftObjectPathAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetSoftObjectPathAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10076,7 +10076,7 @@ void UPCGMetadataAccessorHelpers::SetSoftObjectPathAttributeByMetadataKey(int64&
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftObjectPathAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftObjectPathAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetSoftObjectPathAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10112,7 +10112,7 @@ void UPCGMetadataAccessorHelpers::SetStringAttribute(struct FPCGPoint& Point, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetStringAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetStringAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetStringAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10148,7 +10148,7 @@ void UPCGMetadataAccessorHelpers::SetStringAttributeByMetadataKey(int64& Key, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetStringAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetStringAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetStringAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10184,7 +10184,7 @@ void UPCGMetadataAccessorHelpers::SetTransformAttribute(struct FPCGPoint& Point,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetTransformAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetTransformAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetTransformAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10220,7 +10220,7 @@ void UPCGMetadataAccessorHelpers::SetTransformAttributeByMetadataKey(int64& Key,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetTransformAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetTransformAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetTransformAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10256,7 +10256,7 @@ void UPCGMetadataAccessorHelpers::SetVector2Attribute(struct FPCGPoint& Point, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector2Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector2Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetVector2Attribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10292,7 +10292,7 @@ void UPCGMetadataAccessorHelpers::SetVector2AttributeByMetadataKey(int64& Key, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector2AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector2AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetVector2AttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10328,7 +10328,7 @@ void UPCGMetadataAccessorHelpers::SetVector4Attribute(struct FPCGPoint& Point, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector4Attribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector4Attribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetVector4Attribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10364,7 +10364,7 @@ void UPCGMetadataAccessorHelpers::SetVector4AttributeByMetadataKey(int64& Key, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector4AttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector4AttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetVector4AttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10400,7 +10400,7 @@ void UPCGMetadataAccessorHelpers::SetVectorAttribute(struct FPCGPoint& Point, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVectorAttribute"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVectorAttribute", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetVectorAttribute, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10436,7 +10436,7 @@ void UPCGMetadataAccessorHelpers::SetVectorAttributeByMetadataKey(int64& Key, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVectorAttributeByMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVectorAttributeByMetadataKey", SDK_PARMS_SIZE(Params::PCGMetadataAccessorHelpers_SetVectorAttributeByMetadataKey, Value)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10466,7 +10466,7 @@ void UPCGComponent::AddActorsToManagedResources(const TArray<class AActor*>& InA
 
 	Parms.InActors = std::move(InActors);
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddActorsToManagedResources"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddActorsToManagedResources", SDK_PARMS_SIZE(Params::PCGComponent_AddActorsToManagedResources, InActors)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10494,7 +10494,7 @@ void UPCGComponent::AddComponentsToManagedResources(const TArray<class UActorCom
 
 	Parms.InComponents = std::move(InComponents);
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddComponentsToManagedResources"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddComponentsToManagedResources", SDK_PARMS_SIZE(Params::PCGComponent_AddComponentsToManagedResources, InComponents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10522,7 +10522,7 @@ void UPCGComponent::AddToManagedResources(class UPCGManagedResource* InResource)
 
 	Parms.InResource = InResource;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddToManagedResources"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddToManagedResources", SDK_PARMS_SIZE(Params::PCGComponent_AddToManagedResources, InResource)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10550,7 +10550,7 @@ void UPCGComponent::Cleanup(bool bRemoveComponents)
 
 	Parms.bRemoveComponents = bRemoveComponents;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "Cleanup"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "Cleanup", SDK_PARMS_SIZE(Params::PCGComponent_Cleanup, bRemoveComponents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10578,7 +10578,7 @@ void UPCGComponent::CleanupLocal(bool bRemoveComponents)
 
 	Parms.bRemoveComponents = bRemoveComponents;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "CleanupLocal"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "CleanupLocal", SDK_PARMS_SIZE(Params::PCGComponent_CleanupLocal, bRemoveComponents)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10607,7 +10607,7 @@ class AActor* UPCGComponent::ClearPCGLink(class UClass* TemplateActor)
 
 	Parms.TemplateActor = TemplateActor;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "ClearPCGLink"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "ClearPCGLink", SDK_PARMS_SIZE(Params::PCGComponent_ClearPCGLink, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10637,7 +10637,7 @@ void UPCGComponent::Generate(bool bForce)
 
 	Parms.bForce = bForce;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "Generate"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "Generate", SDK_PARMS_SIZE(Params::PCGComponent_Generate, bForce)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10665,7 +10665,7 @@ void UPCGComponent::GenerateLocal(bool bForce)
 
 	Parms.bForce = bForce;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "GenerateLocal"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GenerateLocal", SDK_PARMS_SIZE(Params::PCGComponent_GenerateLocal, bForce)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10687,7 +10687,7 @@ void UPCGComponent::NotifyPropertiesChangedFromBlueprint()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGComponent", "NotifyPropertiesChangedFromBlueprint");
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "NotifyPropertiesChangedFromBlueprint"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "NotifyPropertiesChangedFromBlueprint", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10717,7 +10717,7 @@ void UPCGComponent::SetEditingMode(EPCGEditorDirtyMode InEditingMode, EPCGEditor
 	Parms.InEditingMode = InEditingMode;
 	Parms.InSerializedEditingMode = InSerializedEditingMode;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "SetEditingMode"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "SetEditingMode", SDK_PARMS_SIZE(Params::PCGComponent_SetEditingMode, InSerializedEditingMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10745,7 +10745,7 @@ void UPCGComponent::SetGraph(class UPCGGraphInterface* InGraph)
 
 	Parms.InGraph = InGraph;
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "SetGraph"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "SetGraph", SDK_PARMS_SIZE(Params::PCGComponent_SetGraph, InGraph)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10771,7 +10771,7 @@ EPCGEditorDirtyMode UPCGComponent::GetEditingMode() const
 
 	Params::PCGComponent_GetEditingMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetEditingMode"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetEditingMode", SDK_PARMS_SIZE(Params::PCGComponent_GetEditingMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10799,7 +10799,7 @@ const struct FPCGDataCollection UPCGComponent::GetGeneratedGraphOutput() const
 
 	Params::PCGComponent_GetGeneratedGraphOutput Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetGeneratedGraphOutput"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetGeneratedGraphOutput", SDK_PARMS_SIZE(Params::PCGComponent_GetGeneratedGraphOutput, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10827,7 +10827,7 @@ EPCGEditorDirtyMode UPCGComponent::GetSerializedEditingMode() const
 
 	Params::PCGComponent_GetSerializedEditingMode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetSerializedEditingMode"))
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetSerializedEditingMode", SDK_PARMS_SIZE(Params::PCGComponent_GetSerializedEditingMode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10863,7 +10863,7 @@ void UPCGDataFunctionLibrary::AddToCollection(struct FPCGDataCollection& InColle
 	Parms.InPinLabel = InPinLabel;
 	Parms.InTags = std::move(InTags);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "AddToCollection"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "AddToCollection", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_AddToCollection, InTags)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10897,7 +10897,7 @@ void UPCGDataFunctionLibrary::BreakTaggedData(const struct FPCGTaggedData& Tagge
 
 	Parms.TaggedData = std::move(TaggedData);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "BreakTaggedData"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "BreakTaggedData", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_BreakTaggedData, bIsUsedMultipleTimes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10938,7 +10938,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetAllSettings(const stru
 
 	Parms.InCollection = std::move(InCollection);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetAllSettings"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetAllSettings", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetAllSettings, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -10969,7 +10969,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetInputs(const struct FP
 
 	Parms.InCollection = std::move(InCollection);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputs"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputs", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetInputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11002,7 +11002,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetInputsByPinLabel(const
 	Parms.InCollection = std::move(InCollection);
 	Parms.InPinLabel = InPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputsByPinLabel"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputsByPinLabel", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetInputsByPinLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11035,7 +11035,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetInputsByTag(const stru
 	Parms.InCollection = std::move(InCollection);
 	Parms.InTag = std::move(InTag);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputsByTag"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputsByTag", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetInputsByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11066,7 +11066,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetParams(const struct FP
 
 	Parms.InCollection = std::move(InCollection);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParams"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParams", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetParams, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11099,7 +11099,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetParamsByPinLabel(const
 	Parms.InCollection = std::move(InCollection);
 	Parms.InPinLabel = InPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParamsByPinLabel"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParamsByPinLabel", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetParamsByPinLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11132,7 +11132,7 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetParamsByTag(const stru
 	Parms.InCollection = std::move(InCollection);
 	Parms.InTag = std::move(InTag);
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParamsByTag"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParamsByTag", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetParamsByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11166,7 +11166,7 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputs(const struct FPC
 	Parms.InCollection = std::move(InCollection);
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputs"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputs", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetTypedInputs, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11205,7 +11205,7 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputsByPin(const struc
 	Parms.InPin = std::move(InPin);
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByPin"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByPin", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetTypedInputsByPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11244,7 +11244,7 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputsByPinLabel(const 
 	Parms.InPinLabel = InPinLabel;
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByPinLabel"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByPinLabel", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetTypedInputsByPinLabel, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11283,7 +11283,7 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputsByTag(const struc
 	Parms.InTag = std::move(InTag);
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByTag"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByTag", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_GetTypedInputsByTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11321,7 +11321,7 @@ struct FPCGTaggedData UPCGDataFunctionLibrary::MakeTaggedData(class UPCGData* Da
 	Parms.Tags = std::move(Tags);
 	Parms.Pin = Pin;
 
-	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "MakeTaggedData"))
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "MakeTaggedData", SDK_PARMS_SIZE(Params::PCGDataFunctionLibrary_MakeTaggedData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11349,7 +11349,7 @@ class UPCGGraph* UPCGGraphInterface::GetMutablePCGGraph()
 
 	Params::PCGGraphInterface_GetMutablePCGGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphInterface", "GetMutablePCGGraph"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphInterface", "GetMutablePCGGraph", SDK_PARMS_SIZE(Params::PCGGraphInterface_GetMutablePCGGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11377,7 +11377,7 @@ const class UPCGGraph* UPCGGraphInterface::GetConstPCGGraph() const
 
 	Params::PCGGraphInterface_GetConstPCGGraph Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphInterface", "GetConstPCGGraph"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphInterface", "GetConstPCGGraph", SDK_PARMS_SIZE(Params::PCGGraphInterface_GetConstPCGGraph, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11414,7 +11414,7 @@ class UPCGNode* UPCGGraph::AddEdge(class UPCGNode* From, const class FName& From
 	Parms.To = To;
 	Parms.ToPinLabel = ToPinLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddEdge"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddEdge", SDK_PARMS_SIZE(Params::PCGGraph_AddEdge, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11446,7 +11446,7 @@ class UPCGNode* UPCGGraph::AddNodeCopy(const class UPCGSettings* InSettings, cla
 
 	Parms.InSettings = InSettings;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeCopy"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeCopy", SDK_PARMS_SIZE(Params::PCGGraph_AddNodeCopy, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11480,7 +11480,7 @@ class UPCGNode* UPCGGraph::AddNodeInstance(class UPCGSettings* InSettings)
 
 	Parms.InSettings = InSettings;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeInstance"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeInstance", SDK_PARMS_SIZE(Params::PCGGraph_AddNodeInstance, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11512,7 +11512,7 @@ class UPCGNode* UPCGGraph::AddNodeOfType(TSubclassOf<class UPCGSettings> InSetti
 
 	Parms.InSettingsClass = InSettingsClass;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeOfType"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeOfType", SDK_PARMS_SIZE(Params::PCGGraph_AddNodeOfType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11552,7 +11552,7 @@ bool UPCGGraph::RemoveEdge(class UPCGNode* From, const class FName& FromLabel, c
 	Parms.To = To;
 	Parms.ToLabel = ToLabel;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveEdge"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveEdge", SDK_PARMS_SIZE(Params::PCGGraph_RemoveEdge, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11582,7 +11582,7 @@ void UPCGGraph::RemoveNode(class UPCGNode* InNode)
 
 	Parms.InNode = InNode;
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveNode"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveNode", SDK_PARMS_SIZE(Params::PCGGraph_RemoveNode, InNode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11608,7 +11608,7 @@ void UPCGGraph::RemoveNodes(TArray<class UPCGNode*>* InNodes)
 
 	Params::PCGGraph_RemoveNodes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveNodes"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveNodes", SDK_PARMS_SIZE(Params::PCGGraph_RemoveNodes, InNodes)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11637,7 +11637,7 @@ class UPCGNode* UPCGGraph::GetInputNode() const
 
 	Params::PCGGraph_GetInputNode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "GetInputNode"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "GetInputNode", SDK_PARMS_SIZE(Params::PCGGraph_GetInputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11665,7 +11665,7 @@ class UPCGNode* UPCGGraph::GetOutputNode() const
 
 	Params::PCGGraph_GetOutputNode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGGraph", "GetOutputNode"))
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "GetOutputNode", SDK_PARMS_SIZE(Params::PCGGraph_GetOutputNode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11696,7 +11696,7 @@ bool UPCGGraphInstance::GraphAssetFilter(const struct FAssetData& AssetData) con
 
 	Parms.AssetData = std::move(AssetData);
 
-	if (InSDKUtils::CanCall(Func, "PCGGraphInstance", "GraphAssetFilter"))
+	if (InSDKUtils::CanCall(Func, "PCGGraphInstance", "GraphAssetFilter", SDK_PARMS_SIZE(Params::PCGGraphInstance_GraphAssetFilter, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11726,7 +11726,7 @@ void UPCGManagedComponentList::SetGeneratedComponentsFromBP(const TArray<TSoftOb
 
 	Parms.InGeneratedComponent = std::move(InGeneratedComponent);
 
-	if (InSDKUtils::CanCall(Func, "PCGManagedComponentList", "SetGeneratedComponentsFromBP"))
+	if (InSDKUtils::CanCall(Func, "PCGManagedComponentList", "SetGeneratedComponentsFromBP", SDK_PARMS_SIZE(Params::PCGManagedComponentList_SetGeneratedComponentsFromBP, InGeneratedComponent)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11755,7 +11755,7 @@ int64 UPCGParamData::FindOrAddMetadataKey(const class FName& InName)
 
 	Parms.InName = InName;
 
-	if (InSDKUtils::CanCall(Func, "PCGParamData", "FindOrAddMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "FindOrAddMetadataKey", SDK_PARMS_SIZE(Params::PCGParamData_FindOrAddMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11786,7 +11786,7 @@ int64 UPCGParamData::FindMetadataKey(const class FName& InName) const
 
 	Parms.InName = InName;
 
-	if (InSDKUtils::CanCall(Func, "PCGParamData", "FindMetadataKey"))
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "FindMetadataKey", SDK_PARMS_SIZE(Params::PCGParamData_FindMetadataKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11817,7 +11817,7 @@ class UPCGParamData* UPCGParamData::K2_FilterParamsByKey(int64 InKey) const
 
 	Parms.InKey = InKey;
 
-	if (InSDKUtils::CanCall(Func, "PCGParamData", "K2_FilterParamsByKey"))
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "K2_FilterParamsByKey", SDK_PARMS_SIZE(Params::PCGParamData_K2_FilterParamsByKey, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11848,7 +11848,7 @@ class UPCGParamData* UPCGParamData::K2_FilterParamsByName(const class FName& InN
 
 	Parms.InName = InName;
 
-	if (InSDKUtils::CanCall(Func, "PCGParamData", "K2_FilterParamsByName"))
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "K2_FilterParamsByName", SDK_PARMS_SIZE(Params::PCGParamData_K2_FilterParamsByName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11883,7 +11883,7 @@ void UPCGBlueprintPinHelpers::BreakPinProperty(const struct FPCGPinProperties& P
 
 	Parms.PinProperty = std::move(PinProperty);
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "BreakPinProperty"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "BreakPinProperty", SDK_PARMS_SIZE(Params::PCGBlueprintPinHelpers_BreakPinProperty, AllowedType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11927,7 +11927,7 @@ int32 UPCGBlueprintPinHelpers::GetCorrespondingDataType(EPCGExclusiveDataType In
 
 	Parms.InExclusiveDataType = InExclusiveDataType;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "GetCorrespondingDataType"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "GetCorrespondingDataType", SDK_PARMS_SIZE(Params::PCGBlueprintPinHelpers_GetCorrespondingDataType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11960,7 +11960,7 @@ bool UPCGBlueprintPinHelpers::IsExactlySameType(int32 AllowedTypes, EPCGExclusiv
 	Parms.AllowedTypes = AllowedTypes;
 	Parms.TypeToCheck = TypeToCheck;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "IsExactlySameType"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "IsExactlySameType", SDK_PARMS_SIZE(Params::PCGBlueprintPinHelpers_IsExactlySameType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -11993,7 +11993,7 @@ bool UPCGBlueprintPinHelpers::IsOfType(int32 AllowedTypes, EPCGExclusiveDataType
 	Parms.AllowedTypes = AllowedTypes;
 	Parms.TypeToCheck = TypeToCheck;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "IsOfType"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "IsOfType", SDK_PARMS_SIZE(Params::PCGBlueprintPinHelpers_IsOfType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12032,7 +12032,7 @@ struct FPCGPinProperties UPCGBlueprintPinHelpers::MakePinProperty(class FName La
 	Parms.bIsAdvancedPin = bIsAdvancedPin;
 	Parms.AllowedType = AllowedType;
 
-	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "MakePinProperty"))
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "MakePinProperty", SDK_PARMS_SIZE(Params::PCGBlueprintPinHelpers_MakePinProperty, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12062,7 +12062,7 @@ void UPCGPin::SetToolTip(const class FText& InTooltip)
 
 	Parms.InTooltip = std::move(InTooltip);
 
-	if (InSDKUtils::CanCall(Func, "PCGPin", "SetToolTip"))
+	if (InSDKUtils::CanCall(Func, "PCGPin", "SetToolTip", SDK_PARMS_SIZE(Params::PCGPin_SetToolTip, InTooltip)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12088,7 +12088,7 @@ class FText UPCGPin::GetTooltip() const
 
 	Params::PCGPin_GetTooltip Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPin", "GetTooltip"))
+	if (InSDKUtils::CanCall(Func, "PCGPin", "GetTooltip", SDK_PARMS_SIZE(Params::PCGPin_GetTooltip, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12116,7 +12116,7 @@ bool UPCGPin::IsConnected() const
 
 	Params::PCGPin_IsConnected Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPin", "IsConnected"))
+	if (InSDKUtils::CanCall(Func, "PCGPin", "IsConnected", SDK_PARMS_SIZE(Params::PCGPin_IsConnected, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12144,7 +12144,7 @@ bool UPCGPin::IsOutputPin() const
 
 	Params::PCGPin_IsOutputPin Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGPin", "IsOutputPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPin", "IsOutputPin", SDK_PARMS_SIZE(Params::PCGPin_IsOutputPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12175,7 +12175,7 @@ bool UPCGPinPropertiesBlueprintHelpers::AllowsMultipleConnections(const struct F
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "AllowsMultipleConnections"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "AllowsMultipleConnections", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_AllowsMultipleConnections, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12206,7 +12206,7 @@ bool UPCGPinPropertiesBlueprintHelpers::IsAdvancedPin(const struct FPCGPinProper
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsAdvancedPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsAdvancedPin", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_IsAdvancedPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12237,7 +12237,7 @@ bool UPCGPinPropertiesBlueprintHelpers::IsNormalPin(const struct FPCGPinProperti
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsNormalPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsNormalPin", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_IsNormalPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12268,7 +12268,7 @@ bool UPCGPinPropertiesBlueprintHelpers::IsRequiredPin(const struct FPCGPinProper
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsRequiredPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsRequiredPin", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_IsRequiredPin, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12298,7 +12298,7 @@ void UPCGPinPropertiesBlueprintHelpers::SetAdvancedPin(struct FPCGPinProperties&
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetAdvancedPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetAdvancedPin", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_SetAdvancedPin, PinProperties)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12330,7 +12330,7 @@ void UPCGPinPropertiesBlueprintHelpers::SetAllowMultipleConnections(struct FPCGP
 	Parms.PinProperties = std::move(PinProperties);
 	Parms.bAllowMultipleConnections = bAllowMultipleConnections;
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetAllowMultipleConnections"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetAllowMultipleConnections", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_SetAllowMultipleConnections, bAllowMultipleConnections)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12360,7 +12360,7 @@ void UPCGPinPropertiesBlueprintHelpers::SetNormalPin(struct FPCGPinProperties& P
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetNormalPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetNormalPin", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_SetNormalPin, PinProperties)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12390,7 +12390,7 @@ void UPCGPinPropertiesBlueprintHelpers::SetRequiredPin(struct FPCGPinProperties&
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetRequiredPin"))
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetRequiredPin", SDK_PARMS_SIZE(Params::PCGPinPropertiesBlueprintHelpers_SetRequiredPin, PinProperties)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -12418,7 +12418,7 @@ int64 APCGWorldActor::BP_GetPCGGridSize() const
 
 	Params::PCGWorldActor_BP_GetPCGGridSize Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PCGWorldActor", "BP_GetPCGGridSize"))
+	if (InSDKUtils::CanCall(Func, "PCGWorldActor", "BP_GetPCGGridSize", SDK_PARMS_SIZE(Params::PCGWorldActor_BP_GetPCGGridSize, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

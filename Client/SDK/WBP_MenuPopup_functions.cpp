@@ -24,7 +24,7 @@ void UWBP_MenuPopup_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopup_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopup_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_MenuPopup_C::ExecuteUbergraph_WBP_MenuPopup(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopup_C", "ExecuteUbergraph_WBP_MenuPopup"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopup_C", "ExecuteUbergraph_WBP_MenuPopup", SDK_PARMS_SIZE(Params::WBP_MenuPopup_C_ExecuteUbergraph_WBP_MenuPopup, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -69,7 +69,7 @@ struct FEventReply UWBP_MenuPopup_C::OnMouseButtonDown_0(const struct FGeometry&
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_MenuPopup_C", "OnMouseButtonDown_0"))
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopup_C", "OnMouseButtonDown_0", SDK_PARMS_SIZE(Params::WBP_MenuPopup_C_OnMouseButtonDown_0, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

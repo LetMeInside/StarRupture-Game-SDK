@@ -30,7 +30,7 @@ class UMetasoundParameterPack* UMetasoundParameterPack::MakeMetasoundParameterPa
 
 	Params::MetasoundParameterPack_MakeMetasoundParameterPack Parms{};
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "MakeMetasoundParameterPack"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "MakeMetasoundParameterPack", SDK_PARMS_SIZE(Params::MetasoundParameterPack_MakeMetasoundParameterPack, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -65,7 +65,7 @@ ESetParamResult UMetasoundParameterPack::SetBool(class FName ParameterName, bool
 	Parms.InValue = InValue;
 	Parms.OnlyIfExists = OnlyIfExists;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetBool"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetBool", SDK_PARMS_SIZE(Params::MetasoundParameterPack_SetBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -100,7 +100,7 @@ ESetParamResult UMetasoundParameterPack::SetFloat(class FName ParameterName, flo
 	Parms.InValue = InValue;
 	Parms.OnlyIfExists = OnlyIfExists;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetFloat"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetFloat", SDK_PARMS_SIZE(Params::MetasoundParameterPack_SetFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -135,7 +135,7 @@ ESetParamResult UMetasoundParameterPack::SetInt(class FName ParameterName, int32
 	Parms.InValue = InValue;
 	Parms.OnlyIfExists = OnlyIfExists;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetInt"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetInt", SDK_PARMS_SIZE(Params::MetasoundParameterPack_SetInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -170,7 +170,7 @@ ESetParamResult UMetasoundParameterPack::SetString(class FName ParameterName, co
 	Parms.InValue = std::move(InValue);
 	Parms.OnlyIfExists = OnlyIfExists;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetString"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetString", SDK_PARMS_SIZE(Params::MetasoundParameterPack_SetString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -203,7 +203,7 @@ ESetParamResult UMetasoundParameterPack::SetTrigger(class FName ParameterName, b
 	Parms.ParameterName = ParameterName;
 	Parms.OnlyIfExists = OnlyIfExists;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetTrigger"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "SetTrigger", SDK_PARMS_SIZE(Params::MetasoundParameterPack_SetTrigger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -235,7 +235,7 @@ bool UMetasoundParameterPack::GetBool(class FName ParameterName, ESetParamResult
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetBool"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetBool", SDK_PARMS_SIZE(Params::MetasoundParameterPack_GetBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -270,7 +270,7 @@ float UMetasoundParameterPack::GetFloat(class FName ParameterName, ESetParamResu
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetFloat"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetFloat", SDK_PARMS_SIZE(Params::MetasoundParameterPack_GetFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -305,7 +305,7 @@ int32 UMetasoundParameterPack::GetInt(class FName ParameterName, ESetParamResult
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetInt"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetInt", SDK_PARMS_SIZE(Params::MetasoundParameterPack_GetInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -340,7 +340,7 @@ class FString UMetasoundParameterPack::GetString(class FName ParameterName, ESet
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetString"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetString", SDK_PARMS_SIZE(Params::MetasoundParameterPack_GetString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -375,7 +375,7 @@ bool UMetasoundParameterPack::GetTrigger(class FName ParameterName, ESetParamRes
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetTrigger"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "GetTrigger", SDK_PARMS_SIZE(Params::MetasoundParameterPack_GetTrigger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -409,7 +409,7 @@ bool UMetasoundParameterPack::HasBool(class FName ParameterName) const
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasBool"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasBool", SDK_PARMS_SIZE(Params::MetasoundParameterPack_HasBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -440,7 +440,7 @@ bool UMetasoundParameterPack::HasFloat(class FName ParameterName) const
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasFloat"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasFloat", SDK_PARMS_SIZE(Params::MetasoundParameterPack_HasFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -471,7 +471,7 @@ bool UMetasoundParameterPack::HasInt(class FName ParameterName) const
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasInt"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasInt", SDK_PARMS_SIZE(Params::MetasoundParameterPack_HasInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -502,7 +502,7 @@ bool UMetasoundParameterPack::HasString(class FName ParameterName) const
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasString"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasString", SDK_PARMS_SIZE(Params::MetasoundParameterPack_HasString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -533,7 +533,7 @@ bool UMetasoundParameterPack::HasTrigger(class FName ParameterName) const
 
 	Parms.ParameterName = ParameterName;
 
-	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasTrigger"))
+	if (InSDKUtils::CanCall(Func, "MetasoundParameterPack", "HasTrigger", SDK_PARMS_SIZE(Params::MetasoundParameterPack_HasTrigger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

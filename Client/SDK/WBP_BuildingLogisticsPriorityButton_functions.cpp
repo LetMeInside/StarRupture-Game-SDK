@@ -24,7 +24,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::BP_OnClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnClicked", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "BP_OnClicked"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "BP_OnClicked", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::BP_OnHovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHovered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "BP_OnHovered"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "BP_OnHovered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::BP_OnUnhovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnUnhovered", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "BP_OnUnhovered"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "BP_OnUnhovered", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::ExecuteUbergraph_WBP_BuildingLogist
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "ExecuteUbergraph_WBP_BuildingLogisticsPriorityButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "ExecuteUbergraph_WBP_BuildingLogisticsPriorityButton", SDK_PARMS_SIZE(Params::WBP_BuildingLogisticsPriorityButton_C_ExecuteUbergraph_WBP_BuildingLogisticsPriorityButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -105,7 +105,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::InitializeMaterial()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeMaterial", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "InitializeMaterial"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "InitializeMaterial", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -120,7 +120,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "SetColors"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "SetColors", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -141,7 +141,7 @@ void UWBP_BuildingLogisticsPriorityButton_C::UpdateVisuals(ECrLogisticsRequestPr
 
 	Parms.InPriority = InPriority;
 
-	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "UpdateVisuals"))
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsPriorityButton_C", "UpdateVisuals", SDK_PARMS_SIZE(Params::WBP_BuildingLogisticsPriorityButton_C_UpdateVisuals, InPriority)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

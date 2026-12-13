@@ -24,7 +24,7 @@ void UWBP_PlayerInfoBackground_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoBackground_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoBackground_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_PlayerInfoBackground_C::ExecuteUbergraph_WBP_PlayerInfoBackground(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoBackground_C", "ExecuteUbergraph_WBP_PlayerInfoBackground"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerInfoBackground_C", "ExecuteUbergraph_WBP_PlayerInfoBackground", SDK_PARMS_SIZE(Params::WBP_PlayerInfoBackground_C_ExecuteUbergraph_WBP_PlayerInfoBackground, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

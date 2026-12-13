@@ -30,7 +30,7 @@ void UGE_CamEffect_Drain_C::ExecuteUbergraph_GE_CamEffect_Drain(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Drain_C", "ExecuteUbergraph_GE_CamEffect_Drain"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Drain_C", "ExecuteUbergraph_GE_CamEffect_Drain", SDK_PARMS_SIZE(Params::GE_CamEffect_Drain_C_ExecuteUbergraph_GE_CamEffect_Drain, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Drain_C::OnAttributeChanged_83EE8A464812640BC8229C92772B51DF(
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Drain_C", "OnAttributeChanged_83EE8A464812640BC8229C92772B51DF"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Drain_C", "OnAttributeChanged_83EE8A464812640BC8229C92772B51DF", SDK_PARMS_SIZE(Params::GE_CamEffect_Drain_C_OnAttributeChanged_83EE8A464812640BC8229C92772B51DF, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Drain_C::OnInitialized(class UAbilitySystemComponent* Ability
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Drain_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Drain_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Drain_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

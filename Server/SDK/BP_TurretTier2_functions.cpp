@@ -30,7 +30,7 @@ void ABP_TurretTier2_C::UpdateCosmeticsBasedOnAttackDirection(const struct FVect
 
 	Parms.OutCurrentAttackDirection_UpdateCosmeticsBasedOnAttackDirection = std::move(OutCurrentAttackDirection_UpdateCosmeticsBasedOnAttackDirection);
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "UpdateCosmeticsBasedOnAttackDirection"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "UpdateCosmeticsBasedOnAttackDirection", SDK_PARMS_SIZE(Params::BP_TurretTier2_C_UpdateCosmeticsBasedOnAttackDirection, OutCurrentAttackDirection_UpdateCosmeticsBasedOnAttackDirection)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_TurretTier2_C::UpdateAmmoCounter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAmmoCounter", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "UpdateAmmoCounter"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "UpdateAmmoCounter", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_TurretTier2_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -75,7 +75,7 @@ void ABP_TurretTier2_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -90,7 +90,7 @@ void ABP_TurretTier2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -111,7 +111,7 @@ void ABP_TurretTier2_C::ExecuteUbergraph_BP_TurretTier2(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "ExecuteUbergraph_BP_TurretTier2"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "ExecuteUbergraph_BP_TurretTier2", SDK_PARMS_SIZE(Params::BP_TurretTier2_C_ExecuteUbergraph_BP_TurretTier2, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -126,7 +126,7 @@ void ABP_TurretTier2_C::CosmeticTurretMalfunctionStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CosmeticTurretMalfunctionStarted", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "CosmeticTurretMalfunctionStarted"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "CosmeticTurretMalfunctionStarted", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -141,7 +141,7 @@ void ABP_TurretTier2_C::CosmeticTurretMalfunctionEnded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CosmeticTurretMalfunctionEnded", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "CosmeticTurretMalfunctionEnded"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "CosmeticTurretMalfunctionEnded", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -162,7 +162,7 @@ void ABP_TurretTier2_C::CosmeticHit(const struct FHitResult& InHit_CosmeticHit)
 
 	Parms.InHit_CosmeticHit = std::move(InHit_CosmeticHit);
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "CosmeticHit"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "CosmeticHit", SDK_PARMS_SIZE(Params::BP_TurretTier2_C_CosmeticHit, InHit_CosmeticHit)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -177,7 +177,7 @@ void ABP_TurretTier2_C::BP_OnInventoryChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnInventoryChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "BP_OnInventoryChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_TurretTier2_C", "BP_OnInventoryChanged", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

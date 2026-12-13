@@ -36,7 +36,7 @@ void UAutomationTestsViaRestBPLibrary::SendAutomationHTTPPostRequestStringsMap(c
 	Parms.JsonData = std::move(JsonData);
 	Parms.TargetServer = TargetServer;
 
-	if (InSDKUtils::CanCall(Func, "AutomationTestsViaRestBPLibrary", "SendAutomationHTTPPostRequestStringsMap"))
+	if (InSDKUtils::CanCall(Func, "AutomationTestsViaRestBPLibrary", "SendAutomationHTTPPostRequestStringsMap", SDK_PARMS_SIZE(Params::AutomationTestsViaRestBPLibrary_SendAutomationHTTPPostRequestStringsMap, TargetServer)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

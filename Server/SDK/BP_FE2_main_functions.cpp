@@ -24,7 +24,7 @@ void ABP_FE2_main_C::WalkwayLamps_B_ON_PROGRESSIVE()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_B_ON_PROGRESSIVE", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_ON_PROGRESSIVE"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_ON_PROGRESSIVE", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_FE2_main_C::WalkwayLamps_B_ON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_B_ON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_ON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_ON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_FE2_main_C::WalkwayLamps_B_OFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_B_OFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_OFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_OFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_FE2_main_C::WalkwayLamps_B_ERROR()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_B_ERROR", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_ERROR"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_B_ERROR", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_FE2_main_C::WalkwayLamps_A_ON_PROGRESSIVE()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_A_ON_PROGRESSIVE", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_ON_PROGRESSIVE"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_ON_PROGRESSIVE", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -99,7 +99,7 @@ void ABP_FE2_main_C::WalkwayLamps_A_ON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_A_ON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_ON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_ON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -114,7 +114,7 @@ void ABP_FE2_main_C::WalkwayLamps_A_OFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_A_OFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_OFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_OFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -129,7 +129,7 @@ void ABP_FE2_main_C::WalkwayLamps_A_ERROR()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WalkwayLamps_A_ERROR", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_ERROR"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "WalkwayLamps_A_ERROR", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -144,7 +144,7 @@ void ABP_FE2_main_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -159,7 +159,7 @@ void ABP_FE2_main_C::TurnOnCorridorVisibility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOnCorridorVisibility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "TurnOnCorridorVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "TurnOnCorridorVisibility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -174,7 +174,7 @@ void ABP_FE2_main_C::TurnOFFCorridorVisibility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOFFCorridorVisibility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "TurnOFFCorridorVisibility"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "TurnOFFCorridorVisibility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -189,7 +189,7 @@ void ABP_FE2_main_C::Turn_off_corridor_visibility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Turn_off_corridor_visibility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Turn_off_corridor_visibility"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Turn_off_corridor_visibility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -204,7 +204,7 @@ void ABP_FE2_main_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -219,7 +219,7 @@ void ABP_FE2_main_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -234,7 +234,7 @@ void ABP_FE2_main_C::Timeline_1__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_1__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_1__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -249,7 +249,7 @@ void ABP_FE2_main_C::Timeline_1__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_1__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_1__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_1__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -264,7 +264,7 @@ void ABP_FE2_main_C::Timeline_0__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_0__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_0__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -279,7 +279,7 @@ void ABP_FE2_main_C::Timeline_0__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_0__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Timeline_0__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -294,7 +294,7 @@ void ABP_FE2_main_C::TEST_WalkwayLamps()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TEST_WalkwayLamps", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "TEST_WalkwayLamps"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "TEST_WalkwayLamps", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -309,7 +309,7 @@ void ABP_FE2_main_C::StartRotate__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartRotate__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "StartRotate__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "StartRotate__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -324,7 +324,7 @@ void ABP_FE2_main_C::StartRotate__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartRotate__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "StartRotate__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "StartRotate__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -339,7 +339,7 @@ void ABP_FE2_main_C::Stage4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage4", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage4"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage4", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -354,7 +354,7 @@ void ABP_FE2_main_C::Stage3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage3", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage3"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage3", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -369,7 +369,7 @@ void ABP_FE2_main_C::Stage2_5()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage2_5", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage2_5"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage2_5", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -384,7 +384,7 @@ void ABP_FE2_main_C::Stage2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage2", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage2"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage2", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -399,7 +399,7 @@ void ABP_FE2_main_C::Stage1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage1", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage1"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage1", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -414,7 +414,7 @@ void ABP_FE2_main_C::Stage0()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Stage0", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage0"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Stage0", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -429,7 +429,7 @@ void ABP_FE2_main_C::Signal_receiver()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Signal_receiver", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Signal_receiver"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Signal_receiver", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -444,7 +444,7 @@ void ABP_FE2_main_C::SideConsole_B_Opening()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SideConsole_B_Opening", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_B_Opening"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_B_Opening", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -459,7 +459,7 @@ void ABP_FE2_main_C::SideConsole_B_Opened()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SideConsole_B_Opened", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_B_Opened"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_B_Opened", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -474,7 +474,7 @@ void ABP_FE2_main_C::SideConsole_B_Close()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SideConsole_B_Close", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_B_Close"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_B_Close", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -489,7 +489,7 @@ void ABP_FE2_main_C::SideConsole_A_Opening()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SideConsole_A_Opening", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_A_Opening"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_A_Opening", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -504,7 +504,7 @@ void ABP_FE2_main_C::SideConsole_A_Opened()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SideConsole_A_Opened", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_A_Opened"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_A_Opened", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -519,7 +519,7 @@ void ABP_FE2_main_C::SideConsole_A_Close()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SideConsole_A_Close", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_A_Close"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SideConsole_A_Close", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -534,7 +534,7 @@ void ABP_FE2_main_C::SetupMI()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupMI", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SetupMI"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SetupMI", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -549,7 +549,7 @@ void ABP_FE2_main_C::Setup_stage_events()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Setup stage events", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Setup stage events"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Setup stage events", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -564,7 +564,7 @@ void ABP_FE2_main_C::SetActorReferences()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetActorReferences", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SetActorReferences"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "SetActorReferences", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -579,7 +579,7 @@ void ABP_FE2_main_C::Room_B_ERROR_ON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Room_B_ERROR_ON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Room_B_ERROR_ON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Room_B_ERROR_ON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -594,7 +594,7 @@ void ABP_FE2_main_C::Room_B_ERROR_OFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Room_B_ERROR_OFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Room_B_ERROR_OFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Room_B_ERROR_OFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -609,7 +609,7 @@ void ABP_FE2_main_C::Room_B_energy()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Room_B_energy", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Room_B_energy"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Room_B_energy", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -624,7 +624,7 @@ void ABP_FE2_main_C::RingsStopRotate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingsStopRotate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingsStopRotate"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingsStopRotate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -639,7 +639,7 @@ void ABP_FE2_main_C::RingsStartRotate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingsStartRotate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingsStartRotate"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingsStartRotate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -654,7 +654,7 @@ void ABP_FE2_main_C::RingsLightsOFF()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingsLightsOFF", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingsLightsOFF"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingsLightsOFF", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -669,7 +669,7 @@ void ABP_FE2_main_C::RingLights__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingLights__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -684,7 +684,7 @@ void ABP_FE2_main_C::RingLights__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingLights__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -699,7 +699,7 @@ void ABP_FE2_main_C::RingLights3__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingLights3__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights3__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights3__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -714,7 +714,7 @@ void ABP_FE2_main_C::RingLights3__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingLights3__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights3__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights3__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -729,7 +729,7 @@ void ABP_FE2_main_C::RingLights2__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingLights2__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights2__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights2__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -744,7 +744,7 @@ void ABP_FE2_main_C::RingLights2__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RingLights2__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights2__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "RingLights2__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -759,7 +759,7 @@ void ABP_FE2_main_C::ReloadPillarR_Event()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReloadPillarR_Event", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReloadPillarR_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReloadPillarR_Event", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -774,7 +774,7 @@ void ABP_FE2_main_C::ReloadPillarL_Event()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReloadPillarL_Event", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReloadPillarL_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReloadPillarL_Event", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -789,7 +789,7 @@ void ABP_FE2_main_C::ReloadMainEntrance_Event()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReloadMainEntrance_Event", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReloadMainEntrance_Event"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReloadMainEntrance_Event", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -810,7 +810,7 @@ void ABP_FE2_main_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_FE2_main_C_ReceiveTick, DeltaSeconds_ReceiveTick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -825,7 +825,7 @@ void ABP_FE2_main_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -840,7 +840,7 @@ void ABP_FE2_main_C::PillarsStateChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PillarsStateChanged", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "PillarsStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "PillarsStateChanged", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -855,7 +855,7 @@ void ABP_FE2_main_C::PillarChargingEnabled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PillarChargingEnabled", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "PillarChargingEnabled"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "PillarChargingEnabled", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -870,7 +870,7 @@ void ABP_FE2_main_C::PillarChargingDisabled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PillarChargingDisabled", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "PillarChargingDisabled"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "PillarChargingDisabled", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -885,7 +885,7 @@ void ABP_FE2_main_C::Pillar_B_100()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Pillar_B_100", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Pillar_B_100"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Pillar_B_100", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -900,7 +900,7 @@ void ABP_FE2_main_C::Pillar_A_100()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Pillar_A_100", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Pillar_A_100"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Pillar_A_100", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -923,7 +923,7 @@ void ABP_FE2_main_C::OnPoweredDeviceStateChanged(const struct FGuid& Guid, ECrEl
 	Parms.Guid = std::move(Guid);
 	Parms.State = State;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "OnPoweredDeviceStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "OnPoweredDeviceStateChanged", SDK_PARMS_SIZE(Params::BP_FE2_main_C_OnPoweredDeviceStateChanged, State)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -938,7 +938,7 @@ void ABP_FE2_main_C::MainEntrancePowerOn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MainEntrancePowerOn", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "MainEntrancePowerOn"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "MainEntrancePowerOn", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -953,7 +953,7 @@ void ABP_FE2_main_C::MainEntranceOpen()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MainEntranceOpen", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "MainEntranceOpen"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "MainEntranceOpen", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -968,7 +968,7 @@ void ABP_FE2_main_C::MainEntranceInteractionSignal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MainEntranceInteractionSignal", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "MainEntranceInteractionSignal"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "MainEntranceInteractionSignal", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -983,7 +983,7 @@ void ABP_FE2_main_C::Lights__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Lights__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Lights__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Lights__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -998,7 +998,7 @@ void ABP_FE2_main_C::Lights__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Lights__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Lights__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Lights__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1013,7 +1013,7 @@ void ABP_FE2_main_C::Leg_A_lightsON()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Leg_A_lightsON", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Leg_A_lightsON"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Leg_A_lightsON", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1034,7 +1034,7 @@ void ABP_FE2_main_C::ExecuteUbergraph_BP_FE2_main(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ExecuteUbergraph_BP_FE2_main"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "ExecuteUbergraph_BP_FE2_main", SDK_PARMS_SIZE(Params::BP_FE2_main_C_ExecuteUbergraph_BP_FE2_main, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -1049,7 +1049,7 @@ void ABP_FE2_main_C::Ending()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Ending", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Ending"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Ending", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -1064,7 +1064,7 @@ void ABP_FE2_main_C::Attach_meshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach_meshes", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Attach_meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_main_C", "Attach_meshes", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

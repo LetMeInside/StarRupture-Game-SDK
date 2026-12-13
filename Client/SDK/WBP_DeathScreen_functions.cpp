@@ -24,7 +24,7 @@ void UWBP_DeathScreen_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_DeathScreen_C::ExecuteUbergraph_WBP_DeathScreen(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "ExecuteUbergraph_WBP_DeathScreen"))
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "ExecuteUbergraph_WBP_DeathScreen", SDK_PARMS_SIZE(Params::WBP_DeathScreen_C_ExecuteUbergraph_WBP_DeathScreen, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -64,7 +64,7 @@ class FText UWBP_DeathScreen_C::Get_Respawn_1_Text()
 
 	Params::WBP_DeathScreen_C_Get_Respawn_1_Text Parms{};
 
-	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "Get_Respawn_1_Text"))
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "Get_Respawn_1_Text", SDK_PARMS_SIZE(Params::WBP_DeathScreen_C_Get_Respawn_1_Text, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_DeathScreen_C::InitButtons()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitButtons", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "InitButtons"))
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "InitButtons", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void UWBP_DeathScreen_C::SetDeathScreenCloningBedState(ECrDeathScreenCloningBedS
 
 	Parms.CloningBedState = CloningBedState;
 
-	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "SetDeathScreenCloningBedState"))
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "SetDeathScreenCloningBedState", SDK_PARMS_SIZE(Params::WBP_DeathScreen_C_SetDeathScreenCloningBedState, CloningBedState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void UBTT_SetFlag_C::ExecuteUbergraph_BTT_SetFlag(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTT_SetFlag_C", "ExecuteUbergraph_BTT_SetFlag"))
+	if (InSDKUtils::CanCall(Func, "BTT_SetFlag_C", "ExecuteUbergraph_BTT_SetFlag", SDK_PARMS_SIZE(Params::BTT_SetFlag_C_ExecuteUbergraph_BTT_SetFlag, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTT_SetFlag_C::ReceiveExecuteAI(class AAIController* OwnerController, clas
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTT_SetFlag_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTT_SetFlag_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTT_SetFlag_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

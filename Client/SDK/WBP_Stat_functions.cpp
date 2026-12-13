@@ -24,7 +24,7 @@ void UWBP_Stat_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_Stat_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_Stat_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_Stat_C::ExecuteUbergraph_WBP_Stat(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_Stat_C", "ExecuteUbergraph_WBP_Stat"))
+	if (InSDKUtils::CanCall(Func, "WBP_Stat_C", "ExecuteUbergraph_WBP_Stat", SDK_PARMS_SIZE(Params::WBP_Stat_C_ExecuteUbergraph_WBP_Stat, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -24,7 +24,7 @@ void ABP_Teleporter_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_Teleporter_C::OnTeleporterUsed(bool bLocalPlayer_OnTeleporterUsed)
 
 	Parms.bLocalPlayer_OnTeleporterUsed = bLocalPlayer_OnTeleporterUsed;
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnTeleporterUsed"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnTeleporterUsed", SDK_PARMS_SIZE(Params::BP_Teleporter_C_OnTeleporterUsed, bLocalPlayer_OnTeleporterUsed)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Teleporter_C::OnPlayerArrived(bool bLocalPlayer_OnPlayerArrived)
 
 	Parms.bLocalPlayer_OnPlayerArrived = bLocalPlayer_OnPlayerArrived;
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnPlayerArrived"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnPlayerArrived", SDK_PARMS_SIZE(Params::BP_Teleporter_C_OnPlayerArrived, bLocalPlayer_OnPlayerArrived)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void ABP_Teleporter_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildin
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_Teleporter_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -111,7 +111,7 @@ void ABP_Teleporter_C::Get_Meshes(class USceneComponent* Static, class USceneCom
 	Parms.Static = Static;
 	Parms.Dynamic = Dynamic;
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_Teleporter_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void ABP_Teleporter_C::ExecuteUbergraph_BP_Teleporter(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "ExecuteUbergraph_BP_Teleporter"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "ExecuteUbergraph_BP_Teleporter", SDK_PARMS_SIZE(Params::BP_Teleporter_C_ExecuteUbergraph_BP_Teleporter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void ABP_Teleporter_C::CylindersUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CylindersUpdate", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "CylindersUpdate"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "CylindersUpdate", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -177,7 +177,7 @@ void ABP_Teleporter_C::BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBo
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Teleporter_C_BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -208,7 +208,7 @@ void ABP_Teleporter_C::BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBo
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Teleporter_C_BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

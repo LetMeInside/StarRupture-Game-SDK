@@ -105,18 +105,28 @@ namespace InSDKUtils
 {
 	uintptr_t GetImageBase();
 
+	// runtime-override: bytes of a Params struct up to the end of its last parameter.
+#define SDK_PARMS_SIZE(Struct, Member) (offsetof(Struct, Member) + sizeof(Struct::Member))
+
 	// runtime-override: defined in Basic.cpp.
 	void WarnMissingFunction(const char* ClassName, const char* FuncName);
 	// The object's own function when its class chain has one, else the interface's.
 	UFunction* FindInterfaceFunction(const UObject* Obj, const UClass* Interface, const FName& Name);
 
-	// runtime-override: false, and logged, when a wrapper has no function to call.
-	inline bool CanCall(const UFunction* Function, const char* ClassName, const char* FuncName)
+	// runtime-override: true would skip a call when the game's parameters differ in size.
+	inline constexpr bool SkipOnParmsSizeMismatch = false;
+	// False, and logged, when the game expects a different number of bytes of parameters.
+	bool HasExpectedParmsSize(const UFunction* Function, size_t Expected, const char* ClassName, const char* FuncName);
+
+	// runtime-override: false, and logged, when a wrapper must not make its call.
+	inline bool CanCall(const UFunction* Function, const char* ClassName, const char* FuncName, size_t ParmsSize)
 	{
-		if (Function && static_cast<const void*>(Function) != InertFunction)
-			return true;
-		WarnMissingFunction(ClassName, FuncName);
-		return false;
+		if (!Function || static_cast<const void*>(Function) == InertFunction)
+		{
+			WarnMissingFunction(ClassName, FuncName);
+			return false;
+		}
+		return HasExpectedParmsSize(Function, ParmsSize, ClassName, FuncName) || !SkipOnParmsSizeMismatch;
 	}
 
 

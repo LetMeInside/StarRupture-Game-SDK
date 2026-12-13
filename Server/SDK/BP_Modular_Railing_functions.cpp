@@ -32,7 +32,7 @@ void ABP_Modular_Railing_C::GetBuildingProgressMeshes(float BuildingProgressPerc
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_Railing_C", "GetBuildingProgressMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Railing_C", "GetBuildingProgressMeshes", SDK_PARMS_SIZE(Params::BP_Modular_Railing_C_GetBuildingProgressMeshes, OutMeshesToShow)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -58,7 +58,7 @@ void ABP_Modular_Railing_C::GetBuildingMeshes(class UMeshComponent** MainBody, T
 
 	Params::BP_Modular_Railing_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_Railing_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Railing_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Modular_Railing_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

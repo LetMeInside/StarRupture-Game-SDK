@@ -30,7 +30,7 @@ void ABP_Ranged_Tier1_PooledProjectile_C::ExecuteUbergraph_BP_Ranged_Tier1_Poole
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "ExecuteUbergraph_BP_Ranged_Tier1_PooledProjectile"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "ExecuteUbergraph_BP_Ranged_Tier1_PooledProjectile", SDK_PARMS_SIZE(Params::BP_Ranged_Tier1_PooledProjectile_C_ExecuteUbergraph_BP_Ranged_Tier1_PooledProjectile, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Ranged_Tier1_PooledProjectile_C::OnHit(const struct FHitResult& HitResu
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "OnHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "OnHit", SDK_PARMS_SIZE(Params::BP_Ranged_Tier1_PooledProjectile_C_OnHit, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Ranged_Tier1_PooledProjectile_C::OnProjectileShot(const struct FCrAiPro
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "OnProjectileShot"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "OnProjectileShot", SDK_PARMS_SIZE(Params::BP_Ranged_Tier1_PooledProjectile_C_OnProjectileShot, InProjectileParameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ bool ABP_Ranged_Tier1_PooledProjectile_C::CanReturnToPoolAfterHit() const
 
 	Params::BP_Ranged_Tier1_PooledProjectile_C_CanReturnToPoolAfterHit Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "CanReturnToPoolAfterHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_PooledProjectile_C", "CanReturnToPoolAfterHit", SDK_PARMS_SIZE(Params::BP_Ranged_Tier1_PooledProjectile_C_CanReturnToPoolAfterHit, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

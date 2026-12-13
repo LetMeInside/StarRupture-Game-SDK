@@ -24,7 +24,7 @@ void ABP_CoolerActive_Helper_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Helper_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_Helper_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

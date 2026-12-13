@@ -30,7 +30,7 @@ void ABP_Exploder_Tier2_PooledProjectile_C::ExecuteUbergraph_BP_Exploder_Tier2_P
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "ExecuteUbergraph_BP_Exploder_Tier2_PooledProjectile"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "ExecuteUbergraph_BP_Exploder_Tier2_PooledProjectile", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_PooledProjectile_C_ExecuteUbergraph_BP_Exploder_Tier2_PooledProjectile, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Exploder_Tier2_PooledProjectile_C::OnHit(const struct FHitResult& HitRe
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnHit", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_PooledProjectile_C_OnHit, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_Exploder_Tier2_PooledProjectile_C::OnProjectileDestroyd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileDestroyd", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnProjectileDestroyd"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnProjectileDestroyd", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -87,7 +87,7 @@ void ABP_Exploder_Tier2_PooledProjectile_C::OnProjectileShot(const struct FCrAiP
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnProjectileShot"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnProjectileShot", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_PooledProjectile_C_OnProjectileShot, InProjectileParameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -106,7 +106,7 @@ bool ABP_Exploder_Tier2_PooledProjectile_C::CanReturnToPoolAfterHit() const
 
 	Params::BP_Exploder_Tier2_PooledProjectile_C_CanReturnToPoolAfterHit Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "CanReturnToPoolAfterHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "CanReturnToPoolAfterHit", SDK_PARMS_SIZE(Params::BP_Exploder_Tier2_PooledProjectile_C_CanReturnToPoolAfterHit, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

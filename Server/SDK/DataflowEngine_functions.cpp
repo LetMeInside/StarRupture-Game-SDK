@@ -36,7 +36,7 @@ void UDataflowBlueprintLibrary::EvaluateTerminalNodeByName(class UDataflow* Data
 	Parms.TerminalNodeName = TerminalNodeName;
 	Parms.ResultAsset = ResultAsset;
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "EvaluateTerminalNodeByName"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "EvaluateTerminalNodeByName", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_EvaluateTerminalNodeByName, ResultAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableBool(class UObject* Asse
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableBool"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableBool", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -104,7 +104,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableBoolArray(class UObject*
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableBoolArray"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableBoolArray", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableBoolArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -139,7 +139,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableFloat(class UObject* Ass
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableFloat"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableFloat", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -174,7 +174,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableFloatArray(class UObject
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableFloatArray"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableFloatArray", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableFloatArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -209,7 +209,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableInt(class UObject* Asset
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableInt"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableInt", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -244,7 +244,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableIntArray(class UObject* 
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableIntArray"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableIntArray", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableIntArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -279,7 +279,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableObject(class UObject* As
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableObject"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableObject", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableObject, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -314,7 +314,7 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableObjectArray(class UObjec
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableObjectArray"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableObjectArray", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_OverrideDataflowVariableObjectArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -347,7 +347,7 @@ bool UDataflowBlueprintLibrary::RegenerateAssetFromDataflow(class UObject* Asset
 	Parms.AssetToRegenerate = AssetToRegenerate;
 	Parms.bRegenerateDependentAssets = bRegenerateDependentAssets;
 
-	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "RegenerateAssetFromDataflow"))
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "RegenerateAssetFromDataflow", SDK_PARMS_SIZE(Params::DataflowBlueprintLibrary_RegenerateAssetFromDataflow, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

@@ -25,7 +25,7 @@ void UZoneGraphTestingComponent::DisableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingComponent", "DisableCustomTests");
 
-	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingComponent", "DisableCustomTests"))
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingComponent", "DisableCustomTests", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -47,7 +47,7 @@ void UZoneGraphTestingComponent::EnableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingComponent", "EnableCustomTests");
 
-	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingComponent", "EnableCustomTests"))
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingComponent", "EnableCustomTests", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -69,7 +69,7 @@ void AZoneGraphTestingActor::DisableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingActor", "DisableCustomTests");
 
-	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingActor", "DisableCustomTests"))
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingActor", "DisableCustomTests", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -91,7 +91,7 @@ void AZoneGraphTestingActor::EnableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingActor", "EnableCustomTests");
 
-	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingActor", "EnableCustomTests"))
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingActor", "EnableCustomTests", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

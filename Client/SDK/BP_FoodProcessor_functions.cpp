@@ -24,7 +24,7 @@ void ABP_FoodProcessor_C::CustomEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CustomEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "CustomEvent"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "CustomEvent", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_FoodProcessor_C::ExecuteUbergraph_BP_FoodProcessor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "ExecuteUbergraph_BP_FoodProcessor"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "ExecuteUbergraph_BP_FoodProcessor", SDK_PARMS_SIZE(Params::BP_FoodProcessor_C_ExecuteUbergraph_BP_FoodProcessor, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_FoodProcessor_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_FoodProcessor_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void ABP_FoodProcessor_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -102,7 +102,7 @@ void ABP_FoodProcessor_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_FoodProcessor_C_OnUIOpened, bOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -117,7 +117,7 @@ void ABP_FoodProcessor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -132,7 +132,7 @@ void ABP_FoodProcessor_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -147,7 +147,7 @@ void ABP_FoodProcessor_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_FoodProcessor_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

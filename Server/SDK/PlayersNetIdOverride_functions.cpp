@@ -34,7 +34,7 @@ bool UPlayersNetIdOverrideLibrary::GetClientUniqueNetIdOverride(int32 ClientInde
 
 	Parms.ClientIndex = ClientIndex;
 
-	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "GetClientUniqueNetIdOverride"))
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "GetClientUniqueNetIdOverride", SDK_PARMS_SIZE(Params::PlayersNetIdOverrideLibrary_GetClientUniqueNetIdOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ bool UPlayersNetIdOverrideLibrary::GetListenServerUniqueNetIdOverride(class FStr
 
 	Params::PlayersNetIdOverrideLibrary_GetListenServerUniqueNetIdOverride Parms{};
 
-	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "GetListenServerUniqueNetIdOverride"))
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "GetListenServerUniqueNetIdOverride", SDK_PARMS_SIZE(Params::PlayersNetIdOverrideLibrary_GetListenServerUniqueNetIdOverride, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -101,7 +101,7 @@ void UPlayersNetIdOverrideLibrary::OverridePlayerNetIdForClient(int32 ClientInde
 	Parms.ClientIndex = ClientIndex;
 	Parms.NetIdStringOverride = std::move(NetIdStringOverride);
 
-	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "OverridePlayerNetIdForClient"))
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "OverridePlayerNetIdForClient", SDK_PARMS_SIZE(Params::PlayersNetIdOverrideLibrary_OverridePlayerNetIdForClient, NetIdStringOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -129,7 +129,7 @@ void UPlayersNetIdOverrideLibrary::OverridePlayerNetIdForListenServer(const clas
 
 	Parms.NetIdStringOverride = std::move(NetIdStringOverride);
 
-	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "OverridePlayerNetIdForListenServer"))
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "OverridePlayerNetIdForListenServer", SDK_PARMS_SIZE(Params::PlayersNetIdOverrideLibrary_OverridePlayerNetIdForListenServer, NetIdStringOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

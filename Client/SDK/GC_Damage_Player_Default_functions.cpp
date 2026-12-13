@@ -33,7 +33,7 @@ bool UGC_Damage_Player_Default_C::OnExecute(class AActor* MyTarget, const struct
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	if (InSDKUtils::CanCall(Func, "GC_Damage_Player_Default_C", "OnExecute"))
+	if (InSDKUtils::CanCall(Func, "GC_Damage_Player_Default_C", "OnExecute", SDK_PARMS_SIZE(Params::GC_Damage_Player_Default_C_OnExecute, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

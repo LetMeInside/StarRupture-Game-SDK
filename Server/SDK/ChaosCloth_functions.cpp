@@ -34,7 +34,7 @@ void UChaosClothingInteractor::ResetAndTeleport(bool bReset, bool bTeleport)
 	Parms.bReset = bReset;
 	Parms.bTeleport = bTeleport;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "ResetAndTeleport"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "ResetAndTeleport", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_ResetAndTeleport, bTeleport)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -66,7 +66,7 @@ void UChaosClothingInteractor::SetAerodynamics(float DragCoefficient, float Lift
 	Parms.LiftCoefficient = LiftCoefficient;
 	Parms.WindVelocity = std::move(WindVelocity);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAerodynamics"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAerodynamics", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetAerodynamics, WindVelocity)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -96,7 +96,7 @@ void UChaosClothingInteractor::SetAnimDrive(const struct FVector2D& AnimDriveSti
 	Parms.AnimDriveStiffness = std::move(AnimDriveStiffness);
 	Parms.AnimDriveDamping = std::move(AnimDriveDamping);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAnimDrive"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAnimDrive", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetAnimDrive, AnimDriveDamping)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -124,7 +124,7 @@ void UChaosClothingInteractor::SetAnimDriveLinear(float AnimDriveStiffness)
 
 	Parms.AnimDriveStiffness = AnimDriveStiffness;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAnimDriveLinear"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAnimDriveLinear", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetAnimDriveLinear, AnimDriveStiffness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -152,7 +152,7 @@ void UChaosClothingInteractor::SetBackstop(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetBackstop"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetBackstop", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetBackstop, bEnabled)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -186,7 +186,7 @@ void UChaosClothingInteractor::SetCollision(float CollisionThickness, float Fric
 	Parms.bUseCCD = bUseCCD;
 	Parms.SelfCollisionThickness = SelfCollisionThickness;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetCollision"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetCollision", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetCollision, SelfCollisionThickness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -216,7 +216,7 @@ void UChaosClothingInteractor::SetDamping(float DampingCoefficient, float LocalD
 	Parms.DampingCoefficient = DampingCoefficient;
 	Parms.LocalDampingCoefficient = LocalDampingCoefficient;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetDamping"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetDamping", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetDamping, LocalDampingCoefficient)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -248,7 +248,7 @@ void UChaosClothingInteractor::SetGravity(float GravityScale, bool bIsGravityOve
 	Parms.bIsGravityOverridden = bIsGravityOverridden;
 	Parms.GravityOverride = std::move(GravityOverride);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetGravity"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetGravity", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetGravity, GravityOverride)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -278,7 +278,7 @@ void UChaosClothingInteractor::SetLongRangeAttachment(const struct FVector2D& Te
 	Parms.TetherStiffness = std::move(TetherStiffness);
 	Parms.TetherScale = std::move(TetherScale);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetLongRangeAttachment"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetLongRangeAttachment", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetLongRangeAttachment, TetherScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -308,7 +308,7 @@ void UChaosClothingInteractor::SetLongRangeAttachmentLinear(float TetherStiffnes
 	Parms.TetherStiffness = TetherStiffness;
 	Parms.TetherScale = TetherScale;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetLongRangeAttachmentLinear"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetLongRangeAttachmentLinear", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetLongRangeAttachmentLinear, TetherScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -340,7 +340,7 @@ void UChaosClothingInteractor::SetMaterial(const struct FVector2D& EdgeStiffness
 	Parms.BendingStiffness = std::move(BendingStiffness);
 	Parms.AreaStiffness = std::move(AreaStiffness);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterial"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterial", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetMaterial, AreaStiffness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ void UChaosClothingInteractor::SetMaterialBuckling(const struct FVector2D& Buckl
 	Parms.BucklingRatio = std::move(BucklingRatio);
 	Parms.BucklingStiffness = std::move(BucklingStiffness);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterialBuckling"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterialBuckling", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetMaterialBuckling, BucklingStiffness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -402,7 +402,7 @@ void UChaosClothingInteractor::SetMaterialLinear(float EdgeStiffness, float Bend
 	Parms.BendingStiffness = BendingStiffness;
 	Parms.AreaStiffness = AreaStiffness;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterialLinear"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterialLinear", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetMaterialLinear, AreaStiffness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -430,7 +430,7 @@ void UChaosClothingInteractor::SetPressure(const struct FVector2D& Pressure)
 
 	Parms.Pressure = std::move(Pressure);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetPressure"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetPressure", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetPressure, Pressure)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -472,7 +472,7 @@ void UChaosClothingInteractor::SetVelocityClamps(bool bEnableLinearVelocityClamp
 	Parms.bEnableAngularAccelerationClamping = bEnableAngularAccelerationClamping;
 	Parms.MaxAngularAcceleration = MaxAngularAcceleration;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetVelocityClamps"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetVelocityClamps", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetVelocityClamps, MaxAngularAcceleration)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -504,7 +504,7 @@ void UChaosClothingInteractor::SetVelocityScale(const struct FVector& LinearVelo
 	Parms.AngularVelocityScale = AngularVelocityScale;
 	Parms.FictitiousAngularScale = FictitiousAngularScale;
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetVelocityScale"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetVelocityScale", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetVelocityScale, FictitiousAngularScale)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -542,7 +542,7 @@ void UChaosClothingInteractor::SetWind(const struct FVector2D& Drag, const struc
 	Parms.OuterDrag = std::move(OuterDrag);
 	Parms.OuterLift = std::move(OuterLift);
 
-	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetWind"))
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetWind", SDK_PARMS_SIZE(Params::ChaosClothingInteractor_SetWind, OuterLift)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

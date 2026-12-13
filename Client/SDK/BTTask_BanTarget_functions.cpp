@@ -30,7 +30,7 @@ void UBTTask_BanTarget_C::ExecuteUbergraph_BTTask_BanTarget(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BanTarget_C", "ExecuteUbergraph_BTTask_BanTarget"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BanTarget_C", "ExecuteUbergraph_BTTask_BanTarget", SDK_PARMS_SIZE(Params::BTTask_BanTarget_C_ExecuteUbergraph_BTTask_BanTarget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_BanTarget_C::ReceiveExecuteAI(class AAIController* OwnerController,
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_BanTarget_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_BanTarget_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_BanTarget_C_ReceiveExecuteAI, ControlledPawn)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -32,7 +32,7 @@ void UConsoleVariablesAsset::AddFrom(const class UConsoleVariablesAsset* InAsset
 
 	Parms.InAssetToCopy = InAssetToCopy;
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "AddFrom"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "AddFrom", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_AddFrom, InAssetToCopy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -60,7 +60,7 @@ void UConsoleVariablesAsset::AddOrSetConsoleObjectSavedData(const struct FConsol
 
 	Parms.InData = std::move(InData);
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "AddOrSetConsoleObjectSavedData"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "AddOrSetConsoleObjectSavedData", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_AddOrSetConsoleObjectSavedData, InData)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ void UConsoleVariablesAsset::CopyFrom(const class UConsoleVariablesAsset* InAsse
 
 	Parms.InAssetToCopy = InAssetToCopy;
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "CopyFrom"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "CopyFrom", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_CopyFrom, InAssetToCopy)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -117,7 +117,7 @@ bool UConsoleVariablesAsset::RemoveConsoleVariable(const class FString& InComman
 
 	Parms.InCommandString = std::move(InCommandString);
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "RemoveConsoleVariable"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "RemoveConsoleVariable", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_RemoveConsoleVariable, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -147,7 +147,7 @@ void UConsoleVariablesAsset::ReplaceSavedCommands(const TArray<struct FConsoleVa
 
 	Parms.Replacement = std::move(Replacement);
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "ReplaceSavedCommands"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "ReplaceSavedCommands", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_ReplaceSavedCommands, Replacement)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -175,7 +175,7 @@ void UConsoleVariablesAsset::SetVariableCollectionDescription(const class FStrin
 
 	Parms.InVariableCollectionDescription = std::move(InVariableCollectionDescription);
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "SetVariableCollectionDescription"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "SetVariableCollectionDescription", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_SetVariableCollectionDescription, InVariableCollectionDescription)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -205,7 +205,7 @@ void UConsoleVariablesAsset::ExecuteSavedCommands(class UObject* WorldContextObj
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.bOnlyIncludeChecked = bOnlyIncludeChecked;
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "ExecuteSavedCommands"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "ExecuteSavedCommands", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_ExecuteSavedCommands, bOnlyIncludeChecked)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -237,7 +237,7 @@ bool UConsoleVariablesAsset::FindSavedDataByCommandString(const class FString& I
 	Parms.InCommandString = std::move(InCommandString);
 	Parms.SearchCase = SearchCase;
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "FindSavedDataByCommandString"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "FindSavedDataByCommandString", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_FindSavedDataByCommandString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -268,7 +268,7 @@ const TArray<struct FConsoleVariablesEditorAssetSaveData> UConsoleVariablesAsset
 
 	Params::ConsoleVariablesAsset_GetSavedCommands Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommands"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommands", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_GetSavedCommands, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -299,7 +299,7 @@ class FString UConsoleVariablesAsset::GetSavedCommandsAsCommaSeparatedString(boo
 
 	Parms.bOnlyIncludeChecked = bOnlyIncludeChecked;
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsAsCommaSeparatedString"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsAsCommaSeparatedString", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_GetSavedCommandsAsCommaSeparatedString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -330,7 +330,7 @@ TArray<class FString> UConsoleVariablesAsset::GetSavedCommandsAsStringArray(bool
 
 	Parms.bOnlyIncludeChecked = bOnlyIncludeChecked;
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsAsStringArray"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsAsStringArray", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_GetSavedCommandsAsStringArray, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -358,7 +358,7 @@ int32 UConsoleVariablesAsset::GetSavedCommandsCount() const
 
 	Params::ConsoleVariablesAsset_GetSavedCommandsCount Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsCount"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsCount", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_GetSavedCommandsCount, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -386,7 +386,7 @@ class FString UConsoleVariablesAsset::GetVariableCollectionDescription() const
 
 	Params::ConsoleVariablesAsset_GetVariableCollectionDescription Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetVariableCollectionDescription"))
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetVariableCollectionDescription", SDK_PARMS_SIZE(Params::ConsoleVariablesAsset_GetVariableCollectionDescription, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

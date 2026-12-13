@@ -40,7 +40,7 @@ void ABP_Sulphur_Logic_C::BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_Co
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Sulphur_Logic_C_BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -67,7 +67,7 @@ void ABP_Sulphur_Logic_C::BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_Co
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_Sulphur_Logic_C_BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -88,7 +88,7 @@ void ABP_Sulphur_Logic_C::ExecuteUbergraph_BP_Sulphur_Logic(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "ExecuteUbergraph_BP_Sulphur_Logic"))
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "ExecuteUbergraph_BP_Sulphur_Logic", SDK_PARMS_SIZE(Params::BP_Sulphur_Logic_C_ExecuteUbergraph_BP_Sulphur_Logic, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -109,7 +109,7 @@ void ABP_Sulphur_Logic_C::OnSulphurActivityChanged(bool bActive)
 
 	Parms.bActive = bActive;
 
-	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "OnSulphurActivityChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "OnSulphurActivityChanged", SDK_PARMS_SIZE(Params::BP_Sulphur_Logic_C_OnSulphurActivityChanged, bActive)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -124,7 +124,7 @@ void ABP_Sulphur_Logic_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

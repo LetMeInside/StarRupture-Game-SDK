@@ -36,7 +36,7 @@ void UImageWriteBlueprintLibrary::ExportToDisk(class UTexture* Texture, const cl
 	Parms.Filename = std::move(Filename);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	if (InSDKUtils::CanCall(Func, "ImageWriteBlueprintLibrary", "ExportToDisk"))
+	if (InSDKUtils::CanCall(Func, "ImageWriteBlueprintLibrary", "ExportToDisk", SDK_PARMS_SIZE(Params::ImageWriteBlueprintLibrary_ExportToDisk, OPTIONS)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

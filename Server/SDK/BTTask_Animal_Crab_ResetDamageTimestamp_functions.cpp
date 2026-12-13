@@ -32,7 +32,7 @@ void UBTTask_Animal_Crab_ResetDamageTimestamp_C::ReceiveExecuteAI(class AAIContr
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_ResetDamageTimestamp_C", "ReceiveExecuteAI"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_ResetDamageTimestamp_C", "ReceiveExecuteAI", SDK_PARMS_SIZE(Params::BTTask_Animal_Crab_ResetDamageTimestamp_C_ReceiveExecuteAI, ControlledPawn_ReceiveExecuteAI)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -53,7 +53,7 @@ void UBTTask_Animal_Crab_ResetDamageTimestamp_C::ExecuteUbergraph_BTTask_Animal_
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_ResetDamageTimestamp_C", "ExecuteUbergraph_BTTask_Animal_Crab_ResetDamageTimestamp"))
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_ResetDamageTimestamp_C", "ExecuteUbergraph_BTTask_Animal_Crab_ResetDamageTimestamp", SDK_PARMS_SIZE(Params::BTTask_Animal_Crab_ResetDamageTimestamp_C_ExecuteUbergraph_BTTask_Animal_Crab_ResetDamageTimestamp, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -30,7 +30,7 @@ void ABP_DroneVerticalConnector_Helper_3Lane_C::OnSetReplacingExistingActor(bool
 
 	Parms.bSet_OnSetReplacingExistingActor = bSet_OnSetReplacingExistingActor;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_Helper_3Lane_C", "OnSetReplacingExistingActor"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_Helper_3Lane_C", "OnSetReplacingExistingActor", SDK_PARMS_SIZE(Params::BP_DroneVerticalConnector_Helper_3Lane_C_OnSetReplacingExistingActor, bSet_OnSetReplacingExistingActor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_DroneVerticalConnector_Helper_3Lane_C::ExecuteUbergraph_BP_DroneVertica
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_Helper_3Lane_C", "ExecuteUbergraph_BP_DroneVerticalConnector_Helper_3Lane"))
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_Helper_3Lane_C", "ExecuteUbergraph_BP_DroneVerticalConnector_Helper_3Lane", SDK_PARMS_SIZE(Params::BP_DroneVerticalConnector_Helper_3Lane_C_ExecuteUbergraph_BP_DroneVerticalConnector_Helper_3Lane, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

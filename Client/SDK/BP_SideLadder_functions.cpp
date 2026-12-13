@@ -30,7 +30,7 @@ void ABP_SideLadder_C::AddCharacterToLadder(const class ACrCharacterPlayerBase*&
 
 	Parms.NewCharacter = NewCharacter;
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "AddCharacterToLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "AddCharacterToLadder", SDK_PARMS_SIZE(Params::BP_SideLadder_C_AddCharacterToLadder, NewCharacter)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -61,7 +61,7 @@ void ABP_SideLadder_C::BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEven
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_SideLadder_C_BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -88,7 +88,7 @@ void ABP_SideLadder_C::BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEven
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_SideLadder_C_BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature, OtherBodyIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -109,7 +109,7 @@ void ABP_SideLadder_C::ExecuteUbergraph_BP_SideLadder(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "ExecuteUbergraph_BP_SideLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "ExecuteUbergraph_BP_SideLadder", SDK_PARMS_SIZE(Params::BP_SideLadder_C_ExecuteUbergraph_BP_SideLadder, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -124,7 +124,7 @@ void ABP_SideLadder_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -145,7 +145,7 @@ void ABP_SideLadder_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_SideLadder_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -166,7 +166,7 @@ void ABP_SideLadder_C::RemoveCharacterFromLadder(const class ACrCharacterPlayerB
 
 	Parms.Character = Character;
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "RemoveCharacterFromLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "RemoveCharacterFromLadder", SDK_PARMS_SIZE(Params::BP_SideLadder_C_RemoveCharacterFromLadder, Character)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -187,7 +187,7 @@ void ABP_SideLadder_C::TryTriggerFootstep(class ACrCharacterPlayerBase* Characte
 
 	Parms.Character = Character;
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "TryTriggerFootstep"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "TryTriggerFootstep", SDK_PARMS_SIZE(Params::BP_SideLadder_C_TryTriggerFootstep, Character)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -202,7 +202,7 @@ void ABP_SideLadder_C::UpdateCharactersHights()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCharactersHights", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "UpdateCharactersHights"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "UpdateCharactersHights", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -222,7 +222,7 @@ void ABP_SideLadder_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArray
 
 	Params::BP_SideLadder_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_SideLadder_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_SideLadder_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

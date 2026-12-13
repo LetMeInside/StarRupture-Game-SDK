@@ -30,7 +30,7 @@ void ABP_CoolerPassive_C::ExecuteUbergraph_BP_CoolerPassive(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "ExecuteUbergraph_BP_CoolerPassive"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "ExecuteUbergraph_BP_CoolerPassive", SDK_PARMS_SIZE(Params::BP_CoolerPassive_C_ExecuteUbergraph_BP_CoolerPassive, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_CoolerPassive_C::OnHeaterCoolerConnectionsChanged(const TArray<class FN
 
 	Parms.ConnectedSockets = std::move(ConnectedSockets);
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnHeaterCoolerConnectionsChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnHeaterCoolerConnectionsChanged", SDK_PARMS_SIZE(Params::BP_CoolerPassive_C_OnHeaterCoolerConnectionsChanged, ConnectedSockets)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_CoolerPassive_C::OnHeaterCoolerStateChanged(ECrMassHeaterCoolerState St
 
 	Parms.State = State;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnHeaterCoolerStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnHeaterCoolerStateChanged", SDK_PARMS_SIZE(Params::BP_CoolerPassive_C_OnHeaterCoolerStateChanged, State)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_CoolerPassive_C::OnSocketConnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnSocketConnected"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnSocketConnected", SDK_PARMS_SIZE(Params::BP_CoolerPassive_C_OnSocketConnected, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void ABP_CoolerPassive_C::OnSocketDisconnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnSocketDisconnected"))
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnSocketDisconnected", SDK_PARMS_SIZE(Params::BP_CoolerPassive_C_OnSocketDisconnected, SocketName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

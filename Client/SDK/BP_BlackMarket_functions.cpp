@@ -24,7 +24,7 @@ void ABP_BlackMarket_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_BlackMarket_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_BlackMarket_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

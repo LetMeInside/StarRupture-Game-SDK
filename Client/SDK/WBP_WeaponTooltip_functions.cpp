@@ -24,7 +24,7 @@ void UWBP_WeaponTooltip_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponTooltip_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponTooltip_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_WeaponTooltip_C::ExecuteUbergraph_WBP_WeaponTooltip(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponTooltip_C", "ExecuteUbergraph_WBP_WeaponTooltip"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponTooltip_C", "ExecuteUbergraph_WBP_WeaponTooltip", SDK_PARMS_SIZE(Params::WBP_WeaponTooltip_C_ExecuteUbergraph_WBP_WeaponTooltip, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void UWBP_WeaponTooltip_C::SetItemName(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	if (InSDKUtils::CanCall(Func, "WBP_WeaponTooltip_C", "SetItemName"))
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponTooltip_C", "SetItemName", SDK_PARMS_SIZE(Params::WBP_WeaponTooltip_C_SetItemName, InText)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

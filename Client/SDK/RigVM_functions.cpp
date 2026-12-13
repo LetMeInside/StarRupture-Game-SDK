@@ -35,7 +35,7 @@ int32 URigVM::AddRigVMFunction(class UScriptStruct* InRigVMStruct, const class F
 	Parms.InRigVMStruct = InRigVMStruct;
 	Parms.InMethodName = InMethodName;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "AddRigVMFunction"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "AddRigVMFunction", SDK_PARMS_SIZE(Params::RigVM_AddRigVMFunction, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -67,7 +67,7 @@ bool URigVM::Execute(struct FRigVMExtendedExecuteContext* Context, const class F
 
 	Parms.InEntryName = InEntryName;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "Execute", SDK_PARMS_SIZE(Params::RigVM_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -103,7 +103,7 @@ bool URigVM::GetParameterValueBool(const class FName& InParameterName, int32 InA
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueBool"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueBool", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueBool, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -136,7 +136,7 @@ double URigVM::GetParameterValueDouble(const class FName& InParameterName, int32
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueDouble"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueDouble", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueDouble, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -169,7 +169,7 @@ float URigVM::GetParameterValueFloat(const class FName& InParameterName, int32 I
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueFloat"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueFloat", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueFloat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -202,7 +202,7 @@ int32 URigVM::GetParameterValueInt(const class FName& InParameterName, int32 InA
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueInt"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueInt", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueInt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -235,7 +235,7 @@ class FName URigVM::GetParameterValueName(const class FName& InParameterName, in
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueName"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueName", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -268,7 +268,7 @@ struct FQuat URigVM::GetParameterValueQuat(const class FName& InParameterName, i
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueQuat"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueQuat", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueQuat, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -301,7 +301,7 @@ class FString URigVM::GetParameterValueString(const class FName& InParameterName
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueString"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueString", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -334,7 +334,7 @@ struct FTransform URigVM::GetParameterValueTransform(const class FName& InParame
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueTransform"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueTransform", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueTransform, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -367,7 +367,7 @@ struct FVector URigVM::GetParameterValueVector(const class FName& InParameterNam
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueVector"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueVector", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueVector, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -400,7 +400,7 @@ struct FVector2D URigVM::GetParameterValueVector2D(const class FName& InParamete
 	Parms.InParameterName = InParameterName;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueVector2D"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetParameterValueVector2D", SDK_PARMS_SIZE(Params::RigVM_GetParameterValueVector2D, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -434,7 +434,7 @@ void URigVM::SetParameterValueBool(const class FName& InParameterName, bool InVa
 	Parms.InValue = InValue;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueBool"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueBool", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueBool, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -466,7 +466,7 @@ void URigVM::SetParameterValueDouble(const class FName& InParameterName, double 
 	Parms.InValue = InValue;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueDouble"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueDouble", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueDouble, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -498,7 +498,7 @@ void URigVM::SetParameterValueFloat(const class FName& InParameterName, float In
 	Parms.InValue = InValue;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueFloat"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueFloat", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueFloat, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -530,7 +530,7 @@ void URigVM::SetParameterValueInt(const class FName& InParameterName, int32 InVa
 	Parms.InValue = InValue;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueInt"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueInt", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueInt, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -562,7 +562,7 @@ void URigVM::SetParameterValueName(const class FName& InParameterName, const cla
 	Parms.InValue = InValue;
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueName"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueName", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueName, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -594,7 +594,7 @@ void URigVM::SetParameterValueQuat(const class FName& InParameterName, const str
 	Parms.InValue = std::move(InValue);
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueQuat"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueQuat", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueQuat, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -626,7 +626,7 @@ void URigVM::SetParameterValueString(const class FName& InParameterName, const c
 	Parms.InValue = std::move(InValue);
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueString"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueString", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueString, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -658,7 +658,7 @@ void URigVM::SetParameterValueTransform(const class FName& InParameterName, cons
 	Parms.InValue = std::move(InValue);
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueTransform"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueTransform", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueTransform, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -690,7 +690,7 @@ void URigVM::SetParameterValueVector(const class FName& InParameterName, const s
 	Parms.InValue = std::move(InValue);
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueVector"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueVector", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueVector, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -722,7 +722,7 @@ void URigVM::SetParameterValueVector2D(const class FName& InParameterName, const
 	Parms.InValue = std::move(InValue);
 	Parms.InArrayIndex = InArrayIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueVector2D"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "SetParameterValueVector2D", SDK_PARMS_SIZE(Params::RigVM_SetParameterValueVector2D, InArrayIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -751,7 +751,7 @@ class FString URigVM::GetRigVMFunctionName(int32 InFunctionIndex) const
 
 	Parms.InFunctionIndex = InFunctionIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetRigVMFunctionName"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetRigVMFunctionName", SDK_PARMS_SIZE(Params::RigVM_GetRigVMFunctionName, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -779,7 +779,7 @@ struct FRigVMStatistics URigVM::GetStatistics() const
 
 	Params::RigVM_GetStatistics Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVM", "GetStatistics"))
+	if (InSDKUtils::CanCall(Func, "RigVM", "GetStatistics", SDK_PARMS_SIZE(Params::RigVM_GetStatistics, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -809,7 +809,7 @@ void UDataAssetLink::SetDataAsset(TSoftObjectPtr<class UDataAsset> InDataAsset)
 
 	Parms.InDataAsset = InDataAsset;
 
-	if (InSDKUtils::CanCall(Func, "DataAssetLink", "SetDataAsset"))
+	if (InSDKUtils::CanCall(Func, "DataAssetLink", "SetDataAsset", SDK_PARMS_SIZE(Params::DataAssetLink_SetDataAsset, InDataAsset)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -835,7 +835,7 @@ TSoftObjectPtr<class UDataAsset> UDataAssetLink::GetDataAsset() const
 
 	Params::DataAssetLink_GetDataAsset Parms{};
 
-	if (InSDKUtils::CanCall(Func, "DataAssetLink", "GetDataAsset"))
+	if (InSDKUtils::CanCall(Func, "DataAssetLink", "GetDataAsset", SDK_PARMS_SIZE(Params::DataAssetLink_GetDataAsset, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -865,7 +865,7 @@ void URigVMUserWorkflowOptions::ReportError(const class FString& InMessage)
 
 	Parms.InMessage = std::move(InMessage);
 
-	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "ReportError"))
+	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "ReportError", SDK_PARMS_SIZE(Params::RigVMUserWorkflowOptions_ReportError, InMessage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -893,7 +893,7 @@ void URigVMUserWorkflowOptions::ReportInfo(const class FString& InMessage)
 
 	Parms.InMessage = std::move(InMessage);
 
-	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "ReportInfo"))
+	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "ReportInfo", SDK_PARMS_SIZE(Params::RigVMUserWorkflowOptions_ReportInfo, InMessage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -921,7 +921,7 @@ void URigVMUserWorkflowOptions::ReportWarning(const class FString& InMessage)
 
 	Parms.InMessage = std::move(InMessage);
 
-	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "ReportWarning"))
+	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "ReportWarning", SDK_PARMS_SIZE(Params::RigVMUserWorkflowOptions_ReportWarning, InMessage)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -947,7 +947,7 @@ bool URigVMUserWorkflowOptions::IsValid() const
 
 	Params::RigVMUserWorkflowOptions_IsValid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "IsValid", SDK_PARMS_SIZE(Params::RigVMUserWorkflowOptions_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -975,7 +975,7 @@ bool URigVMUserWorkflowOptions::RequiresDialog() const
 
 	Params::RigVMUserWorkflowOptions_RequiresDialog Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "RequiresDialog"))
+	if (InSDKUtils::CanCall(Func, "RigVMUserWorkflowOptions", "RequiresDialog", SDK_PARMS_SIZE(Params::RigVMUserWorkflowOptions_RequiresDialog, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1008,7 +1008,7 @@ TArray<class URigVMHost*> URigVMHost::FindRigVMHosts(class UObject* Outer_0, TSu
 	Parms.Outer_0 = Outer_0;
 	Parms.OptionalClass = OptionalClass;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "FindRigVMHosts"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "FindRigVMHosts", SDK_PARMS_SIZE(Params::RigVMHost_FindRigVMHosts, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1039,7 +1039,7 @@ bool URigVMHost::Execute(const class FName& InEventName)
 
 	Parms.InEventName = InEventName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "Execute"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "Execute", SDK_PARMS_SIZE(Params::RigVMHost_Execute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1070,7 +1070,7 @@ bool URigVMHost::ExecuteEvent(const class FName& InEventName)
 
 	Parms.InEventName = InEventName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "ExecuteEvent"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "ExecuteEvent", SDK_PARMS_SIZE(Params::RigVMHost_ExecuteEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1098,7 +1098,7 @@ struct FRigVMExtendedExecuteContext URigVMHost::GetExtendedExecuteContext()
 
 	Params::RigVMHost_GetExtendedExecuteContext Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetExtendedExecuteContext"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetExtendedExecuteContext", SDK_PARMS_SIZE(Params::RigVMHost_GetExtendedExecuteContext, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1126,7 +1126,7 @@ class URigVM* URigVMHost::GetVM()
 
 	Params::RigVMHost_GetVM Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetVM"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetVM", SDK_PARMS_SIZE(Params::RigVMHost_GetVM, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1157,7 +1157,7 @@ bool URigVMHost::RemoveRunOnceEvent(const class FName& InEventName)
 
 	Parms.InEventName = InEventName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "RemoveRunOnceEvent"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "RemoveRunOnceEvent", SDK_PARMS_SIZE(Params::RigVMHost_RemoveRunOnceEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1181,7 +1181,7 @@ void URigVMHost::RequestInit()
 	if (Func == nullptr)
 		Func = Class->GetFunction("RigVMHost", "RequestInit");
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "RequestInit"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "RequestInit", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1211,7 +1211,7 @@ void URigVMHost::RequestRunOnceEvent(const class FName& InEventName, int32 InEve
 	Parms.InEventName = InEventName;
 	Parms.InEventIndex = InEventIndex;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "RequestRunOnceEvent"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "RequestRunOnceEvent", SDK_PARMS_SIZE(Params::RigVMHost_RequestRunOnceEvent, InEventIndex)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1241,7 +1241,7 @@ void URigVMHost::SetAbsoluteAndDeltaTime(float InAbsoluteTime, float InDeltaTime
 	Parms.InAbsoluteTime = InAbsoluteTime;
 	Parms.InDeltaTime = InDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetAbsoluteAndDeltaTime"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetAbsoluteAndDeltaTime", SDK_PARMS_SIZE(Params::RigVMHost_SetAbsoluteAndDeltaTime, InDeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1271,7 +1271,7 @@ void URigVMHost::SetAbsoluteTime(float InAbsoluteTime, bool InSetDeltaTimeZero)
 	Parms.InAbsoluteTime = InAbsoluteTime;
 	Parms.InSetDeltaTimeZero = InSetDeltaTimeZero;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetAbsoluteTime"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetAbsoluteTime", SDK_PARMS_SIZE(Params::RigVMHost_SetAbsoluteTime, InSetDeltaTimeZero)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1299,7 +1299,7 @@ void URigVMHost::SetDeltaTime(float InDeltaTime)
 
 	Parms.InDeltaTime = InDeltaTime;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetDeltaTime"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetDeltaTime", SDK_PARMS_SIZE(Params::RigVMHost_SetDeltaTime, InDeltaTime)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1327,7 +1327,7 @@ void URigVMHost::SetFramesPerSecond(float InFramesPerSecond)
 
 	Parms.InFramesPerSecond = InFramesPerSecond;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetFramesPerSecond"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetFramesPerSecond", SDK_PARMS_SIZE(Params::RigVMHost_SetFramesPerSecond, InFramesPerSecond)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1358,7 +1358,7 @@ bool URigVMHost::SetVariableFromString(const class FName& InVariableName, const 
 	Parms.InVariableName = InVariableName;
 	Parms.InValue = std::move(InValue);
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetVariableFromString"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "SetVariableFromString", SDK_PARMS_SIZE(Params::RigVMHost_SetVariableFromString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1386,7 +1386,7 @@ bool URigVMHost::CanExecute() const
 
 	Params::RigVMHost_CanExecute Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "CanExecute"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "CanExecute", SDK_PARMS_SIZE(Params::RigVMHost_CanExecute, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1414,7 +1414,7 @@ float URigVMHost::GetAbsoluteTime() const
 
 	Params::RigVMHost_GetAbsoluteTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetAbsoluteTime"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetAbsoluteTime", SDK_PARMS_SIZE(Params::RigVMHost_GetAbsoluteTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1442,7 +1442,7 @@ float URigVMHost::GetCurrentFramesPerSecond() const
 
 	Params::RigVMHost_GetCurrentFramesPerSecond Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetCurrentFramesPerSecond"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetCurrentFramesPerSecond", SDK_PARMS_SIZE(Params::RigVMHost_GetCurrentFramesPerSecond, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1470,7 +1470,7 @@ float URigVMHost::GetDeltaTime() const
 
 	Params::RigVMHost_GetDeltaTime Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetDeltaTime"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetDeltaTime", SDK_PARMS_SIZE(Params::RigVMHost_GetDeltaTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1498,7 +1498,7 @@ TArray<class FName> URigVMHost::GetScriptAccessibleVariables() const
 
 	Params::RigVMHost_GetScriptAccessibleVariables Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetScriptAccessibleVariables"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetScriptAccessibleVariables", SDK_PARMS_SIZE(Params::RigVMHost_GetScriptAccessibleVariables, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1526,7 +1526,7 @@ const TArray<class FName> URigVMHost::GetSupportedEvents() const
 
 	Params::RigVMHost_GetSupportedEvents Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetSupportedEvents"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetSupportedEvents", SDK_PARMS_SIZE(Params::RigVMHost_GetSupportedEvents, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1557,7 +1557,7 @@ class FString URigVMHost::GetVariableAsString(const class FName& InVariableName)
 
 	Parms.InVariableName = InVariableName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetVariableAsString"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetVariableAsString", SDK_PARMS_SIZE(Params::RigVMHost_GetVariableAsString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1588,7 +1588,7 @@ class FName URigVMHost::GetVariableType(const class FName& InVariableName) const
 
 	Parms.InVariableName = InVariableName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetVariableType"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "GetVariableType", SDK_PARMS_SIZE(Params::RigVMHost_GetVariableType, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1616,7 +1616,7 @@ bool URigVMHost::IsInitRequired() const
 
 	Params::RigVMHost_IsInitRequired Parms{};
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "IsInitRequired"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "IsInitRequired", SDK_PARMS_SIZE(Params::RigVMHost_IsInitRequired, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1647,7 +1647,7 @@ bool URigVMHost::SupportsEvent(const class FName& InEventName) const
 
 	Parms.InEventName = InEventName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMHost", "SupportsEvent"))
+	if (InSDKUtils::CanCall(Func, "RigVMHost", "SupportsEvent", SDK_PARMS_SIZE(Params::RigVMHost_SupportsEvent, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1676,7 +1676,7 @@ bool URigVMHost::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUse
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_AddAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1705,7 +1705,7 @@ class UAssetUserData* URigVMHost::GetAssetUserDataOfClass(TSubclassOf<class UAss
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_GetAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1734,7 +1734,7 @@ bool URigVMHost::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUse
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass", SDK_PARMS_SIZE(Params::Interface_AssetUserData_HasAssetUserDataOfClass, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1765,7 +1765,7 @@ struct FRigVMTag URigVMProjectSettings::GetTag(class FName InTagName) const
 
 	Parms.InTagName = InTagName;
 
-	if (InSDKUtils::CanCall(Func, "RigVMProjectSettings", "GetTag"))
+	if (InSDKUtils::CanCall(Func, "RigVMProjectSettings", "GetTag", SDK_PARMS_SIZE(Params::RigVMProjectSettings_GetTag, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

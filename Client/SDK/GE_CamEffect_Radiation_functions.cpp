@@ -30,7 +30,7 @@ void UGE_CamEffect_Radiation_C::ExecuteUbergraph_GE_CamEffect_Radiation(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Radiation_C", "ExecuteUbergraph_GE_CamEffect_Radiation"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Radiation_C", "ExecuteUbergraph_GE_CamEffect_Radiation", SDK_PARMS_SIZE(Params::GE_CamEffect_Radiation_C_ExecuteUbergraph_GE_CamEffect_Radiation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -55,7 +55,7 @@ void UGE_CamEffect_Radiation_C::OnAttributeChanged_087843074A5B417AA3B4509CB2218
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Radiation_C", "OnAttributeChanged_087843074A5B417AA3B4509CB221853D"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Radiation_C", "OnAttributeChanged_087843074A5B417AA3B4509CB221853D", SDK_PARMS_SIZE(Params::GE_CamEffect_Radiation_C_OnAttributeChanged_087843074A5B417AA3B4509CB221853D, OldValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -80,7 +80,7 @@ void UGE_CamEffect_Radiation_C::OnInitialized(class UAbilitySystemComponent* Abi
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Radiation_C", "OnInitialized"))
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Radiation_C", "OnInitialized", SDK_PARMS_SIZE(Params::GE_CamEffect_Radiation_C_OnInitialized, OwnerRootComponent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

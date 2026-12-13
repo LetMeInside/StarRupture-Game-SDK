@@ -31,7 +31,7 @@ class UCrAiAction* UBP_AnimNotify_RunCrAiAction_Dissolve_C::CreateAiAction(class
 
 	Parms.Actor = Actor;
 
-	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_RunCrAiAction_Dissolve_C", "CreateAiAction"))
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_RunCrAiAction_Dissolve_C", "CreateAiAction", SDK_PARMS_SIZE(Params::BP_AnimNotify_RunCrAiAction_Dissolve_C_CreateAiAction, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

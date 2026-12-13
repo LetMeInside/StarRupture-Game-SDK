@@ -24,7 +24,7 @@ void ABP_ViewportSingle_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportSingle_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportSingle_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_ViewportSingle_C::ExecuteUbergraph_BP_ViewportSingle(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportSingle_C", "ExecuteUbergraph_BP_ViewportSingle"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportSingle_C", "ExecuteUbergraph_BP_ViewportSingle", SDK_PARMS_SIZE(Params::BP_ViewportSingle_C_ExecuteUbergraph_BP_ViewportSingle, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -65,7 +65,7 @@ void ABP_ViewportSingle_C::GetBuildingMeshes(class UMeshComponent** MainBody, TA
 
 	Params::BP_ViewportSingle_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_ViewportSingle_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_ViewportSingle_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_ViewportSingle_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

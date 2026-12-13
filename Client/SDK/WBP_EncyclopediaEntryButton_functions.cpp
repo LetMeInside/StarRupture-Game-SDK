@@ -24,7 +24,7 @@ void UWBP_EncyclopediaEntryButton_C::BP_OnSelectionChange()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSelectionChange", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "BP_OnSelectionChange"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "BP_OnSelectionChange", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_EncyclopediaEntryButton_C::ExecuteUbergraph_WBP_EncyclopediaEntryButto
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "ExecuteUbergraph_WBP_EncyclopediaEntryButton"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "ExecuteUbergraph_WBP_EncyclopediaEntryButton", SDK_PARMS_SIZE(Params::WBP_EncyclopediaEntryButton_C_ExecuteUbergraph_WBP_EncyclopediaEntryButton, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -68,7 +68,7 @@ void UWBP_EncyclopediaEntryButton_C::OnMouseEnter(const struct FGeometry& MyGeom
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "OnMouseEnter"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "OnMouseEnter", SDK_PARMS_SIZE(Params::WBP_EncyclopediaEntryButton_C_OnMouseEnter, MouseEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -89,7 +89,7 @@ void UWBP_EncyclopediaEntryButton_C::OnMouseLeave(const struct FPointerEvent& Mo
 
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "OnMouseLeave"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "OnMouseLeave", SDK_PARMS_SIZE(Params::WBP_EncyclopediaEntryButton_C_OnMouseLeave, MouseEvent)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -104,7 +104,7 @@ void UWBP_EncyclopediaEntryButton_C::UpdateFocusAndSelection()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateFocusAndSelection", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "UpdateFocusAndSelection"))
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "UpdateFocusAndSelection", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

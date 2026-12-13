@@ -34,7 +34,7 @@ void UNavigationPath::EnableDebugDrawing(bool bShouldDrawDebugData, const struct
 	Parms.bShouldDrawDebugData = bShouldDrawDebugData;
 	Parms.PathColor = std::move(PathColor);
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "EnableDebugDrawing"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "EnableDebugDrawing", SDK_PARMS_SIZE(Params::NavigationPath_EnableDebugDrawing, PathColor)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -62,7 +62,7 @@ void UNavigationPath::EnableRecalculationOnInvalidation(ENavigationOptionFlag Do
 
 	Parms.DoRecalculation = DoRecalculation;
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "EnableRecalculationOnInvalidation"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "EnableRecalculationOnInvalidation", SDK_PARMS_SIZE(Params::NavigationPath_EnableRecalculationOnInvalidation, DoRecalculation)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -88,7 +88,7 @@ class FString UNavigationPath::GetDebugString() const
 
 	Params::NavigationPath_GetDebugString Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "GetDebugString"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "GetDebugString", SDK_PARMS_SIZE(Params::NavigationPath_GetDebugString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -116,7 +116,7 @@ double UNavigationPath::GetPathCost() const
 
 	Params::NavigationPath_GetPathCost Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "GetPathCost"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "GetPathCost", SDK_PARMS_SIZE(Params::NavigationPath_GetPathCost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -144,7 +144,7 @@ double UNavigationPath::GetPathLength() const
 
 	Params::NavigationPath_GetPathLength Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "GetPathLength"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "GetPathLength", SDK_PARMS_SIZE(Params::NavigationPath_GetPathLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -172,7 +172,7 @@ bool UNavigationPath::IsPartial() const
 
 	Params::NavigationPath_IsPartial Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "IsPartial"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "IsPartial", SDK_PARMS_SIZE(Params::NavigationPath_IsPartial, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -200,7 +200,7 @@ bool UNavigationPath::IsStringPulled() const
 
 	Params::NavigationPath_IsStringPulled Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "IsStringPulled"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "IsStringPulled", SDK_PARMS_SIZE(Params::NavigationPath_IsStringPulled, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -228,7 +228,7 @@ bool UNavigationPath::IsValid() const
 
 	Params::NavigationPath_IsValid Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationPath", "IsValid"))
+	if (InSDKUtils::CanCall(Func, "NavigationPath", "IsValid", SDK_PARMS_SIZE(Params::NavigationPath_IsValid, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -269,7 +269,7 @@ class UNavigationPath* UNavigationSystemV1::FindPathToActorSynchronously(class U
 	Parms.PathfindingContext = PathfindingContext;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "FindPathToActorSynchronously"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "FindPathToActorSynchronously", SDK_PARMS_SIZE(Params::NavigationSystemV1_FindPathToActorSynchronously, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -308,7 +308,7 @@ class UNavigationPath* UNavigationSystemV1::FindPathToLocationSynchronously(clas
 	Parms.PathfindingContext = PathfindingContext;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "FindPathToLocationSynchronously"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "FindPathToLocationSynchronously", SDK_PARMS_SIZE(Params::NavigationSystemV1_FindPathToLocationSynchronously, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -339,7 +339,7 @@ class UNavigationSystemV1* UNavigationSystemV1::GetNavigationSystem(class UObjec
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetNavigationSystem"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetNavigationSystem", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetNavigationSystem, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -379,7 +379,7 @@ ENavigationQueryResult UNavigationSystemV1::GetPathCost(class UObject* WorldCont
 	Parms.NavData = NavData;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetPathCost"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetPathCost", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetPathCost, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -422,7 +422,7 @@ ENavigationQueryResult UNavigationSystemV1::GetPathLength(class UObject* WorldCo
 	Parms.NavData = NavData;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetPathLength"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetPathLength", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetPathLength, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -456,7 +456,7 @@ bool UNavigationSystemV1::IsNavigationBeingBuilt(class UObject* WorldContextObje
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "IsNavigationBeingBuilt"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "IsNavigationBeingBuilt", SDK_PARMS_SIZE(Params::NavigationSystemV1_IsNavigationBeingBuilt, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -487,7 +487,7 @@ bool UNavigationSystemV1::IsNavigationBeingBuiltOrLocked(class UObject* WorldCon
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "IsNavigationBeingBuiltOrLocked"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "IsNavigationBeingBuiltOrLocked", SDK_PARMS_SIZE(Params::NavigationSystemV1_IsNavigationBeingBuiltOrLocked, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -527,7 +527,7 @@ bool UNavigationSystemV1::K2_GetRandomLocationInNavigableRadius(class UObject* W
 	Parms.NavData = NavData;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_GetRandomLocationInNavigableRadius"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_GetRandomLocationInNavigableRadius", SDK_PARMS_SIZE(Params::NavigationSystemV1_K2_GetRandomLocationInNavigableRadius, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -570,7 +570,7 @@ bool UNavigationSystemV1::K2_GetRandomPointInNavigableRadius(class UObject* Worl
 	Parms.NavData = NavData;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_GetRandomPointInNavigableRadius"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_GetRandomPointInNavigableRadius", SDK_PARMS_SIZE(Params::NavigationSystemV1_K2_GetRandomPointInNavigableRadius, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -613,7 +613,7 @@ bool UNavigationSystemV1::K2_GetRandomReachablePointInRadius(class UObject* Worl
 	Parms.NavData = NavData;
 	Parms.FilterClass = FilterClass;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_GetRandomReachablePointInRadius"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_GetRandomReachablePointInRadius", SDK_PARMS_SIZE(Params::NavigationSystemV1_K2_GetRandomReachablePointInRadius, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -656,7 +656,7 @@ bool UNavigationSystemV1::K2_ProjectPointToNavigation(class UObject* WorldContex
 	Parms.FilterClass = FilterClass;
 	Parms.QueryExtent = std::move(QueryExtent);
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_ProjectPointToNavigation"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_ProjectPointToNavigation", SDK_PARMS_SIZE(Params::NavigationSystemV1_K2_ProjectPointToNavigation, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -699,7 +699,7 @@ bool UNavigationSystemV1::NavigationRaycast(class UObject* WorldContextObject, c
 	Parms.FilterClass = FilterClass;
 	Parms.Querier = Querier;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "NavigationRaycast"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "NavigationRaycast", SDK_PARMS_SIZE(Params::NavigationSystemV1_NavigationRaycast, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -737,7 +737,7 @@ bool UNavigationSystemV1::K2_ReplaceAreaInOctreeData(const class UObject* Object
 	Parms.OldArea = OldArea;
 	Parms.NewArea = NewArea;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_ReplaceAreaInOctreeData"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "K2_ReplaceAreaInOctreeData", SDK_PARMS_SIZE(Params::NavigationSystemV1_K2_ReplaceAreaInOctreeData, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -767,7 +767,7 @@ void UNavigationSystemV1::OnNavigationBoundsUpdated(class ANavMeshBoundsVolume* 
 
 	Parms.NavVolume = NavVolume;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "OnNavigationBoundsUpdated"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "OnNavigationBoundsUpdated", SDK_PARMS_SIZE(Params::NavigationSystemV1_OnNavigationBoundsUpdated, NavVolume)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -799,7 +799,7 @@ void UNavigationSystemV1::RegisterNavigationInvoker(class AActor* Invoker, float
 	Parms.TileGenerationRadius = TileGenerationRadius;
 	Parms.TileRemovalRadius = TileRemovalRadius;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "RegisterNavigationInvoker"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "RegisterNavigationInvoker", SDK_PARMS_SIZE(Params::NavigationSystemV1_RegisterNavigationInvoker, TileRemovalRadius)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -821,7 +821,7 @@ void UNavigationSystemV1::ResetMaxSimultaneousTileGenerationJobsCount()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NavigationSystemV1", "ResetMaxSimultaneousTileGenerationJobsCount");
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "ResetMaxSimultaneousTileGenerationJobsCount"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "ResetMaxSimultaneousTileGenerationJobsCount", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -849,7 +849,7 @@ void UNavigationSystemV1::SetGeometryGatheringMode(ENavDataGatheringModeConfig N
 
 	Parms.NewMode = NewMode;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "SetGeometryGatheringMode"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "SetGeometryGatheringMode", SDK_PARMS_SIZE(Params::NavigationSystemV1_SetGeometryGatheringMode, NewMode)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -877,7 +877,7 @@ void UNavigationSystemV1::SetMaxSimultaneousTileGenerationJobsCount(int32 MaxNum
 
 	Parms.MaxNumberOfJobs = MaxNumberOfJobs;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "SetMaxSimultaneousTileGenerationJobsCount"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "SetMaxSimultaneousTileGenerationJobsCount", SDK_PARMS_SIZE(Params::NavigationSystemV1_SetMaxSimultaneousTileGenerationJobsCount, MaxNumberOfJobs)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -905,7 +905,7 @@ void UNavigationSystemV1::UnregisterNavigationInvoker(class AActor* Invoker)
 
 	Parms.Invoker = Invoker;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "UnregisterNavigationInvoker"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "UnregisterNavigationInvoker", SDK_PARMS_SIZE(Params::NavigationSystemV1_UnregisterNavigationInvoker, Invoker)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -931,7 +931,7 @@ TArray<struct FIntPoint> UNavigationSystemV1::GetActiveTiles() const
 
 	Params::NavigationSystemV1_GetActiveTiles Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetActiveTiles"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetActiveTiles", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetActiveTiles, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -959,7 +959,7 @@ class UCurveFloat* UNavigationSystemV1::GetJumpGravityScaleCurve() const
 
 	Params::NavigationSystemV1_GetJumpGravityScaleCurve Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetJumpGravityScaleCurve"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetJumpGravityScaleCurve", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetJumpGravityScaleCurve, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -987,7 +987,7 @@ class UCurveFloat* UNavigationSystemV1::GetJumpLandTimeCurve() const
 
 	Params::NavigationSystemV1_GetJumpLandTimeCurve Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetJumpLandTimeCurve"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetJumpLandTimeCurve", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetJumpLandTimeCurve, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1015,7 +1015,7 @@ struct FCrNavLinksConfiguration UNavigationSystemV1::GetNavLinksConfiguration() 
 
 	Params::NavigationSystemV1_GetNavLinksConfiguration Parms{};
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetNavLinksConfiguration"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetNavLinksConfiguration", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetNavLinksConfiguration, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1046,7 +1046,7 @@ TArray<struct FIntPoint> UNavigationSystemV1::GetTileNeighbours(const struct FIn
 
 	Parms.TilePos = std::move(TilePos);
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetTileNeighbours"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "GetTileNeighbours", SDK_PARMS_SIZE(Params::NavigationSystemV1_GetTileNeighbours, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1077,7 +1077,7 @@ bool UNavigationSystemV1::HasTileAllNeighbours(const struct FIntPoint& TilePos) 
 
 	Parms.TilePos = std::move(TilePos);
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "HasTileAllNeighbours"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "HasTileAllNeighbours", SDK_PARMS_SIZE(Params::NavigationSystemV1_HasTileAllNeighbours, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1108,7 +1108,7 @@ bool UNavigationSystemV1::HasTileAnyNeighbours(const struct FIntPoint& TilePos) 
 
 	Parms.TilePos = std::move(TilePos);
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "HasTileAnyNeighbours"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "HasTileAnyNeighbours", SDK_PARMS_SIZE(Params::NavigationSystemV1_HasTileAnyNeighbours, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1142,7 +1142,7 @@ void UNavigationSystemV1::OnGeneratorBuiltTile(const int32& X, const int32& Y, c
 	Parms.Y = Y;
 	Parms.TileGenerationType = TileGenerationType;
 
-	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "OnGeneratorBuiltTile"))
+	if (InSDKUtils::CanCall(Func, "NavigationSystemV1", "OnGeneratorBuiltTile", SDK_PARMS_SIZE(Params::NavigationSystemV1_OnGeneratorBuiltTile, TileGenerationType)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1170,7 +1170,7 @@ void UNavRelevantComponent::SetNavigationRelevancy(bool bRelevant)
 
 	Parms.bRelevant = bRelevant;
 
-	if (InSDKUtils::CanCall(Func, "NavRelevantComponent", "SetNavigationRelevancy"))
+	if (InSDKUtils::CanCall(Func, "NavRelevantComponent", "SetNavigationRelevancy", SDK_PARMS_SIZE(Params::NavRelevantComponent_SetNavigationRelevancy, bRelevant)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1205,7 +1205,7 @@ bool ARecastNavMesh::K2_ReplaceAreaInTileBounds(const struct FBox& Bounds, TSubc
 	Parms.NewArea = NewArea;
 	Parms.ReplaceLinks = ReplaceLinks;
 
-	if (InSDKUtils::CanCall(Func, "RecastNavMesh", "K2_ReplaceAreaInTileBounds"))
+	if (InSDKUtils::CanCall(Func, "RecastNavMesh", "K2_ReplaceAreaInTileBounds", SDK_PARMS_SIZE(Params::RecastNavMesh_K2_ReplaceAreaInTileBounds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1235,7 +1235,7 @@ void UNavModifierComponent::SetAreaClass(TSubclassOf<class UNavArea> NewAreaClas
 
 	Parms.NewAreaClass = NewAreaClass;
 
-	if (InSDKUtils::CanCall(Func, "NavModifierComponent", "SetAreaClass"))
+	if (InSDKUtils::CanCall(Func, "NavModifierComponent", "SetAreaClass", SDK_PARMS_SIZE(Params::NavModifierComponent_SetAreaClass, NewAreaClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1263,7 +1263,7 @@ void UNavModifierComponent::SetAreaClassToReplace(TSubclassOf<class UNavArea> Ne
 
 	Parms.NewAreaClassToReplace = NewAreaClassToReplace;
 
-	if (InSDKUtils::CanCall(Func, "NavModifierComponent", "SetAreaClassToReplace"))
+	if (InSDKUtils::CanCall(Func, "NavModifierComponent", "SetAreaClassToReplace", SDK_PARMS_SIZE(Params::NavModifierComponent_SetAreaClassToReplace, NewAreaClassToReplace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1291,7 +1291,7 @@ void ANavModifierVolume::SetAreaClass(TSubclassOf<class UNavArea> NewAreaClass)
 
 	Parms.NewAreaClass = NewAreaClass;
 
-	if (InSDKUtils::CanCall(Func, "NavModifierVolume", "SetAreaClass"))
+	if (InSDKUtils::CanCall(Func, "NavModifierVolume", "SetAreaClass", SDK_PARMS_SIZE(Params::NavModifierVolume_SetAreaClass, NewAreaClass)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1319,7 +1319,7 @@ void ANavModifierVolume::SetAreaClassToReplace(TSubclassOf<class UNavArea> NewAr
 
 	Parms.NewAreaClassToReplace = NewAreaClassToReplace;
 
-	if (InSDKUtils::CanCall(Func, "NavModifierVolume", "SetAreaClassToReplace"))
+	if (InSDKUtils::CanCall(Func, "NavModifierVolume", "SetAreaClassToReplace", SDK_PARMS_SIZE(Params::NavModifierVolume_SetAreaClassToReplace, NewAreaClassToReplace)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -1341,7 +1341,7 @@ void USplineNavModifierComponent::UpdateNavigationWithComponentData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SplineNavModifierComponent", "UpdateNavigationWithComponentData");
 
-	if (InSDKUtils::CanCall(Func, "SplineNavModifierComponent", "UpdateNavigationWithComponentData"))
+	if (InSDKUtils::CanCall(Func, "SplineNavModifierComponent", "UpdateNavigationWithComponentData", 0))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

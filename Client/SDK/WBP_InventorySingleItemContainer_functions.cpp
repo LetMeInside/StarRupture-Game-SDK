@@ -30,7 +30,7 @@ void UWBP_InventorySingleItemContainer_C::ExecuteUbergraph_WBP_InventorySingleIt
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "ExecuteUbergraph_WBP_InventorySingleItemContainer"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "ExecuteUbergraph_WBP_InventorySingleItemContainer", SDK_PARMS_SIZE(Params::WBP_InventorySingleItemContainer_C_ExecuteUbergraph_WBP_InventorySingleItemContainer, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_InventorySingleItemContainer_C::HideFullStackIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideFullStackIcon", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "HideFullStackIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "HideFullStackIcon", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void UWBP_InventorySingleItemContainer_C::SetItemEmptyBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetItemEmptyBrush", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetItemEmptyBrush"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetItemEmptyBrush", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void UWBP_InventorySingleItemContainer_C::SetItemSize(double InSize)
 
 	Parms.InSize = InSize;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetItemSize"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetItemSize", SDK_PARMS_SIZE(Params::WBP_InventorySingleItemContainer_C_SetItemSize, InSize)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -104,7 +104,7 @@ void UWBP_InventorySingleItemContainer_C::SetRecipeOutSlot(const struct FSlateBr
 	Parms.InBrush = std::move(InBrush);
 	Parms.InUIType = InUIType;
 
-	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetRecipeOutSlot"))
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetRecipeOutSlot", SDK_PARMS_SIZE(Params::WBP_InventorySingleItemContainer_C_SetRecipeOutSlot, InUIType)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

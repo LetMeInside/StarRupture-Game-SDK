@@ -24,7 +24,7 @@ void ABP_MechanicalDrill_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void ABP_MechanicalDrill_C::OnResourceDetected(TSubclassOf<class UCrItemDataBase
 
 	Parms.OreItemClass_OnResourceDetected = OreItemClass_OnResourceDetected;
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "OnResourceDetected"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "OnResourceDetected", SDK_PARMS_SIZE(Params::BP_MechanicalDrill_C_OnResourceDetected, OreItemClass_OnResourceDetected)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void ABP_MechanicalDrill_C::OnConstructionFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConstructionFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "OnConstructionFinished"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "OnConstructionFinished", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_MechanicalDrill_C::OnBuildingStateChanged(ECrBuildingState InState_OnBu
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_MechanicalDrill_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -102,7 +102,7 @@ void ABP_MechanicalDrill_C::ExecuteUbergraph_BP_MechanicalDrill(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "ExecuteUbergraph_BP_MechanicalDrill"))
+	if (InSDKUtils::CanCall(Func, "BP_MechanicalDrill_C", "ExecuteUbergraph_BP_MechanicalDrill", SDK_PARMS_SIZE(Params::BP_MechanicalDrill_C_ExecuteUbergraph_BP_MechanicalDrill, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

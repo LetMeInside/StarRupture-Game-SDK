@@ -30,7 +30,7 @@ void UWBP_CraftingSelectionWidget_C::BndEvt__WBP_CraftingSelectionWidget_ScrollB
 
 	Parms.NewVisibility = NewVisibility;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "BndEvt__WBP_CraftingSelectionWidget_ScrollBox_0_K2Node_ComponentBoundEvent_0_OnScrollBarVisibilityChangedEvent__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "BndEvt__WBP_CraftingSelectionWidget_ScrollBox_0_K2Node_ComponentBoundEvent_0_OnScrollBarVisibilityChangedEvent__DelegateSignature", SDK_PARMS_SIZE(Params::WBP_CraftingSelectionWidget_C_BndEvt__WBP_CraftingSelectionWidget_ScrollBox_0_K2Node_ComponentBoundEvent_0_OnScrollBarVisibilityChangedEvent__DelegateSignature, NewVisibility)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UWBP_CraftingSelectionWidget_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UWBP_CraftingSelectionWidget_C::ExecuteUbergraph_WBP_CraftingSelectionWidge
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "ExecuteUbergraph_WBP_CraftingSelectionWidget"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "ExecuteUbergraph_WBP_CraftingSelectionWidget", SDK_PARMS_SIZE(Params::WBP_CraftingSelectionWidget_C_ExecuteUbergraph_WBP_CraftingSelectionWidget, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -81,7 +81,7 @@ void UWBP_CraftingSelectionWidget_C::SetListStateVisual()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetListStateVisual", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "SetListStateVisual"))
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "SetListStateVisual", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

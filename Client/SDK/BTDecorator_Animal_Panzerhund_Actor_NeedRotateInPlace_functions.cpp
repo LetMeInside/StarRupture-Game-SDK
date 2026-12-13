@@ -33,7 +33,7 @@ bool UBTDecorator_Animal_Panzerhund_Actor_NeedRotateInPlace_C::PerformConditionC
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_Animal_Panzerhund_Actor_NeedRotateInPlace_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Animal_Panzerhund_Actor_NeedRotateInPlace_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_Animal_Panzerhund_Actor_NeedRotateInPlace_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

@@ -40,7 +40,7 @@ void ABP_FE2_Trigger_zone_C::BndEvt__BP_FE2_Trigger_zone_Trigger_K2Node_Componen
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "BndEvt__BP_FE2_Trigger_zone_Trigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "BndEvt__BP_FE2_Trigger_zone_Trigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature", SDK_PARMS_SIZE(Params::BP_FE2_Trigger_zone_C_BndEvt__BP_FE2_Trigger_zone_Trigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature, SweepResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -61,7 +61,7 @@ void ABP_FE2_Trigger_zone_C::ExecuteUbergraph_BP_FE2_Trigger_zone(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "ExecuteUbergraph_BP_FE2_Trigger_zone"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "ExecuteUbergraph_BP_FE2_Trigger_zone", SDK_PARMS_SIZE(Params::BP_FE2_Trigger_zone_C_ExecuteUbergraph_BP_FE2_Trigger_zone, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -82,7 +82,7 @@ void ABP_FE2_Trigger_zone_C::K2_OnInteract(class APlayerController* InPc)
 
 	Parms.InPc = InPc;
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "K2_OnInteract"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "K2_OnInteract", SDK_PARMS_SIZE(Params::BP_FE2_Trigger_zone_C_K2_OnInteract, InPc)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -97,7 +97,7 @@ void ABP_FE2_Trigger_zone_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

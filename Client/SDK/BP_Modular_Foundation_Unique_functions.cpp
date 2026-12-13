@@ -30,7 +30,7 @@ void ABP_Modular_Foundation_Unique_C::ExecuteUbergraph_BP_Modular_Foundation_Uni
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "ExecuteUbergraph_BP_Modular_Foundation_Unique"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "ExecuteUbergraph_BP_Modular_Foundation_Unique", SDK_PARMS_SIZE(Params::BP_Modular_Foundation_Unique_C_ExecuteUbergraph_BP_Modular_Foundation_Unique, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void ABP_Modular_Foundation_Unique_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_Modular_Foundation_Unique_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -80,7 +80,7 @@ void ABP_Modular_Foundation_Unique_C::GetBuildingMeshes(class UMeshComponent** M
 
 	Params::BP_Modular_Foundation_Unique_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Foundation_Unique_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_Modular_Foundation_Unique_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

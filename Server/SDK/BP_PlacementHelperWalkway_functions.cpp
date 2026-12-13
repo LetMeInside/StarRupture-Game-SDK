@@ -24,7 +24,7 @@ void ABP_PlacementHelperWalkway_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -49,7 +49,7 @@ void ABP_PlacementHelperWalkway_C::SetSplineSegment(class USplineMeshComponent* 
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "SetSplineSegment"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "SetSplineSegment", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_SetSplineSegment, SecondPointIndex)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -70,7 +70,7 @@ void ABP_PlacementHelperWalkway_C::SetMeshColor(const struct FLinearColor& Color
 
 	Parms.Color_SetMeshColor = std::move(Color_SetMeshColor);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "SetMeshColor"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "SetMeshColor", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_SetMeshColor, Color_SetMeshColor)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -91,7 +91,7 @@ void ABP_PlacementHelperWalkway_C::RemoveSteps(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "RemoveSteps"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "RemoveSteps", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_RemoveSteps, Amount)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -112,7 +112,7 @@ void ABP_PlacementHelperWalkway_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_ReceiveTick, DeltaSeconds_ReceiveTick)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -133,7 +133,7 @@ void ABP_PlacementHelperWalkway_C::OnSplinePointRemoved(int32 PointIndex_OnSplin
 
 	Parms.PointIndex_OnSplinePointRemoved = PointIndex_OnSplinePointRemoved;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "OnSplinePointRemoved"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "OnSplinePointRemoved", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_OnSplinePointRemoved, PointIndex_OnSplinePointRemoved)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -154,7 +154,7 @@ void ABP_PlacementHelperWalkway_C::OnSplinePointAdded(int32 PointIndex_OnSplineP
 
 	Parms.PointIndex_OnSplinePointAdded = PointIndex_OnSplinePointAdded;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "OnSplinePointAdded"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "OnSplinePointAdded", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_OnSplinePointAdded, PointIndex_OnSplinePointAdded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -175,7 +175,7 @@ void ABP_PlacementHelperWalkway_C::OnConfirmedPoint(const struct FAuAPConfirmPoi
 
 	Parms.NewPoint_OnConfirmedPoint = std::move(NewPoint_OnConfirmedPoint);
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "OnConfirmedPoint"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "OnConfirmedPoint", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_OnConfirmedPoint, NewPoint_OnConfirmedPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -194,7 +194,7 @@ bool ABP_PlacementHelperWalkway_C::IsRamp()
 
 	Params::BP_PlacementHelperWalkway_C_IsRamp Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "IsRamp"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "IsRamp", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_IsRamp, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -215,7 +215,7 @@ bool ABP_PlacementHelperWalkway_C::IsLadder()
 
 	Params::BP_PlacementHelperWalkway_C_IsLadder Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "IsLadder"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "IsLadder", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_IsLadder, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -236,7 +236,7 @@ double ABP_PlacementHelperWalkway_C::GetRampAngle()
 
 	Params::BP_PlacementHelperWalkway_C_GetRampAngle Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "GetRampAngle"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "GetRampAngle", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_GetRampAngle, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -259,7 +259,7 @@ void ABP_PlacementHelperWalkway_C::ExecuteUbergraph_BP_PlacementHelperWalkway(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "ExecuteUbergraph_BP_PlacementHelperWalkway"))
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperWalkway_C", "ExecuteUbergraph_BP_PlacementHelperWalkway", SDK_PARMS_SIZE(Params::BP_PlacementHelperWalkway_C_ExecuteUbergraph_BP_PlacementHelperWalkway, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

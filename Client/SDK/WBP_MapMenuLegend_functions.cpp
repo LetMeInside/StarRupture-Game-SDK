@@ -24,7 +24,7 @@ void UWBP_MapMenuLegend_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegend_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegend_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_MapMenuLegend_C::ExecuteUbergraph_WBP_MapMenuLegend(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegend_C", "ExecuteUbergraph_WBP_MapMenuLegend"))
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegend_C", "ExecuteUbergraph_WBP_MapMenuLegend", SDK_PARMS_SIZE(Params::WBP_MapMenuLegend_C_ExecuteUbergraph_WBP_MapMenuLegend, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

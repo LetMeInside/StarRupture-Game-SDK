@@ -24,7 +24,7 @@ void ABP_Foundable_FE_ControllStation_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_Foundable_FE_ControllStation_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -54,7 +54,7 @@ void ABP_Foundable_FE_ControllStation_C::Timeline_0__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__UpdateFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline_0__UpdateFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline_0__UpdateFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -69,7 +69,7 @@ void ABP_Foundable_FE_ControllStation_C::Timeline_0__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_0__FinishedFunc", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline_0__FinishedFunc"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "Timeline_0__FinishedFunc", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -84,7 +84,7 @@ void ABP_Foundable_FE_ControllStation_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -103,7 +103,7 @@ bool ABP_Foundable_FE_ControllStation_C::OnStorageEmptied()
 
 	Params::BP_Foundable_FE_ControllStation_C_OnStorageEmptied Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "OnStorageEmptied"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "OnStorageEmptied", SDK_PARMS_SIZE(Params::BP_Foundable_FE_ControllStation_C_OnStorageEmptied, ReturnValue_OnStorageEmptied)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -120,7 +120,7 @@ void ABP_Foundable_FE_ControllStation_C::OnStarageEmpriedEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStarageEmpriedEvent", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "OnStarageEmpriedEvent"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "OnStarageEmpriedEvent", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -141,7 +141,7 @@ void ABP_Foundable_FE_ControllStation_C::ExecuteUbergraph_BP_Foundable_FE_Contro
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "ExecuteUbergraph_BP_Foundable_FE_ControllStation"))
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_FE_ControllStation_C", "ExecuteUbergraph_BP_Foundable_FE_ControllStation", SDK_PARMS_SIZE(Params::BP_Foundable_FE_ControllStation_C_ExecuteUbergraph_BP_Foundable_FE_ControllStation, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

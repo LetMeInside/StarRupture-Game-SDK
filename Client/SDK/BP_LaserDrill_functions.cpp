@@ -30,7 +30,7 @@ void ABP_LaserDrill_C::ExecuteUbergraph_BP_LaserDrill(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "ExecuteUbergraph_BP_LaserDrill"))
+	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "ExecuteUbergraph_BP_LaserDrill", SDK_PARMS_SIZE(Params::BP_LaserDrill_C_ExecuteUbergraph_BP_LaserDrill, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_LaserDrill_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_LaserDrill_C_OnBuildingStateChanged, InState)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -66,7 +66,7 @@ void ABP_LaserDrill_C::OnConstructionFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnConstructionFinished", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "OnConstructionFinished"))
+	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "OnConstructionFinished", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void ABP_LaserDrill_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -105,7 +105,7 @@ void ABP_LaserDrill_C::Get_Meshes(class USceneComponent* Static_0, class USceneC
 	Parms.Static_0 = Static_0;
 	Parms.Animated_0 = Animated_0;
 
-	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_LaserDrill_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_LaserDrill_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

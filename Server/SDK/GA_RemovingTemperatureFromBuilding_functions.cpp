@@ -30,7 +30,7 @@ void UGA_RemovingTemperatureFromBuilding_C::ExecuteUbergraph_GA_RemovingTemperat
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "ExecuteUbergraph_GA_RemovingTemperatureFromBuilding"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "ExecuteUbergraph_GA_RemovingTemperatureFromBuilding", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_ExecuteUbergraph_GA_RemovingTemperatureFromBuilding, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -45,7 +45,7 @@ void UGA_RemovingTemperatureFromBuilding_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "K2_ActivateAbility"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "K2_ActivateAbility", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -66,7 +66,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnCancelled_DE1FC1395847D031455AF3B8
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnCancelled_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnCancelled_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnCancelled_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -87,7 +87,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnFppMontageBlendOut_DE1FC1395847D03
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageBlendOut_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageBlendOut_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnFppMontageBlendOut_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnFppMontageEnded_DE1FC1395847D03145
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageEnded_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageEnded_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnFppMontageEnded_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -129,7 +129,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnFppMontageNotifyBegin_DE1FC1395847
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageNotifyBegin_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageNotifyBegin_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnFppMontageNotifyBegin_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnFppMontageNotifyEnd_DE1FC1395847D0
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageNotifyEnd_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnFppMontageNotifyEnd_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnFppMontageNotifyEnd_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -171,7 +171,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnInterrupted_DE1FC1395847D031455AF3
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnInterrupted_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnInterrupted_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnInterrupted_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -192,7 +192,7 @@ void UGA_RemovingTemperatureFromBuilding_C::OnNotLocallyControlledTppMontageBlen
 
 	Parms.NotifyName = NotifyName;
 
-	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnNotLocallyControlledTppMontageBlendOut_DE1FC1395847D031455AF3B86AE5B04D"))
+	if (InSDKUtils::CanCall(Func, "GA_RemovingTemperatureFromBuilding_C", "OnNotLocallyControlledTppMontageBlendOut_DE1FC1395847D031455AF3B86AE5B04D", SDK_PARMS_SIZE(Params::GA_RemovingTemperatureFromBuilding_C_OnNotLocallyControlledTppMontageBlendOut_DE1FC1395847D031455AF3B86AE5B04D, NotifyName)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

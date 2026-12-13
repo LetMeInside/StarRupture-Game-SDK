@@ -33,7 +33,7 @@ bool UBTDecorator_Animal_Panzerhund_Actor_TimePassedFromTimestamp_C::PerformCond
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	if (InSDKUtils::CanCall(Func, "BTDecorator_Animal_Panzerhund_Actor_TimePassedFromTimestamp_C", "PerformConditionCheckAI"))
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Animal_Panzerhund_Actor_TimePassedFromTimestamp_C", "PerformConditionCheckAI", SDK_PARMS_SIZE(Params::BTDecorator_Animal_Panzerhund_Actor_TimePassedFromTimestamp_C_PerformConditionCheckAI, ReturnValue)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

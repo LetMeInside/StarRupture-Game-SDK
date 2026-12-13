@@ -35,7 +35,7 @@ struct FFrameNumber UTimeManagementBlueprintLibrary::Add_FrameNumberFrameNumber(
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Add_FrameNumberFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Add_FrameNumberFrameNumber", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Add_FrameNumberFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -68,7 +68,7 @@ struct FFrameNumber UTimeManagementBlueprintLibrary::Add_FrameNumberInteger(cons
 	Parms.A = std::move(A);
 	Parms.B = B;
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Add_FrameNumberInteger"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Add_FrameNumberInteger", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Add_FrameNumberInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -99,7 +99,7 @@ int32 UTimeManagementBlueprintLibrary::Conv_FrameNumberToInteger(const struct FF
 
 	Parms.InFrameNumber = std::move(InFrameNumber);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_FrameNumberToInteger"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_FrameNumberToInteger", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Conv_FrameNumberToInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -130,7 +130,7 @@ float UTimeManagementBlueprintLibrary::Conv_FrameRateToInterval(const struct FFr
 
 	Parms.InFrameRate = std::move(InFrameRate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_FrameRateToInterval"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_FrameRateToInterval", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Conv_FrameRateToInterval, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -161,7 +161,7 @@ float UTimeManagementBlueprintLibrary::Conv_FrameRateToSeconds(const struct FFra
 
 	Parms.InFrameRate = std::move(InFrameRate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_FrameRateToSeconds"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_FrameRateToSeconds", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Conv_FrameRateToSeconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -192,7 +192,7 @@ float UTimeManagementBlueprintLibrary::Conv_QualifiedFrameTimeToSeconds(const st
 
 	Parms.InFrameTime = std::move(InFrameTime);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_QualifiedFrameTimeToSeconds"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_QualifiedFrameTimeToSeconds", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Conv_QualifiedFrameTimeToSeconds, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -225,7 +225,7 @@ class FString UTimeManagementBlueprintLibrary::Conv_TimecodeToString(const struc
 	Parms.InTimecode = std::move(InTimecode);
 	Parms.bForceSignDisplay = bForceSignDisplay;
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_TimecodeToString"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Conv_TimecodeToString", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Conv_TimecodeToString, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -258,7 +258,7 @@ struct FFrameNumber UTimeManagementBlueprintLibrary::Divide_FrameNumberInteger(c
 	Parms.A = std::move(A);
 	Parms.B = B;
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Divide_FrameNumberInteger"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Divide_FrameNumberInteger", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Divide_FrameNumberInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -286,7 +286,7 @@ struct FTimecode UTimeManagementBlueprintLibrary::GetTimecode()
 
 	Params::TimeManagementBlueprintLibrary_GetTimecode Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "GetTimecode"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "GetTimecode", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_GetTimecode, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -314,7 +314,7 @@ struct FFrameRate UTimeManagementBlueprintLibrary::GetTimecodeFrameRate()
 
 	Params::TimeManagementBlueprintLibrary_GetTimecodeFrameRate Parms{};
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "GetTimecodeFrameRate"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "GetTimecodeFrameRate", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_GetTimecodeFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -345,7 +345,7 @@ bool UTimeManagementBlueprintLibrary::IsValid_Framerate(const struct FFrameRate&
 
 	Parms.InFrameRate = std::move(InFrameRate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "IsValid_Framerate"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "IsValid_Framerate", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_IsValid_Framerate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -378,7 +378,7 @@ bool UTimeManagementBlueprintLibrary::IsValid_MultipleOf(const struct FFrameRate
 	Parms.InFrameRate = std::move(InFrameRate);
 	Parms.OtherFramerate = std::move(OtherFramerate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "IsValid_MultipleOf"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "IsValid_MultipleOf", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_IsValid_MultipleOf, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -411,7 +411,7 @@ struct FFrameNumber UTimeManagementBlueprintLibrary::Multiply_FrameNumberInteger
 	Parms.A = std::move(A);
 	Parms.B = B;
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Multiply_FrameNumberInteger"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Multiply_FrameNumberInteger", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Multiply_FrameNumberInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -444,7 +444,7 @@ struct FFrameTime UTimeManagementBlueprintLibrary::Multiply_SecondsFrameRate(flo
 	Parms.TimeInSeconds = TimeInSeconds;
 	Parms.FrameRate = std::move(FrameRate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Multiply_SecondsFrameRate"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Multiply_SecondsFrameRate", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Multiply_SecondsFrameRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -479,7 +479,7 @@ struct FFrameTime UTimeManagementBlueprintLibrary::SnapFrameTimeToRate(const str
 	Parms.SourceRate = std::move(SourceRate);
 	Parms.SnapToRate = std::move(SnapToRate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "SnapFrameTimeToRate"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "SnapFrameTimeToRate", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_SnapFrameTimeToRate, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -512,7 +512,7 @@ struct FFrameNumber UTimeManagementBlueprintLibrary::Subtract_FrameNumberFrameNu
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Subtract_FrameNumberFrameNumber"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Subtract_FrameNumberFrameNumber", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Subtract_FrameNumberFrameNumber, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -545,7 +545,7 @@ struct FFrameNumber UTimeManagementBlueprintLibrary::Subtract_FrameNumberInteger
 	Parms.A = std::move(A);
 	Parms.B = B;
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Subtract_FrameNumberInteger"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "Subtract_FrameNumberInteger", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_Subtract_FrameNumberInteger, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -580,7 +580,7 @@ struct FFrameTime UTimeManagementBlueprintLibrary::TransformTime(const struct FF
 	Parms.SourceRate = std::move(SourceRate);
 	Parms.DestinationRate = std::move(DestinationRate);
 
-	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "TransformTime"))
+	if (InSDKUtils::CanCall(Func, "TimeManagementBlueprintLibrary", "TransformTime", SDK_PARMS_SIZE(Params::TimeManagementBlueprintLibrary_TransformTime, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

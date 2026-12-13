@@ -24,7 +24,7 @@ void UWBP_PlayerProgressionSkill_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "Construct"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "Construct", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -45,7 +45,7 @@ void UWBP_PlayerProgressionSkill_C::ExecuteUbergraph_WBP_PlayerProgressionSkill(
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "ExecuteUbergraph_WBP_PlayerProgressionSkill"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "ExecuteUbergraph_WBP_PlayerProgressionSkill", SDK_PARMS_SIZE(Params::WBP_PlayerProgressionSkill_C_ExecuteUbergraph_WBP_PlayerProgressionSkill, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -60,7 +60,7 @@ void UWBP_PlayerProgressionSkill_C::SetMaxLevel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxLevel", FnName));
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "SetMaxLevel"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "SetMaxLevel", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -81,7 +81,7 @@ void UWBP_PlayerProgressionSkill_C::SetSkillIcon(ECrPlayerProgressionSkill InSki
 
 	Parms.InSkill = InSkill;
 
-	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "SetSkillIcon"))
+	if (InSDKUtils::CanCall(Func, "WBP_PlayerProgressionSkill_C", "SetSkillIcon", SDK_PARMS_SIZE(Params::WBP_PlayerProgressionSkill_C_SetSkillIcon, InSkill)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

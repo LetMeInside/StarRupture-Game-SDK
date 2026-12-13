@@ -30,7 +30,7 @@ void ABP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C::AttachToRagdoll(class ABP
 
 	Parms.Ragdoll = Ragdoll;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "AttachToRagdoll"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "AttachToRagdoll", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C_AttachToRagdoll, Ragdoll)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C::ExecuteUbergraph_BP_Explo
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "ExecuteUbergraph_BP_Exploder_Tier3_Ragdoll_ReplicatedCollision"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "ExecuteUbergraph_BP_Exploder_Tier3_Ragdoll_ReplicatedCollision", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C_ExecuteUbergraph_BP_Exploder_Tier3_Ragdoll_ReplicatedCollision, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C::ReceiveTick(float DeltaSe
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "ReceiveTick"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "ReceiveTick", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C_ReceiveTick, DeltaSeconds)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

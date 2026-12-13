@@ -30,7 +30,7 @@ void ABP_GeyserOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_Dep
 
 	Parms.PSystem = PSystem;
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature", SDK_PARMS_SIZE(Params::BP_GeyserOreMassHighResActorBase_C_BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature, PSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_GeyserOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_Dep
 
 	Parms.PSystem = PSystem;
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature", SDK_PARMS_SIZE(Params::BP_GeyserOreMassHighResActorBase_C_BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature, PSystem)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_GeyserOreMassHighResActorBase_C::ExecuteUbergraph_BP_GeyserOreMassHighR
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "ExecuteUbergraph_BP_GeyserOreMassHighResActorBase"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "ExecuteUbergraph_BP_GeyserOreMassHighResActorBase", SDK_PARMS_SIZE(Params::BP_GeyserOreMassHighResActorBase_C_ExecuteUbergraph_BP_GeyserOreMassHighResActorBase, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_GeyserOreMassHighResActorBase_C::OnLoaded_289CDE4840164C5933F5318A1A408
 
 	Parms.Loaded = Loaded;
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnLoaded_289CDE4840164C5933F5318A1A408B42"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnLoaded_289CDE4840164C5933F5318A1A408B42", SDK_PARMS_SIZE(Params::BP_GeyserOreMassHighResActorBase_C_OnLoaded_289CDE4840164C5933F5318A1A408B42, Loaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -114,7 +114,7 @@ void ABP_GeyserOreMassHighResActorBase_C::OnLoaded_800BCDF1400ED570091EE3B4035FA
 
 	Parms.Loaded = Loaded;
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnLoaded_800BCDF1400ED570091EE3B4035FA14A"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnLoaded_800BCDF1400ED570091EE3B4035FA14A", SDK_PARMS_SIZE(Params::BP_GeyserOreMassHighResActorBase_C_OnLoaded_800BCDF1400ED570091EE3B4035FA14A, Loaded)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -135,7 +135,7 @@ void ABP_GeyserOreMassHighResActorBase_C::OnMiningWeakSpotDepletedCosmeticsStart
 
 	Parms.CosmeticTransform = std::move(CosmeticTransform);
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart", SDK_PARMS_SIZE(Params::BP_GeyserOreMassHighResActorBase_C_OnMiningWeakSpotDepletedCosmeticsStart, CosmeticTransform)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -150,7 +150,7 @@ void ABP_GeyserOreMassHighResActorBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart"))
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}

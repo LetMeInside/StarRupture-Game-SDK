@@ -24,7 +24,7 @@ void ABP_EngineControlStation_ItemPrinter_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "SetupSkeletalMesh"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "SetupSkeletalMesh", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -39,7 +39,7 @@ void ABP_EngineControlStation_ItemPrinter_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "ReceiveBeginPlay"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "ReceiveBeginPlay", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -60,7 +60,7 @@ void ABP_EngineControlStation_ItemPrinter_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnUIOpened"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnUIOpened", SDK_PARMS_SIZE(Params::BP_EngineControlStation_ItemPrinter_C_OnUIOpened, bOpened_OnUIOpened)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -75,7 +75,7 @@ void ABP_EngineControlStation_ItemPrinter_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnItemCraftingComplete"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnItemCraftingComplete", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -96,7 +96,7 @@ void ABP_EngineControlStation_ItemPrinter_C::OnBuildingStateChanged(ECrBuildingS
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnBuildingStateChanged"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnBuildingStateChanged", SDK_PARMS_SIZE(Params::BP_EngineControlStation_ItemPrinter_C_OnBuildingStateChanged, InState_OnBuildingStateChanged)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -120,7 +120,7 @@ void ABP_EngineControlStation_ItemPrinter_C::Get_Meshes(class USceneComponent* S
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "Get Meshes"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "Get Meshes", SDK_PARMS_SIZE(Params::BP_EngineControlStation_ItemPrinter_C_Get_Meshes, NewParam)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -144,7 +144,7 @@ void ABP_EngineControlStation_ItemPrinter_C::ExecuteUbergraph_BP_EngineControlSt
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "ExecuteUbergraph_BP_EngineControlStation_ItemPrinter"))
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "ExecuteUbergraph_BP_EngineControlStation_ItemPrinter", SDK_PARMS_SIZE(Params::BP_EngineControlStation_ItemPrinter_C_ExecuteUbergraph_BP_EngineControlStation_ItemPrinter, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

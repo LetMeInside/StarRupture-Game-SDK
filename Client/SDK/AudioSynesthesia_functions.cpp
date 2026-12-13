@@ -30,7 +30,7 @@ void UConstantQAnalyzer::GetCenterFrequencies(TArray<float>* OutCenterFrequencie
 
 	Params::ConstantQAnalyzer_GetCenterFrequencies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ConstantQAnalyzer", "GetCenterFrequencies"))
+	if (InSDKUtils::CanCall(Func, "ConstantQAnalyzer", "GetCenterFrequencies", SDK_PARMS_SIZE(Params::ConstantQAnalyzer_GetCenterFrequencies, OutCenterFrequencies)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -59,7 +59,7 @@ const int32 UConstantQAnalyzer::GetNumCenterFrequencies() const
 
 	Params::ConstantQAnalyzer_GetNumCenterFrequencies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "ConstantQAnalyzer", "GetNumCenterFrequencies"))
+	if (InSDKUtils::CanCall(Func, "ConstantQAnalyzer", "GetNumCenterFrequencies", SDK_PARMS_SIZE(Params::ConstantQAnalyzer_GetNumCenterFrequencies, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -92,7 +92,7 @@ void UConstantQNRT::GetChannelConstantQAtTime(const float InSeconds, const int32
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	if (InSDKUtils::CanCall(Func, "ConstantQNRT", "GetChannelConstantQAtTime"))
+	if (InSDKUtils::CanCall(Func, "ConstantQNRT", "GetChannelConstantQAtTime", SDK_PARMS_SIZE(Params::ConstantQNRT_GetChannelConstantQAtTime, OutConstantQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -126,7 +126,7 @@ void UConstantQNRT::GetNormalizedChannelConstantQAtTime(const float InSeconds, c
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	if (InSDKUtils::CanCall(Func, "ConstantQNRT", "GetNormalizedChannelConstantQAtTime"))
+	if (InSDKUtils::CanCall(Func, "ConstantQNRT", "GetNormalizedChannelConstantQAtTime", SDK_PARMS_SIZE(Params::ConstantQNRT_GetNormalizedChannelConstantQAtTime, OutConstantQ)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -160,7 +160,7 @@ void ULoudnessNRT::GetChannelLoudnessAtTime(const float InSeconds, const int32 I
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetChannelLoudnessAtTime"))
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetChannelLoudnessAtTime", SDK_PARMS_SIZE(Params::LoudnessNRT_GetChannelLoudnessAtTime, OutLoudness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -192,7 +192,7 @@ void ULoudnessNRT::GetLoudnessAtTime(const float InSeconds, float* OutLoudness) 
 
 	Parms.InSeconds = InSeconds;
 
-	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetLoudnessAtTime"))
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetLoudnessAtTime", SDK_PARMS_SIZE(Params::LoudnessNRT_GetLoudnessAtTime, OutLoudness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -226,7 +226,7 @@ void ULoudnessNRT::GetNormalizedChannelLoudnessAtTime(const float InSeconds, con
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetNormalizedChannelLoudnessAtTime"))
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetNormalizedChannelLoudnessAtTime", SDK_PARMS_SIZE(Params::LoudnessNRT_GetNormalizedChannelLoudnessAtTime, OutLoudness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -258,7 +258,7 @@ void ULoudnessNRT::GetNormalizedLoudnessAtTime(const float InSeconds, float* Out
 
 	Parms.InSeconds = InSeconds;
 
-	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetNormalizedLoudnessAtTime"))
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetNormalizedLoudnessAtTime", SDK_PARMS_SIZE(Params::LoudnessNRT_GetNormalizedLoudnessAtTime, OutLoudness)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -295,7 +295,7 @@ void UOnsetNRT::GetChannelOnsetsBetweenTimes(const float InStartSeconds, const f
 	Parms.InEndSeconds = InEndSeconds;
 	Parms.InChannel = InChannel;
 
-	if (InSDKUtils::CanCall(Func, "OnsetNRT", "GetChannelOnsetsBetweenTimes"))
+	if (InSDKUtils::CanCall(Func, "OnsetNRT", "GetChannelOnsetsBetweenTimes", SDK_PARMS_SIZE(Params::OnsetNRT_GetChannelOnsetsBetweenTimes, OutOnsetStrengths)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -335,7 +335,7 @@ void UOnsetNRT::GetNormalizedChannelOnsetsBetweenTimes(const float InStartSecond
 	Parms.InEndSeconds = InEndSeconds;
 	Parms.InChannel = InChannel;
 
-	if (InSDKUtils::CanCall(Func, "OnsetNRT", "GetNormalizedChannelOnsetsBetweenTimes"))
+	if (InSDKUtils::CanCall(Func, "OnsetNRT", "GetNormalizedChannelOnsetsBetweenTimes", SDK_PARMS_SIZE(Params::OnsetNRT_GetNormalizedChannelOnsetsBetweenTimes, OutOnsetStrengths)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -370,7 +370,7 @@ void USynesthesiaSpectrumAnalyzer::GetCenterFrequencies(const float InSampleRate
 
 	Parms.InSampleRate = InSampleRate;
 
-	if (InSDKUtils::CanCall(Func, "SynesthesiaSpectrumAnalyzer", "GetCenterFrequencies"))
+	if (InSDKUtils::CanCall(Func, "SynesthesiaSpectrumAnalyzer", "GetCenterFrequencies", SDK_PARMS_SIZE(Params::SynesthesiaSpectrumAnalyzer_GetCenterFrequencies, OutCenterFrequencies)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;
@@ -399,7 +399,7 @@ const int32 USynesthesiaSpectrumAnalyzer::GetNumCenterFrequencies() const
 
 	Params::SynesthesiaSpectrumAnalyzer_GetNumCenterFrequencies Parms{};
 
-	if (InSDKUtils::CanCall(Func, "SynesthesiaSpectrumAnalyzer", "GetNumCenterFrequencies"))
+	if (InSDKUtils::CanCall(Func, "SynesthesiaSpectrumAnalyzer", "GetNumCenterFrequencies", SDK_PARMS_SIZE(Params::SynesthesiaSpectrumAnalyzer_GetNumCenterFrequencies, ReturnValue)))
 	{
 		auto Flgs = Func->FunctionFlags;
 		Func->FunctionFlags |= 0x400;

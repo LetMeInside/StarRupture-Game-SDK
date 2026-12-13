@@ -29,7 +29,7 @@ void ABP_ShallowInwardCornerStairs_C::GetBuildingMeshes(class UMeshComponent** M
 
 	Params::BP_ShallowInwardCornerStairs_C_GetBuildingMeshes Parms{};
 
-	if (InSDKUtils::CanCall(Func, "BP_ShallowInwardCornerStairs_C", "GetBuildingMeshes"))
+	if (InSDKUtils::CanCall(Func, "BP_ShallowInwardCornerStairs_C", "GetBuildingMeshes", SDK_PARMS_SIZE(Params::BP_ShallowInwardCornerStairs_C_GetBuildingMeshes, AdditionalMeshes)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}

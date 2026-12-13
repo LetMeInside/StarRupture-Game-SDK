@@ -30,7 +30,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::AddInstantInfectionToCharacter(class
 
 	Parms.Chatacter = Chatacter;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "AddInstantInfectionToCharacter"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "AddInstantInfectionToCharacter", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_AddInstantInfectionToCharacter, Chatacter)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -51,7 +51,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::DoShotgunAttack(const struct FCrAiPr
 
 	Parms.ProjectileParameters_0 = std::move(ProjectileParameters_0);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "DoShotgunAttack"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "DoShotgunAttack", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_DoShotgunAttack, ProjectileParameters_0)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -72,7 +72,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::ExecuteUbergraph_BP_Exploder_Tier3_P
 
 	Parms.EntryPoint = EntryPoint;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectile"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectile", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectile, EntryPoint)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -93,7 +93,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::OnHit(const struct FHitResult& HitRe
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnHit"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnHit", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_OnHit, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -108,7 +108,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::OnProjectileActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileActivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnProjectileActivated"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnProjectileActivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -123,7 +123,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::OnProjectileDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileDeactivated", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnProjectileDeactivated"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnProjectileDeactivated", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -144,7 +144,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::OnProjectileShot(const struct FCrAiP
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnProjectileShot"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnProjectileShot", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_OnProjectileShot, InProjectileParameters)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -159,7 +159,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::OnReleasedToPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReleasedToPool", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnReleasedToPool"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "OnReleasedToPool", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
@@ -184,7 +184,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::SpawnSnotProjectiles(const struct FV
 	Parms.SmallProjectilesLocation = std::move(SmallProjectilesLocation);
 	Parms.SpawnBigSnot = SpawnBigSnot;
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "SpawnSnotProjectiles"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "SpawnSnotProjectiles", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_SpawnSnotProjectiles, SpawnBigSnot)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -205,7 +205,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::SplashWithSnotProjectiles(const stru
 
 	Parms.HitResult = std::move(HitResult);
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "SplashWithSnotProjectiles"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "SplashWithSnotProjectiles", SDK_PARMS_SIZE(Params::BP_Exploder_Tier3_PooledProjectile_C_SplashWithSnotProjectiles, HitResult)))
 	{
 		UObject::ProcessEvent(Func, &Parms);
 	}
@@ -220,7 +220,7 @@ void ABP_Exploder_Tier3_PooledProjectile_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "UserConstructionScript"))
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_C", "UserConstructionScript", 0))
 	{
 		UObject::ProcessEvent(Func, nullptr);
 	}
