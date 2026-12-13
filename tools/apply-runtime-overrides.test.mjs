@@ -74,6 +74,11 @@ const basicSource = file(
 	'UFunction* BasicFilesImplUtils::FindFunctionViaClass(UClass* SearchClass, const char* OuterClassName, const char* FuncName)',
 	'{',
 	'\treturn SearchClass->GetFunction(OuterClassName, FuncName);',
+	'}',
+	'',
+	'UFunction* BasicFilesImplUtils::FindFunctionByFName(const FName* Name)',
+	'{',
+	'\treturn nullptr;',
 	'}');
 
 const dumped = new Map([
@@ -136,8 +141,9 @@ for (const [label, eol] of [['LF', '\n'], ['CRLF', '\r\n']]) {
 			const header = applied.get(`${sdk}/SDK/Basic.hpp`);
 			assert.match(header, /if \(FindFunctionOverride\)/, sdk);
 			assert.doesNotMatch(header, /GetImageBase\(\) \+ Offsets::FindFunctionChecked/, sdk);
-			assert.match(header, /return WarnIfMissing\(FindFunctionByName\(Obj, Name\), Obj, Name\);/, sdk);
-			assert.match(header, /return WarnIfMissing\(FindFunctionOverride\(/, sdk);
+			assert.match(header, /return FindFunctionByName\(Obj, Name\);/, sdk);
+			assert.match(header, /return FindFunctionOverride\(Obj, /, sdk);
+			assert.match(header, /inline bool CanCall\(/, sdk);
 			const source = applied.get(`${sdk}/SDK/Basic.cpp`);
 			assert.match(source, /UFunction\* InSDKUtils::FindFunctionByName\(/, sdk);
 			assert.match(source, /void InSDKUtils::WarnMissingFunction\(/, sdk);
@@ -160,10 +166,10 @@ for (const [label, eol] of [['LF', '\n'], ['CRLF', '\r\n']]) {
 			const applied = snapshot(root);
 			for (const [name, text] of applied) {
 				const lacks = missing.some((sdk) => name.startsWith(`${sdk}/`));
-				// With no lookup there is nothing to add to that SDK's Basic.cpp.
+				// With no lookup only the support the wrappers use is added.
 				if (name.endsWith('/Basic.cpp') && lacks) {
-					assert.equal(text, original.get(name), name);
-					continue;
+					assert.doesNotMatch(text, /UFunction\* InSDKUtils::FindFunctionByName\(/, name);
+					assert.match(text, /void InSDKUtils::WarnMissingFunction\(/, name);
 				}
 				assert.match(text, /\/\/ runtime-override:/, name);
 				if (!name.endsWith('/Basic.hpp') || lacks) assertKept(name, original.get(name), text, eol);
@@ -189,42 +195,15 @@ for (const [label, eol] of [['LF', '\n'], ['CRLF', '\r\n']]) {
 	}
 }
 
-// The header and source as the version that logged nothing left them.
-const unlogged = (header) => header
-	.replace(/\tvoid WarnMissingFunction[\s\S]*?return Function;\r?\n\t\}\r?\n/, '')
-	.replace(/return WarnIfMissing\((.*), Obj, Name\);/g, 'return $1;');
-const unloggedSource = (source) => source.replace(/\r?\n\/\/ runtime-override: one warning per[\s\S]*?\r?\n\}\r?\n/, '');
-
 // The header as the first version of the script left it: the override in front
 // of the dumped call, and nothing added to Basic.cpp.
-const asEarlier = (header, eol) => unlogged(header)
+const asEarlier = (header, eol) => header
 	.replace('values a host can supply at run time.', '$& Left unset, the SDK behaves as dumped.')
 	.replace(/\t\/\/ runtime-override: defined in Basic\.cpp.*\r?\n\tUFunction\* FindFunctionByName.*\r?\n\r?\n/, '')
 	.replace(/\t\t\/\/ runtime-override: never call.*\r?\n\t\treturn FindFunctionByName.*\r?\n\t\}\r?\n/,
 		() => finder.split('\n').slice(3).join(eol));
 
 for (const [label, eol] of [['LF', '\n'], ['CRLF', '\r\n']]) {
-	test(`adds the warning to a dump that already finds by name (${label})`, () => {
-		const fresh = copy(eol);
-		assert.equal(run(fresh).status, 0);
-
-		const older = copy(eol);
-		assert.equal(run(older).status, 0);
-		for (const sdk of ['Client', 'Server']) {
-			const header = join(older, sdk, 'SDK/Basic.hpp');
-			const source = join(older, sdk, 'SDK/Basic.cpp');
-			writeFileSync(header, unlogged(readFileSync(header, 'utf8')));
-			writeFileSync(source, unloggedSource(readFileSync(source, 'utf8')));
-			for (const path of [header, source]) assert.doesNotMatch(readFileSync(path, 'utf8'), /Warn/, path);
-			assert.match(readFileSync(header, 'utf8'), /return FindFunctionByName\(Obj, Name\);/, sdk);
-			assert.match(readFileSync(source, 'utf8'), /InertFunction\);/, sdk);
-		}
-
-		const result = run(older);
-		assert.equal(result.status, 0, result.stderr);
-		assert.deepEqual(snapshot(older), snapshot(fresh));
-	});
-
 	test(`moves already overridden headers to the lookup by name (${label})`, () => {
 		const fresh = copy(eol);
 		assert.equal(run(fresh).status, 0);
