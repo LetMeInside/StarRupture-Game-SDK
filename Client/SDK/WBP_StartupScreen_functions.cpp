@@ -30,7 +30,10 @@ void UWBP_StartupScreen_C::BndEvt__BW_LyraFrontEnd_PressStartButton_K2Node_Compo
 
 	Parms.Button = Button;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "BndEvt__BW_LyraFrontEnd_PressStartButton_K2Node_ComponentBoundEvent_5_CommonButtonBaseClicked__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_StartupScreen_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_StartupScreen_C::ExecuteUbergraph_WBP_StartupScreen(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "ExecuteUbergraph_WBP_StartupScreen"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -86,7 +95,10 @@ void UWBP_StartupScreen_C::HandleUserInitialize(const class UCommonUserInfo* Use
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "HandleUserInitialize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -112,7 +124,10 @@ void UWBP_StartupScreen_C::OnInitializationComplete_E61382A84AF220AC05C22B82F14A
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "OnInitializationComplete_E61382A84AF220AC05C22B82F14AA87F"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -130,7 +145,10 @@ void UWBP_StartupScreen_C::SetListenForLoginInput(bool bShouldListen)
 
 	Parms.bShouldListen = bShouldListen;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SetListenForLoginInput"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -142,7 +160,10 @@ void UWBP_StartupScreen_C::SwitchToFullMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToFullMenu", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SwitchToFullMenu"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -154,7 +175,10 @@ void UWBP_StartupScreen_C::SwitchToPressStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SwitchToPressStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "SwitchToPressStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -170,7 +194,10 @@ class UWidget* UWBP_StartupScreen_C::BP_GetDesiredFocusTarget() const
 
 	Params::WBP_StartupScreen_C_BP_GetDesiredFocusTarget Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StartupScreen_C", "BP_GetDesiredFocusTarget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

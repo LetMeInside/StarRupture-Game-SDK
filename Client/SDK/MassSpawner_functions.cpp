@@ -26,12 +26,15 @@ void AMassSpawner::ClearTemplates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "ClearTemplates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "ClearTemplates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -45,12 +48,15 @@ void AMassSpawner::DoDespawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "DoDespawning");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "DoDespawning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -64,12 +70,15 @@ void AMassSpawner::DoSpawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "DoSpawning");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "DoSpawning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -89,12 +98,15 @@ void AMassSpawner::ScaleSpawningCount(float Scale)
 
 	Parms.Scale = Scale;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "ScaleSpawningCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -108,12 +120,15 @@ void AMassSpawner::UnloadConfig()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MassSpawner", "UnloadConfig");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "UnloadConfig"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -131,12 +146,15 @@ int32 AMassSpawner::GetCount() const
 
 	Params::MassSpawner_GetCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "GetCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -156,12 +174,15 @@ float AMassSpawner::GetSpawningCountScale() const
 
 	Params::MassSpawner_GetSpawningCountScale Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassSpawner", "GetSpawningCountScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

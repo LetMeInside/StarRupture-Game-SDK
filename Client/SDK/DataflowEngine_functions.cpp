@@ -36,12 +36,15 @@ void UDataflowBlueprintLibrary::EvaluateTerminalNodeByName(class UDataflow* Data
 	Parms.TerminalNodeName = TerminalNodeName;
 	Parms.ResultAsset = ResultAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "EvaluateTerminalNodeByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -66,12 +69,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableBool(class UObject* Asse
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableBool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -98,12 +104,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableBoolArray(class UObject*
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableBoolArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -130,12 +139,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableFloat(class UObject* Ass
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableFloat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -162,12 +174,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableFloatArray(class UObject
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableFloatArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -194,12 +209,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableInt(class UObject* Asset
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableInt"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -226,12 +244,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableIntArray(class UObject* 
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableIntArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -258,12 +279,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableObject(class UObject* As
 	Parms.VariableName = VariableName;
 	Parms.VariableValue = VariableValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -290,12 +314,15 @@ bool UDataflowBlueprintLibrary::OverrideDataflowVariableObjectArray(class UObjec
 	Parms.VariableName = VariableName;
 	Parms.VariableArrayValue = std::move(VariableArrayValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "OverrideDataflowVariableObjectArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -320,12 +347,15 @@ bool UDataflowBlueprintLibrary::RegenerateAssetFromDataflow(class UObject* Asset
 	Parms.AssetToRegenerate = AssetToRegenerate;
 	Parms.bRegenerateDependentAssets = bRegenerateDependentAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowBlueprintLibrary", "RegenerateAssetFromDataflow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

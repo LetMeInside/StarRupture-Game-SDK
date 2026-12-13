@@ -30,7 +30,10 @@ void UWBP_ExporterCorporationLogo_C::ExecuteUbergraph_WBP_ExporterCorporationLog
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "ExecuteUbergraph_WBP_ExporterCorporationLogo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ class FText UWBP_ExporterCorporationLogo_C::GetText()
 
 	Params::WBP_ExporterCorporationLogo_C_GetText Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "GetText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -68,7 +74,10 @@ void UWBP_ExporterCorporationLogo_C::SetCorporationLogo(class UObject* Corporati
 	Parms.CorporationLogo_0 = CorporationLogo_0;
 	Parms.IsDefault = IsDefault;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "SetCorporationLogo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -87,7 +96,10 @@ class FText UWBP_ExporterCorporationLogo_C::UpdateName(class ACrBuildingActorBas
 
 	Parms.Owning_Building = Owning_Building;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ExporterCorporationLogo_C", "UpdateName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

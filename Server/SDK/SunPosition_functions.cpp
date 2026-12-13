@@ -51,12 +51,15 @@ void USunPositionFunctionLibrary::GetSunPosition(float Latitude, float Longitude
 	Parms.Minutes = Minutes;
 	Parms.Seconds = Seconds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SunPositionFunctionLibrary", "GetSunPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SunPositionData != nullptr)
 		*SunPositionData = std::move(Parms.SunPositionData);

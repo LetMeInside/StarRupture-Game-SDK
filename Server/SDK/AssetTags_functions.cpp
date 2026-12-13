@@ -33,12 +33,15 @@ bool UAssetTagsSubsystem::CollectionExists(const class FName Name_0)
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "CollectionExists"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -61,12 +64,15 @@ TArray<struct FAssetData> UAssetTagsSubsystem::GetAssetsInCollection(const class
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetAssetsInCollection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -86,12 +92,15 @@ TArray<class FName> UAssetTagsSubsystem::GetCollections()
 
 	Params::AssetTagsSubsystem_GetCollections Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollections"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -114,12 +123,15 @@ TArray<class FName> UAssetTagsSubsystem::GetCollectionsContainingAsset(const cla
 
 	Parms.AssetPathName = AssetPathName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -142,12 +154,15 @@ TArray<class FName> UAssetTagsSubsystem::GetCollectionsContainingAssetData(const
 
 	Parms.AssetData = std::move(AssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -170,12 +185,15 @@ TArray<class FName> UAssetTagsSubsystem::GetCollectionsContainingAssetPtr(const 
 
 	Parms.AssetPtr = AssetPtr;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "GetCollectionsContainingAssetPtr"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -198,12 +216,15 @@ TArray<class FName> UAssetTagsSubsystem::K2_GetCollectionsContainingAsset(const 
 
 	Parms.AssetPath = std::move(AssetPath);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetTagsSubsystem", "K2_GetCollectionsContainingAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

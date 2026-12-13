@@ -31,7 +31,10 @@ class UCrAiAction* UBP_AnimNotify_RunCrAiAction_Dissolve_C::CreateAiAction(class
 
 	Parms.Actor = Actor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_RunCrAiAction_Dissolve_C", "CreateAiAction"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

@@ -32,7 +32,10 @@ void UWBP_AntennaDisplay_C::SetState(ECrAntennaState State, const struct FLinear
 	Parms.State = State;
 	Parms.StateColor = std::move(StateColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UWBP_AntennaDisplay_C::SetProgressColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetProgressColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -76,7 +82,10 @@ void UWBP_AntennaDisplay_C::SetPercentageIcon(const struct FLinearColor& Color, 
 	Parms.InText = std::move(InText);
 	Parms.Animation = Animation;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetPercentageIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -94,7 +103,10 @@ void UWBP_AntennaDisplay_C::SetPercent(double Percent)
 
 	Parms.Percent = Percent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetPercent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -112,7 +124,10 @@ void UWBP_AntennaDisplay_C::SetBackgroundColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "SetBackgroundColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -130,7 +145,10 @@ void UWBP_AntennaDisplay_C::Init(double Percent)
 
 	Parms.Percent = Percent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AntennaDisplay_C", "Init"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

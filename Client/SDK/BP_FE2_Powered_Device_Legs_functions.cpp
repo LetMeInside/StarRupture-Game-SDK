@@ -30,7 +30,10 @@ void ABP_FE2_Powered_Device_Legs_C::ExecuteUbergraph_BP_FE2_Powered_Device_Legs(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "ExecuteUbergraph_BP_FE2_Powered_Device_Legs"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_FE2_Powered_Device_Legs_C::OnBuildingStateChanged(ECrBuildingState InSt
 
 	Parms.InState = InState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -69,7 +75,10 @@ void ABP_FE2_Powered_Device_Legs_C::Get_Meshes(class USceneComponent* Static_0, 
 	Parms.Static_0 = Static_0;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_Legs_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);

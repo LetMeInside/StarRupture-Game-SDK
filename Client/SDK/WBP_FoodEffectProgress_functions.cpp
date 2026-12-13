@@ -30,7 +30,10 @@ void UWBP_FoodEffectProgress_C::ExecuteUbergraph_WBP_FoodEffectProgress(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "ExecuteUbergraph_WBP_FoodEffectProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_FoodEffectProgress_C::SetBlackTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBlackTint", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetBlackTint"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UWBP_FoodEffectProgress_C::SetGreyTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetGreyTint", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetGreyTint"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UWBP_FoodEffectProgress_C::SetProgress(float Value)
 
 	Parms.Value = Value;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UWBP_FoodEffectProgress_C::SetProgressPercent(double ProgressPercentage)
 
 	Parms.ProgressPercentage = ProgressPercentage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetProgressPercent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void UWBP_FoodEffectProgress_C::SetWhiteTint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetWhiteTint", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_FoodEffectProgress_C", "SetWhiteTint"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

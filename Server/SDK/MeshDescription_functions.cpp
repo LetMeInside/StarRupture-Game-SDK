@@ -32,12 +32,15 @@ void UMeshDescriptionBase::ComputePolygonTriangulation(const struct FPolygonID& 
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ComputePolygonTriangulation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -60,12 +63,15 @@ struct FEdgeID UMeshDescriptionBase::CreateEdge(const struct FVertexID& VertexID
 	Parms.VertexID0 = std::move(VertexID0);
 	Parms.VertexID1 = std::move(VertexID1);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateEdge"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -91,12 +97,15 @@ void UMeshDescriptionBase::CreateEdgeWithID(const struct FEdgeID& EdgeID, const 
 	Parms.VertexID0 = std::move(VertexID0);
 	Parms.VertexID1 = std::move(VertexID1);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateEdgeWithID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -119,12 +128,15 @@ struct FPolygonID UMeshDescriptionBase::CreatePolygon(const struct FPolygonGroup
 
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreatePolygon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (VertexInstanceIDs != nullptr)
 		*VertexInstanceIDs = std::move(Parms.VertexInstanceIDs);
@@ -150,12 +162,15 @@ struct FPolygonGroupID UMeshDescriptionBase::CreatePolygonGroup()
 
 	Params::MeshDescriptionBase_CreatePolygonGroup Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreatePolygonGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -177,12 +192,15 @@ void UMeshDescriptionBase::CreatePolygonGroupWithID(const struct FPolygonGroupID
 
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreatePolygonGroupWithID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -206,12 +224,15 @@ void UMeshDescriptionBase::CreatePolygonWithID(const struct FPolygonID& PolygonI
 	Parms.PolygonID = std::move(PolygonID);
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreatePolygonWithID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (VertexInstanceIDs != nullptr)
 		*VertexInstanceIDs = std::move(Parms.VertexInstanceIDs);
@@ -241,12 +262,15 @@ struct FTriangleID UMeshDescriptionBase::CreateTriangle(const struct FPolygonGro
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 	Parms.VertexInstanceIDs = std::move(VertexInstanceIDs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateTriangle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (NewEdgeIDs != nullptr)
 		*NewEdgeIDs = std::move(Parms.NewEdgeIDs);
@@ -276,12 +300,15 @@ void UMeshDescriptionBase::CreateTriangleWithID(const struct FTriangleID& Triang
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 	Parms.VertexInstanceIDs = std::move(VertexInstanceIDs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateTriangleWithID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (NewEdgeIDs != nullptr)
 		*NewEdgeIDs = std::move(Parms.NewEdgeIDs);
@@ -302,12 +329,15 @@ struct FVertexID UMeshDescriptionBase::CreateVertex()
 
 	Params::MeshDescriptionBase_CreateVertex Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateVertex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -330,12 +360,15 @@ struct FVertexInstanceID UMeshDescriptionBase::CreateVertexInstance(const struct
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateVertexInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -359,12 +392,15 @@ void UMeshDescriptionBase::CreateVertexInstanceWithID(const struct FVertexInstan
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateVertexInstanceWithID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -384,12 +420,15 @@ void UMeshDescriptionBase::CreateVertexWithID(const struct FVertexID& VertexID)
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "CreateVertexWithID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -410,12 +449,15 @@ void UMeshDescriptionBase::DeleteEdge(const struct FEdgeID& EdgeID, TArray<struc
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "DeleteEdge"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OrphanedVertices != nullptr)
 		*OrphanedVertices = std::move(Parms.OrphanedVertices);
@@ -441,12 +483,15 @@ void UMeshDescriptionBase::DeletePolygon(const struct FPolygonID& PolygonID, TAr
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "DeletePolygon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OrphanedEdges != nullptr)
 		*OrphanedEdges = std::move(Parms.OrphanedEdges);
@@ -475,12 +520,15 @@ void UMeshDescriptionBase::DeletePolygonGroup(const struct FPolygonGroupID& Poly
 
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "DeletePolygonGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -503,12 +551,15 @@ void UMeshDescriptionBase::DeleteTriangle(const struct FTriangleID& TriangleID, 
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "DeleteTriangle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OrphanedEdges != nullptr)
 		*OrphanedEdges = std::move(Parms.OrphanedEdges);
@@ -537,12 +588,15 @@ void UMeshDescriptionBase::DeleteVertex(const struct FVertexID& VertexID)
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "DeleteVertex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -563,12 +617,15 @@ void UMeshDescriptionBase::DeleteVertexInstance(const struct FVertexInstanceID& 
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "DeleteVertexInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OrphanedVertices != nullptr)
 		*OrphanedVertices = std::move(Parms.OrphanedVertices);
@@ -585,12 +642,15 @@ void UMeshDescriptionBase::Empty()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MeshDescriptionBase", "Empty");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "Empty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -610,12 +670,15 @@ void UMeshDescriptionBase::ReserveNewEdges(int32 NumberOfNewEdges)
 
 	Parms.NumberOfNewEdges = NumberOfNewEdges;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReserveNewEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -635,12 +698,15 @@ void UMeshDescriptionBase::ReserveNewPolygonGroups(int32 NumberOfNewPolygonGroup
 
 	Parms.NumberOfNewPolygonGroups = NumberOfNewPolygonGroups;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReserveNewPolygonGroups"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -660,12 +726,15 @@ void UMeshDescriptionBase::ReserveNewPolygons(const int32 NumberOfNewPolygons)
 
 	Parms.NumberOfNewPolygons = NumberOfNewPolygons;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReserveNewPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -685,12 +754,15 @@ void UMeshDescriptionBase::ReserveNewTriangles(int32 NumberOfNewTriangles)
 
 	Parms.NumberOfNewTriangles = NumberOfNewTriangles;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReserveNewTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -710,12 +782,15 @@ void UMeshDescriptionBase::ReserveNewVertexInstances(int32 NumberOfNewVertexInst
 
 	Parms.NumberOfNewVertexInstances = NumberOfNewVertexInstances;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReserveNewVertexInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -735,12 +810,15 @@ void UMeshDescriptionBase::ReserveNewVertices(int32 NumberOfNewVertices)
 
 	Parms.NumberOfNewVertices = NumberOfNewVertices;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReserveNewVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -760,12 +838,15 @@ void UMeshDescriptionBase::ReversePolygonFacing(const struct FPolygonID& Polygon
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "ReversePolygonFacing"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -787,12 +868,15 @@ void UMeshDescriptionBase::SetPolygonPolygonGroup(const struct FPolygonID& Polyg
 	Parms.PolygonID = std::move(PolygonID);
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "SetPolygonPolygonGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -814,12 +898,15 @@ void UMeshDescriptionBase::SetPolygonVertexInstances(const struct FPolygonID& Po
 	Parms.PolygonID = std::move(PolygonID);
 	Parms.VertexInstanceIDs = std::move(VertexInstanceIDs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "SetPolygonVertexInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -841,12 +928,15 @@ void UMeshDescriptionBase::SetVertexPosition(const struct FVertexID& VertexID, c
 	Parms.VertexID = std::move(VertexID);
 	Parms.Position = std::move(Position);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "SetVertexPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -867,12 +957,15 @@ void UMeshDescriptionBase::GetEdgeConnectedPolygons(const struct FEdgeID& EdgeID
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetEdgeConnectedPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConnectedPolygonIDs != nullptr)
 		*OutConnectedPolygonIDs = std::move(Parms.OutConnectedPolygonIDs);
@@ -896,12 +989,15 @@ void UMeshDescriptionBase::GetEdgeConnectedTriangles(const struct FEdgeID& EdgeI
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetEdgeConnectedTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConnectedTriangleIDs != nullptr)
 		*OutConnectedTriangleIDs = std::move(Parms.OutConnectedTriangleIDs);
@@ -922,12 +1018,15 @@ int32 UMeshDescriptionBase::GetEdgeCount() const
 
 	Params::MeshDescriptionBase_GetEdgeCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetEdgeCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -952,12 +1051,15 @@ struct FVertexID UMeshDescriptionBase::GetEdgeVertex(const struct FEdgeID& EdgeI
 	Parms.EdgeID = std::move(EdgeID);
 	Parms.VertexNumber = VertexNumber;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetEdgeVertex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -980,12 +1082,15 @@ void UMeshDescriptionBase::GetEdgeVertices(const struct FEdgeID& EdgeID, TArray<
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetEdgeVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVertexIDs != nullptr)
 		*OutVertexIDs = std::move(Parms.OutVertexIDs);
@@ -1009,12 +1114,15 @@ int32 UMeshDescriptionBase::GetNumEdgeConnectedPolygons(const struct FEdgeID& Ed
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumEdgeConnectedPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1037,12 +1145,15 @@ int32 UMeshDescriptionBase::GetNumEdgeConnectedTriangles(const struct FEdgeID& E
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumEdgeConnectedTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1065,12 +1176,15 @@ int32 UMeshDescriptionBase::GetNumPolygonGroupPolygons(const struct FPolygonGrou
 
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumPolygonGroupPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1093,12 +1207,15 @@ int32 UMeshDescriptionBase::GetNumPolygonInternalEdges(const struct FPolygonID& 
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumPolygonInternalEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1121,12 +1238,15 @@ int32 UMeshDescriptionBase::GetNumPolygonTriangles(const struct FPolygonID& Poly
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumPolygonTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1149,12 +1269,15 @@ int32 UMeshDescriptionBase::GetNumPolygonVertices(const struct FPolygonID& Polyg
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumPolygonVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1177,12 +1300,15 @@ int32 UMeshDescriptionBase::GetNumVertexConnectedEdges(const struct FVertexID& V
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumVertexConnectedEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1205,12 +1331,15 @@ int32 UMeshDescriptionBase::GetNumVertexConnectedPolygons(const struct FVertexID
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumVertexConnectedPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1233,12 +1362,15 @@ int32 UMeshDescriptionBase::GetNumVertexConnectedTriangles(const struct FVertexI
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumVertexConnectedTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1261,12 +1393,15 @@ int32 UMeshDescriptionBase::GetNumVertexInstanceConnectedPolygons(const struct F
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumVertexInstanceConnectedPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1289,12 +1424,15 @@ int32 UMeshDescriptionBase::GetNumVertexInstanceConnectedTriangles(const struct 
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumVertexInstanceConnectedTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1317,12 +1455,15 @@ int32 UMeshDescriptionBase::GetNumVertexVertexInstances(const struct FVertexID& 
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetNumVertexVertexInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1345,12 +1486,15 @@ void UMeshDescriptionBase::GetPolygonAdjacentPolygons(const struct FPolygonID& P
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonAdjacentPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPolygonIDs != nullptr)
 		*OutPolygonIDs = std::move(Parms.OutPolygonIDs);
@@ -1371,12 +1515,15 @@ int32 UMeshDescriptionBase::GetPolygonCount() const
 
 	Params::MeshDescriptionBase_GetPolygonCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1396,12 +1543,15 @@ int32 UMeshDescriptionBase::GetPolygonGroupCount() const
 
 	Params::MeshDescriptionBase_GetPolygonGroupCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonGroupCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1424,12 +1574,15 @@ void UMeshDescriptionBase::GetPolygonGroupPolygons(const struct FPolygonGroupID&
 
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonGroupPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPolygonIDs != nullptr)
 		*OutPolygonIDs = std::move(Parms.OutPolygonIDs);
@@ -1453,12 +1606,15 @@ void UMeshDescriptionBase::GetPolygonInternalEdges(const struct FPolygonID& Poly
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonInternalEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEdgeIDs != nullptr)
 		*OutEdgeIDs = std::move(Parms.OutEdgeIDs);
@@ -1482,12 +1638,15 @@ void UMeshDescriptionBase::GetPolygonPerimeterEdges(const struct FPolygonID& Pol
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonPerimeterEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEdgeIDs != nullptr)
 		*OutEdgeIDs = std::move(Parms.OutEdgeIDs);
@@ -1511,12 +1670,15 @@ struct FPolygonGroupID UMeshDescriptionBase::GetPolygonPolygonGroup(const struct
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonPolygonGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1539,12 +1701,15 @@ void UMeshDescriptionBase::GetPolygonTriangles(const struct FPolygonID& PolygonI
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTriangleIDs != nullptr)
 		*OutTriangleIDs = std::move(Parms.OutTriangleIDs);
@@ -1568,12 +1733,15 @@ void UMeshDescriptionBase::GetPolygonVertexInstances(const struct FPolygonID& Po
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonVertexInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVertexInstanceIDs != nullptr)
 		*OutVertexInstanceIDs = std::move(Parms.OutVertexInstanceIDs);
@@ -1597,12 +1765,15 @@ void UMeshDescriptionBase::GetPolygonVertices(const struct FPolygonID& PolygonID
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetPolygonVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVertexIDs != nullptr)
 		*OutVertexIDs = std::move(Parms.OutVertexIDs);
@@ -1626,12 +1797,15 @@ void UMeshDescriptionBase::GetTriangleAdjacentTriangles(const struct FTriangleID
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTriangleAdjacentTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTriangleIDs != nullptr)
 		*OutTriangleIDs = std::move(Parms.OutTriangleIDs);
@@ -1652,12 +1826,15 @@ int32 UMeshDescriptionBase::GetTriangleCount() const
 
 	Params::MeshDescriptionBase_GetTriangleCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTriangleCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1680,12 +1857,15 @@ void UMeshDescriptionBase::GetTriangleEdges(const struct FTriangleID& TriangleID
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTriangleEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEdgeIDs != nullptr)
 		*OutEdgeIDs = std::move(Parms.OutEdgeIDs);
@@ -1709,12 +1889,15 @@ struct FPolygonID UMeshDescriptionBase::GetTrianglePolygon(const struct FTriangl
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTrianglePolygon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1737,12 +1920,15 @@ struct FPolygonGroupID UMeshDescriptionBase::GetTrianglePolygonGroup(const struc
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTrianglePolygonGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1767,12 +1953,15 @@ struct FVertexInstanceID UMeshDescriptionBase::GetTriangleVertexInstance(const s
 	Parms.TriangleID = std::move(TriangleID);
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTriangleVertexInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1795,12 +1984,15 @@ void UMeshDescriptionBase::GetTriangleVertexInstances(const struct FTriangleID& 
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTriangleVertexInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVertexInstanceIDs != nullptr)
 		*OutVertexInstanceIDs = std::move(Parms.OutVertexInstanceIDs);
@@ -1824,12 +2016,15 @@ void UMeshDescriptionBase::GetTriangleVertices(const struct FTriangleID& Triangl
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetTriangleVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVertexIDs != nullptr)
 		*OutVertexIDs = std::move(Parms.OutVertexIDs);
@@ -1853,12 +2048,15 @@ void UMeshDescriptionBase::GetVertexAdjacentVertices(const struct FVertexID& Ver
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexAdjacentVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAdjacentVertexIDs != nullptr)
 		*OutAdjacentVertexIDs = std::move(Parms.OutAdjacentVertexIDs);
@@ -1882,12 +2080,15 @@ void UMeshDescriptionBase::GetVertexConnectedEdges(const struct FVertexID& Verte
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexConnectedEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEdgeIDs != nullptr)
 		*OutEdgeIDs = std::move(Parms.OutEdgeIDs);
@@ -1911,12 +2112,15 @@ void UMeshDescriptionBase::GetVertexConnectedPolygons(const struct FVertexID& Ve
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexConnectedPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConnectedPolygonIDs != nullptr)
 		*OutConnectedPolygonIDs = std::move(Parms.OutConnectedPolygonIDs);
@@ -1940,12 +2144,15 @@ void UMeshDescriptionBase::GetVertexConnectedTriangles(const struct FVertexID& V
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexConnectedTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConnectedTriangleIDs != nullptr)
 		*OutConnectedTriangleIDs = std::move(Parms.OutConnectedTriangleIDs);
@@ -1966,12 +2173,15 @@ int32 UMeshDescriptionBase::GetVertexCount() const
 
 	Params::MeshDescriptionBase_GetVertexCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1994,12 +2204,15 @@ void UMeshDescriptionBase::GetVertexInstanceConnectedPolygons(const struct FVert
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstanceConnectedPolygons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConnectedPolygonIDs != nullptr)
 		*OutConnectedPolygonIDs = std::move(Parms.OutConnectedPolygonIDs);
@@ -2023,12 +2236,15 @@ void UMeshDescriptionBase::GetVertexInstanceConnectedTriangles(const struct FVer
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstanceConnectedTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConnectedTriangleIDs != nullptr)
 		*OutConnectedTriangleIDs = std::move(Parms.OutConnectedTriangleIDs);
@@ -2049,12 +2265,15 @@ int32 UMeshDescriptionBase::GetVertexInstanceCount() const
 
 	Params::MeshDescriptionBase_GetVertexInstanceCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstanceCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2079,12 +2298,15 @@ struct FVertexInstanceID UMeshDescriptionBase::GetVertexInstanceForPolygonVertex
 	Parms.PolygonID = std::move(PolygonID);
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstanceForPolygonVertex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2109,12 +2331,15 @@ struct FVertexInstanceID UMeshDescriptionBase::GetVertexInstanceForTriangleVerte
 	Parms.TriangleID = std::move(TriangleID);
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstanceForTriangleVertex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2139,12 +2364,15 @@ struct FEdgeID UMeshDescriptionBase::GetVertexInstancePairEdge(const struct FVer
 	Parms.VertexInstanceID0 = std::move(VertexInstanceID0);
 	Parms.VertexInstanceID1 = std::move(VertexInstanceID1);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstancePairEdge"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2167,12 +2395,15 @@ struct FVertexID UMeshDescriptionBase::GetVertexInstanceVertex(const struct FVer
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexInstanceVertex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2197,12 +2428,15 @@ struct FEdgeID UMeshDescriptionBase::GetVertexPairEdge(const struct FVertexID& V
 	Parms.VertexID0 = std::move(VertexID0);
 	Parms.VertexID1 = std::move(VertexID1);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexPairEdge"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2225,12 +2459,15 @@ struct FVector UMeshDescriptionBase::GetVertexPosition(const struct FVertexID& V
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2253,12 +2490,15 @@ void UMeshDescriptionBase::GetVertexVertexInstances(const struct FVertexID& Vert
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "GetVertexVertexInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVertexInstanceIDs != nullptr)
 		*OutVertexInstanceIDs = std::move(Parms.OutVertexInstanceIDs);
@@ -2282,12 +2522,15 @@ bool UMeshDescriptionBase::IsEdgeInternal(const struct FEdgeID& EdgeID) const
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsEdgeInternal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2312,12 +2555,15 @@ bool UMeshDescriptionBase::IsEdgeInternalToPolygon(const struct FEdgeID& EdgeID,
 	Parms.EdgeID = std::move(EdgeID);
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsEdgeInternalToPolygon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2340,12 +2586,15 @@ bool UMeshDescriptionBase::IsEdgeValid(const struct FEdgeID& EdgeID) const
 
 	Parms.EdgeID = std::move(EdgeID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsEdgeValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2365,12 +2614,15 @@ bool UMeshDescriptionBase::IsEmpty() const
 
 	Params::MeshDescriptionBase_IsEmpty Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsEmpty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2393,12 +2645,15 @@ bool UMeshDescriptionBase::IsPolygonGroupValid(const struct FPolygonGroupID& Pol
 
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsPolygonGroupValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2421,12 +2676,15 @@ bool UMeshDescriptionBase::IsPolygonValid(const struct FPolygonID& PolygonID) co
 
 	Parms.PolygonID = std::move(PolygonID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsPolygonValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2449,12 +2707,15 @@ bool UMeshDescriptionBase::IsTrianglePartOfNgon(const struct FTriangleID& Triang
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsTrianglePartOfNgon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2477,12 +2738,15 @@ bool UMeshDescriptionBase::IsTriangleValid(const struct FTriangleID& TriangleID)
 
 	Parms.TriangleID = std::move(TriangleID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsTriangleValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2505,12 +2769,15 @@ bool UMeshDescriptionBase::IsVertexInstanceValid(const struct FVertexInstanceID&
 
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsVertexInstanceValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2533,12 +2800,15 @@ bool UMeshDescriptionBase::IsVertexOrphaned(const struct FVertexID& VertexID) co
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsVertexOrphaned"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2561,12 +2831,15 @@ bool UMeshDescriptionBase::IsVertexValid(const struct FVertexID& VertexID) const
 
 	Parms.VertexID = std::move(VertexID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MeshDescriptionBase", "IsVertexValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

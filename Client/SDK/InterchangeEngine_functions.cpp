@@ -33,12 +33,15 @@ bool UInterchangeFilePickerBase::ScriptedFilePickerForTranslatorAssetType(const 
 
 	Parms.TranslatorAssetType = TranslatorAssetType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeFilePickerBase", "ScriptedFilePickerForTranslatorAssetType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Parameters != nullptr)
 		*Parameters = std::move(Parms.Parameters);
@@ -67,12 +70,15 @@ bool UInterchangeFilePickerBase::ScriptedFilePickerForTranslatorType(const EInte
 
 	Parms.TranslatorType = TranslatorType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeFilePickerBase", "ScriptedFilePickerForTranslatorType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Parameters != nullptr)
 		*Parameters = std::move(Parms.Parameters);
@@ -105,12 +111,15 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.Translator = Translator;
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowPipelineConfigurationDialog"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PipelineStacks != nullptr)
 		*PipelineStacks = std::move(Parms.PipelineStacks);
@@ -147,12 +156,15 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.ReimportAsset = ReimportAsset;
 	Parms.bSceneImport = bSceneImport;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowReimportPipelineConfigurationDialog"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PipelineStacks != nullptr)
 		*PipelineStacks = std::move(Parms.PipelineStacks);
@@ -185,12 +197,15 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.Translator = Translator;
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowScenePipelineConfigurationDialog"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PipelineStacks != nullptr)
 		*PipelineStacks = std::move(Parms.PipelineStacks);
@@ -229,12 +244,15 @@ EInterchangePipelineConfigurationDialogResult UInterchangePipelineConfigurationB
 	Parms.bSceneImport = bSceneImport;
 	Parms.bReimport = bReimport;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineConfigurationBase", "ScriptedShowTestPlanConfigurationDialog"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PipelineStacks != nullptr)
 		*PipelineStacks = std::move(Parms.PipelineStacks);
@@ -262,12 +280,15 @@ void UInterchangeEditorSettings::SetUsedGroupName(const class FName& InUsedGroup
 
 	Parms.InUsedGroupName = InUsedGroupName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "SetUsedGroupName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -285,12 +306,15 @@ TArray<class FName> UInterchangeEditorSettings::GetSelectableItems() const
 
 	Params::InterchangeEditorSettings_GetSelectableItems Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "GetSelectableItems"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -310,12 +334,15 @@ const class FName UInterchangeEditorSettings::GetUsedGroupName() const
 
 	Params::InterchangeEditorSettings_GetUsedGroupName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeEditorSettings", "GetUsedGroupName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -330,18 +357,21 @@ const class FName UInterchangeEditorSettings::GetUsedGroupName() const
 bool UInterchangeSceneImportAsset::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"AddAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_AddAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -356,18 +386,21 @@ bool UInterchangeSceneImportAsset::AddAssetUserDataOfClass(TSubclassOf<class UAs
 class UAssetUserData* UInterchangeSceneImportAsset::GetAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"GetAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_GetAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -382,18 +415,21 @@ class UAssetUserData* UInterchangeSceneImportAsset::GetAssetUserDataOfClass(TSub
 bool UInterchangeSceneImportAsset::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"HasAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_HasAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -415,12 +451,15 @@ void UInterchangeAssetImportData::SetPipelines(const TArray<class UObject*>& InP
 
 	Parms.InPipelines = std::move(InPipelines);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetPipelines"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -438,12 +477,15 @@ class UInterchangeBaseNodeContainer* UInterchangeAssetImportData::GetNodeContain
 
 	Params::InterchangeAssetImportData_GetNodeContainer Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetNodeContainer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -463,12 +505,15 @@ int32 UInterchangeAssetImportData::GetNumberOfPipelines() const
 
 	Params::InterchangeAssetImportData_GetNumberOfPipelines Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetNumberOfPipelines"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -488,12 +533,15 @@ TArray<class UObject*> UInterchangeAssetImportData::GetPipelines() const
 
 	Params::InterchangeAssetImportData_GetPipelines Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetPipelines"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -516,12 +564,15 @@ class UInterchangeFactoryBaseNode* UInterchangeAssetImportData::GetStoredFactory
 
 	Parms.InNodeUniqueId = std::move(InNodeUniqueId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetStoredFactoryNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -544,12 +595,15 @@ const class UInterchangeBaseNode* UInterchangeAssetImportData::GetStoredNode(con
 
 	Parms.InNodeUniqueId = std::move(InNodeUniqueId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetStoredNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -569,12 +623,15 @@ const class UInterchangeTranslatorSettings* UInterchangeAssetImportData::GetTran
 
 	Params::InterchangeAssetImportData_GetTranslatorSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "GetTranslatorSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -594,12 +651,15 @@ TArray<class FString> UInterchangeAssetImportData::ScriptExtractDisplayLabels() 
 
 	Params::InterchangeAssetImportData_ScriptExtractDisplayLabels Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptExtractDisplayLabels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -619,12 +679,15 @@ TArray<class FString> UInterchangeAssetImportData::ScriptExtractFilenames() cons
 
 	Params::InterchangeAssetImportData_ScriptExtractFilenames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptExtractFilenames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -644,12 +707,15 @@ class FString UInterchangeAssetImportData::ScriptGetFirstFilename() const
 
 	Params::InterchangeAssetImportData_ScriptGetFirstFilename Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "ScriptGetFirstFilename"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -671,12 +737,15 @@ void UInterchangeAssetImportData::SetNodeContainer(class UInterchangeBaseNodeCon
 
 	Parms.InNodeContainer = InNodeContainer;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetNodeContainer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -696,12 +765,15 @@ void UInterchangeAssetImportData::SetTranslatorSettings(class UInterchangeTransl
 
 	Parms.TranslatorSettings = TranslatorSettings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAssetImportData", "SetTranslatorSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -721,12 +793,15 @@ void UInterchangePipelineStackOverride::AddBlueprintPipeline(class UInterchangeB
 
 	Parms.PipelineBase = PipelineBase;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddBlueprintPipeline"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -746,12 +821,15 @@ void UInterchangePipelineStackOverride::AddPipeline(class UInterchangePipelineBa
 
 	Parms.PipelineBase = PipelineBase;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddPipeline"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -771,12 +849,15 @@ void UInterchangePipelineStackOverride::AddPythonPipeline(class UInterchangePyth
 
 	Parms.PipelineBase = PipelineBase;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineStackOverride", "AddPythonPipeline"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -797,12 +878,15 @@ class UInterchangeSourceData* UInterchangeManager::CreateSourceData(const class 
 
 	Parms.InFilename = std::move(InFilename);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CreateSourceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -822,12 +906,15 @@ class UInterchangeManager* UInterchangeManager::GetInterchangeManagerScripted()
 
 	Params::InterchangeManager_GetInterchangeManagerScripted Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetInterchangeManagerScripted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -843,12 +930,15 @@ void UInterchangeManager::CancelAllTasks()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InterchangeManager", "CancelAllTasks");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CancelAllTasks"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -871,12 +961,15 @@ bool UInterchangeManager::ExportAsset(const class UObject* Asset, bool bIsAutoma
 	Parms.Asset = Asset;
 	Parms.bIsAutomated = bIsAutomated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ExportAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -901,12 +994,15 @@ bool UInterchangeManager::ExportScene(const class UObject* World, bool bIsAutoma
 	Parms.World = World;
 	Parms.bIsAutomated = bIsAutomated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ExportScene"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -934,12 +1030,15 @@ bool UInterchangeManager::ImportAsset(const class FString& ContentPath, const cl
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ImportAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutImportedObjects != nullptr)
 		*OutImportedObjects = std::move(Parms.OutImportedObjects);
@@ -969,12 +1068,15 @@ bool UInterchangeManager::ImportScene(const class FString& ContentPath, const cl
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ImportScene"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -994,12 +1096,15 @@ bool UInterchangeManager::IsInterchangeActive()
 
 	Params::InterchangeManager_IsInterchangeActive Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "IsInterchangeActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1025,12 +1130,15 @@ bool UInterchangeManager::ReimportAsset(class UObject* ObjectToReimport, const s
 	Parms.ObjectToReimport = ObjectToReimport;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ReimportAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutImportedObjects != nullptr)
 		*OutImportedObjects = std::move(Parms.OutImportedObjects);
@@ -1060,12 +1168,15 @@ bool UInterchangeManager::ScriptedImportAssetAsync(const class FString& ContentP
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedImportAssetAsync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1092,12 +1203,15 @@ bool UInterchangeManager::ScriptedImportSceneAsync(const class FString& ContentP
 	Parms.SourceData = SourceData;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedImportSceneAsync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1122,12 +1236,15 @@ bool UInterchangeManager::ScriptedReimportAssetAsync(class UObject* ObjectToReim
 	Parms.ObjectToReimport = ObjectToReimport;
 	Parms.ImportAssetParameters = std::move(ImportAssetParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "ScriptedReimportAssetAsync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1149,12 +1266,15 @@ void UInterchangeManager::WaitUntilAllTasksDone(bool bCancel)
 
 	Parms.bCancel = bCancel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "WaitUntilAllTasksDone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1172,12 +1292,15 @@ bool UInterchangeManager::WarnIfInterchangeIsActive()
 
 	Params::InterchangeManager_WarnIfInterchangeIsActive Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "WarnIfInterchangeIsActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1201,12 +1324,15 @@ bool UInterchangeManager::CanReimport(const class UObject* Object, TArray<class 
 
 	Parms.Object = Object;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CanReimport"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFilenames != nullptr)
 		*OutFilenames = std::move(Parms.OutFilenames);
@@ -1234,12 +1360,15 @@ bool UInterchangeManager::CanTranslateSourceData(const class UInterchangeSourceD
 	Parms.SourceData = SourceData;
 	Parms.bSceneImportOnly = bSceneImportOnly;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "CanTranslateSourceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1262,12 +1391,15 @@ class UInterchangeAssetImportData* UInterchangeManager::GetAssetImportData(class
 
 	Parms.Asset = Asset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetAssetImportData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1290,12 +1422,15 @@ const class UClass* UInterchangeManager::GetRegisteredFactoryClass(const class U
 
 	Parms.ClassToMake = ClassToMake;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetRegisteredFactoryClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1322,12 +1457,15 @@ TArray<class FString> UInterchangeManager::GetSupportedAssetTypeFormats(const EI
 	Parms.ForTranslatorType = ForTranslatorType;
 	Parms.bStrictMatchTranslatorType = bStrictMatchTranslatorType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedAssetTypeFormats"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1350,12 +1488,15 @@ TArray<class FString> UInterchangeManager::GetSupportedFormats(const EInterchang
 
 	Parms.ForTranslatorType = ForTranslatorType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedFormats"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1380,12 +1521,15 @@ TArray<class FString> UInterchangeManager::GetSupportedFormatsForObject(const cl
 	Parms.Object = Object;
 	Parms.SourceFileIndex = SourceFileIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetSupportedFormatsForObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1408,12 +1552,15 @@ class UInterchangeTranslatorBase* UInterchangeManager::GetTranslatorForSourceDat
 
 	Parms.SourceData = SourceData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "GetTranslatorForSourceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1436,12 +1583,15 @@ bool UInterchangeManager::IsObjectBeingImported(class UObject* Object) const
 
 	Parms.Object = Object;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeManager", "IsObjectBeingImported"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1470,12 +1620,15 @@ bool UInterchangeMeshUtilities::ScriptedImportMorphTarget(class USkeletalMesh* S
 	Parms.SourceData = SourceData;
 	Parms.MorphTargetName = std::move(MorphTargetName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshUtilities", "ScriptedImportMorphTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

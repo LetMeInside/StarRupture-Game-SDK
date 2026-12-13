@@ -29,7 +29,10 @@ void ABP_ShallowCornerStairs_C::GetBuildingMeshes(class UMeshComponent** MainBod
 
 	Params::BP_ShallowCornerStairs_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ShallowCornerStairs_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

@@ -30,7 +30,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP_Explod
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Exploder_Tier3_Ragdoll_DeathSequenceActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::OnDissolveProgressChanged(
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::OnReleasedToPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReleasedToPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "OnReleasedToPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::OnReuse(const struct FTran
 
 	Parms.Transform = std::move(Transform);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "OnReuse"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::OnTakenFromPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTakenFromPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "OnTakenFromPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -114,7 +132,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::TL_ColorFade__FinishedFunc
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_ColorFade__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "TL_ColorFade__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -126,7 +147,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::TL_ColorFade__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TL_ColorFade__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "TL_ColorFade__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -138,7 +162,10 @@ void ABP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_DeathSequenceActor_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

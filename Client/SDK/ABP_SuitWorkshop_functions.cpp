@@ -28,7 +28,10 @@ void UABP_SuitWorkshop_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_SuitWorkshop_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
@@ -43,7 +46,10 @@ void UABP_SuitWorkshop_C::AnimNotify_A_arm_laser_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_A_arm_laser_1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_A_arm_laser_1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -55,7 +61,10 @@ void UABP_SuitWorkshop_C::AnimNotify_A_arm_laser_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_A_arm_laser_2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_A_arm_laser_2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -67,7 +76,10 @@ void UABP_SuitWorkshop_C::AnimNotify_A_arm_laser_3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_A_arm_laser_3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_A_arm_laser_3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -79,7 +91,10 @@ void UABP_SuitWorkshop_C::AnimNotify_A_arm_laser_4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_A_arm_laser_4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_A_arm_laser_4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -91,7 +106,10 @@ void UABP_SuitWorkshop_C::AnimNotify_B_arm_laser_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_B_arm_laser_1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_B_arm_laser_1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -103,7 +121,10 @@ void UABP_SuitWorkshop_C::AnimNotify_B_arm_laser_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_B_arm_laser_2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_B_arm_laser_2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -115,7 +136,10 @@ void UABP_SuitWorkshop_C::AnimNotify_B_arm_laser_3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_B_arm_laser_3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_B_arm_laser_3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -127,7 +151,10 @@ void UABP_SuitWorkshop_C::AnimNotify_B_arm_laser_4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_B_arm_laser_4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_B_arm_laser_4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -139,7 +166,10 @@ void UABP_SuitWorkshop_C::AnimNotify_C_arm_laser_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_C_arm_laser_1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_C_arm_laser_1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -151,7 +181,10 @@ void UABP_SuitWorkshop_C::AnimNotify_C_arm_laser_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_C_arm_laser_2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_C_arm_laser_2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -163,7 +196,10 @@ void UABP_SuitWorkshop_C::AnimNotify_C_arm_laser_3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_C_arm_laser_3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_C_arm_laser_3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -175,7 +211,10 @@ void UABP_SuitWorkshop_C::AnimNotify_C_arm_laser_4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_C_arm_laser_4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_C_arm_laser_4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -187,7 +226,10 @@ void UABP_SuitWorkshop_C::AnimNotify_D_arm_laser_1()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_D_arm_laser_1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_D_arm_laser_1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -199,7 +241,10 @@ void UABP_SuitWorkshop_C::AnimNotify_D_arm_laser_2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_D_arm_laser_2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_D_arm_laser_2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -211,7 +256,10 @@ void UABP_SuitWorkshop_C::AnimNotify_D_arm_laser_3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_D_arm_laser_3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_D_arm_laser_3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -223,7 +271,10 @@ void UABP_SuitWorkshop_C::AnimNotify_D_arm_laser_4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_D_arm_laser_4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "AnimNotify_D_arm_laser_4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -235,7 +286,10 @@ void UABP_SuitWorkshop_C::BlueprintBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "BlueprintBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -247,7 +301,10 @@ void UABP_SuitWorkshop_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_SuitWo
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_SuitWorkshop_AnimGraphNode_BlendSpacePlayer_42EF01434F2AB123C96389A2D4555290", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_SuitWorkshop_AnimGraphNode_BlendSpacePlayer_42EF01434F2AB123C96389A2D4555290"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -265,7 +322,10 @@ void UABP_SuitWorkshop_C::ExecuteUbergraph_ABP_SuitWorkshop(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_SuitWorkshop_C", "ExecuteUbergraph_ABP_SuitWorkshop"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

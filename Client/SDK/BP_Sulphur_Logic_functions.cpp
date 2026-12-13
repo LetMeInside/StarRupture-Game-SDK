@@ -40,7 +40,10 @@ void ABP_Sulphur_Logic_C::BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_Co
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +67,10 @@ void ABP_Sulphur_Logic_C::BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_Co
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "BndEvt__BP_Ore_Sulphur_A_SulphurGasCollision_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +88,10 @@ void ABP_Sulphur_Logic_C::ExecuteUbergraph_BP_Sulphur_Logic(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "ExecuteUbergraph_BP_Sulphur_Logic"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +109,10 @@ void ABP_Sulphur_Logic_C::OnSulphurActivityChanged(bool bActive)
 
 	Parms.bActive = bActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "OnSulphurActivityChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -112,7 +124,10 @@ void ABP_Sulphur_Logic_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

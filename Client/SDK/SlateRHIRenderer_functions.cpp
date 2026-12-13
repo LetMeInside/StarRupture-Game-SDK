@@ -33,12 +33,15 @@ class USlateRHIPostBufferProcessor* USlateFXSubsystem::GetSlatePostProcessor(ESl
 
 	Parms.InPostBufferBit = InPostBufferBit;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SlateFXSubsystem", "GetSlatePostProcessor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -61,12 +64,15 @@ struct FSlatePostSettings USlateRHIRendererSettings::GetMutableSlatePostSetting(
 
 	Parms.InPostBufferBit = InPostBufferBit;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SlateRHIRendererSettings", "GetMutableSlatePostSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -89,12 +95,15 @@ const struct FSlatePostSettings USlateRHIRendererSettings::GetSlatePostSetting(E
 
 	Parms.InPostBufferBit = InPostBufferBit;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SlateRHIRendererSettings", "GetSlatePostSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

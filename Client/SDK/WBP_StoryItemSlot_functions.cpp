@@ -30,7 +30,10 @@ void UWBP_StoryItemSlot_C::ExecuteUbergraph_WBP_StoryItemSlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StoryItemSlot_C", "ExecuteUbergraph_WBP_StoryItemSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_StoryItemSlot_C::SetAmount(int32 InAmount)
 
 	Parms.InAmount = InAmount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StoryItemSlot_C", "SetAmount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

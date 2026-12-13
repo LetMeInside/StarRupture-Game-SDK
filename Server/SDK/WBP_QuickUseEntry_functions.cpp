@@ -30,7 +30,10 @@ void UWBP_QuickUseEntry_C::OnDataRefresh(int32 Index_OnDataRefresh)
 
 	Parms.Index_OnDataRefresh = Index_OnDataRefresh;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseEntry_C", "OnDataRefresh"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_QuickUseEntry_C::ExecuteUbergraph_WBP_QuickUseEntry(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseEntry_C", "ExecuteUbergraph_WBP_QuickUseEntry"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

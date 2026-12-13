@@ -30,7 +30,10 @@ void UWBP_WeaponWheel_Slot_C::ExecuteUbergraph_WBP_WeaponWheel_Slot(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponWheel_Slot_C", "ExecuteUbergraph_WBP_WeaponWheel_Slot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_WeaponWheel_Slot_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponWheel_Slot_C", "PreConstruct"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

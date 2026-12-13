@@ -24,7 +24,10 @@ void ABP_Refinery_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Refinery_C", "SetupSkeletalMesh"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_Refinery_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Refinery_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_Refinery_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Refinery_C", "OnItemCraftingComplete"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -66,7 +75,10 @@ void ABP_Refinery_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildingS
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Refinery_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void ABP_Refinery_C::ExecuteUbergraph_BP_Refinery(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Refinery_C", "ExecuteUbergraph_BP_Refinery"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -105,7 +120,10 @@ void ABP_Refinery_C::Get_Meshes(class USceneComponent* Static, class USceneCompo
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Refinery_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);

@@ -24,7 +24,10 @@ void UWBP_InventorySplitWindow_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -43,7 +46,10 @@ class UWidget* UWBP_InventorySplitWindow_C::DoCustomNavigation(EUINavigation Nav
 
 	Parms.Navigation_0 = Navigation_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "DoCustomNavigation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,7 +69,10 @@ void UWBP_InventorySplitWindow_C::ExecuteUbergraph_WBP_InventorySplitWindow(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "ExecuteUbergraph_WBP_InventorySplitWindow"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -81,7 +90,10 @@ void UWBP_InventorySplitWindow_C::SetupWidget(const class FText& ItemName)
 
 	Parms.ItemName = std::move(ItemName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "SetupWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -99,7 +111,10 @@ void UWBP_InventorySplitWindow_C::UpdateAmountText(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySplitWindow_C", "UpdateAmountText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -32,12 +32,15 @@ void UElRtBrushComponent::SetBrushPriority(int32 InBrushPriority)
 
 	Parms.InBrushPriority = InBrushPriority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "SetBrushPriority"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -55,12 +58,15 @@ int32 UElRtBrushComponent::GetBrushPriority() const
 
 	Params::ElRtBrushComponent_GetBrushPriority Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "GetBrushPriority"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -76,12 +82,15 @@ void UElRtBrushComponent::UpdateLandscape() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtBrushComponent", "UpdateLandscape");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtBrushComponent", "UpdateLandscape"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -101,12 +110,15 @@ void UElRtDataTransferComponent::ClientEndTransfer(const struct FIntPoint& Lands
 
 	Parms.LandscapeCompIdx = std::move(LandscapeCompIdx);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientEndTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -128,12 +140,15 @@ void UElRtDataTransferComponent::ClientNotifyOfAllTransfers(int32 TotalDataSize,
 	Parms.TotalDataSize = TotalDataSize;
 	Parms.TransferCount = TransferCount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientNotifyOfAllTransfers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -155,12 +170,15 @@ void UElRtDataTransferComponent::ClientStartTransfer(const struct FIntPoint& Lan
 	Parms.LandscapeCompIdx = std::move(LandscapeCompIdx);
 	Parms.WeightmapName = std::move(WeightmapName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientStartTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -180,12 +198,15 @@ void UElRtDataTransferComponent::ClientTransferDataChunk(const TArray<uint8>& Da
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ClientTransferDataChunk"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -199,12 +220,15 @@ void UElRtDataTransferComponent::ServerRequestData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtDataTransferComponent", "ServerRequestData");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerRequestData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -228,12 +252,15 @@ void UElRtDataTransferComponent::ServerTransferData(const struct FIntPoint& Land
 	Parms.WeightmapName = std::move(WeightmapName);
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerTransferData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -247,12 +274,15 @@ void UElRtDataTransferComponent::ServerTransferDataForAllStaticLayerComponents()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtDataTransferComponent", "ServerTransferDataForAllStaticLayerComponents");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "ServerTransferDataForAllStaticLayerComponents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -270,12 +300,15 @@ int32 UElRtDataTransferComponent::GetRemainingBytesToTransfer() const
 
 	Params::ElRtDataTransferComponent_GetRemainingBytesToTransfer Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetRemainingBytesToTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -295,12 +328,15 @@ int32 UElRtDataTransferComponent::GetRemainingTransferCount() const
 
 	Params::ElRtDataTransferComponent_GetRemainingTransferCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetRemainingTransferCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -320,12 +356,15 @@ int32 UElRtDataTransferComponent::GetTotalBytesToTransfer() const
 
 	Params::ElRtDataTransferComponent_GetTotalBytesToTransfer Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTotalBytesToTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -345,12 +384,15 @@ int32 UElRtDataTransferComponent::GetTotalTransferCount() const
 
 	Params::ElRtDataTransferComponent_GetTotalTransferCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTotalTransferCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -370,12 +412,15 @@ float UElRtDataTransferComponent::GetTransferProgress() const
 
 	Params::ElRtDataTransferComponent_GetTransferProgress Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "GetTransferProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -395,12 +440,15 @@ bool UElRtDataTransferComponent::IsTransferInProgress() const
 
 	Params::ElRtDataTransferComponent_IsTransferInProgress Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtDataTransferComponent", "IsTransferInProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -416,12 +464,15 @@ void UElRtTextureStampBrushComponent::NotifySplineChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtTextureStampBrushComponent", "NotifySplineChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtTextureStampBrushComponent", "NotifySplineChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -441,12 +492,15 @@ void UElRtTextureStampBrushComponent::SetBrushLandscape(TSoftObjectPtr<class ALa
 
 	Parms.InLandscape = InLandscape;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtTextureStampBrushComponent", "SetBrushLandscape"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -466,12 +520,15 @@ void UElRtWorldSubsystem::QueueRender(const struct FBox2D& InWorldUpdateBounds)
 
 	Parms.InWorldUpdateBounds = std::move(InWorldUpdateBounds);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "QueueRender"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -491,12 +548,15 @@ void UElRtWorldSubsystem::SetDefaultLandscape(class ALandscape* InLandscape)
 
 	Parms.InLandscape = InLandscape;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "SetDefaultLandscape"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -514,12 +574,15 @@ class ALandscape* UElRtWorldSubsystem::GetDefaultLandscape() const
 
 	Params::ElRtWorldSubsystem_GetDefaultLandscape Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtWorldSubsystem", "GetDefaultLandscape"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

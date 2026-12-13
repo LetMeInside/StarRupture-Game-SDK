@@ -30,7 +30,10 @@ void UWBP_DentLine_C::SetSize(double InSize)
 
 	Parms.InSize = InSize;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DentLine_C", "SetSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_DentLine_C::SetCurrentColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DentLine_C", "SetCurrentColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void UWBP_DentLine_C::OnPaint(struct FPaintContext& Context_OnPaint) const
 
 	Parms.Context_OnPaint = std::move(Context_OnPaint);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DentLine_C", "OnPaint"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	Context_OnPaint = std::move(Parms.Context_OnPaint);
 }

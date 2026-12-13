@@ -33,7 +33,10 @@ bool UBTDecorator_IsMoving_C::PerformConditionCheckAI(class AAIController* Owner
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_IsMoving_C", "PerformConditionCheckAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

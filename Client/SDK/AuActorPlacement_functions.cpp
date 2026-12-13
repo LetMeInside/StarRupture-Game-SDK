@@ -30,12 +30,15 @@ class AActor* UAuActorPlacementData::GetActorDefaultObject() const
 
 	Params::AuActorPlacementData_GetActorDefaultObject Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementData", "GetActorDefaultObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -55,12 +58,15 @@ class FName UAuActorPlacementData::GetBuildingUniqueName() const
 
 	Params::AuActorPlacementData_GetBuildingUniqueName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementData", "GetBuildingUniqueName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -83,12 +89,15 @@ const class UAuActorPlacementData* UAuActorPlacementFunctionLibrary::GetPayloadP
 
 	Parms.InHandle = std::move(InHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "GetPayloadPlacementData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -111,12 +120,15 @@ struct FAuAPSplineActorPayloadData UAuActorPlacementFunctionLibrary::GetSplineAc
 
 	Parms.InHandle = std::move(InHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "GetSplineActorData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -139,12 +151,15 @@ struct FAuAPPayloadDataHandle UAuActorPlacementFunctionLibrary::MakePayloadHandl
 
 	Parms.InPlacementData = InPlacementData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "MakePayloadHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -173,12 +188,15 @@ struct FAuAPPayloadDataHandle UAuActorPlacementFunctionLibrary::MakeSplineActorD
 	Parms.StartActor = std::move(StartActor);
 	Parms.EndActor = std::move(EndActor);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "MakeSplineActorData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -202,12 +220,15 @@ void UAuActorPlacementFunctionLibrary::SetSplineActorData(const struct FAuAPPayl
 	Parms.InHandle = std::move(InHandle);
 	Parms.InSpline = InSpline;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementFunctionLibrary", "SetSplineActorData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -227,12 +248,15 @@ void UAuActorPlacementSocketsComponent::SetAllSocketsActive(bool bActive)
 
 	Parms.bActive = bActive;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorPlacementSocketsComponent", "SetAllSocketsActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -246,12 +270,15 @@ void AAuAPSimpleMassSpawner::DoSpawning()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAPSimpleMassSpawner", "DoSpawning");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "DoSpawning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -265,12 +292,15 @@ void AAuAPSimpleMassSpawner::ForceEditorUpdateMeshes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAPSimpleMassSpawner", "ForceEditorUpdateMeshes");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "ForceEditorUpdateMeshes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -284,12 +314,15 @@ void AAuAPSimpleMassSpawner::ResetGuid()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAPSimpleMassSpawner", "ResetGuid");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAPSimpleMassSpawner", "ResetGuid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -301,7 +334,10 @@ void AAuEvaporatingWaterActor::BP_OnPostBecameInsignificant()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPostBecameInsignificant", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuEvaporatingWaterActor", "BP_OnPostBecameInsignificant"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -313,7 +349,10 @@ void AAuEvaporatingWaterActor::BP_OnPostBecameSignificant()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnPostBecameSignificant", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuEvaporatingWaterActor", "BP_OnPostBecameSignificant"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

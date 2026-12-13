@@ -30,7 +30,10 @@ void ABP_CoolerPassive_C::OnSocketDisconnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnSocketDisconnected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_CoolerPassive_C::OnSocketConnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnSocketConnected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_CoolerPassive_C::OnHeaterCoolerStateChanged(ECrMassHeaterCoolerState St
 
 	Parms.State_OnHeaterCoolerStateChanged = State_OnHeaterCoolerStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnHeaterCoolerStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_CoolerPassive_C::OnHeaterCoolerConnectionsChanged(const TArray<class FN
 
 	Parms.ConnectedSockets_OnHeaterCoolerConnectionsChanged = std::move(ConnectedSockets_OnHeaterCoolerConnectionsChanged);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "OnHeaterCoolerConnectionsChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +114,10 @@ void ABP_CoolerPassive_C::ExecuteUbergraph_BP_CoolerPassive(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerPassive_C", "ExecuteUbergraph_BP_CoolerPassive"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

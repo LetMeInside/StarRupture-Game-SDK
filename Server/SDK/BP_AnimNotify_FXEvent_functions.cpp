@@ -35,7 +35,10 @@ bool UBP_AnimNotify_FXEvent_C::Received_Notify(class USkeletalMeshComponent* Mes
 	Parms.Animation_Received_Notify = Animation_Received_Notify;
 	Parms.EventReference_Received_Notify = std::move(EventReference_Received_Notify);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_FXEvent_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

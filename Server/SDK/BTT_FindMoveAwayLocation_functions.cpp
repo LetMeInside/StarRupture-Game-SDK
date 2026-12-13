@@ -32,7 +32,10 @@ void UBTT_FindMoveAwayLocation_C::ReceiveExecuteAI(class AAIController* OwnerCon
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_FindMoveAwayLocation_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTT_FindMoveAwayLocation_C::ExecuteUbergraph_BTT_FindMoveAwayLocation(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_FindMoveAwayLocation_C", "ExecuteUbergraph_BTT_FindMoveAwayLocation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

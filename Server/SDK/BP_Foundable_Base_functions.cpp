@@ -30,7 +30,10 @@ void ABP_Foundable_Base_C::ExecuteUbergraph_BP_Foundable_Base(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "ExecuteUbergraph_BP_Foundable_Base"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ bool ABP_Foundable_Base_C::OnStorageEmptied()
 
 	Params::BP_Foundable_Base_C_OnStorageEmptied Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "OnStorageEmptied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -60,7 +66,10 @@ void ABP_Foundable_Base_C::PlayEmptiedSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEmptiedSound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "PlayEmptiedSound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_Foundable_Base_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_Foundable_Base_C::UpdateFoundableVisibilityForStorageState(bool BeginPl
 
 	Parms.BeginPlay = BeginPlay;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "UpdateFoundableVisibilityForStorageState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void ABP_Foundable_Base_C::UpdateMaterialsForStorageState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateMaterialsForStorageState", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Base_C", "UpdateMaterialsForStorageState"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

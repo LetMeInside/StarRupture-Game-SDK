@@ -24,7 +24,10 @@ void UWBP_MenuPopupSave_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_MenuPopupSave_C::ExecuteUbergraph_WBP_MenuPopupSave(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "ExecuteUbergraph_WBP_MenuPopupSave"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -63,7 +69,10 @@ struct FEventReply UWBP_MenuPopupSave_C::OnMouseButtonDown_0(const struct FGeome
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "OnMouseButtonDown_0"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -83,7 +92,10 @@ void UWBP_MenuPopupSave_C::SetColors(const struct FLinearColor& Orange)
 
 	Parms.Orange = std::move(Orange);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -101,7 +113,10 @@ void UWBP_MenuPopupSave_C::SetSaveImage(ECrSlotIconType IconType)
 
 	Parms.IconType = IconType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupSave_C", "SetSaveImage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

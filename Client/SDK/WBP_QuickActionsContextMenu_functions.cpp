@@ -31,7 +31,10 @@ class UCrUW_ActionButton* UWBP_QuickActionsContextMenu_C::AddAction(ECrUIInputAc
 
 	Parms.InAction = InAction;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "AddAction"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -45,7 +48,10 @@ void UWBP_QuickActionsContextMenu_C::ClearMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearMenu", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "ClearMenu"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -57,7 +63,10 @@ void UWBP_QuickActionsContextMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -75,7 +84,10 @@ void UWBP_QuickActionsContextMenu_C::ExecuteUbergraph_WBP_QuickActionsContextMen
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "ExecuteUbergraph_WBP_QuickActionsContextMenu"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -93,7 +105,10 @@ void UWBP_QuickActionsContextMenu_C::SetUsableWidget(bool InUsable)
 
 	Parms.InUsable = InUsable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickActionsContextMenu_C", "SetUsableWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

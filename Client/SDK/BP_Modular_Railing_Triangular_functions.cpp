@@ -29,7 +29,10 @@ void ABP_Modular_Railing_Triangular_C::GetBuildingMeshes(class UMeshComponent** 
 
 	Params::BP_Modular_Railing_Triangular_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Railing_Triangular_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;
@@ -55,7 +58,10 @@ void ABP_Modular_Railing_Triangular_C::GetBuildingProgressMeshes(float BuildingP
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Railing_Triangular_C", "GetBuildingProgressMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutMeshesToHide != nullptr)
 		*OutMeshesToHide = std::move(Parms.OutMeshesToHide);

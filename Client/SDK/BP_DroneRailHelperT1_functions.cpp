@@ -24,7 +24,10 @@ void ABP_DroneRailHelperT1_C::BP_OnCollisionHitsChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCollisionHitsChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "BP_OnCollisionHitsChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_DroneRailHelperT1_C::ExecuteUbergraph_BP_DroneRailHelperT1(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "ExecuteUbergraph_BP_DroneRailHelperT1"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_DroneRailHelperT1_C::OnConfirmedPoint(const struct FAuAPConfirmPointDat
 
 	Parms.NewPoint = std::move(NewPoint);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "OnConfirmedPoint"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_DroneRailHelperT1_C::OnSetReplacingExistingActor(bool bSet)
 
 	Parms.bSet = bSet;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "OnSetReplacingExistingActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_DroneRailHelperT1_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void ABP_DroneRailHelperT1_C::SetMeshColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -136,7 +154,10 @@ void ABP_DroneRailHelperT1_C::SetSplineSegment(class USplineMeshComponent* Splin
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "SetSplineSegment"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -148,7 +169,10 @@ void ABP_DroneRailHelperT1_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailHelperT1_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

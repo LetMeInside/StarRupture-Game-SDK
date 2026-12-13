@@ -33,7 +33,10 @@ void UApplyScaleToBounds_C::ExecuteWithContext(struct FPCGContext& InContext_Exe
 	Parms.InContext_ExecuteWithContext = std::move(InContext_ExecuteWithContext);
 	Parms.Input_ExecuteWithContext = std::move(Input_ExecuteWithContext);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ApplyScaleToBounds_C", "ExecuteWithContext"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	InContext_ExecuteWithContext = std::move(Parms.InContext_ExecuteWithContext);
 
@@ -66,7 +69,10 @@ bool UApplyScaleToBounds_C::PointLoopBody(const struct FPCGContext& InContext_Po
 	Parms.OutMetadata_PointLoopBody = OutMetadata_PointLoopBody;
 	Parms.Iteration_PointLoopBody = Iteration_PointLoopBody;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ApplyScaleToBounds_C", "PointLoopBody"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutPoint_PointLoopBody != nullptr)
 		*OutPoint_PointLoopBody = std::move(Parms.OutPoint_PointLoopBody);
@@ -87,7 +93,10 @@ class FName UApplyScaleToBounds_C::NodeTitleOverride() const
 
 	Params::ApplyScaleToBounds_C_NodeTitleOverride Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ApplyScaleToBounds_C", "NodeTitleOverride"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -105,7 +114,10 @@ struct FLinearColor UApplyScaleToBounds_C::NodeColorOverride() const
 
 	Params::ApplyScaleToBounds_C_NodeColorOverride Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ApplyScaleToBounds_C", "NodeColorOverride"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

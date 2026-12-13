@@ -26,12 +26,15 @@ void UElRtSplineStaticMeshComponent::MoveToSplineTransform()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ElRtSplineStaticMeshComponent", "MoveToSplineTransform");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "MoveToSplineTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -51,12 +54,15 @@ void UElRtSplineStaticMeshComponent::SetMeshMaterials(const TArray<class UMateri
 
 	Parms.InMaterials = std::move(InMaterials);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "SetMeshMaterials"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -76,12 +82,15 @@ void UElRtSplineStaticMeshComponent::SetSplineComponent(const class USplineCompo
 
 	Parms.InSplineComponent = InSplineComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "SetSplineComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -103,12 +112,15 @@ void UElRtSplineStaticMeshComponent::UpdateSplineMesh(const bool bFastBuild, con
 	Parms.bFastBuild = bFastBuild;
 	Parms.bWaitUntilWorldInitializes = bWaitUntilWorldInitializes;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ElRtSplineStaticMeshComponent", "UpdateSplineMesh"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

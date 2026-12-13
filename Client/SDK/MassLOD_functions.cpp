@@ -34,12 +34,15 @@ void UMassLODSubsystem::OnPlayerControllerEndPlay(class AActor* Actor, EEndPlayR
 	Parms.Actor = Actor;
 	Parms.EndPlayReason = EndPlayReason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassLODSubsystem", "OnPlayerControllerEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

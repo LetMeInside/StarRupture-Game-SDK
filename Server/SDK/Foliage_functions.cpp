@@ -37,12 +37,15 @@ int32 UFoliageStatistics::FoliageOverlappingBoxCount(class UObject* WorldContext
 	Parms.StaticMesh = StaticMesh;
 	Parms.Box = std::move(Box);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingBoxCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -69,12 +72,15 @@ void UFoliageStatistics::FoliageOverlappingBoxTransforms(class UObject* WorldCon
 	Parms.StaticMesh = StaticMesh;
 	Parms.Box = std::move(Box);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingBoxTransforms"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTransforms != nullptr)
 		*OutTransforms = std::move(Parms.OutTransforms);
@@ -104,12 +110,15 @@ int32 UFoliageStatistics::FoliageOverlappingSphereCount(class UObject* WorldCont
 	Parms.CenterPosition = std::move(CenterPosition);
 	Parms.Radius = Radius;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "FoliageStatistics", "FoliageOverlappingSphereCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -141,12 +150,15 @@ void AInteractiveFoliageActor::CapsuleTouched(class UPrimitiveComponent* Overlap
 	Parms.bFromSweep = bFromSweep;
 	Parms.OverlapInfo = std::move(OverlapInfo);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InteractiveFoliageActor", "CapsuleTouched"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -166,12 +178,15 @@ void UProceduralFoliageSpawner::Simulate(int32 NumSteps)
 
 	Parms.NumSteps = NumSteps;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ProceduralFoliageSpawner", "Simulate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

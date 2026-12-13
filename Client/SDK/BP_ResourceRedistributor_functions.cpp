@@ -30,7 +30,10 @@ void ABP_ResourceRedistributor_C::ExecuteUbergraph_BP_ResourceRedistributor(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "ExecuteUbergraph_BP_ResourceRedistributor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void ABP_ResourceRedistributor_C::GetMaterialInstance(class UMaterialInstanceDyn
 
 	Params::BP_ResourceRedistributor_C_GetMaterialInstance Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "GetMaterialInstance"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MaterialInstance != nullptr)
 		*MaterialInstance = Parms.MaterialInstance;
@@ -65,7 +71,10 @@ void ABP_ResourceRedistributor_C::GetMaterialInstanceIcon(class UMaterialInstanc
 
 	Params::BP_ResourceRedistributor_C_GetMaterialInstanceIcon Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "GetMaterialInstanceIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MaterialInstance != nullptr)
 		*MaterialInstance = Parms.MaterialInstance;
@@ -86,7 +95,10 @@ void ABP_ResourceRedistributor_C::UpdateFilter(const class UAuItemDataBase* Item
 
 	Parms.ItemFilter = ItemFilter;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "UpdateFilter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -106,7 +118,10 @@ void ABP_ResourceRedistributor_C::UpdateItemCount(int32 Count, int32 MaxCount)
 	Parms.Count = Count;
 	Parms.MaxCount = MaxCount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResourceRedistributor_C", "UpdateItemCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

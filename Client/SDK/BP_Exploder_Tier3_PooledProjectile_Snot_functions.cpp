@@ -40,7 +40,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::BndEvt__BP_RangedTier2_PooledPr
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_2_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +67,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::BndEvt__BP_RangedTier2_PooledPr
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "BndEvt__BP_RangedTier2_PooledProjectile_Snot_SphereComponent_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -76,7 +82,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::DestroyDecal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DestroyDecal", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "DestroyDecal"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -94,7 +103,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::ExecuteUbergraph_BP_Exploder_Ti
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectile_Snot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -106,7 +118,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::OnProjectileActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileActivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "OnProjectileActivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -118,7 +133,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::OnProjectileDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileDeactivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "OnProjectileDeactivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -136,7 +154,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::OnProjectileShot(const struct F
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "OnProjectileShot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -148,7 +169,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -160,7 +184,10 @@ void ABP_Exploder_Tier3_PooledProjectile_Snot_C::SpawnDecal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SpawnDecal", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "SpawnDecal"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -176,7 +203,10 @@ bool ABP_Exploder_Tier3_PooledProjectile_Snot_C::CanReturnToPool() const
 
 	Params::BP_Exploder_Tier3_PooledProjectile_Snot_C_CanReturnToPool Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "CanReturnToPool"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -194,7 +224,10 @@ bool ABP_Exploder_Tier3_PooledProjectile_Snot_C::CanReturnToPoolAfterHit() const
 
 	Params::BP_Exploder_Tier3_PooledProjectile_Snot_C_CanReturnToPoolAfterHit Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "CanReturnToPoolAfterHit"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -212,7 +245,10 @@ bool ABP_Exploder_Tier3_PooledProjectile_Snot_C::ShouldForceReturnToPool() const
 
 	Params::BP_Exploder_Tier3_PooledProjectile_Snot_C_ShouldForceReturnToPool Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectile_Snot_C", "ShouldForceReturnToPool"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

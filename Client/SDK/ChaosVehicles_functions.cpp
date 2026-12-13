@@ -32,12 +32,15 @@ void UChaosVehicleMovementComponent::DecreaseThrottleInput(float ThrottleDelta)
 
 	Parms.ThrottleDelta = ThrottleDelta;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "DecreaseThrottleInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -57,12 +60,15 @@ void UChaosVehicleMovementComponent::EnableSelfRighting(bool InState)
 
 	Parms.InState = InState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "EnableSelfRighting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -80,12 +86,15 @@ float UChaosVehicleMovementComponent::GetBrakeInput()
 
 	Params::ChaosVehicleMovementComponent_GetBrakeInput Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetBrakeInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -105,12 +114,15 @@ float UChaosVehicleMovementComponent::GetSteeringInput()
 
 	Params::ChaosVehicleMovementComponent_GetSteeringInput Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetSteeringInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -130,12 +142,15 @@ float UChaosVehicleMovementComponent::GetThrottleInput()
 
 	Params::ChaosVehicleMovementComponent_GetThrottleInput Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetThrottleInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -157,12 +172,15 @@ void UChaosVehicleMovementComponent::IncreaseThrottleInput(float ThrottleDelta)
 
 	Parms.ThrottleDelta = ThrottleDelta;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "IncreaseThrottleInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -176,12 +194,15 @@ void UChaosVehicleMovementComponent::ResetVehicle()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ChaosVehicleMovementComponent", "ResetVehicle");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "ResetVehicle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -215,12 +236,15 @@ void UChaosVehicleMovementComponent::ServerUpdateState(float InSteeringInput, fl
 	Parms.InPitchInput = InPitchInput;
 	Parms.InYawInput = InYawInput;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "ServerUpdateState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -240,12 +264,15 @@ void UChaosVehicleMovementComponent::SetBrakeInput(float Brake)
 
 	Parms.Brake = Brake;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetBrakeInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -265,12 +292,15 @@ void UChaosVehicleMovementComponent::SetChangeDownInput(bool bNewGearDown)
 
 	Parms.bNewGearDown = bNewGearDown;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetChangeDownInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -290,12 +320,15 @@ void UChaosVehicleMovementComponent::SetChangeUpInput(bool bNewGearUp)
 
 	Parms.bNewGearUp = bNewGearUp;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetChangeUpInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -315,12 +348,15 @@ void UChaosVehicleMovementComponent::SetHandbrakeInput(bool bNewHandbrake)
 
 	Parms.bNewHandbrake = bNewHandbrake;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetHandbrakeInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -340,12 +376,15 @@ void UChaosVehicleMovementComponent::SetParked(bool bParked)
 
 	Parms.bParked = bParked;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetParked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -365,12 +404,15 @@ void UChaosVehicleMovementComponent::SetPitchInput(float Pitch)
 
 	Parms.Pitch = Pitch;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetPitchInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -390,12 +432,15 @@ void UChaosVehicleMovementComponent::SetRequiresControllerForInputs(bool bRequir
 
 	Parms.bRequiresController = bRequiresController;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetRequiresControllerForInputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -415,12 +460,15 @@ void UChaosVehicleMovementComponent::SetRollInput(float Roll)
 
 	Parms.Roll = Roll;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetRollInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -440,12 +488,15 @@ void UChaosVehicleMovementComponent::SetSleeping(bool bEnableSleep)
 
 	Parms.bEnableSleep = bEnableSleep;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetSleeping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -465,12 +516,15 @@ void UChaosVehicleMovementComponent::SetSteeringInput(float Steering)
 
 	Parms.Steering = Steering;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetSteeringInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -492,12 +546,15 @@ void UChaosVehicleMovementComponent::SetTargetGear(int32 GearNum, bool bImmediat
 	Parms.GearNum = GearNum;
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetTargetGear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -517,12 +574,15 @@ void UChaosVehicleMovementComponent::SetThrottleInput(float Throttle)
 
 	Parms.Throttle = Throttle;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetThrottleInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -542,12 +602,15 @@ void UChaosVehicleMovementComponent::SetUseAutomaticGears(bool bUseAuto)
 
 	Parms.bUseAuto = bUseAuto;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetUseAutomaticGears"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -567,12 +630,15 @@ void UChaosVehicleMovementComponent::SetYawInput(float Yaw)
 
 	Parms.Yaw = Yaw;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "SetYawInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -590,12 +656,15 @@ int32 UChaosVehicleMovementComponent::GetCurrentGear() const
 
 	Params::ChaosVehicleMovementComponent_GetCurrentGear Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetCurrentGear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -615,12 +684,15 @@ float UChaosVehicleMovementComponent::GetForwardSpeed() const
 
 	Params::ChaosVehicleMovementComponent_GetForwardSpeed Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetForwardSpeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -640,12 +712,15 @@ float UChaosVehicleMovementComponent::GetForwardSpeedMPH() const
 
 	Params::ChaosVehicleMovementComponent_GetForwardSpeedMPH Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetForwardSpeedMPH"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -665,12 +740,15 @@ bool UChaosVehicleMovementComponent::GetHandbrakeInput() const
 
 	Params::ChaosVehicleMovementComponent_GetHandbrakeInput Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetHandbrakeInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -690,12 +768,15 @@ int32 UChaosVehicleMovementComponent::GetTargetGear() const
 
 	Params::ChaosVehicleMovementComponent_GetTargetGear Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetTargetGear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -715,12 +796,15 @@ bool UChaosVehicleMovementComponent::GetUseAutoGears() const
 
 	Params::ChaosVehicleMovementComponent_GetUseAutoGears Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "GetUseAutoGears"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -740,12 +824,15 @@ bool UChaosVehicleMovementComponent::IsParked() const
 
 	Params::ChaosVehicleMovementComponent_IsParked Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleMovementComponent", "IsParked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -765,12 +852,15 @@ EAxleType UChaosVehicleWheel::GetAxleType()
 
 	Params::ChaosVehicleWheel_GetAxleType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetAxleType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -790,12 +880,15 @@ float UChaosVehicleWheel::GetRotationAngle() const
 
 	Params::ChaosVehicleWheel_GetRotationAngle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetRotationAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -815,12 +908,15 @@ float UChaosVehicleWheel::GetRotationAngularVelocity() const
 
 	Params::ChaosVehicleWheel_GetRotationAngularVelocity Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetRotationAngularVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -840,12 +936,15 @@ float UChaosVehicleWheel::GetSteerAngle() const
 
 	Params::ChaosVehicleWheel_GetSteerAngle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSteerAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -865,12 +964,15 @@ struct FVector UChaosVehicleWheel::GetSuspensionAxis() const
 
 	Params::ChaosVehicleWheel_GetSuspensionAxis Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSuspensionAxis"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -890,12 +992,15 @@ float UChaosVehicleWheel::GetSuspensionOffset() const
 
 	Params::ChaosVehicleWheel_GetSuspensionOffset Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetSuspensionOffset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -915,12 +1020,15 @@ float UChaosVehicleWheel::GetWheelAngularVelocity() const
 
 	Params::ChaosVehicleWheel_GetWheelAngularVelocity Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetWheelAngularVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -940,12 +1048,15 @@ float UChaosVehicleWheel::GetWheelRadius() const
 
 	Params::ChaosVehicleWheel_GetWheelRadius Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "GetWheelRadius"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -965,12 +1076,15 @@ bool UChaosVehicleWheel::IsInAir() const
 
 	Params::ChaosVehicleWheel_IsInAir Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVehicleWheel", "IsInAir"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -998,12 +1112,15 @@ void UChaosWheeledVehicleMovementComponent::BreakWheeledSnapshot(const struct FW
 
 	Parms.Snapshot = std::move(Snapshot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheeledSnapshot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Transform != nullptr)
 		*Transform = std::move(Parms.Transform);
@@ -1046,12 +1163,15 @@ void UChaosWheeledVehicleMovementComponent::BreakWheelSnapshot(const struct FWhe
 
 	Parms.Snapshot = std::move(Snapshot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheelSnapshot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SuspensionOffset != nullptr)
 		*SuspensionOffset = Parms.SuspensionOffset;
@@ -1100,12 +1220,15 @@ void UChaosWheeledVehicleMovementComponent::BreakWheelStatus(const struct FWheel
 
 	Parms.Status = std::move(Status);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "BreakWheelStatus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bInContact != nullptr)
 		*bInContact = Parms.bInContact;
@@ -1178,12 +1301,15 @@ struct FWheeledSnaphotData UChaosWheeledVehicleMovementComponent::MakeWheeledSna
 	Parms.EngineRPM = EngineRPM;
 	Parms.WheelSnapshots = std::move(WheelSnapshots);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheeledSnapshot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1214,12 +1340,15 @@ struct FWheelSnapshot UChaosWheeledVehicleMovementComponent::MakeWheelSnapshot(f
 	Parms.WheelRadius = WheelRadius;
 	Parms.WheelAngularVelocity = WheelAngularVelocity;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheelSnapshot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1266,12 +1395,15 @@ struct FWheelStatus UChaosWheeledVehicleMovementComponent::MakeWheelStatus(bool 
 	Parms.BrakeTorque = BrakeTorque;
 	Parms.bABSActivated = bABSActivated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "MakeWheelStatus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ContactPoint != nullptr)
 		*ContactPoint = std::move(Parms.ContactPoint);
@@ -1299,12 +1431,15 @@ void UChaosWheeledVehicleMovementComponent::EnableMechanicalSim(bool InState)
 
 	Parms.InState = InState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableMechanicalSim"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1324,12 +1459,15 @@ void UChaosWheeledVehicleMovementComponent::EnableSuspension(bool InState)
 
 	Parms.InState = InState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableSuspension"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1349,12 +1487,15 @@ void UChaosWheeledVehicleMovementComponent::EnableWheelFriction(bool InState)
 
 	Parms.InState = InState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "EnableWheelFriction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1376,12 +1517,15 @@ void UChaosWheeledVehicleMovementComponent::SetABSEnabled(int32 WheelIndex, bool
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetABSEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1403,12 +1547,15 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedByBrake(int32 WheelIndex,
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByBrake"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1430,12 +1577,15 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedByEngine(int32 WheelIndex
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByEngine"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1457,12 +1607,15 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedByHandbrake(int32 WheelIn
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedByHandbrake"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1484,12 +1637,15 @@ void UChaosWheeledVehicleMovementComponent::SetAffectedBySteering(int32 WheelInd
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetAffectedBySteering"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1511,12 +1667,15 @@ void UChaosWheeledVehicleMovementComponent::SetBrakeTorque(float BrakeTorque, in
 	Parms.BrakeTorque = BrakeTorque;
 	Parms.WheelIndex = WheelIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetBrakeTorque"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1536,12 +1695,15 @@ void UChaosWheeledVehicleMovementComponent::SetDifferentialFrontRearSplit(float 
 
 	Parms.FrontRearSlpit = FrontRearSlpit;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDifferentialFrontRearSplit"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1561,12 +1723,15 @@ void UChaosWheeledVehicleMovementComponent::SetDownforceCoefficient(float Downfo
 
 	Parms.DownforceCoeff = DownforceCoeff;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDownforceCoefficient"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1586,12 +1751,15 @@ void UChaosWheeledVehicleMovementComponent::SetDragCoefficient(float DragCoeff)
 
 	Parms.DragCoeff = DragCoeff;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDragCoefficient"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1613,12 +1781,15 @@ void UChaosWheeledVehicleMovementComponent::SetDriveTorque(float DriveTorque, in
 	Parms.DriveTorque = DriveTorque;
 	Parms.WheelIndex = WheelIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetDriveTorque"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1638,12 +1809,15 @@ void UChaosWheeledVehicleMovementComponent::SetMaxEngineTorque(float Torque)
 
 	Parms.Torque = Torque;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetMaxEngineTorque"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1663,12 +1837,15 @@ void UChaosWheeledVehicleMovementComponent::SetSnapshot(const struct FWheeledSna
 
 	Parms.SnapshotIn = std::move(SnapshotIn);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetSnapshot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1698,12 +1875,15 @@ void UChaosWheeledVehicleMovementComponent::SetSuspensionParams(float Rate, floa
 	Parms.MaxDrop = MaxDrop;
 	Parms.WheelIndex = WheelIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetSuspensionParams"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1725,12 +1905,15 @@ void UChaosWheeledVehicleMovementComponent::SetTorqueCombineMethod(ETorqueCombin
 	Parms.InCombineMethod = InCombineMethod;
 	Parms.WheelIndex = WheelIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetTorqueCombineMethod"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1752,12 +1935,15 @@ void UChaosWheeledVehicleMovementComponent::SetTractionControlEnabled(int32 Whee
 	Parms.WheelIndex = WheelIndex;
 	Parms.Enabled = Enabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetTractionControlEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1779,12 +1965,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelClass(int32 WheelIndex, TSub
 	Parms.WheelIndex = WheelIndex;
 	Parms.InWheelClass = InWheelClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1806,12 +1995,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelFrictionMultiplier(int32 Whe
 	Parms.WheelIndex = WheelIndex;
 	Parms.Friction = Friction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelFrictionMultiplier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1833,12 +2025,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelHandbrakeTorque(int32 WheelI
 	Parms.WheelIndex = WheelIndex;
 	Parms.Torque = Torque;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelHandbrakeTorque"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1860,12 +2055,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelMaxBrakeTorque(int32 WheelIn
 	Parms.WheelIndex = WheelIndex;
 	Parms.Torque = Torque;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelMaxBrakeTorque"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1887,12 +2085,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelMaxSteerAngle(int32 WheelInd
 	Parms.WheelIndex = WheelIndex;
 	Parms.AngleDegrees = AngleDegrees;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelMaxSteerAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1914,12 +2115,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelRadius(int32 WheelIndex, flo
 	Parms.WheelIndex = WheelIndex;
 	Parms.Radius = Radius;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelRadius"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1941,12 +2145,15 @@ void UChaosWheeledVehicleMovementComponent::SetWheelSlipGraphMultiplier(int32 Wh
 	Parms.WheelIndex = WheelIndex;
 	Parms.Multiplier = Multiplier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "SetWheelSlipGraphMultiplier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1964,12 +2171,15 @@ float UChaosWheeledVehicleMovementComponent::GetEngineMaxRotationSpeed() const
 
 	Params::ChaosWheeledVehicleMovementComponent_GetEngineMaxRotationSpeed Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetEngineMaxRotationSpeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1989,12 +2199,15 @@ float UChaosWheeledVehicleMovementComponent::GetEngineRotationSpeed() const
 
 	Params::ChaosWheeledVehicleMovementComponent_GetEngineRotationSpeed Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetEngineRotationSpeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2014,12 +2227,15 @@ int32 UChaosWheeledVehicleMovementComponent::GetNumWheels() const
 
 	Params::ChaosWheeledVehicleMovementComponent_GetNumWheels Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetNumWheels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2039,12 +2255,15 @@ struct FWheeledSnaphotData UChaosWheeledVehicleMovementComponent::GetSnapshot() 
 
 	Params::ChaosWheeledVehicleMovementComponent_GetSnapshot Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetSnapshot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2067,12 +2286,15 @@ const struct FWheelStatus UChaosWheeledVehicleMovementComponent::GetWheelState(i
 
 	Parms.WheelIndex = WheelIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosWheeledVehicleMovementComponent", "GetWheelState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2092,12 +2314,15 @@ class AWheeledVehiclePawn* UVehicleAnimationInstance::GetVehicle()
 
 	Params::VehicleAnimationInstance_GetVehicle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "VehicleAnimationInstance", "GetVehicle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

@@ -34,7 +34,10 @@ void UBP_W_FunctionLibrary_C::AttachMeshesToBonesByName(class USceneComponent* S
 	Parms.Array = std::move(Array);
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "AttachMeshesToBonesByName"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	Array = std::move(Parms.Array);
 }
@@ -56,7 +59,10 @@ void UBP_W_FunctionLibrary_C::HideBox(class USkeletalMeshComponent* SkeletalMesh
 	Parms.SkeletalMesh = SkeletalMesh;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "HideBox"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -79,7 +85,10 @@ void UBP_W_FunctionLibrary_C::Get_Meshes(class USceneComponent* Parent_A, class 
 	Parms.Parent_B = Parent_B;
 	Parms.__WorldContext = __WorldContext;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_W_FunctionLibrary_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (TabMeshes != nullptr)
 		*TabMeshes = std::move(Parms.TabMeshes);

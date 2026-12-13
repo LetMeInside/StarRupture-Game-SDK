@@ -24,7 +24,10 @@ void ABP_ResearchLab_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ResearchLab_C", "SetupSkeletalMesh"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_ResearchLab_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildi
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResearchLab_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -63,7 +69,10 @@ void ABP_ResearchLab_C::Get_Meshes(class USceneComponent* Static, class USceneCo
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResearchLab_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);
@@ -84,7 +93,10 @@ void ABP_ResearchLab_C::ExecuteUbergraph_BP_ResearchLab(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ResearchLab_C", "ExecuteUbergraph_BP_ResearchLab"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -24,7 +24,10 @@ void ABP_Modular_BasePlatform_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatform_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_Modular_BasePlatform_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatform_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_Modular_BasePlatform_C::ExecuteUbergraph_BP_Modular_BasePlatform(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatform_C", "ExecuteUbergraph_BP_Modular_BasePlatform"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -71,7 +80,10 @@ void ABP_Modular_BasePlatform_C::GetBuildingMeshes(class UMeshComponent** MainBo
 
 	Params::BP_Modular_BasePlatform_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_BasePlatform_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

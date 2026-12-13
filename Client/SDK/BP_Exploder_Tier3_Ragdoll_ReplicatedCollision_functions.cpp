@@ -30,7 +30,10 @@ void ABP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C::AttachToRagdoll(class ABP
 
 	Parms.Ragdoll = Ragdoll;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "AttachToRagdoll"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C::ExecuteUbergraph_BP_Explo
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "ExecuteUbergraph_BP_Exploder_Tier3_Ragdoll_ReplicatedCollision"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C::ReceiveTick(float DeltaSe
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Ragdoll_ReplicatedCollision_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

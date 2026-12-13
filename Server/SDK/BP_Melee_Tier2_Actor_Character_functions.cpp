@@ -24,7 +24,10 @@ void ABP_Melee_Tier2_Actor_Character_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier2_Actor_Character_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_Melee_Tier2_Actor_Character_C::SetWeakpointStateImpl(bool IsActive)
 
 	Parms.IsActive = IsActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier2_Actor_Character_C", "SetWeakpointStateImpl"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Melee_Tier2_Actor_Character_C::SetWeakpointState(bool InIsActive)
 
 	Parms.InIsActive = InIsActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier2_Actor_Character_C", "SetWeakpointState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_Melee_Tier2_Actor_Character_C::ExecuteUbergraph_BP_Melee_Tier2_Actor_Ch
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier2_Actor_Character_C", "ExecuteUbergraph_BP_Melee_Tier2_Actor_Character"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

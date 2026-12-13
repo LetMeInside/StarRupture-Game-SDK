@@ -30,7 +30,10 @@ void UBTT_Exploder_Tier3_SpawnCyst_C::ExecuteUbergraph_BTT_Exploder_Tier3_SpawnC
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_SpawnCyst_C", "ExecuteUbergraph_BTT_Exploder_Tier3_SpawnCyst"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTT_Exploder_Tier3_SpawnCyst_C::ReceiveExecuteAI(class AAIController* Owne
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_SpawnCyst_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

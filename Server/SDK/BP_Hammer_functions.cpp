@@ -24,7 +24,10 @@ void ABP_Hammer_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Hammer_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_Hammer_C::PlayFX()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayFX", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Hammer_C", "PlayFX"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_Hammer_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildingSta
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Hammer_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_Hammer_C::ExecuteUbergraph_BP_Hammer(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Hammer_C", "ExecuteUbergraph_BP_Hammer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

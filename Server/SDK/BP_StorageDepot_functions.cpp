@@ -32,7 +32,10 @@ void ABP_StorageDepot_C::UpdateItemCount(int32 Count_UpdateItemCount, int32 MaxC
 	Parms.Count_UpdateItemCount = Count_UpdateItemCount;
 	Parms.MaxCount_UpdateItemCount = MaxCount_UpdateItemCount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "UpdateItemCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void ABP_StorageDepot_C::UpdateFilter(const class UAuItemDataBase* ItemFilter_Up
 
 	Parms.ItemFilter_UpdateFilter = ItemFilter_UpdateFilter;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "UpdateFilter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void ABP_StorageDepot_C::Timeline_shelves__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_shelves__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "Timeline_shelves__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -74,7 +83,10 @@ void ABP_StorageDepot_C::Timeline_shelves__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline_shelves__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "Timeline_shelves__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -86,7 +98,10 @@ void ABP_StorageDepot_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -104,7 +119,10 @@ void ABP_StorageDepot_C::PostPlayBuildingEffect(bool bWasBuildingEffectPlayed_Po
 
 	Parms.bWasBuildingEffectPlayed_PostPlayBuildingEffect = bWasBuildingEffectPlayed_PostPlayBuildingEffect;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "PostPlayBuildingEffect"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void ABP_StorageDepot_C::GetMaterialInstance(class UMaterialInstanceDynamic** Ma
 
 	Params::BP_StorageDepot_C_GetMaterialInstance Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "GetMaterialInstance"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MaterialInstance != nullptr)
 		*MaterialInstance = Parms.MaterialInstance;
@@ -141,7 +162,10 @@ void ABP_StorageDepot_C::ExecuteUbergraph_BP_StorageDepot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StorageDepot_C", "ExecuteUbergraph_BP_StorageDepot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

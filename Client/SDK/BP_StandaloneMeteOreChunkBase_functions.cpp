@@ -36,7 +36,10 @@ void ABP_StandaloneMeteOreChunkBase_C::BP_OnEnviroWaveStarted(EEnviroWave InWave
 	Parms.InWaveSettings = std::move(InWaveSettings);
 	Parms.InWaveProgress = InWaveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "BP_OnEnviroWaveStarted"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_StandaloneMeteOreChunkBase_C::BP_OnSpawnedWithResourceDepleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSpawnedWithResourceDepleted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "BP_OnSpawnedWithResourceDepleted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_StandaloneMeteOreChunkBase_C::ExecuteUbergraph_BP_StandaloneMeteOreChun
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "ExecuteUbergraph_BP_StandaloneMeteOreChunkBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +91,10 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentEnvironmentalWaveStage(EEnviroW
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentEnvironmentalWaveStage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentEnvironmentalWaveStage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (CurrentEnviroWaveStage != nullptr)
 		*CurrentEnviroWaveStage = Parms.CurrentEnviroWaveStage;
@@ -101,7 +113,10 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentEnvironmentalWaveType(EEnviroWa
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentEnvironmentalWaveType Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentEnvironmentalWaveType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (CurrentEnviroWaveType != nullptr)
 		*CurrentEnviroWaveType = Parms.CurrentEnviroWaveType;
@@ -120,7 +135,10 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentFadeoutSubstage(EEnviroWaveFade
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentFadeoutSubstage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentFadeoutSubstage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (GrowbackSubstage != nullptr)
 		*GrowbackSubstage = Parms.GrowbackSubstage;
@@ -139,7 +157,10 @@ void ABP_StandaloneMeteOreChunkBase_C::GetCurrentGrowbackSubstage(EEnviroWaveGro
 
 	Params::BP_StandaloneMeteOreChunkBase_C_GetCurrentGrowbackSubstage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "GetCurrentGrowbackSubstage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (GrowbackSubstage != nullptr)
 		*GrowbackSubstage = Parms.GrowbackSubstage;
@@ -154,7 +175,10 @@ void ABP_StandaloneMeteOreChunkBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "OnResourceDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -166,7 +190,10 @@ void ABP_StandaloneMeteOreChunkBase_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -178,7 +205,10 @@ void ABP_StandaloneMeteOreChunkBase_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "Timeline__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -190,7 +220,10 @@ void ABP_StandaloneMeteOreChunkBase_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneMeteOreChunkBase_C", "Timeline__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

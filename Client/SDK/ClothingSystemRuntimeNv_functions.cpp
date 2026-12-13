@@ -32,12 +32,15 @@ void UClothingSimulationInteractorNv::SetAnimDriveDamperStiffness(float InStiffn
 
 	Parms.InStiffness = InStiffness;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ClothingSimulationInteractorNv", "SetAnimDriveDamperStiffness"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

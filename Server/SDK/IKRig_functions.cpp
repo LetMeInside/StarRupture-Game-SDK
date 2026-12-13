@@ -30,12 +30,15 @@ struct FIKRetargetAlignPoleVectorOpSettings UIKRetargetAlignPoleVectorController
 
 	Params::IKRetargetAlignPoleVectorController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetAlignPoleVectorController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -57,12 +60,15 @@ void UIKRetargetAlignPoleVectorController::SetSettings(const struct FIKRetargetA
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetAlignPoleVectorController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -80,12 +86,15 @@ struct FIKRetargetCopyBasePoseOpSettings UIKRetargetCopyBasePoseController::GetS
 
 	Params::IKRetargetCopyBasePoseController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetCopyBasePoseController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -107,12 +116,15 @@ void UIKRetargetCopyBasePoseController::SetSettings(const struct FIKRetargetCopy
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetCopyBasePoseController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -130,12 +142,15 @@ struct FIKRetargetCurveRemapOpSettings UIKRetargetCurveRemapController::GetSetti
 
 	Params::IKRetargetCurveRemapController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetCurveRemapController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -157,12 +172,15 @@ void UIKRetargetCurveRemapController::SetSettings(const struct FIKRetargetCurveR
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetCurveRemapController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -180,12 +198,15 @@ struct FIKRetargetFKChainsOpSettings UIKRetargetFKChainsController::GetSettings(
 
 	Params::IKRetargetFKChainsController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetFKChainsController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -207,12 +228,15 @@ void UIKRetargetFKChainsController::SetSettings(const struct FIKRetargetFKChains
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetFKChainsController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -230,12 +254,15 @@ struct FIKRetargetIKChainsOpSettings UIKRetargetIKChainsController::GetSettings(
 
 	Params::IKRetargetIKChainsController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetIKChainsController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -257,12 +284,15 @@ void UIKRetargetIKChainsController::SetSettings(const struct FIKRetargetIKChains
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetIKChainsController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -283,12 +313,15 @@ struct FRetargetProfile URetargetProfileLibrary::CopyRetargetProfileFromRetarget
 
 	Parms.InRetargetAsset = InRetargetAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RetargetProfileLibrary", "CopyRetargetProfileFromRetargetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -313,12 +346,15 @@ class UIKRetargetOpControllerBase* URetargetProfileLibrary::GetOpControllerFromR
 	Parms.InRetargetProfile = std::move(InRetargetProfile);
 	Parms.InRetargetOpName = InRetargetOpName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RetargetProfileLibrary", "GetOpControllerFromRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InRetargetProfile = std::move(Parms.InRetargetProfile);
 
@@ -334,16 +370,19 @@ class UIKRetargetOpControllerBase* URetargetProfileLibrary::GetOpControllerFromR
 void IIKGoalCreatorInterface::AddIKGoals(TMap<class FName, struct FIKRigGoal>* OutGoals)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AddIKGoals", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AddIKGoals", FnName));
 
 	Params::IKGoalCreatorInterface_AddIKGoals Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKGoalCreatorInterface", "AddIKGoals"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutGoals != nullptr)
 		*OutGoals = std::move(Parms.OutGoals);
@@ -364,12 +403,15 @@ struct FIKRetargetPelvisMotionOpSettings UIKRetargetPelvisMotionController::GetS
 
 	Params::IKRetargetPelvisMotionController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -389,12 +431,15 @@ class FName UIKRetargetPelvisMotionController::GetSourcePelvisBone()
 
 	Params::IKRetargetPelvisMotionController_GetSourcePelvisBone Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetSourcePelvisBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -414,12 +459,15 @@ class FName UIKRetargetPelvisMotionController::GetTargetPelvisBone()
 
 	Params::IKRetargetPelvisMotionController_GetTargetPelvisBone Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "GetTargetPelvisBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -441,12 +489,15 @@ void UIKRetargetPelvisMotionController::SetSettings(const struct FIKRetargetPelv
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -466,12 +517,15 @@ void UIKRetargetPelvisMotionController::SetSourcePelvisBone(const class FName In
 
 	Parms.InSourcePelvisBone = InSourcePelvisBone;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetSourcePelvisBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -491,12 +545,15 @@ void UIKRetargetPelvisMotionController::SetTargetPelvisBone(const class FName In
 
 	Parms.InTargetPelvisBone = InTargetPelvisBone;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPelvisMotionController", "SetTargetPelvisBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -510,12 +567,15 @@ void UIKRetargetPinBoneController::ClearAllBonePairs()
 	if (Func == nullptr)
 		Func = Class->GetFunction("IKRetargetPinBoneController", "ClearAllBonePairs");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "ClearAllBonePairs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -533,12 +593,15 @@ TMap<class FName, class FName> UIKRetargetPinBoneController::GetAllBonePairs()
 
 	Params::IKRetargetPinBoneController_GetAllBonePairs Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "GetAllBonePairs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -558,12 +621,15 @@ struct FIKRetargetPinBoneOpSettings UIKRetargetPinBoneController::GetSettings()
 
 	Params::IKRetargetPinBoneController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -587,12 +653,15 @@ void UIKRetargetPinBoneController::SetBonePair(const class FName InBoneToCopyFro
 	Parms.InBoneToCopyFrom = InBoneToCopyFrom;
 	Parms.InBoneToCopyTo = InBoneToCopyTo;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "SetBonePair"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -612,12 +681,15 @@ void UIKRetargetPinBoneController::SetSettings(const struct FIKRetargetPinBoneOp
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetPinBoneController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -635,12 +707,15 @@ struct FIKRetargetAdditivePoseOpSettings UIKRetargetAdditivePoseController::GetS
 
 	Params::IKRetargetAdditivePoseController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetAdditivePoseController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -662,12 +737,15 @@ void UIKRetargetAdditivePoseController::SetSettings(const struct FIKRetargetAddi
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetAdditivePoseController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -685,12 +763,15 @@ struct FIKRetargetRootMotionOpSettings UIKRetargetRootMotionController::GetSetti
 
 	Params::IKRetargetRootMotionController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -710,12 +791,15 @@ class FName UIKRetargetRootMotionController::GetSourceRootBone()
 
 	Params::IKRetargetRootMotionController_GetSourceRootBone Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetSourceRootBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -735,12 +819,15 @@ class FName UIKRetargetRootMotionController::GetTargetPelvisBone()
 
 	Params::IKRetargetRootMotionController_GetTargetPelvisBone Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetTargetPelvisBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -760,12 +847,15 @@ class FName UIKRetargetRootMotionController::GetTargetRootBone()
 
 	Params::IKRetargetRootMotionController_GetTargetRootBone Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "GetTargetRootBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -787,12 +877,15 @@ void UIKRetargetRootMotionController::SetSettings(const struct FIKRetargetRootMo
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -812,12 +905,15 @@ void UIKRetargetRootMotionController::SetSourceRootBone(const class FName InSour
 
 	Parms.InSourceRootBone = InSourceRootBone;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetSourceRootBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -837,12 +933,15 @@ void UIKRetargetRootMotionController::SetTargetPelvisBone(const class FName InTa
 
 	Parms.InTargetPelvisBone = InTargetPelvisBone;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetTargetPelvisBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -862,12 +961,15 @@ void UIKRetargetRootMotionController::SetTargetRootBone(const class FName InTarg
 
 	Parms.InTargetRootBone = InTargetRootBone;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRootMotionController", "SetTargetRootBone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -885,12 +987,15 @@ struct FIKRetargetRunIKRigOpSettings UIKRetargetRunIKRigController::GetSettings(
 
 	Params::IKRetargetRunIKRigController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRunIKRigController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -912,12 +1017,15 @@ void UIKRetargetRunIKRigController::SetSettings(const struct FIKRetargetRunIKRig
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetRunIKRigController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -935,12 +1043,15 @@ struct FIKRetargetScaleSourceOpSettings UIKRetargetScaleSourceController::GetSet
 
 	Params::IKRetargetScaleSourceController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetScaleSourceController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -962,12 +1073,15 @@ void UIKRetargetScaleSourceController::SetSettings(const struct FIKRetargetScale
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetScaleSourceController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -985,12 +1099,15 @@ struct FIKRetargetSpeedPlantingOpSettings UIKRetargetSpeedPlantingController::Ge
 
 	Params::IKRetargetSpeedPlantingController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetSpeedPlantingController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1012,12 +1129,15 @@ void UIKRetargetSpeedPlantingController::SetSettings(const struct FIKRetargetSpe
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetSpeedPlantingController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1035,12 +1155,15 @@ struct FIKRetargetStrideWarpingOpSettings UIKRetargetStrideWarpingController::Ge
 
 	Params::IKRetargetStrideWarpingController_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetStrideWarpingController", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1062,12 +1185,15 @@ void UIKRetargetStrideWarpingController::SetSettings(const struct FIKRetargetStr
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargetStrideWarpingController", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1081,12 +1207,15 @@ void UIKRigComponent::ClearAllGoals()
 	if (Func == nullptr)
 		Func = Class->GetFunction("IKRigComponent", "ClearAllGoals");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "ClearAllGoals"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1106,12 +1235,15 @@ void UIKRigComponent::SetIKRigGoal(const struct FIKRigGoal& Goal)
 
 	Parms.Goal = std::move(Goal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1139,12 +1271,15 @@ void UIKRigComponent::SetIKRigGoalPositionAndRotation(const class FName GoalName
 	Parms.PositionAlpha = PositionAlpha;
 	Parms.RotationAlpha = RotationAlpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoalPositionAndRotation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1170,12 +1305,15 @@ void UIKRigComponent::SetIKRigGoalTransform(const class FName GoalName, const st
 	Parms.PositionAlpha = PositionAlpha;
 	Parms.RotationAlpha = RotationAlpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigComponent", "SetIKRigGoalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1187,16 +1325,19 @@ void UIKRigComponent::SetIKRigGoalTransform(const class FName GoalName, const st
 void UIKRigComponent::AddIKGoals(TMap<class FName, struct FIKRigGoal>* OutGoals)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddIKGoals", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IIKGoalCreatorInterface::StaticClass(), GetStaticName(L"AddIKGoals", FnName));
 
 	Params::IKGoalCreatorInterface_AddIKGoals Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKGoalCreatorInterface", "AddIKGoals"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutGoals != nullptr)
 		*OutGoals = std::move(Parms.OutGoals);
@@ -1224,12 +1365,15 @@ struct FTargetChainSettings UIKRetargeter::GetChainSettingsFromRetargetAsset(con
 	Parms.TargetChainName = TargetChainName;
 	Parms.OptionalProfileName = OptionalProfileName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainSettingsFromRetargetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1254,12 +1398,15 @@ struct FTargetChainSettings UIKRetargeter::GetChainSettingsFromRetargetProfile(s
 	Parms.RetargetProfile = std::move(RetargetProfile);
 	Parms.TargetChainName = TargetChainName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainSettingsFromRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 
@@ -1286,12 +1433,15 @@ struct FTargetChainSettings UIKRetargeter::GetChainUsingGoalFromRetargetAsset(co
 	Parms.RetargetAsset = RetargetAsset;
 	Parms.IKGoalName = IKGoalName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetChainUsingGoalFromRetargetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1316,12 +1466,15 @@ void UIKRetargeter::GetGlobalSettingsFromRetargetAsset(const class UIKRetargeter
 	Parms.RetargetAsset = RetargetAsset;
 	Parms.OptionalProfileName = OptionalProfileName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetGlobalSettingsFromRetargetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSettings != nullptr)
 		*OutSettings = std::move(Parms.OutSettings);
@@ -1345,12 +1498,15 @@ struct FRetargetGlobalSettings UIKRetargeter::GetGlobalSettingsFromRetargetProfi
 
 	Parms.RetargetProfile = std::move(RetargetProfile);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetGlobalSettingsFromRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 
@@ -1377,12 +1533,15 @@ void UIKRetargeter::GetRootSettingsFromRetargetAsset(const class UIKRetargeter* 
 	Parms.RetargetAsset = RetargetAsset;
 	Parms.OptionalProfileName = OptionalProfileName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetRootSettingsFromRetargetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSettings != nullptr)
 		*OutSettings = std::move(Parms.OutSettings);
@@ -1406,12 +1565,15 @@ struct FTargetRootSettings UIKRetargeter::GetRootSettingsFromRetargetProfile(str
 
 	Parms.RetargetProfile = std::move(RetargetProfile);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "GetRootSettingsFromRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 
@@ -1439,12 +1601,15 @@ void UIKRetargeter::SetChainFKSettingsInRetargetProfile(struct FRetargetProfile&
 	Parms.FKSettings = std::move(FKSettings);
 	Parms.TargetChainName = TargetChainName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainFKSettingsInRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 }
@@ -1470,12 +1635,15 @@ void UIKRetargeter::SetChainIKSettingsInRetargetProfile(struct FRetargetProfile&
 	Parms.IKSettings = std::move(IKSettings);
 	Parms.TargetChainName = TargetChainName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainIKSettingsInRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 }
@@ -1501,12 +1669,15 @@ void UIKRetargeter::SetChainSettingsInRetargetProfile(struct FRetargetProfile& R
 	Parms.ChainSettings_0 = std::move(ChainSettings_0);
 	Parms.TargetChainName = TargetChainName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainSettingsInRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 }
@@ -1532,12 +1703,15 @@ void UIKRetargeter::SetChainSpeedPlantSettingsInRetargetProfile(struct FRetarget
 	Parms.SpeedPlantSettings = std::move(SpeedPlantSettings);
 	Parms.TargetChainName = TargetChainName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetChainSpeedPlantSettingsInRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 }
@@ -1561,12 +1735,15 @@ void UIKRetargeter::SetGlobalSettingsInRetargetProfile(struct FRetargetProfile& 
 	Parms.RetargetProfile = std::move(RetargetProfile);
 	Parms.GlobalSettings_0 = std::move(GlobalSettings_0);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetGlobalSettingsInRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 }
@@ -1590,12 +1767,15 @@ void UIKRetargeter::SetRootSettingsInRetargetProfile(struct FRetargetProfile& Re
 	Parms.RetargetProfile = std::move(RetargetProfile);
 	Parms.RootSettings_0 = std::move(RootSettings_0);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "SetRootSettingsInRetargetProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RetargetProfile = std::move(Parms.RetargetProfile);
 }
@@ -1615,12 +1795,15 @@ bool UIKRetargeter::HasSourceIKRig() const
 
 	Params::IKRetargeter_HasSourceIKRig Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "HasSourceIKRig"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1640,12 +1823,15 @@ bool UIKRetargeter::HasTargetIKRig() const
 
 	Params::IKRetargeter_HasTargetIKRig Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRetargeter", "HasTargetIKRig"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1665,12 +1851,15 @@ bool UIKRigSolverControllerBase::GetEnabled()
 
 	Params::IKRigSolverControllerBase_GetEnabled Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigSolverControllerBase", "GetEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1692,12 +1881,15 @@ void UIKRigSolverControllerBase::SetEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigSolverControllerBase", "SetEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1718,12 +1910,15 @@ struct FIKRigBodyMoverGoalSettings UIKRigBodyMoverController::GetGoalSettings(co
 
 	Parms.InGoalName = InGoalName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "GetGoalSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1743,12 +1938,15 @@ struct FIKRigBodyMoverSettings UIKRigBodyMoverController::GetSolverSettings()
 
 	Params::IKRigBodyMoverController_GetSolverSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "GetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1772,12 +1970,15 @@ void UIKRigBodyMoverController::SetGoalSettings(const class FName InGoalName, co
 	Parms.InGoalName = InGoalName;
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "SetGoalSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1797,12 +1998,15 @@ void UIKRigBodyMoverController::SetSolverSettings(const struct FIKRigBodyMoverSe
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigBodyMoverController", "SetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1823,12 +2027,15 @@ struct FIKRigFBIKBoneSettings UIKRigFBIKController::GetBoneSettings(const class 
 
 	Parms.InBoneName = InBoneName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetBoneSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1851,12 +2058,15 @@ struct FIKRigFBIKGoalSettings UIKRigFBIKController::GetGoalSettings(const class 
 
 	Parms.InGoalName = InGoalName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetGoalSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1876,12 +2086,15 @@ struct FIKRigFBIKSettings UIKRigFBIKController::GetSolverSettings()
 
 	Params::IKRigFBIKController_GetSolverSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "GetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1905,12 +2118,15 @@ void UIKRigFBIKController::SetBoneSettings(const class FName InBoneName, const s
 	Parms.InBoneName = InBoneName;
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetBoneSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1932,12 +2148,15 @@ void UIKRigFBIKController::SetGoalSettings(const class FName InGoalName, const s
 	Parms.InGoalName = InGoalName;
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetGoalSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1957,12 +2176,15 @@ void UIKRigFBIKController::SetSolverSettings(const struct FIKRigFBIKSettings& In
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKController", "SetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1980,12 +2202,15 @@ TArray<class UIKRig_FBIKBoneSettings*> UIKRigFBIKSolver::GetBoneSettings()
 
 	Params::IKRigFBIKSolver_GetBoneSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKSolver", "GetBoneSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2005,12 +2230,15 @@ TArray<class UIKRig_FBIKEffector*> UIKRigFBIKSolver::GetEffectors()
 
 	Params::IKRigFBIKSolver_GetEffectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigFBIKSolver", "GetEffectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2030,12 +2258,15 @@ struct FIKRigLimbSolverSettings UIKRigLimbSolverController::GetSolverSettings()
 
 	Params::IKRigLimbSolverController_GetSolverSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigLimbSolverController", "GetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2057,12 +2288,15 @@ void UIKRigLimbSolverController::SetSolverSettings(const struct FIKRigLimbSolver
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigLimbSolverController", "SetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2080,12 +2314,15 @@ struct FIKRigPoleSolverSettings UIKRigPoleSolverController::GetSolverSettings()
 
 	Params::IKRigPoleSolverController_GetSolverSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigPoleSolverController", "GetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2107,12 +2344,15 @@ void UIKRigPoleSolverController::SetSolverSettings(const struct FIKRigPoleSolver
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigPoleSolverController", "SetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2130,12 +2370,15 @@ struct FIKRigSetTransformSettings UIKRigSetTransformController::GetSolverSetting
 
 	Params::IKRigSetTransformController_GetSolverSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigSetTransformController", "GetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2157,12 +2400,15 @@ void UIKRigSetTransformController::SetSolverSettings(const struct FIKRigSetTrans
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "IKRigSetTransformController", "SetSolverSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

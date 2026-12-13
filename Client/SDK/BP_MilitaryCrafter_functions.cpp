@@ -30,7 +30,10 @@ void ABP_MilitaryCrafter_C::ExecuteUbergraph_BP_MilitaryCrafter(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "ExecuteUbergraph_BP_MilitaryCrafter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -51,7 +54,10 @@ void ABP_MilitaryCrafter_C::Get_Meshes(class USceneComponent* Static_0, class US
 	Parms.Static_0 = Static_0;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);
@@ -72,7 +78,10 @@ void ABP_MilitaryCrafter_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_MilitaryCrafter_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "OnItemCraftingComplete"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_MilitaryCrafter_C::PackageSender__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PackageSender__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "PackageSender__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void ABP_MilitaryCrafter_C::PackageSender__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PackageSender__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "PackageSender__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void ABP_MilitaryCrafter_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MilitaryCrafter_C", "SetupSkeletalMesh"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void UGE_CamEffect_Corrosion_C::ExecuteUbergraph_GE_CamEffect_Corrosion(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Corrosion_C", "ExecuteUbergraph_GE_CamEffect_Corrosion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void UGE_CamEffect_Corrosion_C::OnAttributeChanged_987CD6BD43C0487E1D5069849F1AB
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Corrosion_C", "OnAttributeChanged_987CD6BD43C0487E1D5069849F1AB46E"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -74,7 +80,10 @@ void UGE_CamEffect_Corrosion_C::OnInitialized(class UAbilitySystemComponent* Abi
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Corrosion_C", "OnInitialized"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

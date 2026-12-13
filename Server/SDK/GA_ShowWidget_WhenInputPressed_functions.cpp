@@ -24,7 +24,10 @@ void UGA_ShowWidget_WhenInputPressed_C::OnWidgetDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWidgetDeactivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "OnWidgetDeactivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UGA_ShowWidget_WhenInputPressed_C::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "K2_OnEndAbility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UGA_ShowWidget_WhenInputPressed_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "K2_ActivateAbility"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UGA_ShowWidget_WhenInputPressed_C::ExecuteUbergraph_GA_ShowWidget_WhenInput
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "ExecuteUbergraph_GA_ShowWidget_WhenInputPressed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UGA_ShowWidget_WhenInputPressed_C::BeforePush_07A5E8B54EF4795F874768B89DFB5
 
 	Parms.UserWidget = UserWidget;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "BeforePush_07A5E8B54EF4795F874768B89DFB5B45"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void UGA_ShowWidget_WhenInputPressed_C::AfterPushCheck()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AfterPushCheck", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "AfterPushCheck"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void UGA_ShowWidget_WhenInputPressed_C::AfterPush_07A5E8B54EF4795F874768B89DFB5B
 
 	Parms.UserWidget = UserWidget;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ShowWidget_WhenInputPressed_C", "AfterPush_07A5E8B54EF4795F874768B89DFB5B45"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

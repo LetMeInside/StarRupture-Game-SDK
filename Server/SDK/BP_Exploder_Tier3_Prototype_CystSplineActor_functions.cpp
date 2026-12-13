@@ -24,7 +24,10 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::PrepareSplinePoints()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareSplinePoints", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSplinePoints"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::PrepareSplineMeshes()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareSplineMeshes", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSplineMeshes"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::PrepareSpline()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareSpline", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "PrepareSpline"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +69,10 @@ void ABP_Exploder_Tier3_Prototype_CystSplineActor_C::OnRep_SplineCystPathPoints(
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_SplineCystPathPoints", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "OnRep_SplineCystPathPoints"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -81,7 +93,10 @@ struct FVector ABP_Exploder_Tier3_Prototype_CystSplineActor_C::AdjustPointToGrou
 	Parms.Point = std::move(Point);
 	Parms.Deviation = std::move(Deviation);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Prototype_CystSplineActor_C", "AdjustPointToGround"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

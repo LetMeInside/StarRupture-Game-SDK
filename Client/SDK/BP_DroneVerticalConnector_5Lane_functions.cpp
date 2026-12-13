@@ -30,7 +30,10 @@ void ABP_DroneVerticalConnector_5Lane_C::ExecuteUbergraph_BP_DroneVerticalConnec
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_5Lane_C", "ExecuteUbergraph_BP_DroneVerticalConnector_5Lane"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_DroneVerticalConnector_5Lane_C::OnBuildingDroneActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBuildingDroneActivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_5Lane_C", "OnBuildingDroneActivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_DroneVerticalConnector_5Lane_C::OnBuildingDroneDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBuildingDroneDeactivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneVerticalConnector_5Lane_C", "OnBuildingDroneDeactivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

@@ -34,12 +34,15 @@ void ATemplateSequenceActor::SetBinding(class AActor* Actor, bool bOverridesDefa
 	Parms.Actor = Actor;
 	Parms.bOverridesDefault = bOverridesDefault;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "SetBinding"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -59,12 +62,15 @@ void ATemplateSequenceActor::SetSequence(class UTemplateSequence* InSequence)
 
 	Parms.InSequence = InSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "SetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -82,12 +88,15 @@ class UTemplateSequence* ATemplateSequenceActor::GetSequence() const
 
 	Params::TemplateSequenceActor_GetSequence Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "GetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -107,12 +116,15 @@ class UTemplateSequencePlayer* ATemplateSequenceActor::GetSequencePlayer() const
 
 	Params::TemplateSequenceActor_GetSequencePlayer Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "GetSequencePlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -132,12 +144,15 @@ class UTemplateSequence* ATemplateSequenceActor::LoadSequence() const
 
 	Params::TemplateSequenceActor_LoadSequence Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TemplateSequenceActor", "LoadSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -165,12 +180,15 @@ class UTemplateSequencePlayer* UTemplateSequencePlayer::CreateTemplateSequencePl
 	Parms.TemplateSequence = TemplateSequence;
 	Parms.Settings = std::move(Settings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TemplateSequencePlayer", "CreateTemplateSequencePlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutActor != nullptr)
 		*OutActor = Parms.OutActor;
@@ -196,12 +214,15 @@ struct FMinimalViewInfo USequenceCameraShakeTestUtil::GetCameraCachePOV(class AP
 
 	Parms.PlayerController = PlayerController;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetCameraCachePOV"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -224,12 +245,15 @@ struct FMinimalViewInfo USequenceCameraShakeTestUtil::GetLastFrameCameraCachePOV
 
 	Parms.PlayerController = PlayerController;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetLastFrameCameraCachePOV"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -256,12 +280,15 @@ bool USequenceCameraShakeTestUtil::GetPostProcessBlendCache(class APlayerControl
 	Parms.PlayerController = PlayerController;
 	Parms.PPIndex = PPIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceCameraShakeTestUtil", "GetPostProcessBlendCache"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPPSettings != nullptr)
 		*OutPPSettings = std::move(Parms.OutPPSettings);

@@ -34,12 +34,15 @@ bool UPlayersNetIdOverrideLibrary::GetClientUniqueNetIdOverride(int32 ClientInde
 
 	Parms.ClientIndex = ClientIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "GetClientUniqueNetIdOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutNetIdOverride != nullptr)
 		*OutNetIdOverride = std::move(Parms.OutNetIdOverride);
@@ -63,12 +66,15 @@ bool UPlayersNetIdOverrideLibrary::GetListenServerUniqueNetIdOverride(class FStr
 
 	Params::PlayersNetIdOverrideLibrary_GetListenServerUniqueNetIdOverride Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "GetListenServerUniqueNetIdOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutNetIdOverride != nullptr)
 		*OutNetIdOverride = std::move(Parms.OutNetIdOverride);
@@ -95,12 +101,15 @@ void UPlayersNetIdOverrideLibrary::OverridePlayerNetIdForClient(int32 ClientInde
 	Parms.ClientIndex = ClientIndex;
 	Parms.NetIdStringOverride = std::move(NetIdStringOverride);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "OverridePlayerNetIdForClient"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -120,12 +129,15 @@ void UPlayersNetIdOverrideLibrary::OverridePlayerNetIdForListenServer(const clas
 
 	Parms.NetIdStringOverride = std::move(NetIdStringOverride);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayersNetIdOverrideLibrary", "OverridePlayerNetIdForListenServer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

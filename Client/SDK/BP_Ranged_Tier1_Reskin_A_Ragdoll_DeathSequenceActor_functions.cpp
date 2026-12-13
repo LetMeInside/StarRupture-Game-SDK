@@ -30,7 +30,10 @@ void ABP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor_C::OnDissolveProgressC
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Reskin_A_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

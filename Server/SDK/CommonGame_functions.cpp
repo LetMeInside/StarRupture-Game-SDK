@@ -39,12 +39,15 @@ class UAsyncAction_CreateWidgetAsync* UAsyncAction_CreateWidgetAsync::CreateWidg
 	Parms.OwningPlayer = OwningPlayer;
 	Parms.bSuspendInputUntilComplete = bSuspendInputUntilComplete;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_CreateWidgetAsync", "CreateWidgetAsync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -73,12 +76,15 @@ class UAsyncAction_PushContentToLayerForPlayer* UAsyncAction_PushContentToLayerF
 	Parms.LayerName = std::move(LayerName);
 	Parms.bSuspendInputUntilComplete = bSuspendInputUntilComplete;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_PushContentToLayerForPlayer", "PushContentToLayerForPlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -103,12 +109,15 @@ class UAsyncAction_ShowConfirmation* UAsyncAction_ShowConfirmation::ShowConfirma
 	Parms.InWorldContextObject = InWorldContextObject;
 	Parms.Descriptor_0 = Descriptor_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationCustom"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -135,12 +144,15 @@ class UAsyncAction_ShowConfirmation* UAsyncAction_ShowConfirmation::ShowConfirma
 	Parms.Title = std::move(Title);
 	Parms.Message = std::move(Message);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationOkCancel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -167,12 +179,15 @@ class UAsyncAction_ShowConfirmation* UAsyncAction_ShowConfirmation::ShowConfirma
 	Parms.Title = std::move(Title);
 	Parms.Message = std::move(Message);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ShowConfirmation", "ShowConfirmationYesNo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -200,12 +215,15 @@ void UCommonGameInstance::HandlePrivilegeChanged(const class UCommonUserInfo* Us
 	Parms.OldAvailability = OldAvailability;
 	Parms.NewAvailability = NewAvailability;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandlePrivilegeChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -233,12 +251,15 @@ void UCommonGameInstance::HandlerUserInitialized(const class UCommonUserInfo* Us
 	Parms.RequestedPrivilege = RequestedPrivilege;
 	Parms.OnlineContext = OnlineContext;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandlerUserInitialized"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -262,12 +283,15 @@ void UCommonGameInstance::HandleSystemMessage(const struct FGameplayTag& Message
 	Parms.Title = std::move(Title);
 	Parms.Message = std::move(Message);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonGameInstance", "HandleSystemMessage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -287,12 +311,15 @@ void UCommonPlayerInputKey::SetAxisScale(const float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetAxisScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -312,12 +339,15 @@ void UCommonPlayerInputKey::SetBoundAction(class FName NewBoundAction)
 
 	Parms.NewBoundAction = NewBoundAction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetBoundAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -337,12 +367,15 @@ void UCommonPlayerInputKey::SetBoundKey(const struct FKey& NewBoundAction)
 
 	Parms.NewBoundAction = std::move(NewBoundAction);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetBoundKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -362,12 +395,15 @@ void UCommonPlayerInputKey::SetForcedHoldKeybind(bool InForcedHoldKeybind)
 
 	Parms.InForcedHoldKeybind = InForcedHoldKeybind;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetForcedHoldKeybind"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -387,12 +423,15 @@ void UCommonPlayerInputKey::SetForcedHoldKeybindStatus(ECommonKeybindForcedHoldS
 
 	Parms.InForcedHoldKeybindStatus = InForcedHoldKeybindStatus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetForcedHoldKeybindStatus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -412,12 +451,15 @@ void UCommonPlayerInputKey::SetPresetNameOverride(const class FName NewValue)
 
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetPresetNameOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -437,12 +479,15 @@ void UCommonPlayerInputKey::SetShowProgressCountDown(bool bShow)
 
 	Parms.bShow = bShow;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "SetShowProgressCountDown"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -464,12 +509,15 @@ void UCommonPlayerInputKey::StartHoldProgress(class FName HoldActionName, float 
 	Parms.HoldActionName = HoldActionName;
 	Parms.HoldDuration = HoldDuration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "StartHoldProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -491,12 +539,15 @@ void UCommonPlayerInputKey::StopHoldProgress(class FName HoldActionName, bool bC
 	Parms.HoldActionName = HoldActionName;
 	Parms.bCompletedSuccessfully = bCompletedSuccessfully;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "StopHoldProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -510,12 +561,15 @@ void UCommonPlayerInputKey::UpdateKeybindWidget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CommonPlayerInputKey", "UpdateKeybindWidget");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "UpdateKeybindWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -533,12 +587,15 @@ bool UCommonPlayerInputKey::IsBoundKeyValid() const
 
 	Params::CommonPlayerInputKey_IsBoundKeyValid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "IsBoundKeyValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -558,12 +615,15 @@ bool UCommonPlayerInputKey::IsHoldKeybind() const
 
 	Params::CommonPlayerInputKey_IsHoldKeybind Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonPlayerInputKey", "IsHoldKeybind"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -586,12 +646,15 @@ class ULocalPlayer* UCommonUIExtensions::GetLocalPlayerFromController(class APla
 
 	Parms.PlayerController = PlayerController;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "GetLocalPlayerFromController"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -614,12 +677,15 @@ ECommonInputType UCommonUIExtensions::GetOwningPlayerInputType(const class UUser
 
 	Parms.WidgetContextObject = WidgetContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "GetOwningPlayerInputType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -642,12 +708,15 @@ bool UCommonUIExtensions::IsOwningPlayerUsingGamepad(const class UUserWidget* Wi
 
 	Parms.WidgetContextObject = WidgetContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "IsOwningPlayerUsingGamepad"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -670,12 +739,15 @@ bool UCommonUIExtensions::IsOwningPlayerUsingTouch(const class UUserWidget* Widg
 
 	Parms.WidgetContextObject = WidgetContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "IsOwningPlayerUsingTouch"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -697,12 +769,15 @@ void UCommonUIExtensions::PopContentFromLayer(class UCommonActivatableWidget* Ac
 
 	Parms.ActivatableWidget = ActivatableWidget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PopContentFromLayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -727,12 +802,15 @@ class UCommonActivatableWidget* UCommonUIExtensions::PushContentToLayer_ForPlaye
 	Parms.LayerName = std::move(LayerName);
 	Parms.WidgetClass = WidgetClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PushContentToLayer_ForPlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -758,12 +836,15 @@ void UCommonUIExtensions::PushStreamedContentToLayer_ForPlayer(const class ULoca
 	Parms.LayerName = std::move(LayerName);
 	Parms.WidgetClass = WidgetClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "PushStreamedContentToLayer_ForPlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -785,12 +866,15 @@ void UCommonUIExtensions::ResumeInputForPlayer(class APlayerController* PlayerCo
 	Parms.PlayerController = PlayerController;
 	Parms.SuspendToken = SuspendToken;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "ResumeInputForPlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -813,12 +897,15 @@ class FName UCommonUIExtensions::SuspendInputForPlayer(class APlayerController* 
 	Parms.PlayerController = PlayerController;
 	Parms.SuspendReason = SuspendReason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CommonUIExtensions", "SuspendInputForPlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -842,12 +929,15 @@ void UPrimaryGameLayout::RegisterLayer(const struct FGameplayTag& LayerTag, clas
 	Parms.LayerTag = std::move(LayerTag);
 	Parms.LayerWidget = LayerWidget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PrimaryGameLayout", "RegisterLayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

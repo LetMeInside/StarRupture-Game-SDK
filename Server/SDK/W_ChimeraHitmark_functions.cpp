@@ -24,7 +24,10 @@ void UW_ChimeraHitmark_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UW_ChimeraHitmark_C::ExecuteUbergraph_W_ChimeraHitmark(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "ExecuteUbergraph_W_ChimeraHitmark"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UW_ChimeraHitmark_C::OnAnimShowFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAnimShowFinished", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "OnAnimShowFinished"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UW_ChimeraHitmark_C::OnLoaded_EBCC1DA0D442DF17FBC7149AE1073925(class UObjec
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "OnLoaded_EBCC1DA0D442DF17FBC7149AE1073925"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UW_ChimeraHitmark_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "PreConstruct"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void UW_ChimeraHitmark_C::ResetAnim()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetAnim", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "ResetAnim"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void UW_ChimeraHitmark_C::StopSound(double Fade_Out_Duration)
 
 	Parms.Fade_Out_Duration = Fade_Out_Duration;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "W_ChimeraHitmark_C", "StopSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

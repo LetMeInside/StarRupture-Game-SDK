@@ -35,7 +35,10 @@ bool UBP_Animal_PanzerHund_AnimNotify_Stop_C::Received_Notify(class USkeletalMes
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_AnimNotify_Stop_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

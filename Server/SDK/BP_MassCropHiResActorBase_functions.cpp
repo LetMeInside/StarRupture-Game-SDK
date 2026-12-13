@@ -24,7 +24,10 @@ void ABP_MassCropHiResActorBase_C::OnResourceReplenishedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceReplenishedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MassCropHiResActorBase_C", "OnResourceReplenishedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_MassCropHiResActorBase_C::OnCropDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCropDepletedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MassCropHiResActorBase_C", "OnCropDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_MassCropHiResActorBase_C::ExecuteUbergraph_BP_MassCropHiResActorBase(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MassCropHiResActorBase_C", "ExecuteUbergraph_BP_MassCropHiResActorBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

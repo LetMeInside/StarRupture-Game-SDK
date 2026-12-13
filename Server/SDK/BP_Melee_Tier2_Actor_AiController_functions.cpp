@@ -24,7 +24,10 @@ void ABP_Melee_Tier2_Actor_AiController_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier2_Actor_AiController_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_Melee_Tier2_Actor_AiController_C::ExecuteUbergraph_BP_Melee_Tier2_Actor
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier2_Actor_AiController_C", "ExecuteUbergraph_BP_Melee_Tier2_Actor_AiController"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

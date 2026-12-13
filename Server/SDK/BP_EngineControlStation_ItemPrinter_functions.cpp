@@ -24,7 +24,10 @@ void ABP_EngineControlStation_ItemPrinter_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "SetupSkeletalMesh"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_EngineControlStation_ItemPrinter_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_EngineControlStation_ItemPrinter_C::OnUIOpened(bool bOpened_OnUIOpened)
 
 	Parms.bOpened_OnUIOpened = bOpened_OnUIOpened;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnUIOpened"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +75,10 @@ void ABP_EngineControlStation_ItemPrinter_C::OnItemCraftingComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemCraftingComplete", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnItemCraftingComplete"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void ABP_EngineControlStation_ItemPrinter_C::OnBuildingStateChanged(ECrBuildingS
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -105,7 +120,10 @@ void ABP_EngineControlStation_ItemPrinter_C::Get_Meshes(class USceneComponent* S
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);
@@ -126,7 +144,10 @@ void ABP_EngineControlStation_ItemPrinter_C::ExecuteUbergraph_BP_EngineControlSt
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_EngineControlStation_ItemPrinter_C", "ExecuteUbergraph_BP_EngineControlStation_ItemPrinter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void UBP_EncyclopediaRTD_C::ExecuteUbergraph_BP_EncyclopediaRTD(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_EncyclopediaRTD_C", "ExecuteUbergraph_BP_EncyclopediaRTD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UBP_EncyclopediaRTD_C::RichTextBlockClickHyperlinkBP(const class FString& I
 
 	Parms.ID = std::move(ID);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_EncyclopediaRTD_C", "RichTextBlockClickHyperlinkBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -24,7 +24,10 @@ void ABP_PersonalStorage_C::UpdateDisplayedPersonalStorageName()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDisplayedPersonalStorageName", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorage_C", "UpdateDisplayedPersonalStorageName"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_PersonalStorage_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorage_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_PersonalStorage_C::OnUIOpened(bool bOpened)
 
 	Parms.bOpened = bOpened;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorage_C", "OnUIOpened"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_PersonalStorage_C::OnNameChanged(const class FString& NewName)
 
 	Parms.NewName = std::move(NewName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorage_C", "OnNameChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_PersonalStorage_C::ExecuteUbergraph_BP_PersonalStorage(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PersonalStorage_C", "ExecuteUbergraph_BP_PersonalStorage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

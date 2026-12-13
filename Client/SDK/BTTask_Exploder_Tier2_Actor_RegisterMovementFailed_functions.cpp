@@ -30,7 +30,10 @@ void UBTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C::ExecuteUbergraph_BTT
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C", "ExecuteUbergraph_BTTask_Exploder_Tier2_Actor_RegisterMovementFailed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C::ReceiveExecuteAI(cla
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Exploder_Tier2_Actor_RegisterMovementFailed_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

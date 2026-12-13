@@ -30,7 +30,10 @@ void UBTService_Melee_Tier3_Actor_UpdateAnimState_C::ExecuteUbergraph_BTService_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_Melee_Tier3_Actor_UpdateAnimState_C", "ExecuteUbergraph_BTService_Melee_Tier3_Actor_UpdateAnimState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void UBTService_Melee_Tier3_Actor_UpdateAnimState_C::ReceiveTickAI(class AAICont
 	Parms.ControlledPawn = ControlledPawn;
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_Melee_Tier3_Actor_UpdateAnimState_C", "ReceiveTickAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

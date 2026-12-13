@@ -24,11 +24,14 @@ SDK_NAMESPACE_START
 struct FTransform UDefaultLevelSequenceInstanceData::BP_GetTransformOrigin() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_GetTransformOrigin", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMovieSceneTransformOrigin::StaticClass(), GetStaticName(L"BP_GetTransformOrigin", FnName));
 
 	Params::MovieSceneTransformOrigin_BP_GetTransformOrigin Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "MovieSceneTransformOrigin", "BP_GetTransformOrigin"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -50,12 +53,15 @@ void ULevelSequenceShotMetaDataLibrary::ClearFavoriteRating(class ULevelSequence
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "ClearFavoriteRating"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -75,12 +81,15 @@ void ULevelSequenceShotMetaDataLibrary::ClearIsFlagged(class ULevelSequence* InL
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "ClearIsFlagged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -100,12 +109,15 @@ void ULevelSequenceShotMetaDataLibrary::ClearIsNoGood(class ULevelSequence* InLe
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "ClearIsNoGood"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -125,12 +137,15 @@ void ULevelSequenceShotMetaDataLibrary::ClearIsRecorded(class ULevelSequence* In
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "ClearIsRecorded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -150,12 +165,15 @@ void ULevelSequenceShotMetaDataLibrary::ClearIsSubSequence(class ULevelSequence*
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "ClearIsSubSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -177,12 +195,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetFavoriteRating(const class ULevelSequ
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetFavoriteRating"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFavoriteRating != nullptr)
 		*OutFavoriteRating = Parms.OutFavoriteRating;
@@ -205,12 +226,15 @@ class FName ULevelSequenceShotMetaDataLibrary::GetFavoriteRatingAssetTag()
 
 	Params::LevelSequenceShotMetaDataLibrary_GetFavoriteRatingAssetTag Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetFavoriteRatingAssetTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -234,12 +258,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetFavoriteRatingByAssetData(const struc
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetFavoriteRatingByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFavoriteRating != nullptr)
 		*OutFavoriteRating = Parms.OutFavoriteRating;
@@ -266,12 +293,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsFlagged(const class ULevelSequence*
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsFlagged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsFlagged != nullptr)
 		*bOutIsFlagged = Parms.bOutIsFlagged;
@@ -294,12 +324,15 @@ class FName ULevelSequenceShotMetaDataLibrary::GetIsFlaggedAssetTag()
 
 	Params::LevelSequenceShotMetaDataLibrary_GetIsFlaggedAssetTag Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsFlaggedAssetTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -323,12 +356,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsFlaggedByAssetData(const struct FAs
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsFlaggedByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsFlagged != nullptr)
 		*bOutIsFlagged = Parms.bOutIsFlagged;
@@ -355,12 +391,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsNoGood(const class ULevelSequence* 
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsNoGood"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutNoGood != nullptr)
 		*bOutNoGood = Parms.bOutNoGood;
@@ -383,12 +422,15 @@ class FName ULevelSequenceShotMetaDataLibrary::GetIsNoGoodAssetTag()
 
 	Params::LevelSequenceShotMetaDataLibrary_GetIsNoGoodAssetTag Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsNoGoodAssetTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -412,12 +454,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsNoGoodByAssetData(const struct FAss
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsNoGoodByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutNoGood != nullptr)
 		*bOutNoGood = Parms.bOutNoGood;
@@ -444,12 +489,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsRecorded(const class ULevelSequence
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsRecorded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsRecorded != nullptr)
 		*bOutIsRecorded = Parms.bOutIsRecorded;
@@ -472,12 +520,15 @@ class FName ULevelSequenceShotMetaDataLibrary::GetIsRecordedAssetTag()
 
 	Params::LevelSequenceShotMetaDataLibrary_GetIsRecordedAssetTag Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsRecordedAssetTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -501,12 +552,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsRecordedByAssetData(const struct FA
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsRecordedByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsRecorded != nullptr)
 		*bOutIsRecorded = Parms.bOutIsRecorded;
@@ -533,12 +587,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsSubSequence(const class ULevelSeque
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsSubSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsSubSequence != nullptr)
 		*bOutIsSubSequence = Parms.bOutIsSubSequence;
@@ -561,12 +618,15 @@ class FName ULevelSequenceShotMetaDataLibrary::GetIsSubSequenceAssetTag()
 
 	Params::LevelSequenceShotMetaDataLibrary_GetIsSubSequenceAssetTag Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsSubSequenceAssetTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -590,12 +650,15 @@ bool ULevelSequenceShotMetaDataLibrary::GetIsSubSequenceByAssetData(const struct
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "GetIsSubSequenceByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsSubSequence != nullptr)
 		*bOutIsSubSequence = Parms.bOutIsSubSequence;
@@ -621,12 +684,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasFavoriteRating(const class ULevelSequ
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasFavoriteRating"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -649,12 +715,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasFavoriteRatingByAssetData(const struc
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasFavoriteRatingByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -677,12 +746,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsFlagged(const class ULevelSequence*
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsFlagged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -705,12 +777,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsFlaggedByAssetData(const struct FAs
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsFlaggedByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -733,12 +808,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsNoGood(const class ULevelSequence* 
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsNoGood"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -761,12 +839,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsNoGoodByAssetData(const struct FAss
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsNoGoodByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -789,12 +870,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsRecorded(const class ULevelSequence
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsRecorded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -817,12 +901,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsRecordedByAssetData(const struct FA
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsRecordedByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -845,12 +932,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsSubSequence(const class ULevelSeque
 
 	Parms.InLevelSequence = InLevelSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsSubSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -873,12 +963,15 @@ bool ULevelSequenceShotMetaDataLibrary::HasIsSubSequenceByAssetData(const struct
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "HasIsSubSequenceByAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -902,12 +995,15 @@ void ULevelSequenceShotMetaDataLibrary::SetFavoriteRating(class ULevelSequence* 
 	Parms.InLevelSequence = InLevelSequence;
 	Parms.InFavoriteRating = InFavoriteRating;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "SetFavoriteRating"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -929,12 +1025,15 @@ void ULevelSequenceShotMetaDataLibrary::SetIsFlagged(class ULevelSequence* InLev
 	Parms.InLevelSequence = InLevelSequence;
 	Parms.bInIsFlagged = bInIsFlagged;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "SetIsFlagged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -956,12 +1055,15 @@ void ULevelSequenceShotMetaDataLibrary::SetIsNoGood(class ULevelSequence* InLeve
 	Parms.InLevelSequence = InLevelSequence;
 	Parms.bInIsNoGood = bInIsNoGood;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "SetIsNoGood"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -983,12 +1085,15 @@ void ULevelSequenceShotMetaDataLibrary::SetIsRecorded(class ULevelSequence* InLe
 	Parms.InLevelSequence = InLevelSequence;
 	Parms.bInIsRecorded = bInIsRecorded;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "SetIsRecorded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1010,12 +1115,15 @@ void ULevelSequenceShotMetaDataLibrary::SetIsSubSequence(class ULevelSequence* I
 	Parms.InLevelSequence = InLevelSequence;
 	Parms.bInIsSubSequence = bInIsSubSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceShotMetaDataLibrary", "SetIsSubSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1036,12 +1144,15 @@ class UObject* ULevelSequence::CopyMetaData(class UObject* InMetaData)
 
 	Parms.InMetaData = InMetaData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequence", "CopyMetaData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1064,12 +1175,15 @@ class UObject* ULevelSequence::FindOrAddMetaDataByClass(TSubclassOf<class UObjec
 
 	Parms.InClass = InClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequence", "FindOrAddMetaDataByClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1091,12 +1205,15 @@ void ULevelSequence::RemoveMetaDataByClass(TSubclassOf<class UObject> InClass)
 
 	Parms.InClass = InClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequence", "RemoveMetaDataByClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1117,12 +1234,15 @@ class UObject* ULevelSequence::FindMetaDataByClass(TSubclassOf<class UObject> In
 
 	Parms.InClass = InClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequence", "FindMetaDataByClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1137,18 +1257,21 @@ class UObject* ULevelSequence::FindMetaDataByClass(TSubclassOf<class UObject> In
 bool ULevelSequence::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"AddAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_AddAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1163,18 +1286,21 @@ bool ULevelSequence::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> I
 class UAssetUserData* ULevelSequence::GetAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"GetAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_GetAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1189,18 +1315,21 @@ class UAssetUserData* ULevelSequence::GetAssetUserDataOfClass(TSubclassOf<class 
 bool ULevelSequence::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"HasAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_HasAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1222,12 +1351,15 @@ void ULevelSequenceBurnInOptions::SetBurnIn(const struct FSoftClassPath& InBurnI
 
 	Parms.InBurnInClass = std::move(InBurnInClass);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceBurnInOptions", "SetBurnIn"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1251,12 +1383,15 @@ void ALevelSequenceActor::AddBinding(const struct FMovieSceneObjectBindingID& Bi
 	Parms.Actor = Actor;
 	Parms.bAllowBindingsFromAsset = bAllowBindingsFromAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "AddBinding"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1280,12 +1415,15 @@ void ALevelSequenceActor::AddBindingByTag(class FName BindingTag, class AActor* 
 	Parms.Actor = Actor;
 	Parms.bAllowBindingsFromAsset = bAllowBindingsFromAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "AddBindingByTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1299,12 +1437,15 @@ void ALevelSequenceActor::HideBurnin()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LevelSequenceActor", "HideBurnin");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "HideBurnin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1326,12 +1467,15 @@ void ALevelSequenceActor::RemoveBinding(const struct FMovieSceneObjectBindingID&
 	Parms.Binding = std::move(Binding);
 	Parms.Actor = Actor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "RemoveBinding"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1353,12 +1497,15 @@ void ALevelSequenceActor::RemoveBindingByTag(class FName Tag, class AActor* Acto
 	Parms.Tag = Tag;
 	Parms.Actor = Actor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "RemoveBindingByTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1378,12 +1525,15 @@ void ALevelSequenceActor::ResetBinding(const struct FMovieSceneObjectBindingID& 
 
 	Parms.Binding = std::move(Binding);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "ResetBinding"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1397,12 +1547,15 @@ void ALevelSequenceActor::ResetBindings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LevelSequenceActor", "ResetBindings");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "ResetBindings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1426,12 +1579,15 @@ void ALevelSequenceActor::SetBinding(const struct FMovieSceneObjectBindingID& Bi
 	Parms.Actors = std::move(Actors);
 	Parms.bAllowBindingsFromAsset = bAllowBindingsFromAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "SetBinding"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1455,12 +1611,15 @@ void ALevelSequenceActor::SetBindingByTag(class FName BindingTag, const TArray<c
 	Parms.Actors = std::move(Actors);
 	Parms.bAllowBindingsFromAsset = bAllowBindingsFromAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "SetBindingByTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1480,12 +1639,15 @@ void ALevelSequenceActor::SetReplicatePlayback(bool ReplicatePlayback)
 
 	Parms.ReplicatePlayback = ReplicatePlayback;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "SetReplicatePlayback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1505,12 +1667,15 @@ void ALevelSequenceActor::SetSequence(class ULevelSequence* InSequence)
 
 	Parms.InSequence = InSequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "SetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1524,12 +1689,15 @@ void ALevelSequenceActor::ShowBurnin()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LevelSequenceActor", "ShowBurnin");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "ShowBurnin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1550,12 +1718,15 @@ struct FMovieSceneObjectBindingID ALevelSequenceActor::FindNamedBinding(class FN
 
 	Parms.Tag = Tag;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "FindNamedBinding"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1578,12 +1749,15 @@ const TArray<struct FMovieSceneObjectBindingID> ALevelSequenceActor::FindNamedBi
 
 	Parms.Tag = Tag;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "FindNamedBindings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1603,12 +1777,15 @@ class ULevelSequence* ALevelSequenceActor::GetSequence() const
 
 	Params::LevelSequenceActor_GetSequence Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "GetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1628,12 +1805,15 @@ class ULevelSequencePlayer* ALevelSequenceActor::GetSequencePlayer() const
 
 	Params::LevelSequenceActor_GetSequencePlayer Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceActor", "GetSequencePlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1653,7 +1833,10 @@ void ULevelSequenceBurnIn::SetSettings(class UObject* InSettings)
 
 	Parms.InSettings = InSettings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "LevelSequenceBurnIn", "SetSettings"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1669,12 +1852,15 @@ TSubclassOf<class ULevelSequenceBurnInInitSettings> ULevelSequenceBurnIn::GetSet
 
 	Params::LevelSequenceBurnIn_GetSettingsClass Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceBurnIn", "GetSettingsClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1697,12 +1883,15 @@ class AActor* ULevelSequenceDirector::GetBoundActor(const struct FMovieSceneObje
 
 	Parms.ObjectBinding = std::move(ObjectBinding);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetBoundActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1725,12 +1914,15 @@ TArray<class AActor*> ULevelSequenceDirector::GetBoundActors(const struct FMovie
 
 	Parms.ObjectBinding = std::move(ObjectBinding);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetBoundActors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1753,12 +1945,15 @@ class UObject* ULevelSequenceDirector::GetBoundObject(const struct FMovieSceneOb
 
 	Parms.ObjectBinding = std::move(ObjectBinding);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetBoundObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1781,12 +1976,15 @@ TArray<class UObject*> ULevelSequenceDirector::GetBoundObjects(const struct FMov
 
 	Parms.ObjectBinding = std::move(ObjectBinding);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetBoundObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1806,12 +2004,15 @@ class UMovieSceneSequence* ULevelSequenceDirector::GetSequence()
 
 	Params::LevelSequenceDirector_GetSequence Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1825,7 +2026,10 @@ void ULevelSequenceDirector::OnCreated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCreated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "OnCreated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1843,12 +2047,15 @@ struct FQualifiedFrameTime ULevelSequenceDirector::GetCurrentTime() const
 
 	Params::LevelSequenceDirector_GetCurrentTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetCurrentTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1868,12 +2075,15 @@ struct FQualifiedFrameTime ULevelSequenceDirector::GetRootSequenceTime() const
 
 	Params::LevelSequenceDirector_GetRootSequenceTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceDirector", "GetRootSequenceTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1901,12 +2111,15 @@ class ULevelSequencePlayer* ULevelSequencePlayer::CreateLevelSequencePlayer(clas
 	Parms.LevelSequence = LevelSequence;
 	Parms.Settings = std::move(Settings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequencePlayer", "CreateLevelSequencePlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutActor != nullptr)
 		*OutActor = Parms.OutActor;
@@ -1929,12 +2142,15 @@ class UCameraComponent* ULevelSequencePlayer::GetActiveCameraComponent() const
 
 	Params::LevelSequencePlayer_GetActiveCameraComponent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequencePlayer", "GetActiveCameraComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1950,12 +2166,15 @@ void ALevelSequenceMediaController::OnRep_ServerStartTimeSeconds()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LevelSequenceMediaController", "OnRep_ServerStartTimeSeconds");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceMediaController", "OnRep_ServerStartTimeSeconds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1969,12 +2188,15 @@ void ALevelSequenceMediaController::Play()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LevelSequenceMediaController", "Play");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceMediaController", "Play"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1994,12 +2216,15 @@ void ALevelSequenceMediaController::SynchronizeToServer(float DesyncThresholdSec
 
 	Parms.DesyncThresholdSeconds = DesyncThresholdSeconds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceMediaController", "SynchronizeToServer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2017,12 +2242,15 @@ class UMediaComponent* ALevelSequenceMediaController::GetMediaComponent() const
 
 	Params::LevelSequenceMediaController_GetMediaComponent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceMediaController", "GetMediaComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2042,12 +2270,15 @@ class ALevelSequenceActor* ALevelSequenceMediaController::GetSequence() const
 
 	Params::LevelSequenceMediaController_GetSequence Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LevelSequenceMediaController", "GetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2063,19 +2294,22 @@ class ALevelSequenceActor* ALevelSequenceMediaController::GetSequence() const
 struct FFrameTime ALevelSequenceMediaController::OnRequestCurrentTime(const struct FQualifiedFrameTime& InCurrentTime, float InPlayRate)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRequestCurrentTime", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMovieSceneCustomClockSource::StaticClass(), GetStaticName(L"OnRequestCurrentTime", FnName));
 
 	Params::MovieSceneCustomClockSource_OnRequestCurrentTime Parms{};
 
 	Parms.InCurrentTime = std::move(InCurrentTime);
 	Parms.InPlayRate = InPlayRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnRequestCurrentTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2089,18 +2323,21 @@ struct FFrameTime ALevelSequenceMediaController::OnRequestCurrentTime(const stru
 void ALevelSequenceMediaController::OnStartPlaying(const struct FQualifiedFrameTime& InStartTime)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStartPlaying", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMovieSceneCustomClockSource::StaticClass(), GetStaticName(L"OnStartPlaying", FnName));
 
 	Params::MovieSceneCustomClockSource_OnStartPlaying Parms{};
 
 	Parms.InStartTime = std::move(InStartTime);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnStartPlaying"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2112,18 +2349,21 @@ void ALevelSequenceMediaController::OnStartPlaying(const struct FQualifiedFrameT
 void ALevelSequenceMediaController::OnStopPlaying(const struct FQualifiedFrameTime& InStopTime)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnStopPlaying", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMovieSceneCustomClockSource::StaticClass(), GetStaticName(L"OnStopPlaying", FnName));
 
 	Params::MovieSceneCustomClockSource_OnStopPlaying Parms{};
 
 	Parms.InStopTime = std::move(InStopTime);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnStopPlaying"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2136,19 +2376,22 @@ void ALevelSequenceMediaController::OnStopPlaying(const struct FQualifiedFrameTi
 void ALevelSequenceMediaController::OnTick(float DeltaSeconds, float InPlayRate)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTick", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMovieSceneCustomClockSource::StaticClass(), GetStaticName(L"OnTick", FnName));
 
 	Params::MovieSceneCustomClockSource_OnTick Parms{};
 
 	Parms.DeltaSeconds = DeltaSeconds;
 	Parms.InPlayRate = InPlayRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MovieSceneCustomClockSource", "OnTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

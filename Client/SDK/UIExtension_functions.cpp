@@ -37,12 +37,15 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsData(cons
 	Parms.Data = Data;
 	Parms.Priority = Priority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -71,12 +74,15 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsDataForCo
 	Parms.Data = Data;
 	Parms.Priority = Priority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsDataForContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -103,12 +109,15 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsWidget(co
 	Parms.WidgetClass = WidgetClass;
 	Parms.Priority = Priority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -137,12 +146,15 @@ struct FUIExtensionHandle UUIExtensionSubsystem::K2_RegisterExtensionAsWidgetFor
 	Parms.ContextObject = ContextObject;
 	Parms.Priority = Priority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionAsWidgetForContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -171,12 +183,15 @@ struct FUIExtensionPointHandle UUIExtensionSubsystem::K2_RegisterExtensionPoint(
 	Parms.AllowedDataClasses = std::move(AllowedDataClasses);
 	Parms.ExtensionCallback = ExtensionCallback;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "K2_RegisterExtensionPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -198,12 +213,15 @@ void UUIExtensionSubsystem::UnregisterExtension(const struct FUIExtensionHandle&
 
 	Parms.ExtensionHandle = std::move(ExtensionHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "UnregisterExtension"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -223,12 +241,15 @@ void UUIExtensionSubsystem::UnregisterExtensionPoint(const struct FUIExtensionPo
 
 	Parms.ExtensionPointHandle = std::move(ExtensionPointHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionSubsystem", "UnregisterExtensionPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -249,12 +270,15 @@ bool UUIExtensionHandleFunctions::IsValid(struct FUIExtensionHandle& Handle)
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionHandleFunctions", "IsValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Handle = std::move(Parms.Handle);
 
@@ -278,12 +302,15 @@ void UUIExtensionHandleFunctions::Unregister(struct FUIExtensionHandle& Handle)
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionHandleFunctions", "Unregister"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Handle = std::move(Parms.Handle);
 }
@@ -306,12 +333,15 @@ bool UUIExtensionPointHandleFunctions::IsValid(struct FUIExtensionPointHandle& H
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionPointHandleFunctions", "IsValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Handle = std::move(Parms.Handle);
 
@@ -335,12 +365,15 @@ void UUIExtensionPointHandleFunctions::Unregister(struct FUIExtensionPointHandle
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIExtensionPointHandleFunctions", "Unregister"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Handle = std::move(Parms.Handle);
 }

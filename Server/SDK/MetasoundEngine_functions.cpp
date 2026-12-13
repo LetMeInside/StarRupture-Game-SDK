@@ -33,12 +33,15 @@ class FString UMetasoundFrontendLiteralBlueprintAccess::Conv_MetaSoundLiteralToS
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "Conv_MetaSoundLiteralToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -61,12 +64,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateBoolArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -89,12 +95,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateBoolMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -117,12 +126,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateFloatArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -145,12 +157,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateFloatMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -173,12 +188,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateIntArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -201,12 +219,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateIntMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -229,12 +250,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Param = std::move(Param);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateMetaSoundLiteralFromParam"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -257,12 +281,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateObjectArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -285,12 +312,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateObjectMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -313,12 +343,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateStringArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -341,12 +374,15 @@ struct FMetasoundFrontendLiteral UMetasoundFrontendLiteralBlueprintAccess::Creat
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "CreateStringMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -370,12 +406,15 @@ TArray<bool> UMetasoundFrontendLiteralBlueprintAccess::GetBoolArrayValueFromLite
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetBoolArrayValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -402,12 +441,15 @@ bool UMetasoundFrontendLiteralBlueprintAccess::GetBoolValueFromLiteral(const str
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetBoolValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -434,12 +476,15 @@ TArray<float> UMetasoundFrontendLiteralBlueprintAccess::GetFloatArrayValueFromLi
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetFloatArrayValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -466,12 +511,15 @@ float UMetasoundFrontendLiteralBlueprintAccess::GetFloatValueFromLiteral(const s
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetFloatValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -498,12 +546,15 @@ TArray<int32> UMetasoundFrontendLiteralBlueprintAccess::GetIntArrayValueFromLite
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetIntArrayValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -530,12 +581,15 @@ int32 UMetasoundFrontendLiteralBlueprintAccess::GetIntValueFromLiteral(const str
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetIntValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -562,12 +616,15 @@ TArray<class UObject*> UMetasoundFrontendLiteralBlueprintAccess::GetObjectArrayV
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetObjectArrayValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -594,12 +651,15 @@ class UObject* UMetasoundFrontendLiteralBlueprintAccess::GetObjectValueFromLiter
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetObjectValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -626,12 +686,15 @@ TArray<class FString> UMetasoundFrontendLiteralBlueprintAccess::GetStringArrayVa
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetStringArrayValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -658,12 +721,15 @@ class FString UMetasoundFrontendLiteralBlueprintAccess::GetStringValueFromLitera
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetStringValueFromLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -689,12 +755,15 @@ EMetasoundFrontendLiteralType UMetasoundFrontendLiteralBlueprintAccess::GetType(
 
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundFrontendLiteralBlueprintAccess", "GetType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -717,12 +786,15 @@ class UMetasoundGeneratorHandle* UMetasoundGeneratorHandle::CreateMetaSoundGener
 
 	Parms.OnComponent = OnComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "CreateMetaSoundGeneratorHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -745,12 +817,15 @@ bool UMetasoundGeneratorHandle::ApplyParameterPack(class UMetasoundParameterPack
 
 	Parms.Pack = Pack;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "ApplyParameterPack"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -779,12 +854,15 @@ bool UMetasoundGeneratorHandle::WatchOutput(class FName OutputName, const TDeleg
 	Parms.AnalyzerName = AnalyzerName;
 	Parms.AnalyzerOutputName = AnalyzerOutputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "WatchOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -806,12 +884,15 @@ void UMetasoundGeneratorHandle::EnableRuntimeRenderTiming(bool Enable) const
 
 	Parms.Enable = Enable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "EnableRuntimeRenderTiming"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -829,12 +910,15 @@ double UMetasoundGeneratorHandle::GetCPUCoreUtilization() const
 
 	Params::MetasoundGeneratorHandle_GetCPUCoreUtilization Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "GetCPUCoreUtilization"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -850,12 +934,15 @@ void UMetasoundGeneratorHandle::UpdateWatchers() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("MetasoundGeneratorHandle", "UpdateWatchers");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundGeneratorHandle", "UpdateWatchers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -877,12 +964,15 @@ void UMetaSoundCacheSubsystem::PrecacheMetaSound(class UMetaSoundSource* InMetaS
 	Parms.InMetaSound = InMetaSound;
 	Parms.InNumInstances = InNumInstances;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "PrecacheMetaSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -902,12 +992,15 @@ void UMetaSoundCacheSubsystem::RemoveCachedOperatorsForMetaSound(class UMetaSoun
 
 	Parms.InMetaSound = InMetaSound;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "RemoveCachedOperatorsForMetaSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -929,12 +1022,15 @@ void UMetaSoundCacheSubsystem::TouchOrPrecacheMetaSound(class UMetaSoundSource* 
 	Parms.InMetaSound = InMetaSound;
 	Parms.InNumInstances = InNumInstances;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundCacheSubsystem", "TouchOrPrecacheMetaSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -956,12 +1052,15 @@ bool UMetasoundOutputBlueprintAccess::GetBool(const struct FMetaSoundOutput& Out
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetBool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Success != nullptr)
 		*Success = Parms.Success;
@@ -988,12 +1087,15 @@ float UMetasoundOutputBlueprintAccess::GetFloat(const struct FMetaSoundOutput& O
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetFloat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Success != nullptr)
 		*Success = Parms.Success;
@@ -1020,12 +1122,15 @@ int32 UMetasoundOutputBlueprintAccess::GetInt32(const struct FMetaSoundOutput& O
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetInt32"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Success != nullptr)
 		*Success = Parms.Success;
@@ -1052,12 +1157,15 @@ class FString UMetasoundOutputBlueprintAccess::GetString(const struct FMetaSound
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Success != nullptr)
 		*Success = Parms.Success;
@@ -1084,12 +1192,15 @@ double UMetasoundOutputBlueprintAccess::GetTimeSeconds(const struct FMetaSoundOu
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "GetTimeSeconds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Success != nullptr)
 		*Success = Parms.Success;
@@ -1115,12 +1226,15 @@ bool UMetasoundOutputBlueprintAccess::IsBool(const struct FMetaSoundOutput& Outp
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsBool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1143,12 +1257,15 @@ bool UMetasoundOutputBlueprintAccess::IsFloat(const struct FMetaSoundOutput& Out
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsFloat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1171,12 +1288,15 @@ bool UMetasoundOutputBlueprintAccess::IsInt32(const struct FMetaSoundOutput& Out
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsInt32"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1199,12 +1319,15 @@ bool UMetasoundOutputBlueprintAccess::IsString(const struct FMetaSoundOutput& Ou
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1227,12 +1350,15 @@ bool UMetasoundOutputBlueprintAccess::IsTime(const struct FMetaSoundOutput& Outp
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetasoundOutputBlueprintAccess", "IsTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1263,12 +1389,15 @@ bool UMetaSoundOutputSubsystem::UnwatchOutput(class UAudioComponent* AudioCompon
 	Parms.AnalyzerName = AnalyzerName;
 	Parms.AnalyzerOutputName = AnalyzerOutputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundOutputSubsystem", "UnwatchOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1299,12 +1428,15 @@ bool UMetaSoundOutputSubsystem::WatchOutput(class UAudioComponent* AudioComponen
 	Parms.AnalyzerName = AnalyzerName;
 	Parms.AnalyzerOutputName = AnalyzerOutputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundOutputSubsystem", "WatchOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1324,12 +1456,15 @@ TArray<class FName> UMetaSoundQualityHelper::GetQualityNames()
 
 	Params::MetaSoundQualityHelper_GetQualityNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundQualityHelper", "GetQualityNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1351,12 +1486,15 @@ void UMetaSoundAssetSubsystem::RegisterAssetClassesInDirectories(const TArray<st
 
 	Parms.Directories = std::move(Directories);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundAssetSubsystem", "RegisterAssetClassesInDirectories"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1376,12 +1514,15 @@ void UMetaSoundAssetSubsystem::UnregisterAssetClassesInDirectories(const TArray<
 
 	Parms.Directories = std::move(Directories);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundAssetSubsystem", "UnregisterAssetClassesInDirectories"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1409,12 +1550,15 @@ struct FMetaSoundBuilderNodeOutputHandle UMetaSoundBuilderBase::AddGraphInputNod
 	Parms.DefaultValue = std::move(DefaultValue);
 	Parms.bIsConstructorInput = bIsConstructorInput;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphInputNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1447,12 +1591,15 @@ struct FMetaSoundBuilderNodeInputHandle UMetaSoundBuilderBase::AddGraphOutputNod
 	Parms.DefaultValue = std::move(DefaultValue);
 	Parms.bIsConstructorOutput = bIsConstructorOutput;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphOutputNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1482,12 +1629,15 @@ void UMetaSoundBuilderBase::AddGraphVariable(class FName Name_0, class FName Dat
 	Parms.DataType = DataType;
 	Parms.DefaultValue = std::move(DefaultValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1512,12 +1662,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddGraphVariableGetDelayedNod
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableGetDelayedNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1544,12 +1697,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddGraphVariableGetNode(class
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableGetNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1576,12 +1732,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddGraphVariableSetNode(class
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddGraphVariableSetNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1607,12 +1766,15 @@ void UMetaSoundBuilderBase::AddInterface(class FName InterfaceName, EMetaSoundBu
 
 	Parms.InterfaceName = InterfaceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddInterface"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1637,12 +1799,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddNode(const TScriptInterfac
 
 	Parms.NodeClass = NodeClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1671,12 +1836,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::AddNodeByClassName(const stru
 	Parms.ClassName = std::move(ClassName);
 	Parms.MajorVersion = MajorVersion;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "AddNodeByClassName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1703,12 +1871,15 @@ void UMetaSoundBuilderBase::BuildAndOverwriteMetaSound(TScriptInterface<class IM
 	Parms.ExistingMetaSound = ExistingMetaSound;
 	Parms.bForceUniqueClassName = bForceUniqueClassName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "BuildAndOverwriteMetaSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1730,12 +1901,15 @@ TArray<struct FMetaSoundBuilderNodeOutputHandle> UMetaSoundBuilderBase::ConnectN
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeInputsToMatchingGraphInterfaceInputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1763,12 +1937,15 @@ void UMetaSoundBuilderBase::ConnectNodeInputToGraphInput(class FName GraphInputN
 	Parms.GraphInputName = GraphInputName;
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeInputToGraphInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1793,12 +1970,15 @@ TArray<struct FMetaSoundBuilderNodeInputHandle> UMetaSoundBuilderBase::ConnectNo
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeOutputsToMatchingGraphInterfaceOutputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1826,12 +2006,15 @@ void UMetaSoundBuilderBase::ConnectNodeOutputToGraphOutput(class FName GraphOutp
 	Parms.GraphOutputName = GraphOutputName;
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodeOutputToGraphOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1857,12 +2040,15 @@ void UMetaSoundBuilderBase::ConnectNodes(const struct FMetaSoundBuilderNodeOutpu
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1888,12 +2074,15 @@ void UMetaSoundBuilderBase::ConnectNodesByInterfaceBindings(const struct FMetaSo
 	Parms.FromNodeHandle = std::move(FromNodeHandle);
 	Parms.ToNodeHandle = std::move(ToNodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConnectNodesByInterfaceBindings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1914,12 +2103,15 @@ void UMetaSoundBuilderBase::ConvertFromPreset(EMetaSoundBuilderResult* OutResult
 
 	Params::MetaSoundBuilderBase_ConvertFromPreset Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConvertFromPreset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1943,12 +2135,15 @@ void UMetaSoundBuilderBase::ConvertToPreset(const TScriptInterface<class IMetaSo
 
 	Parms.ReferencedNodeClass = ReferencedNodeClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ConvertToPreset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -1972,12 +2167,15 @@ void UMetaSoundBuilderBase::DisconnectNodeInput(const struct FMetaSoundBuilderNo
 
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodeInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2001,12 +2199,15 @@ void UMetaSoundBuilderBase::DisconnectNodeOutput(const struct FMetaSoundBuilderN
 
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodeOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2032,12 +2233,15 @@ void UMetaSoundBuilderBase::DisconnectNodes(const struct FMetaSoundBuilderNodeOu
 	Parms.NodeOutputHandle = std::move(NodeOutputHandle);
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2063,12 +2267,15 @@ void UMetaSoundBuilderBase::DisconnectNodesByInterfaceBindings(const struct FMet
 	Parms.FromNodeHandle = std::move(FromNodeHandle);
 	Parms.ToNodeHandle = std::move(ToNodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "DisconnectNodesByInterfaceBindings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2095,12 +2302,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindGraphInputNode(class FNam
 
 	Parms.InputName = InputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindGraphInputNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDataType != nullptr)
 		*OutDataType = Parms.OutDataType;
@@ -2135,12 +2345,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindGraphOutputNode(class FNa
 
 	Parms.OutputName = OutputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindGraphOutputNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDataType != nullptr)
 		*OutDataType = Parms.OutDataType;
@@ -2173,12 +2386,15 @@ TArray<struct FMetaSoundNodeHandle> UMetaSoundBuilderBase::FindInterfaceInputNod
 
 	Parms.InterfaceName = InterfaceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindInterfaceInputNodes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2205,12 +2421,15 @@ TArray<struct FMetaSoundNodeHandle> UMetaSoundBuilderBase::FindInterfaceOutputNo
 
 	Parms.InterfaceName = InterfaceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindInterfaceOutputNodes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2237,12 +2456,15 @@ struct FMetasoundFrontendVersion UMetaSoundBuilderBase::FindNodeClassVersion(con
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeClassVersion"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2271,12 +2493,15 @@ struct FMetaSoundBuilderNodeInputHandle UMetaSoundBuilderBase::FindNodeInputByNa
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.InputName = InputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2303,12 +2528,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindNodeInputParent(const str
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputParent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2335,12 +2563,15 @@ TArray<struct FMetaSoundBuilderNodeInputHandle> UMetaSoundBuilderBase::FindNodeI
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2369,12 +2600,15 @@ TArray<struct FMetaSoundBuilderNodeInputHandle> UMetaSoundBuilderBase::FindNodeI
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.DataType = DataType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeInputsByDataType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2403,12 +2637,15 @@ struct FMetaSoundBuilderNodeOutputHandle UMetaSoundBuilderBase::FindNodeOutputBy
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.OutputName = OutputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2435,12 +2672,15 @@ struct FMetaSoundNodeHandle UMetaSoundBuilderBase::FindNodeOutputParent(const st
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputParent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2467,12 +2707,15 @@ TArray<struct FMetaSoundBuilderNodeOutputHandle> UMetaSoundBuilderBase::FindNode
 
 	Parms.NodeHandle = std::move(NodeHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2501,12 +2744,15 @@ TArray<struct FMetaSoundBuilderNodeOutputHandle> UMetaSoundBuilderBase::FindNode
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.DataType = DataType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "FindNodeOutputsByDataType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2533,12 +2779,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetNodeInputClassDefault
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputClassDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2566,12 +2815,15 @@ void UMetaSoundBuilderBase::GetNodeInputData(const struct FMetaSoundBuilderNodeI
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Name_0 != nullptr)
 		*Name_0 = Parms.Name_0;
@@ -2602,12 +2854,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetNodeInputDefault(cons
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2635,12 +2890,15 @@ void UMetaSoundBuilderBase::GetNodeOutputData(const struct FMetaSoundBuilderNode
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeOutputData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Name_0 != nullptr)
 		*Name_0 = Parms.Name_0;
@@ -2670,12 +2928,15 @@ void UMetaSoundBuilderBase::RemoveGraphInput(class FName Name_0, EMetaSoundBuild
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2699,12 +2960,15 @@ void UMetaSoundBuilderBase::RemoveGraphOutput(class FName Name_0, EMetaSoundBuil
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2728,12 +2992,15 @@ void UMetaSoundBuilderBase::RemoveGraphVariable(class FName Name_0, EMetaSoundBu
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveGraphVariable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2757,12 +3024,15 @@ void UMetaSoundBuilderBase::RemoveInterface(class FName InterfaceName, EMetaSoun
 
 	Parms.InterfaceName = InterfaceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveInterface"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2788,12 +3058,15 @@ void UMetaSoundBuilderBase::RemoveNode(const struct FMetaSoundNodeHandle& NodeHa
 	Parms.NodeHandle = std::move(NodeHandle);
 	Parms.bRemoveUnusedDependencies = bRemoveUnusedDependencies;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2817,12 +3090,15 @@ void UMetaSoundBuilderBase::RemoveNodeInputDefault(const struct FMetaSoundBuilde
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveNodeInputDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2839,12 +3115,15 @@ void UMetaSoundBuilderBase::RemoveUnusedDependencies()
 	if (Func == nullptr)
 		Func = Class->GetFunction("MetaSoundBuilderBase", "RemoveUnusedDependencies");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "RemoveUnusedDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2867,12 +3146,15 @@ void UMetaSoundBuilderBase::SetGraphInputAccessType(class FName InputName, EMeta
 	Parms.InputName = InputName;
 	Parms.AccessType = AccessType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputAccessType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2898,12 +3180,15 @@ void UMetaSoundBuilderBase::SetGraphInputDataType(class FName InputName, class F
 	Parms.InputName = InputName;
 	Parms.DataType = DataType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputDataType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2929,12 +3214,15 @@ void UMetaSoundBuilderBase::SetGraphInputDefault(class FName InputName, const st
 	Parms.InputName = InputName;
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2960,12 +3248,15 @@ void UMetaSoundBuilderBase::SetGraphInputName(class FName InputName, class FName
 	Parms.InputName = InputName;
 	Parms.NewName = NewName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphInputName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -2991,12 +3282,15 @@ void UMetaSoundBuilderBase::SetGraphOutputAccessType(class FName OutputName, EMe
 	Parms.OutputName = OutputName;
 	Parms.AccessType = AccessType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputAccessType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3022,12 +3316,15 @@ void UMetaSoundBuilderBase::SetGraphOutputDataType(class FName OutputName, class
 	Parms.OutputName = OutputName;
 	Parms.DataType = DataType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputDataType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3053,12 +3350,15 @@ void UMetaSoundBuilderBase::SetGraphOutputName(class FName OutputName, class FNa
 	Parms.OutputName = OutputName;
 	Parms.NewName = NewName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetGraphOutputName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3084,12 +3384,15 @@ void UMetaSoundBuilderBase::SetNodeInputDefault(const struct FMetaSoundBuilderNo
 	Parms.NodeInputHandle = std::move(NodeInputHandle);
 	Parms.Literal = std::move(Literal);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "SetNodeInputDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3115,12 +3418,15 @@ TScriptInterface<class IMetaSoundDocumentInterface> UMetaSoundBuilderBase::Build
 	Parms.Parent = Parent;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "Build"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3143,12 +3449,15 @@ TScriptInterface<class IMetaSoundDocumentInterface> UMetaSoundBuilderBase::Build
 
 	Parms.NameBase = NameBase;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "BuildNewMetaSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3171,12 +3480,15 @@ bool UMetaSoundBuilderBase::ContainsNode(const struct FMetaSoundNodeHandle& Node
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3199,12 +3511,15 @@ bool UMetaSoundBuilderBase::ContainsNodeInput(const struct FMetaSoundBuilderNode
 
 	Parms.Input = std::move(Input);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNodeInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3227,12 +3542,15 @@ bool UMetaSoundBuilderBase::ContainsNodeOutput(const struct FMetaSoundBuilderNod
 
 	Parms.Output = std::move(Output);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "ContainsNodeOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3256,12 +3574,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetGraphInputDefault(cla
 
 	Parms.InputName = InputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphInputDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3285,12 +3606,15 @@ TArray<class FName> UMetaSoundBuilderBase::GetGraphInputNames(EMetaSoundBuilderR
 
 	Params::MetaSoundBuilderBase_GetGraphInputNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphInputNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3314,12 +3638,15 @@ TArray<class FName> UMetaSoundBuilderBase::GetGraphOutputNames(EMetaSoundBuilder
 
 	Params::MetaSoundBuilderBase_GetGraphOutputNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphOutputNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3346,12 +3673,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderBase::GetGraphVariableDefault(
 
 	Parms.VariableName = VariableName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetGraphVariableDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3377,12 +3707,15 @@ bool UMetaSoundBuilderBase::GetNodeInputIsConstructorPin(const struct FMetaSound
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeInputIsConstructorPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3405,12 +3738,15 @@ bool UMetaSoundBuilderBase::GetNodeOutputIsConstructorPin(const struct FMetaSoun
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetNodeOutputIsConstructorPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3430,12 +3766,15 @@ class UObject* UMetaSoundBuilderBase::GetReferencedPresetAsset() const
 
 	Params::MetaSoundBuilderBase_GetReferencedPresetAsset Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetReferencedPresetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3455,12 +3794,15 @@ struct FMetasoundFrontendClassName UMetaSoundBuilderBase::GetRootGraphClassName(
 
 	Params::MetaSoundBuilderBase_GetRootGraphClassName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "GetRootGraphClassName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3483,12 +3825,15 @@ bool UMetaSoundBuilderBase::InterfaceIsDeclared(class FName InterfaceName) const
 
 	Parms.InterfaceName = InterfaceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "InterfaceIsDeclared"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3508,12 +3853,15 @@ bool UMetaSoundBuilderBase::IsPreset() const
 
 	Params::MetaSoundBuilderBase_IsPreset Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "IsPreset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3536,12 +3884,15 @@ bool UMetaSoundBuilderBase::NodeInputIsConnected(const struct FMetaSoundBuilderN
 
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodeInputIsConnected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3564,12 +3915,15 @@ bool UMetaSoundBuilderBase::NodeOutputIsConnected(const struct FMetaSoundBuilder
 
 	Parms.OutputHandle = std::move(OutputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodeOutputIsConnected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3594,12 +3948,15 @@ bool UMetaSoundBuilderBase::NodesAreConnected(const struct FMetaSoundBuilderNode
 	Parms.OutputHandle = std::move(OutputHandle);
 	Parms.InputHandle = std::move(InputHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderBase", "NodesAreConnected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3627,12 +3984,15 @@ void UMetaSoundSourceBuilder::Audition(class UObject* Parent, class UAudioCompon
 	Parms.OnCreateGenerator = OnCreateGenerator;
 	Parms.bLiveUpdatesEnabled = bLiveUpdatesEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "Audition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3652,12 +4012,15 @@ void UMetaSoundSourceBuilder::SetBlockRateOverride(float BlockRate)
 
 	Parms.BlockRate = BlockRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetBlockRateOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3678,12 +4041,15 @@ void UMetaSoundSourceBuilder::SetFormat(EMetaSoundOutputAudioFormat OutputFormat
 
 	Parms.OutputFormat = OutputFormat;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetFormat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -3706,12 +4072,15 @@ void UMetaSoundSourceBuilder::SetQuality(class FName Quality)
 
 	Parms.Quality = Quality;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetQuality"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3731,12 +4100,15 @@ void UMetaSoundSourceBuilder::SetSampleRateOverride(int32 SampleRate)
 
 	Parms.SampleRate = SampleRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "SetSampleRateOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3754,12 +4126,15 @@ bool UMetaSoundSourceBuilder::GetLiveUpdatesEnabled() const
 
 	Params::MetaSoundSourceBuilder_GetLiveUpdatesEnabled Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundSourceBuilder", "GetLiveUpdatesEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3783,12 +4158,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateBoolArrayMeta
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateBoolArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -3815,12 +4193,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateBoolMetaSound
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateBoolMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -3847,12 +4228,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateFloatArrayMet
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateFloatArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -3879,12 +4263,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateFloatMetaSoun
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateFloatMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -3911,12 +4298,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateIntArrayMetaS
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateIntArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -3943,12 +4333,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateIntMetaSoundL
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateIntMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -3974,12 +4367,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateMetaSoundLite
 
 	Parms.Param = std::move(Param);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateMetaSoundLiteralFromParam"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4002,12 +4398,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateObjectArrayMe
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateObjectArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4030,12 +4429,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateObjectMetaSou
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateObjectMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4059,12 +4461,15 @@ class UMetaSoundPatchBuilder* UMetaSoundBuilderSubsystem::CreatePatchBuilder(cla
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreatePatchBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -4093,12 +4498,15 @@ class UMetaSoundPatchBuilder* UMetaSoundBuilderSubsystem::CreatePatchPresetBuild
 	Parms.BuilderName = BuilderName;
 	Parms.ReferencedPatchClass = ReferencedPatchClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreatePatchPresetBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -4132,12 +4540,15 @@ class UMetaSoundSourceBuilder* UMetaSoundBuilderSubsystem::CreateSourceBuilder(c
 	Parms.OutputFormat = OutputFormat;
 	Parms.bIsOneShot = bIsOneShot;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateSourceBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OnPlayNodeOutput != nullptr)
 		*OnPlayNodeOutput = std::move(Parms.OnPlayNodeOutput);
@@ -4175,12 +4586,15 @@ class UMetaSoundSourceBuilder* UMetaSoundBuilderSubsystem::CreateSourcePresetBui
 	Parms.BuilderName = BuilderName;
 	Parms.ReferencedSourceClass = ReferencedSourceClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateSourcePresetBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -4207,12 +4621,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateStringArrayMe
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateStringArrayMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -4239,12 +4656,15 @@ struct FMetasoundFrontendLiteral UMetaSoundBuilderSubsystem::CreateStringMetaSou
 
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "CreateStringMetaSoundLiteral"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DataType != nullptr)
 		*DataType = Parms.DataType;
@@ -4270,12 +4690,15 @@ class UMetaSoundBuilderBase* UMetaSoundBuilderSubsystem::FindBuilder(class FName
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4298,12 +4721,15 @@ class UMetaSoundPatchBuilder* UMetaSoundBuilderSubsystem::FindPatchBuilder(class
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindPatchBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4326,12 +4752,15 @@ class UMetaSoundSourceBuilder* UMetaSoundBuilderSubsystem::FindSourceBuilder(cla
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindSourceBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4355,12 +4784,15 @@ void UMetaSoundBuilderSubsystem::RegisterBuilder(class FName BuilderName, class 
 	Parms.BuilderName = BuilderName;
 	Parms.Builder = Builder;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4382,12 +4814,15 @@ void UMetaSoundBuilderSubsystem::RegisterPatchBuilder(class FName BuilderName, c
 	Parms.BuilderName = BuilderName;
 	Parms.Builder = Builder;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterPatchBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4409,12 +4844,15 @@ void UMetaSoundBuilderSubsystem::RegisterSourceBuilder(class FName BuilderName, 
 	Parms.BuilderName = BuilderName;
 	Parms.Builder = Builder;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "RegisterSourceBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4435,12 +4873,15 @@ bool UMetaSoundBuilderSubsystem::SetTargetPage(class FName PageName)
 
 	Parms.PageName = PageName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "SetTargetPage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4463,12 +4904,15 @@ bool UMetaSoundBuilderSubsystem::UnregisterBuilder(class FName BuilderName)
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4491,12 +4935,15 @@ bool UMetaSoundBuilderSubsystem::UnregisterPatchBuilder(class FName BuilderName)
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterPatchBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4519,12 +4966,15 @@ bool UMetaSoundBuilderSubsystem::UnregisterSourceBuilder(class FName BuilderName
 
 	Parms.BuilderName = BuilderName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "UnregisterSourceBuilder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4547,12 +4997,15 @@ class UMetaSoundBuilderBase* UMetaSoundBuilderSubsystem::FindBuilderOfDocument(T
 
 	Parms.InMetaSound = InMetaSound;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "FindBuilderOfDocument"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4575,12 +5028,15 @@ bool UMetaSoundBuilderSubsystem::IsInterfaceRegistered(class FName InInterfaceNa
 
 	Parms.InInterfaceName = InInterfaceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MetaSoundBuilderSubsystem", "IsInterfaceRegistered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

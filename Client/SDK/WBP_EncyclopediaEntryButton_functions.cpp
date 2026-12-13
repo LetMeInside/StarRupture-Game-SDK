@@ -24,7 +24,10 @@ void UWBP_EncyclopediaEntryButton_C::BP_OnSelectionChange()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSelectionChange", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "BP_OnSelectionChange"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_EncyclopediaEntryButton_C::ExecuteUbergraph_WBP_EncyclopediaEntryButto
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "ExecuteUbergraph_WBP_EncyclopediaEntryButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UWBP_EncyclopediaEntryButton_C::OnMouseEnter(const struct FGeometry& MyGeom
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "OnMouseEnter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -80,7 +89,10 @@ void UWBP_EncyclopediaEntryButton_C::OnMouseLeave(const struct FPointerEvent& Mo
 
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "OnMouseLeave"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -92,7 +104,10 @@ void UWBP_EncyclopediaEntryButton_C::UpdateFocusAndSelection()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateFocusAndSelection", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryButton_C", "UpdateFocusAndSelection"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

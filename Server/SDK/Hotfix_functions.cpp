@@ -25,12 +25,15 @@ void UOnlineHotfixManager::StartHotfixProcess()
 	if (Func == nullptr)
 		Func = Class->GetFunction("OnlineHotfixManager", "StartHotfixProcess");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OnlineHotfixManager", "StartHotfixProcess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

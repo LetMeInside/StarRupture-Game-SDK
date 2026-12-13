@@ -30,7 +30,10 @@ void UWBP_ToolSlot_C::ExecuteUbergraph_WBP_ToolSlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolSlot_C", "ExecuteUbergraph_WBP_ToolSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_ToolSlot_C::SetEmptySlot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptySlot", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolSlot_C", "SetEmptySlot"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_ToolSlot_C::SetIcon(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolSlot_C", "SetIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UWBP_ToolSlot_C::SetLockedView()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLockedView", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolSlot_C", "SetLockedView"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UWBP_ToolSlot_C::SetTitle(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolSlot_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

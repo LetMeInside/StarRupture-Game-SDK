@@ -29,7 +29,10 @@ void ABP_Modular_ConnectingPlatform_Triangular_C::GetBuildingMeshes(class UMeshC
 
 	Params::BP_Modular_ConnectingPlatform_Triangular_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_ConnectingPlatform_Triangular_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

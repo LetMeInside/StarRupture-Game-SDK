@@ -30,7 +30,10 @@ void UBTTask_Animal_Panzerhund_ResetDamageTimestamp_C::ExecuteUbergraph_BTTask_A
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_ResetDamageTimestamp_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_ResetDamageTimestamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Animal_Panzerhund_ResetDamageTimestamp_C::ReceiveExecuteAI(class AA
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_ResetDamageTimestamp_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

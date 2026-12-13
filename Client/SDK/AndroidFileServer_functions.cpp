@@ -30,12 +30,15 @@ EAFSActiveType UAndroidFileServerBPLibrary::IsFileServerRunning()
 
 	Params::AndroidFileServerBPLibrary_IsFileServerRunning Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "IsFileServerRunning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -62,12 +65,15 @@ bool UAndroidFileServerBPLibrary::StartFileServer(bool bUSB, bool bNetwork, int3
 	Parms.bNetwork = bNetwork;
 	Parms.Port = Port;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "StartFileServer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -92,12 +98,15 @@ bool UAndroidFileServerBPLibrary::StopFileServer(bool bUSB, bool bNetwork)
 	Parms.bUSB = bUSB;
 	Parms.bNetwork = bNetwork;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AndroidFileServerBPLibrary", "StopFileServer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

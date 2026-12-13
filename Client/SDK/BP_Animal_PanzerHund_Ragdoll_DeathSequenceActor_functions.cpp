@@ -30,7 +30,10 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP_Ani
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::OnDissolveProgressChang
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::OnVisualVariationSeedCh
 
 	Parms.NewSeed = std::move(NewSeed);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "OnVisualVariationSeedChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C::SetMossVisibility(bool 
 
 	Parms.Visible = Visible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Animal_PanzerHund_Ragdoll_DeathSequenceActor_C", "SetMossVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

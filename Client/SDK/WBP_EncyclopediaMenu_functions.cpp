@@ -24,7 +24,10 @@ void UWBP_EncyclopediaMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaMenu_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_EncyclopediaMenu_C::ExecuteUbergraph_WBP_EncyclopediaMenu(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaMenu_C", "ExecuteUbergraph_WBP_EncyclopediaMenu"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_EncyclopediaMenu_C::OnCategorySelected(class FName Category)
 
 	Parms.Category = Category;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaMenu_C", "OnCategorySelected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

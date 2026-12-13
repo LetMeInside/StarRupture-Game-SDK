@@ -42,12 +42,15 @@ void UStaticMeshDescription::CreateCube(const struct FVector& Center, const stru
 	Parms.HalfExtents = std::move(HalfExtents);
 	Parms.PolygonGroup = std::move(PolygonGroup);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "CreateCube"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PolygonID_PlusX != nullptr)
 		*PolygonID_PlusX = std::move(Parms.PolygonID_PlusX);
@@ -87,12 +90,15 @@ void UStaticMeshDescription::SetPolygonGroupMaterialSlotName(const struct FPolyg
 	Parms.PolygonGroupID = std::move(PolygonGroupID);
 	Parms.SlotName = SlotName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "SetPolygonGroupMaterialSlotName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -116,12 +122,15 @@ void UStaticMeshDescription::SetVertexInstanceUV(const struct FVertexInstanceID&
 	Parms.UV = std::move(UV);
 	Parms.UVIndex = UVIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "SetVertexInstanceUV"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -144,12 +153,15 @@ struct FVector2D UStaticMeshDescription::GetVertexInstanceUV(const struct FVerte
 	Parms.VertexInstanceID = std::move(VertexInstanceID);
 	Parms.UVIndex = UVIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StaticMeshDescription", "GetVertexInstanceUV"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

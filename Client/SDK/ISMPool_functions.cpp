@@ -34,12 +34,15 @@ void UISMPoolSubSystem::OnActorEndPlay(class AActor* InSource, EEndPlayReason Re
 	Parms.InSource = InSource;
 	Parms.Reason = Reason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ISMPoolSubSystem", "OnActorEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

@@ -24,7 +24,10 @@ void ABP_Teleporter_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_Teleporter_C::OnTeleporterUsed(bool bLocalPlayer_OnTeleporterUsed)
 
 	Parms.bLocalPlayer_OnTeleporterUsed = bLocalPlayer_OnTeleporterUsed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnTeleporterUsed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Teleporter_C::OnPlayerArrived(bool bLocalPlayer_OnPlayerArrived)
 
 	Parms.bLocalPlayer_OnPlayerArrived = bLocalPlayer_OnPlayerArrived;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnPlayerArrived"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_Teleporter_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildin
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -99,7 +111,10 @@ void ABP_Teleporter_C::Get_Meshes(class USceneComponent* Static, class USceneCom
 	Parms.Static = Static;
 	Parms.Dynamic = Dynamic;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);
@@ -120,7 +135,10 @@ void ABP_Teleporter_C::ExecuteUbergraph_BP_Teleporter(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "ExecuteUbergraph_BP_Teleporter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void ABP_Teleporter_C::CylindersUpdate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CylindersUpdate", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "CylindersUpdate"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -156,7 +177,10 @@ void ABP_Teleporter_C::BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBo
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -184,7 +208,10 @@ void ABP_Teleporter_C::BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBo
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Teleporter_C", "BndEvt__BP_Teleporter_OpenBoxCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

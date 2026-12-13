@@ -32,12 +32,15 @@ void UEnhancedPlayerMappableKeyProfile::ResetMappingToDefault(const class FName 
 
 	Parms.InMappingName = InMappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "ResetMappingToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -51,12 +54,15 @@ void UEnhancedPlayerMappableKeyProfile::ResetToDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EnhancedPlayerMappableKeyProfile", "ResetToDefault");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "ResetToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -76,12 +82,15 @@ void UEnhancedPlayerMappableKeyProfile::SetDisplayName(const class FText& NewDis
 
 	Parms.NewDisplayName = std::move(NewDisplayName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "SetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -104,12 +113,15 @@ bool UEnhancedPlayerMappableKeyProfile::DoesMappingPassQueryOptions(const struct
 	Parms.PlayerMapping = std::move(PlayerMapping);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "DoesMappingPassQueryOptions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -125,12 +137,15 @@ void UEnhancedPlayerMappableKeyProfile::DumpProfileToLog() const
 	if (Func == nullptr)
 		Func = Class->GetFunction("EnhancedPlayerMappableKeyProfile", "DumpProfileToLog");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "DumpProfileToLog"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -152,12 +167,15 @@ int32 UEnhancedPlayerMappableKeyProfile::GetMappedKeysInRow(const class FName Ma
 
 	Parms.MappingName = MappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "GetMappedKeysInRow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKeys != nullptr)
 		*OutKeys = std::move(Parms.OutKeys);
@@ -184,12 +202,15 @@ int32 UEnhancedPlayerMappableKeyProfile::GetMappingNamesForKey(const struct FKey
 
 	Parms.InKey = std::move(InKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "GetMappingNamesForKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMappingNames != nullptr)
 		*OutMappingNames = std::move(Parms.OutMappingNames);
@@ -212,12 +233,15 @@ const TMap<class FName, struct FKeyMappingRow> UEnhancedPlayerMappableKeyProfile
 
 	Params::EnhancedPlayerMappableKeyProfile_GetPlayerMappingRows Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "GetPlayerMappingRows"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -237,12 +261,15 @@ const class FText UEnhancedPlayerMappableKeyProfile::GetProfileDisplayName() con
 
 	Params::EnhancedPlayerMappableKeyProfile_GetProfileDisplayName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "GetProfileDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -262,12 +289,15 @@ class FString UEnhancedPlayerMappableKeyProfile::GetProfileIdString() const
 
 	Params::EnhancedPlayerMappableKeyProfile_GetProfileIdString Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "GetProfileIdString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -290,12 +320,15 @@ void UEnhancedPlayerMappableKeyProfile::K2_FindKeyMapping(struct FPlayerKeyMappi
 
 	Parms.InArgs = std::move(InArgs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "K2_FindKeyMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKeyMapping != nullptr)
 		*OutKeyMapping = std::move(Parms.OutKeyMapping);
@@ -320,12 +353,15 @@ int32 UEnhancedPlayerMappableKeyProfile::QueryPlayerMappedKeys(const struct FPla
 
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "QueryPlayerMappedKeys"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKeys != nullptr)
 		*OutKeys = std::move(Parms.OutKeys);
@@ -348,12 +384,15 @@ class FString UEnhancedPlayerMappableKeyProfile::ToString() const
 
 	Params::EnhancedPlayerMappableKeyProfile_ToString Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedPlayerMappableKeyProfile", "ToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -369,12 +408,15 @@ void UEnhancedInputUserSettings::ApplySettings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EnhancedInputUserSettings", "ApplySettings");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "ApplySettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -388,12 +430,15 @@ void UEnhancedInputUserSettings::AsyncSaveSettings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EnhancedInputUserSettings", "AsyncSaveSettings");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "AsyncSaveSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -414,12 +459,15 @@ class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::CreateNewKe
 
 	Parms.InArgs = std::move(InArgs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "CreateNewKeyProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -442,12 +490,15 @@ void UEnhancedInputUserSettings::MapPlayerKey(const struct FMapPlayerKeyArgs& In
 
 	Parms.InArgs = std::move(InArgs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "MapPlayerKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (FailureReason != nullptr)
 		*FailureReason = std::move(Parms.FailureReason);
@@ -471,12 +522,15 @@ bool UEnhancedInputUserSettings::RegisterInputMappingContext(const class UInputM
 
 	Parms.IMC = IMC;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "RegisterInputMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -499,12 +553,15 @@ bool UEnhancedInputUserSettings::RegisterInputMappingContexts(const TSet<class U
 
 	Parms.MappingContexts = std::move(MappingContexts);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "RegisterInputMappingContexts"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -527,12 +584,15 @@ void UEnhancedInputUserSettings::ResetAllPlayerKeysInRow(const struct FMapPlayer
 
 	Parms.InArgs = std::move(InArgs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "ResetAllPlayerKeysInRow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (FailureReason != nullptr)
 		*FailureReason = std::move(Parms.FailureReason);
@@ -556,12 +616,15 @@ void UEnhancedInputUserSettings::ResetKeyProfileIdToDefault(const class FString&
 
 	Parms.ProfileId = std::move(ProfileId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "ResetKeyProfileIdToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (FailureReason != nullptr)
 		*FailureReason = std::move(Parms.FailureReason);
@@ -585,12 +648,15 @@ void UEnhancedInputUserSettings::ResetKeyProfileToDefault(const struct FGameplay
 
 	Parms.ProfileId = std::move(ProfileId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "ResetKeyProfileToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (FailureReason != nullptr)
 		*FailureReason = std::move(Parms.FailureReason);
@@ -607,12 +673,15 @@ void UEnhancedInputUserSettings::SaveSettings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("EnhancedInputUserSettings", "SaveSettings");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "SaveSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -633,12 +702,15 @@ bool UEnhancedInputUserSettings::SetActiveKeyProfile(const class FString& InProf
 
 	Parms.InProfileId = std::move(InProfileId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "SetActiveKeyProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -661,12 +733,15 @@ void UEnhancedInputUserSettings::UnMapPlayerKey(const struct FMapPlayerKeyArgs& 
 
 	Parms.InArgs = std::move(InArgs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "UnMapPlayerKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (FailureReason != nullptr)
 		*FailureReason = std::move(Parms.FailureReason);
@@ -690,12 +765,15 @@ bool UEnhancedInputUserSettings::UnregisterInputMappingContext(const class UInpu
 
 	Parms.IMC = IMC;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "UnregisterInputMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -718,12 +796,15 @@ bool UEnhancedInputUserSettings::UnregisterInputMappingContexts(const TSet<class
 
 	Parms.MappingContexts = std::move(MappingContexts);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "UnregisterInputMappingContexts"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -746,12 +827,15 @@ const TSet<struct FPlayerKeyMapping> UEnhancedInputUserSettings::FindMappingsInR
 
 	Parms.MappingName = MappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "FindMappingsInRow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -771,12 +855,15 @@ class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::GetActiveKe
 
 	Params::EnhancedInputUserSettings_GetActiveKeyProfile Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "GetActiveKeyProfile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -796,12 +883,15 @@ class FString UEnhancedInputUserSettings::GetActiveKeyProfileId() const
 
 	Params::EnhancedInputUserSettings_GetActiveKeyProfileId Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "GetActiveKeyProfileId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -824,12 +914,15 @@ class UEnhancedPlayerMappableKeyProfile* UEnhancedInputUserSettings::GetKeyProfi
 
 	Parms.ProfileId = std::move(ProfileId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "GetKeyProfileWithId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -852,12 +945,15 @@ bool UEnhancedInputUserSettings::IsMappingContextRegistered(const class UInputMa
 
 	Parms.IMC = IMC;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputUserSettings", "IsMappingContextRegistered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -880,12 +976,15 @@ struct FInputActionValue UEnhancedInputComponent::GetBoundActionValue(const clas
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputComponent", "GetBoundActionValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -911,12 +1010,15 @@ void UEnhancedInputLibrary::BreakInputActionValue(const struct FInputActionValue
 
 	Parms.InActionValue = std::move(InActionValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "BreakInputActionValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (X != nullptr)
 		*X = Parms.X;
@@ -949,12 +1051,15 @@ double UEnhancedInputLibrary::Conv_InputActionValueToAxis1D(const struct FInputA
 
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "Conv_InputActionValueToAxis1D"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -977,12 +1082,15 @@ struct FVector2D UEnhancedInputLibrary::Conv_InputActionValueToAxis2D(const stru
 
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "Conv_InputActionValueToAxis2D"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1005,12 +1113,15 @@ struct FVector UEnhancedInputLibrary::Conv_InputActionValueToAxis3D(const struct
 
 	Parms.ActionValue = std::move(ActionValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "Conv_InputActionValueToAxis3D"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1033,12 +1144,15 @@ bool UEnhancedInputLibrary::Conv_InputActionValueToBool(const struct FInputActio
 
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "Conv_InputActionValueToBool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1061,12 +1175,15 @@ class FString UEnhancedInputLibrary::Conv_InputActionValueToString(const struct 
 
 	Parms.ActionValue = std::move(ActionValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "Conv_InputActionValueToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1089,12 +1206,15 @@ class FString UEnhancedInputLibrary::Conv_TriggerEventValueToString(const ETrigg
 
 	Parms.TriggerEvent = TriggerEvent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "Conv_TriggerEventValueToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1116,12 +1236,15 @@ void UEnhancedInputLibrary::FlushPlayerInput(class APlayerController* PlayerCont
 
 	Parms.PlayerController = PlayerController;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "FlushPlayerInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1144,12 +1267,15 @@ struct FInputActionValue UEnhancedInputLibrary::GetBoundActionValue(class AActor
 	Parms.Actor = Actor;
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "GetBoundActionValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1172,12 +1298,15 @@ class FName UEnhancedInputLibrary::GetMappingName(const struct FEnhancedActionKe
 
 	Parms.ActionKeyMapping = std::move(ActionKeyMapping);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "GetMappingName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1200,12 +1329,15 @@ class UPlayerMappableKeySettings* UEnhancedInputLibrary::GetPlayerMappableKeySet
 
 	Parms.ActionKeyMapping = std::move(ActionKeyMapping);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "GetPlayerMappableKeySettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1228,12 +1360,15 @@ bool UEnhancedInputLibrary::IsActionKeyMappingPlayerMappable(const struct FEnhan
 
 	Parms.ActionKeyMapping = std::move(ActionKeyMapping);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "IsActionKeyMappingPlayerMappable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1262,12 +1397,15 @@ struct FInputActionValue UEnhancedInputLibrary::MakeInputActionValueOfType(doubl
 	Parms.Z = Z;
 	Parms.ValueType = ValueType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "MakeInputActionValueOfType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1291,12 +1429,15 @@ void UEnhancedInputLibrary::RequestRebuildControlMappingsUsingContext(const clas
 	Parms.Context = Context;
 	Parms.bForceImmediately = bForceImmediately;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputLibrary", "RequestRebuildControlMappingsUsingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1317,12 +1458,15 @@ const class UInputMappingContext* UEnhancedInputPlatformData::GetContextRedirect
 
 	Parms.InContext = InContext;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputPlatformData", "GetContextRedirect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1337,10 +1481,8 @@ const class UInputMappingContext* UEnhancedInputPlatformData::GetContextRedirect
 
 void IEnhancedInputSubsystemInterface::AddMappingContext(const class UInputMappingContext* MappingContext, int32 Priority, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "AddMappingContext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AddMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AddMappingContext Parms{};
 
@@ -1348,12 +1490,15 @@ void IEnhancedInputSubsystemInterface::AddMappingContext(const class UInputMappi
 	Parms.Priority = Priority;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AddMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1365,22 +1510,23 @@ void IEnhancedInputSubsystemInterface::AddMappingContext(const class UInputMappi
 
 void IEnhancedInputSubsystemInterface::AddTagToInputMode(const struct FGameplayTag& TagToAdd, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "AddTagToInputMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AddTagToInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AddTagToInputMode Parms{};
 
 	Parms.TagToAdd = std::move(TagToAdd);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AddTagToInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1392,22 +1538,23 @@ void IEnhancedInputSubsystemInterface::AddTagToInputMode(const struct FGameplayT
 
 void IEnhancedInputSubsystemInterface::AppendTagsToInputMode(const struct FGameplayTagContainer& TagsToAdd, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "AppendTagsToInputMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AppendTagsToInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AppendTagsToInputMode Parms{};
 
 	Parms.TagsToAdd = std::move(TagsToAdd);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AppendTagsToInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1416,17 +1563,18 @@ void IEnhancedInputSubsystemInterface::AppendTagsToInputMode(const struct FGamep
 
 void IEnhancedInputSubsystemInterface::ClearAllMappings()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ClearAllMappings", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "ClearAllMappings");
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "ClearAllMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1440,10 +1588,8 @@ void IEnhancedInputSubsystemInterface::ClearAllMappings()
 
 void IEnhancedInputSubsystemInterface::InjectInputForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "InjectInputForAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"InjectInputForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputForAction Parms{};
 
@@ -1452,12 +1598,15 @@ void IEnhancedInputSubsystemInterface::InjectInputForAction(const class UInputAc
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1471,10 +1620,8 @@ void IEnhancedInputSubsystemInterface::InjectInputForAction(const class UInputAc
 
 void IEnhancedInputSubsystemInterface::InjectInputForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "InjectInputForPlayerMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"InjectInputForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputForPlayerMapping Parms{};
 
@@ -1483,12 +1630,15 @@ void IEnhancedInputSubsystemInterface::InjectInputForPlayerMapping(const class F
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1502,10 +1652,8 @@ void IEnhancedInputSubsystemInterface::InjectInputForPlayerMapping(const class F
 
 void IEnhancedInputSubsystemInterface::InjectInputVectorForAction(const class UInputAction* Action, const struct FVector& Value, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "InjectInputVectorForAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"InjectInputVectorForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputVectorForAction Parms{};
 
@@ -1514,12 +1662,15 @@ void IEnhancedInputSubsystemInterface::InjectInputVectorForAction(const class UI
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputVectorForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1533,10 +1684,8 @@ void IEnhancedInputSubsystemInterface::InjectInputVectorForAction(const class UI
 
 void IEnhancedInputSubsystemInterface::InjectInputVectorForPlayerMapping(const class FName MappingName, const struct FVector& Value, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "InjectInputVectorForPlayerMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"InjectInputVectorForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputVectorForPlayerMapping Parms{};
 
@@ -1545,12 +1694,15 @@ void IEnhancedInputSubsystemInterface::InjectInputVectorForPlayerMapping(const c
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputVectorForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1561,21 +1713,22 @@ void IEnhancedInputSubsystemInterface::InjectInputVectorForPlayerMapping(const c
 
 void IEnhancedInputSubsystemInterface::OnUserKeyProfileChanged(const class UEnhancedPlayerMappableKeyProfile* InNewProfile)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "OnUserKeyProfileChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnUserKeyProfileChanged", FnName));
 
 	Params::EnhancedInputSubsystemInterface_OnUserKeyProfileChanged Parms{};
 
 	Parms.InNewProfile = InNewProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "OnUserKeyProfileChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1586,21 +1739,22 @@ void IEnhancedInputSubsystemInterface::OnUserKeyProfileChanged(const class UEnha
 
 void IEnhancedInputSubsystemInterface::OnUserSettingsChanged(class UEnhancedInputUserSettings* Settings)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "OnUserSettingsChanged");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnUserSettingsChanged", FnName));
 
 	Params::EnhancedInputSubsystemInterface_OnUserSettingsChanged Parms{};
 
 	Parms.Settings = Settings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "OnUserSettingsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1616,10 +1770,8 @@ void IEnhancedInputSubsystemInterface::OnUserSettingsChanged(class UEnhancedInpu
 
 EMappingQueryResult IEnhancedInputSubsystemInterface::QueryMapKeyInActiveContextSet(const class UInputMappingContext* InputContext, const class UInputAction* Action, const struct FKey& Key, TArray<struct FMappingQueryIssue>* OutIssues, EMappingQueryIssue BlockingIssues)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "QueryMapKeyInActiveContextSet");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"QueryMapKeyInActiveContextSet", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryMapKeyInActiveContextSet Parms{};
 
@@ -1628,12 +1780,15 @@ EMappingQueryResult IEnhancedInputSubsystemInterface::QueryMapKeyInActiveContext
 	Parms.Key = std::move(Key);
 	Parms.BlockingIssues = BlockingIssues;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryMapKeyInActiveContextSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIssues != nullptr)
 		*OutIssues = std::move(Parms.OutIssues);
@@ -1655,10 +1810,8 @@ EMappingQueryResult IEnhancedInputSubsystemInterface::QueryMapKeyInActiveContext
 
 EMappingQueryResult IEnhancedInputSubsystemInterface::QueryMapKeyInContextSet(const TArray<class UInputMappingContext*>& PrioritizedActiveContexts, const class UInputMappingContext* InputContext, const class UInputAction* Action, const struct FKey& Key, TArray<struct FMappingQueryIssue>* OutIssues, EMappingQueryIssue BlockingIssues)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "QueryMapKeyInContextSet");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"QueryMapKeyInContextSet", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryMapKeyInContextSet Parms{};
 
@@ -1668,12 +1821,15 @@ EMappingQueryResult IEnhancedInputSubsystemInterface::QueryMapKeyInContextSet(co
 	Parms.Key = std::move(Key);
 	Parms.BlockingIssues = BlockingIssues;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryMapKeyInContextSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIssues != nullptr)
 		*OutIssues = std::move(Parms.OutIssues);
@@ -1690,22 +1846,23 @@ EMappingQueryResult IEnhancedInputSubsystemInterface::QueryMapKeyInContextSet(co
 
 void IEnhancedInputSubsystemInterface::RemoveMappingContext(const class UInputMappingContext* MappingContext, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "RemoveMappingContext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RemoveMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveMappingContext Parms{};
 
 	Parms.MappingContext = MappingContext;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1717,22 +1874,23 @@ void IEnhancedInputSubsystemInterface::RemoveMappingContext(const class UInputMa
 
 void IEnhancedInputSubsystemInterface::RemoveTagFromInputMode(const struct FGameplayTag& TagToRemove, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "RemoveTagFromInputMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RemoveTagFromInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveTagFromInputMode Parms{};
 
 	Parms.TagToRemove = std::move(TagToRemove);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveTagFromInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1744,22 +1902,23 @@ void IEnhancedInputSubsystemInterface::RemoveTagFromInputMode(const struct FGame
 
 void IEnhancedInputSubsystemInterface::RemoveTagsFromInputMode(const struct FGameplayTagContainer& TagsToRemove, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "RemoveTagsFromInputMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RemoveTagsFromInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveTagsFromInputMode Parms{};
 
 	Parms.TagsToRemove = std::move(TagsToRemove);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveTagsFromInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1771,22 +1930,23 @@ void IEnhancedInputSubsystemInterface::RemoveTagsFromInputMode(const struct FGam
 
 void IEnhancedInputSubsystemInterface::RequestRebuildControlMappings(const struct FModifyContextOptions& OPTIONS, EInputMappingRebuildType RebuildType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "RequestRebuildControlMappings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RequestRebuildControlMappings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RequestRebuildControlMappings Parms{};
 
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.RebuildType = RebuildType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RequestRebuildControlMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1798,22 +1958,23 @@ void IEnhancedInputSubsystemInterface::RequestRebuildControlMappings(const struc
 
 void IEnhancedInputSubsystemInterface::SetInputMode(const struct FGameplayTagContainer& NewMode, const struct FModifyContextOptions& OPTIONS)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "SetInputMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_SetInputMode Parms{};
 
 	Parms.NewMode = std::move(NewMode);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "SetInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1827,10 +1988,8 @@ void IEnhancedInputSubsystemInterface::SetInputMode(const struct FGameplayTagCon
 
 void IEnhancedInputSubsystemInterface::StartContinuousInputInjectionForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StartContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StartContinuousInputInjectionForAction Parms{};
 
@@ -1839,12 +1998,15 @@ void IEnhancedInputSubsystemInterface::StartContinuousInputInjectionForAction(co
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1858,10 +2020,8 @@ void IEnhancedInputSubsystemInterface::StartContinuousInputInjectionForAction(co
 
 void IEnhancedInputSubsystemInterface::StartContinuousInputInjectionForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForPlayerMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StartContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StartContinuousInputInjectionForPlayerMapping Parms{};
 
@@ -1870,12 +2030,15 @@ void IEnhancedInputSubsystemInterface::StartContinuousInputInjectionForPlayerMap
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1886,21 +2049,22 @@ void IEnhancedInputSubsystemInterface::StartContinuousInputInjectionForPlayerMap
 
 void IEnhancedInputSubsystemInterface::StopContinuousInputInjectionForAction(const class UInputAction* Action)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StopContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StopContinuousInputInjectionForAction Parms{};
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1911,21 +2075,22 @@ void IEnhancedInputSubsystemInterface::StopContinuousInputInjectionForAction(con
 
 void IEnhancedInputSubsystemInterface::StopContinuousInputInjectionForPlayerMapping(const class FName MappingName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForPlayerMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StopContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StopContinuousInputInjectionForPlayerMapping Parms{};
 
 	Parms.MappingName = MappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1937,22 +2102,23 @@ void IEnhancedInputSubsystemInterface::StopContinuousInputInjectionForPlayerMapp
 
 void IEnhancedInputSubsystemInterface::UpdateValueOfContinuousInputInjectionForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateValueOfContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_UpdateValueOfContinuousInputInjectionForAction Parms{};
 
 	Parms.Action = Action;
 	Parms.RawValue = std::move(RawValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1964,22 +2130,23 @@ void IEnhancedInputSubsystemInterface::UpdateValueOfContinuousInputInjectionForA
 
 void IEnhancedInputSubsystemInterface::UpdateValueOfContinuousInputInjectionForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForPlayerMapping");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateValueOfContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_UpdateValueOfContinuousInputInjectionForPlayerMapping Parms{};
 
 	Parms.MappingName = MappingName;
 	Parms.RawValue = std::move(RawValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1990,19 +2157,20 @@ void IEnhancedInputSubsystemInterface::UpdateValueOfContinuousInputInjectionForP
 
 TArray<struct FEnhancedActionKeyMapping> IEnhancedInputSubsystemInterface::GetAllPlayerMappableActionKeyMappings() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "GetAllPlayerMappableActionKeyMappings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAllPlayerMappableActionKeyMappings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetAllPlayerMappableActionKeyMappings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetAllPlayerMappableActionKeyMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2015,19 +2183,20 @@ TArray<struct FEnhancedActionKeyMapping> IEnhancedInputSubsystemInterface::GetAl
 
 struct FGameplayTagContainer IEnhancedInputSubsystemInterface::GetInputMode() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "GetInputMode");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetInputMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2040,19 +2209,20 @@ struct FGameplayTagContainer IEnhancedInputSubsystemInterface::GetInputMode() co
 
 class UEnhancedInputUserSettings* IEnhancedInputSubsystemInterface::GetUserSettings() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "GetUserSettings");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetUserSettings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetUserSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetUserSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2067,21 +2237,22 @@ class UEnhancedInputUserSettings* IEnhancedInputSubsystemInterface::GetUserSetti
 
 bool IEnhancedInputSubsystemInterface::HasMappingContext(const class UInputMappingContext* MappingContext, int32* OutFoundPriority) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "HasMappingContext");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"HasMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_HasMappingContext Parms{};
 
 	Parms.MappingContext = MappingContext;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "HasMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFoundPriority != nullptr)
 		*OutFoundPriority = Parms.OutFoundPriority;
@@ -2098,21 +2269,22 @@ bool IEnhancedInputSubsystemInterface::HasMappingContext(const class UInputMappi
 
 TArray<struct FKey> IEnhancedInputSubsystemInterface::QueryKeysMappedToAction(const class UInputAction* Action) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("EnhancedInputSubsystemInterface", "QueryKeysMappedToAction");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"QueryKeysMappedToAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryKeysMappedToAction Parms{};
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryKeysMappedToAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2128,7 +2300,7 @@ TArray<struct FKey> IEnhancedInputSubsystemInterface::QueryKeysMappedToAction(co
 void UEnhancedInputLocalPlayerSubsystem::AddMappingContext(const class UInputMappingContext* MappingContext, int32 Priority, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddMappingContext", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"AddMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AddMappingContext Parms{};
 
@@ -2136,12 +2308,15 @@ void UEnhancedInputLocalPlayerSubsystem::AddMappingContext(const class UInputMap
 	Parms.Priority = Priority;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AddMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2154,19 +2329,22 @@ void UEnhancedInputLocalPlayerSubsystem::AddMappingContext(const class UInputMap
 void UEnhancedInputLocalPlayerSubsystem::AddTagToInputMode(const struct FGameplayTag& TagToAdd, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddTagToInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"AddTagToInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AddTagToInputMode Parms{};
 
 	Parms.TagToAdd = std::move(TagToAdd);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AddTagToInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2179,19 +2357,22 @@ void UEnhancedInputLocalPlayerSubsystem::AddTagToInputMode(const struct FGamepla
 void UEnhancedInputLocalPlayerSubsystem::AppendTagsToInputMode(const struct FGameplayTagContainer& TagsToAdd, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AppendTagsToInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"AppendTagsToInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AppendTagsToInputMode Parms{};
 
 	Parms.TagsToAdd = std::move(TagsToAdd);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AppendTagsToInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2201,14 +2382,17 @@ void UEnhancedInputLocalPlayerSubsystem::AppendTagsToInputMode(const struct FGam
 void UEnhancedInputLocalPlayerSubsystem::ClearAllMappings()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAllMappings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"ClearAllMappings", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "ClearAllMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2223,7 +2407,7 @@ void UEnhancedInputLocalPlayerSubsystem::ClearAllMappings()
 void UEnhancedInputLocalPlayerSubsystem::InjectInputForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputForAction Parms{};
 
@@ -2232,12 +2416,15 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputForAction(const class UInput
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2252,7 +2439,7 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputForAction(const class UInput
 void UEnhancedInputLocalPlayerSubsystem::InjectInputForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputForPlayerMapping Parms{};
 
@@ -2261,12 +2448,15 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputForPlayerMapping(const class
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2281,7 +2471,7 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputForPlayerMapping(const class
 void UEnhancedInputLocalPlayerSubsystem::InjectInputVectorForAction(const class UInputAction* Action, const struct FVector& Value, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputVectorForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputVectorForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputVectorForAction Parms{};
 
@@ -2290,12 +2480,15 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputVectorForAction(const class 
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputVectorForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2310,7 +2503,7 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputVectorForAction(const class 
 void UEnhancedInputLocalPlayerSubsystem::InjectInputVectorForPlayerMapping(const class FName MappingName, const struct FVector& Value, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputVectorForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputVectorForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputVectorForPlayerMapping Parms{};
 
@@ -2319,12 +2512,15 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputVectorForPlayerMapping(const
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputVectorForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2336,18 +2532,21 @@ void UEnhancedInputLocalPlayerSubsystem::InjectInputVectorForPlayerMapping(const
 void UEnhancedInputLocalPlayerSubsystem::OnUserKeyProfileChanged(const class UEnhancedPlayerMappableKeyProfile* InNewProfile)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserKeyProfileChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"OnUserKeyProfileChanged", FnName));
 
 	Params::EnhancedInputSubsystemInterface_OnUserKeyProfileChanged Parms{};
 
 	Parms.InNewProfile = InNewProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "OnUserKeyProfileChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2359,18 +2558,21 @@ void UEnhancedInputLocalPlayerSubsystem::OnUserKeyProfileChanged(const class UEn
 void UEnhancedInputLocalPlayerSubsystem::OnUserSettingsChanged(class UEnhancedInputUserSettings* Settings)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserSettingsChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"OnUserSettingsChanged", FnName));
 
 	Params::EnhancedInputSubsystemInterface_OnUserSettingsChanged Parms{};
 
 	Parms.Settings = Settings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "OnUserSettingsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2387,7 +2589,7 @@ void UEnhancedInputLocalPlayerSubsystem::OnUserSettingsChanged(class UEnhancedIn
 EMappingQueryResult UEnhancedInputLocalPlayerSubsystem::QueryMapKeyInActiveContextSet(const class UInputMappingContext* InputContext, const class UInputAction* Action, const struct FKey& Key, TArray<struct FMappingQueryIssue>* OutIssues, EMappingQueryIssue BlockingIssues)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueryMapKeyInActiveContextSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"QueryMapKeyInActiveContextSet", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryMapKeyInActiveContextSet Parms{};
 
@@ -2396,12 +2598,15 @@ EMappingQueryResult UEnhancedInputLocalPlayerSubsystem::QueryMapKeyInActiveConte
 	Parms.Key = std::move(Key);
 	Parms.BlockingIssues = BlockingIssues;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryMapKeyInActiveContextSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIssues != nullptr)
 		*OutIssues = std::move(Parms.OutIssues);
@@ -2424,7 +2629,7 @@ EMappingQueryResult UEnhancedInputLocalPlayerSubsystem::QueryMapKeyInActiveConte
 EMappingQueryResult UEnhancedInputLocalPlayerSubsystem::QueryMapKeyInContextSet(const TArray<class UInputMappingContext*>& PrioritizedActiveContexts, const class UInputMappingContext* InputContext, const class UInputAction* Action, const struct FKey& Key, TArray<struct FMappingQueryIssue>* OutIssues, EMappingQueryIssue BlockingIssues)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueryMapKeyInContextSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"QueryMapKeyInContextSet", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryMapKeyInContextSet Parms{};
 
@@ -2434,12 +2639,15 @@ EMappingQueryResult UEnhancedInputLocalPlayerSubsystem::QueryMapKeyInContextSet(
 	Parms.Key = std::move(Key);
 	Parms.BlockingIssues = BlockingIssues;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryMapKeyInContextSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIssues != nullptr)
 		*OutIssues = std::move(Parms.OutIssues);
@@ -2457,19 +2665,22 @@ EMappingQueryResult UEnhancedInputLocalPlayerSubsystem::QueryMapKeyInContextSet(
 void UEnhancedInputLocalPlayerSubsystem::RemoveMappingContext(const class UInputMappingContext* MappingContext, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveMappingContext", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RemoveMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveMappingContext Parms{};
 
 	Parms.MappingContext = MappingContext;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2482,19 +2693,22 @@ void UEnhancedInputLocalPlayerSubsystem::RemoveMappingContext(const class UInput
 void UEnhancedInputLocalPlayerSubsystem::RemoveTagFromInputMode(const struct FGameplayTag& TagToRemove, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveTagFromInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RemoveTagFromInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveTagFromInputMode Parms{};
 
 	Parms.TagToRemove = std::move(TagToRemove);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveTagFromInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2507,19 +2721,22 @@ void UEnhancedInputLocalPlayerSubsystem::RemoveTagFromInputMode(const struct FGa
 void UEnhancedInputLocalPlayerSubsystem::RemoveTagsFromInputMode(const struct FGameplayTagContainer& TagsToRemove, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveTagsFromInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RemoveTagsFromInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveTagsFromInputMode Parms{};
 
 	Parms.TagsToRemove = std::move(TagsToRemove);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveTagsFromInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2532,19 +2749,22 @@ void UEnhancedInputLocalPlayerSubsystem::RemoveTagsFromInputMode(const struct FG
 void UEnhancedInputLocalPlayerSubsystem::RequestRebuildControlMappings(const struct FModifyContextOptions& OPTIONS, EInputMappingRebuildType RebuildType)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestRebuildControlMappings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RequestRebuildControlMappings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RequestRebuildControlMappings Parms{};
 
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.RebuildType = RebuildType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RequestRebuildControlMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2557,19 +2777,22 @@ void UEnhancedInputLocalPlayerSubsystem::RequestRebuildControlMappings(const str
 void UEnhancedInputLocalPlayerSubsystem::SetInputMode(const struct FGameplayTagContainer& NewMode, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"SetInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_SetInputMode Parms{};
 
 	Parms.NewMode = std::move(NewMode);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "SetInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2584,7 +2807,7 @@ void UEnhancedInputLocalPlayerSubsystem::SetInputMode(const struct FGameplayTagC
 void UEnhancedInputLocalPlayerSubsystem::StartContinuousInputInjectionForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartContinuousInputInjectionForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StartContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StartContinuousInputInjectionForAction Parms{};
 
@@ -2593,12 +2816,15 @@ void UEnhancedInputLocalPlayerSubsystem::StartContinuousInputInjectionForAction(
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2613,7 +2839,7 @@ void UEnhancedInputLocalPlayerSubsystem::StartContinuousInputInjectionForAction(
 void UEnhancedInputLocalPlayerSubsystem::StartContinuousInputInjectionForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartContinuousInputInjectionForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StartContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StartContinuousInputInjectionForPlayerMapping Parms{};
 
@@ -2622,12 +2848,15 @@ void UEnhancedInputLocalPlayerSubsystem::StartContinuousInputInjectionForPlayerM
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2639,18 +2868,21 @@ void UEnhancedInputLocalPlayerSubsystem::StartContinuousInputInjectionForPlayerM
 void UEnhancedInputLocalPlayerSubsystem::StopContinuousInputInjectionForAction(const class UInputAction* Action)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopContinuousInputInjectionForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StopContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StopContinuousInputInjectionForAction Parms{};
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2662,18 +2894,21 @@ void UEnhancedInputLocalPlayerSubsystem::StopContinuousInputInjectionForAction(c
 void UEnhancedInputLocalPlayerSubsystem::StopContinuousInputInjectionForPlayerMapping(const class FName MappingName)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopContinuousInputInjectionForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StopContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StopContinuousInputInjectionForPlayerMapping Parms{};
 
 	Parms.MappingName = MappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2686,19 +2921,22 @@ void UEnhancedInputLocalPlayerSubsystem::StopContinuousInputInjectionForPlayerMa
 void UEnhancedInputLocalPlayerSubsystem::UpdateValueOfContinuousInputInjectionForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateValueOfContinuousInputInjectionForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"UpdateValueOfContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_UpdateValueOfContinuousInputInjectionForAction Parms{};
 
 	Parms.Action = Action;
 	Parms.RawValue = std::move(RawValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2711,19 +2949,22 @@ void UEnhancedInputLocalPlayerSubsystem::UpdateValueOfContinuousInputInjectionFo
 void UEnhancedInputLocalPlayerSubsystem::UpdateValueOfContinuousInputInjectionForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateValueOfContinuousInputInjectionForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"UpdateValueOfContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_UpdateValueOfContinuousInputInjectionForPlayerMapping Parms{};
 
 	Parms.MappingName = MappingName;
 	Parms.RawValue = std::move(RawValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2735,16 +2976,19 @@ void UEnhancedInputLocalPlayerSubsystem::UpdateValueOfContinuousInputInjectionFo
 TArray<struct FEnhancedActionKeyMapping> UEnhancedInputLocalPlayerSubsystem::GetAllPlayerMappableActionKeyMappings() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllPlayerMappableActionKeyMappings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"GetAllPlayerMappableActionKeyMappings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetAllPlayerMappableActionKeyMappings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetAllPlayerMappableActionKeyMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2758,16 +3002,19 @@ TArray<struct FEnhancedActionKeyMapping> UEnhancedInputLocalPlayerSubsystem::Get
 struct FGameplayTagContainer UEnhancedInputLocalPlayerSubsystem::GetInputMode() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"GetInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetInputMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2781,16 +3028,19 @@ struct FGameplayTagContainer UEnhancedInputLocalPlayerSubsystem::GetInputMode() 
 class UEnhancedInputUserSettings* UEnhancedInputLocalPlayerSubsystem::GetUserSettings() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetUserSettings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"GetUserSettings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetUserSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetUserSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2806,18 +3056,21 @@ class UEnhancedInputUserSettings* UEnhancedInputLocalPlayerSubsystem::GetUserSet
 bool UEnhancedInputLocalPlayerSubsystem::HasMappingContext(const class UInputMappingContext* MappingContext, int32* OutFoundPriority) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasMappingContext", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"HasMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_HasMappingContext Parms{};
 
 	Parms.MappingContext = MappingContext;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "HasMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFoundPriority != nullptr)
 		*OutFoundPriority = Parms.OutFoundPriority;
@@ -2835,18 +3088,21 @@ bool UEnhancedInputLocalPlayerSubsystem::HasMappingContext(const class UInputMap
 TArray<struct FKey> UEnhancedInputLocalPlayerSubsystem::QueryKeysMappedToAction(const class UInputAction* Action) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueryKeysMappedToAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"QueryKeysMappedToAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryKeysMappedToAction Parms{};
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryKeysMappedToAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2868,12 +3124,15 @@ void UEnhancedInputWorldSubsystem::AddActorInputComponent(class AActor* Actor)
 
 	Parms.Actor = Actor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputWorldSubsystem", "AddActorInputComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2894,12 +3153,15 @@ bool UEnhancedInputWorldSubsystem::RemoveActorInputComponent(class AActor* Actor
 
 	Parms.Actor = Actor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputWorldSubsystem", "RemoveActorInputComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2915,7 +3177,7 @@ bool UEnhancedInputWorldSubsystem::RemoveActorInputComponent(class AActor* Actor
 void UEnhancedInputWorldSubsystem::AddMappingContext(const class UInputMappingContext* MappingContext, int32 Priority, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddMappingContext", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"AddMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AddMappingContext Parms{};
 
@@ -2923,12 +3185,15 @@ void UEnhancedInputWorldSubsystem::AddMappingContext(const class UInputMappingCo
 	Parms.Priority = Priority;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AddMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2941,19 +3206,22 @@ void UEnhancedInputWorldSubsystem::AddMappingContext(const class UInputMappingCo
 void UEnhancedInputWorldSubsystem::AddTagToInputMode(const struct FGameplayTag& TagToAdd, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddTagToInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"AddTagToInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AddTagToInputMode Parms{};
 
 	Parms.TagToAdd = std::move(TagToAdd);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AddTagToInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2966,19 +3234,22 @@ void UEnhancedInputWorldSubsystem::AddTagToInputMode(const struct FGameplayTag& 
 void UEnhancedInputWorldSubsystem::AppendTagsToInputMode(const struct FGameplayTagContainer& TagsToAdd, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AppendTagsToInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"AppendTagsToInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_AppendTagsToInputMode Parms{};
 
 	Parms.TagsToAdd = std::move(TagsToAdd);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "AppendTagsToInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2988,14 +3259,17 @@ void UEnhancedInputWorldSubsystem::AppendTagsToInputMode(const struct FGameplayT
 void UEnhancedInputWorldSubsystem::ClearAllMappings()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearAllMappings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"ClearAllMappings", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "ClearAllMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3010,7 +3284,7 @@ void UEnhancedInputWorldSubsystem::ClearAllMappings()
 void UEnhancedInputWorldSubsystem::InjectInputForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputForAction Parms{};
 
@@ -3019,12 +3293,15 @@ void UEnhancedInputWorldSubsystem::InjectInputForAction(const class UInputAction
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3039,7 +3316,7 @@ void UEnhancedInputWorldSubsystem::InjectInputForAction(const class UInputAction
 void UEnhancedInputWorldSubsystem::InjectInputForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputForPlayerMapping Parms{};
 
@@ -3048,12 +3325,15 @@ void UEnhancedInputWorldSubsystem::InjectInputForPlayerMapping(const class FName
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3068,7 +3348,7 @@ void UEnhancedInputWorldSubsystem::InjectInputForPlayerMapping(const class FName
 void UEnhancedInputWorldSubsystem::InjectInputVectorForAction(const class UInputAction* Action, const struct FVector& Value, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputVectorForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputVectorForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputVectorForAction Parms{};
 
@@ -3077,12 +3357,15 @@ void UEnhancedInputWorldSubsystem::InjectInputVectorForAction(const class UInput
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputVectorForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3097,7 +3380,7 @@ void UEnhancedInputWorldSubsystem::InjectInputVectorForAction(const class UInput
 void UEnhancedInputWorldSubsystem::InjectInputVectorForPlayerMapping(const class FName MappingName, const struct FVector& Value, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InjectInputVectorForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"InjectInputVectorForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_InjectInputVectorForPlayerMapping Parms{};
 
@@ -3106,12 +3389,15 @@ void UEnhancedInputWorldSubsystem::InjectInputVectorForPlayerMapping(const class
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "InjectInputVectorForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3123,18 +3409,21 @@ void UEnhancedInputWorldSubsystem::InjectInputVectorForPlayerMapping(const class
 void UEnhancedInputWorldSubsystem::OnUserKeyProfileChanged(const class UEnhancedPlayerMappableKeyProfile* InNewProfile)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserKeyProfileChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"OnUserKeyProfileChanged", FnName));
 
 	Params::EnhancedInputSubsystemInterface_OnUserKeyProfileChanged Parms{};
 
 	Parms.InNewProfile = InNewProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "OnUserKeyProfileChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3146,18 +3435,21 @@ void UEnhancedInputWorldSubsystem::OnUserKeyProfileChanged(const class UEnhanced
 void UEnhancedInputWorldSubsystem::OnUserSettingsChanged(class UEnhancedInputUserSettings* Settings)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUserSettingsChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"OnUserSettingsChanged", FnName));
 
 	Params::EnhancedInputSubsystemInterface_OnUserSettingsChanged Parms{};
 
 	Parms.Settings = Settings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "OnUserSettingsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3174,7 +3466,7 @@ void UEnhancedInputWorldSubsystem::OnUserSettingsChanged(class UEnhancedInputUse
 EMappingQueryResult UEnhancedInputWorldSubsystem::QueryMapKeyInActiveContextSet(const class UInputMappingContext* InputContext, const class UInputAction* Action, const struct FKey& Key, TArray<struct FMappingQueryIssue>* OutIssues, EMappingQueryIssue BlockingIssues)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueryMapKeyInActiveContextSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"QueryMapKeyInActiveContextSet", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryMapKeyInActiveContextSet Parms{};
 
@@ -3183,12 +3475,15 @@ EMappingQueryResult UEnhancedInputWorldSubsystem::QueryMapKeyInActiveContextSet(
 	Parms.Key = std::move(Key);
 	Parms.BlockingIssues = BlockingIssues;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryMapKeyInActiveContextSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIssues != nullptr)
 		*OutIssues = std::move(Parms.OutIssues);
@@ -3211,7 +3506,7 @@ EMappingQueryResult UEnhancedInputWorldSubsystem::QueryMapKeyInActiveContextSet(
 EMappingQueryResult UEnhancedInputWorldSubsystem::QueryMapKeyInContextSet(const TArray<class UInputMappingContext*>& PrioritizedActiveContexts, const class UInputMappingContext* InputContext, const class UInputAction* Action, const struct FKey& Key, TArray<struct FMappingQueryIssue>* OutIssues, EMappingQueryIssue BlockingIssues)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueryMapKeyInContextSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"QueryMapKeyInContextSet", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryMapKeyInContextSet Parms{};
 
@@ -3221,12 +3516,15 @@ EMappingQueryResult UEnhancedInputWorldSubsystem::QueryMapKeyInContextSet(const 
 	Parms.Key = std::move(Key);
 	Parms.BlockingIssues = BlockingIssues;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryMapKeyInContextSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIssues != nullptr)
 		*OutIssues = std::move(Parms.OutIssues);
@@ -3244,19 +3542,22 @@ EMappingQueryResult UEnhancedInputWorldSubsystem::QueryMapKeyInContextSet(const 
 void UEnhancedInputWorldSubsystem::RemoveMappingContext(const class UInputMappingContext* MappingContext, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveMappingContext", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RemoveMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveMappingContext Parms{};
 
 	Parms.MappingContext = MappingContext;
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3269,19 +3570,22 @@ void UEnhancedInputWorldSubsystem::RemoveMappingContext(const class UInputMappin
 void UEnhancedInputWorldSubsystem::RemoveTagFromInputMode(const struct FGameplayTag& TagToRemove, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveTagFromInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RemoveTagFromInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveTagFromInputMode Parms{};
 
 	Parms.TagToRemove = std::move(TagToRemove);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveTagFromInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3294,19 +3598,22 @@ void UEnhancedInputWorldSubsystem::RemoveTagFromInputMode(const struct FGameplay
 void UEnhancedInputWorldSubsystem::RemoveTagsFromInputMode(const struct FGameplayTagContainer& TagsToRemove, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveTagsFromInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RemoveTagsFromInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RemoveTagsFromInputMode Parms{};
 
 	Parms.TagsToRemove = std::move(TagsToRemove);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RemoveTagsFromInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3319,19 +3626,22 @@ void UEnhancedInputWorldSubsystem::RemoveTagsFromInputMode(const struct FGamepla
 void UEnhancedInputWorldSubsystem::RequestRebuildControlMappings(const struct FModifyContextOptions& OPTIONS, EInputMappingRebuildType RebuildType)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RequestRebuildControlMappings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"RequestRebuildControlMappings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_RequestRebuildControlMappings Parms{};
 
 	Parms.OPTIONS = std::move(OPTIONS);
 	Parms.RebuildType = RebuildType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "RequestRebuildControlMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3344,19 +3654,22 @@ void UEnhancedInputWorldSubsystem::RequestRebuildControlMappings(const struct FM
 void UEnhancedInputWorldSubsystem::SetInputMode(const struct FGameplayTagContainer& NewMode, const struct FModifyContextOptions& OPTIONS)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"SetInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_SetInputMode Parms{};
 
 	Parms.NewMode = std::move(NewMode);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "SetInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3371,7 +3684,7 @@ void UEnhancedInputWorldSubsystem::SetInputMode(const struct FGameplayTagContain
 void UEnhancedInputWorldSubsystem::StartContinuousInputInjectionForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartContinuousInputInjectionForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StartContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StartContinuousInputInjectionForAction Parms{};
 
@@ -3380,12 +3693,15 @@ void UEnhancedInputWorldSubsystem::StartContinuousInputInjectionForAction(const 
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3400,7 +3716,7 @@ void UEnhancedInputWorldSubsystem::StartContinuousInputInjectionForAction(const 
 void UEnhancedInputWorldSubsystem::StartContinuousInputInjectionForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue, const TArray<class UInputModifier*>& Modifiers, const TArray<class UInputTrigger*>& Triggers)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartContinuousInputInjectionForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StartContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StartContinuousInputInjectionForPlayerMapping Parms{};
 
@@ -3409,12 +3725,15 @@ void UEnhancedInputWorldSubsystem::StartContinuousInputInjectionForPlayerMapping
 	Parms.Modifiers = std::move(Modifiers);
 	Parms.Triggers = std::move(Triggers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StartContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3426,18 +3745,21 @@ void UEnhancedInputWorldSubsystem::StartContinuousInputInjectionForPlayerMapping
 void UEnhancedInputWorldSubsystem::StopContinuousInputInjectionForAction(const class UInputAction* Action)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopContinuousInputInjectionForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StopContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StopContinuousInputInjectionForAction Parms{};
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3449,18 +3771,21 @@ void UEnhancedInputWorldSubsystem::StopContinuousInputInjectionForAction(const c
 void UEnhancedInputWorldSubsystem::StopContinuousInputInjectionForPlayerMapping(const class FName MappingName)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopContinuousInputInjectionForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"StopContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_StopContinuousInputInjectionForPlayerMapping Parms{};
 
 	Parms.MappingName = MappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "StopContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3473,19 +3798,22 @@ void UEnhancedInputWorldSubsystem::StopContinuousInputInjectionForPlayerMapping(
 void UEnhancedInputWorldSubsystem::UpdateValueOfContinuousInputInjectionForAction(const class UInputAction* Action, const struct FInputActionValue& RawValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateValueOfContinuousInputInjectionForAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"UpdateValueOfContinuousInputInjectionForAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_UpdateValueOfContinuousInputInjectionForAction Parms{};
 
 	Parms.Action = Action;
 	Parms.RawValue = std::move(RawValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3498,19 +3826,22 @@ void UEnhancedInputWorldSubsystem::UpdateValueOfContinuousInputInjectionForActio
 void UEnhancedInputWorldSubsystem::UpdateValueOfContinuousInputInjectionForPlayerMapping(const class FName MappingName, const struct FInputActionValue& RawValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateValueOfContinuousInputInjectionForPlayerMapping", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"UpdateValueOfContinuousInputInjectionForPlayerMapping", FnName));
 
 	Params::EnhancedInputSubsystemInterface_UpdateValueOfContinuousInputInjectionForPlayerMapping Parms{};
 
 	Parms.MappingName = MappingName;
 	Parms.RawValue = std::move(RawValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "UpdateValueOfContinuousInputInjectionForPlayerMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3522,16 +3853,19 @@ void UEnhancedInputWorldSubsystem::UpdateValueOfContinuousInputInjectionForPlaye
 TArray<struct FEnhancedActionKeyMapping> UEnhancedInputWorldSubsystem::GetAllPlayerMappableActionKeyMappings() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllPlayerMappableActionKeyMappings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"GetAllPlayerMappableActionKeyMappings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetAllPlayerMappableActionKeyMappings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetAllPlayerMappableActionKeyMappings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3545,16 +3879,19 @@ TArray<struct FEnhancedActionKeyMapping> UEnhancedInputWorldSubsystem::GetAllPla
 struct FGameplayTagContainer UEnhancedInputWorldSubsystem::GetInputMode() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInputMode", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"GetInputMode", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetInputMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetInputMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3568,16 +3905,19 @@ struct FGameplayTagContainer UEnhancedInputWorldSubsystem::GetInputMode() const
 class UEnhancedInputUserSettings* UEnhancedInputWorldSubsystem::GetUserSettings() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetUserSettings", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"GetUserSettings", FnName));
 
 	Params::EnhancedInputSubsystemInterface_GetUserSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "GetUserSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3593,18 +3933,21 @@ class UEnhancedInputUserSettings* UEnhancedInputWorldSubsystem::GetUserSettings(
 bool UEnhancedInputWorldSubsystem::HasMappingContext(const class UInputMappingContext* MappingContext, int32* OutFoundPriority) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasMappingContext", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"HasMappingContext", FnName));
 
 	Params::EnhancedInputSubsystemInterface_HasMappingContext Parms{};
 
 	Parms.MappingContext = MappingContext;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "HasMappingContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFoundPriority != nullptr)
 		*OutFoundPriority = Parms.OutFoundPriority;
@@ -3622,18 +3965,21 @@ bool UEnhancedInputWorldSubsystem::HasMappingContext(const class UInputMappingCo
 TArray<struct FKey> UEnhancedInputWorldSubsystem::QueryKeysMappedToAction(const class UInputAction* Action) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"QueryKeysMappedToAction", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IEnhancedInputSubsystemInterface::StaticClass(), GetStaticName(L"QueryKeysMappedToAction", FnName));
 
 	Params::EnhancedInputSubsystemInterface_QueryKeysMappedToAction Parms{};
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EnhancedInputSubsystemInterface", "QueryKeysMappedToAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3653,12 +3999,15 @@ bool UInputMappingContext::ShouldShowInputModeQuery()
 
 	Params::InputMappingContext_ShouldShowInputModeQuery Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputMappingContext", "ShouldShowInputModeQuery"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3683,12 +4032,15 @@ struct FEnhancedActionKeyMapping UInputMappingContext::MapKey(const class UInput
 	Parms.Action = Action;
 	Parms.ToKey = std::move(ToKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputMappingContext", "MapKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3704,12 +4056,15 @@ void UInputMappingContext::UnmapAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("InputMappingContext", "UnmapAll");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputMappingContext", "UnmapAll"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3729,12 +4084,15 @@ void UInputMappingContext::UnmapAllKeysFromAction(const class UInputAction* Acti
 
 	Parms.Action = Action;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputMappingContext", "UnmapAllKeysFromAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3756,12 +4114,15 @@ void UInputMappingContext::UnmapKey(const class UInputAction* Action, const stru
 	Parms.Action = Action;
 	Parms.Key = std::move(Key);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputMappingContext", "UnmapKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3782,12 +4143,15 @@ struct FLinearColor UInputModifier::GetVisualizationColor(const struct FInputAct
 	Parms.SampleValue = std::move(SampleValue);
 	Parms.FinalValue = std::move(FinalValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputModifier", "GetVisualizationColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3812,12 +4176,15 @@ struct FInputActionValue UInputModifier::ModifyRaw(const class UEnhancedPlayerIn
 	Parms.CurrentValue = std::move(CurrentValue);
 	Parms.DeltaTime = DeltaTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputModifier", "ModifyRaw"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3833,12 +4200,15 @@ void UPlayerMappableInputConfig::ResetToDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PlayerMappableInputConfig", "ResetToDefault");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "ResetToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3856,12 +4226,15 @@ const class FName UPlayerMappableInputConfig::GetConfigName() const
 
 	Params::PlayerMappableInputConfig_GetConfigName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetConfigName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3881,12 +4254,15 @@ const class FText UPlayerMappableInputConfig::GetDisplayName() const
 
 	Params::PlayerMappableInputConfig_GetDisplayName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3909,12 +4285,15 @@ TArray<struct FEnhancedActionKeyMapping> UPlayerMappableInputConfig::GetKeysBoun
 
 	Parms.InAction = InAction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetKeysBoundToAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3937,12 +4316,15 @@ struct FEnhancedActionKeyMapping UPlayerMappableInputConfig::GetMappingByName(co
 
 	Parms.MappingName = MappingName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetMappingByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3962,12 +4344,15 @@ const TMap<class UInputMappingContext*, int32> UPlayerMappableInputConfig::GetMa
 
 	Params::PlayerMappableInputConfig_GetMappingContexts Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetMappingContexts"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3987,12 +4372,15 @@ class UObject* UPlayerMappableInputConfig::GetMetadata() const
 
 	Params::PlayerMappableInputConfig_GetMetadata Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetMetadata"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4012,12 +4400,15 @@ TArray<struct FEnhancedActionKeyMapping> UPlayerMappableInputConfig::GetPlayerMa
 
 	Params::PlayerMappableInputConfig_GetPlayerMappableKeys Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "GetPlayerMappableKeys"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4037,12 +4428,15 @@ const bool UPlayerMappableInputConfig::IsDeprecated() const
 
 	Params::PlayerMappableInputConfig_IsDeprecated Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayerMappableInputConfig", "IsDeprecated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4067,12 +4461,15 @@ ETriggerState UInputTrigger::UpdateState(const class UEnhancedPlayerInput* Playe
 	Parms.ModifiedValue = std::move(ModifiedValue);
 	Parms.DeltaTime = DeltaTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputTrigger", "UpdateState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4090,12 +4487,15 @@ ETriggerType UInputTrigger::GetTriggerType() const
 
 	Params::InputTrigger_GetTriggerType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputTrigger", "GetTriggerType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4118,12 +4518,15 @@ bool UInputTrigger::IsActuated(const struct FInputActionValue& ForValue) const
 
 	Parms.ForValue = std::move(ForValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InputTrigger", "IsActuated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

@@ -30,7 +30,10 @@ void ABP_BaseCore_C::BP_OnActiveCoolingChanged(bool ActiveCooling)
 
 	Parms.ActiveCooling = ActiveCooling;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnActiveCoolingChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void ABP_BaseCore_C::BP_OnBaseCoreInfectionActorDestroyed(bool LastActor, const 
 	Parms.LastActor = LastActor;
 	Parms.ActorLocation = std::move(ActorLocation);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBaseCoreInfectionActorDestroyed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -68,7 +74,10 @@ void ABP_BaseCore_C::BP_OnBeingAttackedStateChanged(bool bUnderAttack)
 
 	Parms.bUnderAttack = bUnderAttack;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBeingAttackedStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -80,7 +89,10 @@ void ABP_BaseCore_C::BP_OnInfectedChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnInfectedChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectedChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -100,7 +112,10 @@ void ABP_BaseCore_C::BP_OnInfectionChanged(float Infection, bool InfectionActive
 	Parms.Infection = Infection;
 	Parms.InfectionActive = InfectionActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +135,10 @@ void ABP_BaseCore_C::BP_OnUpgreadLevelChanged(uint8 NewUpgreadLevel, bool Immedi
 	Parms.NewUpgreadLevel = NewUpgreadLevel;
 	Parms.Immediately = Immediately;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnUpgreadLevelChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void ABP_BaseCore_C::BP_UpdateBaseCoreArea()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_UpdateBaseCoreArea", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_UpdateBaseCoreArea"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -150,7 +171,10 @@ void ABP_BaseCore_C::ExecuteUbergraph_BP_BaseCore(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ExecuteUbergraph_BP_BaseCore"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -166,7 +190,10 @@ void ABP_BaseCore_C::IsPlayingAttackSound(bool* Result)
 
 	Params::BP_BaseCore_C_IsPlayingAttackSound Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "IsPlayingAttackSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -189,7 +216,10 @@ void ABP_BaseCore_C::PlayAlarm(bool Slow, bool Fast)
 	Parms.Slow = Slow;
 	Parms.Fast = Fast;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "PlayAlarm"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -201,7 +231,10 @@ void ABP_BaseCore_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -219,7 +252,10 @@ void ABP_BaseCore_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -237,7 +273,10 @@ void ABP_BaseCore_C::SetBaseCoreAreaVisibility(bool Visible)
 
 	Parms.Visible = Visible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "SetBaseCoreAreaVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

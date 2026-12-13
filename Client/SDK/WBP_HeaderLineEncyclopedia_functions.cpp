@@ -30,7 +30,10 @@ void UWBP_HeaderLineEncyclopedia_C::ExecuteUbergraph_WBP_HeaderLineEncyclopedia(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "ExecuteUbergraph_WBP_HeaderLineEncyclopedia"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_HeaderLineEncyclopedia_C::Set_Text_Size(class UClass* InStyle)
 
 	Parms.InStyle = InStyle;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "Set Text Size"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void UWBP_HeaderLineEncyclopedia_C::SetShowUnreadIconBP(bool Visible)
 
 	Parms.Visible = Visible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetShowUnreadIconBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void UWBP_HeaderLineEncyclopedia_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetTextStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +114,10 @@ void UWBP_HeaderLineEncyclopedia_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineEncyclopedia_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

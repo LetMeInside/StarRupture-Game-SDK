@@ -30,7 +30,10 @@ void ABP_ZipRail_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_ZipRail_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay)
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_ZipRail_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_ZipRail_C::PrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareForGame", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "PrepareForGame"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_ZipRail_C::OnSplineReady(class USplineComponent* InSpline_OnSplineReady
 
 	Parms.InSpline_OnSplineReady = InSpline_OnSplineReady;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "OnSplineReady"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void ABP_ZipRail_C::OnInteract(class APlayerController* InPc_OnInteract)
 
 	Parms.InPc_OnInteract = InPc_OnInteract;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "OnInteract"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -124,7 +142,10 @@ bool ABP_ZipRail_C::IsRamp()
 
 	Params::BP_ZipRail_C_IsRamp Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "IsRamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -142,7 +163,10 @@ bool ABP_ZipRail_C::IsLadder()
 
 	Params::BP_ZipRail_C_IsLadder Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "IsLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -168,7 +192,10 @@ void ABP_ZipRail_C::InpActEvt_Jump_K2Node_EnhancedInputActionEvent_0(const struc
 	Parms.TriggeredTime = TriggeredTime;
 	Parms.SourceAction = SourceAction;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "InpActEvt_Jump_K2Node_EnhancedInputActionEvent_0"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -184,7 +211,10 @@ double ABP_ZipRail_C::GetRampAngle()
 
 	Params::BP_ZipRail_C_GetRampAngle Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "GetRampAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -204,7 +234,10 @@ void ABP_ZipRail_C::ExecuteUbergraph_BP_ZipRail(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "ExecuteUbergraph_BP_ZipRail"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -222,7 +255,10 @@ void ABP_ZipRail_C::EndZiprail(bool Jump_Off)
 
 	Parms.Jump_Off = Jump_Off;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "EndZiprail"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -238,7 +274,10 @@ bool ABP_ZipRail_C::CanBePooled()
 
 	Params::BP_ZipRail_C_CanBePooled Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipRail_C", "CanBePooled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

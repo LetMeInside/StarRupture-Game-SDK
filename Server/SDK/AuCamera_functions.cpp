@@ -23,21 +23,22 @@ SDK_NAMESPACE_START
 
 void IAuCameraInterface::AddAdditiveModifier(const struct FAuCameraAdditiveHandle& InNewConfig)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuCameraInterface", "AddAdditiveModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AddAdditiveModifier", FnName));
 
 	Params::AuCameraInterface_AddAdditiveModifier Parms{};
 
 	Parms.InNewConfig = std::move(InNewConfig);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "AddAdditiveModifier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -48,21 +49,22 @@ void IAuCameraInterface::AddAdditiveModifier(const struct FAuCameraAdditiveHandl
 
 void IAuCameraInterface::RemoveAdditiveModifier(const struct FAuCameraAdditiveHandle& InNewConfig)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuCameraInterface", "RemoveAdditiveModifier");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RemoveAdditiveModifier", FnName));
 
 	Params::AuCameraInterface_RemoveAdditiveModifier Parms{};
 
 	Parms.InNewConfig = std::move(InNewConfig);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "RemoveAdditiveModifier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -73,21 +75,22 @@ void IAuCameraInterface::RemoveAdditiveModifier(const struct FAuCameraAdditiveHa
 
 void IAuCameraInterface::SetCameraConfig(const struct FAuCameraConfigSelect& InNewConfig)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuCameraInterface", "SetCameraConfig");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetCameraConfig", FnName));
 
 	Params::AuCameraInterface_SetCameraConfig Parms{};
 
 	Parms.InNewConfig = std::move(InNewConfig);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "SetCameraConfig"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -96,17 +99,18 @@ void IAuCameraInterface::SetCameraConfig(const struct FAuCameraConfigSelect& InN
 
 void IAuCameraInterface::SetCameraDefaults()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetCameraDefaults", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuCameraInterface", "SetCameraDefaults");
+	if (InSDKUtils::CanCall(Func, "AuCameraInterface", "SetCameraDefaults"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

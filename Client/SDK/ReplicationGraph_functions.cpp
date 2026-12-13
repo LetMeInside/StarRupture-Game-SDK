@@ -36,12 +36,15 @@ void AReplicationGraphDebugActor::ClientCellInfo(const struct FVector& CellLocat
 	Parms.CellExtent = std::move(CellExtent);
 	Parms.Actors = std::move(Actors);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ClientCellInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -55,12 +58,15 @@ void AReplicationGraphDebugActor::ServerCellInfo()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerCellInfo");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerCellInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -80,12 +86,15 @@ void AReplicationGraphDebugActor::ServerPrintAllActorInfo(const class FString& S
 
 	Parms.Str = std::move(Str);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerPrintAllActorInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -99,12 +108,15 @@ void AReplicationGraphDebugActor::ServerPrintCullDistances()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerPrintCullDistances");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerPrintCullDistances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -124,12 +136,15 @@ void AReplicationGraphDebugActor::ServerSetConditionalActorBreakpoint(class AAct
 
 	Parms.Actor = Actor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetConditionalActorBreakpoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -151,12 +166,15 @@ void AReplicationGraphDebugActor::ServerSetCullDistanceForClass(class UClass* Cl
 	Parms.Class_0 = Class_0;
 	Parms.CullDistance = CullDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetCullDistanceForClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -178,12 +196,15 @@ void AReplicationGraphDebugActor::ServerSetPeriodFrameForClass(class UClass* Cla
 	Parms.Class_0 = Class_0;
 	Parms.PeriodFrame = PeriodFrame;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerSetPeriodFrameForClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -197,12 +218,15 @@ void AReplicationGraphDebugActor::ServerStartDebugging()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerStartDebugging");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerStartDebugging"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -216,12 +240,15 @@ void AReplicationGraphDebugActor::ServerStopDebugging()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ReplicationGraphDebugActor", "ServerStopDebugging");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReplicationGraphDebugActor", "ServerStopDebugging"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

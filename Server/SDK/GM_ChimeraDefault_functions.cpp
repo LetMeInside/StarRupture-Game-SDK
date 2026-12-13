@@ -24,7 +24,10 @@ void AGM_ChimeraDefault_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GM_ChimeraDefault_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void AGM_ChimeraDefault_C::ExecuteUbergraph_GM_ChimeraDefault(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GM_ChimeraDefault_C", "ExecuteUbergraph_GM_ChimeraDefault"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -24,12 +24,15 @@ void UNamingTokens::OnPostEvaluate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPostEvaluate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "OnPostEvaluate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -47,12 +50,15 @@ void UNamingTokens::OnPreEvaluate(const struct FNamingTokensEvaluationData& InEv
 
 	Parms.InEvaluationData = std::move(InEvaluationData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "OnPreEvaluate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -70,12 +76,15 @@ class FText UNamingTokens::ProcessTokenTemplateFunction()
 
 	Params::NamingTokens_ProcessTokenTemplateFunction Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "ProcessTokenTemplateFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -93,12 +102,15 @@ struct FDateTime UNamingTokens::GetCurrentDateTime() const
 
 	Params::NamingTokens_GetCurrentDateTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokens", "GetCurrentDateTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -114,12 +126,15 @@ void UNamingTokensEngineSubsystem::ClearCachedNamingTokens()
 	if (Func == nullptr)
 		Func = Class->GetFunction("NamingTokensEngineSubsystem", "ClearCachedNamingTokens");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "ClearCachedNamingTokens"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -144,12 +159,15 @@ struct FNamingTokenResultData UNamingTokensEngineSubsystem::EvaluateTokenString(
 	Parms.InFilter = std::move(InFilter);
 	Parms.InContexts = std::move(InContexts);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "EvaluateTokenString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -176,12 +194,15 @@ struct FNamingTokenResultData UNamingTokensEngineSubsystem::EvaluateTokenText(co
 	Parms.InFilter = std::move(InFilter);
 	Parms.InContexts = std::move(InContexts);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "EvaluateTokenText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -203,12 +224,15 @@ void UNamingTokensEngineSubsystem::RegisterGlobalNamespace(const class FString& 
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "RegisterGlobalNamespace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -228,12 +252,15 @@ void UNamingTokensEngineSubsystem::UnregisterGlobalNamespace(const class FString
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "UnregisterGlobalNamespace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -251,12 +278,15 @@ TArray<class FString> UNamingTokensEngineSubsystem::GetAllNamespaces() const
 
 	Params::NamingTokensEngineSubsystem_GetAllNamespaces Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetAllNamespaces"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -276,12 +306,15 @@ TArray<class FString> UNamingTokensEngineSubsystem::GetGlobalNamespaces() const
 
 	Params::NamingTokensEngineSubsystem_GetGlobalNamespaces Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetGlobalNamespaces"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -304,12 +337,15 @@ TArray<class UNamingTokens*> UNamingTokensEngineSubsystem::GetMultipleNamingToke
 
 	Parms.InNamespaces = std::move(InNamespaces);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetMultipleNamingTokens"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -332,12 +368,15 @@ class UNamingTokens* UNamingTokensEngineSubsystem::GetNamingTokens(const class F
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetNamingTokens"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -360,12 +399,15 @@ class UNamingTokens* UNamingTokensEngineSubsystem::GetNamingTokensNative(const c
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "GetNamingTokensNative"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -388,12 +430,15 @@ bool UNamingTokensEngineSubsystem::IsGlobalNamespaceRegistered(const class FStri
 
 	Parms.InNameSpace = std::move(InNameSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "NamingTokensEngineSubsystem", "IsGlobalNamespaceRegistered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

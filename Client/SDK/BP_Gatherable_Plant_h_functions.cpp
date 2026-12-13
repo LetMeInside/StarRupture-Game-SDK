@@ -36,7 +36,10 @@ void ABP_Gatherable_Plant_h_C::BP_OnWaveChangedUpdate(EEnviroWave WaveType, EEnv
 	Parms.FadeoutSubstage = FadeoutSubstage;
 	Parms.GrowbackSubstage = GrowbackSubstage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Gatherable_Plant_h_C", "BP_OnWaveChangedUpdate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -54,7 +57,10 @@ void ABP_Gatherable_Plant_h_C::ExecuteUbergraph_BP_Gatherable_Plant_h(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Gatherable_Plant_h_C", "ExecuteUbergraph_BP_Gatherable_Plant_h"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +78,10 @@ void ABP_Gatherable_Plant_h_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Gatherable_Plant_h_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

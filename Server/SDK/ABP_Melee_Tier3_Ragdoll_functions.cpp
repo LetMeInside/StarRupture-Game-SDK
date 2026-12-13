@@ -28,7 +28,10 @@ void UABP_Melee_Tier3_Ragdoll_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_Melee_Tier3_Ragdoll_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier3_Ragdoll_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
@@ -43,7 +46,10 @@ void UABP_Melee_Tier3_Ragdoll_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier3_Ragdoll_AnimGraphNode_SequencePlayer_845291FA469F9CA0EEEF19B2DBDFE02C", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier3_Ragdoll_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier3_Ragdoll_AnimGraphNode_SequencePlayer_845291FA469F9CA0EEEF19B2DBDFE02C"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -61,7 +67,10 @@ void UABP_Melee_Tier3_Ragdoll_C::ExecuteUbergraph_ABP_Melee_Tier3_Ragdoll(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier3_Ragdoll_C", "ExecuteUbergraph_ABP_Melee_Tier3_Ragdoll"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

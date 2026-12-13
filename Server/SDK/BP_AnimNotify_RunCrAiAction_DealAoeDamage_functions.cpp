@@ -31,7 +31,10 @@ class UCrAiAction* UBP_AnimNotify_RunCrAiAction_DealAoeDamage_C::CreateAiAction(
 
 	Parms.Actor_CreateAiAction = Actor_CreateAiAction;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_RunCrAiAction_DealAoeDamage_C", "CreateAiAction"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

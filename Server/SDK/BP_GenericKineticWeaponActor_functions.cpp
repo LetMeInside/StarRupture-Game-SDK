@@ -30,7 +30,10 @@ void ABP_GenericKineticWeaponActor_C::BP_SpawnFireHitImpactCosmetics(const struc
 
 	Parms.ConfirmedHit = std::move(ConfirmedHit);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "BP_SpawnFireHitImpactCosmetics"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_GenericKineticWeaponActor_C::ExecuteUbergraph_BP_GenericKineticWeaponAc
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "ExecuteUbergraph_BP_GenericKineticWeaponActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -65,7 +71,10 @@ void ABP_GenericKineticWeaponActor_C::GetMuzzleSocketLocation(struct FVector* Lo
 
 	Params::BP_GenericKineticWeaponActor_C_GetMuzzleSocketLocation Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "GetMuzzleSocketLocation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Location != nullptr)
 		*Location = std::move(Parms.Location);
@@ -88,7 +97,10 @@ void ABP_GenericKineticWeaponActor_C::GetMuzzleSocketRotation(struct FRotator* R
 
 	Params::BP_GenericKineticWeaponActor_C_GetMuzzleSocketRotation Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "GetMuzzleSocketRotation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Rotation != nullptr)
 		*Rotation = std::move(Parms.Rotation);
@@ -106,7 +118,10 @@ void ABP_GenericKineticWeaponActor_C::OnAutoFireLoopEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAutoFireLoopEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnAutoFireLoopEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -124,7 +139,10 @@ void ABP_GenericKineticWeaponActor_C::OnAutoFireLoopHitsConfirmed(const TArray<s
 
 	Parms.Confirmed_Hit_Results = std::move(Confirmed_Hit_Results);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnAutoFireLoopHitsConfirmed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -136,7 +154,10 @@ void ABP_GenericKineticWeaponActor_C::OnAutoFireLoopStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAutoFireLoopStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnAutoFireLoopStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -148,7 +169,10 @@ void ABP_GenericKineticWeaponActor_C::OnAutoFireShotExecuted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAutoFireShotExecuted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnAutoFireShotExecuted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -160,7 +184,10 @@ void ABP_GenericKineticWeaponActor_C::OnBPWeaponPreUnequip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPreUnequip", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnBPWeaponPreUnequip"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -172,7 +199,10 @@ void ABP_GenericKineticWeaponActor_C::OnDryFireStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDryFireStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnDryFireStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -184,7 +214,10 @@ void ABP_GenericKineticWeaponActor_C::OnProjectileFireStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileFireStarted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnProjectileFireStarted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -196,7 +229,10 @@ void ABP_GenericKineticWeaponActor_C::OnReloadFailedCosmeticStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReloadFailedCosmeticStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnReloadFailedCosmeticStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -214,7 +250,10 @@ void ABP_GenericKineticWeaponActor_C::OnSingleFireStartHitsConfirmed(const TArra
 
 	Parms.ConfirmedHits = std::move(ConfirmedHits);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnSingleFireStartHitsConfirmed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -226,7 +265,10 @@ void ABP_GenericKineticWeaponActor_C::OnSpawnCosmeticEffectsOnFireEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnCosmeticEffectsOnFireEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnSpawnCosmeticEffectsOnFireEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -238,7 +280,10 @@ void ABP_GenericKineticWeaponActor_C::OnSpawnCosmeticEffectsOnFireStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnCosmeticEffectsOnFireStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnSpawnCosmeticEffectsOnFireStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -256,7 +301,10 @@ void ABP_GenericKineticWeaponActor_C::OnSpawnCosmeticEffectsWhileFire(const TArr
 
 	Parms.Hits = std::move(Hits);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "OnSpawnCosmeticEffectsWhileFire"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -268,7 +316,10 @@ void ABP_GenericKineticWeaponActor_C::PlayeConfrimedHitCameraShake()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayeConfrimedHitCameraShake", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "PlayeConfrimedHitCameraShake"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -280,7 +331,10 @@ void ABP_GenericKineticWeaponActor_C::PlayEjectShellParticles()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayEjectShellParticles", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "PlayEjectShellParticles"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -299,7 +353,10 @@ struct FRotator ABP_GenericKineticWeaponActor_C::RandomDecalRotation(const struc
 
 	Parms.InRot = std::move(InRot);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "RandomDecalRotation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -313,7 +370,10 @@ void ABP_GenericKineticWeaponActor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -331,7 +391,10 @@ void ABP_GenericKineticWeaponActor_C::UpdateDecalFlipbook(class UMaterialInstanc
 
 	Parms.DynamicMaterialInstance = DynamicMaterialInstance;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "UpdateDecalFlipbook"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -347,7 +410,10 @@ void ABP_GenericKineticWeaponActor_C::GetCurrentWeaponFireType(EFireType* Return
 
 	Params::BP_GenericKineticWeaponActor_C_GetCurrentWeaponFireType Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "GetCurrentWeaponFireType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Return_Value != nullptr)
 		*Return_Value = Parms.Return_Value;
@@ -367,7 +433,10 @@ void ABP_GenericKineticWeaponActor_C::GetMagazineCountInfo(double* CurrentAmmoCo
 
 	Params::BP_GenericKineticWeaponActor_C_GetMagazineCountInfo Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "GetMagazineCountInfo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (CurrentAmmoCount != nullptr)
 		*CurrentAmmoCount = Parms.CurrentAmmoCount;
@@ -389,7 +458,10 @@ class UNiagaraSystem* ABP_GenericKineticWeaponActor_C::GetPiercingCosmeticsNiaga
 
 	Params::BP_GenericKineticWeaponActor_C_GetPiercingCosmeticsNiagaraSystem Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "GetPiercingCosmeticsNiagaraSystem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -407,7 +479,10 @@ float ABP_GenericKineticWeaponActor_C::GetPiercingCosmeticsRibbonWidth() const
 
 	Params::BP_GenericKineticWeaponActor_C_GetPiercingCosmeticsRibbonWidth Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "GetPiercingCosmeticsRibbonWidth"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -425,7 +500,10 @@ void ABP_GenericKineticWeaponActor_C::HasEnoughAmmoLeft(bool* Return_Value) cons
 
 	Params::BP_GenericKineticWeaponActor_C_HasEnoughAmmoLeft Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "HasEnoughAmmoLeft"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Return_Value != nullptr)
 		*Return_Value = Parms.Return_Value;
@@ -444,7 +522,10 @@ void ABP_GenericKineticWeaponActor_C::IsFPPLocallyControlled(bool* Return_Value)
 
 	Params::BP_GenericKineticWeaponActor_C_IsFPPLocallyControlled Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GenericKineticWeaponActor_C", "IsFPPLocallyControlled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Return_Value != nullptr)
 		*Return_Value = Parms.Return_Value;

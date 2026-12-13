@@ -32,7 +32,10 @@ void ABP_FurnaceTier2_C::Get_Meshes(class USceneComponent* Static, class USceneC
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FurnaceTier2_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -35,12 +35,15 @@ bool UTypedElementHandleLibrary::Equal(const struct FScriptTypedElementHandle& L
 	Parms.LHS = std::move(LHS);
 	Parms.RHS = std::move(RHS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "Equal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,12 +66,15 @@ bool UTypedElementHandleLibrary::IsSet(const struct FScriptTypedElementHandle& E
 
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "IsSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -93,12 +99,15 @@ bool UTypedElementHandleLibrary::NotEqual(const struct FScriptTypedElementHandle
 	Parms.LHS = std::move(LHS);
 	Parms.RHS = std::move(RHS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "NotEqual"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -120,12 +129,15 @@ void UTypedElementHandleLibrary::Release(struct FScriptTypedElementHandle& Eleme
 
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementHandleLibrary", "Release"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	ElementHandle = std::move(Parms.ElementHandle);
 }
@@ -150,12 +162,15 @@ bool UTypedElementListLibrary::Add(const struct FScriptTypedElementListProxy& El
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Add"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -179,12 +194,15 @@ void UTypedElementListLibrary::Append(const struct FScriptTypedElementListProxy&
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandles = std::move(ElementHandles);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Append"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -206,12 +224,15 @@ void UTypedElementListLibrary::AppendList(const struct FScriptTypedElementListPr
 	Parms.ElementList = std::move(ElementList);
 	Parms.OtherElementList = std::move(OtherElementList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "AppendList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -232,12 +253,15 @@ struct FScriptTypedElementListProxy UTypedElementListLibrary::Clone(const struct
 
 	Parms.ElementList = std::move(ElementList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Clone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -262,12 +286,15 @@ bool UTypedElementListLibrary::Contains(const struct FScriptTypedElementListProx
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Contains"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -292,12 +319,15 @@ int32 UTypedElementListLibrary::CountElements(const struct FScriptTypedElementLi
 	Parms.ElementList = std::move(ElementList);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CountElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -322,12 +352,15 @@ int32 UTypedElementListLibrary::CountElementsOfType(const struct FScriptTypedEle
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementTypeName = ElementTypeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CountElementsOfType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -350,12 +383,15 @@ struct FScriptTypedElementListProxy UTypedElementListLibrary::CreateScriptElemen
 
 	Parms.Registry = Registry;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "CreateScriptElementList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -379,12 +415,15 @@ void UTypedElementListLibrary::Empty(const struct FScriptTypedElementListProxy& 
 	Parms.ElementList = std::move(ElementList);
 	Parms.Slack = Slack;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Empty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -407,12 +446,15 @@ struct FScriptTypedElementHandle UTypedElementListLibrary::GetElementHandleAt(co
 	Parms.ElementList = std::move(ElementList);
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementHandleAt"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -437,12 +479,15 @@ TArray<struct FScriptTypedElementHandle> UTypedElementListLibrary::GetElementHan
 	Parms.ElementList = std::move(ElementList);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementHandles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -469,12 +514,15 @@ class UObject* UTypedElementListLibrary::GetElementInterface(const struct FScrip
 	Parms.ElementHandle = std::move(ElementHandle);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "GetElementInterface"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -499,12 +547,15 @@ bool UTypedElementListLibrary::HasElements(const struct FScriptTypedElementListP
 	Parms.ElementList = std::move(ElementList);
 	Parms.BaseInterfaceType = BaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "HasElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -529,12 +580,15 @@ bool UTypedElementListLibrary::HasElementsOfType(const struct FScriptTypedElemen
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementTypeName = ElementTypeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "HasElementsOfType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -559,12 +613,15 @@ bool UTypedElementListLibrary::IsValidIndex(const struct FScriptTypedElementList
 	Parms.ElementList = std::move(ElementList);
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "IsValidIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -587,12 +644,15 @@ int32 UTypedElementListLibrary::Num(const struct FScriptTypedElementListProxy& E
 
 	Parms.ElementList = std::move(ElementList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Num"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -617,12 +677,15 @@ bool UTypedElementListLibrary::Remove(const struct FScriptTypedElementListProxy&
 	Parms.ElementList = std::move(ElementList);
 	Parms.ElementHandle = std::move(ElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Remove"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -646,12 +709,15 @@ void UTypedElementListLibrary::Reserve(const struct FScriptTypedElementListProxy
 	Parms.ElementList = std::move(ElementList);
 	Parms.Size = Size;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Reserve"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -671,12 +737,15 @@ void UTypedElementListLibrary::Reset(const struct FScriptTypedElementListProxy& 
 
 	Parms.ElementList = std::move(ElementList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Reset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -696,12 +765,15 @@ void UTypedElementListLibrary::Shrink(const struct FScriptTypedElementListProxy&
 
 	Parms.ElementList = std::move(ElementList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementListLibrary", "Shrink"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -719,12 +791,15 @@ class UTypedElementRegistry* UTypedElementRegistry::GetInstance()
 
 	Params::TypedElementRegistry_GetInstance Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementRegistry", "GetInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -749,12 +824,15 @@ class UObject* UTypedElementRegistry::GetElementInterface(const struct FScriptTy
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementRegistry", "GetElementInterface"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -768,21 +846,22 @@ class UObject* UTypedElementRegistry::GetElementInterface(const struct FScriptTy
 
 class FText ITestTypedElementInterfaceA::GetDisplayName(const struct FScriptTypedElementHandle& InElementHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TestTypedElementInterfaceA", "GetDisplayName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetDisplayName", FnName));
 
 	Params::TestTypedElementInterfaceA_GetDisplayName Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -798,10 +877,8 @@ class FText ITestTypedElementInterfaceA::GetDisplayName(const struct FScriptType
 
 bool ITestTypedElementInterfaceA::SetDisplayName(const struct FScriptTypedElementHandle& InElementHandle, const class FText& InNewName, bool bNotify)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TestTypedElementInterfaceA", "SetDisplayName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetDisplayName", FnName));
 
 	Params::TestTypedElementInterfaceA_SetDisplayName Parms{};
 
@@ -809,12 +886,15 @@ bool ITestTypedElementInterfaceA::SetDisplayName(const struct FScriptTypedElemen
 	Parms.InNewName = std::move(InNewName);
 	Parms.bNotify = bNotify;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -828,21 +908,22 @@ bool ITestTypedElementInterfaceA::SetDisplayName(const struct FScriptTypedElemen
 
 bool ITestTypedElementInterfaceB::MarkAsTested(const struct FScriptTypedElementHandle& InElementHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TestTypedElementInterfaceB", "MarkAsTested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"MarkAsTested", FnName));
 
 	Params::TestTypedElementInterfaceB_MarkAsTested Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceB", "MarkAsTested"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -856,21 +937,22 @@ bool ITestTypedElementInterfaceB::MarkAsTested(const struct FScriptTypedElementH
 
 bool ITestTypedElementInterfaceC::GetIsTested(const struct FScriptTypedElementHandle& InElementHandle) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TestTypedElementInterfaceC", "GetIsTested");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetIsTested", FnName));
 
 	Params::TestTypedElementInterfaceC_GetIsTested Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceC", "GetIsTested"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -885,18 +967,21 @@ bool ITestTypedElementInterfaceC::GetIsTested(const struct FScriptTypedElementHa
 class FText UTestTypedElementInterfaceA_ImplTyped::GetDisplayName(const struct FScriptTypedElementHandle& InElementHandle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDisplayName", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ITestTypedElementInterfaceA::StaticClass(), GetStaticName(L"GetDisplayName", FnName));
 
 	Params::TestTypedElementInterfaceA_GetDisplayName Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -913,7 +998,7 @@ class FText UTestTypedElementInterfaceA_ImplTyped::GetDisplayName(const struct F
 bool UTestTypedElementInterfaceA_ImplTyped::SetDisplayName(const struct FScriptTypedElementHandle& InElementHandle, const class FText& InNewName, bool bNotify)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisplayName", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ITestTypedElementInterfaceA::StaticClass(), GetStaticName(L"SetDisplayName", FnName));
 
 	Params::TestTypedElementInterfaceA_SetDisplayName Parms{};
 
@@ -921,12 +1006,15 @@ bool UTestTypedElementInterfaceA_ImplTyped::SetDisplayName(const struct FScriptT
 	Parms.InNewName = std::move(InNewName);
 	Parms.bNotify = bNotify;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -941,18 +1029,21 @@ bool UTestTypedElementInterfaceA_ImplTyped::SetDisplayName(const struct FScriptT
 class FText UTestTypedElementInterfaceA_ImplUntyped::GetDisplayName(const struct FScriptTypedElementHandle& InElementHandle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDisplayName", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ITestTypedElementInterfaceA::StaticClass(), GetStaticName(L"GetDisplayName", FnName));
 
 	Params::TestTypedElementInterfaceA_GetDisplayName Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "GetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -969,7 +1060,7 @@ class FText UTestTypedElementInterfaceA_ImplUntyped::GetDisplayName(const struct
 bool UTestTypedElementInterfaceA_ImplUntyped::SetDisplayName(const struct FScriptTypedElementHandle& InElementHandle, const class FText& InNewName, bool bNotify)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDisplayName", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ITestTypedElementInterfaceA::StaticClass(), GetStaticName(L"SetDisplayName", FnName));
 
 	Params::TestTypedElementInterfaceA_SetDisplayName Parms{};
 
@@ -977,12 +1068,15 @@ bool UTestTypedElementInterfaceA_ImplUntyped::SetDisplayName(const struct FScrip
 	Parms.InNewName = std::move(InNewName);
 	Parms.bNotify = bNotify;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceA", "SetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -997,18 +1091,21 @@ bool UTestTypedElementInterfaceA_ImplUntyped::SetDisplayName(const struct FScrip
 bool UTestTypedElementInterfaceBAndC_Typed::MarkAsTested(const struct FScriptTypedElementHandle& InElementHandle)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"MarkAsTested", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ITestTypedElementInterfaceB::StaticClass(), GetStaticName(L"MarkAsTested", FnName));
 
 	Params::TestTypedElementInterfaceB_MarkAsTested Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceB", "MarkAsTested"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1023,18 +1120,21 @@ bool UTestTypedElementInterfaceBAndC_Typed::MarkAsTested(const struct FScriptTyp
 bool UTestTypedElementInterfaceBAndC_Typed::GetIsTested(const struct FScriptTypedElementHandle& InElementHandle) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetIsTested", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ITestTypedElementInterfaceC::StaticClass(), GetStaticName(L"GetIsTested", FnName));
 
 	Params::TestTypedElementInterfaceC_GetIsTested Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TestTypedElementInterfaceC", "GetIsTested"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

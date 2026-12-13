@@ -41,12 +41,15 @@ bool UConstraintsScriptingLibrary::AddConstraint(class UWorld* InWorld, class UT
 	Parms.InConstraint = InConstraint;
 	Parms.bMaintainOffset = bMaintainOffset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "AddConstraint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -71,12 +74,15 @@ class UTickableTransformConstraint* UConstraintsScriptingLibrary::CreateFromType
 	Parms.InWorld = InWorld;
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateFromType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -103,12 +109,15 @@ class UTransformableComponentHandle* UConstraintsScriptingLibrary::CreateTransfo
 	Parms.InSceneComponent = InSceneComponent;
 	Parms.InSocketName = InSocketName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateTransformableComponentHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -135,12 +144,15 @@ class UTransformableHandle* UConstraintsScriptingLibrary::CreateTransformableHan
 	Parms.InObject = InObject;
 	Parms.InAttachmentName = InAttachmentName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "CreateTransformableHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -163,12 +175,15 @@ TArray<class UTickableConstraint*> UConstraintsScriptingLibrary::GetConstraintsA
 
 	Parms.InWorld = InWorld;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "GetConstraintsArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -193,12 +208,15 @@ bool UConstraintsScriptingLibrary::RemoveConstraint(class UWorld* InWorld, int32
 	Parms.InWorld = InWorld;
 	Parms.InIndex = InIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "RemoveConstraint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -223,12 +241,15 @@ bool UConstraintsScriptingLibrary::RemoveThisConstraint(class UWorld* InWorld, c
 	Parms.InWorld = InWorld;
 	Parms.InTickableConstraint = InTickableConstraint;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstraintsScriptingLibrary", "RemoveThisConstraint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

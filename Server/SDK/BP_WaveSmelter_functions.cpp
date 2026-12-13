@@ -32,7 +32,10 @@ void ABP_WaveSmelter_C::Get_Meshes(class USceneComponent* Static, class USceneCo
 	Parms.Static = Static;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WaveSmelter_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -49,7 +52,10 @@ void ABP_WaveSmelter_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArra
 
 	Params::BP_WaveSmelter_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WaveSmelter_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

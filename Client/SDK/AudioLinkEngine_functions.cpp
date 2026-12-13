@@ -23,21 +23,22 @@ SDK_NAMESPACE_START
 
 void IAudioLinkBlueprintInterface::PlayLink(float StartTime)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioLinkBlueprintInterface", "PlayLink");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"PlayLink", FnName));
 
 	Params::AudioLinkBlueprintInterface_PlayLink Parms{};
 
 	Parms.StartTime = StartTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "PlayLink"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -48,21 +49,22 @@ void IAudioLinkBlueprintInterface::PlayLink(float StartTime)
 
 void IAudioLinkBlueprintInterface::SetLinkSound(class USoundBase* NewSound)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioLinkBlueprintInterface", "SetLinkSound");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetLinkSound", FnName));
 
 	Params::AudioLinkBlueprintInterface_SetLinkSound Parms{};
 
 	Parms.NewSound = NewSound;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "SetLinkSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -71,17 +73,18 @@ void IAudioLinkBlueprintInterface::SetLinkSound(class USoundBase* NewSound)
 
 void IAudioLinkBlueprintInterface::StopLink()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"StopLink", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioLinkBlueprintInterface", "StopLink");
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "StopLink"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -92,19 +95,20 @@ void IAudioLinkBlueprintInterface::StopLink()
 
 bool IAudioLinkBlueprintInterface::IsLinkPlaying() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioLinkBlueprintInterface", "IsLinkPlaying");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"IsLinkPlaying", FnName));
 
 	Params::AudioLinkBlueprintInterface_IsLinkPlaying Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioLinkBlueprintInterface", "IsLinkPlaying"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

@@ -30,7 +30,10 @@ void UWBP_ActionButtonWithMod_C::ExecuteUbergraph_WBP_ActionButtonWithMod(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "ExecuteUbergraph_WBP_ActionButtonWithMod"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UWBP_ActionButtonWithMod_C::GetHeightSize(double* Height)
 
 	Params::WBP_ActionButtonWithMod_C_GetHeightSize Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "GetHeightSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Height != nullptr)
 		*Height = Parms.Height;
@@ -67,7 +73,10 @@ void UWBP_ActionButtonWithMod_C::SetActionImageVisibility(ESlateVisibility InVis
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetActionImageVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -85,7 +94,10 @@ void UWBP_ActionButtonWithMod_C::SetButtonImageVisibility(ESlateVisibility InVis
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetButtonImageVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -103,7 +115,10 @@ void UWBP_ActionButtonWithMod_C::SetLongIconText(bool bLong)
 
 	Parms.bLong = bLong;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetLongIconText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -123,7 +138,10 @@ void UWBP_ActionButtonWithMod_C::SetModIconData(bool bLong, const class FText& I
 	Parms.bLong = bLong;
 	Parms.InName = std::move(InName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetModIconData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -141,7 +159,10 @@ void UWBP_ActionButtonWithMod_C::SetTemporaryIconKey(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetTemporaryIconKey"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -159,7 +180,10 @@ void UWBP_ActionButtonWithMod_C::SetTemporaryIconVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionButtonWithMod_C", "SetTemporaryIconVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

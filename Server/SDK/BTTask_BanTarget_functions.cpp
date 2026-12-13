@@ -32,7 +32,10 @@ void UBTTask_BanTarget_C::ReceiveExecuteAI(class AAIController* OwnerController_
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_BanTarget_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_BanTarget_C::ExecuteUbergraph_BTTask_BanTarget(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_BanTarget_C", "ExecuteUbergraph_BTTask_BanTarget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -28,7 +28,10 @@ void UABP_Mannequin_FPP_Base_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_Mannequin_FPP_Base_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
@@ -49,7 +52,10 @@ void UABP_Mannequin_FPP_Base_C::BlueprintThreadSafeUpdateAnimation(float DeltaTi
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "BlueprintThreadSafeUpdateAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -67,7 +73,10 @@ void UABP_Mannequin_FPP_Base_C::BlueprintUpdateAnimation(float DeltaTimeX)
 
 	Parms.DeltaTimeX = DeltaTimeX;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "BlueprintUpdateAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -79,7 +88,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_BlendSpacePlayer_68555FD644C10BF1431179B4234C7FB0", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_BlendSpacePlayer_68555FD644C10BF1431179B4234C7FB0"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -91,7 +103,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_ModifyBone_10E6ACF842A851B1E010C19184A0521C", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_ModifyBone_10E6ACF842A851B1E010C19184A0521C"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -103,7 +118,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_ModifyBone_4511BB1E41F1ED92122AF39F3AC2BB8F", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_ModifyBone_4511BB1E41F1ED92122AF39F3AC2BB8F"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -115,7 +133,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_ModifyBone_E4CDB2DE44669C49D7A9F3916C8C3473", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_ModifyBone_E4CDB2DE44669C49D7A9F3916C8C3473"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -127,7 +148,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_1D1AD6F54EE27A2DBED945B60DAB46CE", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_1D1AD6F54EE27A2DBED945B60DAB46CE"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -139,7 +163,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_1D41C02E495ADE6C3032E588666C2359", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_1D41C02E495ADE6C3032E588666C2359"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -151,7 +178,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_2578EFF843858712995DAFB0F184EDAB", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_2578EFF843858712995DAFB0F184EDAB"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -163,7 +193,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_2FE3440E42775F68DE81998D6B2D6720", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_2FE3440E42775F68DE81998D6B2D6720"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -175,7 +208,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_3229D8964C84349E90705E845B96D74E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_3229D8964C84349E90705E845B96D74E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -187,7 +223,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_3B84075D42C02AF560DF8D8B73066DFC", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_3B84075D42C02AF560DF8D8B73066DFC"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -199,7 +238,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_5F2A639849EF6024FAFB2F8C7D38DC3C", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_5F2A639849EF6024FAFB2F8C7D38DC3C"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -211,7 +253,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_707581EB48AEE6176124398E4244DC2E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_707581EB48AEE6176124398E4244DC2E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -223,7 +268,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_75F9285C47CC6BD6F2F51DACD13B51A3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_75F9285C47CC6BD6F2F51DACD13B51A3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -235,7 +283,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_9BA5560F408B4BAA80833192C16560E2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_9BA5560F408B4BAA80833192C16560E2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -247,7 +298,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_A56403EB4796FA9CDD36F3B2EB1F030B", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_A56403EB4796FA9CDD36F3B2EB1F030B"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -259,7 +313,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_AC9F7F8F484232C51D9308AAE64B03E8", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_AC9F7F8F484232C51D9308AAE64B03E8"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -271,7 +328,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_ADEBB9A24CA4802261D09692D5622C64", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_ADEBB9A24CA4802261D09692D5622C64"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -283,7 +343,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_AE9AF3204E143E4AE1C7C5BC398BE298", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_AE9AF3204E143E4AE1C7C5BC398BE298"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -295,7 +358,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_B45250BB440C0E6EA3ED1A8AB2C5AB17", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_B45250BB440C0E6EA3ED1A8AB2C5AB17"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -307,7 +373,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_C144F2124D913926F6C6FE870D53614A", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_C144F2124D913926F6C6FE870D53614A"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -319,7 +388,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_D5F0F2404881E0B04675248D71E4C94D", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_D5F0F2404881E0B04675248D71E4C94D"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -331,7 +403,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_DC4F88C944D708C7402B5C8BC15A60F2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_DC4F88C944D708C7402B5C8BC15A60F2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -343,7 +418,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_E033BB9C4D8C0548045A8580493EAD8A", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_E033BB9C4D8C0548045A8580493EAD8A"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -355,7 +433,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_E41E65DC463684421D105E90F05F4B7D", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_E41E65DC463684421D105E90F05F4B7D"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -367,7 +448,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_EFB320174CCA2A8CF135849398A4B6D3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_EFB320174CCA2A8CF135849398A4B6D3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -379,7 +463,10 @@ void UABP_Mannequin_FPP_Base_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_FC6260B74B560BC489AEF1B8281AE306", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Mannequin_FPP_Base_AnimGraphNode_TransitionResult_FC6260B74B560BC489AEF1B8281AE306"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -397,7 +484,10 @@ void UABP_Mannequin_FPP_Base_C::ExecuteUbergraph_ABP_Mannequin_FPP_Base(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "ExecuteUbergraph_ABP_Mannequin_FPP_Base"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -420,7 +510,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_Aiming(const struct FPoseLink& PreAimPo
 	Parms.AimYaw_0 = AimYaw_0;
 	Parms.AimPitch_0 = AimPitch_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_Aiming"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_Aiming_0 != nullptr)
 		*FullBody_Aiming_0 = std::move(Parms.FullBody_Aiming_0);
@@ -439,7 +532,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_CycleState(struct FPoseLink* FullBody_C
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_CycleState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_CycleState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_CycleState_0 != nullptr)
 		*FullBody_CycleState_0 = std::move(Parms.FullBody_CycleState_0);
@@ -458,7 +554,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_Dash(struct FPoseLink* FullBody_Dash_0)
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_Dash Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_Dash"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_Dash_0 != nullptr)
 		*FullBody_Dash_0 = std::move(Parms.FullBody_Dash_0);
@@ -477,7 +576,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_DoubleJump(struct FPoseLink* FullBody_D
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_DoubleJump Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_DoubleJump"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_DoubleJump_0 != nullptr)
 		*FullBody_DoubleJump_0 = std::move(Parms.FullBody_DoubleJump_0);
@@ -496,7 +598,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_EntryState(struct FPoseLink* FullBody_E
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_EntryState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_EntryState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_EntryState_0 != nullptr)
 		*FullBody_EntryState_0 = std::move(Parms.FullBody_EntryState_0);
@@ -515,7 +620,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_FallLandState(struct FPoseLink* FullBod
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_FallLandState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_FallLandState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_FallLandState_0 != nullptr)
 		*FullBody_FallLandState_0 = std::move(Parms.FullBody_FallLandState_0);
@@ -534,7 +642,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_FallLoopState(struct FPoseLink* FullBod
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_FallLoopState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_FallLoopState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_FallLoopState_0 != nullptr)
 		*FullBody_FallLoopState_0 = std::move(Parms.FullBody_FallLoopState_0);
@@ -553,7 +664,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_IdleState(struct FPoseLink* FullBody_Id
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_IdleState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_IdleState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_IdleState_0 != nullptr)
 		*FullBody_IdleState_0 = std::move(Parms.FullBody_IdleState_0);
@@ -572,7 +686,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_JumpApexState(struct FPoseLink* FullBod
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_JumpApexState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_JumpApexState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_JumpApexState_0 != nullptr)
 		*FullBody_JumpApexState_0 = std::move(Parms.FullBody_JumpApexState_0);
@@ -591,7 +708,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_JumpStartLoopState(struct FPoseLink* Fu
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_JumpStartLoopState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_JumpStartLoopState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_JumpStartLoopState_0 != nullptr)
 		*FullBody_JumpStartLoopState_0 = std::move(Parms.FullBody_JumpStartLoopState_0);
@@ -610,7 +730,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_JumpStartState(struct FPoseLink* FullBo
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_JumpStartState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_JumpStartState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_JumpStartState_0 != nullptr)
 		*FullBody_JumpStartState_0 = std::move(Parms.FullBody_JumpStartState_0);
@@ -629,7 +752,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_PivotState(struct FPoseLink* FullBody_P
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_PivotState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_PivotState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_PivotState_0 != nullptr)
 		*FullBody_PivotState_0 = std::move(Parms.FullBody_PivotState_0);
@@ -651,7 +777,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_SkeletalControls(const struct FPoseLink
 
 	Parms.InPose = std::move(InPose);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_SkeletalControls"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SkeletalControls_0 != nullptr)
 		*FullBody_SkeletalControls_0 = std::move(Parms.FullBody_SkeletalControls_0);
@@ -670,7 +799,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_SlideInState(struct FPoseLink* FullBody
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_SlideInState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_SlideInState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SlideInState_0 != nullptr)
 		*FullBody_SlideInState_0 = std::move(Parms.FullBody_SlideInState_0);
@@ -689,7 +821,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_SlideLoopState(struct FPoseLink* FullBo
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_SlideLoopState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_SlideLoopState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SlideLoopState_0 != nullptr)
 		*FullBody_SlideLoopState_0 = std::move(Parms.FullBody_SlideLoopState_0);
@@ -708,7 +843,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_SlideOutState(struct FPoseLink* FullBod
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_SlideOutState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_SlideOutState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SlideOutState_0 != nullptr)
 		*FullBody_SlideOutState_0 = std::move(Parms.FullBody_SlideOutState_0);
@@ -727,7 +865,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_StartState(struct FPoseLink* FullBody_S
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_StartState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_StartState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_StartState_0 != nullptr)
 		*FullBody_StartState_0 = std::move(Parms.FullBody_StartState_0);
@@ -746,7 +887,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_StopState(struct FPoseLink* FullBody_St
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_StopState Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_StopState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_StopState_0 != nullptr)
 		*FullBody_StopState_0 = std::move(Parms.FullBody_StopState_0);
@@ -765,7 +909,10 @@ void UABP_Mannequin_FPP_Base_C::FullBody_ZiplineLoop(struct FPoseLink* FullBody_
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBody_ZiplineLoop Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBody_ZiplineLoop"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_ZiplineLoop_0 != nullptr)
 		*FullBody_ZiplineLoop_0 = std::move(Parms.FullBody_ZiplineLoop_0);
@@ -784,7 +931,10 @@ void UABP_Mannequin_FPP_Base_C::FullBodyAdditives(struct FPoseLink* FullBodyAddi
 
 	Params::ABP_Mannequin_FPP_Base_C_FullBodyAdditives Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "FullBodyAdditives"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBodyAdditives_0 != nullptr)
 		*FullBodyAdditives_0 = std::move(Parms.FullBodyAdditives_0);
@@ -803,7 +953,10 @@ class ACrCharacterPlayerBase* UABP_Mannequin_FPP_Base_C::Get_Cr_Character_Thread
 
 	Params::ABP_Mannequin_FPP_Base_C_Get_Cr_Character_Thread_Safe Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "Get Cr Character Thread Safe"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -823,7 +976,10 @@ void UABP_Mannequin_FPP_Base_C::GetCameraDisplacement(double DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "GetCameraDisplacement"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -839,7 +995,10 @@ class ABP_PlayerCharacter_C* UABP_Mannequin_FPP_Base_C::GetMainPlayerBP()
 
 	Params::ABP_Mannequin_FPP_Base_C_GetMainPlayerBP Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "GetMainPlayerBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -859,7 +1018,10 @@ void UABP_Mannequin_FPP_Base_C::GetMouseXY(double* MouseY_0, double* MouseX_0, d
 
 	Params::ABP_Mannequin_FPP_Base_C_GetMouseXY Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "GetMouseXY"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MouseY_0 != nullptr)
 		*MouseY_0 = Parms.MouseY_0;
@@ -884,7 +1046,10 @@ class UCharacterMovementComponent* UABP_Mannequin_FPP_Base_C::GetMovementCompone
 
 	Params::ABP_Mannequin_FPP_Base_C_GetMovementComponent Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "GetMovementComponent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -902,7 +1067,10 @@ void UABP_Mannequin_FPP_Base_C::Head_FaceLayer(struct FPoseLink* Head_FaceLayer_
 
 	Params::ABP_Mannequin_FPP_Base_C_Head_FaceLayer Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "Head_FaceLayer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Head_FaceLayer_0 != nullptr)
 		*Head_FaceLayer_0 = std::move(Parms.Head_FaceLayer_0);
@@ -921,7 +1089,10 @@ bool UABP_Mannequin_FPP_Base_C::IsMovingPerpendicularToInitialPivot()
 
 	Params::ABP_Mannequin_FPP_Base_C_IsMovingPerpendicularToInitialPivot Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "IsMovingPerpendicularToInitialPivot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -942,7 +1113,10 @@ void UABP_Mannequin_FPP_Base_C::LeftHandPose_OverrideState(const struct FPoseLin
 
 	Parms.InputPose = std::move(InputPose);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "LeftHandPose_OverrideState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (LeftHandPose_OverrideState_0 != nullptr)
 		*LeftHandPose_OverrideState_0 = std::move(Parms.LeftHandPose_OverrideState_0);
@@ -957,7 +1131,10 @@ void UABP_Mannequin_FPP_Base_C::ProcessTurnYawCurve()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessTurnYawCurve", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "ProcessTurnYawCurve"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -982,7 +1159,10 @@ void UABP_Mannequin_FPP_Base_C::SelectCardinalDirectionFromAngle(double Angle, d
 	Parms.CurrentDirection = CurrentDirection;
 	Parms.UseCurrentDirection = UseCurrentDirection;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "SelectCardinalDirectionFromAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Direction != nullptr)
 		*Direction = Parms.Direction;
@@ -1005,7 +1185,10 @@ void UABP_Mannequin_FPP_Base_C::SetLeftHandPoseOverrideWeight(const struct FAnim
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "SetLeftHandPoseOverrideWeight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1023,7 +1206,10 @@ void UABP_Mannequin_FPP_Base_C::SetRootYawOffset(double InRootYawOffset)
 
 	Parms.InRootYawOffset = InRootYawOffset;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "SetRootYawOffset"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1043,7 +1229,10 @@ void UABP_Mannequin_FPP_Base_C::SetUpPivotState(const struct FAnimUpdateContext&
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "SetUpPivotState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1063,7 +1252,10 @@ void UABP_Mannequin_FPP_Base_C::SetUpStartState(const struct FAnimUpdateContext&
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "SetUpStartState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1079,7 +1271,10 @@ bool UABP_Mannequin_FPP_Base_C::ShouldEnableControlRig()
 
 	Params::ABP_Mannequin_FPP_Base_C_ShouldEnableControlRig Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "ShouldEnableControlRig"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1093,7 +1288,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateAccelerationData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAccelerationData", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateAccelerationData"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1105,7 +1303,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateAimingData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAimingData", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateAimingData"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1123,7 +1324,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateBlendWeightData(double DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateBlendWeightData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1141,7 +1345,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateCharacterStateData(double DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateCharacterStateData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1161,7 +1368,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateIdleState(const struct FAnimUpdateContext&
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateIdleState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1173,7 +1383,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateJumpFallData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateJumpFallData", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateJumpFallData"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1191,7 +1404,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateLocationData(double DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateLocationData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1211,7 +1427,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateLocomotionStateMachine(const struct FAnimU
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateLocomotionStateMachine"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1231,7 +1450,10 @@ void UABP_Mannequin_FPP_Base_C::UpdatePivotState(const struct FAnimUpdateContext
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdatePivotState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1249,7 +1471,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateRootYawOffset(double InDeltaTime)
 
 	Parms.InDeltaTime = InDeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateRootYawOffset"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1261,7 +1486,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateRotationData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateRotationData", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateRotationData"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1281,7 +1509,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateStartState(const struct FAnimUpdateContext
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateStartState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1301,7 +1532,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateStopState(const struct FAnimUpdateContext&
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateStopState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1313,7 +1547,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateVelocityData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateVelocityData", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateVelocityData"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1331,7 +1568,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateWalkSpeedData(double DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateWalkSpeedData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1343,7 +1583,10 @@ void UABP_Mannequin_FPP_Base_C::UpdateWallDetectionHeuristic()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateWallDetectionHeuristic", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "UpdateWallDetectionHeuristic"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1362,7 +1605,10 @@ void UABP_Mannequin_FPP_Base_C::Vector_2D_To_Cardinal_Direction(const struct FVe
 
 	Parms.Input = std::move(Input);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "Vector 2D To Cardinal Direction"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Direction != nullptr)
 		*Direction = Parms.Direction;
@@ -1383,7 +1629,10 @@ void UABP_Mannequin_FPP_Base_C::WeaponSwaying(double DeltaTime)
 
 	Parms.DeltaTime = DeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "WeaponSwaying"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1402,7 +1651,10 @@ EAnimEnum_CardinalDirection UABP_Mannequin_FPP_Base_C::GetOppositeCardinalDirect
 
 	Parms.CurrentDirection = CurrentDirection;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Mannequin_FPP_Base_C", "GetOppositeCardinalDirection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

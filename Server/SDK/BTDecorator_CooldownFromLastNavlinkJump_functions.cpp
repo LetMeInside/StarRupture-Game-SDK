@@ -33,7 +33,10 @@ bool UBTDecorator_CooldownFromLastNavlinkJump_C::PerformConditionCheckAI(class A
 	Parms.OwnerController_PerformConditionCheckAI = OwnerController_PerformConditionCheckAI;
 	Parms.ControlledPawn_PerformConditionCheckAI = ControlledPawn_PerformConditionCheckAI;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_CooldownFromLastNavlinkJump_C", "PerformConditionCheckAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

@@ -35,7 +35,10 @@ void UVolumetricsBPLIbrary_C::RT_Size_Compare(class UTextureRenderTarget2D*& A, 
 	Parms.B = B;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "RT Size Compare"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	A = Parms.A;
 	B = Parms.B;
@@ -64,7 +67,10 @@ void UVolumetricsBPLIbrary_C::PseudoVolume_Dimensions(EVolumeTextureDimensions D
 	Parms.Dimensions = Dimensions;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "PseudoVolume Dimensions"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	if (RT_Size != nullptr)
 		*RT_Size = std::move(Parms.RT_Size);
@@ -96,7 +102,10 @@ void UVolumetricsBPLIbrary_C::GetFirstActorOfClass(class UObject* WorldContent, 
 	Parms.Class_0 = Class_0;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "GetFirstActorOfClass"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	if (Actor != nullptr)
 		*Actor = Parms.Actor;
@@ -120,7 +129,10 @@ void UVolumetricsBPLIbrary_C::Get_Texture_Size(class UTexture* Texture, class UO
 	Parms.Texture = Texture;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Get Texture Size"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	if (Size != nullptr)
 		*Size = std::move(Parms.Size);
@@ -147,7 +159,10 @@ void UVolumetricsBPLIbrary_C::Create_and_Assign_RT(class UTextureRenderTarget2D*
 	Parms.Format = Format;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Create and Assign RT"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	RT = Parms.RT;
 }
@@ -171,7 +186,10 @@ void UVolumetricsBPLIbrary_C::Create_and_Assign_MID(class UMaterialInstanceDynam
 	Parms.Parent = Parent;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "VolumetricsBPLIbrary_C", "Create and Assign MID"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	Mid = Parms.Mid;
 }

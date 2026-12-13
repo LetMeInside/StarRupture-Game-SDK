@@ -30,7 +30,10 @@ void UWBP_CraftingSelectionWidget_C::BndEvt__WBP_CraftingSelectionWidget_ScrollB
 
 	Parms.NewVisibility = NewVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "BndEvt__WBP_CraftingSelectionWidget_ScrollBox_0_K2Node_ComponentBoundEvent_0_OnScrollBarVisibilityChangedEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_CraftingSelectionWidget_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_CraftingSelectionWidget_C::ExecuteUbergraph_WBP_CraftingSelectionWidge
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "ExecuteUbergraph_WBP_CraftingSelectionWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UWBP_CraftingSelectionWidget_C::SetListStateVisual()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetListStateVisual", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingSelectionWidget_C", "SetListStateVisual"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

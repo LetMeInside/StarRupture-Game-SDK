@@ -30,7 +30,10 @@ void UGA_MiningToolPassiveCooling_C::ExecuteUbergraph_GA_MiningToolPassiveCoolin
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "ExecuteUbergraph_GA_MiningToolPassiveCooling"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UGA_MiningToolPassiveCooling_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "K2_ActivateAbility"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UGA_MiningToolPassiveCooling_C::K2_ActivateAbilityFromEvent(const struct FG
 
 	Parms.EventData = std::move(EventData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "K2_ActivateAbilityFromEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void UGA_MiningToolPassiveCooling_C::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "K2_OnEndAbility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UGA_MiningToolPassiveCooling_C::OnFinish_2FE61E1646A131976853EC9555B454A4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_2FE61E1646A131976853EC9555B454A4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "OnFinish_2FE61E1646A131976853EC9555B454A4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void UGA_MiningToolPassiveCooling_C::OnFinished_6A05B7EC444B9F45205F41900B8FE392
 
 	Parms.ActionNumber = ActionNumber;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "OnFinished_6A05B7EC444B9F45205F41900B8FE392"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -126,7 +144,10 @@ void UGA_MiningToolPassiveCooling_C::OnPerformAction_6A05B7EC444B9F45205F41900B8
 
 	Parms.ActionNumber = ActionNumber;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "OnPerformAction_6A05B7EC444B9F45205F41900B8FE392"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +159,10 @@ void UGA_MiningToolPassiveCooling_C::OnSync_103EAFE346A5B9623DDF109C27FDEB74()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSync_103EAFE346A5B9623DDF109C27FDEB74", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "OnSync_103EAFE346A5B9623DDF109C27FDEB74"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -150,7 +174,10 @@ void UGA_MiningToolPassiveCooling_C::OnSync_EE69512141AAD78978DD38B58E109ECC()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSync_EE69512141AAD78978DD38B58E109ECC", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_MiningToolPassiveCooling_C", "OnSync_EE69512141AAD78978DD38B58E109ECC"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

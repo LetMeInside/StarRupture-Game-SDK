@@ -29,7 +29,10 @@ void ABP_Modular_StairsBarrierL_C::GetBuildingMeshes(class UMeshComponent** Main
 
 	Params::BP_Modular_StairsBarrierL_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsBarrierL_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;
@@ -55,7 +58,10 @@ void ABP_Modular_StairsBarrierL_C::GetBuildingProgressMeshes(float BuildingProgr
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsBarrierL_C", "GetBuildingProgressMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutMeshesToHide != nullptr)
 		*OutMeshesToHide = std::move(Parms.OutMeshesToHide);

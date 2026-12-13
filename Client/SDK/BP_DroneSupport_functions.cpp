@@ -29,7 +29,10 @@ void ABP_DroneSupport_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArr
 
 	Params::BP_DroneSupport_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneSupport_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;
@@ -55,7 +58,10 @@ void ABP_DroneSupport_C::GetBuildingProgressMeshes(float BuildingProgressPercent
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneSupport_C", "GetBuildingProgressMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutMeshesToHide != nullptr)
 		*OutMeshesToHide = std::move(Parms.OutMeshesToHide);

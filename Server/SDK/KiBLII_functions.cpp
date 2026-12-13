@@ -30,12 +30,15 @@ class FString UKiBLIIFunctionLibrary::GetKeyboardLayoutsChars()
 
 	Params::KiBLIIFunctionLibrary_GetKeyboardLayoutsChars Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "GetKeyboardLayoutsChars"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -58,12 +61,15 @@ struct FKey UKiBLIIFunctionLibrary::RemapKey_QwertyToSystem(const struct FKey& K
 
 	Parms.Key = std::move(Key);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKey_QwertyToSystem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -86,12 +92,15 @@ struct FKeyEvent UKiBLIIFunctionLibrary::RemapKeyEvent_QwertyToSystem(const stru
 
 	Parms.KeyEvent = std::move(KeyEvent);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKeyEvent_QwertyToSystem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -114,12 +123,15 @@ struct FKeyEvent UKiBLIIFunctionLibrary::RemapKeyEvent_SystemToQwerty(const stru
 
 	Parms.KeyEvent = std::move(KeyEvent);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KiBLIIFunctionLibrary", "RemapKeyEvent_SystemToQwerty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

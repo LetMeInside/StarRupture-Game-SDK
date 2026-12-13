@@ -30,7 +30,10 @@ void UWBP_BuildingLogisticsInfo_C::BndEvt__WBP_BuildingLogisticsInfo_High_K2Node
 
 	Parms.Button = Button;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_High_K2Node_ComponentBoundEvent_2_CommonButtonBaseClicked__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_BuildingLogisticsInfo_C::BndEvt__WBP_BuildingLogisticsInfo_Low_K2Node_
 
 	Parms.Button = Button;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_Low_K2Node_ComponentBoundEvent_0_CommonButtonBaseClicked__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void UWBP_BuildingLogisticsInfo_C::BndEvt__WBP_BuildingLogisticsInfo_Medium_K2No
 
 	Parms.Button = Button;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "BndEvt__WBP_BuildingLogisticsInfo_Medium_K2Node_ComponentBoundEvent_1_CommonButtonBaseClicked__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void UWBP_BuildingLogisticsInfo_C::ExecuteUbergraph_WBP_BuildingLogisticsInfo(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingLogisticsInfo_C", "ExecuteUbergraph_WBP_BuildingLogisticsInfo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

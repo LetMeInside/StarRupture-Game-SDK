@@ -24,16 +24,19 @@ SDK_NAMESPACE_START
 bool ICrAiAnimalCrabInterface::AreTentaclesHidden()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AreTentaclesHidden", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AreTentaclesHidden", FnName));
 
 	Params::CrAiAnimalCrabInterface_AreTentaclesHidden Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "AreTentaclesHidden"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -47,16 +50,19 @@ bool ICrAiAnimalCrabInterface::AreTentaclesHidden()
 class UCrAiAnimalCrabUpdateStateComponent* ICrAiAnimalCrabInterface::GetCrabUpdateStateComponent()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCrabUpdateStateComponent", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetCrabUpdateStateComponent", FnName));
 
 	Params::CrAiAnimalCrabInterface_GetCrabUpdateStateComponent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "GetCrabUpdateStateComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -70,18 +76,21 @@ class UCrAiAnimalCrabUpdateStateComponent* ICrAiAnimalCrabInterface::GetCrabUpda
 void ICrAiAnimalCrabInterface::SetTentaclesHidden(bool bHidden)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetTentaclesHidden", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetTentaclesHidden", FnName));
 
 	Params::CrAiAnimalCrabInterface_SetTentaclesHidden Parms{};
 
 	Parms.bHidden = bHidden;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabInterface", "SetTentaclesHidden"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -105,12 +114,15 @@ void UCrAiAnimalCrabUpdateStateComponent::OnGrowbackSubstageChanged(const struct
 	Parms.Substage = Substage;
 	Parms.Progress = Progress;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnGrowbackSubstageChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -130,12 +142,15 @@ void UCrAiAnimalCrabUpdateStateComponent::OnShotInAwarenessZone(const struct FAu
 
 	Parms.EquippedWeapon = std::move(EquippedWeapon);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnShotInAwarenessZone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -161,12 +176,15 @@ void UCrAiAnimalCrabUpdateStateComponent::OnShotToDangerZone(const struct FAuEqu
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnShotToDangerZone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -192,12 +210,15 @@ void UCrAiAnimalCrabUpdateStateComponent::OnWaveStateChanged(EEnviroWave Wave, E
 	Parms.Settings = std::move(Settings);
 	Parms.Progress = Progress;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "OnWaveStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -211,12 +232,15 @@ void UCrAiAnimalCrabUpdateStateComponent::ResetDamageTimestamp()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiAnimalCrabUpdateStateComponent", "ResetDamageTimestamp");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalCrabUpdateStateComponent", "ResetDamageTimestamp"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -228,18 +252,21 @@ void UCrAiAnimalCrabUpdateStateComponent::ResetDamageTimestamp()
 void UCrAiAnimalCrabUpdateStateComponent::OnPooledOwnerActivityChanged(bool bNewEnabled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPooledOwnerActivityChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyPooledActorComponentInterface::StaticClass(), GetStaticName(L"OnPooledOwnerActivityChanged", FnName));
 
 	Params::MassEnemyPooledActorComponentInterface_OnPooledOwnerActivityChanged Parms{};
 
 	Parms.bNewEnabled = bNewEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

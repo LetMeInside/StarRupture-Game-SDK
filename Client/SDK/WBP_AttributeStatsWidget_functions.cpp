@@ -24,7 +24,10 @@ void UWBP_AttributeStatsWidget_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeStatsWidget_C", "Destruct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_AttributeStatsWidget_C::ExecuteUbergraph_WBP_AttributeStatsWidget(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeStatsWidget_C", "ExecuteUbergraph_WBP_AttributeStatsWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

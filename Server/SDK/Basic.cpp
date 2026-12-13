@@ -51,6 +51,59 @@ class UObject* BasicFilesImplUtils::GetObjectByIndex(int32 Index)
 	return UObject::GObjects->GetByIndex(Index);
 }
 
+// runtime-override: the object's class chain wins, so an implementer's override is
+// found. A function it doesn't declare is the interface's own.
+UFunction* InSDKUtils::FindInterfaceFunction(const UObject* Obj, const UClass* Interface, const FName& Name)
+{
+	UFunction* Function = FindFunctionOverride
+		? FindFunctionOverride(Obj, *reinterpret_cast<const uint64*>(&Name))
+		: Obj->Class->GetFunction(Name);
+	if (Function && static_cast<const void*>(Function) != InertFunction)
+		return Function;
+
+	Function = Interface ? Interface->GetFunction(Name) : nullptr;
+	return Function ? Function : reinterpret_cast<UFunction*>(InertFunction);
+}
+
+// runtime-override: one warning per function, the first time it is not found.
+void InSDKUtils::WarnMissingFunction(const char* ClassName, const char* FuncName)
+{
+	// A fixed table, so there is no lock to hold and nothing to destroy at unload.
+	// Once it is full, further functions are not logged.
+	static volatile LONG64 Warned[1024];
+	// FNV-1a of "Class.Function". Zero marks a free slot.
+	uint64 Hash = 0xCBF29CE484222325;
+	for (const char* Part : { ClassName, ".", FuncName })
+	{
+		for (; *Part; ++Part)
+			Hash = (Hash ^ static_cast<unsigned char>(*Part)) * 0x100000001B3;
+	}
+	const LONG64 Key = static_cast<LONG64>(Hash | 1);
+
+	for (volatile LONG64& Slot : Warned)
+	{
+		const LONG64 Held = InterlockedCompareExchange64(&Slot, Key, 0);
+		if (Held == Key)
+			return;
+		if (Held != 0)
+			continue;
+
+		const std::string Message = std::string("[SDK] Function ") + ClassName + "." + FuncName +
+			" not found, so the call does nothing.";
+
+		// Goes to ModLoader.log when the loader exports ModLoaderSdkWarning. Looked up
+		// at run time, so this DLL also loads where it does not.
+		const HMODULE Loader = GetModuleHandleW(L"StarRupture-ModLoader-Core.dll");
+		const auto Warn = reinterpret_cast<void (*)(const char*)>(Loader ? GetProcAddress(Loader, "ModLoaderSdkWarning") : nullptr);
+		if (Warn)
+			Warn(Message.c_str());
+		else
+			OutputDebugStringA((Message + "\n").c_str());
+		return;
+	}
+}
+
+
 UFunction* BasicFilesImplUtils::FindFunctionByFName(const FName* Name)
 {
 	for (int i = 0; i < UObject::GObjects->Num(); ++i)
@@ -74,43 +127,11 @@ UFunction* BasicFilesImplUtils::FindFunctionViaClass(UClass* SearchClass, const 
 
 // runtime-override: the lookup used when no host has set one. It searches by name
 // from the object's own class up, so a Blueprint override is the one found.
-// Implemented interfaces are not searched: an interface event that none of
-// those classes declares gets the stand-in, so the call does nothing.
+// Interfaces are not searched here: FindInterfaceFunction does that.
 UFunction* InSDKUtils::FindFunctionByName(const UObject* Obj, const FName& Name)
 {
 	UFunction* Function = Obj->Class->GetFunction(Name);
 	return Function ? Function : reinterpret_cast<UFunction*>(InertFunction);
-}
-
-// runtime-override: one warning per function name, the first time it is not found.
-void InSDKUtils::WarnMissingFunction(const UObject* Obj, const FName& Name)
-{
-	// A fixed table, so there is no lock to hold and nothing to destroy at unload.
-	// Once it is full, further names are not logged.
-	static volatile LONG64 Warned[256];
-	// Offset by one: zero marks a free slot, and the name None is all zeroes.
-	const LONG64 Key = *reinterpret_cast<const LONG64*>(&Name) + 1;
-	for (volatile LONG64& Slot : Warned)
-	{
-		const LONG64 Held = InterlockedCompareExchange64(&Slot, Key, 0);
-		if (Held == Key)
-			return;
-		if (Held != 0)
-			continue;
-
-		const std::string Message = "[SDK] Function " + Name.ToString() + " not found on class " +
-			Obj->Class->GetName() + ", so the call does nothing.";
-
-		// Goes to ModLoader.log when the loader exports ModLoaderSdkWarning. Looked up
-		// at run time, so this DLL also loads where it does not.
-		const HMODULE Loader = GetModuleHandleW(L"StarRupture-ModLoader-Core.dll");
-		const auto Warn = reinterpret_cast<void (*)(const char*)>(Loader ? GetProcAddress(Loader, "ModLoaderSdkWarning") : nullptr);
-		if (Warn)
-			Warn(Message.c_str());
-		else
-			OutputDebugStringA((Message + "\n").c_str());
-		return;
-	}
 }
 
 uint64 BasicFilesImplUtils::GetObjectOuterFNameAsUInt64(UObject* Obj)

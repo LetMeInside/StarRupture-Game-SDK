@@ -30,7 +30,10 @@ void ABP_SolarPowerGeneratorTier2_C::ExecuteUbergraph_BP_SolarPowerGeneratorTier
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "ExecuteUbergraph_BP_SolarPowerGeneratorTier2"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_SolarPowerGeneratorTier2_C::PostPlayBuildingEffect(bool bWasBuildingEff
 
 	Parms.bWasBuildingEffectPlayed = bWasBuildingEffectPlayed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "PostPlayBuildingEffect"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_SolarPowerGeneratorTier2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_SolarPowerGeneratorTier2_C::SetupSkeletalMesh()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupSkeletalMesh", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "SetupSkeletalMesh"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -93,7 +105,10 @@ void ABP_SolarPowerGeneratorTier2_C::Get_Meshes(class USceneComponent* Static_0,
 	Parms.Static_0 = Static_0;
 	Parms.Animated_0 = Animated_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_SolarPowerGeneratorTier2_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);

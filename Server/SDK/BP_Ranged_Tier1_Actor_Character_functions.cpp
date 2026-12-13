@@ -24,7 +24,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "OnExitActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "OnEnterActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -68,7 +77,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::OnAiDied(const struct FHitResult& HitRe
 	Parms.HitResult_OnAiDied = std::move(HitResult_OnAiDied);
 	Parms.KillingDamageTag_OnAiDied = std::move(KillingDamageTag_OnAiDied);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "OnAiDied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::GetNiagaraEyeSystem(class UNiagaraCompo
 
 	Params::BP_Ranged_Tier1_Actor_Character_C_GetNiagaraEyeSystem Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "GetNiagaraEyeSystem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam_GetNiagaraEyeSystem != nullptr)
 		*NewParam_GetNiagaraEyeSystem = Parms.NewParam_GetNiagaraEyeSystem;
@@ -105,7 +120,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::ExecuteUbergraph_BP_Ranged_Tier1_Actor_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "ExecuteUbergraph_BP_Ranged_Tier1_Actor_Character"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -123,7 +141,10 @@ void ABP_Ranged_Tier1_Actor_Character_C::OnMeshVisibilityUpdated(bool bIsMeshHid
 
 	Parms.bIsMeshHidden_OnMeshVisibilityUpdated = bIsMeshHidden_OnMeshVisibilityUpdated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier1_Actor_Character_C", "OnMeshVisibilityUpdated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

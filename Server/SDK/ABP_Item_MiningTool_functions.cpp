@@ -28,7 +28,10 @@ void UABP_Item_MiningTool_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_Item_MiningTool_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);
@@ -43,7 +46,10 @@ void UABP_Item_MiningTool_C::BlueprintBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "BlueprintBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -61,7 +67,10 @@ void UABP_Item_MiningTool_C::BlueprintUpdateAnimation(float DeltaTimeX)
 
 	Parms.DeltaTimeX = DeltaTimeX;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "BlueprintUpdateAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -73,7 +82,10 @@ void UABP_Item_MiningTool_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Ite
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_BlendListByBool_4D07FB904AA99126C2C13EBE37E78734", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_BlendListByBool_4D07FB904AA99126C2C13EBE37E78734"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -85,7 +97,10 @@ void UABP_Item_MiningTool_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Ite
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_SequencePlayer_5D08C23141DC8982BD17368B3E21A03A", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_SequencePlayer_5D08C23141DC8982BD17368B3E21A03A"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -97,7 +112,10 @@ void UABP_Item_MiningTool_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Ite
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_TransitionResult_5DFE5C97428C0B6B61B9009545176B24", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_TransitionResult_5DFE5C97428C0B6B61B9009545176B24"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -109,7 +127,10 @@ void UABP_Item_MiningTool_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Ite
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_TransitionResult_D0088D6A4B55292B6D00729D6533A2D7", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Item_MiningTool_AnimGraphNode_TransitionResult_D0088D6A4B55292B6D00729D6533A2D7"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -127,7 +148,10 @@ void UABP_Item_MiningTool_C::ExecuteUbergraph_ABP_Item_MiningTool(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "ExecuteUbergraph_ABP_Item_MiningTool"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -145,7 +169,10 @@ void UABP_Item_MiningTool_C::SetAimingAtHarvestable(bool bIsAimingAtHarvestable_
 
 	Parms.bIsAimingAtHarvestable_0 = bIsAimingAtHarvestable_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Item_MiningTool_C", "SetAimingAtHarvestable"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

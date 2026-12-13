@@ -24,7 +24,10 @@ void UWBP_CharacterWidget_C::SetupProfession()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupProfession", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetupProfession"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_CharacterWidget_C::SetSelectedStyles(bool bSelected_SetSelectedStyles)
 
 	Parms.bSelected_SetSelectedStyles = bSelected_SetSelectedStyles;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetSelectedStyles"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UWBP_CharacterWidget_C::SetSelectedRemote(bool bSelected_SetSelectedRemote,
 	Parms.bSelected_SetSelectedRemote = bSelected_SetSelectedRemote;
 	Parms.Name_SetSelectedRemote = std::move(Name_SetSelectedRemote);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetSelectedRemote"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -80,7 +89,10 @@ void UWBP_CharacterWidget_C::SetHighlightStyles(bool bHighlight_SetHighlightStyl
 
 	Parms.bHighlight_SetHighlightStyles = bHighlight_SetHighlightStyles;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetHighlightStyles"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -92,7 +104,10 @@ void UWBP_CharacterWidget_C::SetColorsInternal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColorsInternal", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "SetColorsInternal"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -104,7 +119,10 @@ void UWBP_CharacterWidget_C::OnShowBioButtonPressed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowBioButtonPressed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "OnShowBioButtonPressed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -122,7 +140,10 @@ void UWBP_CharacterWidget_C::ExecuteUbergraph_WBP_CharacterWidget(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "ExecuteUbergraph_WBP_CharacterWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -134,7 +155,10 @@ void UWBP_CharacterWidget_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -146,7 +170,10 @@ void UWBP_CharacterWidget_C::BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_Co
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_ComponentBoundEvent_0_OnButtonPressedEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CharacterWidget_C", "BndEvt__WBP_CharacterWidget_ShowBioButton_K2Node_ComponentBoundEvent_0_OnButtonPressedEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

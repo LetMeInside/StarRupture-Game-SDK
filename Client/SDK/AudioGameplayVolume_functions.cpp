@@ -32,12 +32,15 @@ void UAudioGameplayVolumeMutator::SetPriority(int32 InPriority)
 
 	Parms.InPriority = InPriority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeMutator", "SetPriority"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -59,12 +62,15 @@ void UAttenuationVolumeComponent::SetExteriorVolume(float Volume, float Interpol
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AttenuationVolumeComponent", "SetExteriorVolume"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -86,12 +92,15 @@ void UAttenuationVolumeComponent::SetInteriorVolume(float Volume, float Interpol
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AttenuationVolumeComponent", "SetInteriorVolume"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -103,12 +112,15 @@ void AAudioGameplayVolume::OnListenerEnter()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListenerEnter", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnListenerEnter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -120,12 +132,15 @@ void AAudioGameplayVolume::OnListenerExit()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListenerExit", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnListenerExit"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -139,12 +154,15 @@ void AAudioGameplayVolume::OnRep_bEnabled()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AudioGameplayVolume", "OnRep_bEnabled");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "OnRep_bEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -164,12 +182,15 @@ void AAudioGameplayVolume::SetEnabled(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolume", "SetEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -179,14 +200,17 @@ void AAudioGameplayVolume::SetEnabled(bool bEnable)
 void UAudioGameplayVolumeComponentBase::OnListenerEnter()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListenerEnter", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAudioGameplayVolumeInteraction::StaticClass(), GetStaticName(L"OnListenerEnter", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerEnter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -196,14 +220,17 @@ void UAudioGameplayVolumeComponentBase::OnListenerEnter()
 void UAudioGameplayVolumeComponentBase::OnListenerExit()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListenerExit", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAudioGameplayVolumeInteraction::StaticClass(), GetStaticName(L"OnListenerExit", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioGameplayVolumeInteraction", "OnListenerExit"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -225,12 +252,15 @@ void UFilterVolumeComponent::SetExteriorLPF(float Volume, float InterpolateTime)
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "FilterVolumeComponent", "SetExteriorLPF"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -252,12 +282,15 @@ void UFilterVolumeComponent::SetInteriorLPF(float Volume, float InterpolateTime)
 	Parms.Volume = Volume;
 	Parms.InterpolateTime = InterpolateTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "FilterVolumeComponent", "SetInteriorLPF"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -277,12 +310,15 @@ void UReverbVolumeComponent::SetReverbSettings(const struct FReverbSettings& New
 
 	Parms.NewReverbSettings = std::move(NewReverbSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ReverbVolumeComponent", "SetReverbSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -302,12 +338,15 @@ void USubmixOverrideVolumeComponent::SetSubmixOverrideSettings(const TArray<stru
 
 	Parms.NewSubmixOverrideSettings = std::move(NewSubmixOverrideSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixOverrideVolumeComponent", "SetSubmixOverrideSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -327,12 +366,15 @@ void USubmixSendVolumeComponent::SetSubmixSendSettings(const TArray<struct FAudi
 
 	Parms.NewSubmixSendSettings = std::move(NewSubmixSendSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixSendVolumeComponent", "SetSubmixSendSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

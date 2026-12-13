@@ -24,7 +24,10 @@ void ABP_PlacementHelperReplicatedZipline_C::UpdateBlockedBeamLocations()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBlockedBeamLocations", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "UpdateBlockedBeamLocations"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_PlacementHelperReplicatedZipline_C::UpdateBeamsLocations()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBeamsLocations", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "UpdateBeamsLocations"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_PlacementHelperReplicatedZipline_C::UpdateAcceptedBeamLocations()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAcceptedBeamLocations", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "UpdateAcceptedBeamLocations"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +69,10 @@ void ABP_PlacementHelperReplicatedZipline_C::TurnOnBeams()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOnBeams", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "TurnOnBeams"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +84,10 @@ void ABP_PlacementHelperReplicatedZipline_C::TurnOffBeams()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TurnOffBeams", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "TurnOffBeams"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -94,7 +109,10 @@ void ABP_PlacementHelperReplicatedZipline_C::OnConnectionsModified(const TArray<
 	Parms.NewObstructedLocations_OnConnectionsModified = std::move(NewObstructedLocations_OnConnectionsModified);
 	Parms.NewBlockedLocations_OnConnectionsModified = std::move(NewBlockedLocations_OnConnectionsModified);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "OnConnectionsModified"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -112,7 +130,10 @@ void ABP_PlacementHelperReplicatedZipline_C::ExecuteUbergraph_BP_PlacementHelper
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedZipline_C", "ExecuteUbergraph_BP_PlacementHelperReplicatedZipline"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

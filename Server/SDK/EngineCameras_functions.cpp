@@ -41,12 +41,15 @@ class ULegacyCameraShake* ULegacyCameraShake::StartLegacyCameraShake(class APlay
 	Parms.PlaySpace = PlaySpace;
 	Parms.UserPlaySpaceRot = std::move(UserPlaySpaceRot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "StartLegacyCameraShake"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -79,12 +82,15 @@ class ULegacyCameraShake* ULegacyCameraShake::StartLegacyCameraShakeFromSource(c
 	Parms.PlaySpace = PlaySpace;
 	Parms.UserPlaySpaceRot = std::move(UserPlaySpaceRot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "StartLegacyCameraShakeFromSource"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -109,7 +115,10 @@ void ULegacyCameraShake::BlueprintUpdateCameraShake(float DeltaTime, float Alpha
 	Parms.Alpha = Alpha;
 	Parms.POV = std::move(POV);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "BlueprintUpdateCameraShake"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (ModifiedPOV != nullptr)
 		*ModifiedPOV = std::move(Parms.ModifiedPOV);
@@ -130,7 +139,10 @@ void ULegacyCameraShake::ReceivePlayShake(float Scale)
 
 	Parms.Scale = Scale;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceivePlayShake"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -148,7 +160,10 @@ void ULegacyCameraShake::ReceiveStopShake(bool bImmediately)
 
 	Parms.bImmediately = bImmediately;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceiveStopShake"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -164,12 +179,15 @@ bool ULegacyCameraShake::ReceiveIsFinished() const
 
 	Params::LegacyCameraShake_ReceiveIsFinished Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShake", "ReceiveIsFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -192,12 +210,15 @@ class ULegacyCameraShake* ULegacyCameraShakeFunctionLibrary::Conv_LegacyCameraSh
 
 	Parms.CameraShake = CameraShake;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LegacyCameraShakeFunctionLibrary", "Conv_LegacyCameraShake"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -222,12 +243,15 @@ class UCameraAnimationCameraModifier* UCameraAnimationCameraModifier::GetCameraA
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PlayerIndex = PlayerIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -252,12 +276,15 @@ class UCameraAnimationCameraModifier* UCameraAnimationCameraModifier::GetCameraA
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ControllerId = ControllerId;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifierFromID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -280,12 +307,15 @@ class UCameraAnimationCameraModifier* UCameraAnimationCameraModifier::GetCameraA
 
 	Parms.PlayerController = PlayerController;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "GetCameraAnimationCameraModifierFromPlayerController"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -310,12 +340,15 @@ struct FCameraAnimationHandle UCameraAnimationCameraModifier::PlayCameraAnimatio
 	Parms.Sequence = Sequence;
 	Parms.Params_0 = std::move(Params_0);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "PlayCameraAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -337,12 +370,15 @@ void UCameraAnimationCameraModifier::StopAllCameraAnimations(bool bImmediate)
 
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopAllCameraAnimations"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -364,12 +400,15 @@ void UCameraAnimationCameraModifier::StopAllCameraAnimationsOf(class UCameraAnim
 	Parms.Sequence = Sequence;
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopAllCameraAnimationsOf"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -391,12 +430,15 @@ void UCameraAnimationCameraModifier::StopCameraAnimation(const struct FCameraAni
 	Parms.Handle = std::move(Handle);
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "StopCameraAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -417,12 +459,15 @@ bool UCameraAnimationCameraModifier::IsCameraAnimationActive(const struct FCamer
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraAnimationCameraModifier", "IsCameraAnimationActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -445,12 +490,15 @@ class UCameraAnimationCameraModifier* UEngineCameraAnimationFunctionLibrary::Con
 
 	Parms.PlayerCameraManager = PlayerCameraManager;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraAnimationCameraModifier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -473,12 +521,15 @@ ECameraAnimationPlaySpace UEngineCameraAnimationFunctionLibrary::Conv_CameraAnim
 
 	Parms.CameraShakePlaySpace = CameraShakePlaySpace;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraAnimationPlaySpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -501,12 +552,15 @@ ECameraShakePlaySpace UEngineCameraAnimationFunctionLibrary::Conv_CameraShakePla
 
 	Parms.CameraAnimationPlaySpace = CameraAnimationPlaySpace;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCameraAnimationFunctionLibrary", "Conv_CameraShakePlaySpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -533,12 +587,15 @@ struct FCameraAnimationHandle UEngineCamerasSubsystem::PlayCameraAnimation(class
 	Parms.Sequence = Sequence;
 	Parms.Params_0 = std::move(Params_0);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "PlayCameraAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -562,12 +619,15 @@ void UEngineCamerasSubsystem::StopAllCameraAnimations(class APlayerController* P
 	Parms.PlayerController = PlayerController;
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopAllCameraAnimations"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -591,12 +651,15 @@ void UEngineCamerasSubsystem::StopAllCameraAnimationsOf(class APlayerController*
 	Parms.Sequence = Sequence;
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopAllCameraAnimationsOf"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -620,12 +683,15 @@ void UEngineCamerasSubsystem::StopCameraAnimation(class APlayerController* Playe
 	Parms.Handle = std::move(Handle);
 	Parms.bImmediate = bImmediate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "StopCameraAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -648,12 +714,15 @@ bool UEngineCamerasSubsystem::IsCameraAnimationActive(class APlayerController* P
 	Parms.PlayerController = PlayerController;
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "EngineCamerasSubsystem", "IsCameraAnimationActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

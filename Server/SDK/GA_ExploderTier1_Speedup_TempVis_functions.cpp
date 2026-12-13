@@ -30,7 +30,10 @@ void UGA_ExploderTier1_Speedup_TempVis_C::K2_OnEndAbility(bool bWasCancelled_K2_
 
 	Parms.bWasCancelled_K2_OnEndAbility = bWasCancelled_K2_OnEndAbility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ExploderTier1_Speedup_TempVis_C", "K2_OnEndAbility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UGA_ExploderTier1_Speedup_TempVis_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_ExploderTier1_Speedup_TempVis_C", "K2_ActivateAbility"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -61,7 +67,10 @@ void UGA_ExploderTier1_Speedup_TempVis_C::GetSpeedupEyeColorByAiTag(const struct
 
 	Parms.AiTag = std::move(AiTag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ExploderTier1_Speedup_TempVis_C", "GetSpeedupEyeColorByAiTag"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (EyeColor != nullptr)
 		*EyeColor = std::move(Parms.EyeColor);
@@ -82,7 +91,10 @@ void UGA_ExploderTier1_Speedup_TempVis_C::ExecuteUbergraph_GA_ExploderTier1_Spee
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_ExploderTier1_Speedup_TempVis_C", "ExecuteUbergraph_GA_ExploderTier1_Speedup_TempVis"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

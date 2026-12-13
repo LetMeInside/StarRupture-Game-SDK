@@ -24,7 +24,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::SetSplineSegment(class USplineMeshCom
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "SetSplineSegment"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +70,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::SetMeshColor(const struct FLinearColo
 
 	Parms.Color_SetMeshColor = std::move(Color_SetMeshColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +91,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::ReceiveTick(float DeltaSeconds_Receiv
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +112,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::OnSetReplacingExistingActor(bool bSet
 
 	Parms.bSet_OnSetReplacingExistingActor = bSet_OnSetReplacingExistingActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "OnSetReplacingExistingActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -118,7 +133,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::OnConfirmedPoint(const struct FAuAPCo
 
 	Parms.NewPoint_OnConfirmedPoint = std::move(NewPoint_OnConfirmedPoint);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "OnConfirmedPoint"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -136,7 +154,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::ExecuteUbergraph_BP_DroneRailT1_Splin
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "ExecuteUbergraph_BP_DroneRailT1_SplineUniqueHelper"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -148,7 +169,10 @@ void ABP_DroneRailT1_SplineUniqueHelper_C::BP_OnCollisionHitsChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCollisionHitsChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailT1_SplineUniqueHelper_C", "BP_OnCollisionHitsChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

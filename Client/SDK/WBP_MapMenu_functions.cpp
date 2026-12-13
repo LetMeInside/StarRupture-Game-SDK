@@ -24,7 +24,10 @@ void UWBP_MapMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenu_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_MapMenu_C::ExecuteUbergraph_WBP_MapMenu(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenu_C", "ExecuteUbergraph_WBP_MapMenu"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UWBP_MapMenu_C::Tick(const struct FGeometry& MyGeometry, float InDeltaTime)
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.InDeltaTime = InDeltaTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenu_C", "Tick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -33,12 +33,15 @@ class UDatasmithAssetUserData* UDatasmithContentBlueprintLibrary::GetDatasmithUs
 
 	Parms.Object = Object;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -64,12 +67,15 @@ void UDatasmithContentBlueprintLibrary::GetDatasmithUserDataKeysAndValuesForValu
 	Parms.Object = Object;
 	Parms.StringToMatch = std::move(StringToMatch);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataKeysAndValuesForValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKeys != nullptr)
 		*OutKeys = std::move(Parms.OutKeys);
@@ -100,12 +106,15 @@ class FString UDatasmithContentBlueprintLibrary::GetDatasmithUserDataValueForKey
 	Parms.Key = Key;
 	Parms.bPartialMatchKey = bPartialMatchKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataValueForKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -132,12 +141,15 @@ TArray<class FString> UDatasmithContentBlueprintLibrary::GetDatasmithUserDataVal
 	Parms.Key = Key;
 	Parms.bPartialMatchKey = bPartialMatchKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DatasmithContentBlueprintLibrary", "GetDatasmithUserDataValuesForKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -159,12 +171,15 @@ void ADatasmithImportedSequencesActor::PlayLevelSequence(class ULevelSequence* S
 
 	Parms.SequenceToPlay = SequenceToPlay;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DatasmithImportedSequencesActor", "PlayLevelSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -177,18 +192,21 @@ void ADatasmithImportedSequencesActor::PlayLevelSequence(class ULevelSequence* S
 bool UDatasmithScene::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"AddAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_AddAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -203,18 +221,21 @@ bool UDatasmithScene::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> 
 class UAssetUserData* UDatasmithScene::GetAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"GetAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_GetAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -229,18 +250,21 @@ class UAssetUserData* UDatasmithScene::GetAssetUserDataOfClass(TSubclassOf<class
 bool UDatasmithScene::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"HasAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_HasAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

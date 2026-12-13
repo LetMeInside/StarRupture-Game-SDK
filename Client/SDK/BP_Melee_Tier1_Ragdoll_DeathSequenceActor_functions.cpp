@@ -30,7 +30,10 @@ void ABP_Melee_Tier1_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP_Melee_Tie
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Melee_Tier1_Ragdoll_DeathSequenceActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Melee_Tier1_Ragdoll_DeathSequenceActor_C::OnDissolveProgressChanged(flo
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Melee_Tier1_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_Melee_Tier1_Ragdoll_DeathSequenceActor_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier1_Ragdoll_DeathSequenceActor_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

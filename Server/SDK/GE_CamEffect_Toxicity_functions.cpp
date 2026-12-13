@@ -30,7 +30,10 @@ void UGE_CamEffect_Toxicity_C::ExecuteUbergraph_GE_CamEffect_Toxicity(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Toxicity_C", "ExecuteUbergraph_GE_CamEffect_Toxicity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void UGE_CamEffect_Toxicity_C::OnAttributeChanged_A4A28E1642D1C6B685D41AB7D42333
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Toxicity_C", "OnAttributeChanged_A4A28E1642D1C6B685D41AB7D42333B7"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -74,7 +80,10 @@ void UGE_CamEffect_Toxicity_C::OnInitialized(class UAbilitySystemComponent* Abil
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_Toxicity_C", "OnInitialized"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

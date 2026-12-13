@@ -30,12 +30,15 @@ class UTextureRenderTarget2D* UCrInteriorsMapperWorldSubsystem::GetBoxMappersExt
 
 	Params::CrInteriorsMapperWorldSubsystem_GetBoxMappersExtentRenderTarget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetBoxMappersExtentRenderTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -55,12 +58,15 @@ class UTextureRenderTarget2D* UCrInteriorsMapperWorldSubsystem::GetBoxMappersOri
 
 	Params::CrInteriorsMapperWorldSubsystem_GetBoxMappersOriginRenderTarget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetBoxMappersOriginRenderTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -80,12 +86,15 @@ class UTextureRenderTarget2D* UCrInteriorsMapperWorldSubsystem::GetSphereMappers
 
 	Params::CrInteriorsMapperWorldSubsystem_GetSphereMappersRenderTarget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrInteriorsMapperWorldSubsystem", "GetSphereMappersRenderTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

@@ -28,7 +28,10 @@ void ABP_InventoryDropItem_C::CanPlaySound(bool* bRet)
 
 	Params::BP_InventoryDropItem_C_CanPlaySound Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "CanPlaySound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (bRet != nullptr)
 		*bRet = Parms.bRet;
@@ -49,7 +52,10 @@ void ABP_InventoryDropItem_C::ExecuteUbergraph_BP_InventoryDropItem(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ExecuteUbergraph_BP_InventoryDropItem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -61,7 +67,10 @@ void ABP_InventoryDropItem_C::InitItemTextureInDynamicMaterial()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitItemTextureInDynamicMaterial", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "InitItemTextureInDynamicMaterial"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -73,7 +82,10 @@ void ABP_InventoryDropItem_C::OnItemAddedToStorage()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnItemAddedToStorage", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "OnItemAddedToStorage"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -89,7 +101,10 @@ bool ABP_InventoryDropItem_C::OnStorageEmptied()
 
 	Params::BP_InventoryDropItem_C_OnStorageEmptied Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "OnStorageEmptied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -103,7 +118,10 @@ void ABP_InventoryDropItem_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -121,7 +139,10 @@ void ABP_InventoryDropItem_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_InventoryDropItem_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

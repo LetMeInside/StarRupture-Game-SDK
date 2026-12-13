@@ -30,7 +30,10 @@ void ABP_BaseCore_Tiles4x4_C::ExecuteUbergraph_BP_BaseCore_Tiles4x4(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_Tiles4x4_C", "ExecuteUbergraph_BP_BaseCore_Tiles4x4"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_BaseCore_Tiles4x4_C::ReceiveActorBeginOverlap(class AActor* OtherActor)
 
 	Parms.OtherActor = OtherActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_Tiles4x4_C", "ReceiveActorBeginOverlap"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_BaseCore_Tiles4x4_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_Tiles4x4_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_BaseCore_Tiles4x4_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_Tiles4x4_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

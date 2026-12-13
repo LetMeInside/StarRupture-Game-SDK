@@ -30,7 +30,10 @@ void UWBP_PopupInfoWindow_C::PreConstruct(bool IsDesignTime_PreConstruct)
 
 	Parms.IsDesignTime_PreConstruct = IsDesignTime_PreConstruct;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_PopupInfoWindow_C", "PreConstruct"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_PopupInfoWindow_C::OnCloseButtonClicked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCloseButtonClicked", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_PopupInfoWindow_C", "OnCloseButtonClicked"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_PopupInfoWindow_C::ExecuteUbergraph_WBP_PopupInfoWindow(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_PopupInfoWindow_C", "ExecuteUbergraph_WBP_PopupInfoWindow"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -76,7 +85,10 @@ class UWidget* UWBP_PopupInfoWindow_C::BP_GetDesiredFocusTarget() const
 
 	Params::WBP_PopupInfoWindow_C_BP_GetDesiredFocusTarget Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_PopupInfoWindow_C", "BP_GetDesiredFocusTarget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

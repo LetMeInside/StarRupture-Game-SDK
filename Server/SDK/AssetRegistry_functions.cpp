@@ -35,12 +35,15 @@ struct FAssetData UAssetRegistryHelpers::CreateAssetData(const class UObject* In
 	Parms.InAsset = InAsset;
 	Parms.bAllowBlueprintClass = bAllowBlueprintClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "CreateAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,12 +66,15 @@ class UClass* UAssetRegistryHelpers::FindAssetNativeClass(const struct FAssetDat
 
 	Parms.AssetData = std::move(AssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "FindAssetNativeClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -91,12 +97,15 @@ class UObject* UAssetRegistryHelpers::GetAsset(const struct FAssetData& InAssetD
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -116,12 +125,15 @@ TScriptInterface<class IAssetRegistry> UAssetRegistryHelpers::GetAssetRegistry()
 
 	Params::AssetRegistryHelpers_GetAssetRegistry Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetAssetRegistry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -144,12 +156,15 @@ void UAssetRegistryHelpers::GetBlueprintAssets(const struct FARFilter& InFilter,
 
 	Parms.InFilter = std::move(InFilter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetBlueprintAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -173,12 +188,15 @@ class UClass* UAssetRegistryHelpers::GetClass(const struct FAssetData& InAssetDa
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -201,12 +219,15 @@ class FString UAssetRegistryHelpers::GetExportTextName(const struct FAssetData& 
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetExportTextName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -229,12 +250,15 @@ class FString UAssetRegistryHelpers::GetFullName(const struct FAssetData& InAsse
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetFullName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -260,12 +284,15 @@ bool UAssetRegistryHelpers::GetTagValue(const struct FAssetData& InAssetData, co
 	Parms.InAssetData = std::move(InAssetData);
 	Parms.InTagName = InTagName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "GetTagValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTagValue != nullptr)
 		*OutTagValue = std::move(Parms.OutTagValue);
@@ -291,12 +318,15 @@ bool UAssetRegistryHelpers::IsAssetLoaded(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsAssetLoaded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -319,12 +349,15 @@ bool UAssetRegistryHelpers::IsRedirector(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsRedirector"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -347,12 +380,15 @@ bool UAssetRegistryHelpers::IsUAsset(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsUAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -375,12 +411,15 @@ bool UAssetRegistryHelpers::IsValid(const struct FAssetData& InAssetData)
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "IsValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -405,12 +444,15 @@ struct FARFilter UAssetRegistryHelpers::SetFilterTagsAndValues(const struct FARF
 	Parms.InFilter = std::move(InFilter);
 	Parms.InTagsAndValues = std::move(InTagsAndValues);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SetFilterTagsAndValues"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -434,12 +476,15 @@ void UAssetRegistryHelpers::SortByAssetName(TArray<struct FAssetData>& Assets, E
 	Parms.Assets = std::move(Assets);
 	Parms.SortOrder = SortOrder;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SortByAssetName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Assets = std::move(Parms.Assets);
 }
@@ -465,12 +510,15 @@ void UAssetRegistryHelpers::SortByPredicate(TArray<struct FAssetData>& Assets, T
 	Parms.SortingPredicate = SortingPredicate;
 	Parms.SortOrder = SortOrder;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "SortByPredicate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Assets = std::move(Parms.Assets);
 }
@@ -493,12 +541,15 @@ struct FSoftObjectPath UAssetRegistryHelpers::ToSoftObjectPath(const struct FAss
 
 	Parms.InAssetData = std::move(InAssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistryHelpers", "ToSoftObjectPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -511,21 +562,22 @@ struct FSoftObjectPath UAssetRegistryHelpers::ToSoftObjectPath(const struct FAss
 
 void IAssetRegistry::PrioritizeSearchPath(const class FString& PathToPrioritize)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "PrioritizeSearchPath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"PrioritizeSearchPath", FnName));
 
 	Params::AssetRegistry_PrioritizeSearchPath Parms{};
 
 	Parms.PathToPrioritize = std::move(PathToPrioritize);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "PrioritizeSearchPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -537,22 +589,23 @@ void IAssetRegistry::PrioritizeSearchPath(const class FString& PathToPrioritize)
 
 void IAssetRegistry::ScanFilesSynchronous(const TArray<class FString>& InFilePaths, bool bForceRescan)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "ScanFilesSynchronous");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ScanFilesSynchronous", FnName));
 
 	Params::AssetRegistry_ScanFilesSynchronous Parms{};
 
 	Parms.InFilePaths = std::move(InFilePaths);
 	Parms.bForceRescan = bForceRescan;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanFilesSynchronous"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -563,21 +616,22 @@ void IAssetRegistry::ScanFilesSynchronous(const TArray<class FString>& InFilePat
 
 void IAssetRegistry::ScanModifiedAssetFiles(const TArray<class FString>& InFilePaths)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "ScanModifiedAssetFiles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ScanModifiedAssetFiles", FnName));
 
 	Params::AssetRegistry_ScanModifiedAssetFiles Parms{};
 
 	Parms.InFilePaths = std::move(InFilePaths);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanModifiedAssetFiles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -590,10 +644,8 @@ void IAssetRegistry::ScanModifiedAssetFiles(const TArray<class FString>& InFileP
 
 void IAssetRegistry::ScanPathsSynchronous(const TArray<class FString>& InPaths, bool bForceRescan, bool bIgnoreDenyListScanFilters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "ScanPathsSynchronous");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ScanPathsSynchronous", FnName));
 
 	Params::AssetRegistry_ScanPathsSynchronous Parms{};
 
@@ -601,12 +653,15 @@ void IAssetRegistry::ScanPathsSynchronous(const TArray<class FString>& InPaths, 
 	Parms.bForceRescan = bForceRescan;
 	Parms.bIgnoreDenyListScanFilters = bIgnoreDenyListScanFilters;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanPathsSynchronous"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -617,21 +672,22 @@ void IAssetRegistry::ScanPathsSynchronous(const TArray<class FString>& InPaths, 
 
 void IAssetRegistry::SearchAllAssets(bool bSynchronousSearch)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "SearchAllAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SearchAllAssets", FnName));
 
 	Params::AssetRegistry_SearchAllAssets Parms{};
 
 	Parms.bSynchronousSearch = bSynchronousSearch;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "SearchAllAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -640,17 +696,18 @@ void IAssetRegistry::SearchAllAssets(bool bSynchronousSearch)
 
 void IAssetRegistry::WaitForCompletion()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"WaitForCompletion", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "WaitForCompletion");
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForCompletion"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -661,21 +718,22 @@ void IAssetRegistry::WaitForCompletion()
 
 void IAssetRegistry::WaitForPackage(const class FString& PackageName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "WaitForPackage");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"WaitForPackage", FnName));
 
 	Params::AssetRegistry_WaitForPackage Parms{};
 
 	Parms.PackageName = std::move(PackageName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForPackage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -688,21 +746,22 @@ void IAssetRegistry::WaitForPackage(const class FString& PackageName)
 
 bool IAssetRegistry::GetAllAssets(TArray<struct FAssetData>* OutAssetData, bool bIncludeOnlyOnDiskAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAllAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAllAssets", FnName));
 
 	Params::AssetRegistry_GetAllAssets Parms{};
 
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -718,19 +777,20 @@ bool IAssetRegistry::GetAllAssets(TArray<struct FAssetData>* OutAssetData, bool 
 
 void IAssetRegistry::GetAllCachedPaths(TArray<class FString>* OutPathList) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAllCachedPaths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAllCachedPaths", FnName));
 
 	Params::AssetRegistry_GetAllCachedPaths Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllCachedPaths"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPathList != nullptr)
 		*OutPathList = std::move(Parms.OutPathList);
@@ -746,21 +806,22 @@ void IAssetRegistry::GetAllCachedPaths(TArray<class FString>* OutPathList) const
 
 bool IAssetRegistry::GetAncestorClassNames(const struct FTopLevelAssetPath& ClassPathName, TArray<struct FTopLevelAssetPath>* OutAncestorClassNames) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAncestorClassNames");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAncestorClassNames", FnName));
 
 	Params::AssetRegistry_GetAncestorClassNames Parms{};
 
 	Parms.ClassPathName = std::move(ClassPathName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAncestorClassNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAncestorClassNames != nullptr)
 		*OutAncestorClassNames = std::move(Parms.OutAncestorClassNames);
@@ -778,22 +839,23 @@ bool IAssetRegistry::GetAncestorClassNames(const struct FTopLevelAssetPath& Clas
 
 struct FAssetData IAssetRegistry::GetAssetByObjectPath(const class FName ObjectPath, bool bIncludeOnlyOnDiskAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAssetByObjectPath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssetByObjectPath", FnName));
 
 	Params::AssetRegistry_GetAssetByObjectPath Parms{};
 
 	Parms.ObjectPath = ObjectPath;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetByObjectPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -809,22 +871,23 @@ struct FAssetData IAssetRegistry::GetAssetByObjectPath(const class FName ObjectP
 
 bool IAssetRegistry::GetAssets(const struct FARFilter& Filter, TArray<struct FAssetData>* OutAssetData, bool bSkipARFilteredAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssets", FnName));
 
 	Params::AssetRegistry_GetAssets Parms{};
 
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -843,22 +906,23 @@ bool IAssetRegistry::GetAssets(const struct FARFilter& Filter, TArray<struct FAs
 
 bool IAssetRegistry::GetAssetsByClass(const struct FTopLevelAssetPath& ClassPathName, TArray<struct FAssetData>* OutAssetData, bool bSearchSubClasses) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAssetsByClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssetsByClass", FnName));
 
 	Params::AssetRegistry_GetAssetsByClass Parms{};
 
 	Parms.ClassPathName = std::move(ClassPathName);
 	Parms.bSearchSubClasses = bSearchSubClasses;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -878,10 +942,8 @@ bool IAssetRegistry::GetAssetsByClass(const struct FTopLevelAssetPath& ClassPath
 
 bool IAssetRegistry::GetAssetsByPackageName(class FName PackageName, TArray<struct FAssetData>* OutAssetData, bool bIncludeOnlyOnDiskAssets, bool bSkipARFilteredAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAssetsByPackageName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssetsByPackageName", FnName));
 
 	Params::AssetRegistry_GetAssetsByPackageName Parms{};
 
@@ -889,12 +951,15 @@ bool IAssetRegistry::GetAssetsByPackageName(class FName PackageName, TArray<stru
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPackageName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -914,10 +979,8 @@ bool IAssetRegistry::GetAssetsByPackageName(class FName PackageName, TArray<stru
 
 bool IAssetRegistry::GetAssetsByPath(class FName PackagePath, TArray<struct FAssetData>* OutAssetData, bool bRecursive, bool bIncludeOnlyOnDiskAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAssetsByPath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssetsByPath", FnName));
 
 	Params::AssetRegistry_GetAssetsByPath Parms{};
 
@@ -925,12 +988,15 @@ bool IAssetRegistry::GetAssetsByPath(class FName PackagePath, TArray<struct FAss
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -950,10 +1016,8 @@ bool IAssetRegistry::GetAssetsByPath(class FName PackagePath, TArray<struct FAss
 
 bool IAssetRegistry::GetAssetsByPaths(const TArray<class FName>& PackagePaths, TArray<struct FAssetData>* OutAssetData, bool bRecursive, bool bIncludeOnlyOnDiskAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetAssetsByPaths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssetsByPaths", FnName));
 
 	Params::AssetRegistry_GetAssetsByPaths Parms{};
 
@@ -961,12 +1025,15 @@ bool IAssetRegistry::GetAssetsByPaths(const TArray<class FName>& PackagePaths, T
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPaths"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -984,22 +1051,23 @@ bool IAssetRegistry::GetAssetsByPaths(const TArray<class FName>& PackagePaths, T
 
 void IAssetRegistry::GetDerivedClassNames(const TArray<struct FTopLevelAssetPath>& ClassNames, const TSet<struct FTopLevelAssetPath>& ExcludedClassNames, TSet<struct FTopLevelAssetPath>* OutDerivedClassNames) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetDerivedClassNames");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetDerivedClassNames", FnName));
 
 	Params::AssetRegistry_GetDerivedClassNames Parms{};
 
 	Parms.ClassNames = std::move(ClassNames);
 	Parms.ExcludedClassNames = std::move(ExcludedClassNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetDerivedClassNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDerivedClassNames != nullptr)
 		*OutDerivedClassNames = std::move(Parms.OutDerivedClassNames);
@@ -1016,22 +1084,23 @@ void IAssetRegistry::GetDerivedClassNames(const TArray<struct FTopLevelAssetPath
 
 bool IAssetRegistry::GetInMemoryAssets(const struct FARFilter& Filter, TArray<struct FAssetData>* OutAssetData, bool bSkipARFilteredAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetInMemoryAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetInMemoryAssets", FnName));
 
 	Params::AssetRegistry_GetInMemoryAssets Parms{};
 
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetInMemoryAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1049,22 +1118,23 @@ bool IAssetRegistry::GetInMemoryAssets(const struct FARFilter& Filter, TArray<st
 
 void IAssetRegistry::GetSubPaths(const class FString& InBasePath, TArray<class FString>* OutPathList, bool bInRecurse) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "GetSubPaths");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetSubPaths", FnName));
 
 	Params::AssetRegistry_GetSubPaths Parms{};
 
 	Parms.InBasePath = std::move(InBasePath);
 	Parms.bInRecurse = bInRecurse;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetSubPaths"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPathList != nullptr)
 		*OutPathList = std::move(Parms.OutPathList);
@@ -1080,22 +1150,23 @@ void IAssetRegistry::GetSubPaths(const class FString& InBasePath, TArray<class F
 
 bool IAssetRegistry::HasAssets(const class FName PackagePath, const bool bRecursive) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "HasAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"HasAssets", FnName));
 
 	Params::AssetRegistry_HasAssets Parms{};
 
 	Parms.PackagePath = PackagePath;
 	Parms.bRecursive = bRecursive;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "HasAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1108,19 +1179,20 @@ bool IAssetRegistry::HasAssets(const class FName PackagePath, const bool bRecurs
 
 bool IAssetRegistry::IsLoadingAssets() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "IsLoadingAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"IsLoadingAssets", FnName));
 
 	Params::AssetRegistry_IsLoadingAssets Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsLoadingAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1133,19 +1205,20 @@ bool IAssetRegistry::IsLoadingAssets() const
 
 bool IAssetRegistry::IsSearchAllAssets() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "IsSearchAllAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"IsSearchAllAssets", FnName));
 
 	Params::AssetRegistry_IsSearchAllAssets Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAllAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1158,19 +1231,20 @@ bool IAssetRegistry::IsSearchAllAssets() const
 
 bool IAssetRegistry::IsSearchAsync() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "IsSearchAsync");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"IsSearchAsync", FnName));
 
 	Params::AssetRegistry_IsSearchAsync Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAsync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1186,10 +1260,8 @@ bool IAssetRegistry::IsSearchAsync() const
 
 struct FAssetData IAssetRegistry::K2_GetAssetByObjectPath(const struct FSoftObjectPath& ObjectPath, bool bIncludeOnlyOnDiskAssets, bool bSkipARFilteredAssets) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "K2_GetAssetByObjectPath");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"K2_GetAssetByObjectPath", FnName));
 
 	Params::AssetRegistry_K2_GetAssetByObjectPath Parms{};
 
@@ -1197,12 +1269,15 @@ struct FAssetData IAssetRegistry::K2_GetAssetByObjectPath(const struct FSoftObje
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetAssetByObjectPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1218,22 +1293,23 @@ struct FAssetData IAssetRegistry::K2_GetAssetByObjectPath(const struct FSoftObje
 
 bool IAssetRegistry::K2_GetDependencies(class FName PackageName, const struct FAssetRegistryDependencyOptions& DependencyOptions, TArray<class FName>* OutDependencies) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "K2_GetDependencies");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"K2_GetDependencies", FnName));
 
 	Params::AssetRegistry_K2_GetDependencies Parms{};
 
 	Parms.PackageName = PackageName;
 	Parms.DependencyOptions = std::move(DependencyOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencies != nullptr)
 		*OutDependencies = std::move(Parms.OutDependencies);
@@ -1252,22 +1328,23 @@ bool IAssetRegistry::K2_GetDependencies(class FName PackageName, const struct FA
 
 bool IAssetRegistry::K2_GetReferencers(class FName PackageName, const struct FAssetRegistryDependencyOptions& ReferenceOptions, TArray<class FName>* OutReferencers) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "K2_GetReferencers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"K2_GetReferencers", FnName));
 
 	Params::AssetRegistry_K2_GetReferencers Parms{};
 
 	Parms.PackageName = PackageName;
 	Parms.ReferenceOptions = std::move(ReferenceOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetReferencers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutReferencers != nullptr)
 		*OutReferencers = std::move(Parms.OutReferencers);
@@ -1284,22 +1361,23 @@ bool IAssetRegistry::K2_GetReferencers(class FName PackageName, const struct FAs
 
 void IAssetRegistry::RunAssetsThroughFilter(TArray<struct FAssetData>& AssetDataList, const struct FARFilter& Filter) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "RunAssetsThroughFilter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RunAssetsThroughFilter", FnName));
 
 	Params::AssetRegistry_RunAssetsThroughFilter Parms{};
 
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "RunAssetsThroughFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	AssetDataList = std::move(Parms.AssetDataList);
 }
@@ -1313,22 +1391,23 @@ void IAssetRegistry::RunAssetsThroughFilter(TArray<struct FAssetData>& AssetData
 
 void IAssetRegistry::UseFilterToExcludeAssets(TArray<struct FAssetData>& AssetDataList, const struct FARFilter& Filter) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AssetRegistry", "UseFilterToExcludeAssets");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UseFilterToExcludeAssets", FnName));
 
 	Params::AssetRegistry_UseFilterToExcludeAssets Parms{};
 
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "UseFilterToExcludeAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	AssetDataList = std::move(Parms.AssetDataList);
 }
@@ -1342,18 +1421,21 @@ void IAssetRegistry::UseFilterToExcludeAssets(TArray<struct FAssetData>& AssetDa
 void UAssetRegistryImpl::PrioritizeSearchPath(const class FString& PathToPrioritize)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrioritizeSearchPath", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"PrioritizeSearchPath", FnName));
 
 	Params::AssetRegistry_PrioritizeSearchPath Parms{};
 
 	Parms.PathToPrioritize = std::move(PathToPrioritize);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "PrioritizeSearchPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1366,19 +1448,22 @@ void UAssetRegistryImpl::PrioritizeSearchPath(const class FString& PathToPriorit
 void UAssetRegistryImpl::ScanFilesSynchronous(const TArray<class FString>& InFilePaths, bool bForceRescan)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScanFilesSynchronous", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"ScanFilesSynchronous", FnName));
 
 	Params::AssetRegistry_ScanFilesSynchronous Parms{};
 
 	Parms.InFilePaths = std::move(InFilePaths);
 	Parms.bForceRescan = bForceRescan;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanFilesSynchronous"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1390,18 +1475,21 @@ void UAssetRegistryImpl::ScanFilesSynchronous(const TArray<class FString>& InFil
 void UAssetRegistryImpl::ScanModifiedAssetFiles(const TArray<class FString>& InFilePaths)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScanModifiedAssetFiles", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"ScanModifiedAssetFiles", FnName));
 
 	Params::AssetRegistry_ScanModifiedAssetFiles Parms{};
 
 	Parms.InFilePaths = std::move(InFilePaths);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanModifiedAssetFiles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1415,7 +1503,7 @@ void UAssetRegistryImpl::ScanModifiedAssetFiles(const TArray<class FString>& InF
 void UAssetRegistryImpl::ScanPathsSynchronous(const TArray<class FString>& InPaths, bool bForceRescan, bool bIgnoreDenyListScanFilters)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ScanPathsSynchronous", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"ScanPathsSynchronous", FnName));
 
 	Params::AssetRegistry_ScanPathsSynchronous Parms{};
 
@@ -1423,12 +1511,15 @@ void UAssetRegistryImpl::ScanPathsSynchronous(const TArray<class FString>& InPat
 	Parms.bForceRescan = bForceRescan;
 	Parms.bIgnoreDenyListScanFilters = bIgnoreDenyListScanFilters;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "ScanPathsSynchronous"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1440,18 +1531,21 @@ void UAssetRegistryImpl::ScanPathsSynchronous(const TArray<class FString>& InPat
 void UAssetRegistryImpl::SearchAllAssets(bool bSynchronousSearch)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SearchAllAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"SearchAllAssets", FnName));
 
 	Params::AssetRegistry_SearchAllAssets Parms{};
 
 	Parms.bSynchronousSearch = bSynchronousSearch;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "SearchAllAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1461,14 +1555,17 @@ void UAssetRegistryImpl::SearchAllAssets(bool bSynchronousSearch)
 void UAssetRegistryImpl::WaitForCompletion()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WaitForCompletion", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"WaitForCompletion", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForCompletion"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1480,18 +1577,21 @@ void UAssetRegistryImpl::WaitForCompletion()
 void UAssetRegistryImpl::WaitForPackage(const class FString& PackageName)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"WaitForPackage", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"WaitForPackage", FnName));
 
 	Params::AssetRegistry_WaitForPackage Parms{};
 
 	Parms.PackageName = std::move(PackageName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "WaitForPackage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1505,18 +1605,21 @@ void UAssetRegistryImpl::WaitForPackage(const class FString& PackageName)
 bool UAssetRegistryImpl::GetAllAssets(TArray<struct FAssetData>* OutAssetData, bool bIncludeOnlyOnDiskAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAllAssets", FnName));
 
 	Params::AssetRegistry_GetAllAssets Parms{};
 
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1533,16 +1636,19 @@ bool UAssetRegistryImpl::GetAllAssets(TArray<struct FAssetData>* OutAssetData, b
 void UAssetRegistryImpl::GetAllCachedPaths(TArray<class FString>* OutPathList) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAllCachedPaths", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAllCachedPaths", FnName));
 
 	Params::AssetRegistry_GetAllCachedPaths Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAllCachedPaths"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPathList != nullptr)
 		*OutPathList = std::move(Parms.OutPathList);
@@ -1559,18 +1665,21 @@ void UAssetRegistryImpl::GetAllCachedPaths(TArray<class FString>* OutPathList) c
 bool UAssetRegistryImpl::GetAncestorClassNames(const struct FTopLevelAssetPath& ClassPathName, TArray<struct FTopLevelAssetPath>* OutAncestorClassNames) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAncestorClassNames", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAncestorClassNames", FnName));
 
 	Params::AssetRegistry_GetAncestorClassNames Parms{};
 
 	Parms.ClassPathName = std::move(ClassPathName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAncestorClassNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAncestorClassNames != nullptr)
 		*OutAncestorClassNames = std::move(Parms.OutAncestorClassNames);
@@ -1589,19 +1698,22 @@ bool UAssetRegistryImpl::GetAncestorClassNames(const struct FTopLevelAssetPath& 
 struct FAssetData UAssetRegistryImpl::GetAssetByObjectPath(const class FName ObjectPath, bool bIncludeOnlyOnDiskAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetByObjectPath", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAssetByObjectPath", FnName));
 
 	Params::AssetRegistry_GetAssetByObjectPath Parms{};
 
 	Parms.ObjectPath = ObjectPath;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetByObjectPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1618,19 +1730,22 @@ struct FAssetData UAssetRegistryImpl::GetAssetByObjectPath(const class FName Obj
 bool UAssetRegistryImpl::GetAssets(const struct FARFilter& Filter, TArray<struct FAssetData>* OutAssetData, bool bSkipARFilteredAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAssets", FnName));
 
 	Params::AssetRegistry_GetAssets Parms{};
 
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1650,19 +1765,22 @@ bool UAssetRegistryImpl::GetAssets(const struct FARFilter& Filter, TArray<struct
 bool UAssetRegistryImpl::GetAssetsByClass(const struct FTopLevelAssetPath& ClassPathName, TArray<struct FAssetData>* OutAssetData, bool bSearchSubClasses) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetsByClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAssetsByClass", FnName));
 
 	Params::AssetRegistry_GetAssetsByClass Parms{};
 
 	Parms.ClassPathName = std::move(ClassPathName);
 	Parms.bSearchSubClasses = bSearchSubClasses;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1683,7 +1801,7 @@ bool UAssetRegistryImpl::GetAssetsByClass(const struct FTopLevelAssetPath& Class
 bool UAssetRegistryImpl::GetAssetsByPackageName(class FName PackageName, TArray<struct FAssetData>* OutAssetData, bool bIncludeOnlyOnDiskAssets, bool bSkipARFilteredAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetsByPackageName", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAssetsByPackageName", FnName));
 
 	Params::AssetRegistry_GetAssetsByPackageName Parms{};
 
@@ -1691,12 +1809,15 @@ bool UAssetRegistryImpl::GetAssetsByPackageName(class FName PackageName, TArray<
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPackageName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1717,7 +1838,7 @@ bool UAssetRegistryImpl::GetAssetsByPackageName(class FName PackageName, TArray<
 bool UAssetRegistryImpl::GetAssetsByPath(class FName PackagePath, TArray<struct FAssetData>* OutAssetData, bool bRecursive, bool bIncludeOnlyOnDiskAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetsByPath", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAssetsByPath", FnName));
 
 	Params::AssetRegistry_GetAssetsByPath Parms{};
 
@@ -1725,12 +1846,15 @@ bool UAssetRegistryImpl::GetAssetsByPath(class FName PackagePath, TArray<struct 
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1751,7 +1875,7 @@ bool UAssetRegistryImpl::GetAssetsByPath(class FName PackagePath, TArray<struct 
 bool UAssetRegistryImpl::GetAssetsByPaths(const TArray<class FName>& PackagePaths, TArray<struct FAssetData>* OutAssetData, bool bRecursive, bool bIncludeOnlyOnDiskAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetsByPaths", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetAssetsByPaths", FnName));
 
 	Params::AssetRegistry_GetAssetsByPaths Parms{};
 
@@ -1759,12 +1883,15 @@ bool UAssetRegistryImpl::GetAssetsByPaths(const TArray<class FName>& PackagePath
 	Parms.bRecursive = bRecursive;
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetAssetsByPaths"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1783,19 +1910,22 @@ bool UAssetRegistryImpl::GetAssetsByPaths(const TArray<class FName>& PackagePath
 void UAssetRegistryImpl::GetDerivedClassNames(const TArray<struct FTopLevelAssetPath>& ClassNames, const TSet<struct FTopLevelAssetPath>& ExcludedClassNames, TSet<struct FTopLevelAssetPath>* OutDerivedClassNames) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDerivedClassNames", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetDerivedClassNames", FnName));
 
 	Params::AssetRegistry_GetDerivedClassNames Parms{};
 
 	Parms.ClassNames = std::move(ClassNames);
 	Parms.ExcludedClassNames = std::move(ExcludedClassNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetDerivedClassNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDerivedClassNames != nullptr)
 		*OutDerivedClassNames = std::move(Parms.OutDerivedClassNames);
@@ -1813,19 +1943,22 @@ void UAssetRegistryImpl::GetDerivedClassNames(const TArray<struct FTopLevelAsset
 bool UAssetRegistryImpl::GetInMemoryAssets(const struct FARFilter& Filter, TArray<struct FAssetData>* OutAssetData, bool bSkipARFilteredAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetInMemoryAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetInMemoryAssets", FnName));
 
 	Params::AssetRegistry_GetInMemoryAssets Parms{};
 
 	Parms.Filter = std::move(Filter);
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetInMemoryAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAssetData != nullptr)
 		*OutAssetData = std::move(Parms.OutAssetData);
@@ -1844,19 +1977,22 @@ bool UAssetRegistryImpl::GetInMemoryAssets(const struct FARFilter& Filter, TArra
 void UAssetRegistryImpl::GetSubPaths(const class FString& InBasePath, TArray<class FString>* OutPathList, bool bInRecurse) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetSubPaths", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"GetSubPaths", FnName));
 
 	Params::AssetRegistry_GetSubPaths Parms{};
 
 	Parms.InBasePath = std::move(InBasePath);
 	Parms.bInRecurse = bInRecurse;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "GetSubPaths"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPathList != nullptr)
 		*OutPathList = std::move(Parms.OutPathList);
@@ -1873,19 +2009,22 @@ void UAssetRegistryImpl::GetSubPaths(const class FString& InBasePath, TArray<cla
 bool UAssetRegistryImpl::HasAssets(const class FName PackagePath, const bool bRecursive) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"HasAssets", FnName));
 
 	Params::AssetRegistry_HasAssets Parms{};
 
 	Parms.PackagePath = PackagePath;
 	Parms.bRecursive = bRecursive;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "HasAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1899,16 +2038,19 @@ bool UAssetRegistryImpl::HasAssets(const class FName PackagePath, const bool bRe
 bool UAssetRegistryImpl::IsLoadingAssets() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsLoadingAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"IsLoadingAssets", FnName));
 
 	Params::AssetRegistry_IsLoadingAssets Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsLoadingAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1922,16 +2064,19 @@ bool UAssetRegistryImpl::IsLoadingAssets() const
 bool UAssetRegistryImpl::IsSearchAllAssets() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsSearchAllAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"IsSearchAllAssets", FnName));
 
 	Params::AssetRegistry_IsSearchAllAssets Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAllAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1945,16 +2090,19 @@ bool UAssetRegistryImpl::IsSearchAllAssets() const
 bool UAssetRegistryImpl::IsSearchAsync() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"IsSearchAsync", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"IsSearchAsync", FnName));
 
 	Params::AssetRegistry_IsSearchAsync Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "IsSearchAsync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1971,7 +2119,7 @@ bool UAssetRegistryImpl::IsSearchAsync() const
 struct FAssetData UAssetRegistryImpl::K2_GetAssetByObjectPath(const struct FSoftObjectPath& ObjectPath, bool bIncludeOnlyOnDiskAssets, bool bSkipARFilteredAssets) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_GetAssetByObjectPath", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"K2_GetAssetByObjectPath", FnName));
 
 	Params::AssetRegistry_K2_GetAssetByObjectPath Parms{};
 
@@ -1979,12 +2127,15 @@ struct FAssetData UAssetRegistryImpl::K2_GetAssetByObjectPath(const struct FSoft
 	Parms.bIncludeOnlyOnDiskAssets = bIncludeOnlyOnDiskAssets;
 	Parms.bSkipARFilteredAssets = bSkipARFilteredAssets;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetAssetByObjectPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2001,19 +2152,22 @@ struct FAssetData UAssetRegistryImpl::K2_GetAssetByObjectPath(const struct FSoft
 bool UAssetRegistryImpl::K2_GetDependencies(class FName PackageName, const struct FAssetRegistryDependencyOptions& DependencyOptions, TArray<class FName>* OutDependencies) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_GetDependencies", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"K2_GetDependencies", FnName));
 
 	Params::AssetRegistry_K2_GetDependencies Parms{};
 
 	Parms.PackageName = PackageName;
 	Parms.DependencyOptions = std::move(DependencyOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencies != nullptr)
 		*OutDependencies = std::move(Parms.OutDependencies);
@@ -2033,19 +2187,22 @@ bool UAssetRegistryImpl::K2_GetDependencies(class FName PackageName, const struc
 bool UAssetRegistryImpl::K2_GetReferencers(class FName PackageName, const struct FAssetRegistryDependencyOptions& ReferenceOptions, TArray<class FName>* OutReferencers) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_GetReferencers", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"K2_GetReferencers", FnName));
 
 	Params::AssetRegistry_K2_GetReferencers Parms{};
 
 	Parms.PackageName = PackageName;
 	Parms.ReferenceOptions = std::move(ReferenceOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "K2_GetReferencers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutReferencers != nullptr)
 		*OutReferencers = std::move(Parms.OutReferencers);
@@ -2063,19 +2220,22 @@ bool UAssetRegistryImpl::K2_GetReferencers(class FName PackageName, const struct
 void UAssetRegistryImpl::RunAssetsThroughFilter(TArray<struct FAssetData>& AssetDataList, const struct FARFilter& Filter) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunAssetsThroughFilter", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"RunAssetsThroughFilter", FnName));
 
 	Params::AssetRegistry_RunAssetsThroughFilter Parms{};
 
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "RunAssetsThroughFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	AssetDataList = std::move(Parms.AssetDataList);
 }
@@ -2090,19 +2250,22 @@ void UAssetRegistryImpl::RunAssetsThroughFilter(TArray<struct FAssetData>& Asset
 void UAssetRegistryImpl::UseFilterToExcludeAssets(TArray<struct FAssetData>& AssetDataList, const struct FARFilter& Filter) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UseFilterToExcludeAssets", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IAssetRegistry::StaticClass(), GetStaticName(L"UseFilterToExcludeAssets", FnName));
 
 	Params::AssetRegistry_UseFilterToExcludeAssets Parms{};
 
 	Parms.AssetDataList = std::move(AssetDataList);
 	Parms.Filter = std::move(Filter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AssetRegistry", "UseFilterToExcludeAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	AssetDataList = std::move(Parms.AssetDataList);
 }

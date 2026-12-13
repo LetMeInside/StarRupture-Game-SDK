@@ -32,12 +32,15 @@ void UAuEventBusBPF::PublishMessageSync(class UAuBlueprintMessageBase* InMessage
 
 	Parms.InMessage = InMessage;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEventBusBPF", "PublishMessageSync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -60,12 +63,15 @@ class UAuEventBusSyncProxy* UAuEventBusSyncProxy::CreateProxyObjectForEventBusSy
 	Parms.WorldContext = WorldContext;
 	Parms.InEvent = InEvent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEventBusSyncProxy", "CreateProxyObjectForEventBusSync"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

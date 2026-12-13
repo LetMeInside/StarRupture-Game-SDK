@@ -36,12 +36,15 @@ void UHttpBlueprintFunctionLibrary::AddHeader(struct FHttpHeader& HeaderObject, 
 	Parms.NewHeader = std::move(NewHeader);
 	Parms.NewHeaderValue = std::move(NewHeaderValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "AddHeader"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	HeaderObject = std::move(Parms.HeaderObject);
 }
@@ -64,12 +67,15 @@ TArray<class FString> UHttpBlueprintFunctionLibrary::GetAllHeaders(const struct 
 
 	Parms.HeaderObject = std::move(HeaderObject);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetAllHeaders"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -92,12 +98,15 @@ TMap<class FString, class FString> UHttpBlueprintFunctionLibrary::GetAllHeaders_
 
 	Parms.HeaderObject = std::move(HeaderObject);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetAllHeaders_Map"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -123,12 +132,15 @@ bool UHttpBlueprintFunctionLibrary::GetHeaderValue(const struct FHttpHeader& Hea
 	Parms.HeaderObject = std::move(HeaderObject);
 	Parms.HeaderName = std::move(HeaderName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "GetHeaderValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutHeaderValue != nullptr)
 		*OutHeaderValue = std::move(Parms.OutHeaderValue);
@@ -154,12 +166,15 @@ void UHttpBlueprintFunctionLibrary::MakeRequestHeader(const TMap<class FString, 
 
 	Parms.Headers = std::move(Headers);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "MakeRequestHeader"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutHeader != nullptr)
 		*OutHeader = std::move(Parms.OutHeader);
@@ -185,12 +200,15 @@ bool UHttpBlueprintFunctionLibrary::RemoveHeader(struct FHttpHeader& HeaderObjec
 	Parms.HeaderObject = std::move(HeaderObject);
 	Parms.HeaderToRemove = std::move(HeaderToRemove);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpBlueprintFunctionLibrary", "RemoveHeader"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	HeaderObject = std::move(Parms.HeaderObject);
 
@@ -221,12 +239,15 @@ class UHttpRequestProxyObject* UHttpRequestProxyObject::CreateHttpRequestProxyOb
 	Parms.InHeader = std::move(InHeader);
 	Parms.InBody = std::move(InBody);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "HttpRequestProxyObject", "CreateHttpRequestProxyObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

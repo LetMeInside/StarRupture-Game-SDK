@@ -30,7 +30,10 @@ void UGA_DeinfectBuilding_C::ExecuteUbergraph_GA_DeinfectBuilding(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "ExecuteUbergraph_GA_DeinfectBuilding"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UGA_DeinfectBuilding_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "K2_ActivateAbility"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UGA_DeinfectBuilding_C::OnCancelled_57494E2FE74B6B0D1551DEA3D318E1ED(class 
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnCancelled_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void UGA_DeinfectBuilding_C::OnFppMontageBlendOut_57494E2FE74B6B0D1551DEA3D318E1
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnFppMontageBlendOut_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void UGA_DeinfectBuilding_C::OnFppMontageEnded_57494E2FE74B6B0D1551DEA3D318E1ED(
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnFppMontageEnded_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void UGA_DeinfectBuilding_C::OnFppMontageNotifyBegin_57494E2FE74B6B0D1551DEA3D31
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnFppMontageNotifyBegin_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void UGA_DeinfectBuilding_C::OnFppMontageNotifyEnd_57494E2FE74B6B0D1551DEA3D318E
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnFppMontageNotifyEnd_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -150,7 +171,10 @@ void UGA_DeinfectBuilding_C::OnInterrupted_57494E2FE74B6B0D1551DEA3D318E1ED(clas
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnInterrupted_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -168,7 +192,10 @@ void UGA_DeinfectBuilding_C::OnNotLocallyControlledTppMontageBlendOut_57494E2FE7
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DeinfectBuilding_C", "OnNotLocallyControlledTppMontageBlendOut_57494E2FE74B6B0D1551DEA3D318E1ED"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

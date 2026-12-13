@@ -35,7 +35,10 @@ bool UBP_Melee_Tier3_Actor_AnimNotify_CacheLongAoeAttackPoints_C::Received_Notif
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_AnimNotify_CacheLongAoeAttackPoints_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

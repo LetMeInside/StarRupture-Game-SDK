@@ -30,7 +30,10 @@ void ABP_HabitatWindowsFireSmall_C::ExecuteUbergraph_BP_HabitatWindowsFireSmall(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "ExecuteUbergraph_BP_HabitatWindowsFireSmall"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void ABP_HabitatWindowsFireSmall_C::OnEnviroWaveCanceled(EEnviroWave WaveType, E
 	Parms.WaveStage = WaveStage;
 	Parms.WaveSettings = std::move(WaveSettings);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "OnEnviroWaveCanceled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +78,10 @@ void ABP_HabitatWindowsFireSmall_C::OnEnviroWaveFinished(EEnviroWave WaveType, c
 	Parms.WaveType = WaveType;
 	Parms.WaveSettings = std::move(WaveSettings);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "OnEnviroWaveFinished"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +105,10 @@ void ABP_HabitatWindowsFireSmall_C::OnEnviroWaveForced(EEnviroWave WaveType, EEn
 	Parms.WaveSettings = std::move(WaveSettings);
 	Parms.WaveProgress = WaveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "OnEnviroWaveForced"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +132,10 @@ void ABP_HabitatWindowsFireSmall_C::OnEnviroWaveStarted(EEnviroWave WaveType, EE
 	Parms.WaveSettings = std::move(WaveSettings);
 	Parms.WaveProgress = WaveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "OnEnviroWaveStarted"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -144,7 +159,10 @@ void ABP_HabitatWindowsFireSmall_C::OnEnviroWaveTick(EEnviroWave WaveType, EEnvi
 	Parms.WaveSettings = std::move(WaveSettings);
 	Parms.WaveProgress = WaveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "OnEnviroWaveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -156,7 +174,10 @@ void ABP_HabitatWindowsFireSmall_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_HabitatWindowsFireSmall_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

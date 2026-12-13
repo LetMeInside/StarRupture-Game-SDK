@@ -33,7 +33,10 @@ bool UBTDecorator_Exploder_Tier3_IsTargetOnLeftSide_C::PerformConditionCheckAI(c
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Exploder_Tier3_IsTargetOnLeftSide_C", "PerformConditionCheckAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

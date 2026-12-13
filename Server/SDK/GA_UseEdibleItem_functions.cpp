@@ -37,7 +37,10 @@ void UGA_UseEdibleItem_C::clamp(double ValueChange, const struct FGameplayAttrib
 	Parms.AttributeMax = std::move(AttributeMax);
 	Parms.AttibuteCurrent = std::move(AttibuteCurrent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "clamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (EndValue != nullptr)
 		*EndValue = Parms.EndValue;
@@ -58,7 +61,10 @@ void UGA_UseEdibleItem_C::ExecuteUbergraph_GA_UseEdibleItem(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "ExecuteUbergraph_GA_UseEdibleItem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -77,7 +83,10 @@ void UGA_UseEdibleItem_C::GetAttributeValues(const struct FGameplayAttribute& At
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "GetAttributeValues"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (CurrentValue != nullptr)
 		*CurrentValue = Parms.CurrentValue;
@@ -101,7 +110,10 @@ void UGA_UseEdibleItem_C::IsAttributeFull(const struct FGameplayAttribute& Attri
 	Parms.Attribute = std::move(Attribute);
 	Parms.AttributeMaxVal = AttributeMaxVal;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "IsAttributeFull"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (IsFull != nullptr)
 		*IsFull = Parms.IsFull;
@@ -122,7 +134,10 @@ void UGA_UseEdibleItem_C::K2_ActivateAbilityFromEvent(const struct FGameplayEven
 
 	Parms.EventData = std::move(EventData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "K2_ActivateAbilityFromEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -140,7 +155,10 @@ void UGA_UseEdibleItem_C::K2_OnEndAbility(bool bWasCancelled)
 
 	Parms.bWasCancelled = bWasCancelled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UseEdibleItem_C", "K2_OnEndAbility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

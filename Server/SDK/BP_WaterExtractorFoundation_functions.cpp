@@ -30,7 +30,10 @@ void ABP_WaterExtractorFoundation_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractorFoundation_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_WaterExtractorFoundation_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractorFoundation_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_WaterExtractorFoundation_C::ReceiveActorBeginOverlap(class AActor* Othe
 
 	Parms.OtherActor_ReceiveActorBeginOverlap = OtherActor_ReceiveActorBeginOverlap;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractorFoundation_C", "ReceiveActorBeginOverlap"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_WaterExtractorFoundation_C::ExecuteUbergraph_BP_WaterExtractorFoundatio
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WaterExtractorFoundation_C", "ExecuteUbergraph_BP_WaterExtractorFoundation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::ExecuteUbergraph_BP_Ranged_Tier2_LOD0_Ch
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "ExecuteUbergraph_BP_Ranged_Tier2_LOD0_Character"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::GetNiagaraEyeSystem(class UNiagaraCompon
 
 	Params::BP_Ranged_Tier2_LOD0_Character_C_GetNiagaraEyeSystem Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "GetNiagaraEyeSystem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = Parms.NewParam;
@@ -69,7 +75,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnAiDied(const struct FHitResult& HitRes
 	Parms.HitResult = std::move(HitResult);
 	Parms.KillingDamageTag = std::move(KillingDamageTag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnAiDied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -91,7 +100,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnDamage(class AActor* Actor, const stru
 	Parms.HitResult = std::move(HitResult);
 	Parms.InDamage = InDamage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnDamage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -103,7 +115,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnEnterActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -115,7 +130,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnExitActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -127,7 +145,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnPrepareForGame"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -139,7 +160,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnRep_InjuryPoseAlpha()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRep_InjuryPoseAlpha", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnRep_InjuryPoseAlpha"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -157,7 +181,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::SetIsAggroEyeColor(bool NewIsAggro)
 
 	Parms.NewIsAggro = NewIsAggro;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "SetIsAggroEyeColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -169,7 +196,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -187,7 +217,10 @@ void ABP_Ranged_Tier2_LOD0_Character_C::OnMeshVisibilityUpdated(bool bIsMeshHidd
 
 	Parms.bIsMeshHidden = bIsMeshHidden;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_Character_C", "OnMeshVisibilityUpdated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

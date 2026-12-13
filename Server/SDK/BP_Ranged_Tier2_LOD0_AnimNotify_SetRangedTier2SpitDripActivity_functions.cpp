@@ -35,7 +35,10 @@ bool UBP_Ranged_Tier2_LOD0_AnimNotify_SetRangedTier2SpitDripActivity_C::Received
 	Parms.Animation_Received_Notify = Animation_Received_Notify;
 	Parms.EventReference_Received_Notify = std::move(EventReference_Received_Notify);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_AnimNotify_SetRangedTier2SpitDripActivity_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

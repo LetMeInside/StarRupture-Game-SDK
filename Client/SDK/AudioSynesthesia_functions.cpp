@@ -30,12 +30,15 @@ void UConstantQAnalyzer::GetCenterFrequencies(TArray<float>* OutCenterFrequencie
 
 	Params::ConstantQAnalyzer_GetCenterFrequencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstantQAnalyzer", "GetCenterFrequencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutCenterFrequencies != nullptr)
 		*OutCenterFrequencies = std::move(Parms.OutCenterFrequencies);
@@ -56,12 +59,15 @@ const int32 UConstantQAnalyzer::GetNumCenterFrequencies() const
 
 	Params::ConstantQAnalyzer_GetNumCenterFrequencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstantQAnalyzer", "GetNumCenterFrequencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -86,12 +92,15 @@ void UConstantQNRT::GetChannelConstantQAtTime(const float InSeconds, const int32
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstantQNRT", "GetChannelConstantQAtTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConstantQ != nullptr)
 		*OutConstantQ = std::move(Parms.OutConstantQ);
@@ -117,12 +126,15 @@ void UConstantQNRT::GetNormalizedChannelConstantQAtTime(const float InSeconds, c
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConstantQNRT", "GetNormalizedChannelConstantQAtTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutConstantQ != nullptr)
 		*OutConstantQ = std::move(Parms.OutConstantQ);
@@ -148,12 +160,15 @@ void ULoudnessNRT::GetChannelLoudnessAtTime(const float InSeconds, const int32 I
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetChannelLoudnessAtTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutLoudness != nullptr)
 		*OutLoudness = Parms.OutLoudness;
@@ -177,12 +192,15 @@ void ULoudnessNRT::GetLoudnessAtTime(const float InSeconds, float* OutLoudness) 
 
 	Parms.InSeconds = InSeconds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetLoudnessAtTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutLoudness != nullptr)
 		*OutLoudness = Parms.OutLoudness;
@@ -208,12 +226,15 @@ void ULoudnessNRT::GetNormalizedChannelLoudnessAtTime(const float InSeconds, con
 	Parms.InSeconds = InSeconds;
 	Parms.InChannel = InChannel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetNormalizedChannelLoudnessAtTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutLoudness != nullptr)
 		*OutLoudness = Parms.OutLoudness;
@@ -237,12 +258,15 @@ void ULoudnessNRT::GetNormalizedLoudnessAtTime(const float InSeconds, float* Out
 
 	Parms.InSeconds = InSeconds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoudnessNRT", "GetNormalizedLoudnessAtTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutLoudness != nullptr)
 		*OutLoudness = Parms.OutLoudness;
@@ -271,12 +295,15 @@ void UOnsetNRT::GetChannelOnsetsBetweenTimes(const float InStartSeconds, const f
 	Parms.InEndSeconds = InEndSeconds;
 	Parms.InChannel = InChannel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OnsetNRT", "GetChannelOnsetsBetweenTimes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutOnsetTimestamps != nullptr)
 		*OutOnsetTimestamps = std::move(Parms.OutOnsetTimestamps);
@@ -308,12 +335,15 @@ void UOnsetNRT::GetNormalizedChannelOnsetsBetweenTimes(const float InStartSecond
 	Parms.InEndSeconds = InEndSeconds;
 	Parms.InChannel = InChannel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OnsetNRT", "GetNormalizedChannelOnsetsBetweenTimes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutOnsetTimestamps != nullptr)
 		*OutOnsetTimestamps = std::move(Parms.OutOnsetTimestamps);
@@ -340,12 +370,15 @@ void USynesthesiaSpectrumAnalyzer::GetCenterFrequencies(const float InSampleRate
 
 	Parms.InSampleRate = InSampleRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynesthesiaSpectrumAnalyzer", "GetCenterFrequencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutCenterFrequencies != nullptr)
 		*OutCenterFrequencies = std::move(Parms.OutCenterFrequencies);
@@ -366,12 +399,15 @@ const int32 USynesthesiaSpectrumAnalyzer::GetNumCenterFrequencies() const
 
 	Params::SynesthesiaSpectrumAnalyzer_GetNumCenterFrequencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynesthesiaSpectrumAnalyzer", "GetNumCenterFrequencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

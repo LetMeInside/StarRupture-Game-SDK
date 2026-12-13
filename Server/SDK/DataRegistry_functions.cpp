@@ -35,12 +35,15 @@ bool UDataRegistrySubsystem::AcquireItemBP(const struct FDataRegistryId& ItemId,
 	Parms.ItemId = std::move(ItemId);
 	Parms.AcquireCallback = AcquireCallback;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "AcquireItemBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,12 +66,15 @@ class FString UDataRegistrySubsystem::Conv_DataRegistryIdToString(const struct F
 
 	Parms.DataRegistryId = std::move(DataRegistryId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "Conv_DataRegistryIdToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -91,12 +97,15 @@ class FString UDataRegistrySubsystem::Conv_DataRegistryTypeToString(const struct
 
 	Parms.DataRegistryType = std::move(DataRegistryType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "Conv_DataRegistryTypeToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -121,12 +130,15 @@ bool UDataRegistrySubsystem::EqualEqual_DataRegistryId(const struct FDataRegistr
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EqualEqual_DataRegistryId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -151,12 +163,15 @@ bool UDataRegistrySubsystem::EqualEqual_DataRegistryType(const struct FDataRegis
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EqualEqual_DataRegistryType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -184,12 +199,15 @@ void UDataRegistrySubsystem::EvaluateDataRegistryCurve(const struct FDataRegistr
 	Parms.InputValue = InputValue;
 	Parms.DefaultValue = DefaultValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "EvaluateDataRegistryCurve"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -217,12 +235,15 @@ void UDataRegistrySubsystem::FindCachedItemBP(const struct FDataRegistryId& Item
 
 	Parms.ItemId = std::move(ItemId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "FindCachedItemBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -252,12 +273,15 @@ void UDataRegistrySubsystem::FindCachedItemFromLookupBP(const struct FDataRegist
 	Parms.ItemId = std::move(ItemId);
 	Parms.ResolvedLookup = std::move(ResolvedLookup);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "FindCachedItemFromLookupBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResult != nullptr)
 		*OutResult = Parms.OutResult;
@@ -286,12 +310,15 @@ bool UDataRegistrySubsystem::GetCachedItemBP(const struct FDataRegistryId& ItemI
 	Parms.ItemId = std::move(ItemId);
 	Parms.OutItem = std::move(OutItem);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetCachedItemBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	OutItem = std::move(Parms.OutItem);
 
@@ -319,12 +346,15 @@ bool UDataRegistrySubsystem::GetCachedItemFromLookupBP(const struct FDataRegistr
 	Parms.ItemId = std::move(ItemId);
 	Parms.ResolvedLookup = std::move(ResolvedLookup);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetCachedItemFromLookupBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutItem != nullptr)
 		*OutItem = std::move(Parms.OutItem);
@@ -350,12 +380,15 @@ void UDataRegistrySubsystem::GetPossibleDataRegistryIdList(const struct FDataReg
 
 	Parms.RegistryType = std::move(RegistryType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "GetPossibleDataRegistryIdList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIdList != nullptr)
 		*OutIdList = std::move(Parms.OutIdList);
@@ -379,12 +412,15 @@ bool UDataRegistrySubsystem::IsValidDataRegistryId(const struct FDataRegistryId&
 
 	Parms.DataRegistryId = std::move(DataRegistryId);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "IsValidDataRegistryId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -407,12 +443,15 @@ bool UDataRegistrySubsystem::IsValidDataRegistryType(const struct FDataRegistryT
 
 	Parms.DataRegistryType = std::move(DataRegistryType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "IsValidDataRegistryType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -437,12 +476,15 @@ bool UDataRegistrySubsystem::NotEqual_DataRegistryId(const struct FDataRegistryI
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "NotEqual_DataRegistryId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -467,12 +509,15 @@ bool UDataRegistrySubsystem::NotEqual_DataRegistryType(const struct FDataRegistr
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataRegistrySubsystem", "NotEqual_DataRegistryType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

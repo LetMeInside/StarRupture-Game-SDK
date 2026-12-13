@@ -32,12 +32,15 @@ void ULensDistortionModelHandlerBase::SetDistortionState(const struct FLensDisto
 
 	Parms.InNewState = std::move(InNewState);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "SetDistortionState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -55,12 +58,15 @@ class UTextureRenderTarget2D* ULensDistortionModelHandlerBase::GetDistortionDisp
 
 	Params::LensDistortionModelHandlerBase_GetDistortionDisplacementMap Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "GetDistortionDisplacementMap"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -80,12 +86,15 @@ class UTextureRenderTarget2D* ULensDistortionModelHandlerBase::GetUndistortionDi
 
 	Params::LensDistortionModelHandlerBase_GetUndistortionDisplacementMap Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "GetUndistortionDisplacementMap"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -108,12 +117,15 @@ bool ULensDistortionModelHandlerBase::IsModelSupported(const TSubclassOf<class U
 
 	Parms.ModelToSupport = ModelToSupport;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensDistortionModelHandlerBase", "IsModelSupported"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -129,12 +141,15 @@ void UCalibrationPointComponent::RebuildVertices()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CalibrationPointComponent", "RebuildVertices");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "RebuildVertices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -152,12 +167,15 @@ void UCalibrationPointComponent::GetNamespacedPointNames(TArray<class FString>* 
 
 	Params::CalibrationPointComponent_GetNamespacedPointNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "GetNamespacedPointNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutNamespacedNames != nullptr)
 		*OutNamespacedNames = std::move(Parms.OutNamespacedNames);
@@ -182,12 +200,15 @@ bool UCalibrationPointComponent::GetWorldLocation(const class FString& InPointNa
 
 	Parms.InPointName = std::move(InPointName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "GetWorldLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutLocation != nullptr)
 		*OutLocation = std::move(Parms.OutLocation);
@@ -214,12 +235,15 @@ bool UCalibrationPointComponent::NamespacedSubpointName(const class FString& InS
 
 	Parms.InSubpointName = std::move(InSubpointName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CalibrationPointComponent", "NamespacedSubpointName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutNamespacedName != nullptr)
 		*OutNamespacedName = std::move(Parms.OutNamespacedName);
@@ -238,12 +262,15 @@ void ACameraCalibrationCheckerboard::Rebuild()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CameraCalibrationCheckerboard", "Rebuild");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationCheckerboard", "Rebuild"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -266,12 +293,15 @@ class ULensDistortionModelHandlerBase* UCameraCalibrationSubsystem::FindOrCreate
 	Parms.DistortionHandlerPicker = std::move(DistortionHandlerPicker);
 	Parms.LensModelClass = LensModelClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "FindOrCreateDistortionModelHandler"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	DistortionHandlerPicker = std::move(Parms.DistortionHandlerPicker);
 
@@ -296,12 +326,15 @@ TArray<class ULensDistortionModelHandlerBase*> UCameraCalibrationSubsystem::GetD
 
 	Parms.Component = Component;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetDistortionModelHandlers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -323,12 +356,15 @@ void UCameraCalibrationSubsystem::SetDefaultLensFile(class ULensFile* NewDefault
 
 	Parms.NewDefaultLensFile = NewDefaultLensFile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "SetDefaultLensFile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -350,12 +386,15 @@ void UCameraCalibrationSubsystem::UnregisterDistortionModelHandler(class UCineCa
 	Parms.Component = Component;
 	Parms.Handler = Handler;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "UnregisterDistortionModelHandler"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -378,12 +417,15 @@ class ULensDistortionModelHandlerBase* UCameraCalibrationSubsystem::FindDistorti
 	Parms.DistortionHandlerPicker = std::move(DistortionHandlerPicker);
 	Parms.bUpdatePicker = bUpdatePicker;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "FindDistortionModelHandler"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	DistortionHandlerPicker = std::move(Parms.DistortionHandlerPicker);
 
@@ -408,12 +450,15 @@ TSubclassOf<class UCameraCalibrationStep> UCameraCalibrationSubsystem::GetCamera
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraCalibrationStep"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -433,12 +478,15 @@ TArray<class FName> UCameraCalibrationSubsystem::GetCameraCalibrationSteps() con
 
 	Params::CameraCalibrationSubsystem_GetCameraCalibrationSteps Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraCalibrationSteps"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -461,12 +509,15 @@ TSubclassOf<class UCameraImageCenterAlgo> UCameraCalibrationSubsystem::GetCamera
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraImageCenterAlgo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -486,12 +537,15 @@ TArray<class FName> UCameraCalibrationSubsystem::GetCameraImageCenterAlgos() con
 
 	Params::CameraCalibrationSubsystem_GetCameraImageCenterAlgos Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraImageCenterAlgos"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -514,12 +568,15 @@ TSubclassOf<class UCameraNodalOffsetAlgo> UCameraCalibrationSubsystem::GetCamera
 
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraNodalOffsetAlgo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -539,12 +596,15 @@ TArray<class FName> UCameraCalibrationSubsystem::GetCameraNodalOffsetAlgos() con
 
 	Params::CameraCalibrationSubsystem_GetCameraNodalOffsetAlgos Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetCameraNodalOffsetAlgos"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -564,12 +624,15 @@ class ULensFile* UCameraCalibrationSubsystem::GetDefaultLensFile() const
 
 	Params::CameraCalibrationSubsystem_GetDefaultLensFile Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetDefaultLensFile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -592,12 +655,15 @@ class ULensFile* UCameraCalibrationSubsystem::GetLensFile(const struct FLensFile
 
 	Parms.Picker = std::move(Picker);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetLensFile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -620,12 +686,15 @@ class UMaterialInterface* UCameraCalibrationSubsystem::GetOverlayMaterial(const 
 
 	Parms.OverlayName = OverlayName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetOverlayMaterial"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -645,12 +714,15 @@ TArray<class FName> UCameraCalibrationSubsystem::GetOverlayMaterialNames() const
 
 	Params::CameraCalibrationSubsystem_GetOverlayMaterialNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetOverlayMaterialNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -673,12 +745,15 @@ TSubclassOf<class ULensModel> UCameraCalibrationSubsystem::GetRegisteredLensMode
 
 	Parms.ModelName = ModelName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CameraCalibrationSubsystem", "GetRegisteredLensModel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -706,12 +781,15 @@ void ULensFile::AddDistortionPoint(float NewFocus, float NewZoom, const struct F
 	Parms.NewPoint = std::move(NewPoint);
 	Parms.NewFocalLength = std::move(NewFocalLength);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddDistortionPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -735,12 +813,15 @@ void ULensFile::AddFocalLengthPoint(float NewFocus, float NewZoom, const struct 
 	Parms.NewZoom = NewZoom;
 	Parms.NewFocalLength = std::move(NewFocalLength);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddFocalLengthPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -764,12 +845,15 @@ void ULensFile::AddImageCenterPoint(float NewFocus, float NewZoom, const struct 
 	Parms.NewZoom = NewZoom;
 	Parms.NewPoint = std::move(NewPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddImageCenterPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -793,12 +877,15 @@ void ULensFile::AddNodalOffsetPoint(float NewFocus, float NewZoom, const struct 
 	Parms.NewZoom = NewZoom;
 	Parms.NewPoint = std::move(NewPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddNodalOffsetPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -822,12 +909,15 @@ void ULensFile::AddSTMapPoint(float NewFocus, float NewZoom, const struct FSTMap
 	Parms.NewZoom = NewZoom;
 	Parms.NewPoint = std::move(NewPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "AddSTMapPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -851,12 +941,15 @@ void ULensFile::ChangeFocusPoint(ELensDataCategory InDataCategory, float InExist
 	Parms.InExistingFocus = InExistingFocus;
 	Parms.InNewFocus = InNewFocus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "ChangeFocusPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -882,12 +975,15 @@ void ULensFile::ChangeZoomPoint(ELensDataCategory InDataCategory, float InFocus,
 	Parms.InExistingZoom = InExistingZoom;
 	Parms.InNewZoom = InNewZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "ChangeZoomPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -901,12 +997,15 @@ void ULensFile::ClearAll()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LensFile", "ClearAll");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "ClearAll"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -926,12 +1025,15 @@ void ULensFile::ClearData(ELensDataCategory InDataCategory)
 
 	Parms.InDataCategory = InDataCategory;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "ClearData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -956,12 +1058,15 @@ bool ULensFile::HasZoomPoint(ELensDataCategory InDataCategory, float InFocus, fl
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasZoomPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -989,12 +1094,15 @@ void ULensFile::MergeFocusPoint(ELensDataCategory InDataCategory, float InSrcFoc
 	Parms.InDestFocus = InDestFocus;
 	Parms.bReplaceExistingZoomPoints = bReplaceExistingZoomPoints;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "MergeFocusPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1016,12 +1124,15 @@ void ULensFile::RemoveFocusPoint(ELensDataCategory InDataCategory, float InFocus
 	Parms.InDataCategory = InDataCategory;
 	Parms.InFocus = InFocus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "RemoveFocusPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1045,12 +1156,15 @@ void ULensFile::RemoveZoomPoint(ELensDataCategory InDataCategory, float InFocus,
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "RemoveZoomPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1077,12 +1191,15 @@ bool ULensFile::EvaluateDistortionData(float InFocus, float InZoom, const struct
 	Parms.InFilmback = std::move(InFilmback);
 	Parms.InLensHandler = InLensHandler;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateDistortionData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1108,12 +1225,15 @@ bool ULensFile::EvaluateDistortionParameters(float InFocus, float InZoom, struct
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateDistortionParameters"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEvaluatedValue != nullptr)
 		*OutEvaluatedValue = std::move(Parms.OutEvaluatedValue);
@@ -1142,12 +1262,15 @@ bool ULensFile::EvaluateFocalLength(float InFocus, float InZoom, struct FFocalLe
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateFocalLength"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEvaluatedValue != nullptr)
 		*OutEvaluatedValue = std::move(Parms.OutEvaluatedValue);
@@ -1176,12 +1299,15 @@ bool ULensFile::EvaluateImageCenterParameters(float InFocus, float InZoom, struc
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateImageCenterParameters"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEvaluatedValue != nullptr)
 		*OutEvaluatedValue = std::move(Parms.OutEvaluatedValue);
@@ -1210,12 +1336,15 @@ bool ULensFile::EvaluateNodalPointOffset(float InFocus, float InZoom, struct FNo
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNodalPointOffset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutEvaluatedValue != nullptr)
 		*OutEvaluatedValue = std::move(Parms.OutEvaluatedValue);
@@ -1241,12 +1370,15 @@ float ULensFile::EvaluateNormalizedFocus(float InNormalizedValue) const
 
 	Parms.InNormalizedValue = InNormalizedValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNormalizedFocus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1269,12 +1401,15 @@ float ULensFile::EvaluateNormalizedIris(float InNormalizedValue) const
 
 	Parms.InNormalizedValue = InNormalizedValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "EvaluateNormalizedIris"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1300,12 +1435,15 @@ bool ULensFile::GetDistortionPoint(float InFocus, float InZoom, struct FDistorti
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetDistortionPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDistortionInfo != nullptr)
 		*OutDistortionInfo = std::move(Parms.OutDistortionInfo);
@@ -1328,12 +1466,15 @@ TArray<struct FDistortionPointInfo> ULensFile::GetDistortionPoints() const
 
 	Params::LensFile_GetDistortionPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetDistortionPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1359,12 +1500,15 @@ bool ULensFile::GetFocalLengthPoint(float InFocus, float InZoom, struct FFocalLe
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetFocalLengthPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFocalLengthInfo != nullptr)
 		*OutFocalLengthInfo = std::move(Parms.OutFocalLengthInfo);
@@ -1387,12 +1531,15 @@ TArray<struct FFocalLengthPointInfo> ULensFile::GetFocalLengthPoints() const
 
 	Params::LensFile_GetFocalLengthPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetFocalLengthPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1418,12 +1565,15 @@ bool ULensFile::GetImageCenterPoint(float InFocus, float InZoom, struct FImageCe
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetImageCenterPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutImageCenterInfo != nullptr)
 		*OutImageCenterInfo = std::move(Parms.OutImageCenterInfo);
@@ -1446,12 +1596,15 @@ TArray<struct FImageCenterPointInfo> ULensFile::GetImageCenterPoints() const
 
 	Params::LensFile_GetImageCenterPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetImageCenterPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1477,12 +1630,15 @@ bool ULensFile::GetNodalOffsetPoint(float InFocus, float InZoom, struct FNodalPo
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetNodalOffsetPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutNodalPointOffset != nullptr)
 		*OutNodalPointOffset = std::move(Parms.OutNodalPointOffset);
@@ -1505,12 +1661,15 @@ TArray<struct FNodalOffsetPointInfo> ULensFile::GetNodalOffsetPoints() const
 
 	Params::LensFile_GetNodalOffsetPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetNodalOffsetPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1536,12 +1695,15 @@ bool ULensFile::GetSTMapPoint(float InFocus, float InZoom, struct FSTMapInfo* Ou
 	Parms.InFocus = InFocus;
 	Parms.InZoom = InZoom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetSTMapPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSTMapInfo != nullptr)
 		*OutSTMapInfo = std::move(Parms.OutSTMapInfo);
@@ -1564,12 +1726,15 @@ TArray<struct FSTMapPointInfo> ULensFile::GetSTMapPoints() const
 
 	Params::LensFile_GetSTMapPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetSTMapPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1592,12 +1757,15 @@ int32 ULensFile::GetTotalPointNum(ELensDataCategory InDataCategory) const
 
 	Parms.InDataCategory = InDataCategory;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "GetTotalPointNum"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1617,12 +1785,15 @@ bool ULensFile::HasFocusEncoderMapping() const
 
 	Params::LensFile_HasFocusEncoderMapping Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasFocusEncoderMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1647,12 +1818,15 @@ bool ULensFile::HasFocusPoint(ELensDataCategory InDataCategory, float InFocus) c
 	Parms.InDataCategory = InDataCategory;
 	Parms.InFocus = InFocus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasFocusPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1672,12 +1846,15 @@ bool ULensFile::HasIrisEncoderMapping() const
 
 	Params::LensFile_HasIrisEncoderMapping Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasIrisEncoderMapping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1700,12 +1877,15 @@ bool ULensFile::HasSamples(ELensDataCategory InDataCategory) const
 
 	Parms.InDataCategory = InDataCategory;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LensFile", "HasSamples"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

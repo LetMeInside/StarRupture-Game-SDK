@@ -31,7 +31,10 @@ bool UBTDecorator_Fail_C::PerformConditionCheck(class AActor* OwnerActor)
 
 	Parms.OwnerActor = OwnerActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Fail_C", "PerformConditionCheck"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

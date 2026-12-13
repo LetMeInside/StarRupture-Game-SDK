@@ -30,12 +30,15 @@ class UTexture2D* UAnimToTextureDataAsset::BP_GetBonePositionTexture()
 
 	Params::AnimToTextureDataAsset_BP_GetBonePositionTexture Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBonePositionTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -55,12 +58,15 @@ class UTexture2D* UAnimToTextureDataAsset::BP_GetBoneRotationTexture()
 
 	Params::AnimToTextureDataAsset_BP_GetBoneRotationTexture Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBoneRotationTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -80,12 +86,15 @@ class UTexture2D* UAnimToTextureDataAsset::BP_GetBoneWeightTexture()
 
 	Params::AnimToTextureDataAsset_BP_GetBoneWeightTexture Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetBoneWeightTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -105,12 +114,15 @@ class USkeletalMesh* UAnimToTextureDataAsset::BP_GetSkeletalMesh()
 
 	Params::AnimToTextureDataAsset_BP_GetSkeletalMesh Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetSkeletalMesh"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -130,12 +142,15 @@ class UStaticMesh* UAnimToTextureDataAsset::BP_GetStaticMesh()
 
 	Params::AnimToTextureDataAsset_BP_GetStaticMesh Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "BP_GetStaticMesh"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -158,12 +173,15 @@ int32 UAnimToTextureDataAsset::GetIndexFromAnimSequence(const class UAnimSequenc
 
 	Parms.Sequence = Sequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "GetIndexFromAnimSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -179,12 +197,15 @@ void UAnimToTextureDataAsset::ResetInfo()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AnimToTextureDataAsset", "ResetInfo");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureDataAsset", "ResetInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -211,12 +232,15 @@ bool UAnimToTextureInstancePlaybackLibrary::BatchUpdateInstancesAutoPlayData(cla
 	Parms.Transforms = std::move(Transforms);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "BatchUpdateInstancesAutoPlayData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -245,12 +269,15 @@ bool UAnimToTextureInstancePlaybackLibrary::BatchUpdateInstancesFrameData(class 
 	Parms.Transforms = std::move(Transforms);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "BatchUpdateInstancesFrameData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -280,12 +307,15 @@ bool UAnimToTextureInstancePlaybackLibrary::GetAutoPlayDataFromDataAsset(const c
 	Parms.TimeOffset = TimeOffset;
 	Parms.Playrate = Playrate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetAutoPlayDataFromDataAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AutoPlayData != nullptr)
 		*AutoPlayData = std::move(Parms.AutoPlayData);
@@ -321,12 +351,15 @@ float UAnimToTextureInstancePlaybackLibrary::GetFrame(float Time, float StartFra
 	Parms.Playrate = Playrate;
 	Parms.SampleRate = SampleRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -358,12 +391,15 @@ bool UAnimToTextureInstancePlaybackLibrary::GetFrameDataFromDataAsset(const clas
 	Parms.TimeOffset = TimeOffset;
 	Parms.Playrate = Playrate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "GetFrameDataFromDataAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AutoPlayData != nullptr)
 		*AutoPlayData = std::move(Parms.AutoPlayData);
@@ -393,12 +429,15 @@ bool UAnimToTextureInstancePlaybackLibrary::SetupInstancedMeshComponent(class UI
 	Parms.NumInstances = NumInstances;
 	Parms.bAutoPlay = bAutoPlay;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "SetupInstancedMeshComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -427,12 +466,15 @@ bool UAnimToTextureInstancePlaybackLibrary::UpdateInstanceAutoPlayData(class UIn
 	Parms.AutoPlayData = std::move(AutoPlayData);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "UpdateInstanceAutoPlayData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -461,12 +503,15 @@ bool UAnimToTextureInstancePlaybackLibrary::UpdateInstanceFrameData(class UInsta
 	Parms.FrameData = std::move(FrameData);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimToTextureInstancePlaybackLibrary", "UpdateInstanceFrameData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

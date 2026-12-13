@@ -24,7 +24,10 @@ void UWBP_QuickUseMenu_C::OnMenuOpened()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMenuOpened", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "OnMenuOpened"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UWBP_QuickUseMenu_C::OnCurrentEntryIndexChange(int32 Index_OnCurrentEntryIn
 	Parms.NumberOfEntries_OnCurrentEntryIndexChange = NumberOfEntries_OnCurrentEntryIndexChange;
 	Parms.bActive_OnCurrentEntryIndexChange = bActive_OnCurrentEntryIndexChange;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "OnCurrentEntryIndexChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +70,10 @@ void UWBP_QuickUseMenu_C::ExecuteUbergraph_WBP_QuickUseMenu(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_QuickUseMenu_C", "ExecuteUbergraph_WBP_QuickUseMenu"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

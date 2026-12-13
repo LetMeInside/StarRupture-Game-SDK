@@ -36,12 +36,15 @@ void UGeometryCollectionBlueprintLibrary::SetCustomInstanceDataByIndex(class UGe
 	Parms.CustomDataIndex = CustomDataIndex;
 	Parms.CustomDataValue = CustomDataValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetCustomInstanceDataByIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -65,12 +68,15 @@ void UGeometryCollectionBlueprintLibrary::SetCustomInstanceDataByName(class UGeo
 	Parms.CustomDataName = CustomDataName;
 	Parms.CustomDataValue = CustomDataValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetCustomInstanceDataByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -94,12 +100,15 @@ void UGeometryCollectionBlueprintLibrary::SetISMPoolCustomInstanceData(class UGe
 	Parms.CustomDataIndex = CustomDataIndex;
 	Parms.CustomDataValue = CustomDataValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionBlueprintLibrary", "SetISMPoolCustomInstanceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -121,12 +130,15 @@ void UGeometryCollectionISMPoolSubSystem::OnActorEndPlay(class AActor* InSource,
 	Parms.InSource = InSource;
 	Parms.Reason = Reason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionISMPoolSubSystem", "OnActorEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -146,12 +158,15 @@ void UChaosDestructionListener::AddChaosSolverActor(class AChaosSolverActor* Cha
 
 	Parms.ChaosSolverActor = ChaosSolverActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "AddChaosSolverActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -171,12 +186,15 @@ void UChaosDestructionListener::AddGeometryCollectionActor(class AGeometryCollec
 
 	Parms.GeometryCollectionActor = GeometryCollectionActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "AddGeometryCollectionActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -196,12 +214,15 @@ void UChaosDestructionListener::RemoveChaosSolverActor(class AChaosSolverActor* 
 
 	Parms.ChaosSolverActor = ChaosSolverActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "RemoveChaosSolverActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -221,12 +242,15 @@ void UChaosDestructionListener::RemoveGeometryCollectionActor(class AGeometryCol
 
 	Parms.GeometryCollectionActor = GeometryCollectionActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "RemoveGeometryCollectionActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -246,12 +270,15 @@ void UChaosDestructionListener::SetBreakingEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetBreakingEventEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -271,12 +298,15 @@ void UChaosDestructionListener::SetBreakingEventRequestSettings(const struct FCh
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetBreakingEventRequestSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -296,12 +326,15 @@ void UChaosDestructionListener::SetCollisionEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetCollisionEventEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -321,12 +354,15 @@ void UChaosDestructionListener::SetCollisionEventRequestSettings(const struct FC
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetCollisionEventRequestSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -346,12 +382,15 @@ void UChaosDestructionListener::SetRemovalEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetRemovalEventEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -371,12 +410,15 @@ void UChaosDestructionListener::SetRemovalEventRequestSettings(const struct FCha
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetRemovalEventRequestSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -396,12 +438,15 @@ void UChaosDestructionListener::SetTrailingEventEnabled(bool bIsEnabled)
 
 	Parms.bIsEnabled = bIsEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetTrailingEventEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -421,12 +466,15 @@ void UChaosDestructionListener::SetTrailingEventRequestSettings(const struct FCh
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SetTrailingEventRequestSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -448,12 +496,15 @@ void UChaosDestructionListener::SortBreakingEvents(TArray<struct FChaosBreakingE
 	Parms.BreakingEvents = std::move(BreakingEvents);
 	Parms.SortMethod = SortMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortBreakingEvents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	BreakingEvents = std::move(Parms.BreakingEvents);
 }
@@ -477,12 +528,15 @@ void UChaosDestructionListener::SortCollisionEvents(TArray<struct FChaosCollisio
 	Parms.CollisionEvents = std::move(CollisionEvents);
 	Parms.SortMethod = SortMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortCollisionEvents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	CollisionEvents = std::move(Parms.CollisionEvents);
 }
@@ -506,12 +560,15 @@ void UChaosDestructionListener::SortRemovalEvents(TArray<struct FChaosRemovalEve
 	Parms.RemovalEvents = std::move(RemovalEvents);
 	Parms.SortMethod = SortMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortRemovalEvents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	RemovalEvents = std::move(Parms.RemovalEvents);
 }
@@ -535,12 +592,15 @@ void UChaosDestructionListener::SortTrailingEvents(TArray<struct FChaosTrailingE
 	Parms.TrailingEvents = std::move(TrailingEvents);
 	Parms.SortMethod = SortMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "SortTrailingEvents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	TrailingEvents = std::move(Parms.TrailingEvents);
 }
@@ -560,12 +620,15 @@ bool UChaosDestructionListener::IsEventListening() const
 
 	Params::ChaosDestructionListener_IsEventListening Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosDestructionListener", "IsEventListening"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -591,12 +654,15 @@ bool AGeometryCollectionActor::RaycastSingle(const struct FVector& Start, const 
 	Parms.Start = std::move(Start);
 	Parms.End = std::move(End);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionActor", "RaycastSingle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutHit != nullptr)
 		*OutHit = std::move(Parms.OutHit);
@@ -623,12 +689,15 @@ void UGeometryCollectionComponent::ApplyAngularVelocity(int32 ItemIndex, const s
 	Parms.ItemIndex = ItemIndex;
 	Parms.AngularVelocity = std::move(AngularVelocity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyAngularVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -642,12 +711,15 @@ void UGeometryCollectionComponent::ApplyAssetDefaults()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "ApplyAssetDefaults");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyAssetDefaults"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -669,12 +741,15 @@ void UGeometryCollectionComponent::ApplyBreakingAngularVelocity(int32 ItemIndex,
 	Parms.ItemIndex = ItemIndex;
 	Parms.AngularVelocity = std::move(AngularVelocity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyBreakingAngularVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -696,12 +771,15 @@ void UGeometryCollectionComponent::ApplyBreakingLinearVelocity(int32 ItemIndex, 
 	Parms.ItemIndex = ItemIndex;
 	Parms.LinearVelocity = std::move(LinearVelocity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyBreakingLinearVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -731,12 +809,15 @@ void UGeometryCollectionComponent::ApplyExternalStrain(int32 ItemIndex, const st
 	Parms.PropagationFactor = PropagationFactor;
 	Parms.Strain = Strain;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyExternalStrain"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -766,12 +847,15 @@ void UGeometryCollectionComponent::ApplyInternalStrain(int32 ItemIndex, const st
 	Parms.PropagationFactor = PropagationFactor;
 	Parms.Strain = Strain;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyInternalStrain"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -793,12 +877,15 @@ void UGeometryCollectionComponent::ApplyKinematicField(float Radius, const struc
 	Parms.Radius = Radius;
 	Parms.Position = std::move(Position);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyKinematicField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -820,12 +907,15 @@ void UGeometryCollectionComponent::ApplyLinearVelocity(int32 ItemIndex, const st
 	Parms.ItemIndex = ItemIndex;
 	Parms.LinearVelocity = std::move(LinearVelocity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyLinearVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -851,12 +941,15 @@ void UGeometryCollectionComponent::ApplyPhysicsField(bool Enabled, EGeometryColl
 	Parms.MetaData = MetaData;
 	Parms.Field = Field;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ApplyPhysicsField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -870,12 +963,15 @@ void UGeometryCollectionComponent::CrumbleActiveClusters()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "CrumbleActiveClusters");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "CrumbleActiveClusters"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -895,12 +991,15 @@ void UGeometryCollectionComponent::CrumbleCluster(int32 ItemIndex)
 
 	Parms.ItemIndex = ItemIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "CrumbleCluster"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -920,12 +1019,15 @@ void UGeometryCollectionComponent::EnableRootProxyForCustomRenderer(bool bEnable
 
 	Parms.bEnable = bEnable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "EnableRootProxyForCustomRenderer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -945,12 +1047,15 @@ void UGeometryCollectionComponent::ForceBrokenForCustomRenderer(bool bForceBroke
 
 	Parms.bForceBroken = bForceBroken;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ForceBrokenForCustomRenderer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -968,12 +1073,15 @@ class FString UGeometryCollectionComponent::GetDebugInfo()
 
 	Params::GeometryCollectionComponent_GetDebugInfo Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetDebugInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -996,12 +1104,15 @@ int32 UGeometryCollectionComponent::GetInitialLevel(int32 ItemIndex)
 
 	Parms.ItemIndex = ItemIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetInitialLevel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1025,12 +1136,15 @@ void UGeometryCollectionComponent::GetMassAndExtents(int32 ItemIndex, float* Out
 
 	Parms.ItemIndex = ItemIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetMassAndExtents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMass != nullptr)
 		*OutMass = Parms.OutMass;
@@ -1050,12 +1164,15 @@ void UGeometryCollectionComponent::OnRep_RepData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "OnRep_RepData");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1069,12 +1186,15 @@ void UGeometryCollectionComponent::OnRep_RepDynamicData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "OnRep_RepDynamicData");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepDynamicData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1088,12 +1208,15 @@ void UGeometryCollectionComponent::OnRep_RepStateData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "OnRep_RepStateData");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "OnRep_RepStateData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1111,7 +1234,10 @@ void UGeometryCollectionComponent::ReceivePhysicsCollision(const struct FChaosPh
 
 	Parms.CollisionInfo = std::move(CollisionInfo);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "ReceivePhysicsCollision"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1125,12 +1251,15 @@ void UGeometryCollectionComponent::RemoveAllAnchors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GeometryCollectionComponent", "RemoveAllAnchors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "RemoveAllAnchors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1150,12 +1279,15 @@ void UGeometryCollectionComponent::SetAbandonedParticleCollisionProfileName(clas
 
 	Parms.CollisionProfile = CollisionProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAbandonedParticleCollisionProfileName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1179,12 +1311,15 @@ void UGeometryCollectionComponent::SetAnchoredByBox(const struct FBox& WorldSpac
 	Parms.bAnchored = bAnchored;
 	Parms.MaxLevel = MaxLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByBox"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1206,12 +1341,15 @@ void UGeometryCollectionComponent::SetAnchoredByIndex(int32 Index_0, bool bAncho
 	Parms.Index_0 = Index_0;
 	Parms.bAnchored = bAnchored;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1237,12 +1375,15 @@ void UGeometryCollectionComponent::SetAnchoredByTransformedBox(const struct FBox
 	Parms.bAnchored = bAnchored;
 	Parms.MaxLevel = MaxLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetAnchoredByTransformedBox"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1262,12 +1403,15 @@ void UGeometryCollectionComponent::SetDamageModel(EDamageModelTypeEnum InDamageM
 
 	Parms.InDamageModel = InDamageModel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamageModel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1287,12 +1431,15 @@ void UGeometryCollectionComponent::SetDamagePropagationData(const struct FGeomet
 
 	Parms.InDamagePropagationData = std::move(InDamagePropagationData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamagePropagationData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1312,12 +1459,15 @@ void UGeometryCollectionComponent::SetDamageThreshold(const TArray<float>& InDam
 
 	Parms.InDamageThreshold = std::move(InDamageThreshold);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDamageThreshold"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1337,12 +1487,15 @@ void UGeometryCollectionComponent::SetDensityFromPhysicsMaterial(bool bInDensity
 
 	Parms.bInDensityFromPhysicsMaterial = bInDensityFromPhysicsMaterial;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetDensityFromPhysicsMaterial"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1362,12 +1515,15 @@ void UGeometryCollectionComponent::SetEnableDamageFromCollision(bool bValue)
 
 	Parms.bValue = bValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetEnableDamageFromCollision"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1387,12 +1543,15 @@ void UGeometryCollectionComponent::SetGravityGroupIndex(int32 InGravityGroupInde
 
 	Parms.InGravityGroupIndex = InGravityGroupIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetGravityGroupIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1414,12 +1573,15 @@ void UGeometryCollectionComponent::SetLocalRestTransforms(const TArray<struct FT
 	Parms.Transforms = std::move(Transforms);
 	Parms.bOnlyLeaves = bOnlyLeaves;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetLocalRestTransforms"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1439,12 +1601,15 @@ void UGeometryCollectionComponent::SetNotifyBreaks(bool bNewNotifyBreaks)
 
 	Parms.bNewNotifyBreaks = bNewNotifyBreaks;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyBreaks"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1466,12 +1631,15 @@ void UGeometryCollectionComponent::SetNotifyCrumblings(bool bNewNotifyCrumblings
 	Parms.bNewNotifyCrumblings = bNewNotifyCrumblings;
 	Parms.bNewCrumblingEventIncludesChildren = bNewCrumblingEventIncludesChildren;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyCrumblings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1491,12 +1659,15 @@ void UGeometryCollectionComponent::SetNotifyGlobalBreaks(bool bNewNotifyGlobalBr
 
 	Parms.bNewNotifyGlobalBreaks = bNewNotifyGlobalBreaks;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalBreaks"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1516,12 +1687,15 @@ void UGeometryCollectionComponent::SetNotifyGlobalCollision(bool bNewNotifyGloba
 
 	Parms.bNewNotifyGlobalCollisions = bNewNotifyGlobalCollisions;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalCollision"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1543,12 +1717,15 @@ void UGeometryCollectionComponent::SetNotifyGlobalCrumblings(bool bNewNotifyGlob
 	Parms.bNewNotifyGlobalCrumblings = bNewNotifyGlobalCrumblings;
 	Parms.bGlobalNewCrumblingEventIncludesChildren = bGlobalNewCrumblingEventIncludesChildren;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalCrumblings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1568,12 +1745,15 @@ void UGeometryCollectionComponent::SetNotifyGlobalRemovals(bool bNewNotifyGlobal
 
 	Parms.bNewNotifyGlobalRemovals = bNewNotifyGlobalRemovals;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyGlobalRemovals"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1593,12 +1773,15 @@ void UGeometryCollectionComponent::SetNotifyRemovals(bool bNewNotifyRemovals)
 
 	Parms.bNewNotifyRemovals = bNewNotifyRemovals;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetNotifyRemovals"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1618,12 +1801,15 @@ void UGeometryCollectionComponent::SetOneWayInteractionLevel(int32 InOneWayInter
 
 	Parms.InOneWayInteractionLevel = InOneWayInteractionLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetOneWayInteractionLevel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1643,12 +1829,15 @@ void UGeometryCollectionComponent::SetPerLevelCollisionProfileNames(const TArray
 
 	Parms.ProfileNames = std::move(ProfileNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetPerLevelCollisionProfileNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1670,12 +1859,15 @@ void UGeometryCollectionComponent::SetPerParticleCollisionProfileName(const TArr
 	Parms.BoneIds = std::move(BoneIds);
 	Parms.ProfileName = ProfileName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetPerParticleCollisionProfileName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1697,12 +1889,15 @@ void UGeometryCollectionComponent::SetRestCollection(const class UGeometryCollec
 	Parms.RestCollectionIn = RestCollectionIn;
 	Parms.bApplyAssetDefaults = bApplyAssetDefaults;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetRestCollection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1724,12 +1919,15 @@ void UGeometryCollectionComponent::SetRootProxyComponentSpaceTransform(int32 Ind
 	Parms.Index_0 = Index_0;
 	Parms.RootProxyTransform = std::move(RootProxyTransform);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetRootProxyComponentSpaceTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1749,12 +1947,15 @@ void UGeometryCollectionComponent::SetSolverActor(class AChaosSolverActor* InSol
 
 	Parms.InSolverActor = InSolverActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetSolverActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1774,12 +1975,15 @@ void UGeometryCollectionComponent::SetUseMaterialDamageModifiers(bool bInUseMate
 
 	Parms.bInUseMaterialDamageModifiers = bInUseMaterialDamageModifiers;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetUseMaterialDamageModifiers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1799,12 +2003,15 @@ void UGeometryCollectionComponent::SetUseStaticMeshCollisionForTraces(bool bInUs
 
 	Parms.bInUseStaticMeshCollisionForTraces = bInUseStaticMeshCollisionForTraces;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "SetUseStaticMeshCollisionForTraces"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1822,12 +2029,15 @@ TArray<float> UGeometryCollectionComponent::GetDamageThreshold() const
 
 	Params::GeometryCollectionComponent_GetDamageThreshold Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetDamageThreshold"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1847,12 +2057,15 @@ TArray<struct FTransform> UGeometryCollectionComponent::GetInitialLocalRestTrans
 
 	Params::GeometryCollectionComponent_GetInitialLocalRestTransforms Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetInitialLocalRestTransforms"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1872,12 +2085,15 @@ struct FBox UGeometryCollectionComponent::GetLocalBounds() const
 
 	Params::GeometryCollectionComponent_GetLocalBounds Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetLocalBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1900,12 +2116,15 @@ TArray<struct FTransform> UGeometryCollectionComponent::GetLocalRestTransforms(b
 
 	Parms.bInitialTransforms = bInitialTransforms;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetLocalRestTransforms"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1925,12 +2144,15 @@ struct FTransform UGeometryCollectionComponent::GetRootCurrentTransform() const
 
 	Params::GeometryCollectionComponent_GetRootCurrentTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootCurrentTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1950,12 +2172,15 @@ int32 UGeometryCollectionComponent::GetRootIndex() const
 
 	Params::GeometryCollectionComponent_GetRootIndex Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1975,12 +2200,15 @@ struct FTransform UGeometryCollectionComponent::GetRootInitialTransform() const
 
 	Params::GeometryCollectionComponent_GetRootInitialTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetRootInitialTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2000,12 +2228,15 @@ class AChaosSolverActor* UGeometryCollectionComponent::GetSolverActor() const
 
 	Params::GeometryCollectionComponent_GetSolverActor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetSolverActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2025,12 +2256,15 @@ bool UGeometryCollectionComponent::GetUseStaticMeshCollisionForTraces() const
 
 	Params::GeometryCollectionComponent_GetUseStaticMeshCollisionForTraces Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "GetUseStaticMeshCollisionForTraces"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2050,12 +2284,15 @@ bool UGeometryCollectionComponent::IsRootBroken() const
 
 	Params::GeometryCollectionComponent_IsRootBroken Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollectionComponent", "IsRootBroken"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2077,12 +2314,15 @@ void UGeometryCollection::SetConvertVertexColorsToSRGB(bool bValue)
 
 	Parms.bValue = bValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetConvertVertexColorsToSRGB"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2102,12 +2342,15 @@ void UGeometryCollection::SetDataflowAsset(class UDataflow* InDataflowAsset)
 
 	Parms.InDataflowAsset = InDataflowAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetDataflowAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2127,12 +2370,15 @@ void UGeometryCollection::SetEnableNanite(bool bValue)
 
 	Parms.bValue = bValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "SetEnableNanite"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2150,12 +2396,15 @@ class UDataflow* UGeometryCollection::GetDataflowAsset() const
 
 	Params::GeometryCollection_GetDataflowAsset Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GeometryCollection", "GetDataflowAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2170,18 +2419,21 @@ class UDataflow* UGeometryCollection::GetDataflowAsset() const
 bool UGeometryCollection::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"AddAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_AddAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "AddAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2196,18 +2448,21 @@ bool UGeometryCollection::AddAssetUserDataOfClass(TSubclassOf<class UAssetUserDa
 class UAssetUserData* UGeometryCollection::GetAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"GetAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_GetAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "GetAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2222,18 +2477,21 @@ class UAssetUserData* UGeometryCollection::GetAssetUserDataOfClass(TSubclassOf<c
 bool UGeometryCollection::HasAssetUserDataOfClass(TSubclassOf<class UAssetUserData> InUserDataClass)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasAssetUserDataOfClass", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IInterface_AssetUserData::StaticClass(), GetStaticName(L"HasAssetUserDataOfClass", FnName));
 
 	Params::Interface_AssetUserData_HasAssetUserDataOfClass Parms{};
 
 	Parms.InUserDataClass = InUserDataClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Interface_AssetUserData", "HasAssetUserDataOfClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

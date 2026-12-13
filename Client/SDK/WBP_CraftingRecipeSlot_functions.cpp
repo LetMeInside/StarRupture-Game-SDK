@@ -24,7 +24,10 @@ void UWBP_CraftingRecipeSlot_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_CraftingRecipeSlot_C::ExecuteUbergraph_WBP_CraftingRecipeSlot(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "ExecuteUbergraph_WBP_CraftingRecipeSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UWBP_CraftingRecipeSlot_C::SetFillAlignment()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFillAlignment", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "SetFillAlignment"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -66,7 +75,10 @@ void UWBP_CraftingRecipeSlot_C::SetRecipeLocked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRecipeLocked", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "SetRecipeLocked"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void UWBP_CraftingRecipeSlot_C::ShowChooseText(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "ShowChooseText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void UWBP_CraftingRecipeSlot_C::ShowHighlight(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "ShowHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void UWBP_CraftingRecipeSlot_C::ShowItemNameInIcon(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +159,10 @@ void UWBP_CraftingRecipeSlot_C::ShowSelection(bool bSelected)
 
 	Parms.bSelected = bSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CraftingRecipeSlot_C", "ShowSelection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

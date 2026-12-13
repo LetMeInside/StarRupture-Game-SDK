@@ -30,7 +30,10 @@ void UWBP_DropDownButton_C::BndEvt__WBP_ActionButton_InputActionWidget_K2Node_Co
 
 	Parms.bUsingGamepad = bUsingGamepad;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "BndEvt__WBP_ActionButton_InputActionWidget_K2Node_ComponentBoundEvent_2_OnInputMethodChanged__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_DropDownButton_C::BndEvt__WBP_ActionButton_OverlayButton_K2Node_Compon
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UWBP_DropDownButton_C::BndEvt__WBP_ActionButton_OverlayButton_K2Node_Compon
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "BndEvt__WBP_ActionButton_OverlayButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -66,7 +75,10 @@ void UWBP_DropDownButton_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void UWBP_DropDownButton_C::ExecuteUbergraph_WBP_DropDownButton(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "ExecuteUbergraph_WBP_DropDownButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +115,10 @@ void UWBP_DropDownButton_C::GetHeightSize(double* Height)
 
 	Params::WBP_DropDownButton_C_GetHeightSize Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "GetHeightSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Height != nullptr)
 		*Height = Parms.Height;
@@ -121,7 +139,10 @@ void UWBP_DropDownButton_C::PreConstruct(bool IsDesignTime)
 
 	Parms.IsDesignTime = IsDesignTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "PreConstruct"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -139,7 +160,10 @@ void UWBP_DropDownButton_C::SetAlignment(EHorizontalAlignment Alignment)
 
 	Parms.Alignment = Alignment;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetAlignment"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -157,7 +181,10 @@ void UWBP_DropDownButton_C::SetButtonEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetButtonEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -175,7 +202,10 @@ void UWBP_DropDownButton_C::SetColors(const class UCrCommonUIColorsDevSettings* 
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -193,7 +223,10 @@ void UWBP_DropDownButton_C::SetDefault(bool bInDefault)
 
 	Parms.bInDefault = bInDefault;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetDefault"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -213,7 +246,10 @@ void UWBP_DropDownButton_C::SetFontSize(int32 FontSize, bool BoldFont)
 	Parms.FontSize = FontSize;
 	Parms.BoldFont = BoldFont;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetFontSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -233,7 +269,10 @@ void UWBP_DropDownButton_C::SetSize(int32 Width, int32 Height)
 	Parms.Width = Width;
 	Parms.Height = Height;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -251,7 +290,10 @@ void UWBP_DropDownButton_C::SetText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -269,7 +311,10 @@ void UWBP_DropDownButton_C::SetTextMaxWidth(int32 Size)
 
 	Parms.Size = Size;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetTextMaxWidth"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -293,7 +338,10 @@ void UWBP_DropDownButton_C::SetTextStyle(int32 FontSize, bool ToUpper, bool Blac
 	Parms.BlackFont = BlackFont;
 	Parms.FontColor = std::move(FontColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DropDownButton_C", "SetTextStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

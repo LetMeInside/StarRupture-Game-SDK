@@ -40,12 +40,15 @@ void UMassComponentHitSubsystem::OnHitCallback(class UPrimitiveComponent* HitCom
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassComponentHitSubsystem", "OnHitCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -74,12 +77,15 @@ struct FMassLookAtRequestHandle UMassLookAtSubsystem::CreateLookAtActorRequest(c
 	Parms.InterpolationSpeed = InterpolationSpeed;
 	Parms.CustomInterpolationSpeed = CustomInterpolationSpeed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "CreateLookAtActorRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -110,12 +116,15 @@ struct FMassLookAtRequestHandle UMassLookAtSubsystem::CreateLookAtPositionReques
 	Parms.InterpolationSpeed = InterpolationSpeed;
 	Parms.CustomInterpolationSpeed = CustomInterpolationSpeed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "CreateLookAtPositionRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -137,12 +146,15 @@ void UMassLookAtSubsystem::DeleteRequest(const struct FMassLookAtRequestHandle& 
 
 	Parms.RequestHandle = std::move(RequestHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassLookAtSubsystem", "DeleteRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

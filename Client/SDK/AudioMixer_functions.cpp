@@ -33,12 +33,15 @@ TSet<class USoundModulatorBase*> USynthComponent::GetModulators(const EModulatio
 
 	Parms.Destination = Destination;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "GetModulators"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -62,12 +65,15 @@ void USynthComponent::SetAudioBusSendPostEffect(class UAudioBus* AudioBus, float
 	Parms.AudioBus = AudioBus;
 	Parms.AudioBusSendLevel = AudioBusSendLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetAudioBusSendPostEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -89,12 +95,15 @@ void USynthComponent::SetAudioBusSendPreEffect(class UAudioBus* AudioBus, float 
 	Parms.AudioBus = AudioBus;
 	Parms.AudioBusSendLevel = AudioBusSendLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetAudioBusSendPreEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -114,12 +123,15 @@ void USynthComponent::SetLowPassFilterEnabled(bool InLowPassFilterEnabled)
 
 	Parms.InLowPassFilterEnabled = InLowPassFilterEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetLowPassFilterEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -139,12 +151,15 @@ void USynthComponent::SetLowPassFilterFrequency(float InLowPassFilterFrequency)
 
 	Parms.InLowPassFilterFrequency = InLowPassFilterFrequency;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetLowPassFilterFrequency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -168,12 +183,15 @@ void USynthComponent::SetModulationRouting(const TSet<class USoundModulatorBase*
 	Parms.Destination = Destination;
 	Parms.RoutingMethod = RoutingMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetModulationRouting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -193,12 +211,15 @@ void USynthComponent::SetOutputToBusOnly(bool bInOutputToBusOnly)
 
 	Parms.bInOutputToBusOnly = bInOutputToBusOnly;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetOutputToBusOnly"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -220,12 +241,15 @@ void USynthComponent::SetSourceBusSendPostEffect(class USoundSourceBus* SoundSou
 	Parms.SoundSourceBus = SoundSourceBus;
 	Parms.SourceBusSendLevel = SourceBusSendLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSourceBusSendPostEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -247,12 +271,15 @@ void USynthComponent::SetSourceBusSendPreEffect(class USoundSourceBus* SoundSour
 	Parms.SoundSourceBus = SoundSourceBus;
 	Parms.SourceBusSendLevel = SourceBusSendLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSourceBusSendPreEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -274,12 +301,15 @@ void USynthComponent::SetSubmixSend(class USoundSubmixBase* Submix, float SendLe
 	Parms.Submix = Submix;
 	Parms.SendLevel = SendLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetSubmixSend"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -299,12 +329,15 @@ void USynthComponent::SetVolumeMultiplier(float VolumeMultiplier)
 
 	Parms.VolumeMultiplier = VolumeMultiplier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "SetVolumeMultiplier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -318,12 +351,15 @@ void USynthComponent::Start()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SynthComponent", "Start");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "Start"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -337,12 +373,15 @@ void USynthComponent::Stop()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SynthComponent", "Stop");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "Stop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -366,12 +405,15 @@ void USynthComponent::AdjustVolume(float AdjustVolumeDuration, float AdjustVolum
 	Parms.AdjustVolumeLevel = AdjustVolumeLevel;
 	Parms.FadeCurve = FadeCurve;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "AdjustVolume"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -397,12 +439,15 @@ void USynthComponent::FadeIn(float FadeInDuration, float FadeVolumeLevel, float 
 	Parms.StartTime = StartTime;
 	Parms.FadeCurve = FadeCurve;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "FadeIn"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -426,12 +471,15 @@ void USynthComponent::FadeOut(float FadeOutDuration, float FadeVolumeLevel, cons
 	Parms.FadeVolumeLevel = FadeVolumeLevel;
 	Parms.FadeCurve = FadeCurve;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "FadeOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -449,12 +497,15 @@ bool USynthComponent::IsPlaying() const
 
 	Params::SynthComponent_IsPlaying Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SynthComponent", "IsPlaying"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -470,12 +521,15 @@ void USubmixEffectDynamicsProcessorPreset::ResetKey()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SubmixEffectDynamicsProcessorPreset", "ResetKey");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "ResetKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -495,12 +549,15 @@ void USubmixEffectDynamicsProcessorPreset::SetAudioBus(class UAudioBus* AudioBus
 
 	Parms.AudioBus = AudioBus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetAudioBus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -520,12 +577,15 @@ void USubmixEffectDynamicsProcessorPreset::SetExternalSubmix(class USoundSubmix*
 
 	Parms.Submix = Submix;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetExternalSubmix"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -545,12 +605,15 @@ void USubmixEffectDynamicsProcessorPreset::SetSettings(const struct FSubmixEffec
 
 	Parms.Settings_0 = std::move(Settings_0);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectDynamicsProcessorPreset", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -570,12 +633,15 @@ void UScrubbedSound::SetGrainDurationRange(const struct FVector2D& InGrainDurati
 
 	Parms.InGrainDurationRangeSeconds = std::move(InGrainDurationRangeSeconds);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetGrainDurationRange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -595,12 +661,15 @@ void UScrubbedSound::SetIsScrubbing(bool bInIsScrubbing)
 
 	Parms.bInIsScrubbing = bInIsScrubbing;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetIsScrubbing"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -620,12 +689,15 @@ void UScrubbedSound::SetIsScrubbingWhileStationary(bool bInScrubWhileStationary)
 
 	Parms.bInScrubWhileStationary = bInScrubWhileStationary;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetIsScrubbingWhileStationary"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -645,12 +717,15 @@ void UScrubbedSound::SetPlayheadTime(float InPlayheadTimeSeconds)
 
 	Parms.InPlayheadTimeSeconds = InPlayheadTimeSeconds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetPlayheadTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -670,12 +745,15 @@ void UScrubbedSound::SetSoundWave(class USoundWave* InSoundWave)
 
 	Parms.InSoundWave = InSoundWave;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "SetSoundWave"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -693,12 +771,15 @@ float UScrubbedSound::GetPlayheadTime() const
 
 	Params::ScrubbedSound_GetPlayheadTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ScrubbedSound", "GetPlayheadTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -720,12 +801,15 @@ void USubmixEffectSubmixEQPreset::SetSettings(const struct FSubmixEffectSubmixEQ
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectSubmixEQPreset", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -747,12 +831,15 @@ void UAudioMixerBlueprintLibrary::AddMasterSubmixEffect(const class UObject* Wor
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddMasterSubmixEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -776,12 +863,15 @@ void UAudioMixerBlueprintLibrary::AddSourceEffectToPresetChain(const class UObje
 	Parms.PresetChain = PresetChain;
 	Parms.Entry = std::move(Entry);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddSourceEffectToPresetChain"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -806,12 +896,15 @@ int32 UAudioMixerBlueprintLibrary::AddSubmixEffect(const class UObject* WorldCon
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "AddSubmixEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -833,12 +926,15 @@ void UAudioMixerBlueprintLibrary::ClearMasterSubmixEffects(const class UObject* 
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearMasterSubmixEffects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -862,12 +958,15 @@ void UAudioMixerBlueprintLibrary::ClearSubmixEffectChainOverride(const class UOb
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.FadeTimeSec = FadeTimeSec;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearSubmixEffectChainOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -889,12 +988,15 @@ void UAudioMixerBlueprintLibrary::ClearSubmixEffects(const class UObject* WorldC
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SoundSubmix = SoundSubmix;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ClearSubmixEffects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -915,12 +1017,15 @@ class FString UAudioMixerBlueprintLibrary::Conv_AudioOutputDeviceInfoToString(co
 
 	Parms.Info = std::move(Info);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "Conv_AudioOutputDeviceInfoToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -944,12 +1049,15 @@ void UAudioMixerBlueprintLibrary::GetAvailableAudioOutputDevices(const class UOb
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnObtainDevicesEvent = OnObtainDevicesEvent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetAvailableAudioOutputDevices"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -971,12 +1079,15 @@ void UAudioMixerBlueprintLibrary::GetCurrentAudioOutputDeviceName(const class UO
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnObtainCurrentDeviceEvent = OnObtainCurrentDeviceEvent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetCurrentAudioOutputDeviceName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1001,12 +1112,15 @@ void UAudioMixerBlueprintLibrary::GetMagnitudeForFrequencies(const class UObject
 	Parms.Frequencies = std::move(Frequencies);
 	Parms.SubmixToAnalyze = SubmixToAnalyze;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetMagnitudeForFrequencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Magnitudes != nullptr)
 		*Magnitudes = std::move(Parms.Magnitudes);
@@ -1032,12 +1146,15 @@ int32 UAudioMixerBlueprintLibrary::GetNumberOfEntriesInSourceEffectChain(const c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.PresetChain = PresetChain;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetNumberOfEntriesInSourceEffectChain"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1064,12 +1181,15 @@ void UAudioMixerBlueprintLibrary::GetPhaseForFrequencies(const class UObject* Wo
 	Parms.Frequencies = std::move(Frequencies);
 	Parms.SubmixToAnalyze = SubmixToAnalyze;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "GetPhaseForFrequencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Phases != nullptr)
 		*Phases = std::move(Parms.Phases);
@@ -1095,12 +1215,15 @@ bool UAudioMixerBlueprintLibrary::IsAudioBusActive(const class UObject* WorldCon
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBus = AudioBus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "IsAudioBusActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1131,12 +1254,15 @@ TArray<struct FSoundSubmixSpectralAnalysisBandSettings> UAudioMixerBlueprintLibr
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakeFullSpectrumSpectralAnalysisBandSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1167,12 +1293,15 @@ TArray<struct FSoundSubmixSpectralAnalysisBandSettings> UAudioMixerBlueprintLibr
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakeMusicalSpectralAnalysisBandSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1201,12 +1330,15 @@ TArray<struct FSoundSubmixSpectralAnalysisBandSettings> UAudioMixerBlueprintLibr
 	Parms.InAttackTimeMsec = InAttackTimeMsec;
 	Parms.InReleaseTimeMsec = InReleaseTimeMsec;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "MakePresetSpectralAnalysisBandSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1230,12 +1362,15 @@ void UAudioMixerBlueprintLibrary::PauseRecordingOutput(const class UObject* Worl
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixToPause = SubmixToPause;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PauseRecordingOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1255,12 +1390,15 @@ void UAudioMixerBlueprintLibrary::PrimeSoundCueForPlayback(class USoundCue* Soun
 
 	Parms.SoundCue = SoundCue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PrimeSoundCueForPlayback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1282,12 +1420,15 @@ void UAudioMixerBlueprintLibrary::PrimeSoundForPlayback(class USoundWave* SoundW
 	Parms.SoundWave = SoundWave;
 	Parms.OnLoadCompletion = OnLoadCompletion;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "PrimeSoundForPlayback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1311,12 +1452,15 @@ void UAudioMixerBlueprintLibrary::RegisterAudioBusToSubmix(const class UObject* 
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.AudioBus = AudioBus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RegisterAudioBusToSubmix"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1338,12 +1482,15 @@ void UAudioMixerBlueprintLibrary::RemoveMasterSubmixEffect(const class UObject* 
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveMasterSubmixEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1367,12 +1514,15 @@ void UAudioMixerBlueprintLibrary::RemoveSourceEffectFromPresetChain(const class 
 	Parms.PresetChain = PresetChain;
 	Parms.EntryIndex = EntryIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSourceEffectFromPresetChain"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1396,12 +1546,15 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffect(const class UObject* WorldC
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1425,12 +1578,15 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffectAtIndex(const class UObject*
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixChainIndex = SubmixChainIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectAtIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1454,12 +1610,15 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffectPreset(const class UObject* 
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectPreset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1483,12 +1642,15 @@ void UAudioMixerBlueprintLibrary::RemoveSubmixEffectPresetAtIndex(const class UO
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.SubmixChainIndex = SubmixChainIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "RemoveSubmixEffectPresetAtIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1514,12 +1676,15 @@ void UAudioMixerBlueprintLibrary::ReplaceSoundEffectSubmix(const class UObject* 
 	Parms.SubmixChainIndex = SubmixChainIndex;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ReplaceSoundEffectSubmix"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1545,12 +1710,15 @@ void UAudioMixerBlueprintLibrary::ReplaceSubmixEffect(const class UObject* World
 	Parms.SubmixChainIndex = SubmixChainIndex;
 	Parms.SubmixEffectPreset = SubmixEffectPreset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ReplaceSubmixEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1572,12 +1740,15 @@ void UAudioMixerBlueprintLibrary::ResumeRecordingOutput(const class UObject* Wor
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixToPause = SubmixToPause;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "ResumeRecordingOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1603,12 +1774,15 @@ void UAudioMixerBlueprintLibrary::SetBypassSourceEffectChainEntry(const class UO
 	Parms.EntryIndex = EntryIndex;
 	Parms.bBypassed = bBypassed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SetBypassSourceEffectChainEntry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1634,12 +1808,15 @@ void UAudioMixerBlueprintLibrary::SetSubmixEffectChainOverride(const class UObje
 	Parms.SubmixEffectPresetChain = std::move(SubmixEffectPresetChain);
 	Parms.FadeTimeSec = FadeTimeSec;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SetSubmixEffectChainOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1671,12 +1848,15 @@ void UAudioMixerBlueprintLibrary::StartAnalyzingOutput(const class UObject* Worl
 	Parms.HopSize = HopSize;
 	Parms.SpectrumType = SpectrumType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartAnalyzingOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1698,12 +1878,15 @@ void UAudioMixerBlueprintLibrary::StartAudioBus(const class UObject* WorldContex
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBus = AudioBus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartAudioBus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1727,12 +1910,15 @@ void UAudioMixerBlueprintLibrary::StartRecordingOutput(const class UObject* Worl
 	Parms.ExpectedDuration = ExpectedDuration;
 	Parms.SubmixToRecord = SubmixToRecord;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StartRecordingOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1754,12 +1940,15 @@ void UAudioMixerBlueprintLibrary::StopAnalyzingOutput(const class UObject* World
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.SubmixToStopAnalyzing = SubmixToStopAnalyzing;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopAnalyzingOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1781,12 +1970,15 @@ void UAudioMixerBlueprintLibrary::StopAudioBus(const class UObject* WorldContext
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.AudioBus = AudioBus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopAudioBus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1817,12 +2009,15 @@ class USoundWave* UAudioMixerBlueprintLibrary::StopRecordingOutput(const class U
 	Parms.SubmixToRecord = SubmixToRecord;
 	Parms.ExistingSoundWaveToOverwrite = ExistingSoundWaveToOverwrite;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "StopRecordingOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1848,12 +2043,15 @@ void UAudioMixerBlueprintLibrary::SwapAudioOutputDevice(const class UObject* Wor
 	Parms.NewDeviceId = std::move(NewDeviceId);
 	Parms.OnCompletedDeviceSwap = OnCompletedDeviceSwap;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "SwapAudioOutputDevice"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1874,12 +2072,15 @@ float UAudioMixerBlueprintLibrary::TrimAudioCache(float InMegabytesToFree)
 
 	Parms.InMegabytesToFree = InMegabytesToFree;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "TrimAudioCache"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1905,12 +2106,15 @@ void UAudioMixerBlueprintLibrary::UnregisterAudioBusFromSubmix(const class UObje
 	Parms.SoundSubmix = SoundSubmix;
 	Parms.AudioBus = AudioBus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioMixerBlueprintLibrary", "UnregisterAudioBusFromSubmix"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1930,12 +2134,15 @@ void USubmixEffectReverbPreset::SetSettings(const struct FSubmixEffectReverbSett
 
 	Parms.InSettings = std::move(InSettings);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectReverbPreset", "SetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1959,12 +2166,15 @@ void USubmixEffectReverbPreset::SetSettingsWithReverbEffect(const class UReverbE
 	Parms.WetLevel = WetLevel;
 	Parms.DryLevel = DryLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SubmixEffectReverbPreset", "SetSettingsWithReverbEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1989,12 +2199,15 @@ float UQuartzClockHandle::GetBeatProgressPercent(EQuartzCommandQuantization Quan
 	Parms.PhaseOffset = PhaseOffset;
 	Parms.MsOffset = MsOffset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetBeatProgressPercent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2017,12 +2230,15 @@ struct FQuartzTransportTimeStamp UQuartzClockHandle::GetCurrentTimestamp(const c
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetCurrentTimestamp"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2049,12 +2265,15 @@ float UQuartzClockHandle::GetDurationOfQuantizationTypeInSeconds(const class UOb
 	Parms.QuantizationType = QuantizationType;
 	Parms.Multiplier = Multiplier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetDurationOfQuantizationTypeInSeconds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2077,12 +2296,15 @@ float UQuartzClockHandle::GetEstimatedRunTime(const class UObject* WorldContextO
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetEstimatedRunTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2105,12 +2327,15 @@ bool UQuartzClockHandle::IsClockRunning(const class UObject* WorldContextObject)
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "IsClockRunning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2138,12 +2363,15 @@ void UQuartzClockHandle::NotifyOnQuantizationBoundary(const class UObject* World
 	Parms.InDelegate = InDelegate;
 	Parms.InMsOffset = InMsOffset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "NotifyOnQuantizationBoundary"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2164,12 +2392,15 @@ void UQuartzClockHandle::PauseClock(const class UObject* WorldContextObject, cla
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "PauseClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2194,12 +2425,15 @@ void UQuartzClockHandle::ResetTransport(const class UObject* WorldContextObject,
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InDelegate = InDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResetTransport"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2224,12 +2458,15 @@ void UQuartzClockHandle::ResetTransportQuantized(const class UObject* WorldConte
 	Parms.InQuantizationBoundary = std::move(InQuantizationBoundary);
 	Parms.InDelegate = InDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResetTransportQuantized"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2253,12 +2490,15 @@ void UQuartzClockHandle::ResumeClock(const class UObject* WorldContextObject, cl
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "ResumeClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2288,12 +2528,15 @@ void UQuartzClockHandle::SetBeatsPerMinute(const class UObject* WorldContextObje
 	Parms.Delegate = Delegate;
 	Parms.BeatsPerMinute = BeatsPerMinute;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetBeatsPerMinute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2323,12 +2566,15 @@ void UQuartzClockHandle::SetMillisecondsPerTick(const class UObject* WorldContex
 	Parms.Delegate = Delegate;
 	Parms.MillisecondsPerTick = MillisecondsPerTick;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetMillisecondsPerTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2358,12 +2604,15 @@ void UQuartzClockHandle::SetSecondsPerTick(const class UObject* WorldContextObje
 	Parms.Delegate = Delegate;
 	Parms.SecondsPerTick = SecondsPerTick;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetSecondsPerTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2393,12 +2642,15 @@ void UQuartzClockHandle::SetThirtySecondNotesPerMinute(const class UObject* Worl
 	Parms.Delegate = Delegate;
 	Parms.ThirtySecondsNotesPerMinute = ThirtySecondsNotesPerMinute;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetThirtySecondNotesPerMinute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2428,12 +2680,15 @@ void UQuartzClockHandle::SetTicksPerSecond(const class UObject* WorldContextObje
 	Parms.Delegate = Delegate;
 	Parms.TicksPerSecond = TicksPerSecond;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SetTicksPerSecond"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2457,12 +2712,15 @@ void UQuartzClockHandle::StartClock(const class UObject* WorldContextObject, cla
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StartClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2491,12 +2749,15 @@ void UQuartzClockHandle::StartOtherClock(const class UObject* WorldContextObject
 	Parms.InQuantizationBoundary = std::move(InQuantizationBoundary);
 	Parms.InDelegate = InDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StartOtherClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2519,12 +2780,15 @@ void UQuartzClockHandle::StopClock(const class UObject* WorldContextObject, bool
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.CancelPendingEvents = CancelPendingEvents;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "StopClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2550,12 +2814,15 @@ void UQuartzClockHandle::SubscribeToAllQuantizationEvents(const class UObject* W
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.OnQuantizationEvent = OnQuantizationEvent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SubscribeToAllQuantizationEvents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2583,12 +2850,15 @@ void UQuartzClockHandle::SubscribeToQuantizationEvent(const class UObject* World
 	Parms.InQuantizationBoundary = InQuantizationBoundary;
 	Parms.OnQuantizationEvent = OnQuantizationEvent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "SubscribeToQuantizationEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2612,12 +2882,15 @@ void UQuartzClockHandle::UnsubscribeFromAllTimeDivisions(const class UObject* Wo
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "UnsubscribeFromAllTimeDivisions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2643,12 +2916,15 @@ void UQuartzClockHandle::UnsubscribeFromTimeDivision(const class UObject* WorldC
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InQuantizationBoundary = InQuantizationBoundary;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "UnsubscribeFromTimeDivision"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ClockHandle != nullptr)
 		*ClockHandle = Parms.ClockHandle;
@@ -2672,12 +2948,15 @@ float UQuartzClockHandle::GetBeatsPerMinute(const class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetBeatsPerMinute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2700,12 +2979,15 @@ float UQuartzClockHandle::GetMillisecondsPerTick(const class UObject* WorldConte
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetMillisecondsPerTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2728,12 +3010,15 @@ float UQuartzClockHandle::GetSecondsPerTick(const class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetSecondsPerTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2756,12 +3041,15 @@ float UQuartzClockHandle::GetThirtySecondNotesPerMinute(const class UObject* Wor
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetThirtySecondNotesPerMinute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2784,12 +3072,15 @@ float UQuartzClockHandle::GetTicksPerSecond(const class UObject* WorldContextObj
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzClockHandle", "GetTicksPerSecond"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2820,12 +3111,15 @@ class UQuartzClockHandle* UQuartzSubsystem::CreateNewClock(const class UObject* 
 	Parms.bOverrideSettingsIfClockExists = bOverrideSettingsIfClockExists;
 	Parms.bUseAudioEngineClockManager = bUseAudioEngineClockManager;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "CreateNewClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2849,12 +3143,15 @@ void UQuartzSubsystem::DeleteClockByHandle(const class UObject* WorldContextObje
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InClockHandle = InClockHandle;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DeleteClockByHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InClockHandle = Parms.InClockHandle;
 }
@@ -2878,12 +3175,15 @@ void UQuartzSubsystem::DeleteClockByName(const class UObject* WorldContextObject
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DeleteClockByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2906,12 +3206,15 @@ bool UQuartzSubsystem::DoesClockExist(const class UObject* WorldContextObject, c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "DoesClockExist"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2931,12 +3234,15 @@ float UQuartzSubsystem::GetAudioRenderThreadToGameThreadAverageLatency()
 
 	Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadAverageLatency Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadAverageLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2956,12 +3262,15 @@ float UQuartzSubsystem::GetAudioRenderThreadToGameThreadMaxLatency()
 
 	Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadMaxLatency Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadMaxLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2981,12 +3290,15 @@ float UQuartzSubsystem::GetAudioRenderThreadToGameThreadMinLatency()
 
 	Params::QuartzSubsystem_GetAudioRenderThreadToGameThreadMinLatency Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetAudioRenderThreadToGameThreadMinLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3011,12 +3323,15 @@ struct FQuartzTransportTimeStamp UQuartzSubsystem::GetCurrentClockTimestamp(cons
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InClockName = InClockName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetCurrentClockTimestamp"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3045,12 +3360,15 @@ float UQuartzSubsystem::GetDurationOfQuantizationTypeInSeconds(const class UObje
 	Parms.QuantizationType = QuantizationType;
 	Parms.Multiplier = Multiplier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetDurationOfQuantizationTypeInSeconds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3075,12 +3393,15 @@ float UQuartzSubsystem::GetEstimatedClockRunTime(const class UObject* WorldConte
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.InClockName = InClockName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetEstimatedClockRunTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3103,12 +3424,15 @@ float UQuartzSubsystem::GetGameThreadToAudioRenderThreadAverageLatency(const cla
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadAverageLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3131,12 +3455,15 @@ float UQuartzSubsystem::GetGameThreadToAudioRenderThreadMaxLatency(const class U
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadMaxLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3159,12 +3486,15 @@ float UQuartzSubsystem::GetGameThreadToAudioRenderThreadMinLatency(const class U
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetGameThreadToAudioRenderThreadMinLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3189,12 +3519,15 @@ class UQuartzClockHandle* UQuartzSubsystem::GetHandleForClock(const class UObjec
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetHandleForClock"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3217,12 +3550,15 @@ float UQuartzSubsystem::GetRoundTripAverageLatency(const class UObject* WorldCon
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripAverageLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3245,12 +3581,15 @@ float UQuartzSubsystem::GetRoundTripMaxLatency(const class UObject* WorldContext
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripMaxLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3273,12 +3612,15 @@ float UQuartzSubsystem::GetRoundTripMinLatency(const class UObject* WorldContext
 
 	Parms.WorldContextObject = WorldContextObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "GetRoundTripMinLatency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3303,12 +3645,15 @@ bool UQuartzSubsystem::IsClockRunning(const class UObject* WorldContextObject, c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClockName = ClockName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "IsClockRunning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3328,12 +3673,15 @@ bool UQuartzSubsystem::IsQuartzEnabled()
 
 	Params::QuartzSubsystem_IsQuartzEnabled Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "IsQuartzEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3355,12 +3703,15 @@ void UQuartzSubsystem::SetQuartzSubsystemTickableWhenPaused(const bool bInTickab
 
 	Parms.bInTickableWhenPaused = bInTickableWhenPaused;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "QuartzSubsystem", "SetQuartzSubsystemTickableWhenPaused"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

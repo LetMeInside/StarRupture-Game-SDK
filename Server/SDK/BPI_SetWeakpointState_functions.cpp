@@ -24,13 +24,16 @@ SDK_NAMESPACE_START
 void IBPI_SetWeakpointState_C::SetWeakpointState(bool InIsActive)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetWeakpointState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetWeakpointState", FnName));
 
 	Params::BPI_SetWeakpointState_C_SetWeakpointState Parms{};
 
 	Parms.InIsActive = InIsActive;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BPI_SetWeakpointState_C", "SetWeakpointState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -32,12 +32,15 @@ void UAuInventoryBPF::ClearSlot(struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "ClearSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Slot = std::move(Parms.Slot);
 }
@@ -62,12 +65,15 @@ bool UAuInventoryBPF::Equal(const struct FAuItemSlot& SlotOne, const struct FAuI
 	Parms.SlotOne = std::move(SlotOne);
 	Parms.SlotTwo = std::move(SlotTwo);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "Equal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -90,12 +96,15 @@ bool UAuInventoryBPF::IsSlotValid(const struct FAuItemSlot& Slot)
 
 	Parms.Slot = std::move(Slot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuInventoryBPF", "IsSlotValid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

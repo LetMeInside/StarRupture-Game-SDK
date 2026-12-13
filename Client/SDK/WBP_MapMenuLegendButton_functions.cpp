@@ -30,7 +30,10 @@ void UWBP_MapMenuLegendButton_C::ExecuteUbergraph_WBP_MapMenuLegendButton(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "ExecuteUbergraph_WBP_MapMenuLegendButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UWBP_MapMenuLegendButton_C::OnHoverChangedEvent(class UObject* Item, bool b
 	Parms.Item = Item;
 	Parms.bIsHovered = bIsHovered;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "OnHoverChangedEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -68,7 +74,10 @@ void UWBP_MapMenuLegendButton_C::SetRightShift(bool RightShift)
 
 	Parms.RightShift = RightShift;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "SetRightShift"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -86,7 +95,10 @@ void UWBP_MapMenuLegendButton_C::SetTopSpace(bool TopSpace)
 
 	Parms.TopSpace = TopSpace;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuLegendButton_C", "SetTopSpace"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

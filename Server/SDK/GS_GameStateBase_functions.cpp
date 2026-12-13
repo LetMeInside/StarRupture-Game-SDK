@@ -24,7 +24,10 @@ void AGS_GameStateBase_C::TalkingFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TalkingFinished", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "TalkingFinished"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void AGS_GameStateBase_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -56,7 +62,10 @@ void AGS_GameStateBase_C::PlayContextualDialogueResponseMulticast(const struct F
 	Parms.Response = std::move(Response);
 	Parms.Main_Rule_Name = Main_Rule_Name;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "PlayContextualDialogueResponseMulticast"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -77,7 +86,10 @@ bool AGS_GameStateBase_C::OnResponseFinished(const struct FContextualResponsePay
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnResponseFinished"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -91,7 +103,10 @@ void AGS_GameStateBase_C::OnNoReplyDialogueRuleFound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNoReplyDialogueRuleFound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnNoReplyDialogueRuleFound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -109,7 +124,10 @@ void AGS_GameStateBase_C::OnLoaded_A12FDB953A422BD9EAFD018D9BCB7500(class UObjec
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "OnLoaded_A12FDB953A422BD9EAFD018D9BCB7500"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -121,7 +139,10 @@ void AGS_GameStateBase_C::NoResponseRuleFound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"NoResponseRuleFound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "NoResponseRuleFound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -137,7 +158,10 @@ bool AGS_GameStateBase_C::IsCharacterTalking()
 
 	Params::GS_GameStateBase_C_IsCharacterTalking Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "IsCharacterTalking"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -151,7 +175,10 @@ void AGS_GameStateBase_C::InitAvailableWeaponMods()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitAvailableWeaponMods", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "InitAvailableWeaponMods"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -169,7 +196,10 @@ void AGS_GameStateBase_C::ExecuteUbergraph_GS_GameStateBase(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ExecuteUbergraph_GS_GameStateBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -190,7 +220,10 @@ bool AGS_GameStateBase_C::ExecuteContextualResponse(const struct FContextualResp
 	Parms.ResponseData = std::move(ResponseData);
 	Parms.RuleNameContainingResponseData = RuleNameContainingResponseData;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "ExecuteContextualResponse"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -211,7 +244,10 @@ bool AGS_GameStateBase_C::CanExecuteAnyContextualResponse(bool bIsImportant)
 
 	Parms.bIsImportant = bIsImportant;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GS_GameStateBase_C", "CanExecuteAnyContextualResponse"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

@@ -24,7 +24,10 @@ void ABP_ZipLine_OLD_C::UpdateDetailedBeamActivity()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateDetailedBeamActivity", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "UpdateDetailedBeamActivity"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_ZipLine_OLD_C::UpdateAllBeamLocationsByActivity(bool bActiveConnections
 
 	Parms.bActiveConnections = bActiveConnections;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "UpdateAllBeamLocationsByActivity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_ZipLine_OLD_C::UpdateAllBeamLocations()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAllBeamLocations", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "UpdateAllBeamLocations"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_ZipLine_OLD_C::TurnOnBeams(class UNiagaraComponent* NiagaraSystem)
 
 	Parms.NiagaraSystem = NiagaraSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "TurnOnBeams"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_ZipLine_OLD_C::TurnOffBeams(class UNiagaraComponent* Niagara_System)
 
 	Parms.Niagara_System = Niagara_System;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "TurnOffBeams"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void ABP_ZipLine_OLD_C::SetDetailedBeamLocation(const struct FVector& Target_Loc
 
 	Parms.Target_Location = std::move(Target_Location);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "SetDetailedBeamLocation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void ABP_ZipLine_OLD_C::Open__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "Open__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -132,7 +153,10 @@ void ABP_ZipLine_OLD_C::Open__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Open__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "Open__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -144,7 +168,10 @@ void ABP_ZipLine_OLD_C::OnZiplineTravelLocallyStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineTravelLocallyStarted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnZiplineTravelLocallyStarted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -156,7 +183,10 @@ void ABP_ZipLine_OLD_C::OnZiplineModeLocallyStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineModeLocallyStarted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnZiplineModeLocallyStarted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -168,7 +198,10 @@ void ABP_ZipLine_OLD_C::OnZiplineLocallyCancelled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnZiplineLocallyCancelled", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnZiplineLocallyCancelled"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -186,7 +219,10 @@ void ABP_ZipLine_OLD_C::OnUntargeted(class ACrCharacterPlayerBase* InPlayer_OnUn
 
 	Parms.InPlayer_OnUntargeted = InPlayer_OnUntargeted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnUntargeted"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -204,7 +240,10 @@ void ABP_ZipLine_OLD_C::OnUnoccupied(class ACrCharacterPlayerBase* InPlayer_OnUn
 
 	Parms.InPlayer_OnUnoccupied = InPlayer_OnUnoccupied;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnUnoccupied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -222,7 +261,10 @@ void ABP_ZipLine_OLD_C::OnTravellingTo(class ACrCharacterPlayerBase* InPlayer_On
 
 	Parms.InPlayer_OnTravellingTo = InPlayer_OnTravellingTo;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnTravellingTo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -240,7 +282,10 @@ void ABP_ZipLine_OLD_C::OnTargeted(class ACrCharacterPlayerBase* InPlayer_OnTarg
 
 	Parms.InPlayer_OnTargeted = InPlayer_OnTargeted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnTargeted"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -260,7 +305,10 @@ void ABP_ZipLine_OLD_C::OnStopTravellingTo(class ACrCharacterPlayerBase* InPlaye
 	Parms.InPlayer_OnStopTravellingTo = InPlayer_OnStopTravellingTo;
 	Parms.bCancelled_OnStopTravellingTo = bCancelled_OnStopTravellingTo;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnStopTravellingTo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -272,7 +320,10 @@ void ABP_ZipLine_OLD_C::OnShowBlockingSphere()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowBlockingSphere", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnShowBlockingSphere"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -284,7 +335,10 @@ void ABP_ZipLine_OLD_C::OnPlayerRotationStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlayerRotationStarted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnPlayerRotationStarted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -304,7 +358,10 @@ void ABP_ZipLine_OLD_C::OnPlayerRotationFinished(const struct FVector_NetQuantiz
 	Parms.NewTargetLocation_OnPlayerRotationFinished = std::move(NewTargetLocation_OnPlayerRotationFinished);
 	Parms.NewRotation_OnPlayerRotationFinished = std::move(NewRotation_OnPlayerRotationFinished);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnPlayerRotationFinished"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -316,7 +373,10 @@ void ABP_ZipLine_OLD_C::OnHideBlockingSphere()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHideBlockingSphere", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnHideBlockingSphere"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -336,7 +396,10 @@ void ABP_ZipLine_OLD_C::OnConnectionsModified(const TArray<struct FVector_NetQua
 	Parms.ActiveLocations_OnConnectionsModified = std::move(ActiveLocations_OnConnectionsModified);
 	Parms.InactiveLocations_OnConnectionsModified = std::move(InactiveLocations_OnConnectionsModified);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnConnectionsModified"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -354,7 +417,10 @@ void ABP_ZipLine_OLD_C::OnBuildingStateChanged(ECrBuildingState InState_OnBuildi
 
 	Parms.InState_OnBuildingStateChanged = InState_OnBuildingStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -372,7 +438,10 @@ void ABP_ZipLine_OLD_C::OnActivityModified(bool bActive_OnActivityModified)
 
 	Parms.bActive_OnActivityModified = bActive_OnActivityModified;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "OnActivityModified"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -390,7 +459,10 @@ void ABP_ZipLine_OLD_C::ExecuteUbergraph_BP_ZipLine_OLD(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "ExecuteUbergraph_BP_ZipLine_OLD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -408,7 +480,10 @@ void ABP_ZipLine_OLD_C::BlockAllBeams(class UNiagaraComponent* NiagaraSystem)
 
 	Parms.NiagaraSystem = NiagaraSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ZipLine_OLD_C", "BlockAllBeams"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

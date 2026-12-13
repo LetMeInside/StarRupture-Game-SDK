@@ -36,12 +36,15 @@ void UImageWriteBlueprintLibrary::ExportToDisk(class UTexture* Texture, const cl
 	Parms.Filename = std::move(Filename);
 	Parms.OPTIONS = std::move(OPTIONS);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ImageWriteBlueprintLibrary", "ExportToDisk"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

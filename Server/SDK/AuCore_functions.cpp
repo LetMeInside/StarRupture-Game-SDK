@@ -49,12 +49,15 @@ class UNiagaraComponent* UAuNiagaraFL::SpawnSystemAtLocation(const class UObject
 	Parms.PoolingMethod = PoolingMethod;
 	Parms.bPreCullCheck = bPreCullCheck;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuNiagaraFL", "SpawnSystemAtLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -95,12 +98,15 @@ class UNiagaraComponent* UAuNiagaraFL::SpawnSystemAttached(const struct FAuNiaga
 	Parms.PoolingMethod = PoolingMethod;
 	Parms.bPreCullCheck = bPreCullCheck;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuNiagaraFL", "SpawnSystemAttached"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

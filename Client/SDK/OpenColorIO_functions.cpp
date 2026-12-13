@@ -39,12 +39,15 @@ bool UOpenColorIOBlueprintLibrary::ApplyColorSpaceTransform(const class UObject*
 	Parms.InputTexture = InputTexture;
 	Parms.OutputRenderTarget = OutputRenderTarget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIOBlueprintLibrary", "ApplyColorSpaceTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -66,12 +69,15 @@ void UOpenColorIOConfiguration::ReloadExistingColorspaces(bool bForce)
 
 	Parms.bForce = bForce;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIOConfiguration", "ReloadExistingColorspaces"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -92,12 +98,15 @@ class UOpenColorIODisplayExtensionWrapper* UOpenColorIODisplayExtensionWrapper::
 
 	Parms.InDisplayConfiguration = std::move(InDisplayConfiguration);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "CreateInGameOpenColorIODisplayExtension"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -122,12 +131,15 @@ class UOpenColorIODisplayExtensionWrapper* UOpenColorIODisplayExtensionWrapper::
 	Parms.InDisplayConfiguration = std::move(InDisplayConfiguration);
 	Parms.IsActiveFunction = std::move(IsActiveFunction);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "CreateOpenColorIODisplayExtension"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -143,12 +155,15 @@ void UOpenColorIODisplayExtensionWrapper::RemoveSceneExtension()
 	if (Func == nullptr)
 		Func = Class->GetFunction("OpenColorIODisplayExtensionWrapper", "RemoveSceneExtension");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "RemoveSceneExtension"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -168,12 +183,15 @@ void UOpenColorIODisplayExtensionWrapper::SetOpenColorIOConfiguration(const stru
 
 	Parms.InDisplayConfiguration = std::move(InDisplayConfiguration);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetOpenColorIOConfiguration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -193,12 +211,15 @@ void UOpenColorIODisplayExtensionWrapper::SetSceneExtensionIsActiveFunction(cons
 
 	Parms.IsActiveFunction = std::move(IsActiveFunction);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetSceneExtensionIsActiveFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -218,12 +239,15 @@ void UOpenColorIODisplayExtensionWrapper::SetSceneExtensionIsActiveFunctions(con
 
 	Parms.IsActiveFunctions = std::move(IsActiveFunctions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "SetSceneExtensionIsActiveFunctions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -241,12 +265,15 @@ struct FOpenColorIODisplayConfiguration UOpenColorIODisplayExtensionWrapper::Get
 
 	Params::OpenColorIODisplayExtensionWrapper_GetOpenColorIOConfiguration Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "OpenColorIODisplayExtensionWrapper", "GetOpenColorIOConfiguration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

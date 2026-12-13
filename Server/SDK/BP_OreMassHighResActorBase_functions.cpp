@@ -24,7 +24,10 @@ void ABP_OreMassHighResActorBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_OreMassHighResActorBase_C::OnMiningWeakSpotDepletedCosmeticsStart(const
 
 	Parms.CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart = std::move(CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_OreMassHighResActorBase_C::OnLoaded_CA7B9FEC4360E5AC8BB30E80FF0ECBFF(cl
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "OnLoaded_CA7B9FEC4360E5AC8BB30E80FF0ECBFF"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_OreMassHighResActorBase_C::OnLoaded_62E4F93A42BBE19D06F31AA785075A05(cl
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "OnLoaded_62E4F93A42BBE19D06F31AA785075A05"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_OreMassHighResActorBase_C::ExecuteUbergraph_BP_OreMassHighResActorBase(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "ExecuteUbergraph_BP_OreMassHighResActorBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void ABP_OreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_DepletedW
 
 	Parms.PSystem = PSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void ABP_OreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_DepletedN
 
 	Parms.PSystem = PSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_OreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

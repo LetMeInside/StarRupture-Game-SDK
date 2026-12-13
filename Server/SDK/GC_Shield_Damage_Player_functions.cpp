@@ -33,7 +33,10 @@ bool UGC_Shield_Damage_Player_C::OnExecute(class AActor* MyTarget, const struct 
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GC_Shield_Damage_Player_C", "OnExecute"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

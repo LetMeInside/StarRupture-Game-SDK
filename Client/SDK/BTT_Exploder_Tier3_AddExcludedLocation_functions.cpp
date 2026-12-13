@@ -30,7 +30,10 @@ void UBTT_Exploder_Tier3_AddExcludedLocation_C::ExecuteUbergraph_BTT_Exploder_Ti
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_AddExcludedLocation_C", "ExecuteUbergraph_BTT_Exploder_Tier3_AddExcludedLocation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTT_Exploder_Tier3_AddExcludedLocation_C::ReceiveExecuteAI(class AAIContro
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_AddExcludedLocation_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

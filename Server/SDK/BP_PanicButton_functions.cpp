@@ -30,7 +30,10 @@ void ABP_PanicButton_C::OnFinishedBuildingInteract(class APlayerController* InPc
 
 	Parms.InPc_OnFinishedBuildingInteract = InPc_OnFinishedBuildingInteract;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PanicButton_C", "OnFinishedBuildingInteract"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_PanicButton_C::ExecuteUbergraph_BP_PanicButton(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PanicButton_C", "ExecuteUbergraph_BP_PanicButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -68,7 +74,10 @@ void ABP_PanicButton_C::GetBuildingProgressMeshes(float BuildingProgressPercenta
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PanicButton_C", "GetBuildingProgressMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutMeshesToHide != nullptr)
 		*OutMeshesToHide = std::move(Parms.OutMeshesToHide);
@@ -91,7 +100,10 @@ void ABP_PanicButton_C::GetBuildingMeshes(class UMeshComponent** MainBody, TArra
 
 	Params::BP_PanicButton_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PanicButton_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

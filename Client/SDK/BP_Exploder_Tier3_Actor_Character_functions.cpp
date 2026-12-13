@@ -30,7 +30,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::AddExcludedLocation(const struct FVec
 
 	Parms.NewItem = std::move(NewItem);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "AddExcludedLocation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::ExecuteUbergraph_BP_Exploder_Tier3_Ac
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "ExecuteUbergraph_BP_Exploder_Tier3_Actor_Character"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +70,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::GetCystsLocations(TArray<struct FVect
 
 	Params::BP_Exploder_Tier3_Actor_Character_C_GetCystsLocations Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "GetCystsLocations"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = std::move(Parms.Result);
@@ -83,7 +92,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::GetNiagaraEyeSystem(class UNiagaraCom
 
 	Params::BP_Exploder_Tier3_Actor_Character_C_GetNiagaraEyeSystem Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "GetNiagaraEyeSystem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = Parms.NewParam;
@@ -106,7 +118,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::OnCystDestroyed(class AExploderT3Cyst
 	Parms.Cyst = Cyst;
 	Parms.KilledManually = KilledManually;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "OnCystDestroyed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -118,7 +133,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "OnEnterActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -130,7 +148,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "OnExitActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -142,7 +163,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "OnPrepareForGame"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -154,7 +178,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "OnPrepareForPooling"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -166,7 +193,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -184,7 +214,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -202,7 +235,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::RegisterCyst(class AExploderT3CystAct
 
 	Parms.Cyst = Cyst;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "RegisterCyst"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -214,7 +250,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::ResetExcludedLocations()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetExcludedLocations", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "ResetExcludedLocations"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -226,7 +265,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -244,7 +286,10 @@ void ABP_Exploder_Tier3_Actor_Character_C::OnMeshVisibilityUpdated(bool bIsMeshH
 
 	Parms.bIsMeshHidden = bIsMeshHidden;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_Actor_Character_C", "OnMeshVisibilityUpdated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

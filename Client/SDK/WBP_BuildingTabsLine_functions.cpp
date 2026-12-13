@@ -30,7 +30,10 @@ void UWBP_BuildingTabsLine_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingTabsLine_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

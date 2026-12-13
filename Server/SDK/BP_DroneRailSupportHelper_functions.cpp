@@ -24,7 +24,10 @@ void ABP_DroneRailSupportHelper_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailSupportHelper_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_DroneRailSupportHelper_C::SetMeshColor(const struct FLinearColor& Color
 
 	Parms.Color_SetMeshColor = std::move(Color_SetMeshColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailSupportHelper_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_DroneRailSupportHelper_C::OnFoundationSetUp(const TArray<struct FTransf
 
 	Parms.FoundationTransforms = std::move(FoundationTransforms);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailSupportHelper_C", "OnFoundationSetUp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_DroneRailSupportHelper_C::ExecuteUbergraph_BP_DroneRailSupportHelper(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_DroneRailSupportHelper_C", "ExecuteUbergraph_BP_DroneRailSupportHelper"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

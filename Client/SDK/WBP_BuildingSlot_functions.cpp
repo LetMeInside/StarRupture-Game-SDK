@@ -30,7 +30,10 @@ void UWBP_BuildingSlot_C::ExecuteUbergraph_WBP_BuildingSlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "ExecuteUbergraph_WBP_BuildingSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_BuildingSlot_C::SetBackgroundColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "SetBackgroundColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_BuildingSlot_C::SetDefaultBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultBrush", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "SetDefaultBrush"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UWBP_BuildingSlot_C::SetEmptyIconBackground()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptyIconBackground", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "SetEmptyIconBackground"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void UWBP_BuildingSlot_C::SetFullStackHighlight()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFullStackHighlight", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "SetFullStackHighlight"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void UWBP_BuildingSlot_C::SetHighlightColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "SetHighlightColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +138,10 @@ void UWBP_BuildingSlot_C::SetSlotSize(const struct FVector2D& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "SetSlotSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -140,7 +161,10 @@ void UWBP_BuildingSlot_C::ShowItemNameInIcon(const class FText& InText, bool Sho
 	Parms.InText = std::move(InText);
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_BuildingSlot_C", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

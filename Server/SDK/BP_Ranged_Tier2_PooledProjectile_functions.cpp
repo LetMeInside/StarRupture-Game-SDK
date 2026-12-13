@@ -30,7 +30,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::AddInstantHeatToCharacter(class AChara
 
 	Parms.Chatacter = Chatacter;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "AddInstantHeatToCharacter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::DoShotgunAttack(const struct FCrAiProj
 
 	Parms.ProjectileParameters_0 = std::move(ProjectileParameters_0);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "DoShotgunAttack"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::ExecuteUbergraph_BP_Ranged_Tier2_Poole
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "ExecuteUbergraph_BP_Ranged_Tier2_PooledProjectile"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::OnHit(const struct FHitResult& HitResu
 
 	Parms.HitResult = std::move(HitResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "OnHit"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::OnProjectileActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileActivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "OnProjectileActivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::OnProjectileDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileDeactivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "OnProjectileDeactivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -126,7 +144,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::OnProjectileShot(const struct FCrAiPro
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "OnProjectileShot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +159,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::OnReleasedToPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnReleasedToPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "OnReleasedToPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -160,7 +184,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::SpawnSnotProjectiles(const struct FVec
 	Parms.SmallProjectilesLocation = std::move(SmallProjectilesLocation);
 	Parms.SpawnBigSnot = SpawnBigSnot;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "SpawnSnotProjectiles"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -178,7 +205,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::SplashWithSnotProjectiles(const struct
 
 	Parms.HitResult = std::move(HitResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "SplashWithSnotProjectiles"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -190,7 +220,10 @@ void ABP_Ranged_Tier2_PooledProjectile_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_PooledProjectile_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

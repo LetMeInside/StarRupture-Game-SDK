@@ -30,7 +30,10 @@ void UWBP_RecipeItemName_C::SetName(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipeItemName_C", "SetName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

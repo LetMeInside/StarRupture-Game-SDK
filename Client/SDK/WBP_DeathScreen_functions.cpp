@@ -24,7 +24,10 @@ void UWBP_DeathScreen_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_DeathScreen_C::ExecuteUbergraph_WBP_DeathScreen(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "ExecuteUbergraph_WBP_DeathScreen"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -58,7 +64,10 @@ class FText UWBP_DeathScreen_C::Get_Respawn_1_Text()
 
 	Params::WBP_DeathScreen_C_Get_Respawn_1_Text Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "Get_Respawn_1_Text"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -72,7 +81,10 @@ void UWBP_DeathScreen_C::InitButtons()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitButtons", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "InitButtons"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UWBP_DeathScreen_C::SetDeathScreenCloningBedState(ECrDeathScreenCloningBedS
 
 	Parms.CloningBedState = CloningBedState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_DeathScreen_C", "SetDeathScreenCloningBedState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

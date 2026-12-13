@@ -26,12 +26,15 @@ void AZoneGraphAnnotationTestingActor::Trigger()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphAnnotationTestingActor", "Trigger");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ZoneGraphAnnotationTestingActor", "Trigger"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -59,12 +62,15 @@ void UZoneGraphDisturbanceAnnotationBPLibrary::TriggerDanger(class UObject* Worl
 	Parms.Radius = Radius;
 	Parms.Duration = Duration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ZoneGraphDisturbanceAnnotationBPLibrary", "TriggerDanger"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

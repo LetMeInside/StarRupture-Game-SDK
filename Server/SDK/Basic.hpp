@@ -105,6 +105,21 @@ namespace InSDKUtils
 {
 	uintptr_t GetImageBase();
 
+	// runtime-override: defined in Basic.cpp.
+	void WarnMissingFunction(const char* ClassName, const char* FuncName);
+	// The object's own function when its class chain has one, else the interface's.
+	UFunction* FindInterfaceFunction(const UObject* Obj, const UClass* Interface, const FName& Name);
+
+	// runtime-override: false, and logged, when a wrapper has no function to call.
+	inline bool CanCall(const UFunction* Function, const char* ClassName, const char* FuncName)
+	{
+		if (Function && static_cast<const void*>(Function) != InertFunction)
+			return true;
+		WarnMissingFunction(ClassName, FuncName);
+		return false;
+	}
+
+
 	template<typename FuncType>
 	inline FuncType GetVirtualFunction(const void* ObjectInstance, int32 Index)
 	{
@@ -122,24 +137,15 @@ namespace InSDKUtils
 
 	// runtime-override: defined in Basic.cpp, where UObject is complete.
 	UFunction* FindFunctionByName(const UObject* Obj, const FName& Name);
-	void WarnMissingFunction(const UObject* Obj, const FName& Name);
-
-	// runtime-override: a lookup that gives the stand-in is logged.
-	inline UFunction* WarnIfMissing(UFunction* Function, const UObject* Obj, const FName& Name)
-	{
-		if (static_cast<const void*>(Function) == InertFunction)
-			WarnMissingFunction(Obj, Name);
-		return Function;
-	}
 
 	inline UFunction* FindFunctionChecked(const UObject* Obj, const FName& Name)
 	{
 		// runtime-override: ask the host for the function when it has set a lookup.
 		if (FindFunctionOverride)
-			return WarnIfMissing(FindFunctionOverride(Obj, *reinterpret_cast<const uint64*>(&Name)), Obj, Name);
+			return FindFunctionOverride(Obj, *reinterpret_cast<const uint64*>(&Name));
 
 		// runtime-override: never call the dumped address, which only fits the dumped build.
-		return WarnIfMissing(FindFunctionByName(Obj, Name), Obj, Name);
+		return FindFunctionByName(Obj, Name);
 	}
 }
 

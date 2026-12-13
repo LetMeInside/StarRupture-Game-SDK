@@ -32,12 +32,15 @@ void UInterchangeGenericMeshPipeline::SetCombineSkeletalMeshes(bool InbCombineSk
 
 	Parms.InbCombineSkeletalMeshes = InbCombineSkeletalMeshes;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGenericMeshPipeline", "SetCombineSkeletalMeshes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -55,12 +58,15 @@ bool UInterchangeGenericMeshPipeline::GetCombineSkeletalMeshes() const
 
 	Params::InterchangeGenericMeshPipeline_GetCombineSkeletalMeshes Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGenericMeshPipeline", "GetCombineSkeletalMeshes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -83,12 +89,15 @@ class UInterchangePipelineMeshesUtilities* UInterchangePipelineMeshesUtilities::
 
 	Parms.BaseNodeContainer = BaseNodeContainer;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "CreateInterchangePipelineMeshesUtilities"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -108,12 +117,15 @@ void UInterchangePipelineMeshesUtilities::GetAllGeometryCacheGeometry(TArray<cla
 
 	Params::InterchangePipelineMeshesUtilities_GetAllGeometryCacheGeometry Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllGeometryCacheGeometry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshGeometryUids != nullptr)
 		*MeshGeometryUids = std::move(Parms.MeshGeometryUids);
@@ -134,12 +146,15 @@ void UInterchangePipelineMeshesUtilities::GetAllGeometryCacheInstance(TArray<cla
 
 	Params::InterchangePipelineMeshesUtilities_GetAllGeometryCacheInstance Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllGeometryCacheInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshInstanceUids != nullptr)
 		*MeshInstanceUids = std::move(Parms.MeshInstanceUids);
@@ -160,12 +175,15 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshGeometry(TArray<class FStrin
 
 	Params::InterchangePipelineMeshesUtilities_GetAllMeshGeometry Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshGeometry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshGeometryUids != nullptr)
 		*MeshGeometryUids = std::move(Parms.MeshGeometryUids);
@@ -186,12 +204,15 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshGeometryNotInstanced(TArray<
 
 	Params::InterchangePipelineMeshesUtilities_GetAllMeshGeometryNotInstanced Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshGeometryNotInstanced"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshGeometryUids != nullptr)
 		*MeshGeometryUids = std::move(Parms.MeshGeometryUids);
@@ -212,12 +233,15 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshInstanceUids(TArray<class FS
 
 	Params::InterchangePipelineMeshesUtilities_GetAllMeshInstanceUids Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshInstanceUids"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshInstanceUids != nullptr)
 		*MeshInstanceUids = std::move(Parms.MeshInstanceUids);
@@ -241,12 +265,15 @@ void UInterchangePipelineMeshesUtilities::GetAllMeshInstanceUidsUsingMeshGeometr
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllMeshInstanceUidsUsingMeshGeometryUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshInstanceUids != nullptr)
 		*MeshInstanceUids = std::move(Parms.MeshInstanceUids);
@@ -267,12 +294,15 @@ void UInterchangePipelineMeshesUtilities::GetAllSkinnedMeshGeometry(TArray<class
 
 	Params::InterchangePipelineMeshesUtilities_GetAllSkinnedMeshGeometry Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllSkinnedMeshGeometry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshGeometryUids != nullptr)
 		*MeshGeometryUids = std::move(Parms.MeshGeometryUids);
@@ -293,12 +323,15 @@ void UInterchangePipelineMeshesUtilities::GetAllSkinnedMeshInstance(TArray<class
 
 	Params::InterchangePipelineMeshesUtilities_GetAllSkinnedMeshInstance Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllSkinnedMeshInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshInstanceUids != nullptr)
 		*MeshInstanceUids = std::move(Parms.MeshInstanceUids);
@@ -319,12 +352,15 @@ void UInterchangePipelineMeshesUtilities::GetAllStaticMeshGeometry(TArray<class 
 
 	Params::InterchangePipelineMeshesUtilities_GetAllStaticMeshGeometry Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllStaticMeshGeometry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshGeometryUids != nullptr)
 		*MeshGeometryUids = std::move(Parms.MeshGeometryUids);
@@ -345,12 +381,15 @@ void UInterchangePipelineMeshesUtilities::GetAllStaticMeshInstance(TArray<class 
 
 	Params::InterchangePipelineMeshesUtilities_GetAllStaticMeshInstance Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetAllStaticMeshInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MeshInstanceUids != nullptr)
 		*MeshInstanceUids = std::move(Parms.MeshInstanceUids);
@@ -374,12 +413,15 @@ const struct FInterchangeMeshGeometry UInterchangePipelineMeshesUtilities::GetMe
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshGeometryByUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -402,12 +444,15 @@ class FString UInterchangePipelineMeshesUtilities::GetMeshGeometrySkeletonRootUi
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshGeometrySkeletonRootUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -430,12 +475,15 @@ const struct FInterchangeMeshInstance UInterchangePipelineMeshesUtilities::GetMe
 
 	Parms.MeshInstanceUid = std::move(MeshInstanceUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshInstanceByUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -458,12 +506,15 @@ class FString UInterchangePipelineMeshesUtilities::GetMeshInstanceSkeletonRootUi
 
 	Parms.MeshInstanceUid = std::move(MeshInstanceUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "GetMeshInstanceSkeletonRootUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -486,12 +537,15 @@ bool UInterchangePipelineMeshesUtilities::IsValidMeshGeometryUid(const class FSt
 
 	Parms.MeshGeometryUid = std::move(MeshGeometryUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "IsValidMeshGeometryUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -514,12 +568,15 @@ bool UInterchangePipelineMeshesUtilities::IsValidMeshInstanceUid(const class FSt
 
 	Parms.MeshInstanceUid = std::move(MeshInstanceUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "IsValidMeshInstanceUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -541,12 +598,15 @@ void UInterchangePipelineMeshesUtilities::SetContext(const struct FInterchangePi
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePipelineMeshesUtilities", "SetContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

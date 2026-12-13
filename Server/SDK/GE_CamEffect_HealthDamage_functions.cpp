@@ -30,7 +30,10 @@ void UGE_CamEffect_HealthDamage_C::ExecuteUbergraph_GE_CamEffect_HealthDamage(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_HealthDamage_C", "ExecuteUbergraph_GE_CamEffect_HealthDamage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void UGE_CamEffect_HealthDamage_C::OnAttributeChanged_C1A9F7644C6A3F3B8C8DB396CB
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_HealthDamage_C", "OnAttributeChanged_C1A9F7644C6A3F3B8C8DB396CB1712A2"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -74,7 +80,10 @@ void UGE_CamEffect_HealthDamage_C::OnInitialized(class UAbilitySystemComponent* 
 	Parms.GameplayEffect = GameplayEffect;
 	Parms.OwnerRootComponent = OwnerRootComponent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GE_CamEffect_HealthDamage_C", "OnInitialized"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

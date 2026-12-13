@@ -31,7 +31,10 @@ class UCrAiAction* UBP_AnimNotify_Shoot_C::CreateAiAction(class AActor* Actor) c
 
 	Parms.Actor = Actor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_Shoot_C", "CreateAiAction"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -56,7 +59,10 @@ bool UBP_AnimNotify_Shoot_C::Received_Notify(class USkeletalMeshComponent* MeshC
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotify_Shoot_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

@@ -30,7 +30,10 @@ void ABP_MushroomOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_D
 
 	Parms.PSystem = PSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_MushroomOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_D
 
 	Parms.PSystem = PSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_MushroomOreMassHighResActorBase_C::ExecuteUbergraph_BP_MushroomOreMassH
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "ExecuteUbergraph_BP_MushroomOreMassHighResActorBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_MushroomOreMassHighResActorBase_C::OnLoaded_6D1D722841EF9BEB99C631B637E
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "OnLoaded_6D1D722841EF9BEB99C631B637E34E1F"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +114,10 @@ void ABP_MushroomOreMassHighResActorBase_C::OnLoaded_7C60A1274B0C13768DA12090407
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "OnLoaded_7C60A1274B0C13768DA120904074AA68"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +135,10 @@ void ABP_MushroomOreMassHighResActorBase_C::OnMiningWeakSpotDepletedCosmeticsSta
 
 	Parms.CosmeticTransform = std::move(CosmeticTransform);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void ABP_MushroomOreMassHighResActorBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MushroomOreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

@@ -24,7 +24,10 @@ void ABP_PlacementHelperReplicated_VerticalConnector_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_PlacementHelperReplicated_VerticalConnector_C::SetMeshColor(const struc
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_PlacementHelperReplicated_VerticalConnector_C::ExecuteUbergraph_BP_Plac
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicated_VerticalConnector_C", "ExecuteUbergraph_BP_PlacementHelperReplicated_VerticalConnector"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -24,7 +24,10 @@ void UWBP_InventoryBackgound_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryBackgound_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_InventoryBackgound_C::ExecuteUbergraph_WBP_InventoryBackgound(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryBackgound_C", "ExecuteUbergraph_WBP_InventoryBackgound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

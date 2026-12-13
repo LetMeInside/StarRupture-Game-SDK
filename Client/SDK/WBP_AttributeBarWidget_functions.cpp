@@ -30,7 +30,10 @@ void UWBP_AttributeBarWidget_C::ExecuteUbergraph_WBP_AttributeBarWidget(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeBarWidget_C", "ExecuteUbergraph_WBP_AttributeBarWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_AttributeBarWidget_C::SetAttributeIcon(EAttributeType InType)
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AttributeBarWidget_C", "SetAttributeIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

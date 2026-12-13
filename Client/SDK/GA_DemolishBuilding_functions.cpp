@@ -30,7 +30,10 @@ void UGA_DemolishBuilding_C::ExecuteUbergraph_GA_DemolishBuilding(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DemolishBuilding_C", "ExecuteUbergraph_GA_DemolishBuilding"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UGA_DemolishBuilding_C::K2_ActivateAbilityFromEvent(const struct FGameplayE
 
 	Parms.EventData = std::move(EventData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_DemolishBuilding_C", "K2_ActivateAbilityFromEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

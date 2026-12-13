@@ -29,7 +29,10 @@ void ABP_Modular_StairsFlat_C::GetBuildingMeshes(class UMeshComponent** MainBody
 
 	Params::BP_Modular_StairsFlat_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_StairsFlat_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

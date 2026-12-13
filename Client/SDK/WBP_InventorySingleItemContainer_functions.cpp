@@ -30,7 +30,10 @@ void UWBP_InventorySingleItemContainer_C::ExecuteUbergraph_WBP_InventorySingleIt
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "ExecuteUbergraph_WBP_InventorySingleItemContainer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_InventorySingleItemContainer_C::HideFullStackIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideFullStackIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "HideFullStackIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UWBP_InventorySingleItemContainer_C::SetItemEmptyBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetItemEmptyBrush", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetItemEmptyBrush"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UWBP_InventorySingleItemContainer_C::SetItemSize(double InSize)
 
 	Parms.InSize = InSize;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetItemSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -92,7 +104,10 @@ void UWBP_InventorySingleItemContainer_C::SetRecipeOutSlot(const struct FSlateBr
 	Parms.InBrush = std::move(InBrush);
 	Parms.InUIType = InUIType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySingleItemContainer_C", "SetRecipeOutSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

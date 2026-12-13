@@ -30,7 +30,10 @@ void UPlayer_DPS_Evaluation_Comp_C::ExecuteUbergraph_Player_DPS_Evaluation_Comp(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Player_DPS_Evaluation_Comp_C", "ExecuteUbergraph_Player_DPS_Evaluation_Comp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UPlayer_DPS_Evaluation_Comp_C::OnFired(bool Valid_Hit, double Damage)
 	Parms.Valid_Hit = Valid_Hit;
 	Parms.Damage = Damage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Player_DPS_Evaluation_Comp_C", "OnFired"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -68,7 +74,10 @@ void UPlayer_DPS_Evaluation_Comp_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Player_DPS_Evaluation_Comp_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -80,7 +89,10 @@ void UPlayer_DPS_Evaluation_Comp_C::ResetTimer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetTimer", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "Player_DPS_Evaluation_Comp_C", "ResetTimer"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

@@ -24,7 +24,10 @@ void UWBP_MiningBoost_Counter_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void UWBP_MiningBoost_Counter_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "Destruct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UWBP_MiningBoost_Counter_C::ExecuteUbergraph_WBP_MiningBoost_Counter(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "ExecuteUbergraph_WBP_MiningBoost_Counter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +75,10 @@ void UWBP_MiningBoost_Counter_C::SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counte
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counter", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "SequenceEvent__ENTRYPOINTWBP_MiningBoost_Counter"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +90,10 @@ void UWBP_MiningBoost_Counter_C::UpdateBoostDurationProgressBarRound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateBoostDurationProgressBarRound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MiningBoost_Counter_C", "UpdateBoostDurationProgressBarRound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

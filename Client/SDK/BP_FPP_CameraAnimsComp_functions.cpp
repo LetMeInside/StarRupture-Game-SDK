@@ -30,7 +30,10 @@ void UBP_FPP_CameraAnimsComp_C::ExecuteUbergraph_BP_FPP_CameraAnimsComp(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "ExecuteUbergraph_BP_FPP_CameraAnimsComp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UBP_FPP_CameraAnimsComp_C::GetOwningCameraSpringArm(class USpringArmCompone
 
 	Params::BP_FPP_CameraAnimsComp_C_GetOwningCameraSpringArm Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "GetOwningCameraSpringArm"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Camera != nullptr)
 		*Camera = Parms.Camera;
@@ -65,7 +71,10 @@ void UBP_FPP_CameraAnimsComp_C::GetOwningPlayerController(class APlayerControlle
 
 	Params::BP_FPP_CameraAnimsComp_C_GetOwningPlayerController Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "GetOwningPlayerController"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Player_Controller != nullptr)
 		*Player_Controller = Parms.Player_Controller;
@@ -84,7 +93,10 @@ void UBP_FPP_CameraAnimsComp_C::GetOwningSkeletalMeshComponent(class USkeletalMe
 
 	Params::BP_FPP_CameraAnimsComp_C_GetOwningSkeletalMeshComponent Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "GetOwningSkeletalMeshComponent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Skeletal_Mesh_Comp != nullptr)
 		*Skeletal_Mesh_Comp = Parms.Skeletal_Mesh_Comp;
@@ -105,7 +117,10 @@ void UBP_FPP_CameraAnimsComp_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -123,7 +138,10 @@ void UBP_FPP_CameraAnimsComp_C::SetCameraAnimEnabled(bool New_Enabled)
 
 	Parms.New_Enabled = New_Enabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "SetCameraAnimEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -141,7 +159,10 @@ void UBP_FPP_CameraAnimsComp_C::UpdateCameraLocation(double Delta_Seconds)
 
 	Parms.Delta_Seconds = Delta_Seconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "UpdateCameraLocation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -159,7 +180,10 @@ void UBP_FPP_CameraAnimsComp_C::UpdateCameraRotation(double Delta_Seconds)
 
 	Parms.Delta_Seconds = Delta_Seconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "UpdateCameraRotation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -171,7 +195,10 @@ void UBP_FPP_CameraAnimsComp_C::ZeroBlendPitch()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ZeroBlendPitch", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "ZeroBlendPitch"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -183,7 +210,10 @@ void UBP_FPP_CameraAnimsComp_C::ZeroBlendPitchTimer()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ZeroBlendPitchTimer", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FPP_CameraAnimsComp_C", "ZeroBlendPitchTimer"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

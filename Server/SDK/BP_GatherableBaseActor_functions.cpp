@@ -32,7 +32,10 @@ void ABP_GatherableBaseActor_C::ProcessOnInstaceAdded(class UInstancedStaticMesh
 	Parms.InVisualInstancedVisualsComponent = InVisualInstancedVisualsComponent;
 	Parms.InVisualDataInstanceIdx = InVisualDataInstanceIdx;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "ProcessOnInstaceAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -44,7 +47,10 @@ void ABP_GatherableBaseActor_C::ProcessMeshInstancing()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessMeshInstancing", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "ProcessMeshInstancing"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -56,7 +62,10 @@ void ABP_GatherableBaseActor_C::ProcessMeshInstanceRemoval()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ProcessMeshInstanceRemoval", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "ProcessMeshInstanceRemoval"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -74,7 +83,10 @@ void ABP_GatherableBaseActor_C::ProcessDataFloatsAfterDepletion(const struct FVe
 
 	Parms.InInteractingActorLocation = std::move(InInteractingActorLocation);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "ProcessDataFloatsAfterDepletion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -86,7 +98,10 @@ void ABP_GatherableBaseActor_C::PostPCGSpawnInstanceInitialize()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PostPCGSpawnInstanceInitialize", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "PostPCGSpawnInstanceInitialize"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -98,7 +113,10 @@ void ABP_GatherableBaseActor_C::InitializeInstance()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitializeInstance", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "InitializeInstance"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -116,7 +134,10 @@ void ABP_GatherableBaseActor_C::ExecuteUbergraph_BP_GatherableBaseActor(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "ExecuteUbergraph_BP_GatherableBaseActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -128,7 +149,10 @@ void ABP_GatherableBaseActor_C::DebugProcessRegularVisualization()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DebugProcessRegularVisualization", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "DebugProcessRegularVisualization"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -140,7 +164,10 @@ void ABP_GatherableBaseActor_C::BP_ShowInitVisuals()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_ShowInitVisuals", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "BP_ShowInitVisuals"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -158,7 +185,10 @@ void ABP_GatherableBaseActor_C::BP_ShowDepletedVisuals(const struct FVector& InI
 
 	Parms.InInteractingActorLocation = std::move(InInteractingActorLocation);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "BP_ShowDepletedVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -176,7 +206,10 @@ void ABP_GatherableBaseActor_C::BP_OnVisualInstanceAdded(const struct FCrGathera
 
 	Parms.InVisualData = std::move(InVisualData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "BP_OnVisualInstanceAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -188,7 +221,10 @@ void ABP_GatherableBaseActor_C::BP_OnRemoveInstancedVisualsRequested()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnRemoveInstancedVisualsRequested", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "BP_OnRemoveInstancedVisualsRequested"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -208,7 +244,10 @@ void ABP_GatherableBaseActor_C::BP_OnDepletedCosmetics(const struct FVector& InI
 	Parms.InInteractingActorLocation = std::move(InInteractingActorLocation);
 	Parms.InInteractingPlayer = InInteractingPlayer;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "BP_OnDepletedCosmetics"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -220,7 +259,10 @@ void ABP_GatherableBaseActor_C::BP_DebugToggleRegularVisualization()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_DebugToggleRegularVisualization", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GatherableBaseActor_C", "BP_DebugToggleRegularVisualization"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

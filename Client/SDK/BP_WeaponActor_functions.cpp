@@ -30,7 +30,10 @@ void ABP_WeaponActor_C::ExecuteUbergraph_BP_WeaponActor(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "ExecuteUbergraph_BP_WeaponActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ struct FTransform ABP_WeaponActor_C::GetAimSocketTransformForADS()
 
 	Params::BP_WeaponActor_C_GetAimSocketTransformForADS Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetAimSocketTransformForADS"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -64,7 +70,10 @@ int32 ABP_WeaponActor_C::GetAmmoCount()
 
 	Params::BP_WeaponActor_C_GetAmmoCount Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetAmmoCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -86,7 +95,10 @@ bool ABP_WeaponActor_C::GetLeftHandIKSocketTransform(class FName SocketName, str
 
 	Parms.SocketName = SocketName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetLeftHandIKSocketTransform"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutTransform != nullptr)
 		*OutTransform = std::move(Parms.OutTransform);
@@ -107,7 +119,10 @@ int32 ABP_WeaponActor_C::GetMagAmmoCount()
 
 	Params::BP_WeaponActor_C_GetMagAmmoCount Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetMagAmmoCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -125,7 +140,10 @@ int32 ABP_WeaponActor_C::GetMagMaxAmmoCount()
 
 	Params::BP_WeaponActor_C_GetMagMaxAmmoCount Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetMagMaxAmmoCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -143,7 +161,10 @@ void ABP_WeaponActor_C::HasAmmo(bool* Result)
 
 	Params::BP_WeaponActor_C_HasAmmo Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "HasAmmo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -158,7 +179,10 @@ void ABP_WeaponActor_C::OnBPWeaponPostEquip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPostEquip", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "OnBPWeaponPostEquip"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -170,7 +194,10 @@ void ABP_WeaponActor_C::OnBPWeaponPreUnequip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPreUnequip", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "OnBPWeaponPreUnequip"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -186,7 +213,10 @@ bool ABP_WeaponActor_C::UpdateWeaponVisualsForMods()
 
 	Params::BP_WeaponActor_C_UpdateWeaponVisualsForMods Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "UpdateWeaponVisualsForMods"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -200,7 +230,10 @@ void ABP_WeaponActor_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -216,7 +249,10 @@ void ABP_WeaponActor_C::GetRateOfFireInSeconds(double* ROFInSeconds) const
 
 	Params::BP_WeaponActor_C_GetRateOfFireInSeconds Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_WeaponActor_C", "GetRateOfFireInSeconds"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (ROFInSeconds != nullptr)
 		*ROFInSeconds = Parms.ROFInSeconds;

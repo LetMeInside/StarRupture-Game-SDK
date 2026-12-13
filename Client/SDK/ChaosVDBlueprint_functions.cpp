@@ -38,12 +38,15 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawBox(const class UObject* Wo
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawBox"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -71,12 +74,15 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawLine(const class UObject* W
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawLine"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -104,12 +110,15 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawSphere(const class UObject*
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawSphere"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -137,12 +146,15 @@ void UChaosVDRuntimeBlueprintLibrary::RecordDebugDrawVector(const class UObject*
 	Parms.Tag = Tag;
 	Parms.Color = std::move(Color);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosVDRuntimeBlueprintLibrary", "RecordDebugDrawVector"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

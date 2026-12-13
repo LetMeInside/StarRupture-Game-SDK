@@ -26,12 +26,15 @@ void UGLTFExportOptions::ResetToDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GLTFExportOptions", "ResetToDefault");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GLTFExportOptions", "ResetToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -59,12 +62,15 @@ bool UGLTFExporter::ExportToGLTF(class UObject* Object, const class FString& Fil
 	Parms.OPTIONS = OPTIONS;
 	Parms.SelectedActors = std::move(SelectedActors);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GLTFExporter", "ExportToGLTF"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMessages != nullptr)
 		*OutMessages = std::move(Parms.OutMessages);
@@ -83,12 +89,15 @@ void UGLTFProxyOptions::ResetToDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GLTFProxyOptions", "ResetToDefault");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GLTFProxyOptions", "ResetToDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

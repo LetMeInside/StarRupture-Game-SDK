@@ -32,12 +32,15 @@ void UCustomMeshComponent::AddCustomMeshTriangles(const TArray<struct FCustomMes
 
 	Parms.Triangles = std::move(Triangles);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "AddCustomMeshTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -51,12 +54,15 @@ void UCustomMeshComponent::ClearCustomMeshTriangles()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CustomMeshComponent", "ClearCustomMeshTriangles");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "ClearCustomMeshTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -77,12 +83,15 @@ bool UCustomMeshComponent::SetCustomMeshTriangles(const TArray<struct FCustomMes
 
 	Parms.Triangles = std::move(Triangles);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CustomMeshComponent", "SetCustomMeshTriangles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

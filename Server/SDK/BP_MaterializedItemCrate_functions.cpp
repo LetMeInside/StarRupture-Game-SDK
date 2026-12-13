@@ -24,7 +24,10 @@ void ABP_MaterializedItemCrate_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_MaterializedItemCrate_C::SetPackageVisibility(bool New_Visibility)
 
 	Parms.New_Visibility = New_Visibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "SetPackageVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_MaterializedItemCrate_C::Set_Elements_Visibility(bool bNewVisibility)
 
 	Parms.bNewVisibility = bNewVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Set Elements Visibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_MaterializedItemCrate_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -84,7 +96,10 @@ void ABP_MaterializedItemCrate_C::PlaySound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlaySound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "PlaySound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -104,7 +119,10 @@ void ABP_MaterializedItemCrate_C::MaterializePackageOnce(double Duration_0, bool
 	Parms.Duration_0 = Duration_0;
 	Parms.Ignore_Visility = Ignore_Visility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "MaterializePackageOnce"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -124,7 +142,10 @@ void ABP_MaterializedItemCrate_C::Materialize_Package_In_Loop(double Duration_0,
 	Parms.Duration_0 = Duration_0;
 	Parms.Ignore_Visility = Ignore_Visility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Materialize Package In Loop"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -142,7 +163,10 @@ void ABP_MaterializedItemCrate_C::Interrupt(bool Visibility)
 
 	Parms.Visibility = Visibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "Interrupt"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -160,7 +184,10 @@ void ABP_MaterializedItemCrate_C::ExecuteUbergraph_BP_MaterializedItemCrate(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrate_C", "ExecuteUbergraph_BP_MaterializedItemCrate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::ExecuteUbergraph_BP_Melee_Tie
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "ExecuteUbergraph_BP_Melee_Tier3_Ragdoll_DeathSequenceActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnDissolveProgressChanged(flo
 
 	Parms.DissolveProgress = DissolveProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnDissolveProgressChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnPrepareRagdollType()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareRagdollType", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnPrepareRagdollType"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnRagdollStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRagdollStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnRagdollStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnReuse(const struct FTransfo
 
 	Parms.Transform = std::move(Transform);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnReuse"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +117,10 @@ void ABP_Melee_Tier3_Ragdoll_DeathSequenceActor_C::OnTakenFromPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnTakenFromPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Ragdoll_DeathSequenceActor_C", "OnTakenFromPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

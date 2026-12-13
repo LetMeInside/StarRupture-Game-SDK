@@ -28,7 +28,10 @@ bool ABP_Foundable_OutsDeadBody_sitting_light_C::OnStorageEmptied()
 
 	Params::BP_Foundable_OutsDeadBody_sitting_light_C_OnStorageEmptied Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_sitting_light_C", "OnStorageEmptied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

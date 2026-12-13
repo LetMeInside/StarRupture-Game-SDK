@@ -150,7 +150,10 @@ void UObject::ExecuteUbergraph(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Object", "ExecuteUbergraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

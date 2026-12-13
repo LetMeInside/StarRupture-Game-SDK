@@ -30,7 +30,10 @@ void UWBP_InventoryItemContainer_C::ExecuteUbergraph_WBP_InventoryItemContainer(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryItemContainer_C", "ExecuteUbergraph_WBP_InventoryItemContainer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_InventoryItemContainer_C::SetNoBackground()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNoBackground", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryItemContainer_C", "SetNoBackground"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_InventoryItemContainer_C::SetSlotOffset(class UGridSlot* InSlot)
 
 	Parms.InSlot = InSlot;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryItemContainer_C", "SetSlotOffset"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

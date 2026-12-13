@@ -37,12 +37,15 @@ struct FVector UAnimCharacterMovementLibrary::PredictGroundMovementPivotLocation
 	Parms.Velocity = std::move(Velocity);
 	Parms.GroundFriction = GroundFriction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimCharacterMovementLibrary", "PredictGroundMovementPivotLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -75,12 +78,15 @@ struct FVector UAnimCharacterMovementLibrary::PredictGroundMovementStopLocation(
 	Parms.BrakingFrictionFactor = BrakingFrictionFactor;
 	Parms.BrakingDecelerationWalking = BrakingDecelerationWalking;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimCharacterMovementLibrary", "PredictGroundMovementStopLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -111,12 +117,15 @@ struct FSequenceEvaluatorReference UAnimDistanceMatchingLibrary::AdvanceTimeByDi
 	Parms.DistanceCurveName = DistanceCurveName;
 	Parms.PlayRateClamp = std::move(PlayRateClamp);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "AdvanceTimeByDistanceMatching"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -143,12 +152,15 @@ struct FSequenceEvaluatorReference UAnimDistanceMatchingLibrary::DistanceMatchTo
 	Parms.DistanceToTarget = DistanceToTarget;
 	Parms.DistanceCurveName = DistanceCurveName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "DistanceMatchToTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -175,12 +187,15 @@ struct FSequencePlayerReference UAnimDistanceMatchingLibrary::SetPlayrateToMatch
 	Parms.SpeedToMatch = SpeedToMatch;
 	Parms.PlayRateClamp = std::move(PlayRateClamp);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimDistanceMatchingLibrary", "SetPlayrateToMatchSpeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

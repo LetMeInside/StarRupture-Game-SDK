@@ -30,7 +30,10 @@ void ABP_ForgottenEngine_MissingPart_EngineControlStation_C::ExecuteUbergraph_BP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_MissingPart_EngineControlStation_C", "ExecuteUbergraph_BP_ForgottenEngine_MissingPart_EngineControlStation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_ForgottenEngine_MissingPart_EngineControlStation_C::OnMachineActivated(
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMachineActivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_ForgottenEngine_MissingPart_EngineControlStation_C", "OnMachineActivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

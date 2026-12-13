@@ -24,7 +24,10 @@ void UAuActorWidgetBase::BP_OnHideWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnHideWidget", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuActorWidgetBase", "BP_OnHideWidget"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -44,7 +47,10 @@ void UAuActorWidgetBase::BP_OnShowForActor(class AActor* InActor, class APlayerC
 	Parms.InActor = InActor;
 	Parms.InPc = InPc;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuActorWidgetBase", "BP_OnShowForActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,12 +70,15 @@ void UAuActorWidgetsSubsystem::HideWidgetsByContext(class FName InContextName)
 
 	Parms.InContextName = InContextName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorWidgetsSubsystem", "HideWidgetsByContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -89,12 +98,15 @@ void UAuActorWidgetsSubsystem::HideWidgetsByContexts(const TArray<class FName>& 
 
 	Parms.InContextNames = std::move(InContextNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorWidgetsSubsystem", "HideWidgetsByContexts"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

@@ -30,7 +30,10 @@ void UAuUW_NotificationContainer::OnNotificationAdded(class UAuUW_NotificationBa
 
 	Parms.NewNotification = NewNotification;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuUW_NotificationContainer", "OnNotificationAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UAuUW_NotificationContainer::OnNotificationRemoved(class UAuUW_Notification
 
 	Parms.NewNotification = NewNotification;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuUW_NotificationContainer", "OnNotificationRemoved"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

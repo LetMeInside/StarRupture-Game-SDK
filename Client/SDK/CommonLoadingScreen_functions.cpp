@@ -30,12 +30,15 @@ class FString ULoadingScreenManager::GetDebugReasonForShowingOrHidingLoadingScre
 
 	Params::LoadingScreenManager_GetDebugReasonForShowingOrHidingLoadingScreen Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoadingScreenManager", "GetDebugReasonForShowingOrHidingLoadingScreen"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -60,12 +63,15 @@ class ULoadingProcessTask* ULoadingProcessTask::CreateLoadingScreenProcessTask(c
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ShowLoadingScreenReason = std::move(ShowLoadingScreenReason);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "CreateLoadingScreenProcessTask"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -87,12 +93,15 @@ void ULoadingProcessTask::SetShowLoadingScreenReason(const class FString& InReas
 
 	Parms.InReason = std::move(InReason);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "SetShowLoadingScreenReason"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -106,12 +115,15 @@ void ULoadingProcessTask::Unregister()
 	if (Func == nullptr)
 		Func = Class->GetFunction("LoadingProcessTask", "Unregister");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LoadingProcessTask", "Unregister"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

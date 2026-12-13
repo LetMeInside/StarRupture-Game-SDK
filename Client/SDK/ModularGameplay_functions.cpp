@@ -34,12 +34,15 @@ void UGameFrameworkComponentManager::AddReceiver(class AActor* Receiver, bool bA
 	Parms.Receiver = Receiver;
 	Parms.bAddOnlyInGameWorlds = bAddOnlyInGameWorlds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "AddReceiver"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -68,12 +71,15 @@ bool UGameFrameworkComponentManager::RegisterAndCallForActorInitState(class AAct
 	Parms.Delegate = Delegate;
 	Parms.bCallImmediately = bCallImmediately;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RegisterAndCallForActorInitState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -104,12 +110,15 @@ bool UGameFrameworkComponentManager::RegisterAndCallForClassInitState(TSoftClass
 	Parms.Delegate = Delegate;
 	Parms.bCallImmediately = bCallImmediately;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RegisterAndCallForClassInitState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -131,12 +140,15 @@ void UGameFrameworkComponentManager::RemoveReceiver(class AActor* Receiver)
 
 	Parms.Receiver = Receiver;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "RemoveReceiver"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -160,12 +172,15 @@ void UGameFrameworkComponentManager::SendExtensionEvent(class AActor* Receiver, 
 	Parms.EventName = EventName;
 	Parms.bOnlyInGameWorlds = bOnlyInGameWorlds;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "SendExtensionEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -188,12 +203,15 @@ bool UGameFrameworkComponentManager::UnregisterActorInitStateDelegate(class AAct
 	Parms.Actor = Actor;
 	Parms.DelegateToRemove = DelegateToRemove;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "UnregisterActorInitStateDelegate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -218,12 +236,15 @@ bool UGameFrameworkComponentManager::UnregisterClassInitStateDelegate(TSoftClass
 	Parms.ActorClass = ActorClass;
 	Parms.DelegateToRemove = DelegateToRemove;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkComponentManager", "UnregisterClassInitStateDelegate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -239,10 +260,8 @@ bool UGameFrameworkComponentManager::UnregisterClassInitStateDelegate(TSoftClass
 
 bool IGameFrameworkInitStateInterface::RegisterAndCallForInitStateChange(const struct FGameplayTag& RequiredState, TDelegate<void(const struct FActorInitStateChangedParams& Params_0)> Delegate, bool bCallImmediately)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GameFrameworkInitStateInterface", "RegisterAndCallForInitStateChange");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RegisterAndCallForInitStateChange", FnName));
 
 	Params::GameFrameworkInitStateInterface_RegisterAndCallForInitStateChange Parms{};
 
@@ -250,12 +269,15 @@ bool IGameFrameworkInitStateInterface::RegisterAndCallForInitStateChange(const s
 	Parms.Delegate = Delegate;
 	Parms.bCallImmediately = bCallImmediately;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "RegisterAndCallForInitStateChange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -269,21 +291,22 @@ bool IGameFrameworkInitStateInterface::RegisterAndCallForInitStateChange(const s
 
 bool IGameFrameworkInitStateInterface::UnregisterInitStateDelegate(TDelegate<void(const struct FActorInitStateChangedParams& Params_0)> Delegate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GameFrameworkInitStateInterface", "UnregisterInitStateDelegate");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UnregisterInitStateDelegate", FnName));
 
 	Params::GameFrameworkInitStateInterface_UnregisterInitStateDelegate Parms{};
 
 	Parms.Delegate = Delegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "UnregisterInitStateDelegate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -296,19 +319,20 @@ bool IGameFrameworkInitStateInterface::UnregisterInitStateDelegate(TDelegate<voi
 
 class FName IGameFrameworkInitStateInterface::GetFeatureName() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GameFrameworkInitStateInterface", "GetFeatureName");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetFeatureName", FnName));
 
 	Params::GameFrameworkInitStateInterface_GetFeatureName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "GetFeatureName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -321,19 +345,20 @@ class FName IGameFrameworkInitStateInterface::GetFeatureName() const
 
 struct FGameplayTag IGameFrameworkInitStateInterface::GetInitState() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GameFrameworkInitStateInterface", "GetInitState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetInitState", FnName));
 
 	Params::GameFrameworkInitStateInterface_GetInitState Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "GetInitState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -347,21 +372,22 @@ struct FGameplayTag IGameFrameworkInitStateInterface::GetInitState() const
 
 bool IGameFrameworkInitStateInterface::HasReachedInitState(const struct FGameplayTag& DesiredState) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GameFrameworkInitStateInterface", "HasReachedInitState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"HasReachedInitState", FnName));
 
 	Params::GameFrameworkInitStateInterface_HasReachedInitState Parms{};
 
 	Parms.DesiredState = std::move(DesiredState);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFrameworkInitStateInterface", "HasReachedInitState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

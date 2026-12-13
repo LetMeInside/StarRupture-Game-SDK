@@ -30,7 +30,10 @@ void ABP_Modular_Ladder_C::AddCharacterToLadder(const class ACrCharacterPlayerBa
 
 	Parms.NewCharacter = NewCharacter;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "AddCharacterToLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -58,7 +61,10 @@ void ABP_Modular_Ladder_C::BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBound
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +88,10 @@ void ABP_Modular_Ladder_C::BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBound
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +109,10 @@ void ABP_Modular_Ladder_C::ExecuteUbergraph_BP_Modular_Ladder(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "ExecuteUbergraph_BP_Modular_Ladder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -112,7 +124,10 @@ void ABP_Modular_Ladder_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -130,7 +145,10 @@ void ABP_Modular_Ladder_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -148,7 +166,10 @@ void ABP_Modular_Ladder_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -166,7 +187,10 @@ void ABP_Modular_Ladder_C::RemoveCharacterFromLadder(const class ACrCharacterPla
 
 	Parms.Character = Character;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "RemoveCharacterFromLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -184,7 +208,10 @@ void ABP_Modular_Ladder_C::TryTriggerFootstep(class ACrCharacterPlayerBase* Char
 
 	Parms.Character = Character;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "TryTriggerFootstep"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -196,7 +223,10 @@ void ABP_Modular_Ladder_C::UpdateCharactersHights()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateCharactersHights", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_Ladder_C", "UpdateCharactersHights"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

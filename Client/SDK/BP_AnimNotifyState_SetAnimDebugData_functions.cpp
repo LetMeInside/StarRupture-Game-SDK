@@ -37,7 +37,10 @@ bool UBP_AnimNotifyState_SetAnimDebugData_C::Received_NotifyBegin(class USkeleta
 	Parms.TotalDuration = TotalDuration;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetAnimDebugData_C", "Received_NotifyBegin"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -62,7 +65,10 @@ bool UBP_AnimNotifyState_SetAnimDebugData_C::Received_NotifyEnd(class USkeletalM
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_SetAnimDebugData_C", "Received_NotifyEnd"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

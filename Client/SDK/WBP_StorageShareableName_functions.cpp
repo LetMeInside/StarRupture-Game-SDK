@@ -28,7 +28,10 @@ class FText UWBP_StorageShareableName_C::GetText()
 
 	Params::WBP_StorageShareableName_C_GetText Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StorageShareableName_C", "GetText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -48,7 +51,10 @@ void UWBP_StorageShareableName_C::SetHeight(int32 InHeight)
 
 	Parms.InHeight = InHeight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StorageShareableName_C", "SetHeight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -67,7 +73,10 @@ class FText UWBP_StorageShareableName_C::UpdateName(class ACrBuildingActorBase* 
 
 	Parms.Owning_Building = Owning_Building;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_StorageShareableName_C", "UpdateName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

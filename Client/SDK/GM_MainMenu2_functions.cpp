@@ -24,7 +24,10 @@ void AGM_MainMenu2_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GM_MainMenu2_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void AGM_MainMenu2_C::ExecuteUbergraph_GM_MainMenu2(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GM_MainMenu2_C", "ExecuteUbergraph_GM_MainMenu2"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

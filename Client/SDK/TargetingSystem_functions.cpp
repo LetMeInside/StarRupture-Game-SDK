@@ -39,12 +39,15 @@ class UAbilityTask_PerformTargeting* UAbilityTask_PerformTargeting::PerformFilte
 	Parms.InTargets = std::move(InTargets);
 	Parms.bAllowAsync = bAllowAsync;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PerformTargeting", "PerformFilteringRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -71,12 +74,15 @@ class UAbilityTask_PerformTargeting* UAbilityTask_PerformTargeting::PerformTarge
 	Parms.InTargetingPreset = InTargetingPreset;
 	Parms.bAllowAsync = bAllowAsync;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AbilityTask_PerformTargeting", "PerformTargetingRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -105,12 +111,15 @@ class UAsyncAction_PerformTargeting* UAsyncAction_PerformTargeting::PerformFilte
 	Parms.bUseAsyncTargeting_0 = bUseAsyncTargeting_0;
 	Parms.InTargets = std::move(InTargets);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_PerformTargeting", "PerformFilteringRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -137,12 +146,15 @@ class UAsyncAction_PerformTargeting* UAsyncAction_PerformTargeting::PerformTarge
 	Parms.TargetingPreset_0 = TargetingPreset_0;
 	Parms.bUseAsyncTargeting_0 = bUseAsyncTargeting_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_PerformTargeting", "PerformTargetingRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -162,12 +174,15 @@ struct FTargetingRequestHandle UAsyncAction_PerformTargeting::GetTargetingHandle
 
 	Params::AsyncAction_PerformTargeting_GetTargetingHandle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_PerformTargeting", "GetTargetingHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -190,12 +205,15 @@ class UTargetingSubsystem* UTargetingTask::GetTargetingSubsystem(const struct FT
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingTask", "GetTargetingSubsystem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -218,7 +236,10 @@ bool USimpleTargetingFilterTask::BP_ShouldFilterTarget(const struct FTargetingRe
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.TargetData = std::move(TargetData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "SimpleTargetingFilterTask", "BP_ShouldFilterTarget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -243,12 +264,15 @@ bool USimpleTargetingSelectionTask::AddHitResult(const struct FTargetingRequestH
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.HitResult = std::move(HitResult);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SimpleTargetingSelectionTask", "AddHitResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -273,12 +297,15 @@ bool USimpleTargetingSelectionTask::AddTargetActor(const struct FTargetingReques
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.Actor = Actor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SimpleTargetingSelectionTask", "AddTargetActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -300,12 +327,15 @@ void USimpleTargetingSelectionTask::SelectTargets(const struct FTargetingRequest
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.SourceContext = std::move(SourceContext);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SimpleTargetingSelectionTask", "SelectTargets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -326,7 +356,10 @@ float USimpleTargetingSortTask::BP_GetScoreForTarget(const struct FTargetingRequ
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.TargetData = std::move(TargetData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "SimpleTargetingSortTask", "BP_GetScoreForTarget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -347,12 +380,15 @@ struct FVector UTargetingSelectionTask_AOE::GetSourceLocation(const struct FTarg
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_AOE", "GetSourceLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -373,12 +409,15 @@ struct FVector UTargetingSelectionTask_AOE::GetSourceOffset(const struct FTarget
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_AOE", "GetSourceOffset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -399,12 +438,15 @@ struct FQuat UTargetingSelectionTask_AOE::GetSourceRotation(const struct FTarget
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_AOE", "GetSourceRotation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -425,12 +467,15 @@ void UTargetingSelectionTask_Trace::GetAdditionalActorsToIgnore(const struct FTa
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetAdditionalActorsToIgnore"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAdditionalActorsToIgnore != nullptr)
 		*OutAdditionalActorsToIgnore = std::move(Parms.OutAdditionalActorsToIgnore);
@@ -452,12 +497,15 @@ struct FVector UTargetingSelectionTask_Trace::GetSourceLocation(const struct FTa
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetSourceLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -478,12 +526,15 @@ struct FVector UTargetingSelectionTask_Trace::GetSourceOffset(const struct FTarg
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetSourceOffset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -504,12 +555,15 @@ struct FVector UTargetingSelectionTask_Trace::GetSweptTraceBoxHalfExtents(const 
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetSweptTraceBoxHalfExtents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -530,12 +584,15 @@ float UTargetingSelectionTask_Trace::GetSweptTraceCapsuleHalfHeight(const struct
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetSweptTraceCapsuleHalfHeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -556,12 +613,15 @@ float UTargetingSelectionTask_Trace::GetSweptTraceRadius(const struct FTargeting
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetSweptTraceRadius"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -582,12 +642,15 @@ struct FRotator UTargetingSelectionTask_Trace::GetSweptTraceRotation(const struc
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetSweptTraceRotation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -608,12 +671,15 @@ struct FVector UTargetingSelectionTask_Trace::GetTraceDirection(const struct FTa
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetTraceDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -634,12 +700,15 @@ float UTargetingSelectionTask_Trace::GetTraceLength(const struct FTargetingReque
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSelectionTask_Trace", "GetTraceLength"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -663,12 +732,15 @@ void UTargetingSubsystem::OverrideCollisionQueryTaskData(const struct FTargeting
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CollisionQueryDataOverride = std::move(CollisionQueryDataOverride);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "OverrideCollisionQueryTaskData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -692,12 +764,15 @@ void UTargetingSubsystem::ExecuteTargetingRequest(const class UTargetingPreset* 
 	Parms.InSourceContext = std::move(InSourceContext);
 	Parms.CompletionDynamicDelegate = CompletionDynamicDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "ExecuteTargetingRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -717,12 +792,15 @@ void UTargetingSubsystem::RemoveAsyncTargetingRequestWithHandle(struct FTargetin
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "RemoveAsyncTargetingRequestWithHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	TargetingHandle = std::move(Parms.TargetingHandle);
 }
@@ -749,12 +827,15 @@ struct FTargetingRequestHandle UTargetingSubsystem::StartAsyncTargetingRequest(c
 	Parms.InSourceContext = std::move(InSourceContext);
 	Parms.CompletionDynamicDelegate = CompletionDynamicDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "StartAsyncTargetingRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -777,12 +858,15 @@ void UTargetingSubsystem::GetTargetingResults(const struct FTargetingRequestHand
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "GetTargetingResults"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTargets != nullptr)
 		*OutTargets = std::move(Parms.OutTargets);
@@ -806,12 +890,15 @@ void UTargetingSubsystem::GetTargetingResultsActors(const struct FTargetingReque
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "GetTargetingResultsActors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Targets != nullptr)
 		*Targets = std::move(Parms.Targets);
@@ -835,12 +922,15 @@ struct FTargetingSourceContext UTargetingSubsystem::GetTargetingSourceContext(co
 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TargetingSubsystem", "GetTargetingSourceContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

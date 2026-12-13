@@ -30,7 +30,10 @@ void ABP_MeteorCatcher_C::ExecuteUbergraph_BP_MeteorCatcher(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MeteorCatcher_C", "ExecuteUbergraph_BP_MeteorCatcher"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -51,7 +54,10 @@ void ABP_MeteorCatcher_C::Get_Meshes(class USceneComponent* Static_0, class USce
 	Parms.Static_0 = Static_0;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MeteorCatcher_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);
@@ -72,7 +78,10 @@ void ABP_MeteorCatcher_C::OnBuildingStateChanged(ECrBuildingState InState)
 
 	Parms.InState = InState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MeteorCatcher_C", "OnBuildingStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

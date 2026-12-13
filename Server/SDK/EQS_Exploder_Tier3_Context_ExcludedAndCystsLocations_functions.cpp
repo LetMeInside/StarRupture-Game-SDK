@@ -33,7 +33,10 @@ void UEQS_Exploder_Tier3_Context_ExcludedAndCystsLocations_C::ProvideLocationsSe
 	Parms.QuerierObject_ProvideLocationsSet = QuerierObject_ProvideLocationsSet;
 	Parms.QuerierActor_ProvideLocationsSet = QuerierActor_ProvideLocationsSet;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "EQS_Exploder_Tier3_Context_ExcludedAndCystsLocations_C", "ProvideLocationsSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (ResultingLocationSet_ProvideLocationsSet != nullptr)
 		*ResultingLocationSet_ProvideLocationsSet = std::move(Parms.ResultingLocationSet_ProvideLocationsSet);

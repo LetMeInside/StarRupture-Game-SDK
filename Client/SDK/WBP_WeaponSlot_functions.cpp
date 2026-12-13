@@ -30,7 +30,10 @@ void UWBP_WeaponSlot_C::ExecuteUbergraph_WBP_WeaponSlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "ExecuteUbergraph_WBP_WeaponSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ class UWidget* UWBP_WeaponSlot_C::Get_ModsBox_ToolTipWidget_0()
 
 	Params::WBP_WeaponSlot_C_Get_ModsBox_ToolTipWidget_0 Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "Get_ModsBox_ToolTipWidget_0"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -64,7 +70,10 @@ class UWidget* UWBP_WeaponSlot_C::GetTooltipWidget()
 
 	Params::WBP_WeaponSlot_C_GetTooltipWidget Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "GetTooltipWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -78,7 +87,10 @@ void UWBP_WeaponSlot_C::SetEmptySlot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptySlot", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetEmptySlot"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void UWBP_WeaponSlot_C::SetIcon(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void UWBP_WeaponSlot_C::SetTitle(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponSlot_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

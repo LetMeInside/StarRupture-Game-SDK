@@ -34,12 +34,15 @@ struct FRigidBodyAnimNodeReference UAnimNodeRigidBodyLibrary::ConvertToRigidBody
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "ConvertToRigidBodyAnimNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -66,12 +69,15 @@ void UAnimNodeRigidBodyLibrary::ConvertToRigidBodyAnimNodePure(const struct FAni
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "ConvertToRigidBodyAnimNodePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (RigidBodyAnimNode != nullptr)
 		*RigidBodyAnimNode = std::move(Parms.RigidBodyAnimNode);
@@ -100,12 +106,15 @@ struct FRigidBodyAnimNodeReference UAnimNodeRigidBodyLibrary::SetOverridePhysics
 	Parms.Node = std::move(Node);
 	Parms.PhysicsAsset = PhysicsAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimNodeRigidBodyLibrary", "SetOverridePhysicsAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -129,12 +138,15 @@ struct FBlendSpaceReference UBlendSpaceLibrary::ConvertToBlendSpace(const struct
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "ConvertToBlendSpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -161,12 +173,15 @@ void UBlendSpaceLibrary::ConvertToBlendSpacePure(const struct FAnimNodeReference
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "ConvertToBlendSpacePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (BlendSpace != nullptr)
 		*BlendSpace = std::move(Parms.BlendSpace);
@@ -193,12 +208,15 @@ struct FVector UBlendSpaceLibrary::GetFilteredPosition(const struct FBlendSpaceR
 
 	Parms.BlendSpace = std::move(BlendSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "GetFilteredPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -221,12 +239,15 @@ struct FVector UBlendSpaceLibrary::GetPosition(const struct FBlendSpaceReference
 
 	Parms.BlendSpace = std::move(BlendSpace);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "GetPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -250,12 +271,15 @@ void UBlendSpaceLibrary::SnapToPosition(const struct FBlendSpaceReference& Blend
 	Parms.BlendSpace = std::move(BlendSpace);
 	Parms.NewPosition = std::move(NewPosition);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpaceLibrary", "SnapToPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -267,16 +291,19 @@ void UBlendSpaceLibrary::SnapToPosition(const struct FBlendSpaceReference& Blend
 bool ISequencerAnimationOverride::AllowsCinematicOverride() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"AllowsCinematicOverride", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AllowsCinematicOverride", FnName));
 
 	Params::SequencerAnimationOverride_AllowsCinematicOverride Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencerAnimationOverride", "AllowsCinematicOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -290,16 +317,19 @@ bool ISequencerAnimationOverride::AllowsCinematicOverride() const
 TArray<class FName> ISequencerAnimationOverride::GetSequencerAnimSlotNames() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetSequencerAnimSlotNames", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetSequencerAnimSlotNames", FnName));
 
 	Params::SequencerAnimationOverride_GetSequencerAnimSlotNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencerAnimationOverride", "GetSequencerAnimSlotNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -323,12 +353,15 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateMachine(const struct 
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateMachine"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AnimationState != nullptr)
 		*AnimationState = std::move(Parms.AnimationState);
@@ -356,12 +389,15 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateMachinePure(const str
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateMachinePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AnimationState != nullptr)
 		*AnimationState = std::move(Parms.AnimationState);
@@ -389,12 +425,15 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateResult(const struct F
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AnimationState != nullptr)
 		*AnimationState = std::move(Parms.AnimationState);
@@ -422,12 +461,15 @@ void UAnimationStateMachineLibrary::ConvertToAnimationStateResultPure(const stru
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "ConvertToAnimationStateResultPure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AnimationState != nullptr)
 		*AnimationState = std::move(Parms.AnimationState);
@@ -456,12 +498,15 @@ float UAnimationStateMachineLibrary::GetRelevantAnimTimeRemaining(const struct F
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetRelevantAnimTimeRemaining"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -486,12 +531,15 @@ float UAnimationStateMachineLibrary::GetRelevantAnimTimeRemainingFraction(const 
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetRelevantAnimTimeRemainingFraction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -516,12 +564,15 @@ class FName UAnimationStateMachineLibrary::GetState(const struct FAnimUpdateCont
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "GetState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -546,12 +597,15 @@ bool UAnimationStateMachineLibrary::IsStateBlendingIn(const struct FAnimUpdateCo
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "IsStateBlendingIn"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -576,12 +630,15 @@ bool UAnimationStateMachineLibrary::IsStateBlendingOut(const struct FAnimUpdateC
 	Parms.UpdateContext = std::move(UpdateContext);
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "IsStateBlendingOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -617,12 +674,15 @@ void UAnimationStateMachineLibrary::SetState(const struct FAnimUpdateContext& Up
 	Parms.AlphaBlendOption = AlphaBlendOption;
 	Parms.CustomBlendCurve = CustomBlendCurve;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationStateMachineLibrary", "SetState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -644,12 +704,15 @@ struct FAnimComponentSpacePoseContext UAnimExecutionContextLibrary::ConvertToCom
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToComponentSpacePoseContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -676,12 +739,15 @@ struct FAnimInitializationContext UAnimExecutionContextLibrary::ConvertToInitial
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToInitializationContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -708,12 +774,15 @@ struct FAnimPoseContext UAnimExecutionContextLibrary::ConvertToPoseContext(const
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToPoseContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -740,12 +809,15 @@ struct FAnimUpdateContext UAnimExecutionContextLibrary::ConvertToUpdateContext(c
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "ConvertToUpdateContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -771,12 +843,15 @@ class UAnimInstance* UAnimExecutionContextLibrary::GetAnimInstance(const struct 
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetAnimInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -801,12 +876,15 @@ struct FAnimNodeReference UAnimExecutionContextLibrary::GetAnimNodeReference(cla
 	Parms.Instance = Instance;
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetAnimNodeReference"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -829,12 +907,15 @@ float UAnimExecutionContextLibrary::GetCurrentWeight(const struct FAnimUpdateCon
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetCurrentWeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -857,12 +938,15 @@ float UAnimExecutionContextLibrary::GetDeltaTime(const struct FAnimUpdateContext
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "GetDeltaTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -885,12 +969,15 @@ bool UAnimExecutionContextLibrary::IsActive(const struct FAnimExecutionContext& 
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimExecutionContextLibrary", "IsActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -914,12 +1001,15 @@ struct FBlendListBaseReference UBlendListBaseLibrary::ConvertToBlendListBase(con
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendListBaseLibrary", "ConvertToBlendListBase"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -944,12 +1034,15 @@ void UBlendListBaseLibrary::ResetNode(const struct FBlendListBaseReference& Blen
 
 	Parms.BlendListBase = std::move(BlendListBase);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendListBaseLibrary", "ResetNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -971,12 +1064,15 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::ConvertToBlendSpaceP
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ConvertToBlendSpacePlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -1003,12 +1099,15 @@ void UBlendSpacePlayerLibrary::ConvertToBlendSpacePlayerPure(const struct FAnimN
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ConvertToBlendSpacePlayerPure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (BlendSpacePlayer != nullptr)
 		*BlendSpacePlayer = std::move(Parms.BlendSpacePlayer);
@@ -1035,12 +1134,15 @@ class UBlendSpace* UBlendSpacePlayerLibrary::GetBlendSpace(const struct FBlendSp
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetBlendSpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1063,12 +1165,15 @@ bool UBlendSpacePlayerLibrary::GetLoop(const struct FBlendSpacePlayerReference& 
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetLoop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1091,12 +1196,15 @@ float UBlendSpacePlayerLibrary::GetPlayRate(const struct FBlendSpacePlayerRefere
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetPlayRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1119,12 +1227,15 @@ struct FVector UBlendSpacePlayerLibrary::GetPosition(const struct FBlendSpacePla
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1147,12 +1258,15 @@ float UBlendSpacePlayerLibrary::GetStartPosition(const struct FBlendSpacePlayerR
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "GetStartPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1177,12 +1291,15 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetBlendSpace(const 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.BlendSpace = BlendSpace;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetBlendSpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1211,12 +1328,15 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetBlendSpaceWithIne
 	Parms.BlendSpace = BlendSpace;
 	Parms.BlendTime = BlendTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetBlendSpaceWithInertialBlending"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1241,12 +1361,15 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetLoop(const struct
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.bLoop = bLoop;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetLoop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1271,12 +1394,15 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetPlayRate(const st
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.Playrate = Playrate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetPlayRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1301,12 +1427,15 @@ struct FBlendSpacePlayerReference UBlendSpacePlayerLibrary::SetResetPlayTimeWhen
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.bReset = bReset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SetResetPlayTimeWhenBlendSpaceChanges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1329,12 +1458,15 @@ bool UBlendSpacePlayerLibrary::ShouldResetPlayTimeWhenBlendSpaceChanges(const st
 
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "ShouldResetPlayTimeWhenBlendSpaceChanges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1358,12 +1490,15 @@ void UBlendSpacePlayerLibrary::SnapToPosition(const struct FBlendSpacePlayerRefe
 	Parms.BlendSpacePlayer = std::move(BlendSpacePlayer);
 	Parms.NewPosition = std::move(NewPosition);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "BlendSpacePlayerLibrary", "SnapToPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1386,12 +1521,15 @@ float UKismetAnimationLibrary::CalculateDirection(const struct FVector& Velocity
 	Parms.Velocity = std::move(Velocity);
 	Parms.BaseRotation = std::move(BaseRotation);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "CalculateDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1424,12 +1562,15 @@ float UKismetAnimationLibrary::K2_CalculateVelocityFromPositionHistory(float Del
 	Parms.VelocityMin = VelocityMin;
 	Parms.VelocityMax = VelocityMax;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_CalculateVelocityFromPositionHistory"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	History = std::move(Parms.History);
 
@@ -1476,12 +1617,15 @@ float UKismetAnimationLibrary::K2_CalculateVelocityFromSockets(float DeltaSecond
 	Parms.EasingType = EasingType;
 	Parms.CustomCurve = std::move(CustomCurve);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_CalculateVelocityFromSockets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	History = std::move(Parms.History);
 
@@ -1510,12 +1654,15 @@ struct FVector UKismetAnimationLibrary::K2_DirectionBetweenSockets(const class U
 	Parms.SocketOrBoneNameFrom = SocketOrBoneNameFrom;
 	Parms.SocketOrBoneNameTo = SocketOrBoneNameTo;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_DirectionBetweenSockets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1556,12 +1703,15 @@ float UKismetAnimationLibrary::K2_DistanceBetweenTwoSocketsAndMapRange(const cla
 	Parms.OutRangeMin = OutRangeMin;
 	Parms.OutRangeMax = OutRangeMax;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_DistanceBetweenTwoSocketsAndMapRange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1586,12 +1736,15 @@ float UKismetAnimationLibrary::K2_EndProfilingTimer(bool bLog, const class FStri
 	Parms.bLog = bLog;
 	Parms.LogPrefix = std::move(LogPrefix);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_EndProfilingTimer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1624,12 +1777,15 @@ struct FTransform UKismetAnimationLibrary::K2_LookAt(const struct FTransform& Cu
 	Parms.UpVector = std::move(UpVector);
 	Parms.ClampConeInDegree = ClampConeInDegree;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_LookAt"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1656,12 +1812,15 @@ float UKismetAnimationLibrary::K2_MakePerlinNoiseAndRemap(float Value, float Ran
 	Parms.RangeOutMin = RangeOutMin;
 	Parms.RangeOutMax = RangeOutMax;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_MakePerlinNoiseAndRemap"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1700,12 +1859,15 @@ struct FVector UKismetAnimationLibrary::K2_MakePerlinNoiseVectorAndRemap(float X
 	Parms.RangeOutMinZ = RangeOutMinZ;
 	Parms.RangeOutMaxZ = RangeOutMaxZ;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_MakePerlinNoiseVectorAndRemap"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1721,12 +1883,15 @@ void UKismetAnimationLibrary::K2_StartProfilingTimer()
 	if (Func == nullptr)
 		Func = StaticClass()->GetFunction("KismetAnimationLibrary", "K2_StartProfilingTimer");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_StartProfilingTimer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, nullptr);
+		GetDefaultObj()->ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1762,12 +1927,15 @@ void UKismetAnimationLibrary::K2_TwoBoneIK(const struct FVector& RootPos, const 
 	Parms.StartStretchRatio = StartStretchRatio;
 	Parms.MaxStretchScale = MaxStretchScale;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "KismetAnimationLibrary", "K2_TwoBoneIK"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutJointPos != nullptr)
 		*OutJointPos = std::move(Parms.OutJointPos);
@@ -1795,12 +1963,15 @@ void ULayeredBoneBlendLibrary::ConvertToLayeredBlendPerBonePure(const struct FAn
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "ConvertToLayeredBlendPerBonePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (LayeredBoneBlend != nullptr)
 		*LayeredBoneBlend = std::move(Parms.LayeredBoneBlend);
@@ -1828,12 +1999,15 @@ struct FLayeredBoneBlendReference ULayeredBoneBlendLibrary::ConvertToLayeredBone
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "ConvertToLayeredBoneBlend"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -1859,12 +2033,15 @@ int32 ULayeredBoneBlendLibrary::GetNumPoses(const struct FLayeredBoneBlendRefere
 
 	Parms.LayeredBoneBlend = std::move(LayeredBoneBlend);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "GetNumPoses"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1893,12 +2070,15 @@ struct FLayeredBoneBlendReference ULayeredBoneBlendLibrary::SetBlendMask(const s
 	Parms.PoseIndex = PoseIndex;
 	Parms.BlendMaskName = BlendMaskName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayeredBoneBlendLibrary", "SetBlendMask"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1922,12 +2102,15 @@ struct FLinkedAnimGraphReference ULinkedAnimGraphLibrary::ConvertToLinkedAnimGra
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "ConvertToLinkedAnimGraph"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -1954,12 +2137,15 @@ void ULinkedAnimGraphLibrary::ConvertToLinkedAnimGraphPure(const struct FAnimNod
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "ConvertToLinkedAnimGraphPure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (LinkedAnimGraph != nullptr)
 		*LinkedAnimGraph = std::move(Parms.LinkedAnimGraph);
@@ -1986,12 +2172,15 @@ class UAnimInstance* ULinkedAnimGraphLibrary::GetLinkedAnimInstance(const struct
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "GetLinkedAnimInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2014,12 +2203,15 @@ bool ULinkedAnimGraphLibrary::HasLinkedAnimInstance(const struct FLinkedAnimGrap
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LinkedAnimGraphLibrary", "HasLinkedAnimInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2043,12 +2235,15 @@ struct FMirrorAnimNodeReference UMirrorAnimLibrary::ConvertToMirrorNode(const st
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "ConvertToMirrorNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -2075,12 +2270,15 @@ void UMirrorAnimLibrary::ConvertToMirrorNodePure(const struct FAnimNodeReference
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "ConvertToMirrorNodePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (MirrorNode != nullptr)
 		*MirrorNode = std::move(Parms.MirrorNode);
@@ -2107,12 +2305,15 @@ bool UMirrorAnimLibrary::GetMirror(const struct FMirrorAnimNodeReference& Mirror
 
 	Parms.MirrorNode = std::move(MirrorNode);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirror"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2135,12 +2336,15 @@ class UMirrorDataTable* UMirrorAnimLibrary::GetMirrorDataTable(const struct FMir
 
 	Parms.MirrorNode = std::move(MirrorNode);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirrorDataTable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2163,12 +2367,15 @@ float UMirrorAnimLibrary::GetMirrorTransitionBlendTime(const struct FMirrorAnimN
 
 	Parms.MirrorNode = std::move(MirrorNode);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "GetMirrorTransitionBlendTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2193,12 +2400,15 @@ struct FMirrorAnimNodeReference UMirrorAnimLibrary::SetMirror(const struct FMirr
 	Parms.MirrorNode = std::move(MirrorNode);
 	Parms.bInMirror = bInMirror;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "SetMirror"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2223,12 +2433,15 @@ struct FMirrorAnimNodeReference UMirrorAnimLibrary::SetMirrorTransitionBlendTime
 	Parms.MirrorNode = std::move(MirrorNode);
 	Parms.InBlendTime = InBlendTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MirrorAnimLibrary", "SetMirrorTransitionBlendTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2252,12 +2465,15 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::ConvertToModifyCur
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "ConvertToModifyCurveNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -2284,12 +2500,15 @@ void UModifyCurveAnimLibrary::ConvertToModifyCurveNodePure(const struct FAnimNod
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "ConvertToModifyCurveNodePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ModifyCurveNode != nullptr)
 		*ModifyCurveNode = std::move(Parms.ModifyCurveNode);
@@ -2316,12 +2535,15 @@ float UModifyCurveAnimLibrary::GetAlpha(const struct FModifyCurveAnimNodeReferen
 
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "GetAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2344,12 +2566,15 @@ EModifyCurveApplyMode UModifyCurveAnimLibrary::GetApplyMode(const struct FModify
 
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "GetApplyMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2374,12 +2599,15 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::SetAlpha(const str
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 	Parms.InAlpha = InAlpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2404,12 +2632,15 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::SetApplyMode(const
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 	Parms.InMode = InMode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetApplyMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2434,12 +2665,15 @@ struct FModifyCurveAnimNodeReference UModifyCurveAnimLibrary::SetCurveMap(const 
 	Parms.ModifyCurveNode = std::move(ModifyCurveNode);
 	Parms.InCurveMap = std::move(InCurveMap);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ModifyCurveAnimLibrary", "SetCurveMap"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2472,12 +2706,15 @@ class UPlayMontageCallbackProxy* UPlayMontageCallbackProxy::CreateProxyObjectFor
 	Parms.StartingSection = StartingSection;
 	Parms.bShouldStopAllMontages = bShouldStopAllMontages;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "CreateProxyObjectForPlayMontage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2501,12 +2738,15 @@ void UPlayMontageCallbackProxy::OnMontageBlendingOut(class UAnimMontage* Montage
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnMontageBlendingOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2528,12 +2768,15 @@ void UPlayMontageCallbackProxy::OnMontageEnded(class UAnimMontage* Montage, bool
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnMontageEnded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2555,12 +2798,15 @@ void UPlayMontageCallbackProxy::OnNotifyBeginReceived(class FName NotifyName, co
 	Parms.NotifyName = NotifyName;
 	Parms.BranchingPointNotifyPayload = std::move(BranchingPointNotifyPayload);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnNotifyBeginReceived"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2582,12 +2828,15 @@ void UPlayMontageCallbackProxy::OnNotifyEndReceived(class FName NotifyName, cons
 	Parms.NotifyName = NotifyName;
 	Parms.BranchingPointNotifyPayload = std::move(BranchingPointNotifyPayload);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PlayMontageCallbackProxy", "OnNotifyEndReceived"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2612,12 +2861,15 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::AdvanceTime(const 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Playrate = Playrate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "AdvanceTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2641,12 +2893,15 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::ConvertToSequenceE
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "ConvertToSequenceEvaluator"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -2673,12 +2928,15 @@ void USequenceEvaluatorLibrary::ConvertToSequenceEvaluatorPure(const struct FAni
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "ConvertToSequenceEvaluatorPure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SequenceEvaluator != nullptr)
 		*SequenceEvaluator = std::move(Parms.SequenceEvaluator);
@@ -2705,12 +2963,15 @@ float USequenceEvaluatorLibrary::GetAccumulatedTime(const struct FSequenceEvalua
 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "GetAccumulatedTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2733,12 +2994,15 @@ class UAnimSequenceBase* USequenceEvaluatorLibrary::GetSequence(const struct FSe
 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "GetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2763,12 +3027,15 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetExplicitFrame(c
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Frame = Frame;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetExplicitFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2793,12 +3060,15 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetExplicitTime(co
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Time = Time;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetExplicitTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2823,12 +3093,15 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetSequence(const 
 	Parms.SequenceEvaluator = std::move(SequenceEvaluator);
 	Parms.Sequence = Sequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2857,12 +3130,15 @@ struct FSequenceEvaluatorReference USequenceEvaluatorLibrary::SetSequenceWithIne
 	Parms.Sequence = Sequence;
 	Parms.BlendTime = BlendTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequenceEvaluatorLibrary", "SetSequenceWithInertialBlending"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2887,12 +3163,15 @@ float USequencePlayerLibrary::ComputePlayRateFromDuration(const struct FSequence
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Duration = Duration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ComputePlayRateFromDuration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2916,12 +3195,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::ConvertToSequencePlayer(
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ConvertToSequencePlayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -2948,12 +3230,15 @@ void USequencePlayerLibrary::ConvertToSequencePlayerPure(const struct FAnimNodeR
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "ConvertToSequencePlayerPure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SequencePlayer != nullptr)
 		*SequencePlayer = std::move(Parms.SequencePlayer);
@@ -2980,12 +3265,15 @@ float USequencePlayerLibrary::GetAccumulatedTime(const struct FSequencePlayerRef
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetAccumulatedTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3008,12 +3296,15 @@ bool USequencePlayerLibrary::GetLoopAnimation(const struct FSequencePlayerRefere
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetLoopAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3036,12 +3327,15 @@ float USequencePlayerLibrary::GetPlayRate(const struct FSequencePlayerReference&
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetPlayRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3066,12 +3360,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::GetSequence(const struct
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.SequenceBase = SequenceBase;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	SequenceBase = Parms.SequenceBase;
 
@@ -3096,12 +3393,15 @@ class UAnimSequenceBase* USequencePlayerLibrary::GetSequencePure(const struct FS
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetSequencePure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3124,12 +3424,15 @@ float USequencePlayerLibrary::GetStartPosition(const struct FSequencePlayerRefer
 
 	Parms.SequencePlayer = std::move(SequencePlayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "GetStartPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3154,12 +3457,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetAccumulatedTime(const
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Time = Time;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetAccumulatedTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3184,12 +3490,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetPlayRate(const struct
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Playrate = Playrate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetPlayRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3214,12 +3523,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetSequence(const struct
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.Sequence = Sequence;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetSequence"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3248,12 +3560,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetSequenceWithInertialB
 	Parms.Sequence = Sequence;
 	Parms.BlendTime = BlendTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetSequenceWithInertialBlending"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3278,12 +3593,15 @@ struct FSequencePlayerReference USequencePlayerLibrary::SetStartPosition(const s
 	Parms.SequencePlayer = std::move(SequencePlayer);
 	Parms.StartPosition = StartPosition;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SequencePlayerLibrary", "SetStartPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3307,12 +3625,15 @@ struct FSkeletalControlReference USkeletalControlLibrary::ConvertToSkeletalContr
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "ConvertToSkeletalControl"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -3339,12 +3660,15 @@ void USkeletalControlLibrary::ConvertToSkeletalControlPure(const struct FAnimNod
 
 	Parms.Node = std::move(Node);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "ConvertToSkeletalControlPure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SkeletalControl != nullptr)
 		*SkeletalControl = std::move(Parms.SkeletalControl);
@@ -3371,12 +3695,15 @@ float USkeletalControlLibrary::GetAlpha(const struct FSkeletalControlReference& 
 
 	Parms.SkeletalControl = std::move(SkeletalControl);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "GetAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3401,12 +3728,15 @@ struct FSkeletalControlReference USkeletalControlLibrary::SetAlpha(const struct 
 	Parms.SkeletalControl = std::move(SkeletalControl);
 	Parms.Alpha = Alpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SkeletalControlLibrary", "SetAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

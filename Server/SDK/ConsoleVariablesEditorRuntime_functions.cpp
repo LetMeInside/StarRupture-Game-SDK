@@ -32,12 +32,15 @@ void UConsoleVariablesAsset::AddFrom(const class UConsoleVariablesAsset* InAsset
 
 	Parms.InAssetToCopy = InAssetToCopy;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "AddFrom"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -57,12 +60,15 @@ void UConsoleVariablesAsset::AddOrSetConsoleObjectSavedData(const struct FConsol
 
 	Parms.InData = std::move(InData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "AddOrSetConsoleObjectSavedData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -82,12 +88,15 @@ void UConsoleVariablesAsset::CopyFrom(const class UConsoleVariablesAsset* InAsse
 
 	Parms.InAssetToCopy = InAssetToCopy;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "CopyFrom"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -108,12 +117,15 @@ bool UConsoleVariablesAsset::RemoveConsoleVariable(const class FString& InComman
 
 	Parms.InCommandString = std::move(InCommandString);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "RemoveConsoleVariable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -135,12 +147,15 @@ void UConsoleVariablesAsset::ReplaceSavedCommands(const TArray<struct FConsoleVa
 
 	Parms.Replacement = std::move(Replacement);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "ReplaceSavedCommands"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -160,12 +175,15 @@ void UConsoleVariablesAsset::SetVariableCollectionDescription(const class FStrin
 
 	Parms.InVariableCollectionDescription = std::move(InVariableCollectionDescription);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "SetVariableCollectionDescription"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -187,12 +205,15 @@ void UConsoleVariablesAsset::ExecuteSavedCommands(class UObject* WorldContextObj
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.bOnlyIncludeChecked = bOnlyIncludeChecked;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "ExecuteSavedCommands"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -216,12 +237,15 @@ bool UConsoleVariablesAsset::FindSavedDataByCommandString(const class FString& I
 	Parms.InCommandString = std::move(InCommandString);
 	Parms.SearchCase = SearchCase;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "FindSavedDataByCommandString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutValue != nullptr)
 		*OutValue = std::move(Parms.OutValue);
@@ -244,12 +268,15 @@ const TArray<struct FConsoleVariablesEditorAssetSaveData> UConsoleVariablesAsset
 
 	Params::ConsoleVariablesAsset_GetSavedCommands Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommands"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -272,12 +299,15 @@ class FString UConsoleVariablesAsset::GetSavedCommandsAsCommaSeparatedString(boo
 
 	Parms.bOnlyIncludeChecked = bOnlyIncludeChecked;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsAsCommaSeparatedString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -300,12 +330,15 @@ TArray<class FString> UConsoleVariablesAsset::GetSavedCommandsAsStringArray(bool
 
 	Parms.bOnlyIncludeChecked = bOnlyIncludeChecked;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsAsStringArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -325,12 +358,15 @@ int32 UConsoleVariablesAsset::GetSavedCommandsCount() const
 
 	Params::ConsoleVariablesAsset_GetSavedCommandsCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetSavedCommandsCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -350,12 +386,15 @@ class FString UConsoleVariablesAsset::GetVariableCollectionDescription() const
 
 	Params::ConsoleVariablesAsset_GetVariableCollectionDescription Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ConsoleVariablesAsset", "GetVariableCollectionDescription"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

@@ -30,7 +30,10 @@ void UWBP_EncyclopediaEntryAuthor_C::ExecuteUbergraph_WBP_EncyclopediaEntryAutho
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryAuthor_C", "ExecuteUbergraph_WBP_EncyclopediaEntryAuthor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_EncyclopediaEntryAuthor_C::SetEntryAuthorBP(const struct FEncyclopedia
 
 	Parms.AuthorProfession = std::move(AuthorProfession);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaEntryAuthor_C", "SetEntryAuthorBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

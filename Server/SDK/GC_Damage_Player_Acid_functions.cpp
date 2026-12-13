@@ -33,7 +33,10 @@ bool UGC_Damage_Player_Acid_C::OnExecute(class AActor* MyTarget, const struct FG
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GC_Damage_Player_Acid_C", "OnExecute"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

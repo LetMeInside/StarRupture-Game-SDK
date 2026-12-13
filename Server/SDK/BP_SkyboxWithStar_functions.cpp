@@ -24,7 +24,10 @@ void ABP_SkyboxWithStar_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_SkyboxWithStar_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_SkyboxWithStar_C::ExecuteUbergraph_BP_SkyboxWithStar(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_SkyboxWithStar_C", "ExecuteUbergraph_BP_SkyboxWithStar"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_SkyboxWithStar_C::ChangeSpaceStationVariant(int32 InputPin)
 
 	Parms.InputPin = InputPin;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_SkyboxWithStar_C", "ChangeSpaceStationVariant"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_SkyboxWithStar_C::ChangeComsoBreachVariant(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_SkyboxWithStar_C", "ChangeComsoBreachVariant"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void UGA_UnequipWeapon_C::ExecuteUbergraph_GA_UnequipWeapon(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "ExecuteUbergraph_GA_UnequipWeapon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UGA_UnequipWeapon_C::K2_ActivateAbility()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"K2_ActivateAbility", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "K2_ActivateAbility"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UGA_UnequipWeapon_C::OnCancelled_B1E48B95BB4A687A3BDA18AC4CA072FD(class FNa
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnCancelled_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UGA_UnequipWeapon_C::OnFinish_30BD3650DD442CDE7A8E30BA05646606()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnFinish_30BD3650DD442CDE7A8E30BA05646606", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnFinish_30BD3650DD442CDE7A8E30BA05646606"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UGA_UnequipWeapon_C::OnFppMontageBlendOut_B1E48B95BB4A687A3BDA18AC4CA072FD(
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnFppMontageBlendOut_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void UGA_UnequipWeapon_C::OnFppMontageEnded_B1E48B95BB4A687A3BDA18AC4CA072FD(cla
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnFppMontageEnded_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -126,7 +144,10 @@ void UGA_UnequipWeapon_C::OnFppMontageNotifyBegin_B1E48B95BB4A687A3BDA18AC4CA072
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnFppMontageNotifyBegin_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -144,7 +165,10 @@ void UGA_UnequipWeapon_C::OnFppMontageNotifyEnd_B1E48B95BB4A687A3BDA18AC4CA072FD
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnFppMontageNotifyEnd_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -162,7 +186,10 @@ void UGA_UnequipWeapon_C::OnInterrupted_B1E48B95BB4A687A3BDA18AC4CA072FD(class F
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnInterrupted_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -180,7 +207,10 @@ void UGA_UnequipWeapon_C::OnNotLocallyControlledTppMontageBlendOut_B1E48B95BB4A6
 
 	Parms.NotifyName = NotifyName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_UnequipWeapon_C", "OnNotLocallyControlledTppMontageBlendOut_B1E48B95BB4A687A3BDA18AC4CA072FD"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

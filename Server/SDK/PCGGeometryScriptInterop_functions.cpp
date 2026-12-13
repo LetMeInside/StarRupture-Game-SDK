@@ -36,12 +36,15 @@ void UPCGDynamicMeshData::K2_Initialize(class UDynamicMesh* InMesh, const TArray
 	Parms.InMaterials = std::move(InMaterials);
 	Parms.bCanTakeOwnership = bCanTakeOwnership;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDynamicMeshData", "K2_Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -61,12 +64,15 @@ void UPCGDynamicMeshData::SetMaterials(const TArray<class UMaterialInterface*>& 
 
 	Parms.InMaterials = std::move(InMaterials);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDynamicMeshData", "SetMaterials"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -85,7 +91,10 @@ void UPCGGeometryBlueprintElement::ProcessDynamicMesh(class UDynamicMesh* InDynM
 
 	Parms.InDynMesh = InDynMesh;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGGeometryBlueprintElement", "ProcessDynamicMesh"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutTags != nullptr)
 		*OutTags = std::move(Parms.OutTags);
@@ -109,12 +118,15 @@ class UPCGDynamicMeshData* UPCGGeometryBlueprintElement::CopyOrStealInputData(co
 
 	Parms.InTaggedData = std::move(InTaggedData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGeometryBlueprintElement", "CopyOrStealInputData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

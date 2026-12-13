@@ -459,7 +459,7 @@ public:
 	}
 };
 DUMPER7_ASSERTS_UFunction;
-// runtime-override: wrappers read and write UFunction members through the stand-in.
+// runtime-override: a lookup's caller may read UFunction members through the stand-in.
 static_assert(sizeof(UFunction) <= sizeof(InSDKUtils::InertFunction), "InSDKUtils::InertFunction is smaller than UFunction");
 
 // Class CoreUObject.VerseFunction

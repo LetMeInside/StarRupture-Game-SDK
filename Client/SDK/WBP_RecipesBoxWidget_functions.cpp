@@ -24,7 +24,10 @@ void UWBP_RecipesBoxWidget_C::BndEvt__WBP_CorporationRecipes_DropDownButton_K2No
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CorporationRecipes_DropDownButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "BndEvt__WBP_CorporationRecipes_DropDownButton_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void UWBP_RecipesBoxWidget_C::BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_ComponentBoundEvent_1_OnButtonClickedEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void UWBP_RecipesBoxWidget_C::BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_ComponentBoundEvent_2_OnButtonHoverEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +69,10 @@ void UWBP_RecipesBoxWidget_C::BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "BndEvt__WBP_CorporationRecipes_LevelButton_K2Node_ComponentBoundEvent_3_OnButtonHoverEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +90,10 @@ void UWBP_RecipesBoxWidget_C::EnableLine(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "EnableLine"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +111,10 @@ void UWBP_RecipesBoxWidget_C::ExecuteUbergraph_WBP_RecipesBoxWidget(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "ExecuteUbergraph_WBP_RecipesBoxWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,7 +132,10 @@ void UWBP_RecipesBoxWidget_C::ExpandRecipes(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "ExpandRecipes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +153,10 @@ void UWBP_RecipesBoxWidget_C::SetColors(const class UCrCommonUIColorsDevSettings
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -150,7 +174,10 @@ void UWBP_RecipesBoxWidget_C::SetExpanded(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetExpanded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -168,7 +195,10 @@ void UWBP_RecipesBoxWidget_C::SetIgnoreFocusColor(bool Value)
 
 	Parms.Value = Value;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetIgnoreFocusColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -186,7 +216,10 @@ void UWBP_RecipesBoxWidget_C::SetLevel(int32 Level)
 
 	Parms.Level = Level;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -204,7 +237,10 @@ void UWBP_RecipesBoxWidget_C::SetLevelButtonFocus(bool bFocused)
 
 	Parms.bFocused = bFocused;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetLevelButtonFocus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -216,7 +252,10 @@ void UWBP_RecipesBoxWidget_C::SetLineFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLineFinished", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetLineFinished"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -228,7 +267,10 @@ void UWBP_RecipesBoxWidget_C::SetLowerWidth()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLowerWidth", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetLowerWidth"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -240,7 +282,10 @@ void UWBP_RecipesBoxWidget_C::SetMaxLevel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxLevel", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetMaxLevel"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -258,7 +303,10 @@ void UWBP_RecipesBoxWidget_C::SetTitle(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -276,7 +324,10 @@ void UWBP_RecipesBoxWidget_C::SetWidgetTitle(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetWidgetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -294,7 +345,10 @@ void UWBP_RecipesBoxWidget_C::SetWidth(double InSize)
 
 	Parms.InSize = InSize;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_RecipesBoxWidget_C", "SetWidth"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

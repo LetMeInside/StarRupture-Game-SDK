@@ -24,7 +24,10 @@ void ABP_GeyserOreMassHighResActorBase_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnResourceDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_GeyserOreMassHighResActorBase_C::OnMiningWeakSpotDepletedCosmeticsStart
 
 	Parms.CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart = std::move(CosmeticTransform_OnMiningWeakSpotDepletedCosmeticsStart);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnMiningWeakSpotDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_GeyserOreMassHighResActorBase_C::OnLoaded_800BCDF1400ED570091EE3B4035FA
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnLoaded_800BCDF1400ED570091EE3B4035FA14A"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_GeyserOreMassHighResActorBase_C::OnLoaded_289CDE4840164C5933F5318A1A408
 
 	Parms.Loaded = Loaded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "OnLoaded_289CDE4840164C5933F5318A1A408B42"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_GeyserOreMassHighResActorBase_C::ExecuteUbergraph_BP_GeyserOreMassHighR
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "ExecuteUbergraph_BP_GeyserOreMassHighResActorBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void ABP_GeyserOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_Dep
 
 	Parms.PSystem = PSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedWeakSpotSystem_K2Node_ComponentBoundEvent_0_OnNiagaraSystemFinished__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void ABP_GeyserOreMassHighResActorBase_C::BndEvt__BP_OreMassHighResActorBase_Dep
 
 	Parms.PSystem = PSystem;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_GeyserOreMassHighResActorBase_C", "BndEvt__BP_OreMassHighResActorBase_DepletedNiagaraSystem_K2Node_ComponentBoundEvent_1_OnNiagaraSystemFinished__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

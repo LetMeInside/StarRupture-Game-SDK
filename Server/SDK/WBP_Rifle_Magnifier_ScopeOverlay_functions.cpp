@@ -24,7 +24,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::UpdateOverlayColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateOverlayColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "UpdateOverlayColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::UpdateCrosshairSpread(double Delta_Sec
 
 	Parms.Delta_Seconds = Delta_Seconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "UpdateCrosshairSpread"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::Tick(const struct FGeometry& MyGeometr
 	Parms.MyGeometry_Tick = std::move(MyGeometry_Tick);
 	Parms.InDeltaTime_Tick = InDeltaTime_Tick;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "Tick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +91,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::PawnChanged(class APawn* OldPawn, clas
 	Parms.OldPawn = OldPawn;
 	Parms.NewPawn = NewPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "PawnChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +112,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::OnTagRemoved_D02CEFB39C498EBE74FA8694A
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "OnTagRemoved_D02CEFB39C498EBE74FA8694A90AFD2C"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -118,7 +133,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::OnTagAdded_D02CEFB39C498EBE74FA8694A90
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "OnTagAdded_D02CEFB39C498EBE74FA8694A90AFD2C"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -134,7 +152,10 @@ struct FSlateBrush UWBP_Rifle_Magnifier_ScopeOverlay_C::Get_ScopeOverlay_Brush()
 
 	Params::WBP_Rifle_Magnifier_ScopeOverlay_C_Get_ScopeOverlay_Brush Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "Get_ScopeOverlay_Brush"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -154,7 +175,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::ExecuteUbergraph_WBP_Rifle_Magnifier_S
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "ExecuteUbergraph_WBP_Rifle_Magnifier_ScopeOverlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -166,7 +190,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::Destruct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Destruct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "Destruct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -178,7 +205,10 @@ void UWBP_Rifle_Magnifier_ScopeOverlay_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_Rifle_Magnifier_ScopeOverlay_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

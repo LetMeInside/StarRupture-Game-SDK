@@ -32,7 +32,10 @@ void UWBP_WeaponsToolsTab_C::AddModIcon(class UCrWeaponModDataAsset* ModDA, int3
 	Parms.ModDA = ModDA;
 	Parms.WeaponIndex = WeaponIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "AddModIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -44,7 +47,10 @@ void UWBP_WeaponsToolsTab_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UWBP_WeaponsToolsTab_C::ExecuteUbergraph_WBP_WeaponsToolsTab(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_WeaponsToolsTab_C", "ExecuteUbergraph_WBP_WeaponsToolsTab"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

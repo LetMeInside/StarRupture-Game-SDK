@@ -33,7 +33,10 @@ void UCreatePointsGrid_C::ExecuteWithContext(struct FPCGContext& InContext_Execu
 	Parms.InContext_ExecuteWithContext = std::move(InContext_ExecuteWithContext);
 	Parms.Input_ExecuteWithContext = std::move(Input_ExecuteWithContext);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "ExecuteWithContext"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	InContext_ExecuteWithContext = std::move(Parms.InContext_ExecuteWithContext);
 
@@ -54,7 +57,10 @@ class FName UCreatePointsGrid_C::NodeTitleOverride() const
 
 	Params::CreatePointsGrid_C_NodeTitleOverride Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "NodeTitleOverride"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -72,7 +78,10 @@ struct FLinearColor UCreatePointsGrid_C::NodeColorOverride() const
 
 	Params::CreatePointsGrid_C_NodeColorOverride Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "NodeColorOverride"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -102,7 +111,10 @@ bool UCreatePointsGrid_C::IterationLoopBody(const struct FPCGContext& InContext_
 	Parms.InB_IterationLoopBody = InB_IterationLoopBody;
 	Parms.OutMetadata_IterationLoopBody = OutMetadata_IterationLoopBody;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "IterationLoopBody"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutPoint_IterationLoopBody != nullptr)
 		*OutPoint_IterationLoopBody = std::move(Parms.OutPoint_IterationLoopBody);
@@ -123,7 +135,10 @@ bool UCreatePointsGrid_C::IsCacheableOverride() const
 
 	Params::CreatePointsGrid_C_IsCacheableOverride Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CreatePointsGrid_C", "IsCacheableOverride"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

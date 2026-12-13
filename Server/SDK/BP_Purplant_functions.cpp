@@ -30,7 +30,10 @@ void ABP_Purplant_C::ExecuteUbergraph_BP_Purplant(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Purplant_C", "ExecuteUbergraph_BP_Purplant"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Purplant_C::BP_OnLightsVisualsTriggered(bool bLightsOn_BP_OnLightsVisua
 
 	Parms.bLightsOn_BP_OnLightsVisualsTriggered = bLightsOn_BP_OnLightsVisualsTriggered;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Purplant_C", "BP_OnLightsVisualsTriggered"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

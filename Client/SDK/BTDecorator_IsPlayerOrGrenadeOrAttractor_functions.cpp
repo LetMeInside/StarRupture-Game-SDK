@@ -33,7 +33,10 @@ bool UBTDecorator_IsPlayerOrGrenadeOrAttractor_C::PerformConditionCheckAI(class 
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_IsPlayerOrGrenadeOrAttractor_C", "PerformConditionCheckAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

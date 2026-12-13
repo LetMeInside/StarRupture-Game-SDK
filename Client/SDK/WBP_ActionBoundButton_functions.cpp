@@ -30,7 +30,10 @@ void UWBP_ActionBoundButton_C::ExecuteUbergraph_WBP_ActionBoundButton(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundButton_C", "ExecuteUbergraph_WBP_ActionBoundButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UWBP_ActionBoundButton_C::GetHeightSize(double* Height)
 
 	Params::WBP_ActionBoundButton_C_GetHeightSize Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundButton_C", "GetHeightSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Height != nullptr)
 		*Height = Parms.Height;
@@ -67,7 +73,10 @@ void UWBP_ActionBoundButton_C::SetLongIconText(bool bLong)
 
 	Parms.bLong = bLong;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundButton_C", "SetLongIconText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -85,7 +94,10 @@ void UWBP_ActionBoundButton_C::SetTemporaryIconKey(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundButton_C", "SetTemporaryIconKey"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -103,7 +115,10 @@ void UWBP_ActionBoundButton_C::SetTemporaryIconVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ActionBoundButton_C", "SetTemporaryIconVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

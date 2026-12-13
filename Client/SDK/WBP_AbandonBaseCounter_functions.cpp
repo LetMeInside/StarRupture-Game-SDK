@@ -30,7 +30,10 @@ void UWBP_AbandonBaseCounter_C::ExecuteUbergraph_WBP_AbandonBaseCounter(int32 En
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseCounter_C", "ExecuteUbergraph_WBP_AbandonBaseCounter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_AbandonBaseCounter_C::SetFinishedTextStyle(bool bFinished)
 
 	Parms.bFinished = bFinished;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseCounter_C", "SetFinishedTextStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_AbandonBaseCounter_C::SetNameByType()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNameByType", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_AbandonBaseCounter_C", "SetNameByType"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

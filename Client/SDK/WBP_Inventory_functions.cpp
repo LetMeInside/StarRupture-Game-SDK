@@ -31,7 +31,10 @@ void UWBP_Inventory_C::MakeButtonBrush(ETabIcon Icon, struct FSlateBrush* Brush)
 
 	Parms.Icon = Icon;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_Inventory_C", "MakeButtonBrush"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Brush != nullptr)
 		*Brush = std::move(Parms.Brush);

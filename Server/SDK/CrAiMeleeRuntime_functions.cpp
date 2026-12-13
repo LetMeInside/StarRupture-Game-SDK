@@ -43,12 +43,15 @@ class UCrAiActionModifyMeleeT3AnimData* UCrAiActionModifyMeleeT3AnimData::Create
 	Parms.NewIsUpCover = NewIsUpCover;
 	Parms.NewIsInSlowRotationRange = NewIsInSlowRotationRange;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiActionModifyMeleeT3AnimData", "Create_CrAiActionModifyMeleeT3AnimData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -62,18 +65,21 @@ class UCrAiActionModifyMeleeT3AnimData* UCrAiActionModifyMeleeT3AnimData::Create
 void ICrAiMeleeT3::CacheLongAoePoints(const TArray<struct FVector>& Points)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"CacheLongAoePoints", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"CacheLongAoePoints", FnName));
 
 	Params::CrAiMeleeT3_CacheLongAoePoints Parms{};
 
 	Parms.Points = std::move(Points);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "CacheLongAoePoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -85,16 +91,19 @@ void ICrAiMeleeT3::CacheLongAoePoints(const TArray<struct FVector>& Points)
 TArray<struct FVector> ICrAiMeleeT3::GetCachedLongAoePoints()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetCachedLongAoePoints", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetCachedLongAoePoints", FnName));
 
 	Params::CrAiMeleeT3_GetCachedLongAoePoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "GetCachedLongAoePoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -108,18 +117,21 @@ TArray<struct FVector> ICrAiMeleeT3::GetCachedLongAoePoints()
 void ICrAiMeleeT3::SetHasAggroTarget(bool bNewHasAggroTarget)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetHasAggroTarget", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetHasAggroTarget", FnName));
 
 	Params::CrAiMeleeT3_SetHasAggroTarget Parms{};
 
 	Parms.bNewHasAggroTarget = bNewHasAggroTarget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetHasAggroTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -131,18 +143,21 @@ void ICrAiMeleeT3::SetHasAggroTarget(bool bNewHasAggroTarget)
 void ICrAiMeleeT3::SetIsCoverActive(bool bNewIsCoverActive)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsCoverActive", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetIsCoverActive", FnName));
 
 	Params::CrAiMeleeT3_SetIsCoverActive Parms{};
 
 	Parms.bNewIsCoverActive = bNewIsCoverActive;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsCoverActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -154,18 +169,21 @@ void ICrAiMeleeT3::SetIsCoverActive(bool bNewIsCoverActive)
 void ICrAiMeleeT3::SetIsInSlowRotationRange(bool bNewIsInSlowRotationRange)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsInSlowRotationRange", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetIsInSlowRotationRange", FnName));
 
 	Params::CrAiMeleeT3_SetIsInSlowRotationRange Parms{};
 
 	Parms.bNewIsInSlowRotationRange = bNewIsInSlowRotationRange;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsInSlowRotationRange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -177,18 +195,21 @@ void ICrAiMeleeT3::SetIsInSlowRotationRange(bool bNewIsInSlowRotationRange)
 void ICrAiMeleeT3::SetIsUpCover(bool bNewIsUpCover)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetIsUpCover", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetIsUpCover", FnName));
 
 	Params::CrAiMeleeT3_SetIsUpCover Parms{};
 
 	Parms.bNewIsUpCover = bNewIsUpCover;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "SetIsUpCover"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -198,14 +219,17 @@ void ICrAiMeleeT3::SetIsUpCover(bool bNewIsUpCover)
 void ICrAiMeleeT3::ShowLongAoeAttackEffect()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ShowLongAoeAttackEffect", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ShowLongAoeAttackEffect", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "ShowLongAoeAttackEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, nullptr);
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -215,14 +239,17 @@ void ICrAiMeleeT3::ShowLongAoeAttackEffect()
 void ICrAiMeleeT3::UpdateAnimState()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"UpdateAnimState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateAnimState", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiMeleeT3", "UpdateAnimState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, nullptr);
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -242,12 +269,15 @@ void ACrMeleeT3MoveTargetActor::LockOnTargetForDuration(float Duration)
 
 	Parms.Duration = Duration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMeleeT3MoveTargetActor", "LockOnTargetForDuration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

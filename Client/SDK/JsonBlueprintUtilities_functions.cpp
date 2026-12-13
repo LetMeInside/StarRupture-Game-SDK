@@ -34,12 +34,15 @@ bool UJsonBlueprintFunctionLibrary::FromFile(const struct FFilePath& File, struc
 
 	Parms.File = std::move(File);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "FromFile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutJsonObject != nullptr)
 		*OutJsonObject = std::move(Parms.OutJsonObject);
@@ -66,12 +69,15 @@ bool UJsonBlueprintFunctionLibrary::FromString(const class FString& JsonString, 
 
 	Parms.JsonString = std::move(JsonString);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "FromString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutJsonObject != nullptr)
 		*OutJsonObject = std::move(Parms.OutJsonObject);
@@ -100,12 +106,15 @@ bool UJsonBlueprintFunctionLibrary::GetField(const struct FJsonObjectWrapper& Js
 	Parms.JsonObject = std::move(JsonObject);
 	Parms.FieldName = std::move(FieldName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "GetField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutValue != nullptr)
 		*OutValue = Parms.OutValue;
@@ -132,12 +141,15 @@ bool UJsonBlueprintFunctionLibrary::GetFieldNames(const struct FJsonObjectWrappe
 
 	Parms.JsonObject = std::move(JsonObject);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "GetFieldNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (FieldNames != nullptr)
 		*FieldNames = std::move(Parms.FieldNames);
@@ -165,12 +177,15 @@ bool UJsonBlueprintFunctionLibrary::HasField(const struct FJsonObjectWrapper& Js
 	Parms.JsonObject = std::move(JsonObject);
 	Parms.FieldName = std::move(FieldName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "HasField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -197,12 +212,15 @@ bool UJsonBlueprintFunctionLibrary::SetField(const struct FJsonObjectWrapper& Js
 	Parms.FieldName = std::move(FieldName);
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "SetField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -226,12 +244,15 @@ bool UJsonBlueprintFunctionLibrary::StructToJsonString(const int32& Struct, clas
 
 	Parms.Struct = Struct;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "StructToJsonString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutJsonString != nullptr)
 		*OutJsonString = std::move(Parms.OutJsonString);
@@ -259,12 +280,15 @@ bool UJsonBlueprintFunctionLibrary::ToFile(const struct FJsonObjectWrapper& Json
 	Parms.JsonObject = std::move(JsonObject);
 	Parms.File = std::move(File);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "ToFile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -288,12 +312,15 @@ bool UJsonBlueprintFunctionLibrary::ToString(const struct FJsonObjectWrapper& Js
 
 	Parms.JsonObject = std::move(JsonObject);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "JsonBlueprintFunctionLibrary", "ToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutJsonString != nullptr)
 		*OutJsonString = std::move(Parms.OutJsonString);

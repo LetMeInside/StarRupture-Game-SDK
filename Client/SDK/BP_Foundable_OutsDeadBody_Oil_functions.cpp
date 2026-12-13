@@ -28,7 +28,10 @@ bool ABP_Foundable_OutsDeadBody_Oil_C::OnStorageEmptied()
 
 	Params::BP_Foundable_OutsDeadBody_Oil_C_OnStorageEmptied Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_Oil_C", "OnStorageEmptied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -48,7 +51,10 @@ void ABP_Foundable_OutsDeadBody_Oil_C::UpdateFoundableVisibilityForStorageState(
 
 	Parms.BeginPlay = BeginPlay;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_OutsDeadBody_Oil_C", "UpdateFoundableVisibilityForStorageState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

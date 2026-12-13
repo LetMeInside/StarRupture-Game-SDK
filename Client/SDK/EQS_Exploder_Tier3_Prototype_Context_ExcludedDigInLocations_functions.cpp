@@ -33,7 +33,10 @@ void UEQS_Exploder_Tier3_Prototype_Context_ExcludedDigInLocations_C::ProvideLoca
 	Parms.QuerierObject = QuerierObject;
 	Parms.QuerierActor = QuerierActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "EQS_Exploder_Tier3_Prototype_Context_ExcludedDigInLocations_C", "ProvideLocationsSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (ResultingLocationSet != nullptr)
 		*ResultingLocationSet = std::move(Parms.ResultingLocationSet);

@@ -33,7 +33,10 @@ bool UBTDecorator_Animal_Panzerhund_Actor_CanPerformHunt_C::PerformConditionChec
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Animal_Panzerhund_Actor_CanPerformHunt_C", "PerformConditionCheckAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

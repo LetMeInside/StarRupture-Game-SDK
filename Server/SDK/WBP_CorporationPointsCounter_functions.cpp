@@ -30,7 +30,10 @@ void UWBP_CorporationPointsCounter_C::PreConstruct(bool IsDesignTime_PreConstruc
 
 	Parms.IsDesignTime_PreConstruct = IsDesignTime_PreConstruct;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationPointsCounter_C", "PreConstruct"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UWBP_CorporationPointsCounter_C::ExecuteUbergraph_WBP_CorporationPointsCoun
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CorporationPointsCounter_C", "ExecuteUbergraph_WBP_CorporationPointsCounter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

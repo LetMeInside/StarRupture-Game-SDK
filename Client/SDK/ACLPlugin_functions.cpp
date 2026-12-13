@@ -33,12 +33,15 @@ EACLVisualFidelity UAnimationCompressionLibraryDatabase::GetVisualFidelity(class
 
 	Parms.DatabaseAsset = DatabaseAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationCompressionLibraryDatabase", "GetVisualFidelity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -67,12 +70,15 @@ void UAnimationCompressionLibraryDatabase::SetVisualFidelity(class UObject* Worl
 	Parms.DatabaseAsset = DatabaseAsset;
 	Parms.VisualFidelity = VisualFidelity;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AnimationCompressionLibraryDatabase", "SetVisualFidelity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;

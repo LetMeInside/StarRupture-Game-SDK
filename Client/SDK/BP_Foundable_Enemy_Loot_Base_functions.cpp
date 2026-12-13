@@ -28,7 +28,10 @@ void ABP_Foundable_Enemy_Loot_Base_C::CanPlaySound(bool* bRet)
 
 	Params::BP_Foundable_Enemy_Loot_Base_C_CanPlaySound Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "CanPlaySound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (bRet != nullptr)
 		*bRet = Parms.bRet;
@@ -49,7 +52,10 @@ void ABP_Foundable_Enemy_Loot_Base_C::ExecuteUbergraph_BP_Foundable_Enemy_Loot_B
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ExecuteUbergraph_BP_Foundable_Enemy_Loot_Base"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -61,7 +67,10 @@ void ABP_Foundable_Enemy_Loot_Base_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -79,7 +88,10 @@ void ABP_Foundable_Enemy_Loot_Base_C::ReceiveEndPlay(EEndPlayReason EndPlayReaso
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -97,7 +109,10 @@ void ABP_Foundable_Enemy_Loot_Base_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -115,7 +130,10 @@ void ABP_Foundable_Enemy_Loot_Base_C::SimulateDrop(const struct FVector& StartLo
 
 	Parms.StartLocation = std::move(StartLocation);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_Enemy_Loot_Base_C", "SimulateDrop"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

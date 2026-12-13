@@ -30,7 +30,10 @@ void UBTTask_Animal_Panzerhund_SetRolledCollision_C::ExecuteUbergraph_BTTask_Ani
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetRolledCollision_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SetRolledCollision"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Animal_Panzerhund_SetRolledCollision_C::ReceiveExecuteAI(class AAIC
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetRolledCollision_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

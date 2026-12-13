@@ -27,7 +27,7 @@ SDK_NAMESPACE_START
 void IALI_ItemAnimLayers_C::FullBody_Aiming(const struct FPoseLink& PreAimPose, double AimYaw, double AimPitch, struct FPoseLink* FullBody_Aiming_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_Aiming", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_Aiming", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_Aiming Parms{};
 
@@ -35,7 +35,10 @@ void IALI_ItemAnimLayers_C::FullBody_Aiming(const struct FPoseLink& PreAimPose, 
 	Parms.AimYaw = AimYaw;
 	Parms.AimPitch = AimPitch;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_Aiming"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_Aiming_0 != nullptr)
 		*FullBody_Aiming_0 = std::move(Parms.FullBody_Aiming_0);
@@ -50,11 +53,14 @@ void IALI_ItemAnimLayers_C::FullBody_Aiming(const struct FPoseLink& PreAimPose, 
 void IALI_ItemAnimLayers_C::FullBody_CycleState(struct FPoseLink* FullBody_CycleState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_CycleState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_CycleState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_CycleState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_CycleState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_CycleState_0 != nullptr)
 		*FullBody_CycleState_0 = std::move(Parms.FullBody_CycleState_0);
@@ -69,11 +75,14 @@ void IALI_ItemAnimLayers_C::FullBody_CycleState(struct FPoseLink* FullBody_Cycle
 void IALI_ItemAnimLayers_C::FullBody_Dash(struct FPoseLink* FullBody_Dash_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_Dash", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_Dash", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_Dash Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_Dash"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_Dash_0 != nullptr)
 		*FullBody_Dash_0 = std::move(Parms.FullBody_Dash_0);
@@ -88,11 +97,14 @@ void IALI_ItemAnimLayers_C::FullBody_Dash(struct FPoseLink* FullBody_Dash_0)
 void IALI_ItemAnimLayers_C::FullBody_DoubleJump(struct FPoseLink* FullBody_DoubleJump_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_DoubleJump", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_DoubleJump", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_DoubleJump Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_DoubleJump"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_DoubleJump_0 != nullptr)
 		*FullBody_DoubleJump_0 = std::move(Parms.FullBody_DoubleJump_0);
@@ -107,11 +119,14 @@ void IALI_ItemAnimLayers_C::FullBody_DoubleJump(struct FPoseLink* FullBody_Doubl
 void IALI_ItemAnimLayers_C::FullBody_EntryState(struct FPoseLink* FullBody_EntryState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_EntryState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_EntryState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_EntryState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_EntryState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_EntryState_0 != nullptr)
 		*FullBody_EntryState_0 = std::move(Parms.FullBody_EntryState_0);
@@ -126,11 +141,14 @@ void IALI_ItemAnimLayers_C::FullBody_EntryState(struct FPoseLink* FullBody_Entry
 void IALI_ItemAnimLayers_C::FullBody_FallLandState(struct FPoseLink* FullBody_FallLandState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_FallLandState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_FallLandState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_FallLandState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_FallLandState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_FallLandState_0 != nullptr)
 		*FullBody_FallLandState_0 = std::move(Parms.FullBody_FallLandState_0);
@@ -145,11 +163,14 @@ void IALI_ItemAnimLayers_C::FullBody_FallLandState(struct FPoseLink* FullBody_Fa
 void IALI_ItemAnimLayers_C::FullBody_FallLoopState(struct FPoseLink* FullBody_FallLoopState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_FallLoopState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_FallLoopState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_FallLoopState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_FallLoopState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_FallLoopState_0 != nullptr)
 		*FullBody_FallLoopState_0 = std::move(Parms.FullBody_FallLoopState_0);
@@ -164,11 +185,14 @@ void IALI_ItemAnimLayers_C::FullBody_FallLoopState(struct FPoseLink* FullBody_Fa
 void IALI_ItemAnimLayers_C::FullBody_IdleState(struct FPoseLink* FullBody_IdleState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_IdleState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_IdleState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_IdleState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_IdleState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_IdleState_0 != nullptr)
 		*FullBody_IdleState_0 = std::move(Parms.FullBody_IdleState_0);
@@ -183,11 +207,14 @@ void IALI_ItemAnimLayers_C::FullBody_IdleState(struct FPoseLink* FullBody_IdleSt
 void IALI_ItemAnimLayers_C::FullBody_JumpApexState(struct FPoseLink* FullBody_JumpApexState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_JumpApexState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_JumpApexState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_JumpApexState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpApexState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_JumpApexState_0 != nullptr)
 		*FullBody_JumpApexState_0 = std::move(Parms.FullBody_JumpApexState_0);
@@ -202,11 +229,14 @@ void IALI_ItemAnimLayers_C::FullBody_JumpApexState(struct FPoseLink* FullBody_Ju
 void IALI_ItemAnimLayers_C::FullBody_JumpStartLoopState(struct FPoseLink* FullBody_JumpStartLoopState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_JumpStartLoopState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_JumpStartLoopState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_JumpStartLoopState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpStartLoopState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_JumpStartLoopState_0 != nullptr)
 		*FullBody_JumpStartLoopState_0 = std::move(Parms.FullBody_JumpStartLoopState_0);
@@ -221,11 +251,14 @@ void IALI_ItemAnimLayers_C::FullBody_JumpStartLoopState(struct FPoseLink* FullBo
 void IALI_ItemAnimLayers_C::FullBody_JumpStartState(struct FPoseLink* FullBody_JumpStartState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_JumpStartState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_JumpStartState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_JumpStartState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_JumpStartState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_JumpStartState_0 != nullptr)
 		*FullBody_JumpStartState_0 = std::move(Parms.FullBody_JumpStartState_0);
@@ -240,11 +273,14 @@ void IALI_ItemAnimLayers_C::FullBody_JumpStartState(struct FPoseLink* FullBody_J
 void IALI_ItemAnimLayers_C::FullBody_PivotState(struct FPoseLink* FullBody_PivotState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_PivotState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_PivotState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_PivotState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_PivotState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_PivotState_0 != nullptr)
 		*FullBody_PivotState_0 = std::move(Parms.FullBody_PivotState_0);
@@ -260,13 +296,16 @@ void IALI_ItemAnimLayers_C::FullBody_PivotState(struct FPoseLink* FullBody_Pivot
 void IALI_ItemAnimLayers_C::FullBody_SkeletalControls(const struct FPoseLink& InPose, struct FPoseLink* FullBody_SkeletalControls_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_SkeletalControls", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_SkeletalControls", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SkeletalControls Parms{};
 
 	Parms.InPose = std::move(InPose);
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SkeletalControls"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SkeletalControls_0 != nullptr)
 		*FullBody_SkeletalControls_0 = std::move(Parms.FullBody_SkeletalControls_0);
@@ -281,11 +320,14 @@ void IALI_ItemAnimLayers_C::FullBody_SkeletalControls(const struct FPoseLink& In
 void IALI_ItemAnimLayers_C::FullBody_SlideInState(struct FPoseLink* FullBody_SlideInState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_SlideInState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_SlideInState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SlideInState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideInState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SlideInState_0 != nullptr)
 		*FullBody_SlideInState_0 = std::move(Parms.FullBody_SlideInState_0);
@@ -300,11 +342,14 @@ void IALI_ItemAnimLayers_C::FullBody_SlideInState(struct FPoseLink* FullBody_Sli
 void IALI_ItemAnimLayers_C::FullBody_SlideLoopState(struct FPoseLink* FullBody_SlideLoopState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_SlideLoopState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_SlideLoopState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SlideLoopState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideLoopState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SlideLoopState_0 != nullptr)
 		*FullBody_SlideLoopState_0 = std::move(Parms.FullBody_SlideLoopState_0);
@@ -319,11 +364,14 @@ void IALI_ItemAnimLayers_C::FullBody_SlideLoopState(struct FPoseLink* FullBody_S
 void IALI_ItemAnimLayers_C::FullBody_SlideOutState(struct FPoseLink* FullBody_SlideOutState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_SlideOutState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_SlideOutState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_SlideOutState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_SlideOutState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_SlideOutState_0 != nullptr)
 		*FullBody_SlideOutState_0 = std::move(Parms.FullBody_SlideOutState_0);
@@ -338,11 +386,14 @@ void IALI_ItemAnimLayers_C::FullBody_SlideOutState(struct FPoseLink* FullBody_Sl
 void IALI_ItemAnimLayers_C::FullBody_StartState(struct FPoseLink* FullBody_StartState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_StartState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_StartState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_StartState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_StartState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_StartState_0 != nullptr)
 		*FullBody_StartState_0 = std::move(Parms.FullBody_StartState_0);
@@ -357,11 +408,14 @@ void IALI_ItemAnimLayers_C::FullBody_StartState(struct FPoseLink* FullBody_Start
 void IALI_ItemAnimLayers_C::FullBody_StopState(struct FPoseLink* FullBody_StopState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_StopState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_StopState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_StopState Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_StopState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_StopState_0 != nullptr)
 		*FullBody_StopState_0 = std::move(Parms.FullBody_StopState_0);
@@ -376,11 +430,14 @@ void IALI_ItemAnimLayers_C::FullBody_StopState(struct FPoseLink* FullBody_StopSt
 void IALI_ItemAnimLayers_C::FullBody_ZiplineLoop(struct FPoseLink* FullBody_ZiplineLoop_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBody_ZiplineLoop", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBody_ZiplineLoop", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBody_ZiplineLoop Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBody_ZiplineLoop"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBody_ZiplineLoop_0 != nullptr)
 		*FullBody_ZiplineLoop_0 = std::move(Parms.FullBody_ZiplineLoop_0);
@@ -395,11 +452,14 @@ void IALI_ItemAnimLayers_C::FullBody_ZiplineLoop(struct FPoseLink* FullBody_Zipl
 void IALI_ItemAnimLayers_C::FullBodyAdditives(struct FPoseLink* FullBodyAdditives_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"FullBodyAdditives", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FullBodyAdditives", FnName));
 
 	Params::ALI_ItemAnimLayers_C_FullBodyAdditives Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "FullBodyAdditives"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (FullBodyAdditives_0 != nullptr)
 		*FullBodyAdditives_0 = std::move(Parms.FullBodyAdditives_0);
@@ -414,11 +474,14 @@ void IALI_ItemAnimLayers_C::FullBodyAdditives(struct FPoseLink* FullBodyAdditive
 void IALI_ItemAnimLayers_C::Head_FaceLayer(struct FPoseLink* Head_FaceLayer_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"Head_FaceLayer", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"Head_FaceLayer", FnName));
 
 	Params::ALI_ItemAnimLayers_C_Head_FaceLayer Parms{};
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "Head_FaceLayer"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (Head_FaceLayer_0 != nullptr)
 		*Head_FaceLayer_0 = std::move(Parms.Head_FaceLayer_0);
@@ -434,13 +497,16 @@ void IALI_ItemAnimLayers_C::Head_FaceLayer(struct FPoseLink* Head_FaceLayer_0)
 void IALI_ItemAnimLayers_C::LeftHandPose_OverrideState(const struct FPoseLink& InputPose, struct FPoseLink* LeftHandPose_OverrideState_0)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"LeftHandPose_OverrideState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"LeftHandPose_OverrideState", FnName));
 
 	Params::ALI_ItemAnimLayers_C_LeftHandPose_OverrideState Parms{};
 
 	Parms.InputPose = std::move(InputPose);
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ALI_ItemAnimLayers_C", "LeftHandPose_OverrideState"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 
 	if (LeftHandPose_OverrideState_0 != nullptr)
 		*LeftHandPose_OverrideState_0 = std::move(Parms.LeftHandPose_OverrideState_0);

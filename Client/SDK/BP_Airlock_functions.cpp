@@ -30,7 +30,10 @@ void ABP_Airlock_C::ExecuteUbergraph_BP_Airlock(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "ExecuteUbergraph_BP_Airlock"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Airlock_C::OnOpenStateChanged(bool bInOpen)
 
 	Parms.bInOpen = bInOpen;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "OnOpenStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_Airlock_C::PlayInteractionUnSuccessfulSound(EDoorState DoorState)
 
 	Parms.DoorState = DoorState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "PlayInteractionUnSuccessfulSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_Airlock_C::PostPlayBuildingEffect(bool bWasBuildingEffectPlayed)
 
 	Parms.bWasBuildingEffectPlayed = bWasBuildingEffectPlayed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "PostPlayBuildingEffect"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_Airlock_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -112,7 +127,10 @@ const class UShapeComponent* ABP_Airlock_C::GetAirlockHabitatExteriorComponent()
 
 	Params::BP_Airlock_C_GetAirlockHabitatExteriorComponent Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "GetAirlockHabitatExteriorComponent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -130,7 +148,10 @@ const class UShapeComponent* ABP_Airlock_C::GetAirlockInteriorComponent() const
 
 	Params::BP_Airlock_C_GetAirlockInteriorComponent Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Airlock_C", "GetAirlockInteriorComponent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

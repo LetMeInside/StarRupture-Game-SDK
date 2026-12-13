@@ -24,7 +24,10 @@ void ABP_FE2_Pillars_C::StopLoopSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopLoopSound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "StopLoopSound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -44,7 +47,10 @@ void ABP_FE2_Pillars_C::SetUI(ECrAntennaState InState_SetUI, const struct FLinea
 	Parms.InState_SetUI = InState_SetUI;
 	Parms.InColor_SetUI = std::move(InColor_SetUI);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "SetUI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +70,10 @@ void ABP_FE2_Pillars_C::Set_Display_State(ECrAntennaState AntennaState, const st
 	Parms.AntennaState = AntennaState;
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "Set_Display_State"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +91,10 @@ void ABP_FE2_Pillars_C::ReceiveTick(float DeltaSeconds_ReceiveTick)
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -94,7 +106,10 @@ void ABP_FE2_Pillars_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -110,7 +125,10 @@ bool ABP_FE2_Pillars_C::PlayInteractionUnSuccessfulSound()
 
 	Params::BP_FE2_Pillars_C_PlayInteractionUnSuccessfulSound Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "PlayInteractionUnSuccessfulSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -128,7 +146,10 @@ bool ABP_FE2_Pillars_C::PlayInteractionSuccessfulSound()
 
 	Params::BP_FE2_Pillars_C_PlayInteractionSuccessfulSound Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "PlayInteractionSuccessfulSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -148,7 +169,10 @@ void ABP_FE2_Pillars_C::OnStateChanged(ECrAntennaState NewState_OnStateChanged)
 
 	Parms.NewState_OnStateChanged = NewState_OnStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "OnStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -160,7 +184,10 @@ void ABP_FE2_Pillars_C::OnInfectionTaken()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnInfectionTaken", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "OnInfectionTaken"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -178,7 +205,10 @@ void ABP_FE2_Pillars_C::OnChargingProgressUpdate(float Progress_OnChargingProgre
 
 	Parms.Progress_OnChargingProgressUpdate = Progress_OnChargingProgressUpdate;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "OnChargingProgressUpdate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -190,7 +220,10 @@ void ABP_FE2_Pillars_C::OnActivatedFromLoad()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivatedFromLoad", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "OnActivatedFromLoad"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -202,7 +235,10 @@ void ABP_FE2_Pillars_C::OnActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "OnActivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -214,7 +250,10 @@ void ABP_FE2_Pillars_C::Finalization_progress__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finalization_progress__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "Finalization_progress__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -226,7 +265,10 @@ void ABP_FE2_Pillars_C::Finalization_progress__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Finalization_progress__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "Finalization_progress__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -244,7 +286,10 @@ void ABP_FE2_Pillars_C::ExecuteUbergraph_BP_FE2_Pillars(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "ExecuteUbergraph_BP_FE2_Pillars"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -256,7 +301,10 @@ void ABP_FE2_Pillars_C::Attach_objects()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Attach objects", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "Attach objects"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -268,7 +316,10 @@ void ABP_FE2_Pillars_C::Activation_progress__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activation_progress__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "Activation_progress__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -280,7 +331,10 @@ void ABP_FE2_Pillars_C::Activation_progress__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activation_progress__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Pillars_C", "Activation_progress__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

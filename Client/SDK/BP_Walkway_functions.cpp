@@ -28,7 +28,10 @@ bool ABP_Walkway_C::CanBePooled()
 
 	Params::BP_Walkway_C_CanBePooled Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "CanBePooled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -48,7 +51,10 @@ void ABP_Walkway_C::ExecuteUbergraph_BP_Walkway(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "ExecuteUbergraph_BP_Walkway"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +70,10 @@ double ABP_Walkway_C::GetRampAngle()
 
 	Params::BP_Walkway_C_GetRampAngle Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "GetRampAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -82,7 +91,10 @@ bool ABP_Walkway_C::IsLadder()
 
 	Params::BP_Walkway_C_IsLadder Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "IsLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -100,7 +112,10 @@ bool ABP_Walkway_C::IsRamp()
 
 	Params::BP_Walkway_C_IsRamp Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "IsRamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -120,7 +135,10 @@ void ABP_Walkway_C::OnSplineReady(class USplineComponent* InSpline)
 
 	Parms.InSpline = InSpline;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "OnSplineReady"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -132,7 +150,10 @@ void ABP_Walkway_C::PrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PrepareForGame", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_C", "PrepareForGame"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

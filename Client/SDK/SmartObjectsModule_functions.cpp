@@ -33,12 +33,15 @@ bool USmartObjectBlueprintFunctionLibrary::AddMultipleSmartObjects(const TArray<
 
 	Parms.SmartObjectActors = std::move(SmartObjectActors);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "AddMultipleSmartObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,12 +66,15 @@ bool USmartObjectBlueprintFunctionLibrary::AddOrRemoveMultipleSmartObjects(const
 	Parms.SmartObjectActors = std::move(SmartObjectActors);
 	Parms.bAdd = bAdd;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "AddOrRemoveMultipleSmartObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -93,12 +99,15 @@ bool USmartObjectBlueprintFunctionLibrary::AddOrRemoveSmartObject(class AActor* 
 	Parms.SmartObject = SmartObject;
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "AddOrRemoveSmartObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -121,12 +130,15 @@ bool USmartObjectBlueprintFunctionLibrary::AddSmartObject(class AActor* SmartObj
 
 	Parms.SmartObjectActor = SmartObjectActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "AddSmartObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -149,12 +161,15 @@ class FString USmartObjectBlueprintFunctionLibrary::Conv_SmartObjectClaimHandleT
 
 	Parms.Result = std::move(Result);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Conv_SmartObjectClaimHandleToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -177,12 +192,15 @@ class FString USmartObjectBlueprintFunctionLibrary::Conv_SmartObjectDefinitionTo
 
 	Parms.Definition = Definition;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Conv_SmartObjectDefinitionToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -205,12 +223,15 @@ class FString USmartObjectBlueprintFunctionLibrary::Conv_SmartObjectHandleToStri
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Conv_SmartObjectHandleToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -233,12 +254,15 @@ class FString USmartObjectBlueprintFunctionLibrary::Conv_SmartObjectRequestResul
 
 	Parms.Result = std::move(Result);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Conv_SmartObjectRequestResultToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -261,12 +285,15 @@ class FString USmartObjectBlueprintFunctionLibrary::Conv_SmartObjectSlotHandleTo
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Conv_SmartObjectSlotHandleToString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -291,12 +318,15 @@ bool USmartObjectBlueprintFunctionLibrary::Equal_SmartObjectHandleSmartObjectHan
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Equal_SmartObjectHandleSmartObjectHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -321,12 +351,15 @@ bool USmartObjectBlueprintFunctionLibrary::Equal_SmartObjectSlotHandleSmartObjec
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "Equal_SmartObjectSlotHandleSmartObjectSlotHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -354,12 +387,15 @@ bool USmartObjectBlueprintFunctionLibrary::FindSmartObjectsInActor(const struct 
 	Parms.SearchActor = SearchActor;
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "FindSmartObjectsInActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResults != nullptr)
 		*OutResults = std::move(Parms.OutResults);
@@ -390,12 +426,15 @@ bool USmartObjectBlueprintFunctionLibrary::FindSmartObjectsInComponent(const str
 	Parms.SmartObjectComponent = SmartObjectComponent;
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "FindSmartObjectsInComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResults != nullptr)
 		*OutResults = std::move(Parms.OutResults);
@@ -428,12 +467,15 @@ bool USmartObjectBlueprintFunctionLibrary::FindSmartObjectsInList(class UObject*
 	Parms.ActorList = std::move(ActorList);
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "FindSmartObjectsInList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResults != nullptr)
 		*OutResults = std::move(Parms.OutResults);
@@ -466,12 +508,15 @@ bool USmartObjectBlueprintFunctionLibrary::FindSmartObjectsInTargetingRequest(cl
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "FindSmartObjectsInTargetingRequest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResults != nullptr)
 		*OutResults = std::move(Parms.OutResults);
@@ -499,12 +544,15 @@ struct FSmartObjectClaimHandle USmartObjectBlueprintFunctionLibrary::GetBlackboa
 	Parms.NodeOwner = NodeOwner;
 	Parms.Key = std::move(Key);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "GetBlackboardValueAsSOClaimHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -529,12 +577,15 @@ struct FSmartObjectClaimHandle USmartObjectBlueprintFunctionLibrary::GetValueAsS
 	Parms.BlackboardComponent = BlackboardComponent;
 	Parms.KeyName = KeyName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "GetValueAsSOClaimHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -557,12 +608,15 @@ bool USmartObjectBlueprintFunctionLibrary::IsValidSmartObjectClaimHandle(const s
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "IsValidSmartObjectClaimHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -585,12 +639,15 @@ bool USmartObjectBlueprintFunctionLibrary::IsValidSmartObjectHandle(const struct
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "IsValidSmartObjectHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -613,12 +670,15 @@ bool USmartObjectBlueprintFunctionLibrary::IsValidSmartObjectSlotHandle(const st
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "IsValidSmartObjectSlotHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -647,12 +707,15 @@ struct FSmartObjectClaimHandle USmartObjectBlueprintFunctionLibrary::MarkSmartOb
 	Parms.UserActor = UserActor;
 	Parms.ClaimPriority = ClaimPriority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "MarkSmartObjectSlotAsClaimed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -677,12 +740,15 @@ bool USmartObjectBlueprintFunctionLibrary::MarkSmartObjectSlotAsFree(class UObje
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ClaimHandle = std::move(ClaimHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "MarkSmartObjectSlotAsFree"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -709,12 +775,15 @@ const class USmartObjectBehaviorDefinition* USmartObjectBlueprintFunctionLibrary
 	Parms.ClaimHandle = std::move(ClaimHandle);
 	Parms.DefinitionClass = DefinitionClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "MarkSmartObjectSlotAsOccupied"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -739,12 +808,15 @@ bool USmartObjectBlueprintFunctionLibrary::NotEqual_SmartObjectHandleSmartObject
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "NotEqual_SmartObjectHandleSmartObjectHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -769,12 +841,15 @@ bool USmartObjectBlueprintFunctionLibrary::NotEqual_SmartObjectSlotHandleSmartOb
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "NotEqual_SmartObjectSlotHandleSmartObjectSlotHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -797,12 +872,15 @@ bool USmartObjectBlueprintFunctionLibrary::RemoveMultipleSmartObjects(const TArr
 
 	Parms.SmartObjectActors = std::move(SmartObjectActors);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "RemoveMultipleSmartObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -825,12 +903,15 @@ bool USmartObjectBlueprintFunctionLibrary::RemoveSmartObject(class AActor* Smart
 
 	Parms.SmartObjectActor = SmartObjectActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "RemoveSmartObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -856,12 +937,15 @@ void USmartObjectBlueprintFunctionLibrary::SetBlackboardValueAsSOClaimHandle(cla
 	Parms.Key = std::move(Key);
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "SetBlackboardValueAsSOClaimHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -884,12 +968,15 @@ bool USmartObjectBlueprintFunctionLibrary::SetMultipleSmartObjectsEnabled(const 
 	Parms.SmartObjectActors = std::move(SmartObjectActors);
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "SetMultipleSmartObjectsEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -914,12 +1001,15 @@ bool USmartObjectBlueprintFunctionLibrary::SetSmartObjectEnabled(class AActor* S
 	Parms.SmartObjectActor = SmartObjectActor;
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "SetSmartObjectEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -945,12 +1035,15 @@ void USmartObjectBlueprintFunctionLibrary::SetValueAsSOClaimHandle(class UBlackb
 	Parms.KeyName = KeyName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "SetValueAsSOClaimHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -968,12 +1061,15 @@ struct FSmartObjectClaimHandle USmartObjectBlueprintFunctionLibrary::SmartObject
 
 	Params::SmartObjectBlueprintFunctionLibrary_SmartObjectClaimHandle_Invalid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectBlueprintFunctionLibrary", "SmartObjectClaimHandle_Invalid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -995,7 +1091,10 @@ void USmartObjectComponent::ReceiveOnEvent(const struct FSmartObjectEventData& E
 	Parms.EventData = std::move(EventData);
 	Parms.Interactor = Interactor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "ReceiveOnEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1015,12 +1114,15 @@ void USmartObjectComponent::SetDefinition(class USmartObjectDefinition* Definiti
 
 	Parms.DefinitionAsset = DefinitionAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "SetDefinition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1038,12 +1140,15 @@ const class USmartObjectDefinition* USmartObjectComponent::GetDefinition() const
 
 	Params::SmartObjectComponent_GetDefinition Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "GetDefinition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1063,12 +1168,15 @@ bool USmartObjectComponent::IsBoundToSimulation() const
 
 	Params::SmartObjectComponent_IsBoundToSimulation Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "IsBoundToSimulation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1088,12 +1196,15 @@ bool USmartObjectComponent::IsSmartObjectEnabled() const
 
 	Params::SmartObjectComponent_IsSmartObjectEnabled Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "IsSmartObjectEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1116,12 +1227,15 @@ bool USmartObjectComponent::IsSmartObjectEnabledForReason(const struct FGameplay
 
 	Parms.ReasonTag = std::move(ReasonTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "IsSmartObjectEnabledForReason"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1144,12 +1258,15 @@ bool USmartObjectComponent::SetSmartObjectEnabled(const bool bEnable) const
 
 	Parms.bEnable = bEnable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "SetSmartObjectEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1174,12 +1291,15 @@ bool USmartObjectComponent::SetSmartObjectEnabledForReason(const struct FGamepla
 	Parms.ReasonTag = std::move(ReasonTag);
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectComponent", "SetSmartObjectEnabledForReason"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1202,12 +1322,15 @@ struct FSmartObjectSlotDefinition USmartObjectDefinition::GetMutableSlot(const i
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetMutableSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1229,12 +1352,15 @@ void USmartObjectDefinition::SetUserTagFilter(const struct FGameplayTagQuery& In
 
 	Parms.InUserTagFilter = std::move(InUserTagFilter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "SetUserTagFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1252,12 +1378,15 @@ const struct FGameplayTagContainer USmartObjectDefinition::GetActivityTags() con
 
 	Params::SmartObjectDefinition_GetActivityTags Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetActivityTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1277,12 +1406,15 @@ struct FBox USmartObjectDefinition::GetBounds() const
 
 	Params::SmartObjectDefinition_GetBounds Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1305,12 +1437,15 @@ void USmartObjectDefinition::GetSlotActivityTags(const int32 SlotIndex, struct F
 
 	Parms.SlotIndex = SlotIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetSlotActivityTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutActivityTags != nullptr)
 		*OutActivityTags = std::move(Parms.OutActivityTags);
@@ -1336,12 +1471,15 @@ struct FTransform USmartObjectDefinition::GetSlotWorldTransform(const int32 Slot
 	Parms.SlotIndex = SlotIndex;
 	Parms.OwnerTransform = std::move(OwnerTransform);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetSlotWorldTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1361,12 +1499,15 @@ const struct FGameplayTagQuery USmartObjectDefinition::GetUserTagFilter() const
 
 	Params::SmartObjectDefinition_GetUserTagFilter Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetUserTagFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1386,12 +1527,15 @@ ESmartObjectTagFilteringPolicy USmartObjectDefinition::GetUserTagsFilteringPolic
 
 	Params::SmartObjectDefinition_GetUserTagsFilteringPolicy Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "GetUserTagsFilteringPolicy"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1414,12 +1558,15 @@ bool USmartObjectDefinition::IsValidSlotIndex(const int32 SlotIndex) const
 
 	Parms.SlotIndex = SlotIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "IsValidSlotIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1439,12 +1586,15 @@ const TArray<struct FSmartObjectSlotDefinition> USmartObjectDefinition::K2_GetSl
 
 	Params::SmartObjectDefinition_K2_GetSlots Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectDefinition", "K2_GetSlots"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1468,12 +1618,15 @@ void USmartObjectSubsystem::AddTagToInstance(const struct FSmartObjectHandle& Ha
 	Parms.Handle = std::move(Handle);
 	Parms.Tag = std::move(Tag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "AddTagToInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1495,12 +1648,15 @@ void USmartObjectSubsystem::AddTagToSlot(const struct FSmartObjectSlotHandle& Sl
 	Parms.SlotHandle = std::move(SlotHandle);
 	Parms.Tag = std::move(Tag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "AddTagToSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1523,12 +1679,15 @@ const class USmartObjectBehaviorDefinition* USmartObjectSubsystem::GetBehaviorDe
 	Parms.ClaimHandle = std::move(ClaimHandle);
 	Parms.DefinitionClass = DefinitionClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetBehaviorDefinition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1553,12 +1712,15 @@ const class USmartObjectBehaviorDefinition* USmartObjectSubsystem::GetBehaviorDe
 	Parms.RequestResult = std::move(RequestResult);
 	Parms.DefinitionClass = DefinitionClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetBehaviorDefinitionByRequestResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1581,12 +1743,15 @@ bool USmartObjectSubsystem::Release(const struct FSmartObjectClaimHandle& ClaimH
 
 	Parms.ClaimHandle = std::move(ClaimHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "Release"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1610,12 +1775,15 @@ void USmartObjectSubsystem::RemoveTagFromInstance(const struct FSmartObjectHandl
 	Parms.Handle = std::move(Handle);
 	Parms.Tag = std::move(Tag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "RemoveTagFromInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1638,12 +1806,15 @@ bool USmartObjectSubsystem::RemoveTagFromSlot(const struct FSmartObjectSlotHandl
 	Parms.SlotHandle = std::move(SlotHandle);
 	Parms.Tag = std::move(Tag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "RemoveTagFromSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1668,12 +1839,15 @@ bool USmartObjectSubsystem::SetEnabled(const struct FSmartObjectHandle& Handle, 
 	Parms.Handle = std::move(Handle);
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "SetEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1700,12 +1874,15 @@ bool USmartObjectSubsystem::SetEnabledForReason(const struct FSmartObjectHandle&
 	Parms.ReasonTag = std::move(ReasonTag);
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "SetEnabledForReason"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1730,12 +1907,15 @@ bool USmartObjectSubsystem::SetSlotEnabled(const struct FSmartObjectSlotHandle& 
 	Parms.SlotHandle = std::move(SlotHandle);
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "SetSlotEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1760,12 +1940,15 @@ struct FSmartObjectRequestResult USmartObjectSubsystem::FindSmartObject(const st
 	Parms.Request = std::move(Request);
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "FindSmartObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1791,12 +1974,15 @@ bool USmartObjectSubsystem::FindSmartObjects(const struct FSmartObjectRequest& R
 	Parms.Request = std::move(Request);
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "FindSmartObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResults != nullptr)
 		*OutResults = std::move(Parms.OutResults);
@@ -1825,12 +2011,15 @@ bool USmartObjectSubsystem::FindSmartObjects_BP(const struct FSmartObjectRequest
 	Parms.Request = std::move(Request);
 	Parms.UserActor = UserActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "FindSmartObjects_BP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutResults != nullptr)
 		*OutResults = std::move(Parms.OutResults);
@@ -1856,12 +2045,15 @@ void USmartObjectSubsystem::GetAllSlots(const struct FSmartObjectHandle& Handle,
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetAllSlots"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSlots != nullptr)
 		*OutSlots = std::move(Parms.OutSlots);
@@ -1885,12 +2077,15 @@ const struct FGameplayTagContainer USmartObjectSubsystem::GetInstanceTags(const 
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetInstanceTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1914,12 +2109,15 @@ bool USmartObjectSubsystem::GetSlotLocation(const struct FSmartObjectClaimHandle
 
 	Parms.ClaimHandle = std::move(ClaimHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSlotLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSlotLocation != nullptr)
 		*OutSlotLocation = std::move(Parms.OutSlotLocation);
@@ -1945,12 +2143,15 @@ ESmartObjectSlotState USmartObjectSubsystem::GetSlotState(const struct FSmartObj
 
 	Parms.SlotHandle = std::move(SlotHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSlotState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1973,12 +2174,15 @@ const struct FGameplayTagContainer USmartObjectSubsystem::GetSlotTags(const stru
 
 	Parms.SlotHandle = std::move(SlotHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSlotTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2002,12 +2206,15 @@ bool USmartObjectSubsystem::GetSlotTransform(const struct FSmartObjectClaimHandl
 
 	Parms.ClaimHandle = std::move(ClaimHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSlotTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSlotTransform != nullptr)
 		*OutSlotTransform = std::move(Parms.OutSlotTransform);
@@ -2034,12 +2241,15 @@ bool USmartObjectSubsystem::GetSlotTransformFromRequestResult(const struct FSmar
 
 	Parms.RequestResult = std::move(RequestResult);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSlotTransformFromRequestResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSlotTransform != nullptr)
 		*OutSlotTransform = std::move(Parms.OutSlotTransform);
@@ -2067,12 +2277,15 @@ class USmartObjectComponent* USmartObjectSubsystem::GetSmartObjectComponent(cons
 	Parms.ClaimHandle = std::move(ClaimHandle);
 	Parms.TrySpawnActorIfDehydrated = TrySpawnActorIfDehydrated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSmartObjectComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2097,12 +2310,15 @@ class USmartObjectComponent* USmartObjectSubsystem::GetSmartObjectComponentByReq
 	Parms.Result = std::move(Result);
 	Parms.TrySpawnActorIfDehydrated = TrySpawnActorIfDehydrated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "GetSmartObjectComponentByRequestResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2125,12 +2341,15 @@ bool USmartObjectSubsystem::IsEnabled(const struct FSmartObjectHandle& Handle) c
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "IsEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2155,12 +2374,15 @@ bool USmartObjectSubsystem::IsEnabledForReason(const struct FSmartObjectHandle& 
 	Parms.Handle = std::move(Handle);
 	Parms.ReasonTag = std::move(ReasonTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectSubsystem", "IsEnabledForReason"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2176,12 +2398,15 @@ void ASmartObjectTestingActor::ResetTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SmartObjectTestingActor", "ResetTests");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectTestingActor", "ResetTests"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2195,12 +2420,15 @@ void ASmartObjectTestingActor::RunTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("SmartObjectTestingActor", "RunTests");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SmartObjectTestingActor", "RunTests"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

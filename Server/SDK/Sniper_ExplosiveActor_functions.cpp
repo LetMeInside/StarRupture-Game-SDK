@@ -24,7 +24,10 @@ void ASniper_ExplosiveActor_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ASniper_ExplosiveActor_C::Multicast_Explode()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Multicast_Explode", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "Multicast_Explode"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -55,7 +61,10 @@ void ASniper_ExplosiveActor_C::IsMultiDamageActor(class AActor* Actor, bool* New
 
 	Parms.Actor = Actor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "IsMultiDamageActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = Parms.NewParam;
@@ -70,7 +79,10 @@ void ASniper_ExplosiveActor_C::Explosion_logic_on_server_and_standalone()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Explosion logic on server and standalone", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "Explosion logic on server and standalone"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -88,7 +100,10 @@ void ASniper_ExplosiveActor_C::ExecuteUbergraph_Sniper_ExplosiveActor(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "ExecuteUbergraph_Sniper_ExplosiveActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -107,7 +122,10 @@ void ASniper_ExplosiveActor_C::CheckOcclusion(const struct FVector& TraceEnd, bo
 
 	Parms.TraceEnd = std::move(TraceEnd);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Sniper_ExplosiveActor_C", "CheckOcclusion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (IsOccluded != nullptr)
 		*IsOccluded = Parms.IsOccluded;

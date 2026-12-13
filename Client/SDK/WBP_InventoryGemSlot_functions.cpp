@@ -31,7 +31,10 @@ struct FLinearColor UWBP_InventoryGemSlot_C::ConvertToGrayScale(const struct FCo
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "ConvertToGrayScale"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -51,7 +54,10 @@ void UWBP_InventoryGemSlot_C::ExecuteUbergraph_WBP_InventoryGemSlot(int32 EntryP
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "ExecuteUbergraph_WBP_InventoryGemSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -63,7 +69,10 @@ void UWBP_InventoryGemSlot_C::HideFullStackIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideFullStackIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "HideFullStackIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -81,7 +90,10 @@ void UWBP_InventoryGemSlot_C::SetBackgroundColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetBackgroundColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -93,7 +105,10 @@ void UWBP_InventoryGemSlot_C::SetDefaultBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultBrush", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetDefaultBrush"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -111,7 +126,10 @@ void UWBP_InventoryGemSlot_C::SetFullStackColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetFullStackColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -123,7 +141,10 @@ void UWBP_InventoryGemSlot_C::SetFullStackHighlight()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFullStackHighlight", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetFullStackHighlight"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -141,7 +162,10 @@ void UWBP_InventoryGemSlot_C::SetGrayedNames(bool bGray)
 
 	Parms.bGray = bGray;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetGrayedNames"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -159,7 +183,10 @@ void UWBP_InventoryGemSlot_C::SetGrayScaleTex(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetGrayScaleTex"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -177,7 +204,10 @@ void UWBP_InventoryGemSlot_C::SetHighlightColor(const struct FLinearColor& InCol
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetHighlightColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -195,7 +225,10 @@ void UWBP_InventoryGemSlot_C::SetSlotSize(const struct FVector2D& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "SetSlotSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -215,7 +248,10 @@ void UWBP_InventoryGemSlot_C::ShowItemNameInIcon(const class FText& InText, bool
 	Parms.InText = std::move(InText);
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -235,7 +271,10 @@ void UWBP_InventoryGemSlot_C::UpdateVisuals(bool bInLocked, int32 Level_0)
 	Parms.bInLocked = bInLocked;
 	Parms.Level_0 = Level_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventoryGemSlot_C", "UpdateVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

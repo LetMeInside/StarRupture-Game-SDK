@@ -28,7 +28,10 @@ void UABP_Melee_Tier0_Ragdoll_C::AnimGraph(struct FPoseLink* AnimGraph_0)
 
 	Params::ABP_Melee_Tier0_Ragdoll_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier0_Ragdoll_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph_0 != nullptr)
 		*AnimGraph_0 = std::move(Parms.AnimGraph_0);

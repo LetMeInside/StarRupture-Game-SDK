@@ -34,12 +34,15 @@ void UChaosClothingInteractor::ResetAndTeleport(bool bReset, bool bTeleport)
 	Parms.bReset = bReset;
 	Parms.bTeleport = bTeleport;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "ResetAndTeleport"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -63,12 +66,15 @@ void UChaosClothingInteractor::SetAerodynamics(float DragCoefficient, float Lift
 	Parms.LiftCoefficient = LiftCoefficient;
 	Parms.WindVelocity = std::move(WindVelocity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAerodynamics"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -90,12 +96,15 @@ void UChaosClothingInteractor::SetAnimDrive(const struct FVector2D& AnimDriveSti
 	Parms.AnimDriveStiffness = std::move(AnimDriveStiffness);
 	Parms.AnimDriveDamping = std::move(AnimDriveDamping);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAnimDrive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -115,12 +124,15 @@ void UChaosClothingInteractor::SetAnimDriveLinear(float AnimDriveStiffness)
 
 	Parms.AnimDriveStiffness = AnimDriveStiffness;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetAnimDriveLinear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -140,12 +152,15 @@ void UChaosClothingInteractor::SetBackstop(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetBackstop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -171,12 +186,15 @@ void UChaosClothingInteractor::SetCollision(float CollisionThickness, float Fric
 	Parms.bUseCCD = bUseCCD;
 	Parms.SelfCollisionThickness = SelfCollisionThickness;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetCollision"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -198,12 +216,15 @@ void UChaosClothingInteractor::SetDamping(float DampingCoefficient, float LocalD
 	Parms.DampingCoefficient = DampingCoefficient;
 	Parms.LocalDampingCoefficient = LocalDampingCoefficient;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetDamping"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -227,12 +248,15 @@ void UChaosClothingInteractor::SetGravity(float GravityScale, bool bIsGravityOve
 	Parms.bIsGravityOverridden = bIsGravityOverridden;
 	Parms.GravityOverride = std::move(GravityOverride);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetGravity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -254,12 +278,15 @@ void UChaosClothingInteractor::SetLongRangeAttachment(const struct FVector2D& Te
 	Parms.TetherStiffness = std::move(TetherStiffness);
 	Parms.TetherScale = std::move(TetherScale);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetLongRangeAttachment"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -281,12 +308,15 @@ void UChaosClothingInteractor::SetLongRangeAttachmentLinear(float TetherStiffnes
 	Parms.TetherStiffness = TetherStiffness;
 	Parms.TetherScale = TetherScale;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetLongRangeAttachmentLinear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -310,12 +340,15 @@ void UChaosClothingInteractor::SetMaterial(const struct FVector2D& EdgeStiffness
 	Parms.BendingStiffness = std::move(BendingStiffness);
 	Parms.AreaStiffness = std::move(AreaStiffness);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterial"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -337,12 +370,15 @@ void UChaosClothingInteractor::SetMaterialBuckling(const struct FVector2D& Buckl
 	Parms.BucklingRatio = std::move(BucklingRatio);
 	Parms.BucklingStiffness = std::move(BucklingStiffness);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterialBuckling"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -366,12 +402,15 @@ void UChaosClothingInteractor::SetMaterialLinear(float EdgeStiffness, float Bend
 	Parms.BendingStiffness = BendingStiffness;
 	Parms.AreaStiffness = AreaStiffness;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetMaterialLinear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -391,12 +430,15 @@ void UChaosClothingInteractor::SetPressure(const struct FVector2D& Pressure)
 
 	Parms.Pressure = std::move(Pressure);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetPressure"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -430,12 +472,15 @@ void UChaosClothingInteractor::SetVelocityClamps(bool bEnableLinearVelocityClamp
 	Parms.bEnableAngularAccelerationClamping = bEnableAngularAccelerationClamping;
 	Parms.MaxAngularAcceleration = MaxAngularAcceleration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetVelocityClamps"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -459,12 +504,15 @@ void UChaosClothingInteractor::SetVelocityScale(const struct FVector& LinearVelo
 	Parms.AngularVelocityScale = AngularVelocityScale;
 	Parms.FictitiousAngularScale = FictitiousAngularScale;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetVelocityScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -494,12 +542,15 @@ void UChaosClothingInteractor::SetWind(const struct FVector2D& Drag, const struc
 	Parms.OuterDrag = std::move(OuterDrag);
 	Parms.OuterLift = std::move(OuterLift);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ChaosClothingInteractor", "SetWind"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

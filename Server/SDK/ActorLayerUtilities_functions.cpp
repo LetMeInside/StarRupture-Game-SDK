@@ -34,12 +34,15 @@ void ULayersBlueprintLibrary::AddActorToLayer(class AActor* InActor, const struc
 	Parms.InActor = InActor;
 	Parms.Layer = std::move(Layer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "AddActorToLayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -62,12 +65,15 @@ TArray<class AActor*> ULayersBlueprintLibrary::GetActors(class UObject* WorldCon
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.ActorLayer = std::move(ActorLayer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "GetActors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -91,12 +97,15 @@ void ULayersBlueprintLibrary::RemoveActorFromLayer(class AActor* InActor, const 
 	Parms.InActor = InActor;
 	Parms.Layer = std::move(Layer);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LayersBlueprintLibrary", "RemoveActorFromLayer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

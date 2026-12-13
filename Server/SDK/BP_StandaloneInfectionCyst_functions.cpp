@@ -24,7 +24,10 @@ void ABP_StandaloneInfectionCyst_C::UpdateInfectionEffect()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateInfectionEffect", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "UpdateInfectionEffect"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_StandaloneInfectionCyst_C::Set_half_time()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Set_half_time", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "Set_half_time"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_StandaloneInfectionCyst_C::Scale_cyst__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Scale_cyst__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "Scale_cyst__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +69,10 @@ void ABP_StandaloneInfectionCyst_C::Scale_cyst__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Scale_cyst__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "Scale_cyst__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +90,10 @@ void ABP_StandaloneInfectionCyst_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +105,10 @@ void ABP_StandaloneInfectionCyst_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -108,7 +126,10 @@ void ABP_StandaloneInfectionCyst_C::OnGrowthProgress(float Progress_OnGrowthProg
 
 	Parms.Progress_OnGrowthProgress = Progress_OnGrowthProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "OnGrowthProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -126,7 +147,10 @@ void ABP_StandaloneInfectionCyst_C::OnGrowthChanged(double Progress)
 
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "OnGrowthChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +162,10 @@ void ABP_StandaloneInfectionCyst_C::OnDamageTaken_Multicast()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDamageTaken_Multicast", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "OnDamageTaken_Multicast"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -160,7 +187,10 @@ void ABP_StandaloneInfectionCyst_C::K2_OnDamageTaken_1(class AActor* InInstigato
 	Parms.HitResult = std::move(HitResult);
 	Parms.InDamage = InDamage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "K2_OnDamageTaken_1"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -172,7 +202,10 @@ void ABP_StandaloneInfectionCyst_C::Infection_grow()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Infection_grow", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "Infection_grow"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -184,7 +217,10 @@ void ABP_StandaloneInfectionCyst_C::ImmunityTransition__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ImmunityTransition__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ImmunityTransition__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -196,7 +232,10 @@ void ABP_StandaloneInfectionCyst_C::ImmunityTransition__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ImmunityTransition__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ImmunityTransition__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -208,7 +247,10 @@ void ABP_StandaloneInfectionCyst_C::ImmunityDeactivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ImmunityDeactivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ImmunityDeactivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -220,7 +262,10 @@ void ABP_StandaloneInfectionCyst_C::ImmunityActivated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ImmunityActivated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ImmunityActivated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -238,7 +283,10 @@ void ABP_StandaloneInfectionCyst_C::ExecuteUbergraph_BP_StandaloneInfectionCyst(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "ExecuteUbergraph_BP_StandaloneInfectionCyst"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -250,7 +298,10 @@ void ABP_StandaloneInfectionCyst_C::Dissolve__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Dissolve__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "Dissolve__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -262,7 +313,10 @@ void ABP_StandaloneInfectionCyst_C::Dissolve__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Dissolve__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "Dissolve__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -278,7 +332,10 @@ void ABP_StandaloneInfectionCyst_C::CalculateImmunityProgressFromTimers(double* 
 
 	Params::BP_StandaloneInfectionCyst_C_CalculateImmunityProgressFromTimers Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "CalculateImmunityProgressFromTimers"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Progress != nullptr)
 		*Progress = Parms.Progress;
@@ -293,7 +350,10 @@ void ABP_StandaloneInfectionCyst_C::BP_OnInfectionJustSpawned()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnInfectionJustSpawned", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "BP_OnInfectionJustSpawned"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -305,7 +365,10 @@ void ABP_StandaloneInfectionCyst_C::BP_OnDestroyed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnDestroyed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "BP_OnDestroyed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -323,7 +386,10 @@ void ABP_StandaloneInfectionCyst_C::BP_OnDamageProtectionChanged(bool IsActive_B
 
 	Parms.IsActive_BP_OnDamageProtectionChanged = IsActive_BP_OnDamageProtectionChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_StandaloneInfectionCyst_C", "BP_OnDamageProtectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

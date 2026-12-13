@@ -36,12 +36,15 @@ void UAuAbilitiesBPF::AddInstigator(const struct FGameplayEffectContextHandle& C
 	Parms.InInstigator = InInstigator;
 	Parms.InEffectCauser = InEffectCauser;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "AddInstigator"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -63,12 +66,15 @@ void UAuAbilitiesBPF::AddSpecTag(const struct FGameplayEffectSpecHandle& Spec, c
 	Parms.Spec = std::move(Spec);
 	Parms.Tag = std::move(Tag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "AddSpecTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -90,12 +96,15 @@ void UAuAbilitiesBPF::AddSpecTags(const struct FGameplayEffectSpecHandle& Spec, 
 	Parms.Spec = std::move(Spec);
 	Parms.Tags = std::move(Tags);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "AddSpecTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -116,12 +125,15 @@ struct FGameplayEffectContextHandle UAuAbilitiesBPF::DuplicateEffectContext(cons
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "DuplicateEffectContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -146,12 +158,15 @@ bool UAuAbilitiesBPF::EqualEqual_NxAttribute(const struct FAuGameplayAttribute& 
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "EqualEqual_NxAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -176,12 +191,15 @@ bool UAuAbilitiesBPF::EqualEqual_NxToGameplayAttribute(const struct FAuGameplayA
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "EqualEqual_NxToGameplayAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -204,12 +222,15 @@ class FString UAuAbilitiesBPF::GetAttributeName(const struct FGameplayAttribute&
 
 	Parms.Attribute = std::move(Attribute);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "GetAttributeName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -233,12 +254,15 @@ void UAuAbilitiesBPF::GetCooldownTimeRemainingAndDuration(class UGameplayAbility
 
 	Parms.Ability = Ability;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "GetCooldownTimeRemainingAndDuration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TimeRemaining != nullptr)
 		*TimeRemaining = Parms.TimeRemaining;
@@ -265,12 +289,15 @@ class FString UAuAbilitiesBPF::GetNxAttributeName(const struct FAuGameplayAttrib
 
 	Parms.Attribute = std::move(Attribute);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "GetNxAttributeName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -293,12 +320,15 @@ const class UAuItemDataBase* UAuAbilitiesBPF::GetOwnerItem(const struct FGamepla
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "GetOwnerItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -321,12 +351,15 @@ class FString UAuAbilitiesBPF::GetSpecName(const struct FGameplayEffectSpecHandl
 
 	Parms.Spec = std::move(Spec);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "GetSpecName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -349,12 +382,15 @@ TScriptInterface<class IAuUseableItemOwnerInterface> UAuAbilitiesBPF::GetUseable
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "GetUseableItemOwner"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -383,12 +419,15 @@ struct FGameplayEffectSpecHandle UAuAbilitiesBPF::MakeSpecHandle(TSubclassOf<cla
 	Parms.InEffectCauser = InEffectCauser;
 	Parms.InLevel = InLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "MakeSpecHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -412,12 +451,15 @@ void UAuAbilitiesBPF::RemoveEffectsFromTarget(const TArray<struct FActiveGamepla
 	Parms.Handles = std::move(Handles);
 	Parms.Target = std::move(Target);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "RemoveEffectsFromTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -446,12 +488,15 @@ class UAuAbilityPMC* UAuAbilitiesBPF::SetAbilityProjectile(const struct FGamepla
 	Parms.InSpeed = InSpeed;
 	Parms.InLocation = std::move(InLocation);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "SetAbilityProjectile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -482,12 +527,15 @@ class UAuAbilityPMC* UAuAbilitiesBPF::SetAbilityProjectileHit(const struct FGame
 	Parms.InSpeed = InSpeed;
 	Parms.TargetLocation = std::move(TargetLocation);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "SetAbilityProjectileHit"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -511,12 +559,15 @@ void UAuAbilitiesBPF::SetContextInSpec(const struct FGameplayEffectSpecHandle& S
 	Parms.SpecHandle = std::move(SpecHandle);
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "SetContextInSpec"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -538,12 +589,15 @@ void UAuAbilitiesBPF::SetTargetHandleInContext(const struct FGameplayEffectConte
 	Parms.Context = std::move(Context);
 	Parms.TargetDataHandle = std::move(TargetDataHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitiesBPF", "SetTargetHandleInContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -571,12 +625,15 @@ void AAuAbilityActor::NativeOnActorHit(class UPrimitiveComponent* HitComponent, 
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "NativeOnActorHit"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -602,12 +659,15 @@ void AAuAbilityActor::NativeOnActorOverlapEnd(class UPrimitiveComponent* Overlap
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "NativeOnActorOverlapEnd"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -637,12 +697,15 @@ void AAuAbilityActor::NativeOnActorOverlapStart(class UPrimitiveComponent* Overl
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "NativeOnActorOverlapStart"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -668,7 +731,10 @@ void AAuAbilityActor::OnActorHit(class UPrimitiveComponent* HitComponent, class 
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "OnActorHit"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -692,7 +758,10 @@ void AAuAbilityActor::OnActorOverlapEnd(class UPrimitiveComponent* OverlappedCom
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "OnActorOverlapEnd"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -720,7 +789,10 @@ void AAuAbilityActor::OnActorOverlapStart(class UPrimitiveComponent* OverlappedC
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "OnActorOverlapStart"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -738,12 +810,15 @@ float AAuAbilityActor::GetMass() const
 
 	Params::AuAbilityActor_GetMass Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityActor", "GetMass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -759,12 +834,15 @@ void AAuAbilityPersistentActor::NativeOnAbilitySystemCreated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAbilityPersistentActor", "NativeOnAbilitySystemCreated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityPersistentActor", "NativeOnAbilitySystemCreated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -784,12 +862,15 @@ void UAuAbilityPMC_SimpleHoming::SetHomingSpeed(float InHomingSpeed)
 
 	Parms.InHomingSpeed = InHomingSpeed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityPMC_SimpleHoming", "SetHomingSpeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -809,12 +890,15 @@ void UAuAbilityPMC_SimpleHoming::SetHomingTarget(class USceneComponent* InTarget
 
 	Parms.InTarget = InTarget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityPMC_SimpleHoming", "SetHomingTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -838,12 +922,15 @@ void AAuAbilityProjectile::SetLocalVelocity(const struct FVector& Start, const s
 	Parms.End = std::move(End);
 	Parms.Speed = Speed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityProjectile", "SetLocalVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -863,12 +950,15 @@ void AAuAbilityProjectile::SetVelocity(const struct FVector& InVelocity)
 
 	Parms.InVelocity = std::move(InVelocity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityProjectile", "SetVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -900,12 +990,15 @@ void UAuAbilitySystemComponent::ClientNotifyTargetAttributeChanged(class AActor*
 	Parms.NewValue = NewValue;
 	Parms.OldValue = OldValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "ClientNotifyTargetAttributeChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -925,12 +1018,15 @@ void UAuAbilitySystemComponent::ClientNotifyTargetEffectApplied(const struct FGa
 
 	Parms.Spec = std::move(Spec);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "ClientNotifyTargetEffectApplied"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -954,12 +1050,15 @@ void UAuAbilitySystemComponent::DebugGetAttributeValueTag(const struct FGameplay
 	Parms.SourceTags = std::move(SourceTags);
 	Parms.TargetTags = std::move(TargetTags);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "DebugGetAttributeValueTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -983,12 +1082,15 @@ void UAuAbilitySystemComponent::GameplayEffectAppliedToSelf(class UAbilitySystem
 	Parms.Spec = std::move(Spec);
 	Parms.EffectHandle = std::move(EffectHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "GameplayEffectAppliedToSelf"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1012,12 +1114,15 @@ void UAuAbilitySystemComponent::GameplayEffectAppliedToTarget(class UAbilitySyst
 	Parms.Spec = std::move(Spec);
 	Parms.EffectHandle = std::move(EffectHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "GameplayEffectAppliedToTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1031,12 +1136,15 @@ void UAuAbilitySystemComponent::OnRep_ReplicatedProjectiles()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAbilitySystemComponent", "OnRep_ReplicatedProjectiles");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "OnRep_ReplicatedProjectiles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1057,12 +1165,15 @@ void UAuAbilitySystemComponent::FindAllAbilitiesWithExactTag(TArray<struct FGame
 
 	Parms.Tags = std::move(Tags);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilitySystemComponent", "FindAllAbilitiesWithExactTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAbilityHandles != nullptr)
 		*OutAbilityHandles = std::move(Parms.OutAbilityHandles);
@@ -1089,12 +1200,15 @@ void UAuAbilityTargetingComponent::ClientSendServerCustomTargets(const struct FA
 	Parms.RequestHandle = std::move(RequestHandle);
 	Parms.bValid = bValid;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "ClientSendServerCustomTargets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1116,12 +1230,15 @@ void UAuAbilityTargetingComponent::ClientSendServerTargets(const struct FAuTarge
 	Parms.ClientResult = std::move(ClientResult);
 	Parms.RequestHandle = std::move(RequestHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "ClientSendServerTargets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1142,12 +1259,15 @@ bool UAuAbilityTargetingComponent::IsTargetingActive(const struct FAuTickTargeti
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "IsTargetingActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1163,12 +1283,15 @@ void UAuAbilityTargetingComponent::OnRep_CustomTraceReplicatedData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAbilityTargetingComponent", "OnRep_CustomTraceReplicatedData");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "OnRep_CustomTraceReplicatedData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1182,12 +1305,15 @@ void UAuAbilityTargetingComponent::OnRep_NetCameraUpdate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAbilityTargetingComponent", "OnRep_NetCameraUpdate");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "OnRep_NetCameraUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1207,12 +1333,15 @@ void UAuAbilityTargetingComponent::RequestActivateTrace(const struct FAuTickTarg
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "RequestActivateTrace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1232,12 +1361,15 @@ void UAuAbilityTargetingComponent::RequestDeactivateTrace(const struct FAuTickTa
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "RequestDeactivateTrace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1263,12 +1395,15 @@ void UAuAbilityTargetingComponent::ServerRequestCustomTargets(const struct FAuTa
 	Parms.RequestHandle = std::move(RequestHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "ServerRequestCustomTargets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1288,12 +1423,15 @@ void UAuAbilityTargetingComponent::ServerRequestCustomTargetsBatchSend(const str
 
 	Parms.InBatch = std::move(InBatch);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "ServerRequestCustomTargetsBatchSend"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1315,12 +1453,15 @@ void UAuAbilityTargetingComponent::ServerRequestServerTargets(const struct FAuTa
 	Parms.ClientResult = std::move(ClientResult);
 	Parms.RequestHandle = std::move(RequestHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "ServerRequestServerTargets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1342,12 +1483,15 @@ void UAuAbilityTargetingComponent::ServerUpdateCamera(const struct FVector& Loca
 	Parms.Locatiom = std::move(Locatiom);
 	Parms.Rotation = std::move(Rotation);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "ServerUpdateCamera"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1370,12 +1514,15 @@ TArray<struct FHitResult> UAuAbilityTargetingComponent::FilterHitResult(const st
 	Parms.Filter = std::move(Filter);
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "FilterHitResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1400,12 +1547,15 @@ struct FGameplayAbilityTargetDataHandle UAuAbilityTargetingComponent::FilterTarg
 	Parms.Filter = std::move(Filter);
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "FilterTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1428,12 +1578,15 @@ const struct FAuTargetData UAuAbilityTargetingComponent::GetTargetData(const str
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "GetTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1456,12 +1609,15 @@ struct FGameplayAbilityTargetDataHandle UAuAbilityTargetingComponent::GetTargetD
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAbilityTargetingComponent", "GetTargetDataHandles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1485,12 +1641,15 @@ void UAuGameplayAbility::AddItemOnSlot(const struct FAuItemSlot& InSlot, TSubcla
 	Parms.InSlot = std::move(InSlot);
 	Parms.InItem = InItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "AddItemOnSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1513,12 +1672,15 @@ TArray<struct FActiveGameplayEffectHandle> UAuGameplayAbility::ApplyAllEffectsFr
 	Parms.InHitResults = std::move(InHitResults);
 	Parms.bUseOwnerItem = bUseOwnerItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "ApplyAllEffectsFromItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1545,12 +1707,15 @@ TArray<struct FActiveGameplayEffectHandle> UAuGameplayAbility::ApplyEffectsFromI
 	Parms.InHitResults = std::move(InHitResults);
 	Parms.bUseOwnerItem = bUseOwnerItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "ApplyEffectsFromItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1572,7 +1737,10 @@ void UAuGameplayAbility::BP_OnAvatarSet(const struct FGameplayAbilityActorInfo& 
 	Parms.ActorInfo = std::move(ActorInfo);
 	Parms.Spec = std::move(Spec);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnAvatarSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1592,7 +1760,10 @@ void UAuGameplayAbility::BP_OnGiveAbility(const struct FGameplayAbilityActorInfo
 	Parms.ActorInfo = std::move(ActorInfo);
 	Parms.Spec = std::move(Spec);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnGiveAbility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1604,7 +1775,10 @@ void UAuGameplayAbility::BP_OnItemAssigned()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemAssigned", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnItemAssigned"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1622,7 +1796,10 @@ void UAuGameplayAbility::BP_OnRemoveAbility(const struct FGameplayAbilitySpec& A
 
 	Parms.AbilitySpec = std::move(AbilitySpec);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnRemoveAbility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1644,12 +1821,15 @@ void UAuGameplayAbility::DestroyTargetActor(class AActor* TargetActor, bool bNet
 	Parms.TargetActor = TargetActor;
 	Parms.bNetForce = bNetForce;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "DestroyTargetActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1667,12 +1847,15 @@ struct FAuGameplayAbilityActorInfo UAuGameplayAbility::GetAuActorInfo()
 
 	Params::AuGameplayAbility_GetAuActorInfo Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetAuActorInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1692,12 +1875,15 @@ struct FActiveGameplayEffectHandle UAuGameplayAbility::GetGrantedEffectHandle()
 
 	Params::AuGameplayAbility_GetGrantedEffectHandle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetGrantedEffectHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1721,7 +1907,10 @@ void UAuGameplayAbility::OnClientTraceResult(const struct FAuTargetData& OutHits
 	Parms.RawHits = std::move(RawHits);
 	Parms.bServerConfirmed = bServerConfirmed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "OnClientTraceResult"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1743,7 +1932,10 @@ void UAuGameplayAbility::OnServerTraceResult(const struct FAuTargetData& OutHits
 	Parms.RawHits = std::move(RawHits);
 	Parms.bServerConfirmed = bServerConfirmed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "OnServerTraceResult"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1761,12 +1953,15 @@ bool UAuGameplayAbility::RemoveSingleOwnedItem()
 
 	Params::AuGameplayAbility_RemoveSingleOwnedItem Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "RemoveSingleOwnedItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1790,12 +1985,15 @@ void UAuGameplayAbility::SetAttributeValueOnItem(const struct FAuGameplayAttribu
 	Parms.Attribute = std::move(Attribute);
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "SetAttributeValueOnItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1819,12 +2017,15 @@ void UAuGameplayAbility::SetByCallerMagnitude(const struct FGameplayTag& DataTag
 	Parms.Magnitude = Magnitude;
 	Parms.EffectTag = std::move(EffectTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "SetByCallerMagnitude"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1848,12 +2049,15 @@ void UAuGameplayAbility::SetEffectDuration(const struct FGameplayTag& DataTag, f
 	Parms.Duration = Duration;
 	Parms.EffectTag = std::move(EffectTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "SetEffectDuration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1877,12 +2081,15 @@ void UAuGameplayAbility::SetEffectPeriod(const struct FGameplayTag& DataTag, flo
 	Parms.Period = Period;
 	Parms.EffectTag = std::move(EffectTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "SetEffectPeriod"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1912,12 +2119,15 @@ void UAuGameplayAbility::StartCustomTargetTrace(const struct FAuCustomTraceDataH
 	Parms.InDebugParams = std::move(InDebugParams);
 	Parms.InbDrawServerDebug = InbDrawServerDebug;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "StartCustomTargetTrace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1929,7 +2139,10 @@ void UAuGameplayAbility::BP_OnCanActivateAbilityFailed() const
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCanActivateAbilityFailed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnCanActivateAbilityFailed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1941,7 +2154,10 @@ void UAuGameplayAbility::BP_OnCanActivateAbilitySuccess() const
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCanActivateAbilitySuccess", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnCanActivateAbilitySuccess"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1953,7 +2169,10 @@ void UAuGameplayAbility::BP_OnCheckCostFailed() const
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCheckCostFailed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnCheckCostFailed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1965,7 +2184,10 @@ void UAuGameplayAbility::BP_OnCheckCostSuccess() const
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnCheckCostSuccess", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "BP_OnCheckCostSuccess"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1988,12 +2210,15 @@ float UAuGameplayAbility::GetAbilityAttribute(const struct FAuGameplayAttribute&
 	Parms.Attribute = std::move(Attribute);
 	Parms.InReqTags = std::move(InReqTags);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetAbilityAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2016,12 +2241,15 @@ float UAuGameplayAbility::GetAbilityItemAttribute(const struct FAuGameplayAttrib
 
 	Parms.Attribute = std::move(Attribute);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetAbilityItemAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2041,12 +2269,15 @@ float UAuGameplayAbility::GetAnimationPlayRate() const
 
 	Params::AuGameplayAbility_GetAnimationPlayRate Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetAnimationPlayRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2069,12 +2300,15 @@ float UAuGameplayAbility::GetAttributeValueFromItem(const struct FAuGameplayAttr
 
 	Parms.Attribute = std::move(Attribute);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetAttributeValueFromItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2097,12 +2331,15 @@ TArray<struct FGameplayEffectSpecHandle> UAuGameplayAbility::GetEffectSpecFromIt
 
 	Parms.EffectTag = std::move(EffectTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetEffectSpecFromItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2125,12 +2362,15 @@ class UAuItemsComponent* UAuGameplayAbility::GetItemsComponent(TSubclassOf<class
 
 	Parms.IC = IC;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetItemsComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2153,12 +2393,15 @@ float UAuGameplayAbility::GetItemStat(const struct FAuGameplayAttribute& Attribu
 
 	Parms.Attribute = std::move(Attribute);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetItemStat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2181,12 +2424,15 @@ const class UAuItemDataBase* UAuGameplayAbility::GetOwnerItemData(TSubclassOf<cl
 
 	Parms.ItemClass = ItemClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetOwnerItemData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2209,12 +2455,15 @@ const class UAuItemDataBase* UAuGameplayAbility::GetSourceItemData(TSubclassOf<c
 
 	Parms.ItemClass = ItemClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetSourceItemData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2234,12 +2483,15 @@ struct FAuItemId UAuGameplayAbility::GetSourceItemHandle() const
 
 	Params::AuGameplayAbility_GetSourceItemHandle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetSourceItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2259,12 +2511,15 @@ struct FAuItemId UAuGameplayAbility::GetSourceOwnerItemHandle() const
 
 	Params::AuGameplayAbility_GetSourceOwnerItemHandle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetSourceOwnerItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2284,12 +2539,15 @@ class UAuAbilityTargetingComponent* UAuGameplayAbility::GetTargetingSystem() con
 
 	Params::AuGameplayAbility_GetTargetingSystem Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "GetTargetingSystem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2309,12 +2567,15 @@ bool UAuGameplayAbility::HasAuthority() const
 
 	Params::AuGameplayAbility_HasAuthority Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuGameplayAbility", "HasAuthority"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2336,12 +2597,15 @@ void UAuActorGameplayAbility::NativeSpawnedActorDestroyed(class AActor* Destroye
 
 	Parms.DestroyedActor = DestroyedActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "NativeSpawnedActorDestroyed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2371,12 +2635,15 @@ void UAuActorGameplayAbility::NativeSpawnedActorOverlapBeginEvent(class UPrimiti
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "NativeSpawnedActorOverlapBeginEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2402,12 +2669,15 @@ void UAuActorGameplayAbility::NativeSpawnedActorOverlapEndEvent(class UPrimitive
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "NativeSpawnedActorOverlapEndEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2435,12 +2705,15 @@ void UAuActorGameplayAbility::NativeSpawnedActorOverlapHitEvent(class UPrimitive
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "NativeSpawnedActorOverlapHitEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2470,7 +2743,10 @@ void UAuActorGameplayAbility::OnSpawnedActorOverlapBeginEvent(class AActor* Owne
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "OnSpawnedActorOverlapBeginEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2496,7 +2772,10 @@ void UAuActorGameplayAbility::OnSpawnedActorOverlapEndEvent(class AActor* Owner,
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "OnSpawnedActorOverlapEndEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2524,7 +2803,10 @@ void UAuActorGameplayAbility::OnSpawnedActorOverlapHitEvent(class AActor* Owner,
 	Parms.NormalImpulse = std::move(NormalImpulse);
 	Parms.Hit = std::move(Hit);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "OnSpawnedActorOverlapHitEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2542,12 +2824,15 @@ class AActor* UAuActorGameplayAbility::GetAbilityActor() const
 
 	Params::AuActorGameplayAbility_GetAbilityActor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "GetAbilityActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2567,12 +2852,15 @@ struct FVector UAuActorGameplayAbility::GetActorLocation() const
 
 	Params::AuActorGameplayAbility_GetActorLocation Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuActorGameplayAbility", "GetActorLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2588,12 +2876,15 @@ void AAuAP_PickAndPull::ActivateBasePMC()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAP_PickAndPull", "ActivateBasePMC");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_PickAndPull", "ActivateBasePMC"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2607,12 +2898,15 @@ void AAuAP_PickAndPull::ActivatePullPMC()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAP_PickAndPull", "ActivatePullPMC");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_PickAndPull", "ActivatePullPMC"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2626,12 +2920,15 @@ void AAuAP_PickAndPull::DeactivatePullPMC()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAP_PickAndPull", "DeactivatePullPMC");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_PickAndPull", "DeactivatePullPMC"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2651,12 +2948,15 @@ void AAuAP_PickAndPull::SetPullSpeed(float PullSpeed)
 
 	Parms.PullSpeed = PullSpeed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_PickAndPull", "SetPullSpeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2676,12 +2976,15 @@ void AAuAP_PickAndPull::SetPullTarget(class USceneComponent* InTarget)
 
 	Parms.InTarget = InTarget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_PickAndPull", "SetPullTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2701,12 +3004,15 @@ void AAuAP_PickAndPull::SetStaticMesh(class UStaticMesh* InMesh)
 
 	Parms.InMesh = InMesh;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_PickAndPull", "SetStaticMesh"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2720,12 +3026,15 @@ void AAuAP_SimpleHoming::ActivateBasePMC()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAP_SimpleHoming", "ActivateBasePMC");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_SimpleHoming", "ActivateBasePMC"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2739,12 +3048,15 @@ void AAuAP_SimpleHoming::ActivateSimpleHoming()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAP_SimpleHoming", "ActivateSimpleHoming");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAP_SimpleHoming", "ActivateSimpleHoming"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2781,12 +3093,15 @@ class UAuAT_ARMToAndFloat* UAuAT_ARMToAndFloat::ApplyRootMotionMoveToAndFloat(cl
 	Parms.SetVelocityOnFinish = std::move(SetVelocityOnFinish);
 	Parms.ClampVelocityOnFinish = ClampVelocityOnFinish;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_ARMToAndFloat", "ApplyRootMotionMoveToAndFloat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2823,12 +3138,15 @@ class UAuAT_PlayMontageNotify* UAuAT_PlayMontageNotify::PlayMontageNotify(class 
 	Parms.InAnimRootMotionTranslationScale = InAnimRootMotionTranslationScale;
 	Parms.InStartingSection = InStartingSection;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_PlayMontageNotify", "PlayMontageNotify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2852,12 +3170,15 @@ void UAuAT_PlayMontageNotify::OnMontageBlendingOut(class UAnimMontage* Montage, 
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_PlayMontageNotify", "OnMontageBlendingOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2879,12 +3200,15 @@ void UAuAT_PlayMontageNotify::OnMontageEnded(class UAnimMontage* Montage, bool b
 	Parms.Montage = Montage;
 	Parms.bInterrupted = bInterrupted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_PlayMontageNotify", "OnMontageEnded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2898,12 +3222,15 @@ void UAuAT_PlayMontageNotify::OnMontageInterrupted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_PlayMontageNotify", "OnMontageInterrupted");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_PlayMontageNotify", "OnMontageInterrupted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2925,12 +3252,15 @@ void UAuAT_PlayMontageNotify::OnNotifyBeginReceived(class FName NotifyName, cons
 	Parms.NotifyName = NotifyName;
 	Parms.BranchingPointNotifyPayload = std::move(BranchingPointNotifyPayload);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_PlayMontageNotify", "OnNotifyBeginReceived"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2952,12 +3282,15 @@ void UAuAT_PlayMontageNotify::OnNotifyEndReceived(class FName NotifyName, const 
 	Parms.NotifyName = NotifyName;
 	Parms.BranchingPointNotifyPayload = std::move(BranchingPointNotifyPayload);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_PlayMontageNotify", "OnNotifyEndReceived"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2982,12 +3315,15 @@ class UAuAT_RepeatUntilInputRelease* UAuAT_RepeatUntilInputRelease::WaitRepeatUn
 	Parms.InTimeBetweenTicks = InTimeBetweenTicks;
 	Parms.bTestAlreadyReleased = bTestAlreadyReleased;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_RepeatUntilInputRelease", "WaitRepeatUntilInputRelease"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3003,12 +3339,15 @@ void UAuAT_RepeatUntilInputRelease::OnReleaseCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_RepeatUntilInputRelease", "OnReleaseCallback");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_RepeatUntilInputRelease", "OnReleaseCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3022,12 +3361,15 @@ void UAuAT_RepeatUntilInputRelease::OnTickCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_RepeatUntilInputRelease", "OnTickCallback");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_RepeatUntilInputRelease", "OnTickCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3050,12 +3392,15 @@ class UAuAT_WaitCharacterJump* UAuAT_WaitCharacterJump::WaitCharacterJump(class 
 	Parms.OwningAbility = OwningAbility;
 	Parms.TaskInstanceName = TaskInstanceName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitCharacterJump", "WaitCharacterJump"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3077,12 +3422,15 @@ void UAuAT_WaitCharacterJump::Landed(const struct FHitResult& HitResult)
 
 	Parms.HitResult = std::move(HitResult);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitCharacterJump", "Landed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3096,12 +3444,15 @@ void UAuAT_WaitCharacterJump::OnApex()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitCharacterJump", "OnApex");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitCharacterJump", "OnApex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3126,12 +3477,15 @@ class UAuAT_WaitClientDelay* UAuAT_WaitClientDelay::WaitClientDelay(class UGamep
 	Parms.TaskInstanceName = TaskInstanceName;
 	Parms.Delay = Delay;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitClientDelay", "WaitClientDelay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3147,12 +3501,15 @@ void UAuAT_WaitClientDelay::OnDelayFinished()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitClientDelay", "OnDelayFinished");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitClientDelay", "OnDelayFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3166,12 +3523,15 @@ void UAuAT_WaitClientDelay::OnSignalCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitClientDelay", "OnSignalCallback");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitClientDelay", "OnSignalCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3208,12 +3568,15 @@ class UAuAT_WaitConfirmCustomSplinePoints* UAuAT_WaitConfirmCustomSplinePoints::
 	Parms.InVisActorTargeting = std::move(InVisActorTargeting);
 	Parms.InDebugParams = std::move(InDebugParams);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitConfirmCustomSplinePoints", "WaitSplinePointsUntilRelease"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3229,12 +3592,15 @@ void UAuAT_WaitConfirmCustomSplinePoints::OnReleaseCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitConfirmCustomSplinePoints", "OnReleaseCallback");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitConfirmCustomSplinePoints", "OnReleaseCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3263,12 +3629,15 @@ class UAuAT_WaitConfirmWithVistualization* UAuAT_WaitConfirmWithVistualization::
 	Parms.InCustomData = std::move(InCustomData);
 	Parms.InVisActorTargeting = std::move(InVisActorTargeting);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitConfirmWithVistualization", "WaitConfirmWithVistualization"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3284,12 +3653,15 @@ void UAuAT_WaitConfirmWithVistualization::OnLocalConfirmCallback()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitConfirmWithVistualization", "OnLocalConfirmCallback");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitConfirmWithVistualization", "OnLocalConfirmCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3313,12 +3685,15 @@ void UAuAT_WaitGameplayEffectExecute::OnExecuteGameplayEffectCallback(class UAbi
 	Parms.SpecApplied = std::move(SpecApplied);
 	Parms.ActiveHandle = std::move(ActiveHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitGameplayEffectExecute", "OnExecuteGameplayEffectCallback"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3347,12 +3722,15 @@ class UAuAT_WaitGetPriodicTargetData* UAuAT_WaitGetPriodicTargetData::WaitGetPri
 	Parms.InFilter = std::move(InFilter);
 	Parms.InHandle = std::move(InHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitGetPriodicTargetData", "WaitGetPriodicTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3376,12 +3754,15 @@ void UAuAT_WaitGetPriodicTargetData::OnServerTargetConfirmed(const struct FAuTar
 	Parms.HitResults = std::move(HitResults);
 	Parms.bServerConfirmed = bServerConfirmed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitGetPriodicTargetData", "OnServerTargetConfirmed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3403,12 +3784,15 @@ void UAuAT_WaitGetPriodicTargetData::OnTargetConfirmed(const struct FAuTargetDat
 	Parms.HitResults = std::move(HitResults);
 	Parms.bServerConfirmed = bServerConfirmed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitGetPriodicTargetData", "OnTargetConfirmed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3435,12 +3819,15 @@ class UAuAT_WaitGetTickHitResults* UAuAT_WaitGetTickHitResults::WaitGetTickHitRe
 	Parms.InHandle = std::move(InHandle);
 	Parms.InFilterHandle = std::move(InFilterHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitGetTickHitResults", "WaitGetTickHitResults"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3469,12 +3856,15 @@ class UAuAT_WaitRepeat* UAuAT_WaitRepeat::WaitWaitRepeat(class UGameplayAbility*
 	Parms.InPeriodTime = InPeriodTime;
 	Parms.InMaxRepeats = InMaxRepeats;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitRepeat", "WaitWaitRepeat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3490,12 +3880,15 @@ void UAuAT_WaitRepeat::OnDelayFinished()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuAT_WaitRepeat", "OnDelayFinished");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitRepeat", "OnDelayFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3522,12 +3915,15 @@ class UAuAT_WaitSpawnAbilityActor* UAuAT_WaitSpawnAbilityActor::WaitSpawnAbility
 	Parms.TargetData = std::move(TargetData);
 	Parms.Class_0 = Class_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAbilityActor", "WaitSpawnAbilityActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3557,12 +3953,15 @@ bool UAuAT_WaitSpawnAbilityActor::BeginSpawningActor(class UGameplayAbility* Own
 	Parms.TargetData = std::move(TargetData);
 	Parms.Class_0 = Class_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAbilityActor", "BeginSpawningActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SpawnedActor != nullptr)
 		*SpawnedActor = Parms.SpawnedActor;
@@ -3593,12 +3992,15 @@ void UAuAT_WaitSpawnAbilityActor::FinishSpawningActor(class UGameplayAbility* Ow
 	Parms.TargetData = std::move(TargetData);
 	Parms.SpawnedActor = SpawnedActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAbilityActor", "FinishSpawningActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3629,12 +4031,15 @@ class UAuAT_WaitSpawnAuProjectile* UAuAT_WaitSpawnAuProjectile::SpawnAuProjectil
 	Parms.InAbilityEffect = InAbilityEffect;
 	Parms.Class_0 = Class_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAuProjectile", "SpawnAuProjectile"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3664,12 +4069,15 @@ bool UAuAT_WaitSpawnAuProjectile::BeginSpawningActor(class UGameplayAbility* Own
 	Parms.InAbilityEffect = InAbilityEffect;
 	Parms.Class_0 = Class_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAuProjectile", "BeginSpawningActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SpawnedActor != nullptr)
 		*SpawnedActor = Parms.SpawnedActor;
@@ -3700,12 +4108,15 @@ void UAuAT_WaitSpawnAuProjectile::FinishSpawningActor(class UGameplayAbility* Ow
 	Parms.InAbilityEffect = InAbilityEffect;
 	Parms.SpawnedActor = SpawnedActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAuProjectile", "FinishSpawningActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3725,12 +4136,15 @@ void UAuAT_WaitSpawnAuProjectile::OnProjectileReplicated(const TArray<class AAuA
 
 	Parms.Projectiles = std::move(Projectiles);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitSpawnAuProjectile", "OnProjectileReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3755,12 +4169,15 @@ class UAuAT_WaitTargetDataChanged* UAuAT_WaitTargetDataChanged::WaitTargetDataCh
 	Parms.TaskInstanceName = TaskInstanceName;
 	Parms.InHandle = std::move(InHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitTargetDataChanged", "WaitTargetDataChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3782,12 +4199,15 @@ void UAuAT_WaitTargetDataChanged::OnTargetDataChanged(const struct FAuTargetData
 
 	Parms.NewResults = std::move(NewResults);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuAT_WaitTargetDataChanged", "OnTargetDataChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3808,12 +4228,15 @@ class AActor* UAuTargetingBPF::GetActorFromTargetData(const struct FGameplayAbil
 
 	Parms.TargetData = std::move(TargetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "GetActorFromTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3836,12 +4259,15 @@ TArray<struct FHitResult> UAuTargetingBPF::GetHitsFromTargetData(const struct FA
 
 	Parms.InTargetData = std::move(InTargetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "GetHitsFromTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3864,12 +4290,15 @@ struct FAuRangeTraceData UAuTargetingBPF::GetRangeTraceData(const struct FAuCust
 
 	Parms.InHandle = std::move(InHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "GetRangeTraceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3896,12 +4325,15 @@ struct FAuTargetData UAuTargetingBPF::GetTargetData(class AActor* From, const st
 	Parms.Handle = std::move(Handle);
 	Parms.Ability = std::move(Ability);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "GetTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3926,12 +4358,15 @@ struct FAuTargetData UAuTargetingBPF::GetTargetDataFromContext(class AActor* Fro
 	Parms.From = From;
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "GetTargetDataFromContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3954,12 +4389,15 @@ struct FAuTargetDataHandle UAuTargetingBPF::GetTargetDataHandle(const struct FAu
 
 	Parms.InTargetData = std::move(InTargetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "GetTargetDataHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3979,12 +4417,15 @@ struct FAuGameplayTargetDataFilterHandle UAuTargetingBPF::MakeFilterClosestToCro
 
 	Params::AuTargetingBPF_MakeFilterClosestToCrosshair Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "MakeFilterClosestToCrosshair"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4009,12 +4450,15 @@ struct FGameplayAbilityTargetDataHandle UAuTargetingBPF::MakeHitResultArray(clas
 	Parms.SourceAbility = SourceAbility;
 	Parms.TargetData = std::move(TargetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "MakeHitResultArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4039,12 +4483,15 @@ struct FAuCustomTraceDataHandle UAuTargetingBPF::MakeRangeTraceData(float InRang
 	Parms.InRange = InRange;
 	Parms.InCameraTraceCutoff = InCameraTraceCutoff;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "MakeRangeTraceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4068,12 +4515,15 @@ void UAuTargetingBPF::SetRangeRandomSeedTraceData(const struct FAuCustomTraceDat
 	Parms.InHandle = std::move(InHandle);
 	Parms.InSeed = InSeed;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "SetRangeRandomSeedTraceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4095,12 +4545,15 @@ void UAuTargetingBPF::SetRangeTraceData(const struct FAuCustomTraceDataHandle& I
 	Parms.InHandle = std::move(InHandle);
 	Parms.InRange = InRange;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingBPF", "SetRangeTraceData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4111,21 +4564,22 @@ void UAuTargetingBPF::SetRangeTraceData(const struct FAuCustomTraceDataHandle& I
 
 void IAuTargetingInterface::RequestActivateTrace(const struct FAuTickTargetingHandle& TargetingType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuTargetingInterface", "RequestActivateTrace");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RequestActivateTrace", FnName));
 
 	Params::AuTargetingInterface_RequestActivateTrace Parms{};
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingInterface", "RequestActivateTrace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4136,21 +4590,22 @@ void IAuTargetingInterface::RequestActivateTrace(const struct FAuTickTargetingHa
 
 void IAuTargetingInterface::RequestDeactivateTrace(const struct FAuTickTargetingHandle& TargetingType)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuTargetingInterface", "RequestDeactivateTrace");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RequestDeactivateTrace", FnName));
 
 	Params::AuTargetingInterface_RequestDeactivateTrace Parms{};
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingInterface", "RequestDeactivateTrace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4163,22 +4618,23 @@ void IAuTargetingInterface::RequestDeactivateTrace(const struct FAuTickTargeting
 
 TArray<struct FHitResult> IAuTargetingInterface::FilterHitResult(const struct FAuGameplayTargetDataFilterHandle& Filter, const struct FAuTickTargetingHandle& TargetingType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuTargetingInterface", "FilterHitResult");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FilterHitResult", FnName));
 
 	Params::AuTargetingInterface_FilterHitResult Parms{};
 
 	Parms.Filter = std::move(Filter);
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingInterface", "FilterHitResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4193,22 +4649,23 @@ TArray<struct FHitResult> IAuTargetingInterface::FilterHitResult(const struct FA
 
 struct FGameplayAbilityTargetDataHandle IAuTargetingInterface::FilterTargetData(const struct FAuGameplayTargetDataFilterHandle& Filter, const struct FAuTickTargetingHandle& TargetingType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuTargetingInterface", "FilterTargetData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"FilterTargetData", FnName));
 
 	Params::AuTargetingInterface_FilterTargetData Parms{};
 
 	Parms.Filter = std::move(Filter);
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingInterface", "FilterTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4222,21 +4679,22 @@ struct FGameplayAbilityTargetDataHandle IAuTargetingInterface::FilterTargetData(
 
 const struct FAuTargetData IAuTargetingInterface::GetTargetData(const struct FAuTickTargetingHandle& TargetingType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuTargetingInterface", "GetTargetData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetTargetData", FnName));
 
 	Params::AuTargetingInterface_GetTargetData Parms{};
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingInterface", "GetTargetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4250,21 +4708,22 @@ const struct FAuTargetData IAuTargetingInterface::GetTargetData(const struct FAu
 
 struct FGameplayAbilityTargetDataHandle IAuTargetingInterface::GetTargetDataHandles(const struct FAuTickTargetingHandle& TargetingType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuTargetingInterface", "GetTargetDataHandles");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetTargetDataHandles", FnName));
 
 	Params::AuTargetingInterface_GetTargetDataHandles Parms{};
 
 	Parms.TargetingType = std::move(TargetingType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuTargetingInterface", "GetTargetDataHandles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

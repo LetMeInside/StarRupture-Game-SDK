@@ -24,7 +24,10 @@ void UWBP_ToolTipWidget_C::AddDefaultActions()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddDefaultActions", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "AddDefaultActions"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UWBP_ToolTipWidget_C::AddEffect(int32 InValue, const struct FSlateBrush& In
 	Parms.InIcon = std::move(InIcon);
 	Parms.InDescription = std::move(InDescription);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "AddEffect"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -58,7 +64,10 @@ void UWBP_ToolTipWidget_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -76,7 +85,10 @@ void UWBP_ToolTipWidget_C::ExecuteUbergraph_WBP_ToolTipWidget(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "ExecuteUbergraph_WBP_ToolTipWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -88,7 +100,10 @@ void UWBP_ToolTipWidget_C::RefreshActionBox()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshActionBox", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "RefreshActionBox"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -106,7 +121,10 @@ void UWBP_ToolTipWidget_C::SetCraftedInVisibility(ESlateVisibility InVisibility)
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetCraftedInVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -124,7 +142,10 @@ void UWBP_ToolTipWidget_C::SetGatheredFromVisibility(ESlateVisibility InVisibili
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetGatheredFromVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -142,7 +163,10 @@ void UWBP_ToolTipWidget_C::SetSupportTransfer(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetSupportTransfer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -160,7 +184,10 @@ void UWBP_ToolTipWidget_C::SetupCraftingType(const EUICraftingType InType)
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetupCraftingType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -178,7 +205,10 @@ void UWBP_ToolTipWidget_C::SetupDataPoints(int32 Points)
 
 	Parms.Points = Points;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetupDataPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -196,7 +226,10 @@ void UWBP_ToolTipWidget_C::SetupExpand(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetupExpand"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -222,7 +255,10 @@ void UWBP_ToolTipWidget_C::SetupInfoBox(const class FText& Name_0, const int32 N
 	Parms.UIType = UIType;
 	Parms.IsUsable = IsUsable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetupInfoBox"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -240,7 +276,10 @@ void UWBP_ToolTipWidget_C::SetupMinimalVersion(bool bHideItemType)
 
 	Parms.bHideItemType = bHideItemType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ToolTipWidget_C", "SetupMinimalVersion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

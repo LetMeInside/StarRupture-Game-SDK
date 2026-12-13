@@ -30,7 +30,10 @@ void ABP_ExplosionSphereBase_C::SetSphereRadius(double SphereRadius)
 
 	Parms.SphereRadius = SphereRadius;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_ExplosionSphereBase_C", "SetSphereRadius"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

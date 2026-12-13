@@ -24,7 +24,10 @@ void ABP_FE2_Trigger_zone_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_FE2_Trigger_zone_C::K2_OnInteract(class APlayerController* InPc_K2_OnIn
 
 	Parms.InPc_K2_OnInteract = InPc_K2_OnInteract;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "K2_OnInteract"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_FE2_Trigger_zone_C::ExecuteUbergraph_BP_FE2_Trigger_zone(int32 EntryPoi
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "ExecuteUbergraph_BP_FE2_Trigger_zone"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -88,7 +97,10 @@ void ABP_FE2_Trigger_zone_C::BndEvt__BP_FE2_Trigger_zone_Trigger_K2Node_Componen
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Trigger_zone_C", "BndEvt__BP_FE2_Trigger_zone_Trigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

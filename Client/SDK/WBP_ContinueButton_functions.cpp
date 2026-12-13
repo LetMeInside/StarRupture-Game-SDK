@@ -32,7 +32,10 @@ void UWBP_ContinueButton_C::SetTimestamp(const class FText& InText, const class 
 	Parms.InText = std::move(InText);
 	Parms.SessionName = std::move(SessionName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ContinueButton_C", "SetTimestamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UWBP_ContinueButton_C::SetSelected(bool Selected_SetSelected)
 
 	Parms.Selected_SetSelected = Selected_SetSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ContinueButton_C", "SetSelected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -68,7 +74,10 @@ void UWBP_ContinueButton_C::SetHighlight(bool Highlight_SetHighlight)
 
 	Parms.Highlight_SetHighlight = Highlight_SetHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ContinueButton_C", "SetHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -86,7 +95,10 @@ void UWBP_ContinueButton_C::ExecuteUbergraph_WBP_ContinueButton(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ContinueButton_C", "ExecuteUbergraph_WBP_ContinueButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -98,7 +110,10 @@ void UWBP_ContinueButton_C::BndEvt__WBP_MenuTabButton_TabButton_K2Node_Component
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_MenuTabButton_TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ContinueButton_C", "BndEvt__WBP_MenuTabButton_TabButton_K2Node_ComponentBoundEvent_1_OnButtonHoverEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -110,7 +125,10 @@ void UWBP_ContinueButton_C::BndEvt__WBP_MenuTabButton_TabButton_K2Node_Component
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_MenuTabButton_TabButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ContinueButton_C", "BndEvt__WBP_MenuTabButton_TabButton_K2Node_ComponentBoundEvent_0_OnButtonHoverEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void UWBP_HeaderLineCorporationLevel_C::ExecuteUbergraph_WBP_HeaderLineCorporati
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "ExecuteUbergraph_WBP_HeaderLineCorporationLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_HeaderLineCorporationLevel_C::HideStatusFlag()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideStatusFlag", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "HideStatusFlag"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UWBP_HeaderLineCorporationLevel_C::SetColors(const struct FLinearColor& Ora
 	Parms.Orange = std::move(Orange);
 	Parms.Blue = std::move(Blue);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -80,7 +89,10 @@ void UWBP_HeaderLineCorporationLevel_C::SetLinesEnabled(bool Enabled)
 
 	Parms.Enabled = Enabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "SetLinesEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -98,7 +110,10 @@ void UWBP_HeaderLineCorporationLevel_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "SetTextStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -116,7 +131,10 @@ void UWBP_HeaderLineCorporationLevel_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -128,7 +146,10 @@ void UWBP_HeaderLineCorporationLevel_C::ShowClaimedStatusFlag()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowClaimedStatusFlag", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "ShowClaimedStatusFlag"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -140,7 +161,10 @@ void UWBP_HeaderLineCorporationLevel_C::ShowUnclaimedStatusFlag()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowUnclaimedStatusFlag", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineCorporationLevel_C", "ShowUnclaimedStatusFlag"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

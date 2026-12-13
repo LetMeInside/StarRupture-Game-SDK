@@ -24,7 +24,10 @@ void ABP_FireWaveMeteOreChunk_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_FireWaveMeteOreChunk_C::OnResourceDepletedCosmeticsStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnResourceDepletedCosmeticsStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "OnResourceDepletedCosmeticsStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_FireWaveMeteOreChunk_C::FireDecalTimeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FireDecalTimeline__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "FireDecalTimeline__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +69,10 @@ void ABP_FireWaveMeteOreChunk_C::FireDecalTimeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FireDecalTimeline__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "FireDecalTimeline__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +90,10 @@ void ABP_FireWaveMeteOreChunk_C::FireDecalFade(const bool bIsFadeOut)
 
 	Parms.bIsFadeOut = bIsFadeOut;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "FireDecalFade"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +111,10 @@ void ABP_FireWaveMeteOreChunk_C::ExecuteUbergraph_BP_FireWaveMeteOreChunk(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "ExecuteUbergraph_BP_FireWaveMeteOreChunk"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -108,7 +126,10 @@ void ABP_FireWaveMeteOreChunk_C::BP_OnSpawnedWithResourceDepleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSpawnedWithResourceDepleted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "BP_OnSpawnedWithResourceDepleted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -130,7 +151,10 @@ void ABP_FireWaveMeteOreChunk_C::BP_OnGrowbackSubstageChanged(const struct FCrEn
 	Parms.Substage_BP_OnGrowbackSubstageChanged = Substage_BP_OnGrowbackSubstageChanged;
 	Parms.Progress_BP_OnGrowbackSubstageChanged = Progress_BP_OnGrowbackSubstageChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "BP_OnGrowbackSubstageChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -154,7 +178,10 @@ void ABP_FireWaveMeteOreChunk_C::BP_OnEnviroWaveStarted(EEnviroWave InWaveType_B
 	Parms.InWaveSettings_BP_OnEnviroWaveStarted = std::move(InWaveSettings_BP_OnEnviroWaveStarted);
 	Parms.InWaveProgress_BP_OnEnviroWaveStarted = InWaveProgress_BP_OnEnviroWaveStarted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FireWaveMeteOreChunk_C", "BP_OnEnviroWaveStarted"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

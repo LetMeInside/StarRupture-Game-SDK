@@ -33,12 +33,15 @@ bool UInterchangeAnimationTrackSetNode::AddCustomAnimationTrackUid(const class F
 
 	Parms.AnimationTrackUid = std::move(AnimationTrackUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "AddCustomAnimationTrackUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -61,12 +64,15 @@ bool UInterchangeAnimationTrackSetNode::RemoveCustomAnimationTrackUid(const clas
 
 	Parms.AnimationTrackUid = std::move(AnimationTrackUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "RemoveCustomAnimationTrackUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -89,12 +95,15 @@ bool UInterchangeAnimationTrackSetNode::SetCustomFrameRate(const float& Attribut
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "SetCustomFrameRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -117,12 +126,15 @@ void UInterchangeAnimationTrackSetNode::GetCustomAnimationTrackUid(const int32 I
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "GetCustomAnimationTrackUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAnimationTrackUid != nullptr)
 		*OutAnimationTrackUid = std::move(Parms.OutAnimationTrackUid);
@@ -143,12 +155,15 @@ int32 UInterchangeAnimationTrackSetNode::GetCustomAnimationTrackUidCount() const
 
 	Params::InterchangeAnimationTrackSetNode_GetCustomAnimationTrackUidCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "GetCustomAnimationTrackUidCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -168,12 +183,15 @@ void UInterchangeAnimationTrackSetNode::GetCustomAnimationTrackUids(TArray<class
 
 	Params::InterchangeAnimationTrackSetNode_GetCustomAnimationTrackUids Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "GetCustomAnimationTrackUids"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAnimationTrackUids != nullptr)
 		*OutAnimationTrackUids = std::move(Parms.OutAnimationTrackUids);
@@ -195,12 +213,15 @@ bool UInterchangeAnimationTrackSetNode::GetCustomFrameRate(float* AttributeValue
 
 	Params::InterchangeAnimationTrackSetNode_GetCustomFrameRate Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetNode", "GetCustomFrameRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -226,12 +247,15 @@ bool UInterchangeAnimationTrackBaseNode::SetCustomCompletionMode(const int32& At
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackBaseNode", "SetCustomCompletionMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -252,12 +276,15 @@ bool UInterchangeAnimationTrackBaseNode::GetCustomCompletionMode(int32* Attribut
 
 	Params::InterchangeAnimationTrackBaseNode_GetCustomCompletionMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackBaseNode", "GetCustomCompletionMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -283,12 +310,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::SetCustomDuration(const int32& A
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "SetCustomDuration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -311,12 +341,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::SetCustomStartFrame(const int32&
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "SetCustomStartFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -339,12 +372,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::SetCustomTimeScale(const float& 
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "SetCustomTimeScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -367,12 +403,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::SetCustomTrackSetDependencyUid(c
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "SetCustomTrackSetDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -393,12 +432,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::GetCustomDuration(int32* Attribu
 
 	Params::InterchangeAnimationTrackSetInstanceNode_GetCustomDuration Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "GetCustomDuration"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -422,12 +464,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::GetCustomStartFrame(int32* Attri
 
 	Params::InterchangeAnimationTrackSetInstanceNode_GetCustomStartFrame Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "GetCustomStartFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -451,12 +496,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::GetCustomTimeScale(float* Attrib
 
 	Params::InterchangeAnimationTrackSetInstanceNode_GetCustomTimeScale Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "GetCustomTimeScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -480,12 +528,15 @@ bool UInterchangeAnimationTrackSetInstanceNode::GetCustomTrackSetDependencyUid(c
 
 	Params::InterchangeAnimationTrackSetInstanceNode_GetCustomTrackSetDependencyUid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackSetInstanceNode", "GetCustomTrackSetDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -511,12 +562,15 @@ bool UInterchangeAnimationTrackNode::SetCustomActorDependencyUid(const class FSt
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "SetCustomActorDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -541,12 +595,15 @@ bool UInterchangeAnimationTrackNode::SetCustomAnimationPayloadKey(const class FS
 	Parms.InUniqueId = std::move(InUniqueId);
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "SetCustomAnimationPayloadKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -569,12 +626,15 @@ bool UInterchangeAnimationTrackNode::SetCustomFrameCount(const int32& AttributeV
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "SetCustomFrameCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -597,12 +657,15 @@ bool UInterchangeAnimationTrackNode::SetCustomPropertyTrack(EInterchangeProperty
 
 	Parms.PropertyTrack = PropertyTrack;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "SetCustomPropertyTrack"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -623,12 +686,15 @@ bool UInterchangeAnimationTrackNode::GetCustomActorDependencyUid(class FString* 
 
 	Params::InterchangeAnimationTrackNode_GetCustomActorDependencyUid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "GetCustomActorDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DependencyUid != nullptr)
 		*DependencyUid = std::move(Parms.DependencyUid);
@@ -652,12 +718,15 @@ bool UInterchangeAnimationTrackNode::GetCustomAnimationPayloadKey(struct FInterc
 
 	Params::InterchangeAnimationTrackNode_GetCustomAnimationPayloadKey Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "GetCustomAnimationPayloadKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AnimationPayLoadKey != nullptr)
 		*AnimationPayLoadKey = std::move(Parms.AnimationPayLoadKey);
@@ -681,12 +750,15 @@ bool UInterchangeAnimationTrackNode::GetCustomFrameCount(int32* AttributeValue) 
 
 	Params::InterchangeAnimationTrackNode_GetCustomFrameCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "GetCustomFrameCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -710,12 +782,15 @@ bool UInterchangeAnimationTrackNode::GetCustomPropertyTrack(EInterchangeProperty
 
 	Params::InterchangeAnimationTrackNode_GetCustomPropertyTrack Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeAnimationTrackNode", "GetCustomPropertyTrack"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PropertyTrack != nullptr)
 		*PropertyTrack = Parms.PropertyTrack;
@@ -741,12 +816,15 @@ bool UInterchangeTransformAnimationTrackNode::SetCustomUsedChannels(const int32&
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTransformAnimationTrackNode", "SetCustomUsedChannels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -767,12 +845,15 @@ bool UInterchangeTransformAnimationTrackNode::GetCustomUsedChannels(int32* Attri
 
 	Params::InterchangeTransformAnimationTrackNode_GetCustomUsedChannels Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTransformAnimationTrackNode", "GetCustomUsedChannels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -802,12 +883,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetAnimationPayloadKeyForMorphTarge
 	Parms.InUniqueId = std::move(InUniqueId);
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetAnimationPayloadKeyForMorphTargetNodeUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -834,12 +918,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetAnimationPayloadKeyForSceneNodeU
 	Parms.InUniqueId = std::move(InUniqueId);
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetAnimationPayloadKeyForSceneNodeUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -862,12 +949,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetCustomAnimationSampleRate(const 
 
 	Parms.SampleRate = SampleRate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetCustomAnimationSampleRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -890,12 +980,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetCustomAnimationStartTime(const d
 
 	Parms.StartTime = StartTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetCustomAnimationStartTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -918,12 +1011,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetCustomAnimationStopTime(const do
 
 	Parms.StopTime = StopTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetCustomAnimationStopTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -946,12 +1042,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetCustomSkeletonNodeUid(const clas
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetCustomSkeletonNodeUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -974,12 +1073,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetCustomSourceTimelineAnimationSta
 
 	Parms.StartTime = StartTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetCustomSourceTimelineAnimationStartTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1002,12 +1104,15 @@ bool UInterchangeSkeletalAnimationTrackNode::SetCustomSourceTimelineAnimationSto
 
 	Parms.StopTime = StopTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "SetCustomSourceTimelineAnimationStopTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1028,12 +1133,15 @@ bool UInterchangeSkeletalAnimationTrackNode::GetCustomAnimationSampleRate(double
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetCustomAnimationSampleRate Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetCustomAnimationSampleRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (SampleRate != nullptr)
 		*SampleRate = Parms.SampleRate;
@@ -1057,12 +1165,15 @@ bool UInterchangeSkeletalAnimationTrackNode::GetCustomAnimationStartTime(double*
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetCustomAnimationStartTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetCustomAnimationStartTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (StartTime != nullptr)
 		*StartTime = Parms.StartTime;
@@ -1086,12 +1197,15 @@ bool UInterchangeSkeletalAnimationTrackNode::GetCustomAnimationStopTime(double* 
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetCustomAnimationStopTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetCustomAnimationStopTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (StopTime != nullptr)
 		*StopTime = Parms.StopTime;
@@ -1115,12 +1229,15 @@ bool UInterchangeSkeletalAnimationTrackNode::GetCustomSkeletonNodeUid(class FStr
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetCustomSkeletonNodeUid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetCustomSkeletonNodeUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -1144,12 +1261,15 @@ bool UInterchangeSkeletalAnimationTrackNode::GetCustomSourceTimelineAnimationSta
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetCustomSourceTimelineAnimationStartTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetCustomSourceTimelineAnimationStartTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (StartTime != nullptr)
 		*StartTime = Parms.StartTime;
@@ -1173,12 +1293,15 @@ bool UInterchangeSkeletalAnimationTrackNode::GetCustomSourceTimelineAnimationSto
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetCustomSourceTimelineAnimationStopTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetCustomSourceTimelineAnimationStopTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (StopTime != nullptr)
 		*StopTime = Parms.StopTime;
@@ -1202,12 +1325,15 @@ void UInterchangeSkeletalAnimationTrackNode::GetMorphTargetNodeAnimationPayloadK
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetMorphTargetNodeAnimationPayloadKeys Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetMorphTargetNodeAnimationPayloadKeys"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMorphTargetNodeAnimationPayloadKeyUids != nullptr)
 		*OutMorphTargetNodeAnimationPayloadKeyUids = std::move(Parms.OutMorphTargetNodeAnimationPayloadKeyUids);
@@ -1232,12 +1358,15 @@ void UInterchangeSkeletalAnimationTrackNode::GetSceneNodeAnimationPayloadKeys(TM
 
 	Params::InterchangeSkeletalAnimationTrackNode_GetSceneNodeAnimationPayloadKeys Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "GetSceneNodeAnimationPayloadKeys"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSceneNodeAnimationPayloadKeyUids != nullptr)
 		*OutSceneNodeAnimationPayloadKeyUids = std::move(Parms.OutSceneNodeAnimationPayloadKeyUids);
@@ -1264,12 +1393,15 @@ bool UInterchangeSkeletalAnimationTrackNode::IsNodeAnimatedWithBakedCurve(const 
 
 	Parms.SceneNodeUid = std::move(SceneNodeUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSkeletalAnimationTrackNode", "IsNodeAnimatedWithBakedCurve"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1292,12 +1424,15 @@ bool UInterchangePhysicalCameraNode::SetCustomEnableDepthOfField(const bool& Att
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "SetCustomEnableDepthOfField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1320,12 +1455,15 @@ bool UInterchangePhysicalCameraNode::SetCustomFocalLength(const float& Attribute
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "SetCustomFocalLength"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1348,12 +1486,15 @@ bool UInterchangePhysicalCameraNode::SetCustomSensorHeight(const float& Attribut
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "SetCustomSensorHeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1376,12 +1517,15 @@ bool UInterchangePhysicalCameraNode::SetCustomSensorWidth(const float& Attribute
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "SetCustomSensorWidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1402,12 +1546,15 @@ bool UInterchangePhysicalCameraNode::GetCustomEnableDepthOfField(bool* Attribute
 
 	Params::InterchangePhysicalCameraNode_GetCustomEnableDepthOfField Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "GetCustomEnableDepthOfField"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1431,12 +1578,15 @@ bool UInterchangePhysicalCameraNode::GetCustomFocalLength(float* AttributeValue)
 
 	Params::InterchangePhysicalCameraNode_GetCustomFocalLength Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "GetCustomFocalLength"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1460,12 +1610,15 @@ bool UInterchangePhysicalCameraNode::GetCustomSensorHeight(float* AttributeValue
 
 	Params::InterchangePhysicalCameraNode_GetCustomSensorHeight Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "GetCustomSensorHeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1489,12 +1642,15 @@ bool UInterchangePhysicalCameraNode::GetCustomSensorWidth(float* AttributeValue)
 
 	Params::InterchangePhysicalCameraNode_GetCustomSensorWidth Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePhysicalCameraNode", "GetCustomSensorWidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1520,12 +1676,15 @@ bool UInterchangeStandardCameraNode::SetCustomAspectRatio(const float& Attribute
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "SetCustomAspectRatio"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1548,12 +1707,15 @@ bool UInterchangeStandardCameraNode::SetCustomFarClipPlane(const float& Attribut
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "SetCustomFarClipPlane"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1576,12 +1738,15 @@ bool UInterchangeStandardCameraNode::SetCustomFieldOfView(const float& Attribute
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "SetCustomFieldOfView"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1604,12 +1769,15 @@ bool UInterchangeStandardCameraNode::SetCustomNearClipPlane(const float& Attribu
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "SetCustomNearClipPlane"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1632,12 +1800,15 @@ bool UInterchangeStandardCameraNode::SetCustomProjectionMode(const EInterchangeC
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "SetCustomProjectionMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1660,12 +1831,15 @@ bool UInterchangeStandardCameraNode::SetCustomWidth(const float& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "SetCustomWidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1686,12 +1860,15 @@ bool UInterchangeStandardCameraNode::GetCustomAspectRatio(float* AttributeValue)
 
 	Params::InterchangeStandardCameraNode_GetCustomAspectRatio Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "GetCustomAspectRatio"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1715,12 +1892,15 @@ bool UInterchangeStandardCameraNode::GetCustomFarClipPlane(float* AttributeValue
 
 	Params::InterchangeStandardCameraNode_GetCustomFarClipPlane Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "GetCustomFarClipPlane"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1744,12 +1924,15 @@ bool UInterchangeStandardCameraNode::GetCustomFieldOfView(float* AttributeValue)
 
 	Params::InterchangeStandardCameraNode_GetCustomFieldOfView Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "GetCustomFieldOfView"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1773,12 +1956,15 @@ bool UInterchangeStandardCameraNode::GetCustomNearClipPlane(float* AttributeValu
 
 	Params::InterchangeStandardCameraNode_GetCustomNearClipPlane Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "GetCustomNearClipPlane"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1802,12 +1988,15 @@ bool UInterchangeStandardCameraNode::GetCustomProjectionMode(EInterchangeCameraP
 
 	Params::InterchangeStandardCameraNode_GetCustomProjectionMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "GetCustomProjectionMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1831,12 +2020,15 @@ bool UInterchangeStandardCameraNode::GetCustomWidth(float* AttributeValue) const
 
 	Params::InterchangeStandardCameraNode_GetCustomWidth Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeStandardCameraNode", "GetCustomWidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -1866,12 +2058,15 @@ bool UInterchangeShaderNode::AddFloatInput(const class FString& InputName, const
 	Parms.AttributeValue = AttributeValue;
 	Parms.bIsAParameter = bIsAParameter;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderNode", "AddFloatInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1898,12 +2093,15 @@ bool UInterchangeShaderNode::AddLinearColorInput(const class FString& InputName,
 	Parms.AttributeValue = std::move(AttributeValue);
 	Parms.bIsAParameter = bIsAParameter;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderNode", "AddLinearColorInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1930,12 +2128,15 @@ bool UInterchangeShaderNode::AddStringInput(const class FString& InputName, cons
 	Parms.AttributeValue = std::move(AttributeValue);
 	Parms.bIsAParameter = bIsAParameter;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderNode", "AddStringInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1958,12 +2159,15 @@ bool UInterchangeShaderNode::SetCustomShaderType(const class FString& AttributeV
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderNode", "SetCustomShaderType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1984,12 +2188,15 @@ bool UInterchangeShaderNode::GetCustomShaderType(class FString* AttributeValue) 
 
 	Params::InterchangeShaderNode_GetCustomShaderType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderNode", "GetCustomShaderType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -2015,12 +2222,15 @@ bool UInterchangeDecalNode::SetCustomDecalMaterialPathName(const class FString& 
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeDecalNode", "SetCustomDecalMaterialPathName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2043,12 +2253,15 @@ bool UInterchangeDecalNode::SetCustomDecalSize(const struct FVector& AttributeVa
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeDecalNode", "SetCustomDecalSize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2071,12 +2284,15 @@ bool UInterchangeDecalNode::SetCustomSortOrder(const int32& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeDecalNode", "SetCustomSortOrder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2097,12 +2313,15 @@ bool UInterchangeDecalNode::GetCustomDecalMaterialPathName(class FString* Attrib
 
 	Params::InterchangeDecalNode_GetCustomDecalMaterialPathName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeDecalNode", "GetCustomDecalMaterialPathName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -2126,12 +2345,15 @@ bool UInterchangeDecalNode::GetCustomDecalSize(struct FVector* AttributeValue) c
 
 	Params::InterchangeDecalNode_GetCustomDecalSize Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeDecalNode", "GetCustomDecalSize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -2155,12 +2377,15 @@ bool UInterchangeDecalNode::GetCustomSortOrder(int32* AttributeValue) const
 
 	Params::InterchangeDecalNode_GetCustomSortOrder Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeDecalNode", "GetCustomSortOrder"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2186,12 +2411,15 @@ bool UInterchangeBaseLightNode::SetCustomIntensity(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "SetCustomIntensity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2214,12 +2442,15 @@ bool UInterchangeBaseLightNode::SetCustomLightColor(const struct FLinearColor& A
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "SetCustomLightColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2242,12 +2473,15 @@ bool UInterchangeBaseLightNode::SetCustomTemperature(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "SetCustomTemperature"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2270,12 +2504,15 @@ bool UInterchangeBaseLightNode::SetCustomUseTemperature(bool AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "SetCustomUseTemperature"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2296,12 +2533,15 @@ bool UInterchangeBaseLightNode::GetCustomIntensity(float* AttributeValue) const
 
 	Params::InterchangeBaseLightNode_GetCustomIntensity Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "GetCustomIntensity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2325,12 +2565,15 @@ bool UInterchangeBaseLightNode::GetCustomLightColor(struct FLinearColor* Attribu
 
 	Params::InterchangeBaseLightNode_GetCustomLightColor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "GetCustomLightColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -2354,12 +2597,15 @@ bool UInterchangeBaseLightNode::GetCustomTemperature(float* AttributeValue) cons
 
 	Params::InterchangeBaseLightNode_GetCustomTemperature Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "GetCustomTemperature"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2383,12 +2629,15 @@ bool UInterchangeBaseLightNode::GetCustomUseTemperature(bool* AttributeValue) co
 
 	Params::InterchangeBaseLightNode_GetCustomUseTemperature Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeBaseLightNode", "GetCustomUseTemperature"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2414,12 +2663,15 @@ bool UInterchangeLightNode::SetCustomAttenuationRadius(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "SetCustomAttenuationRadius"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2444,12 +2696,15 @@ bool UInterchangeLightNode::SetCustomIESBrightnessScale(const float& AttributeVa
 	Parms.AttributeValue = AttributeValue;
 	Parms.bAddApplyDelegate = bAddApplyDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "SetCustomIESBrightnessScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2472,12 +2727,15 @@ bool UInterchangeLightNode::SetCustomIESTexture(const class FString& AttributeVa
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "SetCustomIESTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2500,12 +2758,15 @@ bool UInterchangeLightNode::SetCustomIntensityUnits(const EInterchangeLightUnits
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "SetCustomIntensityUnits"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2530,12 +2791,15 @@ bool UInterchangeLightNode::SetCustomRotation(const struct FRotator& AttributeVa
 	Parms.AttributeValue = std::move(AttributeValue);
 	Parms.bAddApplyDelegate = bAddApplyDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "SetCustomRotation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2560,12 +2824,15 @@ bool UInterchangeLightNode::SetCustomUseIESBrightness(const bool& AttributeValue
 	Parms.AttributeValue = AttributeValue;
 	Parms.bAddApplyDelegate = bAddApplyDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "SetCustomUseIESBrightness"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2586,12 +2853,15 @@ bool UInterchangeLightNode::GetCustomAttenuationRadius(float* AttributeValue) co
 
 	Params::InterchangeLightNode_GetCustomAttenuationRadius Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "GetCustomAttenuationRadius"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2615,12 +2885,15 @@ bool UInterchangeLightNode::GetCustomIESBrightnessScale(float* AttributeValue) c
 
 	Params::InterchangeLightNode_GetCustomIESBrightnessScale Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "GetCustomIESBrightnessScale"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2644,12 +2917,15 @@ bool UInterchangeLightNode::GetCustomIESTexture(class FString* AttributeValue) c
 
 	Params::InterchangeLightNode_GetCustomIESTexture Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "GetCustomIESTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -2673,12 +2949,15 @@ bool UInterchangeLightNode::GetCustomIntensityUnits(EInterchangeLightUnits* Attr
 
 	Params::InterchangeLightNode_GetCustomIntensityUnits Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "GetCustomIntensityUnits"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2702,12 +2981,15 @@ bool UInterchangeLightNode::GetCustomRotation(struct FRotator* AttributeValue) c
 
 	Params::InterchangeLightNode_GetCustomRotation Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "GetCustomRotation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -2731,12 +3013,15 @@ bool UInterchangeLightNode::GetCustomUseIESBrightness(bool* AttributeValue) cons
 
 	Params::InterchangeLightNode_GetCustomUseIESBrightness Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeLightNode", "GetCustomUseIESBrightness"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2762,12 +3047,15 @@ bool UInterchangePointLightNode::SetCustomLightFalloffExponent(float AttributeVa
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePointLightNode", "SetCustomLightFalloffExponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2790,12 +3078,15 @@ bool UInterchangePointLightNode::SetCustomUseInverseSquaredFalloff(bool Attribut
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePointLightNode", "SetCustomUseInverseSquaredFalloff"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2816,12 +3107,15 @@ bool UInterchangePointLightNode::GetCustomLightFalloffExponent(float* AttributeV
 
 	Params::InterchangePointLightNode_GetCustomLightFalloffExponent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePointLightNode", "GetCustomLightFalloffExponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2845,12 +3139,15 @@ bool UInterchangePointLightNode::GetCustomUseInverseSquaredFalloff(bool* Attribu
 
 	Params::InterchangePointLightNode_GetCustomUseInverseSquaredFalloff Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangePointLightNode", "GetCustomUseInverseSquaredFalloff"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2876,12 +3173,15 @@ bool UInterchangeSpotLightNode::SetCustomInnerConeAngle(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpotLightNode", "SetCustomInnerConeAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2904,12 +3204,15 @@ bool UInterchangeSpotLightNode::SetCustomOuterConeAngle(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpotLightNode", "SetCustomOuterConeAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2930,12 +3233,15 @@ bool UInterchangeSpotLightNode::GetCustomInnerConeAngle(float* AttributeValue) c
 
 	Params::InterchangeSpotLightNode_GetCustomInnerConeAngle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpotLightNode", "GetCustomInnerConeAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2959,12 +3265,15 @@ bool UInterchangeSpotLightNode::GetCustomOuterConeAngle(float* AttributeValue) c
 
 	Params::InterchangeSpotLightNode_GetCustomOuterConeAngle Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpotLightNode", "GetCustomOuterConeAngle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -2990,12 +3299,15 @@ bool UInterchangeRectLightNode::SetCustomSourceHeight(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeRectLightNode", "SetCustomSourceHeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3018,12 +3330,15 @@ bool UInterchangeRectLightNode::SetCustomSourceWidth(float AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeRectLightNode", "SetCustomSourceWidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3044,12 +3359,15 @@ bool UInterchangeRectLightNode::GetCustomSourceHeight(float* AttributeValue) con
 
 	Params::InterchangeRectLightNode_GetCustomSourceHeight Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeRectLightNode", "GetCustomSourceHeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -3073,12 +3391,15 @@ bool UInterchangeRectLightNode::GetCustomSourceWidth(float* AttributeValue) cons
 
 	Params::InterchangeRectLightNode_GetCustomSourceWidth Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeRectLightNode", "GetCustomSourceWidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -3104,12 +3425,15 @@ bool UInterchangeTextureNode::SetCustombFlipGreenChannel(const bool& AttributeVa
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "SetCustombFlipGreenChannel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3132,12 +3456,15 @@ bool UInterchangeTextureNode::SetCustomColorSpace(const EInterchangeTextureColor
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "SetCustomColorSpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3160,12 +3487,15 @@ bool UInterchangeTextureNode::SetCustomFilter(const EInterchangeTextureFilterMod
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "SetCustomFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3188,12 +3518,15 @@ bool UInterchangeTextureNode::SetCustomSRGB(const bool& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "SetCustomSRGB"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3215,12 +3548,15 @@ void UInterchangeTextureNode::SetPayLoadKey(const class FString& PayloadKey)
 
 	Parms.PayloadKey = std::move(PayloadKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "SetPayLoadKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3239,12 +3575,15 @@ bool UInterchangeTextureNode::GetCustombFlipGreenChannel(bool* AttributeValue) c
 
 	Params::InterchangeTextureNode_GetCustombFlipGreenChannel Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "GetCustombFlipGreenChannel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -3268,12 +3607,15 @@ bool UInterchangeTextureNode::GetCustomColorSpace(EInterchangeTextureColorSpace*
 
 	Params::InterchangeTextureNode_GetCustomColorSpace Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "GetCustomColorSpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -3297,12 +3639,15 @@ bool UInterchangeTextureNode::GetCustomFilter(EInterchangeTextureFilterMode* Att
 
 	Params::InterchangeTextureNode_GetCustomFilter Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "GetCustomFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -3326,12 +3671,15 @@ bool UInterchangeTextureNode::GetCustomSRGB(bool* AttributeValue) const
 
 	Params::InterchangeTextureNode_GetCustomSRGB Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTextureNode", "GetCustomSRGB"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -3357,12 +3705,15 @@ bool UInterchangeVariantSetNode::AddCustomDependencyUid(const class FString& Dep
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "AddCustomDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3385,12 +3736,15 @@ bool UInterchangeVariantSetNode::RemoveCustomDependencyUid(const class FString& 
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "RemoveCustomDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3413,12 +3767,15 @@ bool UInterchangeVariantSetNode::SetCustomDisplayText(const class FString& Attri
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "SetCustomDisplayText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3441,12 +3798,15 @@ bool UInterchangeVariantSetNode::SetCustomVariantsPayloadKey(const class FString
 
 	Parms.PayloadKey = std::move(PayloadKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "SetCustomVariantsPayloadKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3469,12 +3829,15 @@ void UInterchangeVariantSetNode::GetCustomDependencyUid(const int32 Index_0, cla
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "GetCustomDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencyUid != nullptr)
 		*OutDependencyUid = std::move(Parms.OutDependencyUid);
@@ -3495,12 +3858,15 @@ int32 UInterchangeVariantSetNode::GetCustomDependencyUidCount() const
 
 	Params::InterchangeVariantSetNode_GetCustomDependencyUidCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "GetCustomDependencyUidCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3520,12 +3886,15 @@ void UInterchangeVariantSetNode::GetCustomDependencyUids(TArray<class FString>* 
 
 	Params::InterchangeVariantSetNode_GetCustomDependencyUids Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "GetCustomDependencyUids"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencyUids != nullptr)
 		*OutDependencyUids = std::move(Parms.OutDependencyUids);
@@ -3547,12 +3916,15 @@ bool UInterchangeVariantSetNode::GetCustomDisplayText(class FString* AttributeVa
 
 	Params::InterchangeVariantSetNode_GetCustomDisplayText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "GetCustomDisplayText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -3576,12 +3948,15 @@ bool UInterchangeVariantSetNode::GetCustomVariantsPayloadKey(class FString* Payl
 
 	Params::InterchangeVariantSetNode_GetCustomVariantsPayloadKey Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVariantSetNode", "GetCustomVariantsPayloadKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PayloadKey != nullptr)
 		*PayloadKey = std::move(Parms.PayloadKey);
@@ -3607,12 +3982,15 @@ bool UInterchangeSceneVariantSetsNode::AddCustomVariantSetUid(const class FStrin
 
 	Parms.VariantUid = std::move(VariantUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneVariantSetsNode", "AddCustomVariantSetUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3635,12 +4013,15 @@ bool UInterchangeSceneVariantSetsNode::RemoveCustomVariantSetUid(const class FSt
 
 	Parms.VariantUid = std::move(VariantUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneVariantSetsNode", "RemoveCustomVariantSetUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3663,12 +4044,15 @@ void UInterchangeSceneVariantSetsNode::GetCustomVariantSetUid(const int32 Index_
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneVariantSetsNode", "GetCustomVariantSetUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVariantUid != nullptr)
 		*OutVariantUid = std::move(Parms.OutVariantUid);
@@ -3689,12 +4073,15 @@ int32 UInterchangeSceneVariantSetsNode::GetCustomVariantSetUidCount() const
 
 	Params::InterchangeSceneVariantSetsNode_GetCustomVariantSetUidCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneVariantSetsNode", "GetCustomVariantSetUidCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3714,12 +4101,15 @@ void UInterchangeSceneVariantSetsNode::GetCustomVariantSetUids(TArray<class FStr
 
 	Params::InterchangeSceneVariantSetsNode_GetCustomVariantSetUids Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneVariantSetsNode", "GetCustomVariantSetUids"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVariantUids != nullptr)
 		*OutVariantUids = std::move(Parms.OutVariantUids);
@@ -3743,12 +4133,15 @@ bool UInterchangeVolumeNode::AddCustomFrameIndexInAnimation(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "AddCustomFrameIndexInAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3771,12 +4164,15 @@ bool UInterchangeVolumeNode::AddCustomGridDependency(const class FString& Depend
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "AddCustomGridDependency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3799,12 +4195,15 @@ bool UInterchangeVolumeNode::RemoveCustomFrameIndexInAnimation(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "RemoveCustomFrameIndexInAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3827,12 +4226,15 @@ bool UInterchangeVolumeNode::RemoveCustomGridDependency(const class FString& Dep
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "RemoveCustomGridDependency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3855,12 +4257,15 @@ bool UInterchangeVolumeNode::SetCustomAnimationID(const class FString& Attribute
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "SetCustomAnimationID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3883,12 +4288,15 @@ bool UInterchangeVolumeNode::SetCustomFileName(const class FString& AttributeVal
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "SetCustomFileName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3909,12 +4317,15 @@ bool UInterchangeVolumeNode::GetCustomAnimationID(class FString* AttributeValue)
 
 	Params::InterchangeVolumeNode_GetCustomAnimationID Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomAnimationID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -3938,12 +4349,15 @@ bool UInterchangeVolumeNode::GetCustomFileName(class FString* AttributeValue) co
 
 	Params::InterchangeVolumeNode_GetCustomFileName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomFileName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -3969,12 +4383,15 @@ void UInterchangeVolumeNode::GetCustomFrameIndexInAnimation(int32 IndexIndex, in
 
 	Parms.IndexIndex = IndexIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomFrameIndexInAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutIndex != nullptr)
 		*OutIndex = Parms.OutIndex;
@@ -3995,12 +4412,15 @@ void UInterchangeVolumeNode::GetCustomFrameIndicesInAnimation(TArray<int32>* Out
 
 	Params::InterchangeVolumeNode_GetCustomFrameIndicesInAnimation Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomFrameIndicesInAnimation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutAnimationIndices != nullptr)
 		*OutAnimationIndices = std::move(Parms.OutAnimationIndices);
@@ -4021,12 +4441,15 @@ void UInterchangeVolumeNode::GetCustomGridDependecies(TArray<class FString>* Out
 
 	Params::InterchangeVolumeNode_GetCustomGridDependecies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomGridDependecies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencies != nullptr)
 		*OutDependencies = std::move(Parms.OutDependencies);
@@ -4047,12 +4470,15 @@ int32 UInterchangeVolumeNode::GetCustomGridDependeciesCount() const
 
 	Params::InterchangeVolumeNode_GetCustomGridDependeciesCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomGridDependeciesCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4075,12 +4501,15 @@ void UInterchangeVolumeNode::GetCustomGridDependency(const int32 Index_0, class 
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeNode", "GetCustomGridDependency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependency != nullptr)
 		*OutDependency = std::move(Parms.OutDependency);
@@ -4104,12 +4533,15 @@ bool UInterchangeVolumeGridNode::SetCustomElementType(const EVolumeGridElementTy
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "SetCustomElementType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4132,12 +4564,15 @@ bool UInterchangeVolumeGridNode::SetCustomGridActiveAABBMax(const struct FIntVec
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "SetCustomGridActiveAABBMax"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4160,12 +4595,15 @@ bool UInterchangeVolumeGridNode::SetCustomGridActiveAABBMin(const struct FIntVec
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "SetCustomGridActiveAABBMin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4188,12 +4626,15 @@ bool UInterchangeVolumeGridNode::SetCustomGridActiveDimensions(const struct FInt
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "SetCustomGridActiveDimensions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4216,12 +4657,15 @@ bool UInterchangeVolumeGridNode::SetCustomGridTransform(const struct FTransform&
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "SetCustomGridTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4244,12 +4688,15 @@ bool UInterchangeVolumeGridNode::SetCustomNumComponents(const int32& NumComponen
 
 	Parms.NumComponents = NumComponents;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "SetCustomNumComponents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4270,12 +4717,15 @@ bool UInterchangeVolumeGridNode::GetCustomElementType(EVolumeGridElementType* At
 
 	Params::InterchangeVolumeGridNode_GetCustomElementType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "GetCustomElementType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -4299,12 +4749,15 @@ bool UInterchangeVolumeGridNode::GetCustomGridActiveAABBMax(struct FIntVector* A
 
 	Params::InterchangeVolumeGridNode_GetCustomGridActiveAABBMax Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "GetCustomGridActiveAABBMax"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4328,12 +4781,15 @@ bool UInterchangeVolumeGridNode::GetCustomGridActiveAABBMin(struct FIntVector* A
 
 	Params::InterchangeVolumeGridNode_GetCustomGridActiveAABBMin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "GetCustomGridActiveAABBMin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4357,12 +4813,15 @@ bool UInterchangeVolumeGridNode::GetCustomGridActiveDimensions(struct FIntVector
 
 	Params::InterchangeVolumeGridNode_GetCustomGridActiveDimensions Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "GetCustomGridActiveDimensions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4386,12 +4845,15 @@ bool UInterchangeVolumeGridNode::GetCustomGridTransform(struct FTransform* Attri
 
 	Params::InterchangeVolumeGridNode_GetCustomGridTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "GetCustomGridTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4415,12 +4877,15 @@ bool UInterchangeVolumeGridNode::GetCustomNumComponents(int32* NumComponents) co
 
 	Params::InterchangeVolumeGridNode_GetCustomNumComponents Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeVolumeGridNode", "GetCustomNumComponents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (NumComponents != nullptr)
 		*NumComponents = Parms.NumComponents;
@@ -4448,12 +4913,15 @@ bool UInterchangeMaterialInstanceNode::AddScalarParameterValue(const class FStri
 	Parms.ParameterName = std::move(ParameterName);
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "AddScalarParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4478,12 +4946,15 @@ bool UInterchangeMaterialInstanceNode::AddStaticSwitchParameterValue(const class
 	Parms.ParameterName = std::move(ParameterName);
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "AddStaticSwitchParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4508,12 +4979,15 @@ bool UInterchangeMaterialInstanceNode::AddTextureParameterValue(const class FStr
 	Parms.ParameterName = std::move(ParameterName);
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "AddTextureParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4538,12 +5012,15 @@ bool UInterchangeMaterialInstanceNode::AddVectorParameterValue(const class FStri
 	Parms.ParameterName = std::move(ParameterName);
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "AddVectorParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4564,12 +5041,15 @@ bool UInterchangeMaterialInstanceNode::GetCustomParent(class FString* AttributeV
 
 	Params::InterchangeMaterialInstanceNode_GetCustomParent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "GetCustomParent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4596,12 +5076,15 @@ bool UInterchangeMaterialInstanceNode::GetScalarParameterValue(const class FStri
 
 	Parms.ParameterName = std::move(ParameterName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "GetScalarParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -4628,12 +5111,15 @@ bool UInterchangeMaterialInstanceNode::GetStaticSwitchParameterValue(const class
 
 	Parms.ParameterName = std::move(ParameterName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "GetStaticSwitchParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -4660,12 +5146,15 @@ bool UInterchangeMaterialInstanceNode::GetTextureParameterValue(const class FStr
 
 	Parms.ParameterName = std::move(ParameterName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "GetTextureParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4692,12 +5181,15 @@ bool UInterchangeMaterialInstanceNode::GetVectorParameterValue(const class FStri
 
 	Parms.ParameterName = std::move(ParameterName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "GetVectorParameterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4723,12 +5215,15 @@ bool UInterchangeMaterialInstanceNode::SetCustomParent(const class FString& Attr
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialInstanceNode", "SetCustomParent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4749,12 +5244,15 @@ bool UInterchangeMaterialReferenceNode::GetCustomContentPath(class FString* Attr
 
 	Params::InterchangeMaterialReferenceNode_GetCustomContentPath Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialReferenceNode", "GetCustomContentPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -4780,12 +5278,15 @@ bool UInterchangeMaterialReferenceNode::SetCustomContentPath(const class FString
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMaterialReferenceNode", "SetCustomContentPath"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4808,12 +5309,15 @@ bool UInterchangeMeshNode::RemoveMorphTargetDependencyUid(const class FString& D
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "RemoveMorphTargetDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4836,12 +5340,15 @@ bool UInterchangeMeshNode::RemoveSceneInstanceUid(const class FString& Dependenc
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "RemoveSceneInstanceUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4864,12 +5371,15 @@ bool UInterchangeMeshNode::RemoveSkeletonDependencyUid(const class FString& Depe
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "RemoveSkeletonDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4892,12 +5402,15 @@ bool UInterchangeMeshNode::RemoveSlotMaterialDependencyUid(const class FString& 
 
 	Parms.SlotName = std::move(SlotName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "RemoveSlotMaterialDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4920,12 +5433,15 @@ bool UInterchangeMeshNode::SetCustomBoundingBox(const struct FBox& AttributeValu
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomBoundingBox"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4948,12 +5464,15 @@ bool UInterchangeMeshNode::SetCustomCollisionType(EInterchangeMeshCollision Attr
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomCollisionType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4976,12 +5495,15 @@ bool UInterchangeMeshNode::SetCustomHasSmoothGroup(const bool& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomHasSmoothGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5004,12 +5526,15 @@ bool UInterchangeMeshNode::SetCustomHasVertexBinormal(const bool& AttributeValue
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomHasVertexBinormal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5032,12 +5557,15 @@ bool UInterchangeMeshNode::SetCustomHasVertexColor(const bool& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomHasVertexColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5060,12 +5588,15 @@ bool UInterchangeMeshNode::SetCustomHasVertexNormal(const bool& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomHasVertexNormal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5088,12 +5619,15 @@ bool UInterchangeMeshNode::SetCustomHasVertexTangent(const bool& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomHasVertexTangent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5116,12 +5650,15 @@ bool UInterchangeMeshNode::SetCustomPolygonCount(const int32& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomPolygonCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5144,12 +5681,15 @@ bool UInterchangeMeshNode::SetCustomUVCount(const int32& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomUVCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5172,12 +5712,15 @@ bool UInterchangeMeshNode::SetCustomVertexCount(const int32& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetCustomVertexCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5200,12 +5743,15 @@ bool UInterchangeMeshNode::SetMorphTarget(const bool bIsMorphTarget)
 
 	Parms.bIsMorphTarget = bIsMorphTarget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetMorphTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5228,12 +5774,15 @@ bool UInterchangeMeshNode::SetMorphTargetDependencyUid(const class FString& Depe
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetMorphTargetDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5256,12 +5805,15 @@ bool UInterchangeMeshNode::SetMorphTargetName(const class FString& MorphTargetNa
 
 	Parms.MorphTargetName = std::move(MorphTargetName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetMorphTargetName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5285,12 +5837,15 @@ void UInterchangeMeshNode::SetPayLoadKey(const class FString& PayloadKey, const 
 	Parms.PayloadKey = std::move(PayloadKey);
 	Parms.PayloadType = PayloadType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetPayLoadKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5311,12 +5866,15 @@ bool UInterchangeMeshNode::SetSceneInstanceUid(const class FString& DependencyUi
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetSceneInstanceUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5339,12 +5897,15 @@ bool UInterchangeMeshNode::SetSkeletonDependencyUid(const class FString& Depende
 
 	Parms.DependencyUid = std::move(DependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetSkeletonDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5367,12 +5928,15 @@ bool UInterchangeMeshNode::SetSkinnedMesh(const bool bIsSkinnedMesh)
 
 	Parms.bIsSkinnedMesh = bIsSkinnedMesh;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetSkinnedMesh"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5397,12 +5961,15 @@ bool UInterchangeMeshNode::SetSlotMaterialDependencyUid(const class FString& Slo
 	Parms.SlotName = std::move(SlotName);
 	Parms.MaterialDependencyUid = std::move(MaterialDependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "SetSlotMaterialDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5423,12 +5990,15 @@ bool UInterchangeMeshNode::GetCustomBoundingBox(struct FBox* AttributeValue) con
 
 	Params::InterchangeMeshNode_GetCustomBoundingBox Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomBoundingBox"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -5452,12 +6022,15 @@ bool UInterchangeMeshNode::GetCustomCollisionType(EInterchangeMeshCollision* Att
 
 	Params::InterchangeMeshNode_GetCustomCollisionType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomCollisionType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5481,12 +6054,15 @@ bool UInterchangeMeshNode::GetCustomHasSmoothGroup(bool* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomHasSmoothGroup Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomHasSmoothGroup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5510,12 +6086,15 @@ bool UInterchangeMeshNode::GetCustomHasVertexBinormal(bool* AttributeValue) cons
 
 	Params::InterchangeMeshNode_GetCustomHasVertexBinormal Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomHasVertexBinormal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5539,12 +6118,15 @@ bool UInterchangeMeshNode::GetCustomHasVertexColor(bool* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomHasVertexColor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomHasVertexColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5568,12 +6150,15 @@ bool UInterchangeMeshNode::GetCustomHasVertexNormal(bool* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomHasVertexNormal Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomHasVertexNormal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5597,12 +6182,15 @@ bool UInterchangeMeshNode::GetCustomHasVertexTangent(bool* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomHasVertexTangent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomHasVertexTangent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5626,12 +6214,15 @@ bool UInterchangeMeshNode::GetCustomPolygonCount(int32* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomPolygonCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomPolygonCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5655,12 +6246,15 @@ bool UInterchangeMeshNode::GetCustomUVCount(int32* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomUVCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomUVCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5684,12 +6278,15 @@ bool UInterchangeMeshNode::GetCustomVertexCount(int32* AttributeValue) const
 
 	Params::InterchangeMeshNode_GetCustomVertexCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetCustomVertexCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -5712,12 +6309,15 @@ int32 UInterchangeMeshNode::GetMorphTargetDependeciesCount() const
 
 	Params::InterchangeMeshNode_GetMorphTargetDependeciesCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetMorphTargetDependeciesCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5737,12 +6337,15 @@ void UInterchangeMeshNode::GetMorphTargetDependencies(TArray<class FString>* Out
 
 	Params::InterchangeMeshNode_GetMorphTargetDependencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetMorphTargetDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencies != nullptr)
 		*OutDependencies = std::move(Parms.OutDependencies);
@@ -5766,12 +6369,15 @@ void UInterchangeMeshNode::GetMorphTargetDependency(const int32 Index_0, class F
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetMorphTargetDependency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependency != nullptr)
 		*OutDependency = std::move(Parms.OutDependency);
@@ -5793,12 +6399,15 @@ bool UInterchangeMeshNode::GetMorphTargetName(class FString* OutMorphTargetName)
 
 	Params::InterchangeMeshNode_GetMorphTargetName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetMorphTargetName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMorphTargetName != nullptr)
 		*OutMorphTargetName = std::move(Parms.OutMorphTargetName);
@@ -5824,12 +6433,15 @@ void UInterchangeMeshNode::GetSceneInstanceUid(const int32 Index_0, class FStrin
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSceneInstanceUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependency != nullptr)
 		*OutDependency = std::move(Parms.OutDependency);
@@ -5850,12 +6462,15 @@ void UInterchangeMeshNode::GetSceneInstanceUids(TArray<class FString>* OutDepend
 
 	Params::InterchangeMeshNode_GetSceneInstanceUids Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSceneInstanceUids"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencies != nullptr)
 		*OutDependencies = std::move(Parms.OutDependencies);
@@ -5876,12 +6491,15 @@ int32 UInterchangeMeshNode::GetSceneInstanceUidsCount() const
 
 	Params::InterchangeMeshNode_GetSceneInstanceUidsCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSceneInstanceUidsCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5901,12 +6519,15 @@ int32 UInterchangeMeshNode::GetSkeletonDependeciesCount() const
 
 	Params::InterchangeMeshNode_GetSkeletonDependeciesCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSkeletonDependeciesCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5926,12 +6547,15 @@ void UInterchangeMeshNode::GetSkeletonDependencies(TArray<class FString>* OutDep
 
 	Params::InterchangeMeshNode_GetSkeletonDependencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSkeletonDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependencies != nullptr)
 		*OutDependencies = std::move(Parms.OutDependencies);
@@ -5955,12 +6579,15 @@ void UInterchangeMeshNode::GetSkeletonDependency(const int32 Index_0, class FStr
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSkeletonDependency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDependency != nullptr)
 		*OutDependency = std::move(Parms.OutDependency);
@@ -5981,12 +6608,15 @@ void UInterchangeMeshNode::GetSlotMaterialDependencies(TMap<class FString, class
 
 	Params::InterchangeMeshNode_GetSlotMaterialDependencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSlotMaterialDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMaterialDependencies != nullptr)
 		*OutMaterialDependencies = std::move(Parms.OutMaterialDependencies);
@@ -6011,12 +6641,15 @@ bool UInterchangeMeshNode::GetSlotMaterialDependencyUid(const class FString& Slo
 
 	Parms.SlotName = std::move(SlotName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "GetSlotMaterialDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMaterialDependency != nullptr)
 		*OutMaterialDependency = std::move(Parms.OutMaterialDependency);
@@ -6039,12 +6672,15 @@ bool UInterchangeMeshNode::IsMorphTarget() const
 
 	Params::InterchangeMeshNode_IsMorphTarget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "IsMorphTarget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6064,12 +6700,15 @@ bool UInterchangeMeshNode::IsSkinnedMesh() const
 
 	Params::InterchangeMeshNode_IsSkinnedMesh Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeMeshNode", "IsSkinnedMesh"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6092,12 +6731,15 @@ bool UInterchangeGeometryCacheNode::SetCustomEndFrame(const int32& AttributeValu
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "SetCustomEndFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6120,12 +6762,15 @@ bool UInterchangeGeometryCacheNode::SetCustomFrameRate(const double& AttributeVa
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "SetCustomFrameRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6148,12 +6793,15 @@ bool UInterchangeGeometryCacheNode::SetCustomHasConstantTopology(const bool& Att
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "SetCustomHasConstantTopology"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6176,12 +6824,15 @@ bool UInterchangeGeometryCacheNode::SetCustomStartFrame(const int32& AttributeVa
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "SetCustomStartFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6202,12 +6853,15 @@ bool UInterchangeGeometryCacheNode::GetCustomEndFrame(int32* AttributeValue) con
 
 	Params::InterchangeGeometryCacheNode_GetCustomEndFrame Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "GetCustomEndFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -6231,12 +6885,15 @@ bool UInterchangeGeometryCacheNode::GetCustomFrameRate(double* AttributeValue) c
 
 	Params::InterchangeGeometryCacheNode_GetCustomFrameRate Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "GetCustomFrameRate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -6260,12 +6917,15 @@ bool UInterchangeGeometryCacheNode::GetCustomHasConstantTopology(bool* Attribute
 
 	Params::InterchangeGeometryCacheNode_GetCustomHasConstantTopology Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "GetCustomHasConstantTopology"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -6289,12 +6949,15 @@ bool UInterchangeGeometryCacheNode::GetCustomStartFrame(int32* AttributeValue) c
 
 	Params::InterchangeGeometryCacheNode_GetCustomStartFrame Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeGeometryCacheNode", "GetCustomStartFrame"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -6320,12 +6983,15 @@ bool UInterchangeSceneNode::AddSpecializedType(const class FString& SpecializedT
 
 	Parms.SpecializedType = std::move(SpecializedType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "AddSpecializedType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6348,12 +7014,15 @@ bool UInterchangeSceneNode::RemoveSlotMaterialDependencyUid(const class FString&
 
 	Parms.SlotName = std::move(SlotName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "RemoveSlotMaterialDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6376,12 +7045,15 @@ bool UInterchangeSceneNode::RemoveSpecializedType(const class FString& Specializ
 
 	Parms.SpecializedType = std::move(SpecializedType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "RemoveSpecializedType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6406,12 +7078,15 @@ bool UInterchangeSceneNode::SetAnimationCurveTypeForCurveName(const class FStrin
 	Parms.CurveName = std::move(CurveName);
 	Parms.AnimationCurveType = AnimationCurveType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetAnimationCurveTypeForCurveName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6434,12 +7109,15 @@ bool UInterchangeSceneNode::SetCustomActorVisibility(bool bInIsVisible)
 
 	Parms.bInIsVisible = bInIsVisible;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomActorVisibility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6462,12 +7140,15 @@ bool UInterchangeSceneNode::SetCustomAnimationAssetUidToPlay(const class FString
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomAnimationAssetUidToPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6490,12 +7171,15 @@ bool UInterchangeSceneNode::SetCustomAssetInstanceUid(const class FString& Attri
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomAssetInstanceUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6522,12 +7206,15 @@ bool UInterchangeSceneNode::SetCustomBindPoseLocalTransform(const class UInterch
 	Parms.AttributeValue = std::move(AttributeValue);
 	Parms.bResetCache = bResetCache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomBindPoseLocalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6550,12 +7237,15 @@ bool UInterchangeSceneNode::SetCustomComponentVisibility(bool bInIsVisible)
 
 	Parms.bInIsVisible = bInIsVisible;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomComponentVisibility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6578,12 +7268,15 @@ bool UInterchangeSceneNode::SetCustomGeometricTransform(const struct FTransform&
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomGeometricTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6606,12 +7299,15 @@ bool UInterchangeSceneNode::SetCustomHasBindPose(const bool& bHasBindPose)
 
 	Parms.bHasBindPose = bHasBindPose;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomHasBindPose"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6638,12 +7334,15 @@ bool UInterchangeSceneNode::SetCustomLocalTransform(const class UInterchangeBase
 	Parms.AttributeValue = std::move(AttributeValue);
 	Parms.bResetCache = bResetCache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomLocalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6666,12 +7365,15 @@ bool UInterchangeSceneNode::SetCustomPivotNodeTransform(const struct FTransform&
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomPivotNodeTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6698,12 +7400,15 @@ bool UInterchangeSceneNode::SetCustomTimeZeroLocalTransform(const class UInterch
 	Parms.AttributeValue = std::move(AttributeValue);
 	Parms.bResetCache = bResetCache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetCustomTimeZeroLocalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6725,12 +7430,15 @@ void UInterchangeSceneNode::SetGlobalBindPoseReferenceForMeshUIDs(const TMap<cla
 
 	Parms.GlobalBindPoseReferenceForMeshUIDs = std::move(GlobalBindPoseReferenceForMeshUIDs);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetGlobalBindPoseReferenceForMeshUIDs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6753,12 +7461,15 @@ bool UInterchangeSceneNode::SetMorphTargetCurveWeight(const class FString& Morph
 	Parms.MorphTargetName = std::move(MorphTargetName);
 	Parms.Weight = Weight;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetMorphTargetCurveWeight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6783,12 +7494,15 @@ bool UInterchangeSceneNode::SetSlotMaterialDependencyUid(const class FString& Sl
 	Parms.SlotName = std::move(SlotName);
 	Parms.MaterialDependencyUid = std::move(MaterialDependencyUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "SetSlotMaterialDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6812,12 +7526,15 @@ bool UInterchangeSceneNode::GetAnimationCurveTypeForCurveName(const class FStrin
 
 	Parms.CurveName = std::move(CurveName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetAnimationCurveTypeForCurveName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutCurveAnimationType != nullptr)
 		*OutCurveAnimationType = Parms.OutCurveAnimationType;
@@ -6841,12 +7558,15 @@ bool UInterchangeSceneNode::GetCustomActorVisibility(bool* bOutIsVisible) const
 
 	Params::InterchangeSceneNode_GetCustomActorVisibility Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomActorVisibility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsVisible != nullptr)
 		*bOutIsVisible = Parms.bOutIsVisible;
@@ -6870,12 +7590,15 @@ bool UInterchangeSceneNode::GetCustomAnimationAssetUidToPlay(class FString* Attr
 
 	Params::InterchangeSceneNode_GetCustomAnimationAssetUidToPlay Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomAnimationAssetUidToPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -6899,12 +7622,15 @@ bool UInterchangeSceneNode::GetCustomAssetInstanceUid(class FString* AttributeVa
 
 	Params::InterchangeSceneNode_GetCustomAssetInstanceUid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomAssetInstanceUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -6935,12 +7661,15 @@ bool UInterchangeSceneNode::GetCustomBindPoseGlobalTransform(const class UInterc
 	Parms.GlobalOffsetTransform = std::move(GlobalOffsetTransform);
 	Parms.bForceRecache = bForceRecache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomBindPoseGlobalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -6964,12 +7693,15 @@ bool UInterchangeSceneNode::GetCustomBindPoseLocalTransform(struct FTransform* A
 
 	Params::InterchangeSceneNode_GetCustomBindPoseLocalTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomBindPoseLocalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -6993,12 +7725,15 @@ bool UInterchangeSceneNode::GetCustomComponentVisibility(bool* bOutIsVisible) co
 
 	Params::InterchangeSceneNode_GetCustomComponentVisibility Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomComponentVisibility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutIsVisible != nullptr)
 		*bOutIsVisible = Parms.bOutIsVisible;
@@ -7022,12 +7757,15 @@ bool UInterchangeSceneNode::GetCustomGeometricTransform(struct FTransform* Attri
 
 	Params::InterchangeSceneNode_GetCustomGeometricTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomGeometricTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7058,12 +7796,15 @@ bool UInterchangeSceneNode::GetCustomGlobalTransform(const class UInterchangeBas
 	Parms.GlobalOffsetTransform = std::move(GlobalOffsetTransform);
 	Parms.bForceRecache = bForceRecache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomGlobalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7087,12 +7828,15 @@ bool UInterchangeSceneNode::GetCustomHasBindPose(bool* bHasBindPose) const
 
 	Params::InterchangeSceneNode_GetCustomHasBindPose Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomHasBindPose"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bHasBindPose != nullptr)
 		*bHasBindPose = Parms.bHasBindPose;
@@ -7116,12 +7860,15 @@ bool UInterchangeSceneNode::GetCustomLocalTransform(struct FTransform* Attribute
 
 	Params::InterchangeSceneNode_GetCustomLocalTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomLocalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7145,12 +7892,15 @@ bool UInterchangeSceneNode::GetCustomPivotNodeTransform(struct FTransform* Attri
 
 	Params::InterchangeSceneNode_GetCustomPivotNodeTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomPivotNodeTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7181,12 +7931,15 @@ bool UInterchangeSceneNode::GetCustomTimeZeroGlobalTransform(const class UInterc
 	Parms.GlobalOffsetTransform = std::move(GlobalOffsetTransform);
 	Parms.bForceRecache = bForceRecache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomTimeZeroGlobalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7210,12 +7963,15 @@ bool UInterchangeSceneNode::GetCustomTimeZeroLocalTransform(struct FTransform* A
 
 	Params::InterchangeSceneNode_GetCustomTimeZeroLocalTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetCustomTimeZeroLocalTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7242,12 +7998,15 @@ bool UInterchangeSceneNode::GetGlobalBindPoseReferenceForMeshUID(const class FSt
 
 	Parms.MeshUid = std::move(MeshUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetGlobalBindPoseReferenceForMeshUID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (GlobalBindPoseReference != nullptr)
 		*GlobalBindPoseReference = std::move(Parms.GlobalBindPoseReference);
@@ -7270,12 +8029,15 @@ void UInterchangeSceneNode::GetMorphTargetCurveWeights(TMap<class FString, float
 
 	Params::InterchangeSceneNode_GetMorphTargetCurveWeights Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetMorphTargetCurveWeights"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMorphTargetCurveWeights != nullptr)
 		*OutMorphTargetCurveWeights = std::move(Parms.OutMorphTargetCurveWeights);
@@ -7296,12 +8058,15 @@ void UInterchangeSceneNode::GetSlotMaterialDependencies(TMap<class FString, clas
 
 	Params::InterchangeSceneNode_GetSlotMaterialDependencies Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetSlotMaterialDependencies"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMaterialDependencies != nullptr)
 		*OutMaterialDependencies = std::move(Parms.OutMaterialDependencies);
@@ -7326,12 +8091,15 @@ bool UInterchangeSceneNode::GetSlotMaterialDependencyUid(const class FString& Sl
 
 	Parms.SlotName = std::move(SlotName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetSlotMaterialDependencyUid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMaterialDependency != nullptr)
 		*OutMaterialDependency = std::move(Parms.OutMaterialDependency);
@@ -7357,12 +8125,15 @@ void UInterchangeSceneNode::GetSpecializedType(const int32 Index_0, class FStrin
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetSpecializedType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSpecializedType != nullptr)
 		*OutSpecializedType = std::move(Parms.OutSpecializedType);
@@ -7383,12 +8154,15 @@ int32 UInterchangeSceneNode::GetSpecializedTypeCount() const
 
 	Params::InterchangeSceneNode_GetSpecializedTypeCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetSpecializedTypeCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7408,12 +8182,15 @@ void UInterchangeSceneNode::GetSpecializedTypes(TArray<class FString>* OutSpecia
 
 	Params::InterchangeSceneNode_GetSpecializedTypes Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "GetSpecializedTypes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutSpecializedTypes != nullptr)
 		*OutSpecializedTypes = std::move(Parms.OutSpecializedTypes);
@@ -7437,12 +8214,15 @@ bool UInterchangeSceneNode::IsSpecializedTypeContains(const class FString& Speci
 
 	Parms.SpecializedType = std::move(SpecializedType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSceneNode", "IsSpecializedTypeContains"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7469,12 +8249,15 @@ bool UInterchangeShaderPortsAPI::ConnectDefaultOuputToInput(class UInterchangeBa
 	Parms.InputName = std::move(InputName);
 	Parms.ExpressionUid = std::move(ExpressionUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "ConnectDefaultOuputToInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7503,12 +8286,15 @@ bool UInterchangeShaderPortsAPI::ConnectOuputToInputByIndex(class UInterchangeBa
 	Parms.ExpressionUid = std::move(ExpressionUid);
 	Parms.OutputIndex = OutputIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "ConnectOuputToInputByIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7537,12 +8323,15 @@ bool UInterchangeShaderPortsAPI::ConnectOuputToInputByName(class UInterchangeBas
 	Parms.ExpressionUid = std::move(ExpressionUid);
 	Parms.OutputName = std::move(OutputName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "ConnectOuputToInputByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7565,12 +8354,15 @@ void UInterchangeShaderPortsAPI::GatherInputs(const class UInterchangeBaseNode* 
 
 	Parms.InterchangeNode = InterchangeNode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "GatherInputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutInputNames != nullptr)
 		*OutInputNames = std::move(Parms.OutInputNames);
@@ -7598,12 +8390,15 @@ bool UInterchangeShaderPortsAPI::GetInputConnection(const class UInterchangeBase
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.InputName = std::move(InputName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "GetInputConnection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutExpressionUid != nullptr)
 		*OutExpressionUid = std::move(Parms.OutExpressionUid);
@@ -7634,12 +8429,15 @@ bool UInterchangeShaderPortsAPI::HasInput(const class UInterchangeBaseNode* Inte
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.InInputName = InInputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "HasInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7664,12 +8462,15 @@ bool UInterchangeShaderPortsAPI::HasParameter(const class UInterchangeBaseNode* 
 	Parms.InterchangeNode = InterchangeNode;
 	Parms.InInputName = InInputName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "HasParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7692,12 +8493,15 @@ bool UInterchangeShaderPortsAPI::IsAnInput(const class FString& AttributeKey)
 
 	Parms.AttributeKey = std::move(AttributeKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "IsAnInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7720,12 +8524,15 @@ bool UInterchangeShaderPortsAPI::IsAParameter(const class FString& AttributeKey)
 
 	Parms.AttributeKey = std::move(AttributeKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "IsAParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7748,12 +8555,15 @@ class FString UInterchangeShaderPortsAPI::MakeInputConnectionKey(const class FSt
 
 	Parms.InputName = std::move(InputName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "MakeInputConnectionKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7776,12 +8586,15 @@ class FString UInterchangeShaderPortsAPI::MakeInputName(const class FString& Inp
 
 	Parms.InputKey = std::move(InputKey);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "MakeInputName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7804,12 +8617,15 @@ class FString UInterchangeShaderPortsAPI::MakeInputParameterKey(const class FStr
 
 	Parms.InputName = std::move(InputName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "MakeInputParameterKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7832,12 +8648,15 @@ class FString UInterchangeShaderPortsAPI::MakeInputValueKey(const class FString&
 
 	Parms.InputName = std::move(InputName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderPortsAPI", "MakeInputValueKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7860,12 +8679,15 @@ bool UInterchangeFunctionCallShaderNode::SetCustomMaterialFunction(const class F
 
 	Parms.AttributeValue = std::move(AttributeValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeFunctionCallShaderNode", "SetCustomMaterialFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7886,12 +8708,15 @@ bool UInterchangeFunctionCallShaderNode::GetCustomMaterialFunction(class FString
 
 	Params::InterchangeFunctionCallShaderNode_GetCustomMaterialFunction Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeFunctionCallShaderNode", "GetCustomMaterialFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = std::move(Parms.AttributeValue);
@@ -7917,12 +8742,15 @@ bool UInterchangeShaderGraphNode::SetCustomBlendMode(int32 AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomBlendMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7945,12 +8773,15 @@ bool UInterchangeShaderGraphNode::SetCustomDisplacementCenterMode(float Attribut
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomDisplacementCenterMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7973,12 +8804,15 @@ bool UInterchangeShaderGraphNode::SetCustomIsAShaderFunction(const bool& Attribu
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomIsAShaderFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8003,12 +8837,15 @@ bool UInterchangeShaderGraphNode::SetCustomOpacityMaskClipValue(const float& Att
 	Parms.AttributeValue = AttributeValue;
 	Parms.bAddApplyDelegate = bAddApplyDelegate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomOpacityMaskClipValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8031,12 +8868,15 @@ bool UInterchangeShaderGraphNode::SetCustomScreenSpaceReflections(const bool& At
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomScreenSpaceReflections"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8059,12 +8899,15 @@ bool UInterchangeShaderGraphNode::SetCustomTwoSided(const bool& AttributeValue)
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomTwoSided"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8087,12 +8930,15 @@ bool UInterchangeShaderGraphNode::SetCustomTwoSidedTransmission(const bool& Attr
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "SetCustomTwoSidedTransmission"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8113,12 +8959,15 @@ bool UInterchangeShaderGraphNode::GetCustomBlendMode(int32* AttributeValue) cons
 
 	Params::InterchangeShaderGraphNode_GetCustomBlendMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomBlendMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8142,12 +8991,15 @@ bool UInterchangeShaderGraphNode::GetCustomDisplacementCenterMode(float* Attribu
 
 	Params::InterchangeShaderGraphNode_GetCustomDisplacementCenterMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomDisplacementCenterMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8171,12 +9023,15 @@ bool UInterchangeShaderGraphNode::GetCustomIsAShaderFunction(bool* AttributeValu
 
 	Params::InterchangeShaderGraphNode_GetCustomIsAShaderFunction Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomIsAShaderFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8200,12 +9055,15 @@ bool UInterchangeShaderGraphNode::GetCustomOpacityMaskClipValue(float* Attribute
 
 	Params::InterchangeShaderGraphNode_GetCustomOpacityMaskClipValue Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomOpacityMaskClipValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8229,12 +9087,15 @@ bool UInterchangeShaderGraphNode::GetCustomScreenSpaceReflections(bool* Attribut
 
 	Params::InterchangeShaderGraphNode_GetCustomScreenSpaceReflections Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomScreenSpaceReflections"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8258,12 +9119,15 @@ bool UInterchangeShaderGraphNode::GetCustomTwoSided(bool* AttributeValue) const
 
 	Params::InterchangeShaderGraphNode_GetCustomTwoSided Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomTwoSided"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8287,12 +9151,15 @@ bool UInterchangeShaderGraphNode::GetCustomTwoSidedTransmission(bool* AttributeV
 
 	Params::InterchangeShaderGraphNode_GetCustomTwoSidedTransmission Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeShaderGraphNode", "GetCustomTwoSidedTransmission"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8318,12 +9185,15 @@ bool UInterchangeSpecularProfileNode::SetCustomFormat(uint8 Format)
 
 	Parms.Format = Format;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpecularProfileNode", "SetCustomFormat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8346,12 +9216,15 @@ bool UInterchangeSpecularProfileNode::SetCustomTexture(const class FString& Text
 
 	Parms.TextureUid = std::move(TextureUid);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpecularProfileNode", "SetCustomTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8372,12 +9245,15 @@ bool UInterchangeSpecularProfileNode::GetCustomFormat(uint8* Format) const
 
 	Params::InterchangeSpecularProfileNode_GetCustomFormat Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpecularProfileNode", "GetCustomFormat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Format != nullptr)
 		*Format = Parms.Format;
@@ -8401,12 +9277,15 @@ bool UInterchangeSpecularProfileNode::GetCustomTexture(class FString* TextureUid
 
 	Params::InterchangeSpecularProfileNode_GetCustomTexture Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeSpecularProfileNode", "GetCustomTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TextureUid != nullptr)
 		*TextureUid = std::move(Parms.TextureUid);
@@ -8432,12 +9311,15 @@ bool UInterchangeTexture2DNode::SetCustomWrapU(const EInterchangeTextureWrapMode
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTexture2DNode", "SetCustomWrapU"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8460,12 +9342,15 @@ bool UInterchangeTexture2DNode::SetCustomWrapV(const EInterchangeTextureWrapMode
 
 	Parms.AttributeValue = AttributeValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTexture2DNode", "SetCustomWrapV"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8486,12 +9371,15 @@ bool UInterchangeTexture2DNode::GetCustomWrapU(EInterchangeTextureWrapMode* Attr
 
 	Params::InterchangeTexture2DNode_GetCustomWrapU Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTexture2DNode", "GetCustomWrapU"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8515,12 +9403,15 @@ bool UInterchangeTexture2DNode::GetCustomWrapV(EInterchangeTextureWrapMode* Attr
 
 	Params::InterchangeTexture2DNode_GetCustomWrapV Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTexture2DNode", "GetCustomWrapV"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeValue != nullptr)
 		*AttributeValue = Parms.AttributeValue;
@@ -8543,12 +9434,15 @@ TMap<int32, class FString> UInterchangeTexture2DNode::GetSourceBlocks() const
 
 	Params::InterchangeTexture2DNode_GetSourceBlocks Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "InterchangeTexture2DNode", "GetSourceBlocks"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

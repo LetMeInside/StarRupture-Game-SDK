@@ -33,12 +33,15 @@ bool URCVirtualPropertyBase::SetValueBool(const bool InBoolValue)
 
 	Parms.InBoolValue = InBoolValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueBool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -61,12 +64,15 @@ bool URCVirtualPropertyBase::SetValueByte(const uint8 InByte)
 
 	Parms.InByte = InByte;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueByte"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -89,12 +95,15 @@ bool URCVirtualPropertyBase::SetValueColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -117,12 +126,15 @@ bool URCVirtualPropertyBase::SetValueDouble(const double InDouble)
 
 	Parms.InDouble = InDouble;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueDouble"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -145,12 +157,15 @@ bool URCVirtualPropertyBase::SetValueFloat(const float InFloat)
 
 	Parms.InFloat = InFloat;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueFloat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -173,12 +188,15 @@ bool URCVirtualPropertyBase::SetValueInt16(const int16 InInt16)
 
 	Parms.InInt16 = InInt16;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt16"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -201,12 +219,15 @@ bool URCVirtualPropertyBase::SetValueInt32(const int32 InInt32)
 
 	Parms.InInt32 = InInt32;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt32"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -229,12 +250,15 @@ bool URCVirtualPropertyBase::SetValueInt64(const int64 InInt64)
 
 	Parms.InInt64 = InInt64;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt64"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -257,12 +281,15 @@ bool URCVirtualPropertyBase::SetValueInt8(const int8 InInt8)
 
 	Parms.InInt8 = InInt8;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueInt8"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -285,12 +312,15 @@ bool URCVirtualPropertyBase::SetValueLinearColor(const struct FLinearColor& InLi
 
 	Parms.InLinearColor = std::move(InLinearColor);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueLinearColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -313,12 +343,15 @@ bool URCVirtualPropertyBase::SetValueName(const class FName& InNameValue)
 
 	Parms.InNameValue = InNameValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -341,12 +374,15 @@ bool URCVirtualPropertyBase::SetValueNumericInteger(const int64 InInt64Value)
 
 	Parms.InInt64Value = InInt64Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueNumericInteger"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -369,12 +405,15 @@ bool URCVirtualPropertyBase::SetValueRotator(const struct FRotator& InRotator)
 
 	Parms.InRotator = std::move(InRotator);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueRotator"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -397,12 +436,15 @@ bool URCVirtualPropertyBase::SetValueString(const class FString& InStringValue)
 
 	Parms.InStringValue = std::move(InStringValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -425,12 +467,15 @@ bool URCVirtualPropertyBase::SetValueText(const class FText& InTextValue)
 
 	Parms.InTextValue = std::move(InTextValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -453,12 +498,15 @@ bool URCVirtualPropertyBase::SetValueUint16(const uint16 InUInt16)
 
 	Parms.InUInt16 = InUInt16;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUint16"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -481,12 +529,15 @@ bool URCVirtualPropertyBase::SetValueUInt32(const uint32 InUInt32)
 
 	Parms.InUInt32 = InUInt32;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUInt32"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -509,12 +560,15 @@ bool URCVirtualPropertyBase::SetValueUint64(const uint64 InUInt64)
 
 	Parms.InUInt64 = InUInt64;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueUint64"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -537,12 +591,15 @@ bool URCVirtualPropertyBase::SetValueVector(const struct FVector& InVector)
 
 	Parms.InVector = std::move(InVector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueVector"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -565,12 +622,15 @@ bool URCVirtualPropertyBase::SetValueVector2D(const struct FVector2D& InVector2D
 
 	Parms.InVector2D = std::move(InVector2D);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "SetValueVector2D"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -590,12 +650,15 @@ class FString URCVirtualPropertyBase::GetDisplayValueAsString() const
 
 	Params::RCVirtualPropertyBase_GetDisplayValueAsString Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetDisplayValueAsString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -615,12 +678,15 @@ class FName URCVirtualPropertyBase::GetPropertyName() const
 
 	Params::RCVirtualPropertyBase_GetPropertyName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetPropertyName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -641,12 +707,15 @@ bool URCVirtualPropertyBase::GetValueBool(bool* OutBoolValue) const
 
 	Params::RCVirtualPropertyBase_GetValueBool Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueBool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutBoolValue != nullptr)
 		*OutBoolValue = Parms.OutBoolValue;
@@ -670,12 +739,15 @@ bool URCVirtualPropertyBase::GetValueByte(uint8* OutByte) const
 
 	Params::RCVirtualPropertyBase_GetValueByte Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueByte"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutByte != nullptr)
 		*OutByte = Parms.OutByte;
@@ -699,12 +771,15 @@ bool URCVirtualPropertyBase::GetValueColor(struct FColor* OutColor) const
 
 	Params::RCVirtualPropertyBase_GetValueColor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutColor != nullptr)
 		*OutColor = std::move(Parms.OutColor);
@@ -728,12 +803,15 @@ bool URCVirtualPropertyBase::GetValueDouble(double* OutDouble) const
 
 	Params::RCVirtualPropertyBase_GetValueDouble Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueDouble"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutDouble != nullptr)
 		*OutDouble = Parms.OutDouble;
@@ -757,12 +835,15 @@ bool URCVirtualPropertyBase::GetValueFloat(float* OutFloat) const
 
 	Params::RCVirtualPropertyBase_GetValueFloat Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueFloat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFloat != nullptr)
 		*OutFloat = Parms.OutFloat;
@@ -786,12 +867,15 @@ bool URCVirtualPropertyBase::GetValueInt16(int16* OutInt16) const
 
 	Params::RCVirtualPropertyBase_GetValueInt16 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt16"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutInt16 != nullptr)
 		*OutInt16 = Parms.OutInt16;
@@ -815,12 +899,15 @@ bool URCVirtualPropertyBase::GetValueInt32(int32* OutInt32) const
 
 	Params::RCVirtualPropertyBase_GetValueInt32 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt32"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutInt32 != nullptr)
 		*OutInt32 = Parms.OutInt32;
@@ -844,12 +931,15 @@ bool URCVirtualPropertyBase::GetValueInt64(int64* OuyInt64) const
 
 	Params::RCVirtualPropertyBase_GetValueInt64 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt64"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OuyInt64 != nullptr)
 		*OuyInt64 = Parms.OuyInt64;
@@ -873,12 +963,15 @@ bool URCVirtualPropertyBase::GetValueInt8(int8* OutInt8) const
 
 	Params::RCVirtualPropertyBase_GetValueInt8 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueInt8"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutInt8 != nullptr)
 		*OutInt8 = Parms.OutInt8;
@@ -902,12 +995,15 @@ bool URCVirtualPropertyBase::GetValueLinearColor(struct FLinearColor* OutLinearC
 
 	Params::RCVirtualPropertyBase_GetValueLinearColor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueLinearColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutLinearColor != nullptr)
 		*OutLinearColor = std::move(Parms.OutLinearColor);
@@ -931,12 +1027,15 @@ bool URCVirtualPropertyBase::GetValueName(class FName* OutNameValue) const
 
 	Params::RCVirtualPropertyBase_GetValueName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutNameValue != nullptr)
 		*OutNameValue = Parms.OutNameValue;
@@ -960,12 +1059,15 @@ bool URCVirtualPropertyBase::GetValueNumericInteger(int64* OutInt64Value) const
 
 	Params::RCVirtualPropertyBase_GetValueNumericInteger Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueNumericInteger"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutInt64Value != nullptr)
 		*OutInt64Value = Parms.OutInt64Value;
@@ -988,12 +1090,15 @@ class UObject* URCVirtualPropertyBase::GetValueObject() const
 
 	Params::RCVirtualPropertyBase_GetValueObject Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1014,12 +1119,15 @@ bool URCVirtualPropertyBase::GetValueRotator(struct FRotator* OutRotator) const
 
 	Params::RCVirtualPropertyBase_GetValueRotator Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueRotator"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutRotator != nullptr)
 		*OutRotator = std::move(Parms.OutRotator);
@@ -1043,12 +1151,15 @@ bool URCVirtualPropertyBase::GetValueString(class FString* OutStringValue) const
 
 	Params::RCVirtualPropertyBase_GetValueString Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueString"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutStringValue != nullptr)
 		*OutStringValue = std::move(Parms.OutStringValue);
@@ -1072,12 +1183,15 @@ bool URCVirtualPropertyBase::GetValueText(class FText* OutTextValue) const
 
 	Params::RCVirtualPropertyBase_GetValueText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTextValue != nullptr)
 		*OutTextValue = std::move(Parms.OutTextValue);
@@ -1101,12 +1215,15 @@ bool URCVirtualPropertyBase::GetValueUint16(uint16* OutUInt16) const
 
 	Params::RCVirtualPropertyBase_GetValueUint16 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUint16"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutUInt16 != nullptr)
 		*OutUInt16 = Parms.OutUInt16;
@@ -1130,12 +1247,15 @@ bool URCVirtualPropertyBase::GetValueUInt32(uint32* OutUInt32) const
 
 	Params::RCVirtualPropertyBase_GetValueUInt32 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUInt32"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutUInt32 != nullptr)
 		*OutUInt32 = Parms.OutUInt32;
@@ -1159,12 +1279,15 @@ bool URCVirtualPropertyBase::GetValueUint64(uint64* OuyUInt64) const
 
 	Params::RCVirtualPropertyBase_GetValueUint64 Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueUint64"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OuyUInt64 != nullptr)
 		*OuyUInt64 = Parms.OuyUInt64;
@@ -1188,12 +1311,15 @@ bool URCVirtualPropertyBase::GetValueVector(struct FVector* OutVector) const
 
 	Params::RCVirtualPropertyBase_GetValueVector Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueVector"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVector != nullptr)
 		*OutVector = std::move(Parms.OutVector);
@@ -1217,12 +1343,15 @@ bool URCVirtualPropertyBase::GetValueVector2D(struct FVector2D* OutVector2D) con
 
 	Params::RCVirtualPropertyBase_GetValueVector2D Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RCVirtualPropertyBase", "GetValueVector2D"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutVector2D != nullptr)
 		*OutVector2D = std::move(Parms.OutVector2D);
@@ -1245,12 +1374,15 @@ int32 URemoteControlDeltaAPITestObject::GetInt32WithSetterValue()
 
 	Params::RemoteControlDeltaAPITestObject_GetInt32WithSetterValue Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlDeltaAPITestObject", "GetInt32WithSetterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1272,12 +1404,15 @@ void URemoteControlDeltaAPITestObject::SetInt32WithSetterValue(const int32 NewVa
 
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlDeltaAPITestObject", "SetInt32WithSetterValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1310,12 +1445,15 @@ bool URemoteControlFunctionLibrary::ApplyColorGradingWheelDelta(class UObject* T
 	Parms.MinValue = MinValue;
 	Parms.MaxValue = MaxValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ApplyColorGradingWheelDelta"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1346,12 +1484,15 @@ bool URemoteControlFunctionLibrary::ApplyColorWheelDelta(class UObject* TargetOb
 	Parms.ReferenceColor = std::move(ReferenceColor);
 	Parms.bIsInteractive = bIsInteractive;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ApplyColorWheelDelta"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1378,12 +1519,15 @@ bool URemoteControlFunctionLibrary::ExposeActor(class URemoteControlPreset* Pres
 	Parms.Actor = Actor;
 	Parms.Args = std::move(Args);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1412,12 +1556,15 @@ bool URemoteControlFunctionLibrary::ExposeFunction(class URemoteControlPreset* P
 	Parms.Function = std::move(Function);
 	Parms.Args = std::move(Args);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1446,12 +1593,15 @@ bool URemoteControlFunctionLibrary::ExposeProperty(class URemoteControlPreset* P
 	Parms.Property = std::move(Property);
 	Parms.Args = std::move(Args);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlFunctionLibrary", "ExposeProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1476,12 +1626,15 @@ struct FRemoteControlInterceptionFunctionParamStruct URemoteControlInterceptionT
 	Parms.InStruct = std::move(InStruct);
 	Parms.InTestFactor = InTestFactor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "RemoteControlInterceptionTestObject", "TestFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

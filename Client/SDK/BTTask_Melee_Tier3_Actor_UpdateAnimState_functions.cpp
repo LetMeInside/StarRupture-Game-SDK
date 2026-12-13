@@ -30,7 +30,10 @@ void UBTTask_Melee_Tier3_Actor_UpdateAnimState_C::ExecuteUbergraph_BTTask_Melee_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier3_Actor_UpdateAnimState_C", "ExecuteUbergraph_BTTask_Melee_Tier3_Actor_UpdateAnimState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Melee_Tier3_Actor_UpdateAnimState_C::ReceiveExecuteAI(class AAICont
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Melee_Tier3_Actor_UpdateAnimState_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

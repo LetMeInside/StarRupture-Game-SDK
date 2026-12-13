@@ -37,12 +37,15 @@ bool UTypedElementSelectionSetLibrary::DeselectElementsFromList(class UTypedElem
 	Parms.ElementList = std::move(ElementList);
 	Parms.SelectionOptions = std::move(SelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "DeselectElementsFromList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -69,12 +72,15 @@ struct FScriptTypedElementListProxy UTypedElementSelectionSetLibrary::GetNormali
 	Parms.ElementList = std::move(ElementList);
 	Parms.NormalizationOptions = std::move(NormalizationOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "GetNormalizedElementList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -99,12 +105,15 @@ struct FScriptTypedElementListProxy UTypedElementSelectionSetLibrary::GetNormali
 	Parms.SelectionSet = SelectionSet;
 	Parms.NormalizationOptions = std::move(NormalizationOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "GetNormalizedSelection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -131,12 +140,15 @@ bool UTypedElementSelectionSetLibrary::SelectElementsFromList(class UTypedElemen
 	Parms.ElementList = std::move(ElementList);
 	Parms.SelectionOptions = std::move(SelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "SelectElementsFromList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -163,12 +175,15 @@ bool UTypedElementSelectionSetLibrary::SetSelectionFromList(class UTypedElementS
 	Parms.ElementList = std::move(ElementList);
 	Parms.SelectionOptions = std::move(SelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSetLibrary", "SetSelectionFromList"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -182,21 +197,22 @@ bool UTypedElementSelectionSetLibrary::SetSelectionFromList(class UTypedElementS
 
 TArray<struct FAssetData> ITypedElementAssetDataInterface::GetAllReferencedAssetDatas(const struct FScriptTypedElementHandle& InElementHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementAssetDataInterface", "GetAllReferencedAssetDatas");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAllReferencedAssetDatas", FnName));
 
 	Params::TypedElementAssetDataInterface_GetAllReferencedAssetDatas Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementAssetDataInterface", "GetAllReferencedAssetDatas"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -210,21 +226,22 @@ TArray<struct FAssetData> ITypedElementAssetDataInterface::GetAllReferencedAsset
 
 struct FAssetData ITypedElementAssetDataInterface::GetAssetData(const struct FScriptTypedElementHandle& InElementHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementAssetDataInterface", "GetAssetData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetAssetData", FnName));
 
 	Params::TypedElementAssetDataInterface_GetAssetData Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementAssetDataInterface", "GetAssetData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -247,12 +264,15 @@ bool UTypedElementSelectionSet::ClearSelection(const struct FTypedElementSelecti
 
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "ClearSelection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -277,12 +297,15 @@ bool UTypedElementSelectionSet::DeselectElement(const struct FScriptTypedElement
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "DeselectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -307,12 +330,15 @@ bool UTypedElementSelectionSet::DeselectElements(const TArray<struct FScriptType
 	Parms.InElementHandles = std::move(InElementHandles);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "DeselectElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -334,12 +360,15 @@ void UTypedElementSelectionSet::RestoreSelectionState(const struct FTypedElement
 
 	Parms.InSelectionState = std::move(InSelectionState);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "RestoreSelectionState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -362,12 +391,15 @@ bool UTypedElementSelectionSet::SelectElement(const struct FScriptTypedElementHa
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SelectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -392,12 +424,15 @@ bool UTypedElementSelectionSet::SelectElements(const TArray<struct FScriptTypedE
 	Parms.InElementHandles = std::move(InElementHandles);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SelectElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -422,12 +457,15 @@ bool UTypedElementSelectionSet::SetSelection(const TArray<struct FScriptTypedEle
 	Parms.InElementHandles = std::move(InElementHandles);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "SetSelection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -450,12 +488,15 @@ bool UTypedElementSelectionSet::AllowSelectionModifiers(const struct FScriptType
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "AllowSelectionModifiers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -480,12 +521,15 @@ bool UTypedElementSelectionSet::CanDeselectElement(const struct FScriptTypedElem
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CanDeselectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -510,12 +554,15 @@ bool UTypedElementSelectionSet::CanSelectElement(const struct FScriptTypedElemen
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CanSelectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -538,12 +585,15 @@ int32 UTypedElementSelectionSet::CountSelectedElements(const TSubclassOf<class I
 
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CountSelectedElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -566,12 +616,15 @@ int32 UTypedElementSelectionSet::CountSelectedObjects(const class UClass* InRequ
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "CountSelectedObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -594,12 +647,15 @@ class UObject* UTypedElementSelectionSet::GetBottomSelectedObject(const class UC
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetBottomSelectedObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -619,12 +675,15 @@ struct FTypedElementSelectionSetState UTypedElementSelectionSet::GetCurrentSelec
 
 	Params::TypedElementSelectionSet_GetCurrentSelectionState Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetCurrentSelectionState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -644,12 +703,15 @@ int32 UTypedElementSelectionSet::GetNumSelectedElements() const
 
 	Params::TypedElementSelectionSet_GetNumSelectedElements Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetNumSelectedElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -672,12 +734,15 @@ TArray<class UObject*> UTypedElementSelectionSet::GetSelectedObjects(const class
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetSelectedObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -702,12 +767,15 @@ struct FScriptTypedElementHandle UTypedElementSelectionSet::GetSelectionElement(
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionMethod = InSelectionMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetSelectionElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -730,12 +798,15 @@ class UObject* UTypedElementSelectionSet::GetTopSelectedObject(const class UClas
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "GetTopSelectedObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -758,12 +829,15 @@ bool UTypedElementSelectionSet::HasSelectedElements(const TSubclassOf<class IInt
 
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "HasSelectedElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -786,12 +860,15 @@ bool UTypedElementSelectionSet::HasSelectedObjects(const class UClass* InRequire
 
 	Parms.InRequiredClass = InRequiredClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "HasSelectedObjects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -816,12 +893,15 @@ bool UTypedElementSelectionSet::IsElementSelected(const struct FScriptTypedEleme
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "IsElementSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -844,12 +924,15 @@ TArray<struct FScriptTypedElementHandle> UTypedElementSelectionSet::K2_GetSelect
 
 	Parms.InBaseInterfaceType = InBaseInterfaceType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionSet", "K2_GetSelectedElementHandles"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -864,22 +947,23 @@ TArray<struct FScriptTypedElementHandle> UTypedElementSelectionSet::K2_GetSelect
 
 void ITypedElementHierarchyInterface::GetChildElements(const struct FScriptTypedElementHandle& InElementHandle, TArray<struct FScriptTypedElementHandle>* OutElementHandles, const bool bAllowCreate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementHierarchyInterface", "GetChildElements");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetChildElements", FnName));
 
 	Params::TypedElementHierarchyInterface_GetChildElements Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.bAllowCreate = bAllowCreate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementHierarchyInterface", "GetChildElements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutElementHandles != nullptr)
 		*OutElementHandles = std::move(Parms.OutElementHandles);
@@ -895,22 +979,23 @@ void ITypedElementHierarchyInterface::GetChildElements(const struct FScriptTyped
 
 struct FScriptTypedElementHandle ITypedElementHierarchyInterface::GetParentElement(const struct FScriptTypedElementHandle& InElementHandle, const bool bAllowCreate)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementHierarchyInterface", "GetParentElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetParentElement", FnName));
 
 	Params::TypedElementHierarchyInterface_GetParentElement Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.bAllowCreate = bAllowCreate;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementHierarchyInterface", "GetParentElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -924,21 +1009,22 @@ struct FScriptTypedElementHandle ITypedElementHierarchyInterface::GetParentEleme
 
 class UObject* ITypedElementObjectInterface::GetObject(const struct FScriptTypedElementHandle& InElementHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementObjectInterface", "GetObject");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetObject", FnName));
 
 	Params::TypedElementObjectInterface_GetObject Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementObjectInterface", "GetObject"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -952,21 +1038,22 @@ class UObject* ITypedElementObjectInterface::GetObject(const struct FScriptTyped
 
 class UClass* ITypedElementObjectInterface::GetObjectClass(const struct FScriptTypedElementHandle& InElementHandle)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementObjectInterface", "GetObjectClass");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetObjectClass", FnName));
 
 	Params::TypedElementObjectInterface_GetObjectClass Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementObjectInterface", "GetObjectClass"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -981,10 +1068,8 @@ class UClass* ITypedElementObjectInterface::GetObjectClass(const struct FScriptT
 
 void ITypedElementPrimitiveCustomDataInterface::SetCustomData(const struct FScriptTypedElementHandle& InElementHandle, const TArray<float>& CustomDataFloats, bool bMarkRenderStateDirty)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementPrimitiveCustomDataInterface", "SetCustomData");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetCustomData", FnName));
 
 	Params::TypedElementPrimitiveCustomDataInterface_SetCustomData Parms{};
 
@@ -992,12 +1077,15 @@ void ITypedElementPrimitiveCustomDataInterface::SetCustomData(const struct FScri
 	Parms.CustomDataFloats = std::move(CustomDataFloats);
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementPrimitiveCustomDataInterface", "SetCustomData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1011,10 +1099,8 @@ void ITypedElementPrimitiveCustomDataInterface::SetCustomData(const struct FScri
 
 void ITypedElementPrimitiveCustomDataInterface::SetCustomDataValue(const struct FScriptTypedElementHandle& InElementHandle, int32 CustomDataIndex, float CustomDataValue, bool bMarkRenderStateDirty)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementPrimitiveCustomDataInterface", "SetCustomDataValue");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetCustomDataValue", FnName));
 
 	Params::TypedElementPrimitiveCustomDataInterface_SetCustomDataValue Parms{};
 
@@ -1023,12 +1109,15 @@ void ITypedElementPrimitiveCustomDataInterface::SetCustomDataValue(const struct 
 	Parms.CustomDataValue = CustomDataValue;
 	Parms.bMarkRenderStateDirty = bMarkRenderStateDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementPrimitiveCustomDataInterface", "SetCustomDataValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1041,22 +1130,23 @@ void ITypedElementPrimitiveCustomDataInterface::SetCustomDataValue(const struct 
 
 bool ITypedElementSelectionInterface::AllowSelectionModifiers(const struct FScriptTypedElementHandle& InElementHandle, const struct FScriptTypedElementListProxy& InSelectionSet)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "AllowSelectionModifiers");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AllowSelectionModifiers", FnName));
 
 	Params::TypedElementSelectionInterface_AllowSelectionModifiers Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionSet = std::move(InSelectionSet);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "AllowSelectionModifiers"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1071,22 +1161,23 @@ bool ITypedElementSelectionInterface::AllowSelectionModifiers(const struct FScri
 
 bool ITypedElementSelectionInterface::CanDeselectElement(const struct FScriptTypedElementHandle& InElementHandle, const struct FTypedElementSelectionOptions& InSelectionOptions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "CanDeselectElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"CanDeselectElement", FnName));
 
 	Params::TypedElementSelectionInterface_CanDeselectElement Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "CanDeselectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1101,22 +1192,23 @@ bool ITypedElementSelectionInterface::CanDeselectElement(const struct FScriptTyp
 
 bool ITypedElementSelectionInterface::CanSelectElement(const struct FScriptTypedElementHandle& InElementHandle, const struct FTypedElementSelectionOptions& InSelectionOptions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "CanSelectElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"CanSelectElement", FnName));
 
 	Params::TypedElementSelectionInterface_CanSelectElement Parms{};
 
 	Parms.InElementHandle = std::move(InElementHandle);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "CanSelectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1132,10 +1224,8 @@ bool ITypedElementSelectionInterface::CanSelectElement(const struct FScriptTyped
 
 bool ITypedElementSelectionInterface::DeselectElement(const struct FScriptTypedElementHandle& InElementHandle, const struct FScriptTypedElementListProxy& InSelectionSet, const struct FTypedElementSelectionOptions& InSelectionOptions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "DeselectElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"DeselectElement", FnName));
 
 	Params::TypedElementSelectionInterface_DeselectElement Parms{};
 
@@ -1143,12 +1233,15 @@ bool ITypedElementSelectionInterface::DeselectElement(const struct FScriptTypedE
 	Parms.InSelectionSet = std::move(InSelectionSet);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "DeselectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1164,10 +1257,8 @@ bool ITypedElementSelectionInterface::DeselectElement(const struct FScriptTypedE
 
 struct FScriptTypedElementHandle ITypedElementSelectionInterface::GetSelectionElement(const struct FScriptTypedElementHandle& InElementHandle, const struct FScriptTypedElementListProxy& InCurrentSelection, const ETypedElementSelectionMethod InSelectionMethod)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "GetSelectionElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetSelectionElement", FnName));
 
 	Params::TypedElementSelectionInterface_GetSelectionElement Parms{};
 
@@ -1175,12 +1266,15 @@ struct FScriptTypedElementHandle ITypedElementSelectionInterface::GetSelectionEl
 	Parms.InCurrentSelection = std::move(InCurrentSelection);
 	Parms.InSelectionMethod = InSelectionMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "GetSelectionElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1196,10 +1290,8 @@ struct FScriptTypedElementHandle ITypedElementSelectionInterface::GetSelectionEl
 
 bool ITypedElementSelectionInterface::IsElementSelected(const struct FScriptTypedElementHandle& InElementHandle, const struct FScriptTypedElementListProxy& InSelectionSet, const struct FTypedElementIsSelectedOptions& InSelectionOptions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "IsElementSelected");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"IsElementSelected", FnName));
 
 	Params::TypedElementSelectionInterface_IsElementSelected Parms{};
 
@@ -1207,12 +1299,15 @@ bool ITypedElementSelectionInterface::IsElementSelected(const struct FScriptType
 	Parms.InSelectionSet = std::move(InSelectionSet);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "IsElementSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1228,10 +1323,8 @@ bool ITypedElementSelectionInterface::IsElementSelected(const struct FScriptType
 
 bool ITypedElementSelectionInterface::SelectElement(const struct FScriptTypedElementHandle& InElementHandle, const struct FScriptTypedElementListProxy& InSelectionSet, const struct FTypedElementSelectionOptions& InSelectionOptions)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("TypedElementSelectionInterface", "SelectElement");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SelectElement", FnName));
 
 	Params::TypedElementSelectionInterface_SelectElement Parms{};
 
@@ -1239,12 +1332,15 @@ bool ITypedElementSelectionInterface::SelectElement(const struct FScriptTypedEle
 	Parms.InSelectionSet = std::move(InSelectionSet);
 	Parms.InSelectionOptions = std::move(InSelectionOptions);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TypedElementSelectionInterface", "SelectElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

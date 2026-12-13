@@ -24,16 +24,19 @@ SDK_NAMESPACE_START
 class FName UAudioCurveSourceComponent::GetBindingName() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetBindingName", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ICurveSourceInterface::StaticClass(), GetStaticName(L"GetBindingName", FnName));
 
 	Params::CurveSourceInterface_GetBindingName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetBindingName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -47,16 +50,19 @@ class FName UAudioCurveSourceComponent::GetBindingName() const
 void UAudioCurveSourceComponent::GetCurves(TArray<struct FNamedCurveValue>* OutValues) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurves", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ICurveSourceInterface::StaticClass(), GetStaticName(L"GetCurves", FnName));
 
 	Params::CurveSourceInterface_GetCurves Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetCurves"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutValues != nullptr)
 		*OutValues = std::move(Parms.OutValues);
@@ -72,18 +78,21 @@ void UAudioCurveSourceComponent::GetCurves(TArray<struct FNamedCurveValue>* OutV
 float UAudioCurveSourceComponent::GetCurveValue(class FName CurveName) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetCurveValue", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ICurveSourceInterface::StaticClass(), GetStaticName(L"GetCurveValue", FnName));
 
 	Params::CurveSourceInterface_GetCurveValue Parms{};
 
 	Parms.CurveName = CurveName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CurveSourceInterface", "GetCurveValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

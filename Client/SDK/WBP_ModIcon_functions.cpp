@@ -30,7 +30,10 @@ void UWBP_ModIcon_C::ExecuteUbergraph_WBP_ModIcon(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "ExecuteUbergraph_WBP_ModIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ class UUserWidget* UWBP_ModIcon_C::On_ModAnchor_GetUserMenuContent()
 
 	Params::WBP_ModIcon_C_On_ModAnchor_GetUserMenuContent Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "On_ModAnchor_GetUserMenuContent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -68,7 +74,10 @@ void UWBP_ModIcon_C::OnMouseEnter(const struct FGeometry& MyGeometry, const stru
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "OnMouseEnter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -86,7 +95,10 @@ void UWBP_ModIcon_C::OnMouseLeave(const struct FPointerEvent& MouseEvent)
 
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "OnMouseLeave"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -104,7 +116,10 @@ void UWBP_ModIcon_C::SetData(class UCrWeaponModDataAsset* Data)
 
 	Parms.Data = Data;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "SetData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -122,7 +137,10 @@ void UWBP_ModIcon_C::SetIcon(TSoftObjectPtr<class UTexture2D> Brush)
 
 	Parms.Brush = Brush;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "SetIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -134,7 +152,10 @@ void UWBP_ModIcon_C::ShowTooltip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowTooltip", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_ModIcon_C", "ShowTooltip"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

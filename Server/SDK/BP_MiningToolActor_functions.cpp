@@ -24,7 +24,10 @@ void ABP_MiningToolActor_C::Activate_NS_Harvester()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Activate_NS_Harvester", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "Activate_NS_Harvester"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_MiningToolActor_C::EmptyHit()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EmptyHit", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "EmptyHit"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_MiningToolActor_C::ExecuteUbergraph_BP_MiningToolActor(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "ExecuteUbergraph_BP_MiningToolActor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +75,10 @@ void ABP_MiningToolActor_C::HittingEnemy()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HittingEnemy", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "HittingEnemy"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +90,10 @@ void ABP_MiningToolActor_C::HittingLandscape()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HittingLandscape", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "HittingLandscape"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +105,10 @@ void ABP_MiningToolActor_C::HittingNonMineableObject()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HittingNonMineableObject", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "HittingNonMineableObject"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -102,7 +120,10 @@ void ABP_MiningToolActor_C::HittingOre()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HittingOre", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "HittingOre"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -118,7 +139,10 @@ void ABP_MiningToolActor_C::IsLocallyFPPControlled(bool* bIsLocallyFPPControlled
 
 	Params::BP_MiningToolActor_C_IsLocallyFPPControlled Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "IsLocallyFPPControlled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (bIsLocallyFPPControlled != nullptr)
 		*bIsLocallyFPPControlled = Parms.bIsLocallyFPPControlled;
@@ -137,7 +161,10 @@ void ABP_MiningToolActor_C::IsOverheatStackLimitReached(bool* bLimitReached)
 
 	Params::BP_MiningToolActor_C_IsOverheatStackLimitReached Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "IsOverheatStackLimitReached"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (bLimitReached != nullptr)
 		*bLimitReached = Parms.bLimitReached;
@@ -152,7 +179,10 @@ void ABP_MiningToolActor_C::OnAimingAtHarvestable()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAimingAtHarvestable", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnAimingAtHarvestable"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -164,7 +194,10 @@ void ABP_MiningToolActor_C::OnBarrelRotatingCosmeticTagAdded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBarrelRotatingCosmeticTagAdded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnBarrelRotatingCosmeticTagAdded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -176,7 +209,10 @@ void ABP_MiningToolActor_C::OnBarrelRotatingCosmeticTagRemoved()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBarrelRotatingCosmeticTagRemoved", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnBarrelRotatingCosmeticTagRemoved"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -194,7 +230,10 @@ void ABP_MiningToolActor_C::OnBPCameraChanged(bool bIsFirstPersonView)
 
 	Parms.bIsFirstPersonView = bIsFirstPersonView;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnBPCameraChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -206,7 +245,10 @@ void ABP_MiningToolActor_C::OnBPWeaponPostEquip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPostEquip", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnBPWeaponPostEquip"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -218,7 +260,10 @@ void ABP_MiningToolActor_C::OnBPWeaponPreUnequip()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnBPWeaponPreUnequip", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnBPWeaponPreUnequip"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -230,7 +275,10 @@ void ABP_MiningToolActor_C::OnForcedCooldownEnded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnForcedCooldownEnded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnForcedCooldownEnded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -242,7 +290,10 @@ void ABP_MiningToolActor_C::OnForcedCooldownStarted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnForcedCooldownStarted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnForcedCooldownStarted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -266,7 +317,10 @@ void ABP_MiningToolActor_C::OnGameplayEffectStackChange_789621C0434093352B54EEB3
 	Parms.NewStackCount = NewStackCount;
 	Parms.OldStackCount_0 = OldStackCount_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnGameplayEffectStackChange_789621C0434093352B54EEB33F956A65"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -290,7 +344,10 @@ void ABP_MiningToolActor_C::OnGameplayEffectStackChange_EAF05B83CE4C1F8287808ABF
 	Parms.NewStackCount = NewStackCount;
 	Parms.OldStackCount_0 = OldStackCount_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnGameplayEffectStackChange_EAF05B83CE4C1F8287808ABFA3578A9F"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -312,7 +369,10 @@ void ABP_MiningToolActor_C::OnHeatStackChanged(int32 NewStackCount, int32 OldSta
 	Parms.OldStackCount_0 = OldStackCount_0;
 	Parms.StackLimit = StackLimit;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnHeatStackChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -324,7 +384,10 @@ void ABP_MiningToolActor_C::OnMiningAbilityEnded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMiningAbilityEnded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnMiningAbilityEnded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -336,7 +399,10 @@ void ABP_MiningToolActor_C::OnOwningWeaponItemLoadData()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnOwningWeaponItemLoadData", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnOwningWeaponItemLoadData"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -348,7 +414,10 @@ void ABP_MiningToolActor_C::OnSpawnCosmeticEffectsOnFireEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnCosmeticEffectsOnFireEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnSpawnCosmeticEffectsOnFireEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -360,7 +429,10 @@ void ABP_MiningToolActor_C::OnSpawnCosmeticEffectsOnFireStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSpawnCosmeticEffectsOnFireStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnSpawnCosmeticEffectsOnFireStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -378,7 +450,10 @@ void ABP_MiningToolActor_C::OnSpawnCosmeticEffectsWhileFire(const TArray<struct 
 
 	Parms.Hits = std::move(Hits);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnSpawnCosmeticEffectsWhileFire"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -396,7 +471,10 @@ void ABP_MiningToolActor_C::OnTagAdded_31F7E6BC46AB7D9405D41AACAC4260EB(const st
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagAdded_31F7E6BC46AB7D9405D41AACAC4260EB"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -414,7 +492,10 @@ void ABP_MiningToolActor_C::OnTagAdded_5737D9664C9A21CE923F009D2D34FCD7(const st
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagAdded_5737D9664C9A21CE923F009D2D34FCD7"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -432,7 +513,10 @@ void ABP_MiningToolActor_C::OnTagAdded_BA0E5E614824F3B67C200C919A766682(const st
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagAdded_BA0E5E614824F3B67C200C919A766682"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -450,7 +534,10 @@ void ABP_MiningToolActor_C::OnTagAdded_BA8FAB2B40E07AE362B789A1FB8C5A93(const st
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagAdded_BA8FAB2B40E07AE362B789A1FB8C5A93"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -468,7 +555,10 @@ void ABP_MiningToolActor_C::OnTagAdded_CA1E3B4E40A739C944885BB2257B37FF(const st
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagAdded_CA1E3B4E40A739C944885BB2257B37FF"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -486,7 +576,10 @@ void ABP_MiningToolActor_C::OnTagAdded_CF8C75C94946EC1AB86D13B6AA01098A(const st
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagAdded_CF8C75C94946EC1AB86D13B6AA01098A"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -504,7 +597,10 @@ void ABP_MiningToolActor_C::OnTagRemoved_31F7E6BC46AB7D9405D41AACAC4260EB(const 
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagRemoved_31F7E6BC46AB7D9405D41AACAC4260EB"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -522,7 +618,10 @@ void ABP_MiningToolActor_C::OnTagRemoved_5737D9664C9A21CE923F009D2D34FCD7(const 
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagRemoved_5737D9664C9A21CE923F009D2D34FCD7"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -540,7 +639,10 @@ void ABP_MiningToolActor_C::OnTagRemoved_BA0E5E614824F3B67C200C919A766682(const 
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagRemoved_BA0E5E614824F3B67C200C919A766682"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -558,7 +660,10 @@ void ABP_MiningToolActor_C::OnTagRemoved_BA8FAB2B40E07AE362B789A1FB8C5A93(const 
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagRemoved_BA8FAB2B40E07AE362B789A1FB8C5A93"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -576,7 +681,10 @@ void ABP_MiningToolActor_C::OnTagRemoved_CA1E3B4E40A739C944885BB2257B37FF(const 
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagRemoved_CA1E3B4E40A739C944885BB2257B37FF"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -594,7 +702,10 @@ void ABP_MiningToolActor_C::OnTagRemoved_CF8C75C94946EC1AB86D13B6AA01098A(const 
 
 	Parms.Tag = std::move(Tag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnTagRemoved_CF8C75C94946EC1AB86D13B6AA01098A"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -606,7 +717,10 @@ void ABP_MiningToolActor_C::OnWeakSpotDepletedMiningBoostGranted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWeakSpotDepletedMiningBoostGranted", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnWeakSpotDepletedMiningBoostGranted"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -618,7 +732,10 @@ void ABP_MiningToolActor_C::OnWeaponInstanceDataReplicated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnWeaponInstanceDataReplicated", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "OnWeaponInstanceDataReplicated"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -640,7 +757,10 @@ void ABP_MiningToolActor_C::PlayAudioComponentSound(class UAudioComponent*& InAu
 	Parms.InFPPSample = InFPPSample;
 	Parms.InTPPSample = InTPPSample;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "PlayAudioComponentSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	InAudioComponent = Parms.InAudioComponent;
 	InFPPSample = Parms.InFPPSample;
@@ -662,7 +782,10 @@ void ABP_MiningToolActor_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -674,7 +797,10 @@ void ABP_MiningToolActor_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_MiningToolActor_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

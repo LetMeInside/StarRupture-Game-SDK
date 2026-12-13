@@ -30,7 +30,10 @@ void UBTTask_Animal_Crab_SetTentaclesState_C::ExecuteUbergraph_BTTask_Animal_Cra
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_SetTentaclesState_C", "ExecuteUbergraph_BTTask_Animal_Crab_SetTentaclesState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Animal_Crab_SetTentaclesState_C::ReceiveExecuteAI(class AAIControll
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_SetTentaclesState_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

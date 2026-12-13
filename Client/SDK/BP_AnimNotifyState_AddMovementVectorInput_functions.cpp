@@ -37,7 +37,10 @@ bool UBP_AnimNotifyState_AddMovementVectorInput_C::Received_NotifyTick(class USk
 	Parms.FrameDeltaTime = FrameDeltaTime;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_AddMovementVectorInput_C", "Received_NotifyTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

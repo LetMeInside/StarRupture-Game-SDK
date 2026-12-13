@@ -25,12 +25,15 @@ void UZoneGraphTestingComponent::DisableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingComponent", "DisableCustomTests");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingComponent", "DisableCustomTests"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -44,12 +47,15 @@ void UZoneGraphTestingComponent::EnableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingComponent", "EnableCustomTests");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingComponent", "EnableCustomTests"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -63,12 +69,15 @@ void AZoneGraphTestingActor::DisableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingActor", "DisableCustomTests");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingActor", "DisableCustomTests"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -82,12 +91,15 @@ void AZoneGraphTestingActor::EnableCustomTests()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ZoneGraphTestingActor", "EnableCustomTests");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ZoneGraphTestingActor", "EnableCustomTests"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

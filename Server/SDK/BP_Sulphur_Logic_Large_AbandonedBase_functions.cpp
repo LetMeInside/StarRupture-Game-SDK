@@ -24,7 +24,10 @@ void ABP_Sulphur_Logic_Large_AbandonedBase_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_Large_AbandonedBase_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_Sulphur_Logic_Large_AbandonedBase_C::OnSulphurActivityChanged(bool bAct
 
 	Parms.bActive_OnSulphurActivityChanged = bActive_OnSulphurActivityChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_Large_AbandonedBase_C", "OnSulphurActivityChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Sulphur_Logic_Large_AbandonedBase_C::ExecuteUbergraph_BP_Sulphur_Logic_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Sulphur_Logic_Large_AbandonedBase_C", "ExecuteUbergraph_BP_Sulphur_Logic_Large_AbandonedBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

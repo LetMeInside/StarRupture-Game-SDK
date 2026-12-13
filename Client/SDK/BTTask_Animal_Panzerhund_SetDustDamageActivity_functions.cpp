@@ -30,7 +30,10 @@ void UBTTask_Animal_Panzerhund_SetDustDamageActivity_C::ExecuteUbergraph_BTTask_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetDustDamageActivity_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_SetDustDamageActivity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Animal_Panzerhund_SetDustDamageActivity_C::ReceiveExecuteAI(class A
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_SetDustDamageActivity_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

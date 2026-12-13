@@ -24,7 +24,10 @@ void UWBP_EncyclopediaInfoMenu_C::ClearEntryAuthorBP()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearEntryAuthorBP", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "ClearEntryAuthorBP"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void UWBP_EncyclopediaInfoMenu_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void UWBP_EncyclopediaInfoMenu_C::ExecuteUbergraph_WBP_EncyclopediaInfoMenu(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "ExecuteUbergraph_WBP_EncyclopediaInfoMenu"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void UWBP_EncyclopediaInfoMenu_C::SetEntryAuthorBP(const struct FEncyclopediaEnt
 
 	Parms.AuthorData = std::move(AuthorData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "SetEntryAuthorBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void UWBP_EncyclopediaInfoMenu_C::SetEntryTitleBP(const class FText& Title)
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_EncyclopediaInfoMenu_C", "SetEntryTitleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

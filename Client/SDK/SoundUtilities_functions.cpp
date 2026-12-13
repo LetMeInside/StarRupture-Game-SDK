@@ -33,12 +33,15 @@ float USoundUtilitiesBPFunctionLibrary::ConvertDecibelsToLinear(const float InDe
 
 	Parms.InDecibels = InDecibels;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "ConvertDecibelsToLinear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,12 +66,15 @@ float USoundUtilitiesBPFunctionLibrary::ConvertLinearToDecibels(const float InLi
 	Parms.InLinear = InLinear;
 	Parms.InFloor = InFloor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "ConvertLinearToDecibels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -91,12 +97,15 @@ float USoundUtilitiesBPFunctionLibrary::GetBandwidthFromQ(const float InQ)
 
 	Parms.InQ = InQ;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetBandwidthFromQ"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -123,12 +132,15 @@ float USoundUtilitiesBPFunctionLibrary::GetBeatTempo(float BeatsPerMinute, int32
 	Parms.BeatMultiplier = BeatMultiplier;
 	Parms.DivisionsOfWholeNote = DivisionsOfWholeNote;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetBeatTempo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -151,12 +163,15 @@ float USoundUtilitiesBPFunctionLibrary::GetFrequencyFromMIDIPitch(const int32 Mi
 
 	Parms.MidiNote = MidiNote;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetFrequencyFromMIDIPitch"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -179,12 +194,15 @@ float USoundUtilitiesBPFunctionLibrary::GetFrequencyMultiplierFromSemitones(cons
 
 	Parms.InPitchSemitones = InPitchSemitones;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetFrequencyMultiplierFromSemitones"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -207,12 +225,15 @@ float USoundUtilitiesBPFunctionLibrary::GetGainFromMidiVelocity(int32 InVelocity
 
 	Parms.InVelocity = InVelocity;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetGainFromMidiVelocity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -239,12 +260,15 @@ float USoundUtilitiesBPFunctionLibrary::GetLinearFrequencyClamped(const float In
 	Parms.InDomain = std::move(InDomain);
 	Parms.InRange = std::move(InRange);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetLinearFrequencyClamped"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -271,12 +295,15 @@ float USoundUtilitiesBPFunctionLibrary::GetLogFrequencyClamped(const float InVal
 	Parms.InDomain = std::move(InDomain);
 	Parms.InRange = std::move(InRange);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetLogFrequencyClamped"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -299,12 +326,15 @@ int32 USoundUtilitiesBPFunctionLibrary::GetMIDIPitchFromFrequency(const float Fr
 
 	Parms.Frequency = Frequency;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetMIDIPitchFromFrequency"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -329,12 +359,15 @@ float USoundUtilitiesBPFunctionLibrary::GetPitchScaleFromMIDIPitch(const int32 B
 	Parms.BaseMidiNote = BaseMidiNote;
 	Parms.TargetMidiNote = TargetMidiNote;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetPitchScaleFromMIDIPitch"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -357,12 +390,15 @@ float USoundUtilitiesBPFunctionLibrary::GetQFromBandwidth(const float InBandwidt
 
 	Parms.InBandwidth = InBandwidth;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SoundUtilitiesBPFunctionLibrary", "GetQFromBandwidth"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

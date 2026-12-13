@@ -35,12 +35,15 @@ class FText ULocalizableMessageLibrary::Conv_LocalizableMessageToText(class UObj
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Message = std::move(Message);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "Conv_LocalizableMessageToText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -63,12 +66,15 @@ bool ULocalizableMessageLibrary::IsEmpty_LocalizableMessage(const struct FLocali
 
 	Parms.Message = std::move(Message);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "IsEmpty_LocalizableMessage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -90,12 +96,15 @@ void ULocalizableMessageLibrary::Reset_LocalizableMessage(struct FLocalizableMes
 
 	Parms.Message = std::move(Message);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "LocalizableMessageLibrary", "Reset_LocalizableMessage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Message = std::move(Parms.Message);
 }

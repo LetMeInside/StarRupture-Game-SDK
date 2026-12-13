@@ -31,7 +31,10 @@ struct FLinearColor UWBP_InventorySlot_C::ConvertToGrayScale(const struct FColor
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "ConvertToGrayScale"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -51,7 +54,10 @@ void UWBP_InventorySlot_C::ExecuteUbergraph_WBP_InventorySlot(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "ExecuteUbergraph_WBP_InventorySlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -63,7 +69,10 @@ void UWBP_InventorySlot_C::HideFullStackIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideFullStackIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "HideFullStackIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -81,7 +90,10 @@ void UWBP_InventorySlot_C::SetBackgroundColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetBackgroundColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -93,7 +105,10 @@ void UWBP_InventorySlot_C::SetDefaultBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultBrush", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetDefaultBrush"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -111,7 +126,10 @@ void UWBP_InventorySlot_C::SetFullStackColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetFullStackColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -123,7 +141,10 @@ void UWBP_InventorySlot_C::SetFullStackHighlight()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFullStackHighlight", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetFullStackHighlight"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -141,7 +162,10 @@ void UWBP_InventorySlot_C::SetGrayedNames(bool bGray)
 
 	Parms.bGray = bGray;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetGrayedNames"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -159,7 +183,10 @@ void UWBP_InventorySlot_C::SetGrayScaleTex(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetGrayScaleTex"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -177,7 +204,10 @@ void UWBP_InventorySlot_C::SetHighlightColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetHighlightColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -195,7 +225,10 @@ void UWBP_InventorySlot_C::SetNewHighlight(bool bIsHighlighted)
 
 	Parms.bIsHighlighted = bIsHighlighted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetNewHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -213,7 +246,10 @@ void UWBP_InventorySlot_C::SetSlotSize(const struct FVector2D& InSize)
 
 	Parms.InSize = std::move(InSize);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "SetSlotSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -233,7 +269,10 @@ void UWBP_InventorySlot_C::ShowItemNameInIcon(const class FText& InText, bool Sh
 	Parms.InText = std::move(InText);
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_InventorySlot_C", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

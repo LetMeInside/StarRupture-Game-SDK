@@ -32,7 +32,10 @@ void ABP_MaterializedItemCrateMilitaryCrafter_C::TriggerOffsetAnimation(double D
 	Parms.Distance = Distance;
 	Parms.Duration_0 = Duration_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_MaterializedItemCrateMilitaryCrafter_C", "TriggerOffsetAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

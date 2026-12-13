@@ -30,7 +30,10 @@ void UBTT_FindRunAwayDestination_C::ExecuteUbergraph_BTT_FindRunAwayDestination(
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_FindRunAwayDestination_C", "ExecuteUbergraph_BTT_FindRunAwayDestination"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTT_FindRunAwayDestination_C::ReceiveExecuteAI(class AAIController* OwnerC
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_FindRunAwayDestination_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

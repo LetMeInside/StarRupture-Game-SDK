@@ -35,7 +35,10 @@ bool UBP_AnimNotifyState_ShowMeshOnNotifyEnd_C::Received_NotifyEnd(class USkelet
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AnimNotifyState_ShowMeshOnNotifyEnd_C", "Received_NotifyEnd"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

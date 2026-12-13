@@ -34,7 +34,10 @@ void ABP_PlacementHelperRailingWalkway_C::SetSplineSegment(class USplineMeshComp
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "SetSplineSegment"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void ABP_PlacementHelperRailingWalkway_C::SetMeshColor(const struct FLinearColor
 
 	Parms.Color_SetMeshColor = std::move(Color_SetMeshColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -70,7 +76,10 @@ void ABP_PlacementHelperRailingWalkway_C::RemoveSteps(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "RemoveSteps"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -88,7 +97,10 @@ void ABP_PlacementHelperRailingWalkway_C::ReceiveTick(float DeltaSeconds_Receive
 
 	Parms.DeltaSeconds_ReceiveTick = DeltaSeconds_ReceiveTick;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -106,7 +118,10 @@ void ABP_PlacementHelperRailingWalkway_C::OnSplinePointRemoved(int32 PointIndex_
 
 	Parms.PointIndex_OnSplinePointRemoved = PointIndex_OnSplinePointRemoved;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "OnSplinePointRemoved"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -124,7 +139,10 @@ void ABP_PlacementHelperRailingWalkway_C::OnSplinePointAdded(int32 PointIndex_On
 
 	Parms.PointIndex_OnSplinePointAdded = PointIndex_OnSplinePointAdded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "OnSplinePointAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -140,7 +158,10 @@ bool ABP_PlacementHelperRailingWalkway_C::IsRamp()
 
 	Params::BP_PlacementHelperRailingWalkway_C_IsRamp Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "IsRamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -158,7 +179,10 @@ bool ABP_PlacementHelperRailingWalkway_C::IsLadder()
 
 	Params::BP_PlacementHelperRailingWalkway_C_IsLadder Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "IsLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -176,7 +200,10 @@ double ABP_PlacementHelperRailingWalkway_C::GetRampAngle()
 
 	Params::BP_PlacementHelperRailingWalkway_C_GetRampAngle Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "GetRampAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -196,7 +223,10 @@ void ABP_PlacementHelperRailingWalkway_C::ExecuteUbergraph_BP_PlacementHelperRai
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperRailingWalkway_C", "ExecuteUbergraph_BP_PlacementHelperRailingWalkway"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

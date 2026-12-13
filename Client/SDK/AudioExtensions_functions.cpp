@@ -21,17 +21,18 @@ SDK_NAMESPACE_START
 
 void IAudioParameterControllerInterface::ResetParameters()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ResetParameters", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "ResetParameters");
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "ResetParameters"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -43,22 +44,23 @@ void IAudioParameterControllerInterface::ResetParameters()
 
 void IAudioParameterControllerInterface::SetBoolArrayParameter(class FName InName, const TArray<bool>& InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetBoolArrayParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetBoolArrayParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetBoolArrayParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolArrayParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -70,22 +72,23 @@ void IAudioParameterControllerInterface::SetBoolArrayParameter(class FName InNam
 
 void IAudioParameterControllerInterface::SetBoolParameter(class FName InName, bool InBool)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetBoolParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetBoolParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetBoolParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InBool = InBool;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetBoolParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -97,22 +100,23 @@ void IAudioParameterControllerInterface::SetBoolParameter(class FName InName, bo
 
 void IAudioParameterControllerInterface::SetFloatArrayParameter(class FName InName, const TArray<float>& InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetFloatArrayParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetFloatArrayParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetFloatArrayParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatArrayParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -124,22 +128,23 @@ void IAudioParameterControllerInterface::SetFloatArrayParameter(class FName InNa
 
 void IAudioParameterControllerInterface::SetFloatParameter(class FName InName, float InFloat)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetFloatParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetFloatParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetFloatParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InFloat = InFloat;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetFloatParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -151,22 +156,23 @@ void IAudioParameterControllerInterface::SetFloatParameter(class FName InName, f
 
 void IAudioParameterControllerInterface::SetIntArrayParameter(class FName InName, const TArray<int32>& InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetIntArrayParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetIntArrayParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetIntArrayParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntArrayParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -178,22 +184,23 @@ void IAudioParameterControllerInterface::SetIntArrayParameter(class FName InName
 
 void IAudioParameterControllerInterface::SetIntParameter(class FName InName, int32 inInt)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetIntParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetIntParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetIntParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.inInt = inInt;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetIntParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -205,22 +212,23 @@ void IAudioParameterControllerInterface::SetIntParameter(class FName InName, int
 
 void IAudioParameterControllerInterface::SetObjectArrayParameter(class FName InName, const TArray<class UObject*>& InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetObjectArrayParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetObjectArrayParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetObjectArrayParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectArrayParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -232,22 +240,23 @@ void IAudioParameterControllerInterface::SetObjectArrayParameter(class FName InN
 
 void IAudioParameterControllerInterface::SetObjectParameter(class FName InName, class UObject* InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetObjectParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetObjectParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetObjectParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = InValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetObjectParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -258,21 +267,22 @@ void IAudioParameterControllerInterface::SetObjectParameter(class FName InName, 
 
 void IAudioParameterControllerInterface::SetParameters_Blueprint(const TArray<struct FAudioParameter>& InParameters)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetParameters_Blueprint");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetParameters_Blueprint", FnName));
 
 	Params::AudioParameterControllerInterface_SetParameters_Blueprint Parms{};
 
 	Parms.InParameters = std::move(InParameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetParameters_Blueprint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -284,22 +294,23 @@ void IAudioParameterControllerInterface::SetParameters_Blueprint(const TArray<st
 
 void IAudioParameterControllerInterface::SetStringArrayParameter(class FName InName, const TArray<class FString>& InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetStringArrayParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetStringArrayParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetStringArrayParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringArrayParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -311,22 +322,23 @@ void IAudioParameterControllerInterface::SetStringArrayParameter(class FName InN
 
 void IAudioParameterControllerInterface::SetStringParameter(class FName InName, const class FString& InValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetStringParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetStringParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetStringParameter Parms{};
 
 	Parms.InName = InName;
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetStringParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -337,21 +349,22 @@ void IAudioParameterControllerInterface::SetStringParameter(class FName InName, 
 
 void IAudioParameterControllerInterface::SetTriggerParameter(class FName InName)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AudioParameterControllerInterface", "SetTriggerParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetTriggerParameter", FnName));
 
 	Params::AudioParameterControllerInterface_SetTriggerParameter Parms{};
 
 	Parms.InName = InName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AudioParameterControllerInterface", "SetTriggerParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

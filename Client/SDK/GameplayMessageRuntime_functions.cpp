@@ -39,12 +39,15 @@ class UAsyncAction_ListenForGameplayMessage* UAsyncAction_ListenForGameplayMessa
 	Parms.PayloadType = PayloadType;
 	Parms.MatchType = MatchType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForGameplayMessage", "ListenForGameplayMessages"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -67,12 +70,15 @@ bool UAsyncAction_ListenForGameplayMessage::GetPayload(int32& OutPayload)
 
 	Parms.OutPayload = OutPayload;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AsyncAction_ListenForGameplayMessage", "GetPayload"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	OutPayload = Parms.OutPayload;
 
@@ -98,12 +104,15 @@ void UGameplayMessageSubsystem::K2_BroadcastMessage(const struct FGameplayTag& C
 	Parms.Channel = std::move(Channel);
 	Parms.Message = Message;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayMessageSubsystem", "K2_BroadcastMessage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

@@ -24,7 +24,10 @@ void ABP_BrushBase_DecalOnly_C::AlignToGround()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AlignToGround", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BrushBase_DecalOnly_C", "AlignToGround"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_BrushBase_DecalOnly_C::SetTranslucency()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTranslucency", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BrushBase_DecalOnly_C", "SetTranslucency"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

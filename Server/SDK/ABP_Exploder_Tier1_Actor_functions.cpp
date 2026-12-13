@@ -32,7 +32,10 @@ void UABP_Exploder_Tier1_Actor_C::UpdateYawRotationRateForLocomotionState(ECrEne
 	Parms.OldLocomotionType_UpdateYawRotationRateForLocomotionState = OldLocomotionType_UpdateYawRotationRateForLocomotionState;
 	Parms.NewLocomotionType_UpdateYawRotationRateForLocomotionState = NewLocomotionType_UpdateYawRotationRateForLocomotionState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "UpdateYawRotationRateForLocomotionState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void UABP_Exploder_Tier1_Actor_C::UpdateYawRotationRateForAttackType(ECrEnemyAtt
 	Parms.OldAttackType_UpdateYawRotationRateForAttackType = OldAttackType_UpdateYawRotationRateForAttackType;
 	Parms.NewAttackType_UpdateYawRotationRateForAttackType = NewAttackType_UpdateYawRotationRateForAttackType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "UpdateYawRotationRateForAttackType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +78,10 @@ void UABP_Exploder_Tier1_Actor_C::ResetSyncedAnimationProgress(const struct FAni
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "ResetSyncedAnimationProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +99,10 @@ void UABP_Exploder_Tier1_Actor_C::ExecuteUbergraph_ABP_Exploder_Tier1_Actor(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "ExecuteUbergraph_ABP_Exploder_Tier1_Actor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +114,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_EFC83CAC4B607EE049D8DBB67D351AA2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_EFC83CAC4B607EE049D8DBB67D351AA2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_EDE89249406BC0DF936B0AAA475B6986", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_EDE89249406BC0DF936B0AAA475B6986"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -126,7 +144,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_EBC0FFE9412E7F31EF781F8BBBEECCE0", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_EBC0FFE9412E7F31EF781F8BBBEECCE0"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -138,7 +159,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_E69023AB42B8A09C311213A46B8BFE14", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_E69023AB42B8A09C311213A46B8BFE14"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -150,7 +174,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_D69A06A14A04290CA42EB08DE6314B71", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_D69A06A14A04290CA42EB08DE6314B71"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -162,7 +189,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_C9C7C1BC4A62D97A4A837E872D3929B4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_C9C7C1BC4A62D97A4A837E872D3929B4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -174,7 +204,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_BF0F0A2B40CFEE69DE6894A5EC6FCB47", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_BF0F0A2B40CFEE69DE6894A5EC6FCB47"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -186,7 +219,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_B5BB156849D4CF792759838AF245BB64", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_B5BB156849D4CF792759838AF245BB64"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -198,7 +234,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_B482AE3242AAEDC7A1DDC5A742F2C47E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_B482AE3242AAEDC7A1DDC5A742F2C47E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -210,7 +249,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_AAF87C2148187C48CE951A91B7B86E78", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_AAF87C2148187C48CE951A91B7B86E78"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -222,7 +264,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_AACAAB244A4DE25690821E9E7D44AA30", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_AACAAB244A4DE25690821E9E7D44AA30"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -234,7 +279,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_9E811A2D4EF3419714C7A5AF7A0648C9", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_9E811A2D4EF3419714C7A5AF7A0648C9"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -246,7 +294,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_9247BAB3428539CF9AC6859731634B81", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_9247BAB3428539CF9AC6859731634B81"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -258,7 +309,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_85A6A0C74A4DFCC36B4762AC6E82A71C", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_85A6A0C74A4DFCC36B4762AC6E82A71C"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -270,7 +324,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_7D01DA8D4C56FD0EE120F9B377309B4C", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_7D01DA8D4C56FD0EE120F9B377309B4C"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -282,7 +339,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_77BE80614EB75C066CA232B20BB1E41F", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_77BE80614EB75C066CA232B20BB1E41F"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -294,7 +354,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_6F63398D41C652ACBC2DCFA31A59B3C5", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_6F63398D41C652ACBC2DCFA31A59B3C5"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -306,7 +369,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_6F23BE964AE8471550C9C59EC6452884", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_6F23BE964AE8471550C9C59EC6452884"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -318,7 +384,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_6B2A1721425BF7ADE6C7E79F69393DFE", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_6B2A1721425BF7ADE6C7E79F69393DFE"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -330,7 +399,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_5D94631F4F6B9E2BAB292BB996FC95DE", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_5D94631F4F6B9E2BAB292BB996FC95DE"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -342,7 +414,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_5C59CC2C477FAC6A8C84ABB677B7AEF9", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_5C59CC2C477FAC6A8C84ABB677B7AEF9"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -354,7 +429,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_51C3CB364E371ECA760E759C75C19A56", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_51C3CB364E371ECA760E759C75C19A56"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -366,7 +444,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_4F31B79E400C53073DDA69B379845238", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_4F31B79E400C53073DDA69B379845238"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -378,7 +459,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_432518EE4CD163CAA7DE39B8DFCFE61C", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_432518EE4CD163CAA7DE39B8DFCFE61C"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -390,7 +474,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3B80C3A54B682D94A56A8D8FC009D2AE", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3B80C3A54B682D94A56A8D8FC009D2AE"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -402,7 +489,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3A971DA14DD7C6F366E130A75EDF6D06", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3A971DA14DD7C6F366E130A75EDF6D06"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -414,7 +504,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3797ED68465D5BFA8BDC438132C91410", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3797ED68465D5BFA8BDC438132C91410"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -426,7 +519,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3452B3FC49D87D249D653E8BCD9E2A1E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_3452B3FC49D87D249D653E8BCD9E2A1E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -438,7 +534,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_20572F794A457B2003A4EFAAE380E815", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_20572F794A457B2003A4EFAAE380E815"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -450,7 +549,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_162000F443FFC0D6B5A37D895B859C67", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_162000F443FFC0D6B5A37D895B859C67"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -462,7 +564,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_0C2EA5BF4E4B145205678AB7E81DF4F5", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_0C2EA5BF4E4B145205678AB7E81DF4F5"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -474,7 +579,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_064BA1A74320665738B3B0A43F7C2F32", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_TransitionResult_064BA1A74320665738B3B0A43F7C2F32"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -486,7 +594,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendSpacePlayer_61914DA146251443038077985AF4BD82", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendSpacePlayer_61914DA146251443038077985AF4BD82"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -498,7 +609,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendListByBool_CFC7B08042552C39519FDABB25C9573F", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendListByBool_CFC7B08042552C39519FDABB25C9573F"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -510,7 +624,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendListByBool_A2126B4C48AB3012212A18A20B4F33F1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendListByBool_A2126B4C48AB3012212A18A20B4F33F1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -522,7 +639,10 @@ void UABP_Exploder_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_AB
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendListByBool_435EB09C477D2327ACF8F39A6E47DC6A", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Exploder_Tier1_Actor_AnimGraphNode_BlendListByBool_435EB09C477D2327ACF8F39A6E47DC6A"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -542,7 +662,10 @@ void UABP_Exploder_Tier1_Actor_C::BPOnLocomotionTypeChanged(ECrEnemyLocomotionTy
 	Parms.OldLocomotionType_BPOnLocomotionTypeChanged = OldLocomotionType_BPOnLocomotionTypeChanged;
 	Parms.NewLocomotionType_BPOnLocomotionTypeChanged = NewLocomotionType_BPOnLocomotionTypeChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "BPOnLocomotionTypeChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -562,7 +685,10 @@ void UABP_Exploder_Tier1_Actor_C::BPOnAttackTypeChanged(ECrEnemyAttackType OldAt
 	Parms.OldAttackType_BPOnAttackTypeChanged = OldAttackType_BPOnAttackTypeChanged;
 	Parms.NewAttackType_BPOnAttackTypeChanged = NewAttackType_BPOnAttackTypeChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "BPOnAttackTypeChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -574,7 +700,10 @@ void UABP_Exploder_Tier1_Actor_C::BlueprintBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "BlueprintBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -594,7 +723,10 @@ void UABP_Exploder_Tier1_Actor_C::AttackConduitOnUpdate(const struct FAnimUpdate
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AttackConduitOnUpdate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -606,7 +738,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_Walk()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Walk", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_Walk"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -618,7 +753,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_Taunt()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Taunt", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_Taunt"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -630,7 +768,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_Strafe()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Strafe", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_Strafe"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -642,7 +783,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_Spawn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Spawn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_Spawn"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -654,7 +798,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_Jump()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Jump", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_Jump"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -666,7 +813,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleCStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleCStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleCStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -678,7 +828,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleCLoop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleCLoop", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleCLoop"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -690,7 +843,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleCEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleCEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleCEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -702,7 +858,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleBStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleBStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleBStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -714,7 +873,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleBLoop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleBLoop", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleBLoop"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -726,7 +888,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleBEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleBEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleBEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -738,7 +903,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnTransition_IdleA()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleA", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnTransition_IdleA"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -750,7 +918,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_OnAiLanded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnAiLanded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_OnAiLanded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -762,7 +933,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_Jumped()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Jumped", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_Jumped"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -774,7 +948,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_HitVO_Start5()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start5", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_HitVO_Start5"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -786,7 +963,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_HitVO_Start4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_HitVO_Start4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -798,7 +978,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_HitVO_Start3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_HitVO_Start3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -810,7 +993,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_HitVO_Start2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_HitVO_Start2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -822,7 +1008,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_HitVO_Start()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_HitVO_Start"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -834,7 +1023,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_EndAnimAction()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_EndAnimAction", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_EndAnimAction"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -846,7 +1038,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimNotify_AnimationFinishedEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_AnimationFinishedEvent", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimNotify_AnimationFinishedEvent"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -862,7 +1057,10 @@ void UABP_Exploder_Tier1_Actor_C::AnimGraph(struct FPoseLink* AnimGraph)
 
 	Params::ABP_Exploder_Tier1_Actor_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Exploder_Tier1_Actor_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph != nullptr)
 		*AnimGraph = std::move(Parms.AnimGraph);

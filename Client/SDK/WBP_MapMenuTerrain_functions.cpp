@@ -24,7 +24,10 @@ void UWBP_MapMenuTerrain_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuTerrain_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_MapMenuTerrain_C::ExecuteUbergraph_WBP_MapMenuTerrain(int32 EntryPoint
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MapMenuTerrain_C", "ExecuteUbergraph_WBP_MapMenuTerrain"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

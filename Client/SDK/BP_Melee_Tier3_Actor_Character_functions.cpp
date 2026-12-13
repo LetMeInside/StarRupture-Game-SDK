@@ -24,7 +24,10 @@ void ABP_Melee_Tier3_Actor_Character_C::AttachWeakpoint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AttachWeakpoint", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "AttachWeakpoint"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_Melee_Tier3_Actor_Character_C::CacheLongAoePoints(const TArray<struct F
 
 	Parms.Points = std::move(Points);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "CacheLongAoePoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Melee_Tier3_Actor_Character_C::ExecuteUbergraph_BP_Melee_Tier3_Actor_Ch
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "ExecuteUbergraph_BP_Melee_Tier3_Actor_Character"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -76,7 +85,10 @@ TArray<struct FVector> ABP_Melee_Tier3_Actor_Character_C::GetCachedLongAoePoints
 
 	Params::BP_Melee_Tier3_Actor_Character_C_GetCachedLongAoePoints Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "GetCachedLongAoePoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -94,7 +106,10 @@ EMovementAttackStage ABP_Melee_Tier3_Actor_Character_C::GetMovementAttackStage()
 
 	Params::BP_Melee_Tier3_Actor_Character_C_GetMovementAttackStage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "GetMovementAttackStage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -112,7 +127,10 @@ void ABP_Melee_Tier3_Actor_Character_C::GetNiagaraEyeSystem(class UNiagaraCompon
 
 	Params::BP_Melee_Tier3_Actor_Character_C_GetNiagaraEyeSystem Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "GetNiagaraEyeSystem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = Parms.NewParam;
@@ -135,7 +153,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnAiDied(const struct FHitResult& HitRes
 	Parms.HitResult = std::move(HitResult);
 	Parms.KillingDamageTag = std::move(KillingDamageTag);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnAiDied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -153,7 +174,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnBlackboardConfigured(class UMassEnemyD
 
 	Parms.Config = Config;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnBlackboardConfigured"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -165,7 +189,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnEnterActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnEnterActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnEnterActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -177,7 +204,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnExitActorPool()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnExitActorPool", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnExitActorPool"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -189,7 +219,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnPrepareForGame()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForGame", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnPrepareForGame"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -201,7 +234,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnPrepareForPooling"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -213,7 +249,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnRangedAttackTimerFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRangedAttackTimerFinished", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnRangedAttackTimerFinished"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -225,7 +264,10 @@ void ABP_Melee_Tier3_Actor_Character_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -243,7 +285,10 @@ void ABP_Melee_Tier3_Actor_Character_C::ReceiveEndPlay(EEndPlayReason EndPlayRea
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -261,7 +306,10 @@ void ABP_Melee_Tier3_Actor_Character_C::SetHasAggroTarget(bool bNewHasAggroTarge
 
 	Parms.bNewHasAggroTarget = bNewHasAggroTarget;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "SetHasAggroTarget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -279,7 +327,10 @@ void ABP_Melee_Tier3_Actor_Character_C::SetIsCoverActive(bool bNewIsCoverActive)
 
 	Parms.bNewIsCoverActive = bNewIsCoverActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "SetIsCoverActive"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -297,7 +348,10 @@ void ABP_Melee_Tier3_Actor_Character_C::SetIsInSlowRotationRange(bool bNewIsInSl
 
 	Parms.bNewIsInSlowRotationRange = bNewIsInSlowRotationRange;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "SetIsInSlowRotationRange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -315,7 +369,10 @@ void ABP_Melee_Tier3_Actor_Character_C::SetIsUpCover(bool bNewIsUpCover)
 
 	Parms.bNewIsUpCover = bNewIsUpCover;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "SetIsUpCover"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -333,7 +390,10 @@ void ABP_Melee_Tier3_Actor_Character_C::SetMovementAttackStage(EMovementAttackSt
 
 	Parms.MovementAttackStage_0 = MovementAttackStage_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "SetMovementAttackStage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -353,7 +413,10 @@ void ABP_Melee_Tier3_Actor_Character_C::SetRangedAttackTimer(bool SetTimerActive
 	Parms.SetTimerActive = SetTimerActive;
 	Parms.TimeToRangedAttack = TimeToRangedAttack;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "SetRangedAttackTimer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -365,7 +428,10 @@ void ABP_Melee_Tier3_Actor_Character_C::ShowLongAoeAttackEffect()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowLongAoeAttackEffect", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "ShowLongAoeAttackEffect"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -377,7 +443,10 @@ void ABP_Melee_Tier3_Actor_Character_C::UpdateAnimState()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAnimState", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "UpdateAnimState"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -389,7 +458,10 @@ void ABP_Melee_Tier3_Actor_Character_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -407,7 +479,10 @@ void ABP_Melee_Tier3_Actor_Character_C::OnMeshVisibilityUpdated(bool bIsMeshHidd
 
 	Parms.bIsMeshHidden = bIsMeshHidden;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Melee_Tier3_Actor_Character_C", "OnMeshVisibilityUpdated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

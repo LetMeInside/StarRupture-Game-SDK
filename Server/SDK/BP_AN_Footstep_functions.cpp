@@ -31,7 +31,10 @@ void UBP_AN_Footstep_C::GetWaterType(const struct FGameplayTagContainer& Tags, c
 
 	Parms.Tags = std::move(Tags);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "GetWaterType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (WaterSurfaceType != nullptr)
 		*WaterSurfaceType = Parms.WaterSurfaceType;
@@ -53,7 +56,10 @@ void UBP_AN_Footstep_C::ShouldWaveChangeFootsteps(class ABP_PlayerCharacter_C* C
 
 	Parms.Character = Character;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "ShouldWaveChangeFootsteps"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -77,7 +83,10 @@ void UBP_AN_Footstep_C::ShouldProcessAnimNotify(class ABP_PlayerCharacter_C* InP
 	Parms.InPlayerChar = InPlayerChar;
 	Parms.InAnimation = InAnimation;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "ShouldProcessAnimNotify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (bShouldProcess != nullptr)
 		*bShouldProcess = Parms.bShouldProcess;
@@ -99,7 +108,10 @@ void UBP_AN_Footstep_C::IsLocallyFPPControlled(class ABP_PlayerCharacter_C* InPl
 
 	Parms.InPlayerCharacter = InPlayerCharacter;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "IsLocallyFPPControlled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (bIsLocallyFPPControlled != nullptr)
 		*bIsLocallyFPPControlled = Parms.bIsLocallyFPPControlled;
@@ -125,7 +137,10 @@ bool UBP_AN_Footstep_C::Received_Notify(class USkeletalMeshComponent* MeshComp, 
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AN_Footstep_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

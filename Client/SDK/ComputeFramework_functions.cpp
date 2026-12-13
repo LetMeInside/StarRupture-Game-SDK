@@ -34,12 +34,15 @@ void UComputeGraphComponent::CreateDataProviders(int32 InBindingIndex, class UOb
 	Parms.InBindingIndex = InBindingIndex;
 	Parms.InBindingObject = InBindingObject;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "CreateDataProviders"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -53,12 +56,15 @@ void UComputeGraphComponent::DestroyDataProviders()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComputeGraphComponent", "DestroyDataProviders");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "DestroyDataProviders"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -72,12 +78,15 @@ void UComputeGraphComponent::QueueExecute()
 	if (Func == nullptr)
 		Func = Class->GetFunction("ComputeGraphComponent", "QueueExecute");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "ComputeGraphComponent", "QueueExecute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

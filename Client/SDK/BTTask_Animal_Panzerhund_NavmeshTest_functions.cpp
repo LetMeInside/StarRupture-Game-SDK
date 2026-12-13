@@ -30,7 +30,10 @@ void UBTTask_Animal_Panzerhund_NavmeshTest_C::ExecuteUbergraph_BTTask_Animal_Pan
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_NavmeshTest_C", "ExecuteUbergraph_BTTask_Animal_Panzerhund_NavmeshTest"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Animal_Panzerhund_NavmeshTest_C::ReceiveExecuteAI(class AAIControll
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Panzerhund_NavmeshTest_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

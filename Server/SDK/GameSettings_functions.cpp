@@ -32,7 +32,10 @@ void UGameSettingHeader::RegisterTab(class FName TabCollection, const class FTex
 	Parms.TabCollection = TabCollection;
 	Parms.TabName = std::move(TabName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingHeader", "RegisterTab"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UGameSettingHeader::SelectTabByID(class FName TabId)
 
 	Parms.TabId = TabId;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingHeader", "SelectTabByID"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ class UWidget* UGameSettingListEntryBase::GetPrimaryGamepadFocusWidget()
 
 	Params::GameSettingListEntryBase_GetPrimaryGamepadFocusWidget Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntryBase", "GetPrimaryGamepadFocusWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -86,7 +95,10 @@ void UGameSettingListEntryBase::SetWidgetStyle(bool bIsFocused)
 
 	Parms.bIsFocused = bIsFocused;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntryBase", "SetWidgetStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -98,13 +110,16 @@ void UGameSettingListEntryBase::SetWidgetStyle(bool bIsFocused)
 void UGameSettingListEntryBase::OnListItemObjectSet(class UObject* ListItemObject)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemObjectSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserObjectListEntry::StaticClass(), GetStaticName(L"OnListItemObjectSet", FnName));
 
 	Params::UserObjectListEntry_OnListItemObjectSet Parms{};
 
 	Parms.ListItemObject = ListItemObject;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -114,9 +129,12 @@ void UGameSettingListEntryBase::OnListItemObjectSet(class UObject* ListItemObjec
 void UGameSettingListEntryBase::BP_OnEntryReleased()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEntryReleased", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -128,13 +146,16 @@ void UGameSettingListEntryBase::BP_OnEntryReleased()
 void UGameSettingListEntryBase::BP_OnItemExpansionChanged(bool bIsExpanded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemExpansionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemExpansionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemExpansionChanged Parms{};
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -146,13 +167,16 @@ void UGameSettingListEntryBase::BP_OnItemExpansionChanged(bool bIsExpanded)
 void UGameSettingListEntryBase::BP_OnItemSelectionChanged(bool bIsSelected)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemSelectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemSelectionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemSelectionChanged Parms{};
 
 	Parms.bIsSelected = bIsSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -164,7 +188,10 @@ void UGameSettingListEntry_Setting::AddSlashToHeader()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AddSlashToHeader", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "AddSlashToHeader"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -176,7 +203,10 @@ void UGameSettingListEntry_Setting::EventPlaySound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EventPlaySound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "EventPlaySound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -194,7 +224,10 @@ void UGameSettingListEntry_Setting::ForceSetText(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "ForceSetText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -206,7 +239,10 @@ void UGameSettingListEntry_Setting::PlayHoverSound()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"PlayHoverSound", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntry_Setting", "PlayHoverSound"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -224,7 +260,10 @@ void UGameSettingListEntrySetting_Action::OnSettingAssigned(const class FText& A
 
 	Parms.ActionText = std::move(ActionText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Action", "OnSettingAssigned"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -244,7 +283,10 @@ void UGameSettingListEntrySetting_Discrete::SetUpButtonText(class UCommonButtonB
 	Parms.Button = Button;
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Discrete", "SetUpButtonText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -262,7 +304,10 @@ void UGameSettingListEntrySetting_Navigation::OnSettingAssigned(const class FTex
 
 	Parms.ActionText = std::move(ActionText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Navigation", "OnSettingAssigned"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -276,12 +321,15 @@ void UGameSettingListEntrySetting_Scalar::HandleSliderCaptureEnded()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingListEntrySetting_Scalar", "HandleSliderCaptureEnded");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "HandleSliderCaptureEnded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -301,12 +349,15 @@ void UGameSettingListEntrySetting_Scalar::HandleSliderValueChanged(float Value)
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "HandleSliderValueChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -324,7 +375,10 @@ void UGameSettingListEntrySetting_Scalar::OnDefaultValueChanged(float DefaultVal
 
 	Parms.DefaultValue = DefaultValue;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "OnDefaultValueChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -342,7 +396,10 @@ void UGameSettingListEntrySetting_Scalar::OnValueChanged(float Value)
 
 	Parms.Value = Value;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingListEntrySetting_Scalar", "OnValueChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -356,12 +413,15 @@ void UGameSettingPressAnyKey::InputCanceled()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingPressAnyKey", "InputCanceled");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputCanceled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -375,12 +435,15 @@ void UGameSettingPressAnyKey::InputConfirm()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingPressAnyKey", "InputConfirm");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputConfirm"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -394,12 +457,15 @@ void UGameSettingPressAnyKey::InputDefault()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingPressAnyKey", "InputDefault");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "InputDefault"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -411,7 +477,10 @@ void UGameSettingPressAnyKey::SetNormalText()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNormalText", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "SetNormalText"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -429,7 +498,10 @@ void UGameSettingPressAnyKey::SetWarningText(const class FText& InWarning)
 
 	Parms.InWarning = std::move(InWarning);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingPressAnyKey", "SetWarningText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -447,12 +519,15 @@ ESlateVisibility UGameSetting::GetDisplayNameVisibility()
 
 	Params::GameSetting_GetDisplayNameVisibility Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDisplayNameVisibility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -472,12 +547,15 @@ class FText UGameSetting::GetDescriptionRichText() const
 
 	Params::GameSetting_GetDescriptionRichText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDescriptionRichText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -497,12 +575,15 @@ class FName UGameSetting::GetDevName() const
 
 	Params::GameSetting_GetDevName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDevName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -522,12 +603,15 @@ class FText UGameSetting::GetDisplayName() const
 
 	Params::GameSetting_GetDisplayName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -547,12 +631,15 @@ class FText UGameSetting::GetDynamicDetails() const
 
 	Params::GameSetting_GetDynamicDetails Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetDynamicDetails"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -572,12 +659,15 @@ const struct FGameplayTagContainer UGameSetting::GetTags() const
 
 	Params::GameSetting_GetTags Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -597,12 +687,15 @@ class FText UGameSetting::GetWarningRichText() const
 
 	Params::GameSetting_GetWarningRichText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSetting", "GetWarningRichText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -622,12 +715,15 @@ int32 UGameSettingValueDiscrete::GetDiscreteOptionDefaultIndex() const
 
 	Params::GameSettingValueDiscrete_GetDiscreteOptionDefaultIndex Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptionDefaultIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -647,12 +743,15 @@ int32 UGameSettingValueDiscrete::GetDiscreteOptionIndex() const
 
 	Params::GameSettingValueDiscrete_GetDiscreteOptionIndex Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptionIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -672,12 +771,15 @@ TArray<class FText> UGameSettingValueDiscrete::GetDiscreteOptions() const
 
 	Params::GameSettingValueDiscrete_GetDiscreteOptions Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingValueDiscrete", "GetDiscreteOptions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -697,7 +799,10 @@ void UGameSettingDetailExtension::OnSettingAssigned(class UGameSetting* InSettin
 
 	Parms.InSetting = InSetting;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingDetailExtension", "OnSettingAssigned"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -715,7 +820,10 @@ void UGameSettingDetailExtension::OnSettingValueChanged(class UGameSetting* InSe
 
 	Parms.InSetting = InSetting;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingDetailExtension", "OnSettingValueChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -729,12 +837,15 @@ void UGameSettingScreen::ApplyChanges()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingScreen", "ApplyChanges");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "ApplyChanges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -752,12 +863,15 @@ bool UGameSettingScreen::AttemptToPopNavigation()
 
 	Params::GameSettingScreen_AttemptToPopNavigation Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "AttemptToPopNavigation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -773,12 +887,15 @@ void UGameSettingScreen::CancelChanges()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameSettingScreen", "CancelChanges");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "CancelChanges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -800,12 +917,15 @@ class UGameSettingCollection* UGameSettingScreen::GetSettingCollection(class FNa
 
 	Parms.SettingDevName = SettingDevName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "GetSettingCollection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (HasAnySettings != nullptr)
 		*HasAnySettings = Parms.HasAnySettings;
@@ -830,12 +950,15 @@ void UGameSettingScreen::NavigateToSetting(class FName SettingDevName)
 
 	Parms.SettingDevName = SettingDevName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "NavigateToSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -855,12 +978,15 @@ void UGameSettingScreen::NavigateToSettings(const TArray<class FName>& SettingDe
 
 	Parms.SettingDevNames = std::move(SettingDevNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "NavigateToSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -880,12 +1006,15 @@ void UGameSettingScreen::OnSelectedTabEvent(class FName TabId)
 
 	Parms.TabId = TabId;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "OnSelectedTabEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -903,12 +1032,15 @@ void UGameSettingScreen::OnSettingsDirtyStateChanged(bool bSettingsDirty)
 
 	Parms.bSettingsDirty = bSettingsDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "OnSettingsDirtyStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -926,12 +1058,15 @@ bool UGameSettingScreen::HaveSettingsBeenChanged() const
 
 	Params::GameSettingScreen_HaveSettingsBeenChanged Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingScreen", "HaveSettingsBeenChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -947,19 +1082,22 @@ bool UGameSettingScreen::HaveSettingsBeenChanged() const
 bool IGameSettingActionInterface::ExecuteActionForSetting(const struct FGameplayTag& ActionTag, class UGameSetting* InSetting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"ExecuteActionForSetting", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"ExecuteActionForSetting", FnName));
 
 	Params::GameSettingActionInterface_ExecuteActionForSetting Parms{};
 
 	Parms.ActionTag = std::move(ActionTag);
 	Parms.InSetting = InSetting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingActionInterface", "ExecuteActionForSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -979,7 +1117,10 @@ void UGameSettingRotator::BP_OnDefaultOptionSpecified(int32 DefaultOptionIndex)
 
 	Parms.DefaultOptionIndex = DefaultOptionIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "BP_OnDefaultOptionSpecified"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -997,7 +1138,10 @@ void UGameSettingRotator::Init(int32 Num)
 
 	Parms.Num = Num;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "Init"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1015,7 +1159,10 @@ void UGameSettingRotator::SetSelectedColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GameSettingRotator", "SetSelectedColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1036,12 +1183,15 @@ class UGameResponsivePanelSlot* UGameResponsivePanel::AddChildToGameResponsivePa
 
 	Parms.Content = Content;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameResponsivePanel", "AddChildToGameResponsivePanel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

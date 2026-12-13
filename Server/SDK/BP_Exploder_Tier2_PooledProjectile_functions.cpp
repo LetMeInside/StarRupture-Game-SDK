@@ -30,7 +30,10 @@ void ABP_Exploder_Tier2_PooledProjectile_C::ExecuteUbergraph_BP_Exploder_Tier2_P
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "ExecuteUbergraph_BP_Exploder_Tier2_PooledProjectile"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Exploder_Tier2_PooledProjectile_C::OnHit(const struct FHitResult& HitRe
 
 	Parms.HitResult = std::move(HitResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnHit"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_Exploder_Tier2_PooledProjectile_C::OnProjectileDestroyd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProjectileDestroyd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnProjectileDestroyd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -78,7 +87,10 @@ void ABP_Exploder_Tier2_PooledProjectile_C::OnProjectileShot(const struct FCrAiP
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "OnProjectileShot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -94,7 +106,10 @@ bool ABP_Exploder_Tier2_PooledProjectile_C::CanReturnToPoolAfterHit() const
 
 	Params::BP_Exploder_Tier2_PooledProjectile_C_CanReturnToPoolAfterHit Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier2_PooledProjectile_C", "CanReturnToPoolAfterHit"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

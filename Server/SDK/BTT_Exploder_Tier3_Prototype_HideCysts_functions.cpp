@@ -32,7 +32,10 @@ void UBTT_Exploder_Tier3_Prototype_HideCysts_C::ReceiveExecuteAI(class AAIContro
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_HideCysts_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTT_Exploder_Tier3_Prototype_HideCysts_C::ExecuteUbergraph_BTT_Exploder_Ti
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTT_Exploder_Tier3_Prototype_HideCysts_C", "ExecuteUbergraph_BTT_Exploder_Tier3_Prototype_HideCysts"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

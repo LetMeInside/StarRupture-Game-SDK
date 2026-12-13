@@ -24,7 +24,10 @@ void ABP_PlacementHelperReplicatedBase_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_PlacementHelperReplicatedBase_C::SetMeshColor(const struct FLinearColor
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_PlacementHelperReplicatedBase_C::ExecuteUbergraph_BP_PlacementHelperRep
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperReplicatedBase_C", "ExecuteUbergraph_BP_PlacementHelperReplicatedBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

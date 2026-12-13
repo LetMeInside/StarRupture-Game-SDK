@@ -21,17 +21,18 @@ SDK_NAMESPACE_START
 
 void IGizmoVec2ParameterSource::BeginModify()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoVec2ParameterSource", "BeginModify");
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "BeginModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -40,17 +41,18 @@ void IGizmoVec2ParameterSource::BeginModify()
 
 void IGizmoVec2ParameterSource::EndModify()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoVec2ParameterSource", "EndModify");
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "EndModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -61,21 +63,22 @@ void IGizmoVec2ParameterSource::EndModify()
 
 void IGizmoVec2ParameterSource::SetParameter(const struct FVector2D& NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoVec2ParameterSource", "SetParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetParameter", FnName));
 
 	Params::GizmoVec2ParameterSource_SetParameter Parms{};
 
 	Parms.NewValue = std::move(NewValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "SetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -86,19 +89,20 @@ void IGizmoVec2ParameterSource::SetParameter(const struct FVector2D& NewValue)
 
 struct FVector2D IGizmoVec2ParameterSource::GetParameter() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoVec2ParameterSource", "GetParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetParameter", FnName));
 
 	Params::GizmoVec2ParameterSource_GetParameter Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "GetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -110,14 +114,17 @@ struct FVector2D IGizmoVec2ParameterSource::GetParameter() const
 void UGizmoBaseVec2ParameterSource::BeginModify()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginModify", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoVec2ParameterSource::StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "BeginModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -127,14 +134,17 @@ void UGizmoBaseVec2ParameterSource::BeginModify()
 void UGizmoBaseVec2ParameterSource::EndModify()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndModify", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoVec2ParameterSource::StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "EndModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -146,18 +156,21 @@ void UGizmoBaseVec2ParameterSource::EndModify()
 void UGizmoBaseVec2ParameterSource::SetParameter(const struct FVector2D& NewValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetParameter", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoVec2ParameterSource::StaticClass(), GetStaticName(L"SetParameter", FnName));
 
 	Params::GizmoVec2ParameterSource_SetParameter Parms{};
 
 	Parms.NewValue = std::move(NewValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "SetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -169,16 +182,19 @@ void UGizmoBaseVec2ParameterSource::SetParameter(const struct FVector2D& NewValu
 struct FVector2D UGizmoBaseVec2ParameterSource::GetParameter() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetParameter", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoVec2ParameterSource::StaticClass(), GetStaticName(L"GetParameter", FnName));
 
 	Params::GizmoVec2ParameterSource_GetParameter Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoVec2ParameterSource", "GetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -200,12 +216,15 @@ void UGizmoBaseComponent::UpdateHoverState(bool bHoveringIn)
 
 	Parms.bHoveringIn = bHoveringIn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoBaseComponent", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -225,12 +244,15 @@ void UGizmoBaseComponent::UpdateWorldLocalState(bool bWorldIn)
 
 	Parms.bWorldIn = bWorldIn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoBaseComponent", "UpdateWorldLocalState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -239,17 +261,18 @@ void UGizmoBaseComponent::UpdateWorldLocalState(bool bWorldIn)
 
 void IGizmoFloatParameterSource::BeginModify()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoFloatParameterSource", "BeginModify");
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "BeginModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -258,17 +281,18 @@ void IGizmoFloatParameterSource::BeginModify()
 
 void IGizmoFloatParameterSource::EndModify()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoFloatParameterSource", "EndModify");
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "EndModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -279,21 +303,22 @@ void IGizmoFloatParameterSource::EndModify()
 
 void IGizmoFloatParameterSource::SetParameter(float NewValue)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoFloatParameterSource", "SetParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetParameter", FnName));
 
 	Params::GizmoFloatParameterSource_SetParameter Parms{};
 
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "SetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -304,19 +329,20 @@ void IGizmoFloatParameterSource::SetParameter(float NewValue)
 
 float IGizmoFloatParameterSource::GetParameter() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoFloatParameterSource", "GetParameter");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetParameter", FnName));
 
 	Params::GizmoFloatParameterSource_GetParameter Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "GetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -328,14 +354,17 @@ float IGizmoFloatParameterSource::GetParameter() const
 void UGizmoBaseFloatParameterSource::BeginModify()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginModify", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoFloatParameterSource::StaticClass(), GetStaticName(L"BeginModify", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "BeginModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -345,14 +374,17 @@ void UGizmoBaseFloatParameterSource::BeginModify()
 void UGizmoBaseFloatParameterSource::EndModify()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndModify", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoFloatParameterSource::StaticClass(), GetStaticName(L"EndModify", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "EndModify"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -364,18 +396,21 @@ void UGizmoBaseFloatParameterSource::EndModify()
 void UGizmoBaseFloatParameterSource::SetParameter(float NewValue)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetParameter", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoFloatParameterSource::StaticClass(), GetStaticName(L"SetParameter", FnName));
 
 	Params::GizmoFloatParameterSource_SetParameter Parms{};
 
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "SetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -387,16 +422,19 @@ void UGizmoBaseFloatParameterSource::SetParameter(float NewValue)
 float UGizmoBaseFloatParameterSource::GetParameter() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetParameter", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoFloatParameterSource::StaticClass(), GetStaticName(L"GetParameter", FnName));
 
 	Params::GizmoFloatParameterSource_GetParameter Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoFloatParameterSource", "GetParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -409,19 +447,20 @@ float UGizmoBaseFloatParameterSource::GetParameter() const
 
 struct FVector IGizmoAxisSource::GetDirection() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoAxisSource", "GetDirection");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetDirection", FnName));
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -434,19 +473,20 @@ struct FVector IGizmoAxisSource::GetDirection() const
 
 struct FVector IGizmoAxisSource::GetOrigin() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoAxisSource", "GetOrigin");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetOrigin", FnName));
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -460,19 +500,20 @@ struct FVector IGizmoAxisSource::GetOrigin() const
 
 void IGizmoAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVector* TangentYOut) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoAxisSource", "GetTangentVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetTangentVectors", FnName));
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TangentXOut != nullptr)
 		*TangentXOut = std::move(Parms.TangentXOut);
@@ -489,19 +530,20 @@ void IGizmoAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVe
 
 bool IGizmoAxisSource::HasTangentVectors() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoAxisSource", "HasTangentVectors");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"HasTangentVectors", FnName));
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -515,16 +557,19 @@ bool IGizmoAxisSource::HasTangentVectors() const
 struct FVector UGizmoConstantAxisSource::GetDirection() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDirection", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetDirection", FnName));
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -538,16 +583,19 @@ struct FVector UGizmoConstantAxisSource::GetDirection() const
 struct FVector UGizmoConstantAxisSource::GetOrigin() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOrigin", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetOrigin", FnName));
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -562,16 +610,19 @@ struct FVector UGizmoConstantAxisSource::GetOrigin() const
 void UGizmoConstantAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVector* TangentYOut) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetTangentVectors", FnName));
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TangentXOut != nullptr)
 		*TangentXOut = std::move(Parms.TangentXOut);
@@ -589,16 +640,19 @@ void UGizmoConstantAxisSource::GetTangentVectors(struct FVector* TangentXOut, st
 bool UGizmoConstantAxisSource::HasTangentVectors() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"HasTangentVectors", FnName));
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -612,16 +666,19 @@ bool UGizmoConstantAxisSource::HasTangentVectors() const
 struct FVector UGizmoConstantFrameAxisSource::GetDirection() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDirection", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetDirection", FnName));
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -635,16 +692,19 @@ struct FVector UGizmoConstantFrameAxisSource::GetDirection() const
 struct FVector UGizmoConstantFrameAxisSource::GetOrigin() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOrigin", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetOrigin", FnName));
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -659,16 +719,19 @@ struct FVector UGizmoConstantFrameAxisSource::GetOrigin() const
 void UGizmoConstantFrameAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVector* TangentYOut) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetTangentVectors", FnName));
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TangentXOut != nullptr)
 		*TangentXOut = std::move(Parms.TangentXOut);
@@ -686,16 +749,19 @@ void UGizmoConstantFrameAxisSource::GetTangentVectors(struct FVector* TangentXOu
 bool UGizmoConstantFrameAxisSource::HasTangentVectors() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"HasTangentVectors", FnName));
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -709,16 +775,19 @@ bool UGizmoConstantFrameAxisSource::HasTangentVectors() const
 struct FVector UGizmoWorldAxisSource::GetDirection() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDirection", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetDirection", FnName));
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -732,16 +801,19 @@ struct FVector UGizmoWorldAxisSource::GetDirection() const
 struct FVector UGizmoWorldAxisSource::GetOrigin() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOrigin", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetOrigin", FnName));
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -756,16 +828,19 @@ struct FVector UGizmoWorldAxisSource::GetOrigin() const
 void UGizmoWorldAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVector* TangentYOut) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetTangentVectors", FnName));
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TangentXOut != nullptr)
 		*TangentXOut = std::move(Parms.TangentXOut);
@@ -783,16 +858,19 @@ void UGizmoWorldAxisSource::GetTangentVectors(struct FVector* TangentXOut, struc
 bool UGizmoWorldAxisSource::HasTangentVectors() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"HasTangentVectors", FnName));
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -806,16 +884,19 @@ bool UGizmoWorldAxisSource::HasTangentVectors() const
 struct FVector UGizmoComponentAxisSource::GetDirection() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetDirection", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetDirection", FnName));
 
 	Params::GizmoAxisSource_GetDirection Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetDirection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -829,16 +910,19 @@ struct FVector UGizmoComponentAxisSource::GetDirection() const
 struct FVector UGizmoComponentAxisSource::GetOrigin() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetOrigin", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetOrigin", FnName));
 
 	Params::GizmoAxisSource_GetOrigin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetOrigin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -853,16 +937,19 @@ struct FVector UGizmoComponentAxisSource::GetOrigin() const
 void UGizmoComponentAxisSource::GetTangentVectors(struct FVector* TangentXOut, struct FVector* TangentYOut) const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"GetTangentVectors", FnName));
 
 	Params::GizmoAxisSource_GetTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "GetTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (TangentXOut != nullptr)
 		*TangentXOut = std::move(Parms.TangentXOut);
@@ -880,16 +967,19 @@ void UGizmoComponentAxisSource::GetTangentVectors(struct FVector* TangentXOut, s
 bool UGizmoComponentAxisSource::HasTangentVectors() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HasTangentVectors", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoAxisSource::StaticClass(), GetStaticName(L"HasTangentVectors", FnName));
 
 	Params::GizmoAxisSource_HasTangentVectors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoAxisSource", "HasTangentVectors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -902,21 +992,22 @@ bool UGizmoComponentAxisSource::HasTangentVectors() const
 
 void IGizmoClickTarget::UpdateHoverState(bool bHovering)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoClickTarget", "UpdateHoverState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateHoverState", FnName));
 
 	Params::GizmoClickTarget_UpdateHoverState Parms{};
 
 	Parms.bHovering = bHovering;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -927,21 +1018,22 @@ void IGizmoClickTarget::UpdateHoverState(bool bHovering)
 
 void IGizmoClickTarget::UpdateInteractingState(bool bInteracting)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoClickTarget", "UpdateInteractingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateInteractingState", FnName));
 
 	Params::GizmoClickTarget_UpdateInteractingState Parms{};
 
 	Parms.bInteracting = bInteracting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -953,18 +1045,21 @@ void IGizmoClickTarget::UpdateInteractingState(bool bInteracting)
 void UGizmoElementHitTarget::UpdateHoverState(bool bHovering)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHoverState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickTarget::StaticClass(), GetStaticName(L"UpdateHoverState", FnName));
 
 	Params::GizmoClickTarget_UpdateHoverState Parms{};
 
 	Parms.bHovering = bHovering;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -976,18 +1071,21 @@ void UGizmoElementHitTarget::UpdateHoverState(bool bHovering)
 void UGizmoElementHitTarget::UpdateInteractingState(bool bInteracting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateInteractingState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickTarget::StaticClass(), GetStaticName(L"UpdateInteractingState", FnName));
 
 	Params::GizmoClickTarget_UpdateInteractingState Parms{};
 
 	Parms.bInteracting = bInteracting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -999,22 +1097,23 @@ void UGizmoElementHitTarget::UpdateInteractingState(bool bInteracting)
 
 void IGizmoClickMultiTarget::UpdateHittableState(bool bHittable, uint32 InPartIdentifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoClickMultiTarget", "UpdateHittableState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateHittableState", FnName));
 
 	Params::GizmoClickMultiTarget_UpdateHittableState Parms{};
 
 	Parms.bHittable = bHittable;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHittableState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1026,22 +1125,23 @@ void IGizmoClickMultiTarget::UpdateHittableState(bool bHittable, uint32 InPartId
 
 void IGizmoClickMultiTarget::UpdateHoverState(bool bHovering, uint32 InPartIdentifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoClickMultiTarget", "UpdateHoverState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateHoverState", FnName));
 
 	Params::GizmoClickMultiTarget_UpdateHoverState Parms{};
 
 	Parms.bHovering = bHovering;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1053,22 +1153,23 @@ void IGizmoClickMultiTarget::UpdateHoverState(bool bHovering, uint32 InPartIdent
 
 void IGizmoClickMultiTarget::UpdateInteractingState(bool bInteracting, uint32 InPartIdentifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoClickMultiTarget", "UpdateInteractingState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateInteractingState", FnName));
 
 	Params::GizmoClickMultiTarget_UpdateInteractingState Parms{};
 
 	Parms.bInteracting = bInteracting;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateInteractingState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1081,19 +1182,22 @@ void IGizmoClickMultiTarget::UpdateInteractingState(bool bInteracting, uint32 In
 void UGizmoElementHitMultiTarget::UpdateHittableState(bool bHittable, uint32 InPartIdentifier)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHittableState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickMultiTarget::StaticClass(), GetStaticName(L"UpdateHittableState", FnName));
 
 	Params::GizmoClickMultiTarget_UpdateHittableState Parms{};
 
 	Parms.bHittable = bHittable;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHittableState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1106,19 +1210,22 @@ void UGizmoElementHitMultiTarget::UpdateHittableState(bool bHittable, uint32 InP
 void UGizmoElementHitMultiTarget::UpdateHoverState(bool bHovering, uint32 InPartIdentifier)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHoverState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickMultiTarget::StaticClass(), GetStaticName(L"UpdateHoverState", FnName));
 
 	Params::GizmoClickMultiTarget_UpdateHoverState Parms{};
 
 	Parms.bHovering = bHovering;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1131,19 +1238,22 @@ void UGizmoElementHitMultiTarget::UpdateHoverState(bool bHovering, uint32 InPart
 void UGizmoElementHitMultiTarget::UpdateInteractingState(bool bInteracting, uint32 InPartIdentifier)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateInteractingState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickMultiTarget::StaticClass(), GetStaticName(L"UpdateInteractingState", FnName));
 
 	Params::GizmoClickMultiTarget_UpdateInteractingState Parms{};
 
 	Parms.bInteracting = bInteracting;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickMultiTarget", "UpdateInteractingState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1154,21 +1264,22 @@ void UGizmoElementHitMultiTarget::UpdateInteractingState(bool bInteracting, uint
 
 void IGizmoTransformSource::SetTransform(const struct FTransform& NewTransform)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoTransformSource", "SetTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetTransform", FnName));
 
 	Params::GizmoTransformSource_SetTransform Parms{};
 
 	Parms.NewTransform = std::move(NewTransform);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "SetTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1179,19 +1290,20 @@ void IGizmoTransformSource::SetTransform(const struct FTransform& NewTransform)
 
 struct FTransform IGizmoTransformSource::GetTransform() const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoTransformSource", "GetTransform");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetTransform", FnName));
 
 	Params::GizmoTransformSource_GetTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "GetTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1205,22 +1317,23 @@ struct FTransform IGizmoTransformSource::GetTransform() const
 
 void IGizmoRenderMultiTarget::UpdateVisibilityState(bool bVisible, uint32 InPartIdentifier)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoRenderMultiTarget", "UpdateVisibilityState");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"UpdateVisibilityState", FnName));
 
 	Params::GizmoRenderMultiTarget_UpdateVisibilityState Parms{};
 
 	Parms.bVisible = bVisible;
 	Parms.InPartIdentifier = InPartIdentifier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoRenderMultiTarget", "UpdateVisibilityState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1229,17 +1342,18 @@ void IGizmoRenderMultiTarget::UpdateVisibilityState(bool bVisible, uint32 InPart
 
 void IGizmoStateTarget::BeginUpdate()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoStateTarget", "BeginUpdate");
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1248,17 +1362,18 @@ void IGizmoStateTarget::BeginUpdate()
 
 void IGizmoStateTarget::EndUpdate()
 {
-	static class UFunction* Func = nullptr;
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("GizmoStateTarget", "EndUpdate");
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+		AsUObject()->ProcessEvent(Func, nullptr);
 
-	AsUObject()->ProcessEvent(Func, nullptr);
-
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1270,18 +1385,21 @@ void IGizmoStateTarget::EndUpdate()
 void UGizmoLambdaHitTarget::UpdateHoverState(bool bHovering)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHoverState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickTarget::StaticClass(), GetStaticName(L"UpdateHoverState", FnName));
 
 	Params::GizmoClickTarget_UpdateHoverState Parms{};
 
 	Parms.bHovering = bHovering;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1293,18 +1411,21 @@ void UGizmoLambdaHitTarget::UpdateHoverState(bool bHovering)
 void UGizmoLambdaHitTarget::UpdateInteractingState(bool bInteracting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateInteractingState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickTarget::StaticClass(), GetStaticName(L"UpdateInteractingState", FnName));
 
 	Params::GizmoClickTarget_UpdateInteractingState Parms{};
 
 	Parms.bInteracting = bInteracting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1316,18 +1437,21 @@ void UGizmoLambdaHitTarget::UpdateInteractingState(bool bInteracting)
 void UGizmoComponentHitTarget::UpdateHoverState(bool bHovering)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateHoverState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickTarget::StaticClass(), GetStaticName(L"UpdateHoverState", FnName));
 
 	Params::GizmoClickTarget_UpdateHoverState Parms{};
 
 	Parms.bHovering = bHovering;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateHoverState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1339,18 +1463,21 @@ void UGizmoComponentHitTarget::UpdateHoverState(bool bHovering)
 void UGizmoComponentHitTarget::UpdateInteractingState(bool bInteracting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateInteractingState", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoClickTarget::StaticClass(), GetStaticName(L"UpdateInteractingState", FnName));
 
 	Params::GizmoClickTarget_UpdateInteractingState Parms{};
 
 	Parms.bInteracting = bInteracting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoClickTarget", "UpdateInteractingState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1360,14 +1487,17 @@ void UGizmoComponentHitTarget::UpdateInteractingState(bool bInteracting)
 void UGizmoNilStateTarget::BeginUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1377,14 +1507,17 @@ void UGizmoNilStateTarget::BeginUpdate()
 void UGizmoNilStateTarget::EndUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1394,14 +1527,17 @@ void UGizmoNilStateTarget::EndUpdate()
 void UGizmoLambdaStateTarget::BeginUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1411,14 +1547,17 @@ void UGizmoLambdaStateTarget::BeginUpdate()
 void UGizmoLambdaStateTarget::EndUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1428,14 +1567,17 @@ void UGizmoLambdaStateTarget::EndUpdate()
 void UGizmoObjectModifyStateTarget::BeginUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1445,14 +1587,17 @@ void UGizmoObjectModifyStateTarget::BeginUpdate()
 void UGizmoObjectModifyStateTarget::EndUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1462,14 +1607,17 @@ void UGizmoObjectModifyStateTarget::EndUpdate()
 void UGizmoTransformChangeStateTarget::BeginUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BeginUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"BeginUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "BeginUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1479,14 +1627,17 @@ void UGizmoTransformChangeStateTarget::BeginUpdate()
 void UGizmoTransformChangeStateTarget::EndUpdate()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EndUpdate", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoStateTarget::StaticClass(), GetStaticName(L"EndUpdate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoStateTarget", "EndUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1498,18 +1649,21 @@ void UGizmoTransformChangeStateTarget::EndUpdate()
 void UGizmoBaseTransformSource::SetTransform(const struct FTransform& NewTransform)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTransform", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoTransformSource::StaticClass(), GetStaticName(L"SetTransform", FnName));
 
 	Params::GizmoTransformSource_SetTransform Parms{};
 
 	Parms.NewTransform = std::move(NewTransform);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "SetTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1521,16 +1675,19 @@ void UGizmoBaseTransformSource::SetTransform(const struct FTransform& NewTransfo
 struct FTransform UGizmoBaseTransformSource::GetTransform() const
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GetTransform", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGizmoTransformSource::StaticClass(), GetStaticName(L"GetTransform", FnName));
 
 	Params::GizmoTransformSource_GetTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GizmoTransformSource", "GetTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

@@ -36,12 +36,15 @@ void UAutomationTestsViaRestBPLibrary::SendAutomationHTTPPostRequestStringsMap(c
 	Parms.JsonData = std::move(JsonData);
 	Parms.TargetServer = TargetServer;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AutomationTestsViaRestBPLibrary", "SendAutomationHTTPPostRequestStringsMap"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

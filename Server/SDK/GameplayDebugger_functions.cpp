@@ -32,12 +32,15 @@ void AGameplayDebuggerCategoryReplicator::ClientDataPackPacket(const struct FGam
 
 	Parms.Params_0 = std::move(Params_0);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ClientDataPackPacket"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -51,12 +54,15 @@ void AGameplayDebuggerCategoryReplicator::OnRep_ReplicatedData()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayDebuggerCategoryReplicator", "OnRep_ReplicatedData");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "OnRep_ReplicatedData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -70,12 +76,15 @@ void AGameplayDebuggerCategoryReplicator::ServerResetViewPoint()
 	if (Func == nullptr)
 		Func = Class->GetFunction("GameplayDebuggerCategoryReplicator", "ServerResetViewPoint");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerResetViewPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -97,12 +106,15 @@ void AGameplayDebuggerCategoryReplicator::ServerSendCategoryInputEvent(int32 Cat
 	Parms.CategoryId = CategoryId;
 	Parms.HandlerId = HandlerId;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerSendCategoryInputEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -124,12 +136,15 @@ void AGameplayDebuggerCategoryReplicator::ServerSendExtensionInputEvent(int32 Ex
 	Parms.ExtensionId = ExtensionId;
 	Parms.HandlerId = HandlerId;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerSendExtensionInputEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -151,12 +166,15 @@ void AGameplayDebuggerCategoryReplicator::ServerSetCategoryEnabled(int32 Categor
 	Parms.CategoryId = CategoryId;
 	Parms.bEnable = bEnable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerSetCategoryEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -178,12 +196,15 @@ void AGameplayDebuggerCategoryReplicator::ServerSetDebugActor(class AActor* Acto
 	Parms.Actor = Actor;
 	Parms.bSelectInEditor = bSelectInEditor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerSetDebugActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -203,12 +224,15 @@ void AGameplayDebuggerCategoryReplicator::ServerSetEnabled(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerSetEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -230,12 +254,15 @@ void AGameplayDebuggerCategoryReplicator::ServerSetViewPoint(const struct FVecto
 	Parms.InViewLocation = std::move(InViewLocation);
 	Parms.InViewDirection = std::move(InViewDirection);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameplayDebuggerCategoryReplicator", "ServerSetViewPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

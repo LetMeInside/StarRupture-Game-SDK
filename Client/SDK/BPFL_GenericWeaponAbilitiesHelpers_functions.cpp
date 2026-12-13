@@ -37,7 +37,10 @@ void UBPFL_GenericWeaponAbilitiesHelpers_C::CreateTraceDataBasedOnConfig(const s
 	Parms.InAbilitySystemComponent = InAbilitySystemComponent;
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BPFL_GenericWeaponAbilitiesHelpers_C", "CreateTraceDataBasedOnConfig"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	if (OutTraceData != nullptr)
 		*OutTraceData = std::move(Parms.OutTraceData);
@@ -67,7 +70,10 @@ void UBPFL_GenericWeaponAbilitiesHelpers_C::CreateTraceDataBasedOnConfigForPierc
 	Parms.OriginalHitResults = std::move(OriginalHitResults);
 	Parms.__WorldContext = __WorldContext;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BPFL_GenericWeaponAbilitiesHelpers_C", "CreateTraceDataBasedOnConfigForPiercing"))
+	{
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
+	}
 
 	OriginalHitResults = std::move(Parms.OriginalHitResults);
 

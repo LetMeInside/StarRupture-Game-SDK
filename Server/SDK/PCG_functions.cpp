@@ -30,12 +30,15 @@ class UPCGMetadata* UPCGData::MutableMetadata()
 
 	Params::PCGData_MutableMetadata Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGData", "MutableMetadata"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -55,12 +58,15 @@ const class UPCGMetadata* UPCGData::ConstMetadata() const
 
 	Params::PCGData_ConstMetadata Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGData", "ConstMetadata"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -83,12 +89,15 @@ int32 UPCGSettings::BP_GetTypeUnionOfIncidentEdges(const class FName& PinLabel) 
 
 	Parms.PinLabel = PinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSettings", "BP_GetTypeUnionOfIncidentEdges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -108,12 +117,15 @@ bool UPCGSettings::UseSeed() const
 
 	Params::PCGSettings_UseSeed Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSettings", "UseSeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -134,12 +146,15 @@ bool UPCGAssetExporter::BP_ExportToAsset(class UPCGDataAsset* Asset)
 
 	Parms.Asset = Asset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporter", "BP_ExportToAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -157,12 +172,15 @@ TSubclassOf<class UPCGDataAsset> UPCGAssetExporter::BP_GetAssetType() const
 
 	Params::PCGAssetExporter_BP_GetAssetType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporter", "BP_GetAssetType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -187,12 +205,15 @@ class UPackage* UPCGAssetExporterUtils::CreateAsset(class UPCGAssetExporter* Exp
 	Parms.Exporter = Exporter;
 	Parms.Parameters = std::move(Parameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporterUtils", "CreateAsset"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -216,12 +237,15 @@ void UPCGAssetExporterUtils::UpdateAssets(const TArray<struct FAssetData>& PCGAs
 	Parms.PCGAssets = std::move(PCGAssets);
 	Parms.Parameters = std::move(Parameters);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAssetExporterUtils", "UpdateAssets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -244,12 +268,15 @@ struct FPCGAttributePropertyInputSelector UPCGAttributePropertySelectorBlueprint
 	Parms.Selector = std::move(Selector);
 	Parms.InData = InData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "CopyAndFixLast"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -276,12 +303,15 @@ struct FPCGAttributePropertyOutputSelector UPCGAttributePropertySelectorBlueprin
 	Parms.InputSelector = std::move(InputSelector);
 	Parms.InOptionalData = InOptionalData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "CopyAndFixSource"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -304,12 +334,15 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetAttributeName(cons
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetAttributeName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -332,12 +365,15 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetDomainName(const s
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetDomainName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -360,12 +396,15 @@ const TArray<class FString> UPCGAttributePropertySelectorBlueprintHelpers::GetEx
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetExtraNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -388,12 +427,15 @@ EPCGExtraProperties UPCGAttributePropertySelectorBlueprintHelpers::GetExtraPrope
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetExtraProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -416,12 +458,15 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetName(const struct 
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -444,12 +489,15 @@ EPCGPointProperties UPCGAttributePropertySelectorBlueprintHelpers::GetPointPrope
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetPointProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -472,12 +520,15 @@ class FName UPCGAttributePropertySelectorBlueprintHelpers::GetPropertyName(const
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetPropertyName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -500,12 +551,15 @@ EPCGAttributePropertySelection UPCGAttributePropertySelectorBlueprintHelpers::Ge
 
 	Parms.Selector = std::move(Selector);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "GetSelection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -532,12 +586,15 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetAttributeName(struct FPCG
 	Parms.InAttributeName = InAttributeName;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetAttributeName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Selector = std::move(Parms.Selector);
 
@@ -566,12 +623,15 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetDomainName(struct FPCGAtt
 	Parms.InDomainName = InDomainName;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetDomainName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Selector = std::move(Parms.Selector);
 
@@ -600,12 +660,15 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetExtraProperty(struct FPCG
 	Parms.InExtraProperty = InExtraProperty;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetExtraProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Selector = std::move(Parms.Selector);
 
@@ -634,12 +697,15 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetPointProperty(struct FPCG
 	Parms.InPointProperty = InPointProperty;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetPointProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Selector = std::move(Parms.Selector);
 
@@ -668,12 +734,15 @@ bool UPCGAttributePropertySelectorBlueprintHelpers::SetPropertyName(struct FPCGA
 	Parms.InPropertyName = InPropertyName;
 	Parms.bResetExtraNames = bResetExtraNames;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGAttributePropertySelectorBlueprintHelpers", "SetPropertyName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Selector = std::move(Parms.Selector);
 
@@ -695,12 +764,15 @@ TArray<class FName> UPCGMetadataSettingsBase::GetOutputDataFromPinOptions() cons
 
 	Params::PCGMetadataSettingsBase_GetOutputDataFromPinOptions Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataSettingsBase", "GetOutputDataFromPinOptions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -720,12 +792,15 @@ class UPCGMetadata* UPCGSpatialData::CreateEmptyMetadata()
 
 	Params::PCGSpatialData_CreateEmptyMetadata Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "CreateEmptyMetadata"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -753,12 +828,15 @@ void UPCGSpatialData::InitializeFromData(const class UPCGSpatialData* InSource, 
 	Parms.bInheritMetadata = bInheritMetadata;
 	Parms.bInheritAttributes = bInheritAttributes;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "InitializeFromData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -778,12 +856,15 @@ void UPCGSpatialData::InitializeFromDataWithParams(const struct FPCGInitializeFr
 
 	Parms.InParams = std::move(InParams);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "InitializeFromDataWithParams"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -801,12 +882,15 @@ struct FBox UPCGSpatialData::GetBounds() const
 
 	Params::PCGSpatialData_GetBounds Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -829,12 +913,15 @@ float UPCGSpatialData::GetDensityAtPosition(const struct FVector& InPosition) co
 
 	Parms.InPosition = std::move(InPosition);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetDensityAtPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -854,12 +941,15 @@ int32 UPCGSpatialData::GetDimension() const
 
 	Params::PCGSpatialData_GetDimension Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetDimension"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -879,12 +969,15 @@ struct FVector UPCGSpatialData::GetNormal() const
 
 	Params::PCGSpatialData_GetNormal Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetNormal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -904,12 +997,15 @@ struct FBox UPCGSpatialData::GetStrictBounds() const
 
 	Params::PCGSpatialData_GetStrictBounds Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "GetStrictBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -929,12 +1025,15 @@ bool UPCGSpatialData::HasNonTrivialTransform() const
 
 	Params::PCGSpatialData_HasNonTrivialTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "HasNonTrivialTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -957,12 +1056,15 @@ class UPCGIntersectionData* UPCGSpatialData::K2_IntersectWith(const class UPCGSp
 
 	Parms.InOther = InOther;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_IntersectWith"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -987,12 +1089,15 @@ class UPCGSpatialData* UPCGSpatialData::K2_ProjectOn(const class UPCGSpatialData
 	Parms.InOther = InOther;
 	Parms.InParams = std::move(InParams);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_ProjectOn"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1022,12 +1127,15 @@ bool UPCGSpatialData::K2_ProjectPoint(const struct FTransform& InTransform, cons
 	Parms.InParams = std::move(InParams);
 	Parms.OutMetadata = OutMetadata;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_ProjectPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -1058,12 +1166,15 @@ bool UPCGSpatialData::K2_SamplePoint(const struct FTransform& Transform, const s
 	Parms.Bounds = std::move(Bounds);
 	Parms.OutMetadata = OutMetadata;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_SamplePoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -1089,12 +1200,15 @@ class UPCGDifferenceData* UPCGSpatialData::K2_Subtract(const class UPCGSpatialDa
 
 	Parms.InOther = InOther;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_Subtract"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1117,12 +1231,15 @@ class UPCGUnionData* UPCGSpatialData::K2_UnionWith(const class UPCGSpatialData* 
 
 	Parms.InOther = InOther;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "K2_UnionWith"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1142,12 +1259,15 @@ const class UPCGPointData* UPCGSpatialData::ToPointData() const
 
 	Params::PCGSpatialData_ToPointData Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "ToPointData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1170,12 +1290,15 @@ const class UPCGPointData* UPCGSpatialData::ToPointDataWithContext(struct FPCGCo
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSpatialData", "ToPointDataWithContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -1201,12 +1324,15 @@ void UPCGBasePointData::BP_SetPointsFrom(const class UPCGBasePointData* InData, 
 	Parms.InData = InData;
 	Parms.InDataIndices = std::move(InDataIndices);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBasePointData", "BP_SetPointsFrom"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1226,12 +1352,15 @@ void UPCGManagedComponent::SetGeneratedComponentFromBP(TSoftObjectPtr<class UAct
 
 	Parms.InGeneratedComponent = InGeneratedComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGManagedComponent", "SetGeneratedComponentFromBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1254,12 +1383,15 @@ float UPCGPolyLineData::GetAlphaAtDistance(int32 SegmentIndex, double Distance) 
 	Parms.SegmentIndex = SegmentIndex;
 	Parms.Distance = Distance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetAlphaAtDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1284,12 +1416,15 @@ double UPCGPolyLineData::GetCurvatureAtDistance(int32 SegmentIndex, double Dista
 	Parms.SegmentIndex = SegmentIndex;
 	Parms.Distance = Distance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetCurvatureAtDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1312,12 +1447,15 @@ double UPCGPolyLineData::GetDistanceAtSegmentStart(int32 SegmentIndex) const
 
 	Parms.SegmentIndex = SegmentIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetDistanceAtSegmentStart"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1340,12 +1478,15 @@ float UPCGPolyLineData::GetInputKeyAtAlpha(float Alpha) const
 
 	Parms.Alpha = Alpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetInputKeyAtAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1370,12 +1511,15 @@ float UPCGPolyLineData::GetInputKeyAtDistance(int32 SegmentIndex, double Distanc
 	Parms.SegmentIndex = SegmentIndex;
 	Parms.Distance = Distance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetInputKeyAtDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1395,12 +1539,15 @@ double UPCGPolyLineData::GetLength() const
 
 	Params::PCGPolyLineData_GetLength Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLength"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1423,12 +1570,15 @@ struct FVector UPCGPolyLineData::GetLocationAtAlpha(float Alpha) const
 
 	Parms.Alpha = Alpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLocationAtAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1455,12 +1605,15 @@ struct FVector UPCGPolyLineData::GetLocationAtDistance(int32 SegmentIndex, doubl
 	Parms.Distance = Distance;
 	Parms.bWorldSpace = bWorldSpace;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetLocationAtDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1480,12 +1633,15 @@ int32 UPCGPolyLineData::GetNumSegments() const
 
 	Params::PCGPolyLineData_GetNumSegments Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetNumSegments"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1508,12 +1664,15 @@ double UPCGPolyLineData::GetSegmentLength(int32 SegmentIndex) const
 
 	Parms.SegmentIndex = SegmentIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetSegmentLength"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1537,12 +1696,15 @@ void UPCGPolyLineData::GetTangentsAtSegmentStart(int32 SegmentIndex, struct FVec
 
 	Parms.SegmentIndex = SegmentIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTangentsAtSegmentStart"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutArriveTangent != nullptr)
 		*OutArriveTangent = std::move(Parms.OutArriveTangent);
@@ -1566,12 +1728,15 @@ struct FTransform UPCGPolyLineData::GetTransform() const
 
 	Params::PCGPolyLineData_GetTransform Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTransform"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1594,12 +1759,15 @@ struct FTransform UPCGPolyLineData::GetTransformAtAlpha(float Alpha) const
 
 	Parms.Alpha = Alpha;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "GetTransformAtAlpha"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1619,12 +1787,15 @@ bool UPCGPolyLineData::IsClosed() const
 
 	Params::PCGPolyLineData_IsClosed Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "IsClosed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1653,12 +1824,15 @@ struct FTransform UPCGPolyLineData::K2_GetTransformAtDistance(int32 SegmentIndex
 	Parms.OutBounds = std::move(OutBounds);
 	Parms.bWorldSpace = bWorldSpace;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "K2_GetTransformAtDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	OutBounds = std::move(Parms.OutBounds);
 
@@ -1685,12 +1859,15 @@ void UPCGPolyLineData::WriteMetadataToPoint(float InputKey, struct FPCGPoint* Ou
 	Parms.InputKey = InputKey;
 	Parms.OutMetadata = OutMetadata;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPolyLineData", "WriteMetadataToPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -1713,12 +1890,15 @@ void UPCGSplineData::Initialize(const class USplineComponent* InSpline)
 
 	Parms.InSpline = InSpline;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1744,12 +1924,15 @@ void UPCGSplineData::K2_Initialize(const TArray<struct FSplinePoint>& InSplinePo
 	Parms.InTransform = std::move(InTransform);
 	Parms.InOptionalEntryKeys = std::move(InOptionalEntryKeys);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "K2_Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1767,12 +1950,15 @@ TArray<int64> UPCGSplineData::GetMetadataEntryKeysForSplinePoints() const
 
 	Params::PCGSplineData_GetMetadataEntryKeysForSplinePoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "GetMetadataEntryKeysForSplinePoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1792,12 +1978,15 @@ TArray<struct FSplinePoint> UPCGSplineData::GetSplinePoints() const
 
 	Params::PCGSplineData_GetSplinePoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSplineData", "GetSplinePoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1819,12 +2008,15 @@ void UPCGBaseTextureData::SetDensityFunctionEquivalent(EPCGTextureDensityFunctio
 
 	Parms.DensityFunction = DensityFunction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBaseTextureData", "SetDensityFunctionEquivalent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1842,12 +2034,15 @@ EPCGTextureDensityFunction UPCGBaseTextureData::GetDensityFunctionEquivalent() c
 
 	Params::PCGBaseTextureData_GetDensityFunctionEquivalent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBaseTextureData", "GetDensityFunctionEquivalent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1875,12 +2070,15 @@ void UPCGRenderTargetData::Initialize(class UTextureRenderTarget2D* InRenderTarg
 	Parms.bInSkipReadbackToCPU = bInSkipReadbackToCPU;
 	Parms.bInTakeOwnershipOfRenderTarget = bInTakeOwnershipOfRenderTarget;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGRenderTargetData", "Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1903,12 +2101,15 @@ bool UPCGGraphParametersHelpers::GetBoolParameter(const class UPCGGraphInterface
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetBoolParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1933,12 +2134,15 @@ uint8 UPCGGraphParametersHelpers::GetByteParameter(const class UPCGGraphInterfac
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetByteParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1963,12 +2167,15 @@ class UClass* UPCGGraphParametersHelpers::GetClassParameter(const class UPCGGrap
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetClassParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1993,12 +2200,15 @@ double UPCGGraphParametersHelpers::GetDoubleParameter(const class UPCGGraphInter
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetDoubleParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2023,12 +2233,15 @@ uint8 UPCGGraphParametersHelpers::GetEnumParameter(const class UPCGGraphInterfac
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetEnumParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2053,12 +2266,15 @@ float UPCGGraphParametersHelpers::GetFloatParameter(const class UPCGGraphInterfa
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetFloatParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2083,12 +2299,15 @@ int32 UPCGGraphParametersHelpers::GetInt32Parameter(const class UPCGGraphInterfa
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetInt32Parameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2113,12 +2332,15 @@ int64 UPCGGraphParametersHelpers::GetInt64Parameter(const class UPCGGraphInterfa
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetInt64Parameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2143,12 +2365,15 @@ class FName UPCGGraphParametersHelpers::GetNameParameter(const class UPCGGraphIn
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetNameParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2173,12 +2398,15 @@ class UObject* UPCGGraphParametersHelpers::GetObjectParameter(const class UPCGGr
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetObjectParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2203,12 +2431,15 @@ struct FQuat UPCGGraphParametersHelpers::GetQuaternionParameter(const class UPCG
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetQuaternionParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2233,12 +2464,15 @@ struct FRotator UPCGGraphParametersHelpers::GetRotatorParameter(const class UPCG
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetRotatorParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2263,12 +2497,15 @@ TSoftClassPtr<class UClass> UPCGGraphParametersHelpers::GetSoftClassParameter(co
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftClassParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2293,12 +2530,15 @@ TSoftObjectPtr<class UObject> UPCGGraphParametersHelpers::GetSoftObjectParameter
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftObjectParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2323,12 +2563,15 @@ struct FSoftObjectPath UPCGGraphParametersHelpers::GetSoftObjectPathParameter(co
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetSoftObjectPathParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2353,12 +2596,15 @@ class FString UPCGGraphParametersHelpers::GetStringParameter(const class UPCGGra
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetStringParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2383,12 +2629,15 @@ struct FTransform UPCGGraphParametersHelpers::GetTransformParameter(const class 
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetTransformParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2413,12 +2662,15 @@ struct FVector2D UPCGGraphParametersHelpers::GetVector2DParameter(const class UP
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVector2DParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2443,12 +2695,15 @@ struct FVector4 UPCGGraphParametersHelpers::GetVector4Parameter(const class UPCG
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVector4Parameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2473,12 +2728,15 @@ struct FVector UPCGGraphParametersHelpers::GetVectorParameter(const class UPCGGr
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "GetVectorParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2503,12 +2761,15 @@ bool UPCGGraphParametersHelpers::IsOverridden(const class UPCGGraphInterface* Gr
 	Parms.GraphInterface = GraphInterface;
 	Parms.Name_0 = Name_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "IsOverridden"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2534,12 +2795,15 @@ void UPCGGraphParametersHelpers::SetBoolParameter(class UPCGGraphInterface* Grap
 	Parms.Name_0 = Name_0;
 	Parms.bValue = bValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetBoolParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2563,12 +2827,15 @@ void UPCGGraphParametersHelpers::SetByteParameter(class UPCGGraphInterface* Grap
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetByteParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2592,12 +2859,15 @@ void UPCGGraphParametersHelpers::SetClassParameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetClassParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2621,12 +2891,15 @@ void UPCGGraphParametersHelpers::SetDoubleParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetDoubleParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2652,12 +2925,15 @@ void UPCGGraphParametersHelpers::SetEnumParameter(class UPCGGraphInterface* Grap
 	Parms.Value = Value;
 	Parms.Enum = Enum;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetEnumParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2681,12 +2957,15 @@ void UPCGGraphParametersHelpers::SetFloatParameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetFloatParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2710,12 +2989,15 @@ void UPCGGraphParametersHelpers::SetInt32Parameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetInt32Parameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2739,12 +3021,15 @@ void UPCGGraphParametersHelpers::SetInt64Parameter(class UPCGGraphInterface* Gra
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetInt64Parameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2768,12 +3053,15 @@ void UPCGGraphParametersHelpers::SetNameParameter(class UPCGGraphInterface* Grap
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetNameParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2797,12 +3085,15 @@ void UPCGGraphParametersHelpers::SetObjectParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetObjectParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2826,12 +3117,15 @@ void UPCGGraphParametersHelpers::SetQuaternionParameter(class UPCGGraphInterface
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetQuaternionParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2855,12 +3149,15 @@ void UPCGGraphParametersHelpers::SetRotatorParameter(class UPCGGraphInterface* G
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetRotatorParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2884,12 +3181,15 @@ void UPCGGraphParametersHelpers::SetSoftClassParameter(class UPCGGraphInterface*
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftClassParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2913,12 +3213,15 @@ void UPCGGraphParametersHelpers::SetSoftObjectParameter(class UPCGGraphInterface
 	Parms.Name_0 = Name_0;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftObjectParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2942,12 +3245,15 @@ void UPCGGraphParametersHelpers::SetSoftObjectPathParameter(class UPCGGraphInter
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetSoftObjectPathParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2971,12 +3277,15 @@ void UPCGGraphParametersHelpers::SetStringParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetStringParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3000,12 +3309,15 @@ void UPCGGraphParametersHelpers::SetTransformParameter(class UPCGGraphInterface*
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetTransformParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3029,12 +3341,15 @@ void UPCGGraphParametersHelpers::SetVector2DParameter(class UPCGGraphInterface* 
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVector2DParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3058,12 +3373,15 @@ void UPCGGraphParametersHelpers::SetVector4Parameter(class UPCGGraphInterface* G
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVector4Parameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3087,12 +3405,15 @@ void UPCGGraphParametersHelpers::SetVectorParameter(class UPCGGraphInterface* Gr
 	Parms.Name_0 = Name_0;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphParametersHelpers", "SetVectorParameter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3106,12 +3427,15 @@ void UPCGFunctionPrototypes::PrototypeWithNoParams()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGFunctionPrototypes", "PrototypeWithNoParams");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGFunctionPrototypes", "PrototypeWithNoParams"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3133,12 +3457,15 @@ void UPCGFunctionPrototypes::PrototypeWithPointAndMetadata(const struct FPCGPoin
 	Parms.Point = std::move(Point);
 	Parms.MetaData = MetaData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGFunctionPrototypes", "PrototypeWithPointAndMetadata"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3166,12 +3493,15 @@ void UPCGOctreeQueries::GetClosestPoint(const class UPCGPointData* InPointData, 
 	Parms.bInDiscardCenter = bInDiscardCenter;
 	Parms.InSearchDistance = InSearchDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetClosestPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutFound != nullptr)
 		*bOutFound = Parms.bOutFound;
@@ -3203,12 +3533,15 @@ void UPCGOctreeQueries::GetClosestPointFromOtherPoint(const class UPCGPointData*
 	Parms.InPointIndex = InPointIndex;
 	Parms.InSearchDistance = InSearchDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetClosestPointFromOtherPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutFound != nullptr)
 		*bOutFound = Parms.bOutFound;
@@ -3240,12 +3573,15 @@ void UPCGOctreeQueries::GetFarthestPoint(const class UPCGPointData* InPointData,
 	Parms.InCenter = std::move(InCenter);
 	Parms.InSearchDistance = InSearchDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetFarthestPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutFound != nullptr)
 		*bOutFound = Parms.bOutFound;
@@ -3277,12 +3613,15 @@ void UPCGOctreeQueries::GetFarthestPointFromOtherPoint(const class UPCGPointData
 	Parms.InPointIndex = InPointIndex;
 	Parms.InSearchDistance = InSearchDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetFarthestPointFromOtherPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (bOutFound != nullptr)
 		*bOutFound = Parms.bOutFound;
@@ -3311,12 +3650,15 @@ TArray<struct FPCGPoint> UPCGOctreeQueries::GetPointsInsideBounds(const class UP
 	Parms.InPointData = InPointData;
 	Parms.InBounds = std::move(InBounds);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetPointsInsideBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3343,12 +3685,15 @@ TArray<struct FPCGPoint> UPCGOctreeQueries::GetPointsInsideSphere(const class UP
 	Parms.InCenter = std::move(InCenter);
 	Parms.InRadius = InRadius;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGOctreeQueries", "GetPointsInsideSphere"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3364,12 +3709,15 @@ void UPCGProceduralISMComponent::ClearInstances()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGProceduralISMComponent", "ClearInstances");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "ClearInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3387,12 +3735,15 @@ void UPCGProceduralISMComponent::GetBounds(struct FBox* OutWorldBounds)
 
 	Params::PCGProceduralISMComponent_GetBounds Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutWorldBounds != nullptr)
 		*OutWorldBounds = std::move(Parms.OutWorldBounds);
@@ -3415,12 +3766,15 @@ void UPCGProceduralISMComponent::SetBounds(const struct FBox& InWorldBounds)
 
 	Parms.InWorldBounds = std::move(InWorldBounds);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3442,12 +3796,15 @@ void UPCGProceduralISMComponent::SetCullDistances(int32 InStartCullDistance, int
 	Parms.InStartCullDistance = InStartCullDistance;
 	Parms.InEndCullDistance = InEndCullDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetCullDistances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3467,12 +3824,15 @@ void UPCGProceduralISMComponent::SetLocalBounds(const struct FBox& InWorldBounds
 
 	Parms.InWorldBounds = std::move(InWorldBounds);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetLocalBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3492,12 +3852,15 @@ void UPCGProceduralISMComponent::SetMinDrawDistance(int32 InMinDrawDistance)
 
 	Parms.InMinDrawDistance = InMinDrawDistance;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetMinDrawDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3517,12 +3880,15 @@ void UPCGProceduralISMComponent::SetNumCustomDataFloats(int32 InNumCustomDataFlo
 
 	Parms.InNumCustomDataFloats = InNumCustomDataFloats;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetNumCustomDataFloats"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3542,12 +3908,15 @@ void UPCGProceduralISMComponent::SetNumInstances(int32 InNumInstances)
 
 	Parms.InNumInstances = InNumInstances;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "SetNumInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3566,12 +3935,15 @@ void UPCGProceduralISMComponent::GetCullDistances(int32* OutStartCullDistance, i
 
 	Params::PCGProceduralISMComponent_GetCullDistances Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetCullDistances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutStartCullDistance != nullptr)
 		*OutStartCullDistance = Parms.OutStartCullDistance;
@@ -3595,12 +3967,15 @@ void UPCGProceduralISMComponent::GetMinDrawDistance(int32* OutMinDrawDistance) c
 
 	Params::PCGProceduralISMComponent_GetMinDrawDistance Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetMinDrawDistance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutMinDrawDistance != nullptr)
 		*OutMinDrawDistance = Parms.OutMinDrawDistance;
@@ -3621,12 +3996,15 @@ int32 UPCGProceduralISMComponent::GetNumCustomDataFloats() const
 
 	Params::PCGProceduralISMComponent_GetNumCustomDataFloats Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetNumCustomDataFloats"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3646,12 +4024,15 @@ int32 UPCGProceduralISMComponent::GetNumInstances() const
 
 	Params::PCGProceduralISMComponent_GetNumInstances Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGProceduralISMComponent", "GetNumInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3673,12 +4054,15 @@ void UPCGDifferenceData::Initialize(const class UPCGSpatialData* InData)
 
 	Parms.InData = InData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3698,12 +4082,15 @@ void UPCGDifferenceData::K2_AddDifference(const class UPCGSpatialData* InDiffere
 
 	Parms.InDifference = InDifference;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "K2_AddDifference"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3723,12 +4110,15 @@ void UPCGDifferenceData::SetDensityFunction(EPCGDifferenceDensityFunction InDens
 
 	Parms.InDensityFunction = InDensityFunction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDifferenceData", "SetDensityFunction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3750,12 +4140,15 @@ void UPCGIntersectionData::Initialize(const class UPCGSpatialData* InA, const cl
 	Parms.InA = InA;
 	Parms.InB = InB;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGIntersectionData", "Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3775,12 +4168,15 @@ void UPCGPointData::SetPoints(const TArray<struct FPCGPoint>& InPoints)
 
 	Parms.InPoints = std::move(InPoints);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "SetPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3798,12 +4194,15 @@ int32 UPCGPointData::GetNumPoints() const
 
 	Params::PCGPointData_GetNumPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetNumPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3826,12 +4225,15 @@ struct FPCGPoint UPCGPointData::GetPoint(int32 Index_0) const
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3851,12 +4253,15 @@ const TArray<struct FPCGPoint> UPCGPointData::GetPoints() const
 
 	Params::PCGPointData_GetPoints Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3876,12 +4281,15 @@ TArray<struct FPCGPoint> UPCGPointData::GetPointsCopy() const
 
 	Params::PCGPointData_GetPointsCopy Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "GetPointsCopy"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3901,12 +4309,15 @@ bool UPCGPointData::IsEmpty() const
 
 	Params::PCGPointData_IsEmpty Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointData", "IsEmpty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3928,12 +4339,15 @@ void UPCGDeterminismTestBlueprintBase::ExecuteTest(const class UPCGNode* InPCGNo
 	Parms.InPCGNode = InPCGNode;
 	Parms.InOutTestResult = std::move(InOutTestResult);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDeterminismTestBlueprintBase", "ExecuteTest"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InOutTestResult = std::move(Parms.InOutTestResult);
 }
@@ -3955,12 +4369,15 @@ void UPCGUnionData::AddData(const class UPCGSpatialData* InData)
 
 	Parms.InData = InData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGUnionData", "AddData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3982,12 +4399,15 @@ void UPCGUnionData::Initialize(const class UPCGSpatialData* InA, const class UPC
 	Parms.InA = InA;
 	Parms.InB = InB;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGUnionData", "Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4005,7 +4425,10 @@ void UPCGBlueprintElement::ApplyPreconfiguredSettings(const struct FPCGPreConfig
 
 	Parms.InPreconfigureInfo = std::move(InPreconfigureInfo);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "ApplyPreconfiguredSettings"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4024,7 +4447,10 @@ void UPCGBlueprintElement::Execute(const struct FPCGDataCollection& Input, struc
 
 	Parms.Input = std::move(Input);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "Execute"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Output != nullptr)
 		*Output = std::move(Parms.Output);
@@ -4048,12 +4474,15 @@ void UPCGBlueprintElement::ExecuteWithContext(struct FPCGContext& InContext, con
 	Parms.InContext = std::move(InContext);
 	Parms.Input = std::move(Input);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "ExecuteWithContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4076,12 +4505,15 @@ TSet<class FName> UPCGBlueprintElement::CustomInputLabels() const
 
 	Params::PCGBlueprintElement_CustomInputLabels Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "CustomInputLabels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4101,12 +4533,15 @@ TSet<class FName> UPCGBlueprintElement::CustomOutputLabels() const
 
 	Params::PCGBlueprintElement_CustomOutputLabels Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "CustomOutputLabels"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4129,12 +4564,15 @@ int32 UPCGBlueprintElement::DynamicPinTypesOverride(const class UPCGSettings* In
 	Parms.InSettings = InSettings;
 	Parms.InPin = InPin;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "DynamicPinTypesOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4154,12 +4592,15 @@ struct FPCGContext UPCGBlueprintElement::GetContext() const
 
 	Params::PCGBlueprintElement_GetContext Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetContext"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4183,12 +4624,15 @@ bool UPCGBlueprintElement::GetInputPinByLabel(class FName InPinLabel, struct FPC
 
 	Parms.InPinLabel = InPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetInputPinByLabel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFoundPin != nullptr)
 		*OutFoundPin = std::move(Parms.OutFoundPin);
@@ -4211,12 +4655,15 @@ TArray<struct FPCGPinProperties> UPCGBlueprintElement::GetInputPins() const
 
 	Params::PCGBlueprintElement_GetInputPins Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetInputPins"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4240,12 +4687,15 @@ bool UPCGBlueprintElement::GetOutputPinByLabel(class FName InPinLabel, struct FP
 
 	Parms.InPinLabel = InPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetOutputPinByLabel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutFoundPin != nullptr)
 		*OutFoundPin = std::move(Parms.OutFoundPin);
@@ -4268,12 +4718,15 @@ TArray<struct FPCGPinProperties> UPCGBlueprintElement::GetOutputPins() const
 
 	Params::PCGBlueprintElement_GetOutputPins Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetOutputPins"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4296,12 +4749,15 @@ struct FRandomStream UPCGBlueprintElement::GetRandomStream(struct FPCGContext& I
 
 	Parms.InContext = std::move(InContext);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetRandomStream"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4326,12 +4782,15 @@ int32 UPCGBlueprintElement::GetSeed(struct FPCGContext& InContext) const
 
 	Parms.InContext = std::move(InContext);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "GetSeed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4351,12 +4810,15 @@ bool UPCGBlueprintElement::IsCacheableOverride() const
 
 	Params::PCGBlueprintElement_IsCacheableOverride Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IsCacheableOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4387,12 +4849,15 @@ void UPCGBlueprintElement::IterationLoop(struct FPCGContext& InContext, int64 Nu
 	Parms.OptionalB = OptionalB;
 	Parms.OptionalOutData = OptionalOutData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IterationLoop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4425,7 +4890,10 @@ bool UPCGBlueprintElement::IterationLoopBody(const struct FPCGContext& InContext
 	Parms.InB = InB;
 	Parms.OutMetadata = OutMetadata;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "IterationLoopBody"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -4457,12 +4925,15 @@ void UPCGBlueprintElement::NestedLoop(struct FPCGContext& InContext, const class
 	Parms.InInnerData = InInnerData;
 	Parms.OptionalOutData = OptionalOutData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NestedLoop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4501,7 +4972,10 @@ bool UPCGBlueprintElement::NestedLoopBody(const struct FPCGContext& InContext, c
 	Parms.OuterIteration = OuterIteration;
 	Parms.InnerIteration = InnerIteration;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NestedLoopBody"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -4522,12 +4996,15 @@ struct FLinearColor UPCGBlueprintElement::NodeColorOverride() const
 
 	Params::PCGBlueprintElement_NodeColorOverride Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeColorOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4545,12 +5022,15 @@ class FName UPCGBlueprintElement::NodeTitleOverride() const
 
 	Params::PCGBlueprintElement_NodeTitleOverride Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeTitleOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4568,12 +5048,15 @@ EPCGSettingsType UPCGBlueprintElement::NodeTypeOverride() const
 
 	Params::PCGBlueprintElement_NodeTypeOverride Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "NodeTypeOverride"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4600,12 +5083,15 @@ void UPCGBlueprintElement::PointLoop(struct FPCGContext& InContext, const class 
 	Parms.InData = InData;
 	Parms.OptionalOutData = OptionalOutData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "PointLoop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4638,7 +5124,10 @@ bool UPCGBlueprintElement::PointLoopBody(const struct FPCGContext& InContext, co
 	Parms.OutMetadata = OutMetadata;
 	Parms.Iteration = Iteration;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "PointLoopBody"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -4668,12 +5157,15 @@ void UPCGBlueprintElement::VariableLoop(struct FPCGContext& InContext, const cla
 	Parms.InData = InData;
 	Parms.OptionalOutData = OptionalOutData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "VariableLoop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InContext = std::move(Parms.InContext);
 
@@ -4705,7 +5197,10 @@ TArray<struct FPCGPoint> UPCGBlueprintElement::VariableLoopBody(const struct FPC
 	Parms.OutMetadata = OutMetadata;
 	Parms.Iteration = Iteration;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintElement", "VariableLoopBody"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4728,12 +5223,15 @@ void UPCGBlueprintSettings::SetElementType(TSubclassOf<class UPCGBlueprintElemen
 
 	Parms.InElementType = InElementType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintSettings", "SetElementType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (ElementInstance != nullptr)
 		*ElementInstance = Parms.ElementInstance;
@@ -4754,12 +5252,15 @@ TSubclassOf<class UPCGBlueprintElement> UPCGBlueprintSettings::GetElementType() 
 
 	Params::PCGBlueprintSettings_GetElementType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintSettings", "GetElementType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4782,12 +5283,15 @@ bool UPCGSubgraphSettings::SubgraphAssetFilter(const struct FAssetData& AssetDat
 
 	Parms.AssetData = std::move(AssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSubgraphSettings", "SubgraphAssetFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4809,12 +5313,15 @@ void UPCGPointMatchAndSetSettings::SetMatchAndSetType(TSubclassOf<class UPCGMatc
 
 	Parms.InMatchAndSetType = InMatchAndSetType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPointMatchAndSetSettings", "SetMatchAndSetType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4834,12 +5341,15 @@ void UPCGSkinnedMeshSpawnerSettings::SetInstancePackerType(TSubclassOf<class UPC
 
 	Parms.InInstancePackerType = InInstancePackerType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshSpawnerSettings", "SetInstancePackerType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4864,12 +5374,15 @@ class UPCGNode* UPCGNode::AddEdgeTo(class FName FromPinLabel, class UPCGNode* To
 	Parms.To = To;
 	Parms.ToPinLabel = ToPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGNode", "AddEdgeTo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4896,12 +5409,15 @@ bool UPCGNode::RemoveEdgeTo(class FName FromPinLable, class UPCGNode* To, class 
 	Parms.To = To;
 	Parms.ToPinLabel = ToPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGNode", "RemoveEdgeTo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4921,12 +5437,15 @@ class UPCGGraph* UPCGNode::GetGraph() const
 
 	Params::PCGNode_GetGraph Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGNode", "GetGraph"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4946,12 +5465,15 @@ class UPCGSettings* UPCGNode::GetSettings() const
 
 	Params::PCGNode_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGNode", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4973,12 +5495,15 @@ void UPCGStaticMeshSpawnerSettings::SetInstancePackerType(TSubclassOf<class UPCG
 
 	Parms.InInstancePackerType = InInstancePackerType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGStaticMeshSpawnerSettings", "SetInstancePackerType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4998,12 +5523,15 @@ void UPCGStaticMeshSpawnerSettings::SetMeshSelectorType(TSubclassOf<class UPCGMe
 
 	Parms.InMeshSelectorType = InMeshSelectorType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGStaticMeshSpawnerSettings", "SetMeshSelectorType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5023,12 +5551,15 @@ void UPCGTextureSamplerSettings::SetDensityFunctionEquivalent(EPCGTextureDensity
 
 	Parms.DensityFunction = DensityFunction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGTextureSamplerSettings", "SetDensityFunctionEquivalent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5046,12 +5577,15 @@ EPCGTextureDensityFunction UPCGTextureSamplerSettings::GetDensityFunctionEquival
 
 	Params::PCGTextureSamplerSettings_GetDensityFunctionEquivalent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGTextureSamplerSettings", "GetDensityFunctionEquivalent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5067,12 +5601,15 @@ void UPCGLandscapeCache::ClearCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGLandscapeCache", "ClearCache");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGLandscapeCache", "ClearCache"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5086,12 +5623,15 @@ void UPCGLandscapeCache::PrimeCache()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGLandscapeCache", "PrimeCache");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGLandscapeCache", "PrimeCache"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5109,12 +5649,15 @@ int64 APCGPartitionActor::BP_GetPCGGridSize() const
 
 	Params::PCGPartitionActor_BP_GetPCGGridSize Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "BP_GetPCGGridSize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5137,12 +5680,15 @@ class UPCGComponent* APCGPartitionActor::GetLocalComponent(const class UPCGCompo
 
 	Parms.OriginalComponent = OriginalComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "GetLocalComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5165,12 +5711,15 @@ class UPCGComponent* APCGPartitionActor::GetOriginalComponent(const class UPCGCo
 
 	Parms.LocalComponent = LocalComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPartitionActor", "GetOriginalComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5193,12 +5742,15 @@ int32 UPCGBlueprintHelpers::ComputeSeedFromPosition(const struct FVector& InPosi
 
 	Parms.InPosition = std::move(InPosition);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "ComputeSeedFromPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5223,12 +5775,15 @@ class UPCGData* UPCGBlueprintHelpers::CreatePCGDataFromActor(class AActor* InAct
 	Parms.InActor = InActor;
 	Parms.bParseActor = bParseActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "CreatePCGDataFromActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5255,12 +5810,15 @@ class UPCGData* UPCGBlueprintHelpers::DuplicateData(const class UPCGData* InData
 	Parms.Context = std::move(Context);
 	Parms.bInitializeMetadata = bInitializeMetadata;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "DuplicateData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5282,12 +5840,15 @@ bool UPCGBlueprintHelpers::FlushPCGCache()
 
 	Params::PCGBlueprintHelpers_FlushPCGCache Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "FlushPCGCache"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5312,12 +5873,15 @@ struct FBox UPCGBlueprintHelpers::GetActorBoundsPCG(class AActor* InActor, bool 
 	Parms.InActor = InActor;
 	Parms.bIgnorePCGCreatedComponents = bIgnorePCGCreatedComponents;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorBoundsPCG"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5340,12 +5904,15 @@ class UPCGData* UPCGBlueprintHelpers::GetActorData(struct FPCGContext& Context)
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5372,12 +5939,15 @@ struct FBox UPCGBlueprintHelpers::GetActorLocalBoundsPCG(class AActor* InActor, 
 	Parms.InActor = InActor;
 	Parms.bIgnorePCGCreatedComponents = bIgnorePCGCreatedComponents;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetActorLocalBoundsPCG"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5400,12 +5970,15 @@ class UPCGComponent* UPCGBlueprintHelpers::GetComponent(struct FPCGContext& Cont
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5430,12 +6003,15 @@ struct FVector UPCGBlueprintHelpers::GetExtents(const struct FPCGPoint& InPoint)
 
 	Parms.InPoint = std::move(InPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetExtents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5458,12 +6034,15 @@ class UPCGData* UPCGBlueprintHelpers::GetInputData(struct FPCGContext& Context)
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetInputData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5490,12 +6069,15 @@ TArray<struct FPCGLandscapeLayerWeight> UPCGBlueprintHelpers::GetInterpolatedPCG
 	Parms.WorldContextObject = WorldContextObject;
 	Parms.Location = std::move(Location);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetInterpolatedPCGLandscapeLayerWeights"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5518,12 +6100,15 @@ struct FVector UPCGBlueprintHelpers::GetLocalCenter(const struct FPCGPoint& InPo
 
 	Parms.InPoint = std::move(InPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetLocalCenter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5546,12 +6131,15 @@ class UPCGComponent* UPCGBlueprintHelpers::GetOriginalComponent(struct FPCGConte
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetOriginalComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5580,12 +6168,15 @@ struct FRandomStream UPCGBlueprintHelpers::GetRandomStreamFromPoint(const struct
 	Parms.OptionalSettings = OptionalSettings;
 	Parms.OptionalComponent = OptionalComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetRandomStreamFromPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5614,12 +6205,15 @@ struct FRandomStream UPCGBlueprintHelpers::GetRandomStreamFromTwoPoints(const st
 	Parms.OptionalSettings = OptionalSettings;
 	Parms.OptionalComponent = OptionalComponent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetRandomStreamFromTwoPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5642,12 +6236,15 @@ const class UPCGSettings* UPCGBlueprintHelpers::GetSettings(struct FPCGContext& 
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5674,12 +6271,15 @@ class AActor* UPCGBlueprintHelpers::GetTargetActor(struct FPCGContext& Context, 
 	Parms.Context = std::move(Context);
 	Parms.SpatialData = SpatialData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTargetActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5704,12 +6304,15 @@ int64 UPCGBlueprintHelpers::GetTaskId(struct FPCGContext& Context)
 
 	Parms.Context = std::move(Context);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTaskId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 
@@ -5734,12 +6337,15 @@ struct FBox UPCGBlueprintHelpers::GetTransformedBounds(const struct FPCGPoint& I
 
 	Parms.InPoint = std::move(InPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "GetTransformedBounds"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5763,12 +6369,15 @@ void UPCGBlueprintHelpers::RefreshPCGRuntimeComponent(class UPCGComponent* InCom
 	Parms.InComponent = InComponent;
 	Parms.bFlushCache = bFlushCache;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "RefreshPCGRuntimeComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5790,12 +6399,15 @@ void UPCGBlueprintHelpers::SetExtents(struct FPCGPoint& InPoint, const struct FV
 	Parms.InPoint = std::move(InPoint);
 	Parms.InExtents = std::move(InExtents);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetExtents"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InPoint = std::move(Parms.InPoint);
 }
@@ -5819,12 +6431,15 @@ void UPCGBlueprintHelpers::SetLocalCenter(struct FPCGPoint& InPoint, const struc
 	Parms.InPoint = std::move(InPoint);
 	Parms.InLocalCenter = std::move(InLocalCenter);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetLocalCenter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InPoint = std::move(Parms.InPoint);
 }
@@ -5846,12 +6461,15 @@ void UPCGBlueprintHelpers::SetSeedFromPosition(struct FPCGPoint& InPoint)
 
 	Parms.InPoint = std::move(InPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintHelpers", "SetSeedFromPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InPoint = std::move(Parms.InPoint);
 }
@@ -5875,12 +6493,15 @@ bool UPCGInstanceDataPackerBase::AddTypeToPacking(int32 TypeID, struct FPCGPacke
 
 	Parms.TypeID = TypeID;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "AddTypeToPacking"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPackedCustomData != nullptr)
 		*OutPackedCustomData = std::move(Parms.OutPackedCustomData);
@@ -5910,12 +6531,15 @@ void UPCGInstanceDataPackerBase::PackCustomDataFromAttributes(const struct FPCGM
 	Parms.MetaData = MetaData;
 	Parms.AttributeNames = std::move(AttributeNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "PackCustomDataFromAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPackedCustomData != nullptr)
 		*OutPackedCustomData = std::move(Parms.OutPackedCustomData);
@@ -5940,12 +6564,15 @@ void UPCGInstanceDataPackerBase::PackInstances(struct FPCGContext* Context, cons
 	Parms.InSpatialData = InSpatialData;
 	Parms.InstanceList = std::move(InstanceList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGInstanceDataPackerBase", "PackInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Context != nullptr)
 		*Context = std::move(Parms.Context);
@@ -5973,12 +6600,15 @@ bool UPCGSkinnedMeshInstanceDataPackerBase::AddTypeToPacking(int32 TypeID, struc
 
 	Parms.TypeID = TypeID;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "AddTypeToPacking"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPackedCustomData != nullptr)
 		*OutPackedCustomData = std::move(Parms.OutPackedCustomData);
@@ -6008,12 +6638,15 @@ void UPCGSkinnedMeshInstanceDataPackerBase::PackCustomDataFromAttributes(const s
 	Parms.MetaData = MetaData;
 	Parms.AttributeNames = std::move(AttributeNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "PackCustomDataFromAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPackedCustomData != nullptr)
 		*OutPackedCustomData = std::move(Parms.OutPackedCustomData);
@@ -6038,12 +6671,15 @@ void UPCGSkinnedMeshInstanceDataPackerBase::PackInstances(struct FPCGContext* Co
 	Parms.InSpatialData = InSpatialData;
 	Parms.InstanceList = std::move(InstanceList);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGSkinnedMeshInstanceDataPackerBase", "PackInstances"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Context != nullptr)
 		*Context = std::move(Parms.Context);
@@ -6073,12 +6709,15 @@ void UPCGMatchAndSetBase::MatchAndSet(struct FPCGContext& Context, const class U
 	Parms.InPointData = InPointData;
 	Parms.OutPointData = OutPointData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMatchAndSetBase", "MatchAndSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Context = std::move(Parms.Context);
 }
@@ -6099,12 +6738,15 @@ bool UPCGMatchAndSetBase::ValidatePreconditions(const class UPCGPointData* InPoi
 
 	Parms.InPointData = InPointData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMatchAndSetBase", "ValidatePreconditions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6134,12 +6776,15 @@ void UPCGMetadata::AccumulatePointWeightedAttributes(const struct FPCGPoint& InP
 	Parms.bSetNonInterpolableAttributes = bSetNonInterpolableAttributes;
 	Parms.OutPoint = std::move(OutPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AccumulatePointWeightedAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	OutPoint = std::move(Parms.OutPoint);
 }
@@ -6170,12 +6815,15 @@ void UPCGMetadata::AccumulateWeightedAttributesByKey(int64 Key, const class UPCG
 	Parms.bSetNonInterpolableAttributes = bSetNonInterpolableAttributes;
 	Parms.TargetKey = TargetKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AccumulateWeightedAttributesByKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKey != nullptr)
 		*OutKey = Parms.OutKey;
@@ -6198,12 +6846,15 @@ void UPCGMetadata::AddAttributes(const class UPCGMetadata* InOther)
 
 	Parms.InOther = InOther;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6229,12 +6880,15 @@ void UPCGMetadata::AddAttributesFiltered(const class UPCGMetadata* InOther, cons
 	Parms.InFilterMode = InFilterMode;
 	Parms.InMatchOperator = InMatchOperator;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddAttributesFiltered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6255,12 +6909,15 @@ int64 UPCGMetadata::AddEntry(int64 ParentEntryKey)
 
 	Parms.ParentEntryKey = ParentEntryKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "AddEntry"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6284,12 +6941,15 @@ void UPCGMetadata::BP_AddAttribute(const class UPCGMetadata* InOther, class FNam
 	Parms.InOther = InOther;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_AddAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6309,12 +6969,15 @@ void UPCGMetadata::BP_ClearAttribute(class FName AttributeToClear)
 
 	Parms.AttributeToClear = AttributeToClear;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_ClearAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6338,12 +7001,15 @@ void UPCGMetadata::BP_CopyAttribute(const class UPCGMetadata* InOther, class FNa
 	Parms.AttributeToCopy = AttributeToCopy;
 	Parms.NewAttributeName = NewAttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_CopyAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6368,12 +7034,15 @@ bool UPCGMetadata::BP_CopyExistingAttribute(class FName AttributeToCopy, class F
 	Parms.NewAttributeName = NewAttributeName;
 	Parms.bKeepParent = bKeepParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_CopyExistingAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6395,12 +7064,15 @@ void UPCGMetadata::BP_DeleteAttribute(class FName AttributeName)
 
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_DeleteAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6423,12 +7095,15 @@ bool UPCGMetadata::BP_RenameAttribute(class FName AttributeToRename, class FName
 	Parms.AttributeToRename = AttributeToRename;
 	Parms.NewAttributeName = NewAttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_RenameAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6450,12 +7125,15 @@ void UPCGMetadata::CopyAttributes(const class UPCGMetadata* InOther)
 
 	Parms.InOther = InOther;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CopyAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6482,12 +7160,15 @@ class UPCGMetadata* UPCGMetadata::CreateBoolAttribute(class FName AttributeName,
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateBoolAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6516,12 +7197,15 @@ class UPCGMetadata* UPCGMetadata::CreateDoubleAttribute(class FName AttributeNam
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateDoubleAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6550,12 +7234,15 @@ class UPCGMetadata* UPCGMetadata::CreateFloatAttribute(class FName AttributeName
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateFloatAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6584,12 +7271,15 @@ class UPCGMetadata* UPCGMetadata::CreateInteger32Attribute(class FName Attribute
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateInteger32Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6618,12 +7308,15 @@ class UPCGMetadata* UPCGMetadata::CreateInteger64Attribute(class FName Attribute
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateInteger64Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6652,12 +7345,15 @@ class UPCGMetadata* UPCGMetadata::CreateNameAttribute(class FName AttributeName,
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateNameAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6686,12 +7382,15 @@ class UPCGMetadata* UPCGMetadata::CreateQuatAttribute(class FName AttributeName,
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateQuatAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6720,12 +7419,15 @@ class UPCGMetadata* UPCGMetadata::CreateRotatorAttribute(class FName AttributeNa
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateRotatorAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6754,12 +7456,15 @@ class UPCGMetadata* UPCGMetadata::CreateSoftClassPathAttribute(class FName Attri
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateSoftClassPathAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6788,12 +7493,15 @@ class UPCGMetadata* UPCGMetadata::CreateSoftObjectPathAttribute(class FName Attr
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateSoftObjectPathAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6822,12 +7530,15 @@ class UPCGMetadata* UPCGMetadata::CreateStringAttribute(class FName AttributeNam
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateStringAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6856,12 +7567,15 @@ class UPCGMetadata* UPCGMetadata::CreateTransformAttribute(class FName Attribute
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateTransformAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6890,12 +7604,15 @@ class UPCGMetadata* UPCGMetadata::CreateVector2Attribute(class FName AttributeNa
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVector2Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6924,12 +7641,15 @@ class UPCGMetadata* UPCGMetadata::CreateVector4Attribute(class FName AttributeNa
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVector4Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6958,12 +7678,15 @@ class UPCGMetadata* UPCGMetadata::CreateVectorAttribute(class FName AttributeNam
 	Parms.bAllowsInterpolation = bAllowsInterpolation;
 	Parms.bOverrideParent = bOverrideParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "CreateVectorAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6979,12 +7702,15 @@ void UPCGMetadata::Flatten()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGMetadata", "Flatten");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "Flatten"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7004,12 +7730,15 @@ void UPCGMetadata::Initialize(const class UPCGMetadata* InParent)
 
 	Parms.InParent = InParent;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "Initialize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7035,12 +7764,15 @@ void UPCGMetadata::InitializeWithAttributeFilter(const class UPCGMetadata* InPar
 	Parms.InFilterMode = InFilterMode;
 	Parms.InMatchOperator = InMatchOperator;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "InitializeWithAttributeFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7062,12 +7794,15 @@ void UPCGMetadata::K2_InitializeAsCopy(const class UPCGMetadata* InMetadataToCop
 	Parms.InMetadataToCopy = InMetadataToCopy;
 	Parms.InOptionalEntriesToCopy = std::move(InOptionalEntriesToCopy);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "K2_InitializeAsCopy"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7095,12 +7830,15 @@ void UPCGMetadata::K2_InitializeAsCopyWithAttributeFilter(const class UPCGMetada
 	Parms.InFilterMode = InFilterMode;
 	Parms.InMatchOperator = InMatchOperator;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "K2_InitializeAsCopyWithAttributeFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7131,12 +7869,15 @@ void UPCGMetadata::MergeAttributesByKey(int64 KeyA, const class UPCGMetadata* Me
 	Parms.TargetKey = TargetKey;
 	Parms.Op = Op;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "MergeAttributesByKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKey != nullptr)
 		*OutKey = Parms.OutKey;
@@ -7169,12 +7910,15 @@ void UPCGMetadata::MergePointAttributes(const struct FPCGPoint& PointA, const cl
 	Parms.TargetPoint = std::move(TargetPoint);
 	Parms.Op = Op;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "MergePointAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	TargetPoint = std::move(Parms.TargetPoint);
 }
@@ -7194,12 +7938,15 @@ void UPCGMetadata::ResetPointWeightedAttributes(struct FPCGPoint* OutPoint)
 
 	Params::PCGMetadata_ResetPointWeightedAttributes Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "ResetPointWeightedAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -7223,12 +7970,15 @@ void UPCGMetadata::ResetWeightedAttributesByKey(int64 TargetKey, int64* OutKey)
 
 	Parms.TargetKey = TargetKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "ResetWeightedAttributesByKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKey != nullptr)
 		*OutKey = Parms.OutKey;
@@ -7256,12 +8006,15 @@ void UPCGMetadata::SetAttributesByKey(int64 Key, const class UPCGMetadata* InMet
 	Parms.InMetaData = InMetaData;
 	Parms.TargetKey = TargetKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "SetAttributesByKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutKey != nullptr)
 		*OutKey = Parms.OutKey;
@@ -7288,12 +8041,15 @@ void UPCGMetadata::SetPointAttributes(const struct FPCGPoint& Point, const class
 	Parms.MetaData = MetaData;
 	Parms.OutPoint = std::move(OutPoint);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "SetPointAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	OutPoint = std::move(Parms.OutPoint);
 }
@@ -7316,12 +8072,15 @@ bool UPCGMetadata::BP_HasAttribute(class FName AttributeName) const
 
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "BP_HasAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7341,12 +8100,15 @@ int32 UPCGMetadata::GetAttributeCount() const
 
 	Params::PCGMetadata_GetAttributeCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetAttributeCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7367,12 +8129,15 @@ void UPCGMetadata::GetAttributes(TArray<class FName>* AttributeNames, TArray<EPC
 
 	Params::PCGMetadata_GetAttributes Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (AttributeNames != nullptr)
 		*AttributeNames = std::move(Parms.AttributeNames);
@@ -7396,12 +8161,15 @@ int64 UPCGMetadata::GetItemCountForChild() const
 
 	Params::PCGMetadata_GetItemCountForChild Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "GetItemCountForChild"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7424,12 +8192,15 @@ bool UPCGMetadata::HasCommonAttributes(const class UPCGMetadata* InMetaData) con
 
 	Parms.InMetaData = InMetaData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadata", "HasCommonAttributes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7458,12 +8229,15 @@ void UPCGMetadataAccessorHelpers::CopyPoint(const struct FPCGPoint& InPoint, str
 	Parms.InMetaData = InMetaData;
 	Parms.OutMetadata = OutMetadata;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "CopyPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutPoint != nullptr)
 		*OutPoint = std::move(Parms.OutPoint);
@@ -7491,12 +8265,15 @@ bool UPCGMetadataAccessorHelpers::GetBoolAttribute(const struct FPCGPoint& Point
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetBoolAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7523,12 +8300,15 @@ bool UPCGMetadataAccessorHelpers::GetBoolAttributeByMetadataKey(int64 Key, const
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetBoolAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7555,12 +8335,15 @@ double UPCGMetadataAccessorHelpers::GetDoubleAttribute(const struct FPCGPoint& P
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetDoubleAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7587,12 +8370,15 @@ double UPCGMetadataAccessorHelpers::GetDoubleAttributeByMetadataKey(int64 Key, c
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetDoubleAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7619,12 +8405,15 @@ float UPCGMetadataAccessorHelpers::GetFloatAttribute(const struct FPCGPoint& Poi
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetFloatAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7651,12 +8440,15 @@ float UPCGMetadataAccessorHelpers::GetFloatAttributeByMetadataKey(int64 Key, con
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetFloatAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7683,12 +8475,15 @@ int32 UPCGMetadataAccessorHelpers::GetInteger32Attribute(const struct FPCGPoint&
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger32Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7715,12 +8510,15 @@ int32 UPCGMetadataAccessorHelpers::GetInteger32AttributeByMetadataKey(int64 Key,
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger32AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7747,12 +8545,15 @@ int64 UPCGMetadataAccessorHelpers::GetInteger64Attribute(const struct FPCGPoint&
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger64Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7779,12 +8580,15 @@ int64 UPCGMetadataAccessorHelpers::GetInteger64AttributeByMetadataKey(int64 Key,
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetInteger64AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7811,12 +8615,15 @@ class FName UPCGMetadataAccessorHelpers::GetNameAttribute(const struct FPCGPoint
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetNameAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7843,12 +8650,15 @@ struct FQuat UPCGMetadataAccessorHelpers::GetQuatAttribute(const struct FPCGPoin
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetQuatAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7875,12 +8685,15 @@ struct FQuat UPCGMetadataAccessorHelpers::GetQuatAttributeByMetadataKey(int64 Ke
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetQuatAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7907,12 +8720,15 @@ struct FRotator UPCGMetadataAccessorHelpers::GetRotatorAttribute(const struct FP
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetRotatorAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7939,12 +8755,15 @@ struct FRotator UPCGMetadataAccessorHelpers::GetRotatorAttributeByMetadataKey(in
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetRotatorAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7971,12 +8790,15 @@ struct FSoftClassPath UPCGMetadataAccessorHelpers::GetSoftClassPathAttribute(con
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftClassPathAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8003,12 +8825,15 @@ struct FSoftClassPath UPCGMetadataAccessorHelpers::GetSoftClassPathAttributeByMe
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftClassPathAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8035,12 +8860,15 @@ struct FSoftObjectPath UPCGMetadataAccessorHelpers::GetSoftObjectPathAttribute(c
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftObjectPathAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8067,12 +8895,15 @@ struct FSoftObjectPath UPCGMetadataAccessorHelpers::GetSoftObjectPathAttributeBy
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetSoftObjectPathAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8099,12 +8930,15 @@ class FString UPCGMetadataAccessorHelpers::GetStringAttribute(const struct FPCGP
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetStringAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8131,12 +8965,15 @@ class FString UPCGMetadataAccessorHelpers::GetStringAttributeByMetadataKey(int64
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetStringAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8163,12 +9000,15 @@ struct FTransform UPCGMetadataAccessorHelpers::GetTransformAttribute(const struc
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetTransformAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8195,12 +9035,15 @@ struct FTransform UPCGMetadataAccessorHelpers::GetTransformAttributeByMetadataKe
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetTransformAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8227,12 +9070,15 @@ struct FVector2D UPCGMetadataAccessorHelpers::GetVector2Attribute(const struct F
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector2Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8259,12 +9105,15 @@ struct FVector2D UPCGMetadataAccessorHelpers::GetVector2AttributeByMetadataKey(i
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector2AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8291,12 +9140,15 @@ struct FVector4 UPCGMetadataAccessorHelpers::GetVector4Attribute(const struct FP
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector4Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8323,12 +9175,15 @@ struct FVector4 UPCGMetadataAccessorHelpers::GetVector4AttributeByMetadataKey(in
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVector4AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8355,12 +9210,15 @@ struct FVector UPCGMetadataAccessorHelpers::GetVectorAttribute(const struct FPCG
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVectorAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8387,12 +9245,15 @@ struct FVector UPCGMetadataAccessorHelpers::GetVectorAttributeByMetadataKey(int6
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "GetVectorAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8419,12 +9280,15 @@ bool UPCGMetadataAccessorHelpers::HasAttributeSet(const struct FPCGPoint& Point,
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "HasAttributeSet"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8451,12 +9315,15 @@ bool UPCGMetadataAccessorHelpers::HasAttributeSetByMetadataKey(int64 Key, const 
 	Parms.MetaData = MetaData;
 	Parms.AttributeName = AttributeName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "HasAttributeSetByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8484,12 +9351,15 @@ void UPCGMetadataAccessorHelpers::InitializeMetadata(struct FPCGPoint& Point, cl
 	Parms.ParentPoint = std::move(ParentPoint);
 	Parms.ParentMetadata = ParentMetadata;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "InitializeMetadata"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8520,12 +9390,15 @@ bool UPCGMetadataAccessorHelpers::SetAttributeFromPropertyByMetadataKey(int64& K
 	Parms.Object = Object;
 	Parms.PropertyName = PropertyName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetAttributeFromPropertyByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 
@@ -8555,12 +9428,15 @@ void UPCGMetadataAccessorHelpers::SetBoolAttribute(struct FPCGPoint& Point, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetBoolAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8588,12 +9464,15 @@ void UPCGMetadataAccessorHelpers::SetBoolAttributeByMetadataKey(int64& Key, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetBoolAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -8621,12 +9500,15 @@ void UPCGMetadataAccessorHelpers::SetDoubleAttribute(struct FPCGPoint& Point, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetDoubleAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8654,12 +9536,15 @@ void UPCGMetadataAccessorHelpers::SetDoubleAttributeByMetadataKey(int64& Key, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetDoubleAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -8687,12 +9572,15 @@ void UPCGMetadataAccessorHelpers::SetFloatAttribute(struct FPCGPoint& Point, cla
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetFloatAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8720,12 +9608,15 @@ void UPCGMetadataAccessorHelpers::SetFloatAttributeByMetadataKey(int64& Key, cla
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetFloatAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -8753,12 +9644,15 @@ void UPCGMetadataAccessorHelpers::SetInteger32Attribute(struct FPCGPoint& Point,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger32Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8786,12 +9680,15 @@ void UPCGMetadataAccessorHelpers::SetInteger32AttributeByMetadataKey(int64& Key,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger32AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -8819,12 +9716,15 @@ void UPCGMetadataAccessorHelpers::SetInteger64Attribute(struct FPCGPoint& Point,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger64Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8852,12 +9752,15 @@ void UPCGMetadataAccessorHelpers::SetInteger64AttributeByMetadataKey(int64& Key,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetInteger64AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -8885,12 +9788,15 @@ void UPCGMetadataAccessorHelpers::SetNameAttribute(struct FPCGPoint& Point, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetNameAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8918,12 +9824,15 @@ void UPCGMetadataAccessorHelpers::SetQuatAttribute(struct FPCGPoint& Point, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetQuatAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -8951,12 +9860,15 @@ void UPCGMetadataAccessorHelpers::SetQuatAttributeByMetadataKey(int64& Key, clas
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetQuatAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -8984,12 +9896,15 @@ void UPCGMetadataAccessorHelpers::SetRotatorAttribute(struct FPCGPoint& Point, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetRotatorAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9017,12 +9932,15 @@ void UPCGMetadataAccessorHelpers::SetRotatorAttributeByMetadataKey(int64& Key, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetRotatorAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9050,12 +9968,15 @@ void UPCGMetadataAccessorHelpers::SetSoftClassPathAttribute(struct FPCGPoint& Po
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftClassPathAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9083,12 +10004,15 @@ void UPCGMetadataAccessorHelpers::SetSoftClassPathAttributeByMetadataKey(int64& 
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftClassPathAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9116,12 +10040,15 @@ void UPCGMetadataAccessorHelpers::SetSoftObjectPathAttribute(struct FPCGPoint& P
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftObjectPathAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9149,12 +10076,15 @@ void UPCGMetadataAccessorHelpers::SetSoftObjectPathAttributeByMetadataKey(int64&
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetSoftObjectPathAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9182,12 +10112,15 @@ void UPCGMetadataAccessorHelpers::SetStringAttribute(struct FPCGPoint& Point, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetStringAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9215,12 +10148,15 @@ void UPCGMetadataAccessorHelpers::SetStringAttributeByMetadataKey(int64& Key, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetStringAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9248,12 +10184,15 @@ void UPCGMetadataAccessorHelpers::SetTransformAttribute(struct FPCGPoint& Point,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetTransformAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9281,12 +10220,15 @@ void UPCGMetadataAccessorHelpers::SetTransformAttributeByMetadataKey(int64& Key,
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetTransformAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9314,12 +10256,15 @@ void UPCGMetadataAccessorHelpers::SetVector2Attribute(struct FPCGPoint& Point, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector2Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9347,12 +10292,15 @@ void UPCGMetadataAccessorHelpers::SetVector2AttributeByMetadataKey(int64& Key, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector2AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9380,12 +10328,15 @@ void UPCGMetadataAccessorHelpers::SetVector4Attribute(struct FPCGPoint& Point, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector4Attribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9413,12 +10364,15 @@ void UPCGMetadataAccessorHelpers::SetVector4AttributeByMetadataKey(int64& Key, c
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVector4AttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9446,12 +10400,15 @@ void UPCGMetadataAccessorHelpers::SetVectorAttribute(struct FPCGPoint& Point, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVectorAttribute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Point = std::move(Parms.Point);
 }
@@ -9479,12 +10436,15 @@ void UPCGMetadataAccessorHelpers::SetVectorAttributeByMetadataKey(int64& Key, cl
 	Parms.AttributeName = AttributeName;
 	Parms.Value = std::move(Value);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGMetadataAccessorHelpers", "SetVectorAttributeByMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	Key = Parms.Key;
 }
@@ -9506,12 +10466,15 @@ void UPCGComponent::AddActorsToManagedResources(const TArray<class AActor*>& InA
 
 	Parms.InActors = std::move(InActors);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddActorsToManagedResources"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9531,12 +10494,15 @@ void UPCGComponent::AddComponentsToManagedResources(const TArray<class UActorCom
 
 	Parms.InComponents = std::move(InComponents);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddComponentsToManagedResources"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9556,12 +10522,15 @@ void UPCGComponent::AddToManagedResources(class UPCGManagedResource* InResource)
 
 	Parms.InResource = InResource;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "AddToManagedResources"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9581,12 +10550,15 @@ void UPCGComponent::Cleanup(bool bRemoveComponents)
 
 	Parms.bRemoveComponents = bRemoveComponents;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "Cleanup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9606,12 +10578,15 @@ void UPCGComponent::CleanupLocal(bool bRemoveComponents)
 
 	Parms.bRemoveComponents = bRemoveComponents;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "CleanupLocal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9632,12 +10607,15 @@ class AActor* UPCGComponent::ClearPCGLink(class UClass* TemplateActor)
 
 	Parms.TemplateActor = TemplateActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "ClearPCGLink"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9659,12 +10637,15 @@ void UPCGComponent::Generate(bool bForce)
 
 	Parms.bForce = bForce;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "Generate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9684,12 +10665,15 @@ void UPCGComponent::GenerateLocal(bool bForce)
 
 	Parms.bForce = bForce;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GenerateLocal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9703,12 +10687,15 @@ void UPCGComponent::NotifyPropertiesChangedFromBlueprint()
 	if (Func == nullptr)
 		Func = Class->GetFunction("PCGComponent", "NotifyPropertiesChangedFromBlueprint");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "NotifyPropertiesChangedFromBlueprint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9730,12 +10717,15 @@ void UPCGComponent::SetEditingMode(EPCGEditorDirtyMode InEditingMode, EPCGEditor
 	Parms.InEditingMode = InEditingMode;
 	Parms.InSerializedEditingMode = InSerializedEditingMode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "SetEditingMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9755,12 +10745,15 @@ void UPCGComponent::SetGraph(class UPCGGraphInterface* InGraph)
 
 	Parms.InGraph = InGraph;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "SetGraph"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9778,12 +10771,15 @@ EPCGEditorDirtyMode UPCGComponent::GetEditingMode() const
 
 	Params::PCGComponent_GetEditingMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetEditingMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9803,12 +10799,15 @@ const struct FPCGDataCollection UPCGComponent::GetGeneratedGraphOutput() const
 
 	Params::PCGComponent_GetGeneratedGraphOutput Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetGeneratedGraphOutput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9828,12 +10827,15 @@ EPCGEditorDirtyMode UPCGComponent::GetSerializedEditingMode() const
 
 	Params::PCGComponent_GetSerializedEditingMode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGComponent", "GetSerializedEditingMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9861,12 +10863,15 @@ void UPCGDataFunctionLibrary::AddToCollection(struct FPCGDataCollection& InColle
 	Parms.InPinLabel = InPinLabel;
 	Parms.InTags = std::move(InTags);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "AddToCollection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	InCollection = std::move(Parms.InCollection);
 }
@@ -9892,12 +10897,15 @@ void UPCGDataFunctionLibrary::BreakTaggedData(const struct FPCGTaggedData& Tagge
 
 	Parms.TaggedData = std::move(TaggedData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "BreakTaggedData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Data != nullptr)
 		*Data = Parms.Data;
@@ -9930,12 +10938,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetAllSettings(const stru
 
 	Parms.InCollection = std::move(InCollection);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetAllSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9958,12 +10969,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetInputs(const struct FP
 
 	Parms.InCollection = std::move(InCollection);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9988,12 +11002,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetInputsByPinLabel(const
 	Parms.InCollection = std::move(InCollection);
 	Parms.InPinLabel = InPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputsByPinLabel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10018,12 +11035,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetInputsByTag(const stru
 	Parms.InCollection = std::move(InCollection);
 	Parms.InTag = std::move(InTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetInputsByTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10046,12 +11066,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetParams(const struct FP
 
 	Parms.InCollection = std::move(InCollection);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParams"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10076,12 +11099,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetParamsByPinLabel(const
 	Parms.InCollection = std::move(InCollection);
 	Parms.InPinLabel = InPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParamsByPinLabel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10106,12 +11132,15 @@ TArray<struct FPCGTaggedData> UPCGDataFunctionLibrary::GetParamsByTag(const stru
 	Parms.InCollection = std::move(InCollection);
 	Parms.InTag = std::move(InTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetParamsByTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10137,12 +11166,15 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputs(const struct FPC
 	Parms.InCollection = std::move(InCollection);
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputs"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTaggedData != nullptr)
 		*OutTaggedData = std::move(Parms.OutTaggedData);
@@ -10173,12 +11205,15 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputsByPin(const struc
 	Parms.InPin = std::move(InPin);
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTaggedData != nullptr)
 		*OutTaggedData = std::move(Parms.OutTaggedData);
@@ -10209,12 +11244,15 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputsByPinLabel(const 
 	Parms.InPinLabel = InPinLabel;
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByPinLabel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTaggedData != nullptr)
 		*OutTaggedData = std::move(Parms.OutTaggedData);
@@ -10245,12 +11283,15 @@ TArray<class UPCGData*> UPCGDataFunctionLibrary::GetTypedInputsByTag(const struc
 	Parms.InTag = std::move(InTag);
 	Parms.InDataTypeClass = InDataTypeClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "GetTypedInputsByTag"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTaggedData != nullptr)
 		*OutTaggedData = std::move(Parms.OutTaggedData);
@@ -10280,12 +11321,15 @@ struct FPCGTaggedData UPCGDataFunctionLibrary::MakeTaggedData(class UPCGData* Da
 	Parms.Tags = std::move(Tags);
 	Parms.Pin = Pin;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGDataFunctionLibrary", "MakeTaggedData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10305,12 +11349,15 @@ class UPCGGraph* UPCGGraphInterface::GetMutablePCGGraph()
 
 	Params::PCGGraphInterface_GetMutablePCGGraph Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphInterface", "GetMutablePCGGraph"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10330,12 +11377,15 @@ const class UPCGGraph* UPCGGraphInterface::GetConstPCGGraph() const
 
 	Params::PCGGraphInterface_GetConstPCGGraph Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphInterface", "GetConstPCGGraph"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10364,12 +11414,15 @@ class UPCGNode* UPCGGraph::AddEdge(class UPCGNode* From, const class FName& From
 	Parms.To = To;
 	Parms.ToPinLabel = ToPinLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddEdge"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10393,12 +11446,15 @@ class UPCGNode* UPCGGraph::AddNodeCopy(const class UPCGSettings* InSettings, cla
 
 	Parms.InSettings = InSettings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeCopy"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DefaultNodeSettings != nullptr)
 		*DefaultNodeSettings = Parms.DefaultNodeSettings;
@@ -10424,12 +11480,15 @@ class UPCGNode* UPCGGraph::AddNodeInstance(class UPCGSettings* InSettings)
 
 	Parms.InSettings = InSettings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeInstance"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10453,12 +11512,15 @@ class UPCGNode* UPCGGraph::AddNodeOfType(TSubclassOf<class UPCGSettings> InSetti
 
 	Parms.InSettingsClass = InSettingsClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "AddNodeOfType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (DefaultNodeSettings != nullptr)
 		*DefaultNodeSettings = Parms.DefaultNodeSettings;
@@ -10490,12 +11552,15 @@ bool UPCGGraph::RemoveEdge(class UPCGNode* From, const class FName& FromLabel, c
 	Parms.To = To;
 	Parms.ToLabel = ToLabel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveEdge"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10517,12 +11582,15 @@ void UPCGGraph::RemoveNode(class UPCGNode* InNode)
 
 	Parms.InNode = InNode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10540,12 +11608,15 @@ void UPCGGraph::RemoveNodes(TArray<class UPCGNode*>* InNodes)
 
 	Params::PCGGraph_RemoveNodes Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "RemoveNodes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (InNodes != nullptr)
 		*InNodes = std::move(Parms.InNodes);
@@ -10566,12 +11637,15 @@ class UPCGNode* UPCGGraph::GetInputNode() const
 
 	Params::PCGGraph_GetInputNode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "GetInputNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10591,12 +11665,15 @@ class UPCGNode* UPCGGraph::GetOutputNode() const
 
 	Params::PCGGraph_GetOutputNode Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraph", "GetOutputNode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10619,12 +11696,15 @@ bool UPCGGraphInstance::GraphAssetFilter(const struct FAssetData& AssetData) con
 
 	Parms.AssetData = std::move(AssetData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGGraphInstance", "GraphAssetFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10646,12 +11726,15 @@ void UPCGManagedComponentList::SetGeneratedComponentsFromBP(const TArray<TSoftOb
 
 	Parms.InGeneratedComponent = std::move(InGeneratedComponent);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGManagedComponentList", "SetGeneratedComponentsFromBP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10672,12 +11755,15 @@ int64 UPCGParamData::FindOrAddMetadataKey(const class FName& InName)
 
 	Parms.InName = InName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "FindOrAddMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10700,12 +11786,15 @@ int64 UPCGParamData::FindMetadataKey(const class FName& InName) const
 
 	Parms.InName = InName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "FindMetadataKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10728,12 +11817,15 @@ class UPCGParamData* UPCGParamData::K2_FilterParamsByKey(int64 InKey) const
 
 	Parms.InKey = InKey;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "K2_FilterParamsByKey"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10756,12 +11848,15 @@ class UPCGParamData* UPCGParamData::K2_FilterParamsByName(const class FName& InN
 
 	Parms.InName = InName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGParamData", "K2_FilterParamsByName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10788,12 +11883,15 @@ void UPCGBlueprintPinHelpers::BreakPinProperty(const struct FPCGPinProperties& P
 
 	Parms.PinProperty = std::move(PinProperty);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "BreakPinProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Label != nullptr)
 		*Label = Parms.Label;
@@ -10829,12 +11927,15 @@ int32 UPCGBlueprintPinHelpers::GetCorrespondingDataType(EPCGExclusiveDataType In
 
 	Parms.InExclusiveDataType = InExclusiveDataType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "GetCorrespondingDataType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10859,12 +11960,15 @@ bool UPCGBlueprintPinHelpers::IsExactlySameType(int32 AllowedTypes, EPCGExclusiv
 	Parms.AllowedTypes = AllowedTypes;
 	Parms.TypeToCheck = TypeToCheck;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "IsExactlySameType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10889,12 +11993,15 @@ bool UPCGBlueprintPinHelpers::IsOfType(int32 AllowedTypes, EPCGExclusiveDataType
 	Parms.AllowedTypes = AllowedTypes;
 	Parms.TypeToCheck = TypeToCheck;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "IsOfType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10925,12 +12032,15 @@ struct FPCGPinProperties UPCGBlueprintPinHelpers::MakePinProperty(class FName La
 	Parms.bIsAdvancedPin = bIsAdvancedPin;
 	Parms.AllowedType = AllowedType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGBlueprintPinHelpers", "MakePinProperty"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10952,12 +12062,15 @@ void UPCGPin::SetToolTip(const class FText& InTooltip)
 
 	Parms.InTooltip = std::move(InTooltip);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPin", "SetToolTip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10975,12 +12088,15 @@ class FText UPCGPin::GetTooltip() const
 
 	Params::PCGPin_GetTooltip Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPin", "GetTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11000,12 +12116,15 @@ bool UPCGPin::IsConnected() const
 
 	Params::PCGPin_IsConnected Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPin", "IsConnected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11025,12 +12144,15 @@ bool UPCGPin::IsOutputPin() const
 
 	Params::PCGPin_IsOutputPin Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPin", "IsOutputPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11053,12 +12175,15 @@ bool UPCGPinPropertiesBlueprintHelpers::AllowsMultipleConnections(const struct F
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "AllowsMultipleConnections"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11081,12 +12206,15 @@ bool UPCGPinPropertiesBlueprintHelpers::IsAdvancedPin(const struct FPCGPinProper
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsAdvancedPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11109,12 +12237,15 @@ bool UPCGPinPropertiesBlueprintHelpers::IsNormalPin(const struct FPCGPinProperti
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsNormalPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11137,12 +12268,15 @@ bool UPCGPinPropertiesBlueprintHelpers::IsRequiredPin(const struct FPCGPinProper
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "IsRequiredPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11164,12 +12298,15 @@ void UPCGPinPropertiesBlueprintHelpers::SetAdvancedPin(struct FPCGPinProperties&
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetAdvancedPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	PinProperties = std::move(Parms.PinProperties);
 }
@@ -11193,12 +12330,15 @@ void UPCGPinPropertiesBlueprintHelpers::SetAllowMultipleConnections(struct FPCGP
 	Parms.PinProperties = std::move(PinProperties);
 	Parms.bAllowMultipleConnections = bAllowMultipleConnections;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetAllowMultipleConnections"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	PinProperties = std::move(Parms.PinProperties);
 }
@@ -11220,12 +12360,15 @@ void UPCGPinPropertiesBlueprintHelpers::SetNormalPin(struct FPCGPinProperties& P
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetNormalPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	PinProperties = std::move(Parms.PinProperties);
 }
@@ -11247,12 +12390,15 @@ void UPCGPinPropertiesBlueprintHelpers::SetRequiredPin(struct FPCGPinProperties&
 
 	Parms.PinProperties = std::move(PinProperties);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGPinPropertiesBlueprintHelpers", "SetRequiredPin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	PinProperties = std::move(Parms.PinProperties);
 }
@@ -11272,12 +12418,15 @@ int64 APCGWorldActor::BP_GetPCGGridSize() const
 
 	Params::PCGWorldActor_BP_GetPCGGridSize Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "PCGWorldActor", "BP_GetPCGGridSize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

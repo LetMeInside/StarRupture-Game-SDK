@@ -35,7 +35,10 @@ bool UBP_AN_ShowWeaponAfterZipline_C::Received_Notify(class USkeletalMeshCompone
 	Parms.Animation = Animation;
 	Parms.EventReference = std::move(EventReference);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AN_ShowWeaponAfterZipline_C", "Received_Notify"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

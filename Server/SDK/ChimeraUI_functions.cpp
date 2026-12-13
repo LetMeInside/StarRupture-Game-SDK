@@ -30,7 +30,10 @@ void UCrUW_BuildingInfoBuildingMenu::SetBuildingName(const class FText& InName)
 
 	Parms.InName = std::move(InName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoBuildingMenu", "SetBuildingName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UCrUW_GenericArmorySlot::SetChangedStyle()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetChangedStyle", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetChangedStyle"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -62,7 +68,10 @@ void UCrUW_GenericArmorySlot::SetColors(const struct FLinearColor& Orange, const
 	Parms.Orange = std::move(Orange);
 	Parms.Blue = std::move(Blue);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -74,7 +83,10 @@ void UCrUW_GenericArmorySlot::SetDetailsBorder()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDetailsBorder", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetDetailsBorder"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -92,7 +104,10 @@ void UCrUW_GenericArmorySlot::SetHasEnoughResources(bool bHas)
 
 	Parms.bHas = bHas;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetHasEnoughResources"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -110,7 +125,10 @@ void UCrUW_GenericArmorySlot::SetHoldTextVisibility(bool InVisible)
 
 	Parms.InVisible = InVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetHoldTextVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -122,7 +140,10 @@ void UCrUW_GenericArmorySlot::SetHovered()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHovered", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetHovered"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -140,7 +161,10 @@ void UCrUW_GenericArmorySlot::SetInUseStyle(bool Used)
 
 	Parms.Used = Used;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetInUseStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -158,7 +182,10 @@ void UCrUW_GenericArmorySlot::SetLocked(bool InLocked)
 
 	Parms.InLocked = InLocked;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetLocked"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -170,7 +197,10 @@ void UCrUW_GenericArmorySlot::SetNormalStyle()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNormalStyle", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetNormalStyle"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -188,7 +218,10 @@ void UCrUW_GenericArmorySlot::SetPercent(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetPercent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -200,7 +233,10 @@ void UCrUW_GenericArmorySlot::SetSelectedStyle()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSelectedStyle", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "SetSelectedStyle"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -218,7 +254,10 @@ void UCrUW_GenericArmorySlot::ShowCostBox(bool InShow)
 
 	Parms.InShow = InShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericArmorySlot", "ShowCostBox"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -236,12 +275,15 @@ struct FSlateBrush UCrUW_ArmoryWeaponSlot::GetCostIcon()
 
 	Params::CrUW_ArmoryWeaponSlot_GetCostIcon Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmoryWeaponSlot", "GetCostIcon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -261,12 +303,15 @@ class FText UCrUW_ArmoryWeaponSlot::GetCostText()
 
 	Params::CrUW_ArmoryWeaponSlot_GetCostText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmoryWeaponSlot", "GetCostText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -286,7 +331,10 @@ void UCrUW_ArmoryWeaponSlot::SetWeaponIcon(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmoryWeaponSlot", "SetWeaponIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -304,7 +352,10 @@ void UCrUW_ArmoryWeaponSlot::UnlockWeapon(const class UCrWeaponItemDataBase* Wea
 
 	Parms.Weapon = Weapon;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmoryWeaponSlot", "UnlockWeapon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -318,12 +369,15 @@ void UCrUW_CheatBuildindingCategoryButton::OnCategoryButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatBuildindingCategoryButton", "OnCategoryButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildindingCategoryButton", "OnCategoryButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -341,7 +395,10 @@ void UCrUW_CheatBuildindingCategoryButton::OnCategoryTypeChange(ECrBuildingType 
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildindingCategoryButton", "OnCategoryTypeChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -361,12 +418,15 @@ void UCrUW_CheatBuildindingCategoryButton::SetCategoryType(ECrBuildingType InTyp
 
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildindingCategoryButton", "SetCategoryType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -378,18 +438,21 @@ void UCrUW_CheatBuildindingCategoryButton::SetCategoryType(ECrBuildingType InTyp
 void ICrTabButtonInterface::SetTabLabelInfo(const struct FCrTabDescriptor& TabDescriptor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"SetTabLabelInfo", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"SetTabLabelInfo", FnName));
 
 	Params::CrTabButtonInterface_SetTabLabelInfo Parms{};
 
 	Parms.TabDescriptor = std::move(TabDescriptor);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrTabButtonInterface", "SetTabLabelInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -403,12 +466,15 @@ void UCrUW_ActivatableWidget::BindCloseActions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ActivatableWidget", "BindCloseActions");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActivatableWidget", "BindCloseActions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -428,7 +494,10 @@ void UCrUW_ActivatableWidget::OnWidgetInitialized(class AActor* InActor, class A
 	Parms.InActor = InActor;
 	Parms.InPc = InPc;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ActivatableWidget", "OnWidgetInitialized"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -442,12 +511,15 @@ void UCrUW_ActivatableWidget::TurnOffCloseAction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ActivatableWidget", "TurnOffCloseAction");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActivatableWidget", "TurnOffCloseAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -461,12 +533,15 @@ void UCrUW_ActivatableWidget::TurnOnCloseAction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ActivatableWidget", "TurnOnCloseAction");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActivatableWidget", "TurnOnCloseAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -484,7 +559,10 @@ void UCrUW_BaseCoreDeconstructionBottomPanel::SetDeconstractionTime(int32 TimeIn
 
 	Parms.TimeInSeconds = TimeInSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionBottomPanel", "SetDeconstractionTime"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -505,12 +583,15 @@ struct FColor UUIItemTypesColors::GetTypeColor(EUIItemType Type)
 
 	Parms.Type = Type;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "UIItemTypesColors", "GetTypeColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -526,12 +607,15 @@ void UCrUW_SettingsProxy::ApplyChanges()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SettingsProxy", "ApplyChanges");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "ApplyChanges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -549,12 +633,15 @@ bool UCrUW_SettingsProxy::AttemptToPopNavigation()
 
 	Params::CrUW_SettingsProxy_AttemptToPopNavigation Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "AttemptToPopNavigation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -570,12 +657,15 @@ void UCrUW_SettingsProxy::CancelChanges()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SettingsProxy", "CancelChanges");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "CancelChanges"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -597,12 +687,15 @@ class UGameSettingCollection* UCrUW_SettingsProxy::GetSettingCollection(class FN
 
 	Parms.SettingDevName = SettingDevName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "GetSettingCollection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (HasAnySettings != nullptr)
 		*HasAnySettings = Parms.HasAnySettings;
@@ -627,12 +720,15 @@ void UCrUW_SettingsProxy::NavigateToSetting(class FName SettingDevName)
 
 	Parms.SettingDevName = SettingDevName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "NavigateToSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -652,12 +748,15 @@ void UCrUW_SettingsProxy::NavigateToSettings(const TArray<class FName>& SettingD
 
 	Parms.SettingDevNames = std::move(SettingDevNames);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "NavigateToSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -677,12 +776,15 @@ void UCrUW_SettingsProxy::OnSelectedTabEvent(class FName TabId)
 
 	Parms.TabId = TabId;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "OnSelectedTabEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -700,12 +802,15 @@ void UCrUW_SettingsProxy::OnSettingsDirtyStateChanged(bool bSettingsDirty)
 
 	Parms.bSettingsDirty = bSettingsDirty;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "OnSettingsDirtyStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -723,12 +828,15 @@ bool UCrUW_SettingsProxy::HaveSettingsBeenChanged() const
 
 	Params::CrUW_SettingsProxy_HaveSettingsBeenChanged Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsProxy", "HaveSettingsBeenChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -744,12 +852,15 @@ void UCrUW_SettingScreen::HandleApplyAction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SettingScreen", "HandleApplyAction");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingScreen", "HandleApplyAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -767,7 +878,10 @@ void UCrUW_SettingScreen::PlayClickSound(ESoundToPlay Sound)
 
 	Parms.Sound = Sound;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingScreen", "PlayClickSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -781,12 +895,15 @@ void UCrUW_SettingScreen::RestoreDefaultClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SettingScreen", "RestoreDefaultClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingScreen", "RestoreDefaultClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -798,7 +915,10 @@ void UCrUW_SettingScreen::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingScreen", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -818,12 +938,15 @@ void UCrUW_SettingScreen::ShowControllLayout(bool bShow)
 
 	Parms.bShow = bShow;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingScreen", "ShowControllLayout"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -841,12 +964,15 @@ class UCrUW_CharacterSelectionMenu* ACrHUD::GetProfessionSelectionWidget()
 
 	Params::CrHUD_GetProfessionSelectionWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrHUD", "GetProfessionSelectionWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -862,12 +988,15 @@ void ACrHUD::OnShowObjectivesHUD()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrHUD", "OnShowObjectivesHUD");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrHUD", "OnShowObjectivesHUD"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -886,12 +1015,15 @@ TSubclassOf<class UUserWidget> UCrWidgetFactory::FindWidgetClassForData(const cl
 
 	Parms.Data = Data;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrWidgetFactory", "FindWidgetClassForData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -913,12 +1045,15 @@ void UCrMainMenuScalabilityOverrides::ApplyScalabilityOverrides(const TArray<cla
 
 	Parms.Commands = std::move(Commands);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMainMenuScalabilityOverrides", "ApplyScalabilityOverrides"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -938,12 +1073,15 @@ void UCrMainMenuScalabilityOverrides::ResetScalabilityOverrides(const TArray<cla
 
 	Parms.Commands = std::move(Commands);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMainMenuScalabilityOverrides", "ResetScalabilityOverrides"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -970,12 +1108,15 @@ void UCrMapManuSubsystem::AntennaUncoverPlayerFogOfWar(const struct FCrMassPersi
 	Parms.Location = std::move(Location);
 	Parms.UncoverSizeMultiplier = UncoverSizeMultiplier;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "AntennaUncoverPlayerFogOfWar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Success != nullptr)
 		*Success = Parms.Success;
@@ -992,12 +1133,15 @@ void UCrMapManuSubsystem::OnAntennasOwnerReplicated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrMapManuSubsystem", "OnAntennasOwnerReplicated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "OnAntennasOwnerReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1017,12 +1161,15 @@ void UCrMapManuSubsystem::OnBuildingRename(const struct FCrMassEntityReplication
 
 	Parms.Entity = std::move(Entity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "OnBuildingRename"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1042,12 +1189,15 @@ void UCrMapManuSubsystem::OnCheatFogOfWarClear(int32 FogValue)
 
 	Parms.FogValue = FogValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "OnCheatFogOfWarClear"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1067,12 +1217,15 @@ void UCrMapManuSubsystem::OnCheatShowDebugMapBorderTexture(bool Show)
 
 	Parms.Show = Show;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "OnCheatShowDebugMapBorderTexture"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1092,12 +1245,15 @@ void UCrMapManuSubsystem::OnGameStateSetEvent(class AGameStateBase* GameState)
 
 	Parms.GameState = GameState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "OnGameStateSetEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1111,12 +1267,15 @@ void UCrMapManuSubsystem::OnWorldBeginPlayFinished()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrMapManuSubsystem", "OnWorldBeginPlayFinished");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrMapManuSubsystem", "OnWorldBeginPlayFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1130,12 +1289,15 @@ void UCrUW_BrightnessEditor::HandleBackClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BrightnessEditor", "HandleBackClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BrightnessEditor", "HandleBackClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1149,12 +1311,15 @@ void UCrUW_BrightnessEditor::HandleDoneClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BrightnessEditor", "HandleDoneClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BrightnessEditor", "HandleDoneClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1168,19 +1333,22 @@ void UCrUW_BrightnessEditor::HandleDoneClicked()
 bool UCrUW_BrightnessEditor::ExecuteActionForSetting(const struct FGameplayTag& ActionTag, class UGameSetting* InSetting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExecuteActionForSetting", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGameSettingActionInterface::StaticClass(), GetStaticName(L"ExecuteActionForSetting", FnName));
 
 	Params::GameSettingActionInterface_ExecuteActionForSetting Parms{};
 
 	Parms.ActionTag = std::move(ActionTag);
 	Parms.InSetting = InSetting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingActionInterface", "ExecuteActionForSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1203,12 +1371,15 @@ class USoundBase* UCrUIAudioData::GetSound(EUIAudioSoundType Type)
 
 	Parms.Type = Type;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUIAudioData", "GetSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1228,7 +1399,10 @@ void UCrUW_AbandonBaseCounter::SetFinishedTextStyle(bool bFinished)
 
 	Parms.bFinished = bFinished;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseCounter", "SetFinishedTextStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1240,7 +1414,10 @@ void UCrUW_AbandonBaseCounter::SetNameByType()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNameByType", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseCounter", "SetNameByType"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1258,7 +1435,10 @@ void UCrUW_AbandonBaseInfo::BP_OnAbandonBaseCompleted(const struct FLinearColor&
 
 	Parms.FinishedColor = std::move(FinishedColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "BP_OnAbandonBaseCompleted"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1276,7 +1456,10 @@ void UCrUW_AbandonBaseInfo::BP_OnShowAbandonBaseInfo(bool ShowImmediately)
 
 	Parms.ShowImmediately = ShowImmediately;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "BP_OnShowAbandonBaseInfo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1288,7 +1471,10 @@ void UCrUW_AbandonBaseInfo::InitTexts()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitTexts", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "InitTexts"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1308,12 +1494,15 @@ void UCrUW_AbandonBaseInfo::OnAbandonBaseItemsArrayCollected(const struct FGuid&
 
 	Parms.CrAbandonBaseData = std::move(CrAbandonBaseData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "OnAbandonBaseItemsArrayCollected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1333,12 +1522,15 @@ void UCrUW_AbandonBaseInfo::OnAbandonBaseStatusChanged(const struct FCrAbandonBa
 
 	Parms.CrAbandonBaseData = std::move(CrAbandonBaseData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "OnAbandonBaseStatusChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1350,7 +1542,10 @@ void UCrUW_AbandonBaseInfo::ResetBaseIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ResetBaseIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "ResetBaseIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1370,7 +1565,10 @@ void UCrUW_AbandonBaseInfo::SetInfectionStatus(bool bInInfected, bool bIsInfecti
 	Parms.bInInfected = bInInfected;
 	Parms.bIsInfectionPresent = bIsInfectionPresent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AbandonBaseInfo", "SetInfectionStatus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1384,12 +1582,15 @@ void UCrUW_ActionButton::ButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ActionButton", "ButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "ButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1403,12 +1604,15 @@ void UCrUW_ActionButton::ButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ActionButton", "ButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "ButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1426,12 +1630,15 @@ class UButton* UCrUW_ActionButton::GetOverlayButton()
 
 	Params::CrUW_ActionButton_GetOverlayButton Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "GetOverlayButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1455,12 +1662,15 @@ void UCrUW_ActionButton::SetAction(const struct FDataTableRowHandle& InBindingHa
 	Parms.InBindingHandle = std::move(InBindingHandle);
 	Parms.ShowText = ShowText;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "SetAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1480,12 +1690,15 @@ void UCrUW_ActionButton::SetActionIcon(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "SetActionIcon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1503,7 +1716,10 @@ void UCrUW_ActionButton::SetActionNamePadding(bool bSet)
 
 	Parms.bSet = bSet;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "SetActionNamePadding"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1521,7 +1737,10 @@ void UCrUW_ActionButton::SetButtonEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "SetButtonEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1539,7 +1758,10 @@ void UCrUW_ActionButton::SetColors(const class UCrCommonUIColorsDevSettings* Set
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1559,12 +1781,15 @@ void UCrUW_ActionButton::SetInputActionWidgetVisibility(bool bInVisible)
 
 	Parms.bInVisible = bInVisible;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ActionButton", "SetInputActionWidgetVisibility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1578,12 +1803,15 @@ void UCrUW_AdvanceInputActionWidget::OnInputSettingsApplied()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_AdvanceInputActionWidget", "OnInputSettingsApplied");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AdvanceInputActionWidget", "OnInputSettingsApplied"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1601,7 +1829,10 @@ void UCrUW_AdvanceInputActionWidget::SetLongKeyVersion(bool bInLongKey) const
 
 	Parms.bInLongKey = bInLongKey;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AdvanceInputActionWidget", "SetLongKeyVersion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1613,7 +1844,10 @@ void UCrUW_AlienObeliskWarning::BP_ResetDisplayValues()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_ResetDisplayValues", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "BP_ResetDisplayValues"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1631,7 +1865,10 @@ void UCrUW_AlienObeliskWarning::BP_SetAlienSignatures(const TArray<float>& Alien
 
 	Parms.AlienSignatures = std::move(AlienSignatures);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "BP_SetAlienSignatures"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1645,12 +1882,15 @@ void UCrUW_AlienObeliskWarning::OnBaseCoreReplicationHelperReplicated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_AlienObeliskWarning", "OnBaseCoreReplicationHelperReplicated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "OnBaseCoreReplicationHelperReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1670,12 +1910,15 @@ void UCrUW_AlienObeliskWarning::OnHUDAlienActivityAlienSignatureChanged(float Al
 
 	Parms.AlienSignature = AlienSignature;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "OnHUDAlienActivityAlienSignatureChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1695,12 +1938,15 @@ void UCrUW_AlienObeliskWarning::OnHUDAlienActivityCoreIntegrity(float CoreIntegr
 
 	Parms.CoreIntegrity = CoreIntegrity;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "OnHUDAlienActivityCoreIntegrity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1720,12 +1966,15 @@ void UCrUW_AlienObeliskWarning::OnHUDAlienActivityTypeChanged(EHUDAlienActivityT
 
 	Parms.ActivityType = ActivityType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "OnHUDAlienActivityTypeChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1743,7 +1992,10 @@ void UCrUW_AlienObeliskWarning::RefreshVisuals(EHUDAlienActivityType AlienActivi
 
 	Parms.AlienActivityType = AlienActivityType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "RefreshVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1755,7 +2007,10 @@ void UCrUW_AlienObeliskWarning::RunBlinkAnimation()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunBlinkAnimation", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "RunBlinkAnimation"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1775,7 +2030,10 @@ void UCrUW_AlienObeliskWarning::SetCoreIntegrityBar(float IntegrityValue, const 
 	Parms.IntegrityValue = IntegrityValue;
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AlienObeliskWarning", "SetCoreIntegrityBar"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1797,7 +2055,10 @@ void UCrUW_Analyzer::AddResultRow(const struct FSlateBrush& InBrush, const class
 	Parms.InText = std::move(InText);
 	Parms.Count = Count;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Analyzer", "AddResultRow"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1809,7 +2070,10 @@ void UCrUW_Analyzer::ClearResultBox()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearResultBox", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_Analyzer", "ClearResultBox"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1823,12 +2087,15 @@ void UCrUW_Analyzer::HandleClaimClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Analyzer", "HandleClaimClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Analyzer", "HandleClaimClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1848,12 +2115,15 @@ void UCrUW_Analyzer::NativeOnDataPointsChanged(int32 InDataPoints)
 
 	Parms.InDataPoints = InDataPoints;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Analyzer", "NativeOnDataPointsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1877,7 +2147,10 @@ void UCrUW_Analyzer::SetColors(const struct FLinearColor& NormalOrangeColor, con
 	Parms.NormalColor = std::move(NormalColor);
 	Parms.DisabledColor = std::move(DisabledColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Analyzer", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1899,7 +2172,10 @@ void UCrUW_Analyzer::SetRecycleNumberText(bool Visible, bool Enable, int32 Numbe
 	Parms.Enable = Enable;
 	Parms.Number = Number;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Analyzer", "SetRecycleNumberText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -1913,12 +2189,15 @@ void UCrUW_AntennaActivated::HandleTriggerFadeOut()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_AntennaActivated", "HandleTriggerFadeOut");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AntennaActivated", "HandleTriggerFadeOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1942,12 +2221,15 @@ void UCrUW_AntennaActivated::OnAntennaActivated(const struct FCrMassPersistentEn
 	Parms.Location = std::move(Location);
 	Parms.UncoverMultipler = UncoverMultipler;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AntennaActivated", "OnAntennaActivated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1961,12 +2243,15 @@ void UCrUW_AntennaActivated::OnAntennasOwnerReplicated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_AntennaActivated", "OnAntennasOwnerReplicated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AntennaActivated", "OnAntennasOwnerReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1978,7 +2263,10 @@ void UCrUW_AntennaActivated::TriggerFadeIn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeIn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AntennaActivated", "TriggerFadeIn"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1990,7 +2278,10 @@ void UCrUW_AntennaActivated::TriggerFadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOut", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AntennaActivated", "TriggerFadeOut"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -2008,12 +2299,15 @@ class UCrWeaponComponent* UCrUW_Armory::GetWeaponComponent()
 
 	Params::CrUW_Armory_GetWeaponComponent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "GetWeaponComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2027,7 +2321,10 @@ void UCrUW_Armory::HideAllCost()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideAllCost", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "HideAllCost"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -2041,12 +2338,15 @@ void UCrUW_Armory::OnConfirmButtonPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Armory", "OnConfirmButtonPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "OnConfirmButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2064,7 +2364,10 @@ void UCrUW_Armory::SetColors(const class UCrCommonUIColorsDevSettings* Settings)
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2084,12 +2387,15 @@ void UCrUW_Armory::SetCurrentWeapon(int32 CurrentSlotIndex)
 
 	Parms.CurrentSlotIndex = CurrentSlotIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "SetCurrentWeapon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2101,7 +2407,10 @@ void UCrUW_Armory::SetDefaultSlot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultSlot", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "SetDefaultSlot"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -2119,7 +2428,10 @@ void UCrUW_Armory::SetHasEnoughResources(bool bHas)
 
 	Parms.bHas = bHas;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "SetHasEnoughResources"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2137,7 +2449,10 @@ void UCrUW_Armory::SetModsNumber(int32 Num)
 
 	Parms.Num = Num;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "SetModsNumber"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2155,7 +2470,10 @@ void UCrUW_Armory::SetWeaponName(const class FText& InName)
 
 	Parms.InName = std::move(InName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "SetWeaponName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2175,7 +2493,10 @@ void UCrUW_Armory::UpdateAllCost(const struct FSlateBrush& InBrush, const class 
 	Parms.InBrush = std::move(InBrush);
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Armory", "UpdateAllCost"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2193,12 +2514,15 @@ struct FSlateBrush UCrUW_ArmorySlot::GetCostIcon()
 
 	Params::CrUW_ArmorySlot_GetCostIcon Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmorySlot", "GetCostIcon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2218,12 +2542,15 @@ class FText UCrUW_ArmorySlot::GetCostText()
 
 	Params::CrUW_ArmorySlot_GetCostText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmorySlot", "GetCostText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2243,7 +2570,10 @@ void UCrUW_ArmorySlot::UnlockMod(class UCrWeaponModDataAsset* InModData)
 
 	Parms.InModData = InModData;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmorySlot", "UnlockMod"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2262,7 +2592,10 @@ bool UCrUW_ArmoryWeaponDetails::IsModUnlocked(class UCrWeaponModDataAsset* InMod
 
 	Parms.InModData = InModData;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmoryWeaponDetails", "IsModUnlocked"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2283,7 +2616,10 @@ bool UCrUW_ArmoryWeaponDetails::IsWeaponUnlocked(class UCrWeaponItemDataBase* We
 
 	Parms.Weapon = Weapon;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ArmoryWeaponDetails", "IsWeaponUnlocked"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2303,12 +2639,15 @@ class UUserWidget* UCrUW_AttributeBar::NativeGetTooltipWidget()
 
 	Params::CrUW_AttributeBar_NativeGetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "NativeGetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2330,12 +2669,15 @@ void UCrUW_AttributeBar::OnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "OnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2355,12 +2697,15 @@ void UCrUW_AttributeBar::OnUnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "OnUnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2378,7 +2723,10 @@ void UCrUW_AttributeBar::SetAttributeIcon(EAttributeType InType)
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "SetAttributeIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2398,12 +2746,15 @@ void UCrUW_AttributeBar::SetCharacterData(const struct FCrPlayerAttributeSaveDat
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "SetCharacterData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2423,12 +2774,15 @@ void UCrUW_AttributeBar::SetPlayerState(const struct FGameplayAttribute& InAttri
 
 	Parms.InAttribute = std::move(InAttribute);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "SetPlayerState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2448,12 +2802,15 @@ void UCrUW_AttributeBar::SetStatData(const struct FCrSurvivalStat& InStat)
 
 	Parms.InStat = std::move(InStat);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeBar", "SetStatData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2475,12 +2832,15 @@ void UCrUW_AttributeStatsWidget::OnFoodItemHighlighted(const class UAuItemDataBa
 	Parms.InItem = InItem;
 	Parms.bHighlighted = bHighlighted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeStatsWidget", "OnFoodItemHighlighted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2505,12 +2865,15 @@ class UCrUW_AttributeBar* UCrUW_AttributeStatsWidget::SetupBar(const struct FCrC
 	Parms.Type = Type;
 	Parms.HasSavedValue = HasSavedValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeStatsWidget", "SetupBar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2533,12 +2896,15 @@ class UCrUW_AttributeBar* UCrUW_AttributeStatsWidget::SetupPlayerBar(EAttributeT
 
 	Parms.Type = Type;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeStatsWidget", "SetupPlayerBar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -2564,12 +2930,15 @@ void UCrUW_AttributeWarningIcon::OnPossessedPawnChanged(class APlayerState* Play
 	Parms.NewPawn = NewPawn;
 	Parms.OldPawn = OldPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeWarningIcon", "OnPossessedPawnChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2589,12 +2958,15 @@ void UCrUW_AttributeWarningIcon::SetPlayerState(class APlayerState* PlayerState_
 
 	Parms.PlayerState_0 = PlayerState_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AttributeWarningIcon", "SetPlayerState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2608,12 +2980,15 @@ void UCrUW_AutosaveNotice::NativeOnAutosaveStart()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_AutosaveNotice", "NativeOnAutosaveStart");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AutosaveNotice", "NativeOnAutosaveStart"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2633,12 +3008,15 @@ void UCrUW_AutosaveNotice::NativeOnAutosaveWarning(float WarningDuration)
 
 	Parms.WarningDuration = WarningDuration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_AutosaveNotice", "NativeOnAutosaveWarning"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2650,7 +3028,10 @@ void UCrUW_AutosaveNotice::OnAutosaveEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAutosaveEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AutosaveNotice", "OnAutosaveEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -2662,7 +3043,10 @@ void UCrUW_AutosaveNotice::OnAutosaveStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnAutosaveStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_AutosaveNotice", "OnAutosaveStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -2680,7 +3064,10 @@ void UCrUW_AutosaveNotice::OnAutosaveWarning(float WarningDuration)
 
 	Parms.WarningDuration = WarningDuration;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_AutosaveNotice", "OnAutosaveWarning"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2702,7 +3089,10 @@ void UCrUW_BaseCoreCooling::BP_SetCapacityBar(float ShowValue, float MaxValue, f
 	Parms.MaxValue = MaxValue;
 	Parms.AdditionalChange = AdditionalChange;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "BP_SetCapacityBar"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2720,7 +3110,10 @@ void UCrUW_BaseCoreCooling::BP_SetInternalVisibility(bool Visible)
 
 	Parms.Visible = Visible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "BP_SetInternalVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2738,7 +3131,10 @@ void UCrUW_BaseCoreCooling::BP_SetLowerBarBlinkingValue(float Opacity)
 
 	Parms.Opacity = Opacity;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "BP_SetLowerBarBlinkingValue"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2758,12 +3154,15 @@ void UCrUW_BaseCoreCooling::ForceShowBuildingCoolingCapacity(const class UCrBuil
 
 	Parms.CurrentData = CurrentData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "ForceShowBuildingCoolingCapacity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2785,12 +3184,15 @@ void UCrUW_BaseCoreCooling::OnWeaponEquipped(const struct FAuEquippedWeapon& New
 	Parms.NewWeapon = std::move(NewWeapon);
 	Parms.OldWeapon = std::move(OldWeapon);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "OnWeaponEquipped"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2810,12 +3212,15 @@ void UCrUW_BaseCoreCooling::StartLowerBarBlinking(bool Force)
 
 	Parms.Force = Force;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "StartLowerBarBlinking"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2829,12 +3234,15 @@ void UCrUW_BaseCoreCooling::StopLowerBarBlinking()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreCooling", "StopLowerBarBlinking");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCooling", "StopLowerBarBlinking"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2848,12 +3256,15 @@ void UCrUW_RecipeTableRecipeRequirement::DebugAddItemsToInventory()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableRecipeRequirement", "DebugAddItemsToInventory");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeRequirement", "DebugAddItemsToInventory"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2867,12 +3278,15 @@ void UCrUW_RecipeTableRecipeRequirement::HandleInputButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableRecipeRequirement", "HandleInputButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeRequirement", "HandleInputButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2886,12 +3300,15 @@ void UCrUW_RecipeTableRecipeRequirement::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableRecipeRequirement", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeRequirement", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2909,7 +3326,10 @@ void UCrUW_BaseCoreCostRequirement::BP_SetButtonInsertState(ECrBaseCoreCostRequi
 
 	Parms.ButtonInsertState = ButtonInsertState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCostRequirement", "BP_SetButtonInsertState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2927,7 +3347,10 @@ void UCrUW_BaseCoreCostRequirement::BP_SetButtonState(ECrBaseCoreCostRequirement
 
 	Parms.State = State;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCostRequirement", "BP_SetButtonState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -2947,12 +3370,15 @@ void UCrUW_BaseCoreCostRequirement::ForceButtonEnabled(bool ButtonEnabled)
 
 	Parms.ButtonEnabled = ButtonEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCostRequirement", "ForceButtonEnabled"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2966,12 +3392,15 @@ void UCrUW_BaseCoreCostRequirement::HandleBaseCoreInputButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreCostRequirement", "HandleBaseCoreInputButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCostRequirement", "HandleBaseCoreInputButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -2985,12 +3414,15 @@ void UCrUW_BaseCoreCostRequirement::SetClaimed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreCostRequirement", "SetClaimed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreCostRequirement", "SetClaimed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3010,12 +3442,15 @@ void UCrUW_BaseCoreDeconstruction::OnDeconstructionStateChanged(bool Started)
 
 	Parms.Started = Started;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstruction", "OnDeconstructionStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3035,12 +3470,15 @@ void UCrUW_BaseCoreDeconstruction::SetDeconstructionBlockerInfo(bool Avaiable)
 
 	Parms.Avaiable = Avaiable;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstruction", "SetDeconstructionBlockerInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3054,12 +3492,15 @@ void UCrUW_BaseCoreDeconstructionProgress::DeconstructionButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreDeconstructionProgress", "DeconstructionButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "DeconstructionButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3073,12 +3514,15 @@ void UCrUW_BaseCoreDeconstructionProgress::DeconstructionButtonPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreDeconstructionProgress", "DeconstructionButtonPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "DeconstructionButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3098,12 +3542,15 @@ void UCrUW_BaseCoreDeconstructionProgress::OnBaseCoreDeconstructionCountAborted(
 
 	Parms.BaseCore = std::move(BaseCore);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "OnBaseCoreDeconstructionCountAborted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3121,7 +3568,10 @@ void UCrUW_BaseCoreDeconstructionProgress::SetShowProgress(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "SetShowProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3139,7 +3589,10 @@ void UCrUW_BaseCoreDeconstructionProgress::SetStopIcon(bool bStoped)
 
 	Parms.bStoped = bStoped;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "SetStopIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3157,7 +3610,10 @@ void UCrUW_BaseCoreDeconstructionProgress::UpdateProgress(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "UpdateProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3177,7 +3633,10 @@ void UCrUW_BaseCoreDeconstructionProgress::UpdateProgressByDigits(int32 Ones, in
 	Parms.Ones = Ones;
 	Parms.Decs = Decs;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreDeconstructionProgress", "UpdateProgressByDigits"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3195,7 +3654,10 @@ void UCrUW_BaseCoreLevelWidget::BP_SetColors(const class UCrCommonUIColorsDevSet
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "BP_SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3215,7 +3677,10 @@ void UCrUW_BaseCoreLevelWidget::BP_SetupUpgradeLevelInfo(int32 Level, int32 Cool
 	Parms.Level = Level;
 	Parms.CoolingCapacity = CoolingCapacity;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "BP_SetupUpgradeLevelInfo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3235,7 +3700,10 @@ void UCrUW_BaseCoreLevelWidget::BP_SetupUpgradeState(bool Locked, bool Construct
 	Parms.Locked = Locked;
 	Parms.Constructed = Constructed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "BP_SetupUpgradeState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3249,12 +3717,15 @@ void UCrUW_BaseCoreLevelWidget::DropDawnButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreLevelWidget", "DropDawnButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "DropDawnButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3268,12 +3739,15 @@ void UCrUW_BaseCoreLevelWidget::DropDawnButtonPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreLevelWidget", "DropDawnButtonPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "DropDawnButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3287,12 +3761,15 @@ void UCrUW_BaseCoreLevelWidget::UpgradeLevelChosenHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreLevelWidget", "UpgradeLevelChosenHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "UpgradeLevelChosenHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3306,12 +3783,15 @@ void UCrUW_BaseCoreLevelWidget::UpgradeLevelChosenPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreLevelWidget", "UpgradeLevelChosenPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreLevelWidget", "UpgradeLevelChosenPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3335,7 +3815,10 @@ void UCrUW_BaseCoreUpgrade::BP_DisplayCannotUpgradeReason(bool NotEnoughResource
 	Parms.Attack = Attack;
 	Parms.Level = Level;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "BP_DisplayCannotUpgradeReason"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3353,7 +3836,10 @@ void UCrUW_BaseCoreUpgrade::BP_EnableUpdateButtonConfirm(bool Enable)
 
 	Parms.Enable = Enable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "BP_EnableUpdateButtonConfirm"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3371,7 +3857,10 @@ void UCrUW_BaseCoreUpgrade::BP_OnDebugUpgradeSwitched(bool IsOn)
 
 	Parms.IsOn = IsOn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "BP_OnDebugUpgradeSwitched"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3389,7 +3878,10 @@ void UCrUW_BaseCoreUpgrade::BP_SetResourcesFulfilledState(bool Fulfilled)
 
 	Parms.Fulfilled = Fulfilled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "BP_SetResourcesFulfilledState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3401,7 +3893,10 @@ void UCrUW_BaseCoreUpgrade::BP_ShowBaseCoreFullyUpgraded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_ShowBaseCoreFullyUpgraded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "BP_ShowBaseCoreFullyUpgraded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -3423,7 +3918,10 @@ void UCrUW_BaseCoreUpgrade::BP_UpdateButtonChooseLevel(EChoosingLevelButtonState
 	Parms.LevelChosen = LevelChosen;
 	Parms.AdditionalCapacity = AdditionalCapacity;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "BP_UpdateButtonChooseLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3437,12 +3935,15 @@ void UCrUW_BaseCoreUpgrade::OnBaseCoreAttackChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnBaseCoreAttackChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnBaseCoreAttackChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3462,12 +3963,15 @@ void UCrUW_BaseCoreUpgrade::OnBaseCoreReplication(const struct FCrBaseCoreData& 
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnBaseCoreReplication"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3481,12 +3985,15 @@ void UCrUW_BaseCoreUpgrade::OnBaseCoreUpgradeDataChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnBaseCoreUpgradeDataChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnBaseCoreUpgradeDataChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3500,12 +4007,15 @@ void UCrUW_BaseCoreUpgrade::OnChooseLevelHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnChooseLevelHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnChooseLevelHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3519,12 +4029,15 @@ void UCrUW_BaseCoreUpgrade::OnChooseLevelPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnChooseLevelPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnChooseLevelPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3538,12 +4051,15 @@ void UCrUW_BaseCoreUpgrade::OnConfirmButtonCoreHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnConfirmButtonCoreHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnConfirmButtonCoreHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3557,12 +4073,15 @@ void UCrUW_BaseCoreUpgrade::OnConfirmButtonCorePressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnConfirmButtonCorePressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnConfirmButtonCorePressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3576,12 +4095,15 @@ void UCrUW_BaseCoreUpgrade::OnDebugButtonCorePressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnDebugButtonCorePressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnDebugButtonCorePressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3595,12 +4117,15 @@ void UCrUW_BaseCoreUpgrade::OnDebugButtonUpgradeCorePressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BaseCoreUpgrade", "OnDebugButtonUpgradeCorePressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnDebugButtonUpgradeCorePressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3622,12 +4147,15 @@ void UCrUW_BaseCoreUpgrade::OnRequirementItemButtonPressed(class UCrUW_BaseCoreC
 	Parms.ButtonPressed = ButtonPressed;
 	Parms.ItemClass = ItemClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnRequirementItemButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3647,12 +4175,15 @@ void UCrUW_BaseCoreUpgrade::OnUpgradeLevelChosen(int32 Level)
 
 	Parms.Level = Level;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "OnUpgradeLevelChosen"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3670,7 +4201,10 @@ void UCrUW_BaseCoreUpgrade::SetBaseCoreUpgradeDescription(const class FString& D
 
 	Parms.Description = std::move(Description);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseCoreUpgrade", "SetBaseCoreUpgradeDescription"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3688,7 +4222,10 @@ void UCrUW_BaseOption::SetHoverVisuals(bool bHovered)
 
 	Parms.bHovered = bHovered;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseOption", "SetHoverVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3700,7 +4237,10 @@ void UCrUW_BaseOption::SetNoBottomLine()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNoBottomLine", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BaseOption", "SetNoBottomLine"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -3718,7 +4258,10 @@ void UCrUW_BTConstrucionHud::OnPlaceStateChange(EAuAPlacementConditionResult New
 
 	Parms.NewState = NewState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BTConstrucionHud", "OnPlaceStateChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3736,7 +4279,10 @@ void UCrUW_BTConstrucionHud::SetStability(float Value)
 
 	Parms.Value = Value;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BTConstrucionHud", "SetStability"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3756,12 +4302,15 @@ void UCrUW_BTConstrucionHud::SetStabilityText(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BTConstrucionHud", "SetStabilityText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3781,7 +4330,10 @@ void UCrUW_BTDeconstrucionHud::OnPawnPossessedChanged(class APawn* OldPawn, clas
 	Parms.OldPawn = OldPawn;
 	Parms.NewPawn = NewPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BTDeconstrucionHud", "OnPawnPossessedChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3801,12 +4353,15 @@ void UCrUW_BTDeconstrucionHud::SetInProgress(bool Set)
 
 	Parms.Set = Set;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BTDeconstrucionHud", "SetInProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3824,7 +4379,10 @@ void UCrUW_BuildingCopyMessagePopup::SetupMessage(ECrHUDMessage MessageType)
 
 	Parms.MessageType = MessageType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingCopyMessagePopup", "SetupMessage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3836,7 +4394,10 @@ void UCrUW_BuildingCopyMessagePopup::TriggerFadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOut", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingCopyMessagePopup", "TriggerFadeOut"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -3848,7 +4409,10 @@ void UCrUW_BuildingRefund::DeleteAllEntries()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"DeleteAllEntries", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingRefund", "DeleteAllEntries"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -3866,7 +4430,10 @@ void UCrUW_BuildingRefund::OnEntryCreated(class UCrUW_BuildingRefundEntry* Creat
 
 	Parms.CreatedEntry = CreatedEntry;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingRefund", "OnEntryCreated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3886,12 +4453,15 @@ void UCrUW_BuildingRefund::SetupInfo(class ACrBuildingActorBase* InBuilding)
 
 	Parms.InBuilding = InBuilding;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingRefund", "SetupInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3909,12 +4479,15 @@ class FText UCrUW_BuildingDeconstructionInfo::GetInteractionDisplayName()
 
 	Params::CrUW_BuildingDeconstructionInfo_GetInteractionDisplayName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingDeconstructionInfo", "GetInteractionDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -3936,7 +4509,10 @@ void UCrUW_BuildingDeconstructionInfo::OnPawnPossessedChanged(class APawn* OldPa
 	Parms.OldPawn = OldPawn;
 	Parms.NewPawn = NewPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingDeconstructionInfo", "OnPawnPossessedChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -3948,7 +4524,10 @@ void UCrUW_BuildingDeconstructionInfo::OnSetupInfo()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSetupInfo", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingDeconstructionInfo", "OnSetupInfo"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -3970,12 +4549,15 @@ void UCrUW_BuildingInfo::HandleOnConnectionAdded(const struct FCrMassEntityRepli
 	Parms.InSender = std::move(InSender);
 	Parms.InReceiver = std::move(InReceiver);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfo", "HandleOnConnectionAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -3997,12 +4579,15 @@ void UCrUW_BuildingInfo::HandleOnConnectionRemoved(const struct FCrMassEntityRep
 	Parms.InSender = std::move(InSender);
 	Parms.InReceiver = std::move(InReceiver);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfo", "HandleOnConnectionRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4014,7 +4599,10 @@ void UCrUW_BuildingInfo::HideEfficiencyBox()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideEfficiencyBox", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfo", "HideEfficiencyBox"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4026,7 +4614,10 @@ void UCrUW_BuildingInfo::HideSendersBox()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideSendersBox", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfo", "HideSendersBox"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4038,7 +4629,10 @@ void UCrUW_BuildingInfo::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfo", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4058,12 +4652,15 @@ void UCrUW_BuildingInfoRow::InitRowName(const class FText& InValue)
 
 	Parms.InValue = std::move(InValue);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoRow", "InitRowName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4077,12 +4674,15 @@ void UCrUW_BuildingInfoStatus::CallDisable()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingInfoStatus", "CallDisable");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "CallDisable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4100,7 +4700,10 @@ void UCrUW_BuildingInfoStatus::SetBuildingDisabled(bool bDisabled)
 
 	Parms.bDisabled = bDisabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetBuildingDisabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4118,7 +4721,10 @@ void UCrUW_BuildingInfoStatus::SetBuildingIcon(const struct FSlateBrush& InIcon)
 
 	Parms.InIcon = std::move(InIcon);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetBuildingIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4136,7 +4742,10 @@ void UCrUW_BuildingInfoStatus::SetBuildingName(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetBuildingName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4154,7 +4763,10 @@ void UCrUW_BuildingInfoStatus::SetCanRename(bool CanRename)
 
 	Parms.CanRename = CanRename;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetCanRename"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4166,7 +4778,10 @@ void UCrUW_BuildingInfoStatus::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4184,7 +4799,10 @@ void UCrUW_BuildingInfoStatus::SetConnected(bool IsConnected)
 
 	Parms.IsConnected = IsConnected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetConnected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4202,7 +4820,10 @@ void UCrUW_BuildingInfoStatus::SetDisableBuildingVisibility(bool bDisabled)
 
 	Parms.bDisabled = bDisabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetDisableBuildingVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4220,7 +4841,10 @@ void UCrUW_BuildingInfoStatus::SetPower(bool IsOn)
 
 	Parms.IsOn = IsOn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetPower"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4238,7 +4862,10 @@ void UCrUW_BuildingInfoStatus::SetPowerIconVisibility(bool IsVisible_0)
 
 	Parms.IsVisible_0 = IsVisible_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetPowerIconVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4256,7 +4883,10 @@ void UCrUW_BuildingInfoStatus::SetResourceIconVisibility(bool IsVisible_0)
 
 	Parms.IsVisible_0 = IsVisible_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetResourceIconVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4274,7 +4904,10 @@ void UCrUW_BuildingInfoStatus::SetResources(bool Ok)
 
 	Parms.Ok = Ok;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetResources"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4294,7 +4927,10 @@ void UCrUW_BuildingInfoStatus::SetStatus(const struct FColor& BorderColor, const
 	Parms.BorderColor = std::move(BorderColor);
 	Parms.Status = std::move(Status);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetStatus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4312,7 +4948,10 @@ void UCrUW_BuildingInfoStatus::SetTemperature(bool Ok)
 
 	Parms.Ok = Ok;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetTemperature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4330,7 +4969,10 @@ void UCrUW_BuildingInfoStatus::SetTemperatureIconVisibility(bool IsVisible_0)
 
 	Parms.IsVisible_0 = IsVisible_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInfoStatus", "SetTemperatureIconVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4342,7 +4984,10 @@ void UCrUW_BuildingInGameInfo::InitBuildingInfo()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitBuildingInfo", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "InitBuildingInfo"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4362,7 +5007,10 @@ void UCrUW_BuildingInGameInfo::OnGridPowerChange(float NewPower, bool IsConnecte
 	Parms.NewPower = NewPower;
 	Parms.IsConnected = IsConnected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "OnGridPowerChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4382,7 +5030,10 @@ void UCrUW_BuildingInGameInfo::OnTemperatureChange(float NewTemperature, bool bW
 	Parms.NewTemperature = NewTemperature;
 	Parms.bWorkTemperature = bWorkTemperature;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "OnTemperatureChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4400,12 +5051,15 @@ float UCrUW_BuildingInGameInfo::GetBuildingPotentialPower() const
 
 	Params::CrUW_BuildingInGameInfo_GetBuildingPotentialPower Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetBuildingPotentialPower"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4425,12 +5079,15 @@ float UCrUW_BuildingInGameInfo::GetBuildingPower() const
 
 	Params::CrUW_BuildingInGameInfo_GetBuildingPower Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetBuildingPower"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4450,12 +5107,15 @@ float UCrUW_BuildingInGameInfo::GetCurrentHeat() const
 
 	Params::CrUW_BuildingInGameInfo_GetCurrentHeat Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetCurrentHeat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4475,12 +5135,15 @@ float UCrUW_BuildingInGameInfo::GetGridAddPower() const
 
 	Params::CrUW_BuildingInGameInfo_GetGridAddPower Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetGridAddPower"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4500,12 +5163,15 @@ float UCrUW_BuildingInGameInfo::GetGridPotentialAddPower() const
 
 	Params::CrUW_BuildingInGameInfo_GetGridPotentialAddPower Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetGridPotentialAddPower"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4525,12 +5191,15 @@ float UCrUW_BuildingInGameInfo::GetGridPotentialRemovePower() const
 
 	Params::CrUW_BuildingInGameInfo_GetGridPotentialRemovePower Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetGridPotentialRemovePower"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4550,12 +5219,15 @@ float UCrUW_BuildingInGameInfo::GetGridRemovePower() const
 
 	Params::CrUW_BuildingInGameInfo_GetGridRemovePower Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetGridRemovePower"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4575,12 +5247,15 @@ float UCrUW_BuildingInGameInfo::GetHeatCapacity() const
 
 	Params::CrUW_BuildingInGameInfo_GetHeatCapacity Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInGameInfo", "GetHeatCapacity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4594,7 +5269,10 @@ void UCrUW_BuildingInventory::BPOnShowForActor()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BPOnShowForActor", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInventory", "BPOnShowForActor"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4608,12 +5286,15 @@ void UCrUW_BuildingInventory::HandlePickAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingInventory", "HandlePickAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingInventory", "HandlePickAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4633,12 +5314,15 @@ void UCrUW_BuildingLogisticsInfo::OnPriorityChange(ECrLogisticsRequestPriority N
 
 	Parms.NewPriority = NewPriority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingLogisticsInfo", "OnPriorityChange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4656,12 +5340,15 @@ ECrLogisticsRequestPriority UCrUW_BuildingLogisticsInfo::GetLogisticsPriority() 
 
 	Params::CrUW_BuildingLogisticsInfo_GetLogisticsPriority Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingLogisticsInfo", "GetLogisticsPriority"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4683,12 +5370,15 @@ void UCrUW_BuildingLogisticsInfo::SetLogisticsPriority(ECrLogisticsRequestPriori
 
 	Parms.LogisticsPriority = LogisticsPriority;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingLogisticsInfo", "SetLogisticsPriority"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4700,7 +5390,10 @@ void UCrUW_BuildingMenu::FocusDebugMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FocusDebugMenu", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenu", "FocusDebugMenu"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4718,7 +5411,10 @@ void UCrUW_BuildingMenu::OnCategoryButtonCreated(class UCrUW_BuildingMenuCategor
 
 	Parms.Category = Category;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenu", "OnCategoryButtonCreated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4732,12 +5428,15 @@ void UCrUW_BuildingMenu::UpdateFocus()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingMenu", "UpdateFocus");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenu", "UpdateFocus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4749,7 +5448,10 @@ void UCrUW_BuildingMenuButton::FocusRecived()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"FocusRecived", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenuButton", "FocusRecived"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -4763,12 +5465,15 @@ void UCrUW_BuildingMenuButton::HandleOnButtonClick()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingMenuButton", "HandleOnButtonClick");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenuButton", "HandleOnButtonClick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4786,12 +5491,15 @@ bool UCrUW_BuildingMenuButton::IsAffordable()
 
 	Params::CrUW_BuildingMenuButton_IsAffordable Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenuButton", "IsAffordable"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -4807,12 +5515,15 @@ void UCrUW_BuildingMenuCategoryButton::OnCategoryButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingMenuCategoryButton", "OnCategoryButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenuCategoryButton", "OnCategoryButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4830,7 +5541,10 @@ void UCrUW_BuildingMenuCategoryButton::OnCategoryTypeChange(ECrBuildingUIType In
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenuCategoryButton", "OnCategoryTypeChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4850,12 +5564,15 @@ void UCrUW_BuildingMenuCategoryButton::SetCategoryUIType(ECrBuildingUIType InTyp
 
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingMenuCategoryButton", "SetCategoryUIType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4869,12 +5586,15 @@ void UCrUW_BuildingOptionButtons::OnEquipBuildingTool()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingOptionButtons", "OnEquipBuildingTool");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnEquipBuildingTool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4888,12 +5608,15 @@ void UCrUW_BuildingOptionButtons::OnItemPostEquip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingOptionButtons", "OnItemPostEquip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnItemPostEquip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4913,12 +5636,15 @@ void UCrUW_BuildingOptionButtons::OnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4936,7 +5662,10 @@ void UCrUW_BuildingOptionButtons::OnSetPlacementModeModifier(EPlacementModeModif
 
 	Parms.Mode = Mode;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnSetPlacementModeModifier"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -4950,12 +5679,15 @@ void UCrUW_BuildingOptionButtons::OnUnequipBuildingTool()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingOptionButtons", "OnUnequipBuildingTool");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnUnequipBuildingTool"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -4975,12 +5707,15 @@ void UCrUW_BuildingOptionButtons::OnUnlockedFeaturesChanged(const TArray<ECrCorp
 
 	Parms.UnlockedFeatures = std::move(UnlockedFeatures);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnUnlockedFeaturesChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5000,12 +5735,15 @@ void UCrUW_BuildingOptionButtons::OnUnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingOptionButtons", "OnUnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5017,7 +5755,10 @@ void UCrUW_BuildingPlacementIndicator::OnPlacementCancelled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPlacementCancelled", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingPlacementIndicator", "OnPlacementCancelled"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -5035,7 +5776,10 @@ void UCrUW_BuildingPlacementIndicator::OnPlaceStateChange(EAuAPlacementCondition
 
 	Parms.NewState = NewState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingPlacementIndicator", "OnPlaceStateChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5047,7 +5791,10 @@ void UCrUW_ButtonBase::ButtonPressed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ButtonPressed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "ButtonPressed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -5065,12 +5812,15 @@ const class UCrCommonUIColorsDevSettings* UCrUW_ButtonBase::GetColors()
 
 	Params::CrUW_ButtonBase_GetColors Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "GetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5092,12 +5842,15 @@ void UCrUW_ButtonBase::HandleButtonFocus(bool bFocused)
 
 	Parms.bFocused = bFocused;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "HandleButtonFocus"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5117,12 +5870,15 @@ void UCrUW_ButtonBase::SetButtonText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "SetButtonText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5140,7 +5896,10 @@ void UCrUW_ButtonBase::UpdateButton(ECommonMessagingResult Action)
 
 	Parms.Action = Action;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "UpdateButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5160,12 +5919,15 @@ void UCrUW_ButtonBase::UpdateButtonStyle(bool bIsFocused)
 
 	Parms.bIsFocused = bIsFocused;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "UpdateButtonStyle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5185,12 +5947,15 @@ void UCrUW_ButtonBase::UpdateButtonText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonBase", "UpdateButtonText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5204,12 +5969,15 @@ void UCrUW_BuildingPriorityButton::ButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingPriorityButton", "ButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingPriorityButton", "ButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5223,12 +5991,15 @@ void UCrUW_BuildingPriorityButton::ButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingPriorityButton", "ButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingPriorityButton", "ButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5240,7 +6011,10 @@ void UCrUW_BuildingPriorityButton::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingPriorityButton", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -5258,7 +6032,10 @@ void UCrUW_BuildingPriorityButton::UpdateVisuals(ECrLogisticsRequestPriority InP
 
 	Parms.InPriority = InPriority;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingPriorityButton", "UpdateVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5276,12 +6053,15 @@ class UUserWidget* UCrUW_InventorySlot::ActivateQuickActionsMenu()
 
 	Params::CrUW_InventorySlot_ActivateQuickActionsMenu Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "ActivateQuickActionsMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5301,12 +6081,15 @@ class UUserWidget* UCrUW_InventorySlot::ActivateSplitWindow()
 
 	Params::CrUW_InventorySlot_ActivateSplitWindow Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "ActivateSplitWindow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5326,12 +6109,15 @@ class UUserWidget* UCrUW_InventorySlot::ActivateTooltipActionsMenu()
 
 	Params::CrUW_InventorySlot_ActivateTooltipActionsMenu Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "ActivateTooltipActionsMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5353,12 +6139,15 @@ void UCrUW_InventorySlot::CloseQuickMenu(ECrUIWindowMode Mode)
 
 	Parms.Mode = Mode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "CloseQuickMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5378,12 +6167,15 @@ void UCrUW_InventorySlot::CloseSplitWindow(ECrUIWindowMode Mode)
 
 	Parms.Mode = Mode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "CloseSplitWindow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5402,7 +6194,10 @@ struct FLinearColor UCrUW_InventorySlot::ConvertToGrayScale(const struct FColor&
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "ConvertToGrayScale"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5422,12 +6217,15 @@ int32 UCrUW_InventorySlot::GetAmount()
 
 	Params::CrUW_InventorySlot_GetAmount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "GetAmount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5450,12 +6248,15 @@ struct FColor UCrUW_InventorySlot::GetIconTypeColor(EUIItemType InType)
 
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "GetIconTypeColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5475,12 +6276,15 @@ struct FLinearColor UCrUW_InventorySlot::GetWarningColor()
 
 	Params::CrUW_InventorySlot_GetWarningColor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "GetWarningColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5500,12 +6304,15 @@ class UUserWidget* UCrUW_InventorySlot::NativeGetTooltipWidget()
 
 	Params::CrUW_InventorySlot_NativeGetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "NativeGetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5527,12 +6334,15 @@ void UCrUW_InventorySlot::OpenSplitWindow(ECrUIWindowMode Mode)
 
 	Parms.Mode = Mode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "OpenSplitWindow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5550,7 +6360,10 @@ void UCrUW_InventorySlot::SetBackgroundColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetBackgroundColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5562,7 +6375,10 @@ void UCrUW_InventorySlot::SetDefaultBrush()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetDefaultBrush", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetDefaultBrush"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -5580,7 +6396,10 @@ void UCrUW_InventorySlot::SetFullStackColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetFullStackColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5592,7 +6411,10 @@ void UCrUW_InventorySlot::SetFullStackHighlight()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFullStackHighlight", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetFullStackHighlight"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -5610,7 +6432,10 @@ void UCrUW_InventorySlot::SetGrayedNames(bool bGray)
 
 	Parms.bGray = bGray;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetGrayedNames"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5630,12 +6455,15 @@ void UCrUW_InventorySlot::SetGrayedOut(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetGrayedOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5653,7 +6481,10 @@ void UCrUW_InventorySlot::SetGrayScaleTex(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetGrayScaleTex"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5671,7 +6502,10 @@ void UCrUW_InventorySlot::SetHighlightColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetHighlightColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5689,7 +6523,10 @@ void UCrUW_InventorySlot::SetNewHighlight(bool bIsHighlighted)
 
 	Parms.bIsHighlighted = bIsHighlighted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetNewHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5711,12 +6548,15 @@ void UCrUW_InventorySlot::SetSlotIcon(const struct FSlateBrush& InBrush, EUIItem
 	Parms.InBrush = std::move(InBrush);
 	Parms.InUIType = InUIType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "SetSlotIcon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5736,7 +6576,10 @@ void UCrUW_InventorySlot::ShowItemNameInIcon(const class FText& InText, bool Sho
 	Parms.InText = std::move(InText);
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySlot", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5754,12 +6597,15 @@ bool UCrUW_BuildingTooltips::IsBuildingToolEquipped() const
 
 	Params::CrUW_BuildingTooltips_IsBuildingToolEquipped Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingTooltips", "IsBuildingToolEquipped"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5779,12 +6625,15 @@ bool UCrUW_BuildingTooltipsDeconstruct::IsBuildingToolEquipped() const
 
 	Params::CrUW_BuildingTooltipsDeconstruct_IsBuildingToolEquipped Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingTooltipsDeconstruct", "IsBuildingToolEquipped"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -5800,12 +6649,15 @@ void UCrUW_BuildingUIWithTabs::HandleCopy()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingUIWithTabs", "HandleCopy");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "HandleCopy"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5819,12 +6671,15 @@ void UCrUW_BuildingUIWithTabs::HandlePaste()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingUIWithTabs", "HandlePaste");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "HandlePaste"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5838,12 +6693,15 @@ void UCrUW_BuildingUIWithTabs::RegisterOnDataPointChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingUIWithTabs", "RegisterOnDataPointChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "RegisterOnDataPointChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5857,12 +6715,15 @@ void UCrUW_BuildingUIWithTabs::RemoveOnDataPointChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingUIWithTabs", "RemoveOnDataPointChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "RemoveOnDataPointChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5880,7 +6741,10 @@ void UCrUW_BuildingUIWithTabs::SetActiveTab(EUIWidgetType TabType)
 
 	Parms.TabType = TabType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "SetActiveTab"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5898,7 +6762,10 @@ void UCrUW_BuildingUIWithTabs::SetDataPointValue(int32 InPoints)
 
 	Parms.InPoints = InPoints;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "SetDataPointValue"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5918,7 +6785,10 @@ void UCrUW_BuildingUIWithTabs::SetTabWidgetBackground(int32 Tabs, bool bHasScrol
 	Parms.Tabs = Tabs;
 	Parms.bHasScrollbar = bHasScrollbar;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "SetTabWidgetBackground"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -5940,12 +6810,15 @@ void UCrUW_BuildingUIWithTabs::TabChanged(int32 Old, int32 Active)
 	Parms.Old = Old;
 	Parms.Active = Active;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingUIWithTabs", "TabChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5959,12 +6832,15 @@ void UCrUW_BuildingWidget::HandleItemsToCraftChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_BuildingWidget", "HandleItemsToCraftChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_BuildingWidget", "HandleItemsToCraftChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -5982,7 +6858,10 @@ void UCrUW_ButtonsTab::SetSelectedButton(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonsTab", "SetSelectedButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6000,7 +6879,10 @@ void UCrUW_ButtonsTab::SetTabsCount(int32 TabsCount)
 
 	Parms.TabsCount = TabsCount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonsTab", "SetTabsCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6014,12 +6896,15 @@ void UCrUW_ButtonsTab::SetupButtons()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ButtonsTab", "SetupButtons");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ButtonsTab", "SetupButtons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6037,7 +6922,10 @@ void UCrUW_CategoryGrid::SetSubCategoryTitleBP(const class FText& Title)
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CategoryGrid", "SetSubCategoryTitleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6055,7 +6943,10 @@ void UCrUW_CharacterHud::OnCaloriesChanged(float Calories)
 
 	Parms.Calories = Calories;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterHud", "OnCaloriesChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6073,7 +6964,10 @@ void UCrUW_CharacterHud::OnHydrationChanged(float Hydration)
 
 	Parms.Hydration = Hydration;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterHud", "OnHydrationChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6091,7 +6985,10 @@ void UCrUW_CharacterHud::OnTemperatureChanged(float Temperature)
 
 	Parms.Temperature = Temperature;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterHud", "OnTemperatureChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6109,7 +7006,10 @@ void UCrUW_CharacterHud::OnToxicityChanged(float Toxicity)
 
 	Parms.Toxicity = Toxicity;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterHud", "OnToxicityChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6123,12 +7023,15 @@ void UCrUW_CharacterSelectionMenu::OpenMenu()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CharacterSelectionMenu", "OpenMenu");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterSelectionMenu", "OpenMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6148,7 +7051,10 @@ void UCrUW_CloningBedPlayer::InitPlayerState(class ACrPlayerStateBase* State, bo
 	Parms.State = State;
 	Parms.bLocal = bLocal;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "InitPlayerState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6160,7 +7066,10 @@ void UCrUW_CloningBedPlayer::OnShowBioButtonPressed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowBioButtonPressed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "OnShowBioButtonPressed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -6182,7 +7091,10 @@ void UCrUW_CloningBedPlayer::SetColors(const struct FLinearColor& SelectedColor,
 	Parms.NormalColor = std::move(NormalColor);
 	Parms.OrangeColor = std::move(OrangeColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6200,7 +7112,10 @@ void UCrUW_CloningBedPlayer::SetHighlightStyles(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "SetHighlightStyles"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6218,7 +7133,10 @@ void UCrUW_CloningBedPlayer::SetPlayerIcon(EProfessionType InProfession)
 
 	Parms.InProfession = InProfession;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "SetPlayerIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6238,7 +7156,10 @@ void UCrUW_CloningBedPlayer::SetSelectedRemote(bool bSelected, const class FText
 	Parms.bSelected = bSelected;
 	Parms.Name_0 = std::move(Name_0);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "SetSelectedRemote"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6256,7 +7177,10 @@ void UCrUW_CloningBedPlayer::SetSelectedStyles(bool bSelected)
 
 	Parms.bSelected = bSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayer", "SetSelectedStyles"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6270,12 +7194,15 @@ void UCrUW_CharacterWidget::SelectCharacter()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CharacterWidget", "SelectCharacter");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterWidget", "SelectCharacter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6295,12 +7222,15 @@ void UCrUW_CharacterWidget::SetButtonState(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterWidget", "SetButtonState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6312,7 +7242,10 @@ void UCrUW_CharacterWidget::SetColorsInternal()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColorsInternal", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterWidget", "SetColorsInternal"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -6324,7 +7257,10 @@ void UCrUW_CharacterWidget::SetupProfession()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupProfession", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CharacterWidget", "SetupProfession"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -6344,12 +7280,15 @@ void UCrUW_ChatHud::HandleTextChanged(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ChatHud", "HandleTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6363,12 +7302,15 @@ void UCrUW_ChatHud::OnCommit()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ChatHud", "OnCommit");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ChatHud", "OnCommit"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6388,12 +7330,15 @@ void UCrUW_ChatHud::SetState(ECrChatHudState State)
 
 	Parms.State = State;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ChatHud", "SetState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6411,7 +7356,10 @@ void UCrUW_ChatHud::UpdateUI(ECrChatHudState CurrentState)
 
 	Parms.CurrentState = CurrentState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ChatHud", "UpdateUI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6423,13 +7371,16 @@ void UCrUW_ChatHud::UpdateUI(ECrChatHudState CurrentState)
 void UCrUW_CheatAIListViewElement::OnListItemObjectSet(class UObject* ListItemObject)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemObjectSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserObjectListEntry::StaticClass(), GetStaticName(L"OnListItemObjectSet", FnName));
 
 	Params::UserObjectListEntry_OnListItemObjectSet Parms{};
 
 	Parms.ListItemObject = ListItemObject;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6439,9 +7390,12 @@ void UCrUW_CheatAIListViewElement::OnListItemObjectSet(class UObject* ListItemOb
 void UCrUW_CheatAIListViewElement::BP_OnEntryReleased()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEntryReleased", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -6453,13 +7407,16 @@ void UCrUW_CheatAIListViewElement::BP_OnEntryReleased()
 void UCrUW_CheatAIListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemExpansionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemExpansionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemExpansionChanged Parms{};
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6471,13 +7428,16 @@ void UCrUW_CheatAIListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded)
 void UCrUW_CheatAIListViewElement::BP_OnItemSelectionChanged(bool bIsSelected)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemSelectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemSelectionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemSelectionChanged Parms{};
 
 	Parms.bIsSelected = bIsSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6497,12 +7457,15 @@ void UCrUW_CheatAITab::SpawnAI(class UClass* Class_0)
 
 	Parms.Class_0 = Class_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAITab", "SpawnAI"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6520,7 +7483,10 @@ void UCrUW_CheatBuildingInfo::OnElectricityChange(float NewElectricity)
 
 	Parms.NewElectricity = NewElectricity;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildingInfo", "OnElectricityChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6538,7 +7504,10 @@ void UCrUW_CheatBuildingInfo::OnSetBuilding(class UCrBuildingData* BuildingData)
 
 	Parms.BuildingData = BuildingData;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildingInfo", "OnSetBuilding"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6556,7 +7525,10 @@ void UCrUW_CheatBuildingInfo::OnStabilityChange(float NewStability)
 
 	Parms.NewStability = NewStability;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildingInfo", "OnStabilityChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6578,12 +7550,15 @@ void UCrUW_CheatBuildingResource::SetResourceWidget(const struct FSlateBrush& Ic
 	Parms.IconBrush = std::move(IconBrush);
 	Parms.AmountText = std::move(AmountText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildingResource", "SetResourceWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6601,7 +7576,10 @@ void UCrUW_CheatBuildingResourceGrid::OnResourceWidgetCreated(class UCrUW_CheatB
 
 	Parms.ResourceWidget = ResourceWidget;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildingResourceGrid", "OnResourceWidgetCreated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6621,12 +7599,15 @@ void UCrUW_CheatBuildingResourceGrid::SetResourceGrid(class UCrBuildingData* Bui
 
 	Parms.BuildingData = BuildingData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildingResourceGrid", "SetResourceGrid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6640,12 +7621,15 @@ void UCrUW_CheatBuildindingButton::HandleOnButtonClick()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatBuildindingButton", "HandleOnButtonClick");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildindingButton", "HandleOnButtonClick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6659,12 +7643,15 @@ void UCrUW_CheatBuildindingButton::HandleOnFullBuildButtonClick()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatBuildindingButton", "HandleOnFullBuildButtonClick");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildindingButton", "HandleOnFullBuildButtonClick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6682,7 +7669,10 @@ void UCrUW_CheatBuildTab::OnCategoryButtonCreated(class UCrUW_CheatBuildindingCa
 
 	Parms.Category = Category;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildTab", "OnCategoryButtonCreated"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6702,12 +7692,15 @@ void UCrUW_CheatBuildTab::OnImmunityStateChanged(bool bChecked)
 
 	Parms.bChecked = bChecked;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatBuildTab", "OnImmunityStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6721,12 +7714,15 @@ void UCrUW_CheatCorporationsRow::HandleDecreaseButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatCorporationsRow", "HandleDecreaseButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatCorporationsRow", "HandleDecreaseButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6740,12 +7736,15 @@ void UCrUW_CheatCorporationsRow::HandleIncreaseButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatCorporationsRow", "HandleIncreaseButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatCorporationsRow", "HandleIncreaseButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6765,12 +7764,15 @@ void UCrUW_CheatAttributeValueSlider::ApplyGameplayEffectSetByCaller(float Magni
 
 	Parms.Magnitude = Magnitude;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeValueSlider", "ApplyGameplayEffectSetByCaller"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6784,12 +7786,15 @@ void UCrUW_CheatAttributeValueSlider::HandleSliderValueChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatAttributeValueSlider", "HandleSliderValueChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeValueSlider", "HandleSliderValueChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6807,12 +7812,15 @@ float UCrUW_CheatAttributeValueSlider::GetSliderValue() const
 
 	Params::CrUW_CheatAttributeValueSlider_GetSliderValue Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeValueSlider", "GetSliderValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -6828,12 +7836,15 @@ void UCrUW_CheatAttributeEffectButton::ApplyGameplayEffect()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatAttributeEffectButton", "ApplyGameplayEffect");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeEffectButton", "ApplyGameplayEffect"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6847,12 +7858,15 @@ void UCrUW_CheatAttributeEffectButton::HandleOnButtonClick()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatAttributeEffectButton", "HandleOnButtonClick");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeEffectButton", "HandleOnButtonClick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6872,12 +7886,15 @@ void UCrUW_CheatAttributeImmunityCheckBox::HandleCheckBoxChanged(bool bNewState)
 
 	Parms.bNewState = bNewState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeImmunityCheckBox", "HandleCheckBoxChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6897,12 +7914,15 @@ void UCrUW_CheatAttributeImmunityCheckBox::ToggleImmunity(bool bNewState)
 
 	Parms.bNewState = bNewState;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatAttributeImmunityCheckBox", "ToggleImmunity"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6916,12 +7936,15 @@ void UCrUW_WeaponsCheatVerticalBox::GiveDefaultWeapons()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_WeaponsCheatVerticalBox", "GiveDefaultWeapons");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponsCheatVerticalBox", "GiveDefaultWeapons"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6935,12 +7958,15 @@ void UCrUW_CheatGem::DecreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatGem", "DecreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatGem", "DecreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6954,12 +7980,15 @@ void UCrUW_CheatGem::IncreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatGem", "IncreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatGem", "IncreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -6971,13 +8000,16 @@ void UCrUW_CheatGem::IncreaseClicked()
 void UCrUW_CheatItemsListViewElement::OnListItemObjectSet(class UObject* ListItemObject)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemObjectSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserObjectListEntry::StaticClass(), GetStaticName(L"OnListItemObjectSet", FnName));
 
 	Params::UserObjectListEntry_OnListItemObjectSet Parms{};
 
 	Parms.ListItemObject = ListItemObject;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -6987,9 +8019,12 @@ void UCrUW_CheatItemsListViewElement::OnListItemObjectSet(class UObject* ListIte
 void UCrUW_CheatItemsListViewElement::BP_OnEntryReleased()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEntryReleased", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -7001,13 +8036,16 @@ void UCrUW_CheatItemsListViewElement::BP_OnEntryReleased()
 void UCrUW_CheatItemsListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemExpansionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemExpansionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemExpansionChanged Parms{};
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7019,13 +8057,16 @@ void UCrUW_CheatItemsListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded
 void UCrUW_CheatItemsListViewElement::BP_OnItemSelectionChanged(bool bIsSelected)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemSelectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemSelectionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemSelectionChanged Parms{};
 
 	Parms.bIsSelected = bIsSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7043,12 +8084,15 @@ class UUserWidget* UCrUW_RecipeImage::GetTooltipWidget()
 
 	Params::CrUW_RecipeImage_GetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeImage", "GetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7064,12 +8108,15 @@ void UCrUW_RecipeImage::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeImage", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeImage", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7081,7 +8128,10 @@ void UCrUW_RecipeImage::SetRecipeClaimed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRecipeClaimed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeImage", "SetRecipeClaimed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -7095,12 +8145,15 @@ void UCrUW_CheatItemsTab::HandleOnButtonPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatItemsTab", "HandleOnButtonPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "HandleOnButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7120,12 +8173,15 @@ void UCrUW_CheatItemsTab::OnFilterTextChanged(const class FText& NewText)
 
 	Parms.NewText = std::move(NewText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "OnFilterTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7145,12 +8201,15 @@ void UCrUW_CheatItemsTab::OnItemAmountChanged(float NewValue)
 
 	Parms.NewValue = NewValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "OnItemAmountChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7170,12 +8229,15 @@ void UCrUW_CheatItemsTab::SetItemAmount(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "SetItemAmount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7195,12 +8257,15 @@ void UCrUW_CheatItemsTab::SetItemFilter(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "SetItemFilter"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7218,12 +8283,15 @@ int32 UCrUW_CheatItemsTab::GetItemAmount() const
 
 	Params::CrUW_CheatItemsTab_GetItemAmount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "GetItemAmount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7241,7 +8309,10 @@ float UCrUW_CheatItemsTab::GetWantedItemAmount() const
 
 	Params::CrUW_CheatItemsTab_GetWantedItemAmount Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatItemsTab", "GetWantedItemAmount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7263,12 +8334,15 @@ void UCrUW_MainMenuWidget::ButtonClicked(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MainMenuWidget", "ButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7288,12 +8362,15 @@ void UCrUW_MainMenuWidget::OnContinueButtonClicked(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MainMenuWidget", "OnContinueButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7311,7 +8388,10 @@ void UCrUW_MainMenuWidget::SetColors(const struct FLinearColor& OrangeColor)
 
 	Parms.OrangeColor = std::move(OrangeColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MainMenuWidget", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7331,7 +8411,10 @@ void UCrUW_MainMenuWidget::SetContinueTimestamp(const class FText& InText, const
 	Parms.InText = std::move(InText);
 	Parms.InSessionName = std::move(InSessionName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MainMenuWidget", "SetContinueTimestamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7345,12 +8428,15 @@ void UCrUW_CheatMenu::HandleOnLoadGameClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatMenu", "HandleOnLoadGameClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenu", "HandleOnLoadGameClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7364,12 +8450,15 @@ void UCrUW_CheatMenu::HandleOnSaveGameClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatMenu", "HandleOnSaveGameClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenu", "HandleOnSaveGameClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7389,12 +8478,15 @@ void UCrUW_CheatMenu::OnCategoryLoaded(TSoftClassPtr<class UClass> SoftClass)
 
 	Parms.SoftClass = SoftClass;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenu", "OnCategoryLoaded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7408,12 +8500,15 @@ void UCrUW_CheatMenuCategoryButton::HandleOnButtonClick()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatMenuCategoryButton", "HandleOnButtonClick");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenuCategoryButton", "HandleOnButtonClick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7427,12 +8522,15 @@ void UCrUW_CheatMenuCategoryButton::HandleOnButtonPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CheatMenuCategoryButton", "HandleOnButtonPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenuCategoryButton", "HandleOnButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7452,12 +8550,15 @@ void UCrUW_CheatMenuCategoryButton::SetButtonIndex(int32 NewIndex)
 
 	Parms.NewIndex = NewIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenuCategoryButton", "SetButtonIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7477,12 +8578,15 @@ void UCrUW_CheatMenuCategoryButton::SetButtonText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenuCategoryButton", "SetButtonText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7500,12 +8604,15 @@ int32 UCrUW_CheatMenuCategoryButton::GetButtonIndex() const
 
 	Params::CrUW_CheatMenuCategoryButton_GetButtonIndex Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CheatMenuCategoryButton", "GetButtonIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7525,12 +8632,15 @@ class UUserWidget* UCrUW_RecipeTableRecipeItem::GetTooltipWidget()
 
 	Params::CrUW_RecipeTableRecipeItem_GetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeItem", "GetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7544,7 +8654,10 @@ void UCrUW_RecipeTableRecipeItem::SetClaimed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetClaimed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeItem", "SetClaimed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -7558,12 +8671,15 @@ void UCrUW_RecipeTableRecipeItem::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableRecipeItem", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeItem", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7581,7 +8697,10 @@ void UCrUW_RecipeTableRecipeItem::SetHasEnoughResources(bool bEnough)
 
 	Parms.bEnough = bEnough;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeItem", "SetHasEnoughResources"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7599,7 +8718,10 @@ void UCrUW_RecipeTableRecipeItem::SetHovered(bool bHovered)
 
 	Parms.bHovered = bHovered;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipeItem", "SetHovered"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7621,12 +8743,15 @@ void UCrUW_CloningBed::OnActorEndPlay(class AActor* Actor, EEndPlayReason Reason
 	Parms.Actor = Actor;
 	Parms.Reason = Reason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBed", "OnActorEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7646,7 +8771,10 @@ void UCrUW_CloningBedPanel::AddWidgetToGrid(class UCrUW_CloningBedPlayer* InWidg
 	Parms.InWidget = InWidget;
 	Parms.WidgetNumber = WidgetNumber;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPanel", "AddWidgetToGrid"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7662,7 +8790,10 @@ int32 UCrUW_CloningBedPanel::GetGridSize()
 
 	Params::CrUW_CloningBedPanel_GetGridSize Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPanel", "GetGridSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -7682,7 +8813,10 @@ void UCrUW_CloningBedPanel::SetColors(const struct FLinearColor& OrangeColor)
 
 	Parms.OrangeColor = std::move(OrangeColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPanel", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7696,12 +8830,15 @@ void UCrUW_ParamBarHud::Init()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ParamBarHud", "Init");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ParamBarHud", "Init"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7721,12 +8858,15 @@ void UCrUW_ParamBarHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ParamBarHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7744,7 +8884,10 @@ void UCrUW_ParamBarHud::OnProgressBarChanged(bool bIsRed)
 
 	Parms.bIsRed = bIsRed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ParamBarHud", "OnProgressBarChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7756,7 +8899,10 @@ void UCrUW_ParamBarHud::OnProgressBarHidden()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnProgressBarHidden", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ParamBarHud", "OnProgressBarHidden"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -7776,12 +8922,15 @@ void UCrUW_CloningBedPlayerInfo::SetPlayerInfo(EProfessionType Profession)
 
 	Parms.Profession = Profession;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayerInfo", "SetPlayerInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7799,7 +8948,10 @@ void UCrUW_CloningBedPlayerInfo::SetupDetails(EProfessionType Profession)
 
 	Parms.Profession = Profession;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CloningBedPlayerInfo", "SetupDetails"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7817,7 +8969,10 @@ void UCrUW_CodeText::SetColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CodeText", "SetColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7835,7 +8990,10 @@ void UCrUW_LootboxMenu::SetTitleText(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_LootboxMenu", "SetTitleText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -7849,12 +9007,15 @@ void UCrUW_ConeSpreadPatternEditor::ClearAllPellets()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ConeSpreadPatternEditor", "ClearAllPellets");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ConeSpreadPatternEditor", "ClearAllPellets"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7874,12 +9035,15 @@ void UCrUW_ConeSpreadPatternEditor::EditPattern(class UCrPelletsSpreadDataAsset*
 
 	Parms.SpreadDataAsset = SpreadDataAsset;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ConeSpreadPatternEditor", "EditPattern"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7899,12 +9063,15 @@ void UCrUW_ConeSpreadPatternEditor::InitializePattern(const struct FCrConePellet
 
 	Parms.InCurrentPattern = std::move(InCurrentPattern);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ConeSpreadPatternEditor", "InitializePattern"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7918,12 +9085,15 @@ void UCrUW_ConnectToServer::OnOkButtonCicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ConnectToServer", "OnOkButtonCicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ConnectToServer", "OnOkButtonCicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7943,12 +9113,15 @@ void UCrUW_ConnectToServer::OnTextChanged(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ConnectToServer", "OnTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7960,7 +9133,10 @@ void UCrUW_ConnectToServer::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ConnectToServer", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -7974,12 +9150,15 @@ void UCrUW_MapMenu::HandleCenterOnPlayerInput()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "HandleCenterOnPlayerInput");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "HandleCenterOnPlayerInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -7993,12 +9172,15 @@ void UCrUW_MapMenu::HandleOnExitClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "HandleOnExitClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "HandleOnExitClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8012,12 +9194,15 @@ void UCrUW_MapMenu::HandlePersonalMarkerInput()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "HandlePersonalMarkerInput");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "HandlePersonalMarkerInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8031,12 +9216,15 @@ void UCrUW_MapMenu::HandleToggleAllFiltersInput()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "HandleToggleAllFiltersInput");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "HandleToggleAllFiltersInput"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8050,12 +9238,15 @@ void UCrUW_MapMenu::OnHoveredCenterOnPlayerButton()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "OnHoveredCenterOnPlayerButton");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "OnHoveredCenterOnPlayerButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8069,12 +9260,15 @@ void UCrUW_MapMenu::OnHoveredCloseButton()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "OnHoveredCloseButton");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "OnHoveredCloseButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8088,12 +9282,15 @@ void UCrUW_MapMenu::OnHoveredResetFiltersButton()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "OnHoveredResetFiltersButton");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "OnHoveredResetFiltersButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8107,12 +9304,15 @@ void UCrUW_MapMenu::OnUnhoveredCenterOnPlayerButton()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "OnUnhoveredCenterOnPlayerButton");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "OnUnhoveredCenterOnPlayerButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8126,12 +9326,15 @@ void UCrUW_MapMenu::OnUnhoveredCloseButton()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "OnUnhoveredCloseButton");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "OnUnhoveredCloseButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8145,12 +9348,15 @@ void UCrUW_MapMenu::OnUnhoveredResetFiltersButton()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenu", "OnUnhoveredResetFiltersButton");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "OnUnhoveredResetFiltersButton"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8170,12 +9376,15 @@ void UCrUW_MapMenu::ZoomValueFromSlider(float ZoomValue)
 
 	Parms.ZoomValue = ZoomValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenu", "ZoomValueFromSlider"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8189,12 +9398,15 @@ void UCrUW_LoadSessionMenu::DebugDeleteAllSaveGames()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "DebugDeleteAllSaveGames");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "DebugDeleteAllSaveGames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8208,12 +9420,15 @@ void UCrUW_LoadSessionMenu::DeleteSessionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "DeleteSessionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "DeleteSessionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8227,12 +9442,15 @@ void UCrUW_LoadSessionMenu::DeleteSessionSaveClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "DeleteSessionSaveClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "DeleteSessionSaveClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8252,12 +9470,15 @@ void UCrUW_LoadSessionMenu::ExpandedSessionChanged(int32 ExpandedIndex)
 
 	Parms.ExpandedIndex = ExpandedIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "ExpandedSessionChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8269,7 +9490,10 @@ void UCrUW_LoadSessionMenu::GrayoutSessionTypeText()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"GrayoutSessionTypeText", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "GrayoutSessionTypeText"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -8291,12 +9515,15 @@ void UCrUW_LoadSessionMenu::HandleRotatorChangedValue(int32 Value, bool bUserIni
 	Parms.Value = Value;
 	Parms.bUserInitiated = bUserInitiated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "HandleRotatorChangedValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8310,12 +9537,15 @@ void UCrUW_LoadSessionMenu::LoadButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "LoadButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "LoadButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8329,12 +9559,15 @@ void UCrUW_LoadSessionMenu::OnCustomGameClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "OnCustomGameClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "OnCustomGameClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8348,12 +9581,15 @@ void UCrUW_LoadSessionMenu::OptionDecreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "OptionDecreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "OptionDecreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8367,12 +9603,15 @@ void UCrUW_LoadSessionMenu::OptionIncreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_LoadSessionMenu", "OptionIncreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "OptionIncreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8392,12 +9631,15 @@ void UCrUW_LoadSessionMenu::PTRSavesCheckboxChanged(bool bin)
 
 	Parms.bin = bin;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "PTRSavesCheckboxChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8425,12 +9667,15 @@ void UCrUW_LoadSessionMenu::SelectedSaveChanged(const class FString& InSelectedI
 	Parms.InItemIndex = InItemIndex;
 	Parms.IconType = IconType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "SelectedSaveChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8448,7 +9693,10 @@ void UCrUW_LoadSessionMenu::SetCustomGameWarningVisible(bool CustomGameVisible)
 
 	Parms.CustomGameVisible = CustomGameVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "SetCustomGameWarningVisible"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8468,12 +9716,15 @@ void UCrUW_LoadSessionMenu::SetSessionOnlineMode(ECrOnlineSessionMode InMode)
 
 	Parms.InMode = InMode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "SetSessionOnlineMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8491,7 +9742,10 @@ void UCrUW_LoadSessionMenu::SetTutorialGameWarningVisible(bool TutorialGameVisib
 
 	Parms.TutorialGameVisible = TutorialGameVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "SetTutorialGameWarningVisible"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8509,7 +9763,10 @@ void UCrUW_LoadSessionMenu::SetupButtons(bool bLowerFont)
 
 	Parms.bLowerFont = bLowerFont;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_LoadSessionMenu", "SetupButtons"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8527,7 +9784,10 @@ void UCrUW_Cooler::SetColors(const struct FLinearColor& HighlightColor)
 
 	Parms.HighlightColor = std::move(HighlightColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Cooler", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8541,12 +9801,15 @@ void UCrUW_MapMenuLegendButton::OnButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenuLegendButton", "OnButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuLegendButton", "OnButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8560,12 +9823,15 @@ void UCrUW_MapMenuLegendButton::OnButtonUnhovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenuLegendButton", "OnButtonUnhovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuLegendButton", "OnButtonUnhovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8587,12 +9853,15 @@ void UCrUW_MapMenuLegendButton::OnFilterButtonChanged(ECrMapMenuMarkerFilter Fil
 	Parms.Filter = Filter;
 	Parms.Status = Status;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuLegendButton", "OnFilterButtonChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8606,12 +9875,15 @@ void UCrUW_MapMenuLegendButton::OnPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MapMenuLegendButton", "OnPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuLegendButton", "OnPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8629,7 +9901,10 @@ void UCrUW_MapMenuLegendButton::SetRightShift(bool RightShift)
 
 	Parms.RightShift = RightShift;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuLegendButton", "SetRightShift"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8647,7 +9922,10 @@ void UCrUW_MapMenuLegendButton::SetTopSpace(bool TopSpace)
 
 	Parms.TopSpace = TopSpace;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuLegendButton", "SetTopSpace"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8661,12 +9939,15 @@ void UCrUW_CorpLevelUpHud::HandleTriggerFadeOut()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CorpLevelUpHud", "HandleTriggerFadeOut");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CorpLevelUpHud", "HandleTriggerFadeOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8678,7 +9959,10 @@ void UCrUW_CorpLevelUpHud::TriggerFadeIn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeIn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorpLevelUpHud", "TriggerFadeIn"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -8690,7 +9974,10 @@ void UCrUW_CorpLevelUpHud::TriggerFadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOut", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorpLevelUpHud", "TriggerFadeOut"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -8708,7 +9995,10 @@ void UCrUW_CorporationRecipes::EnableLine(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "EnableLine"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8722,12 +10012,15 @@ void UCrUW_CorporationRecipes::PlayClickSound()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CorporationRecipes", "PlayClickSound");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "PlayClickSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -8745,7 +10038,10 @@ void UCrUW_CorporationRecipes::SetColors(const class UCrCommonUIColorsDevSetting
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8763,7 +10059,10 @@ void UCrUW_CorporationRecipes::SetExpanded(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetExpanded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8781,7 +10080,10 @@ void UCrUW_CorporationRecipes::SetLevel(int32 Level)
 
 	Parms.Level = Level;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8799,7 +10101,10 @@ void UCrUW_CorporationRecipes::SetLevelButtonFocus(bool bFocused)
 
 	Parms.bFocused = bFocused;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetLevelButtonFocus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8811,7 +10116,10 @@ void UCrUW_CorporationRecipes::SetLineFinished()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLineFinished", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetLineFinished"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -8823,7 +10131,10 @@ void UCrUW_CorporationRecipes::SetLowerWidth()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLowerWidth", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetLowerWidth"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -8835,7 +10146,10 @@ void UCrUW_CorporationRecipes::SetMaxLevel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxLevel", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetMaxLevel"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -8853,7 +10167,10 @@ void UCrUW_CorporationRecipes::SetWidgetTitle(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "SetWidgetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8871,12 +10188,15 @@ TArray<class UWidget*> UCrUW_CorporationRecipes::GetAllGridSlots() const
 
 	Params::CrUW_CorporationRecipes_GetAllGridSlots Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationRecipes", "GetAllGridSlots"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -8896,7 +10216,10 @@ void UCrUW_CorporationScreenWidget::HasAllRewardsClaimed(bool bClaimed)
 
 	Parms.bClaimed = bClaimed;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationScreenWidget", "HasAllRewardsClaimed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8914,7 +10237,10 @@ void UCrUW_CorporationScreenWidget::SetMax(bool BMax)
 
 	Parms.BMax = BMax;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationScreenWidget", "SetMax"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8932,7 +10258,10 @@ void UCrUW_CorporationScreenWidget::SetupData(class UCrCorporationData* Data)
 
 	Parms.Data = Data;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationScreenWidget", "SetupData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8950,7 +10279,10 @@ void UCrUW_CorporationScreenWidget::UpdateCorporationLevel(int32 Level)
 
 	Parms.Level = Level;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationScreenWidget", "UpdateCorporationLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8968,7 +10300,10 @@ void UCrUW_CorporationScreenWidget::UpdateCorporationPercent(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationScreenWidget", "UpdateCorporationPercent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -8986,7 +10321,10 @@ void UCrUW_CorporationsList::SetDisabledOpacity(bool bDisabled)
 
 	Parms.bDisabled = bDisabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationsList", "SetDisabledOpacity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9004,7 +10342,10 @@ void UCrUW_CorporationSlot::SendingStatusChanged(bool bSendInProgress)
 
 	Parms.bSendInProgress = bSendInProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SendingStatusChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9016,7 +10357,10 @@ void UCrUW_CorporationSlot::SetBiggerVersion()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetBiggerVersion", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SetBiggerVersion"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9036,7 +10380,10 @@ void UCrUW_CorporationSlot::SetColors(const struct FLinearColor& HighlightColor,
 	Parms.HighlightColor = std::move(HighlightColor);
 	Parms.OrangeColor = std::move(OrangeColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9054,7 +10401,10 @@ void UCrUW_CorporationSlot::SetOutputPoints(int32 Value)
 
 	Parms.Value = Value;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SetOutputPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9074,7 +10424,10 @@ void UCrUW_CorporationSlot::SetPoints(int32 CurrentValue, int32 Max)
 	Parms.CurrentValue = CurrentValue;
 	Parms.Max = Max;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SetPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9092,7 +10445,10 @@ void UCrUW_CorporationSlot::SetUnlocked(bool bLocked)
 
 	Parms.bLocked = bLocked;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SetUnlocked"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9110,7 +10466,10 @@ void UCrUW_CorporationSlot::SetupBackground(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "SetupBackground"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9128,7 +10487,10 @@ void UCrUW_CorporationSlot::ShowChooseText(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "ShowChooseText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9146,7 +10508,10 @@ void UCrUW_CorporationSlot::ShowHighlight(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "ShowHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9164,7 +10529,10 @@ void UCrUW_CorporationSlot::ShowUnclaimedRewardsIcon(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CorporationSlot", "ShowUnclaimedRewardsIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9184,12 +10552,15 @@ void UCrUW_MapMenuCrosshair::HandleInputMethodChanged(ECommonInputType NewInputM
 
 	Parms.NewInputMethod = NewInputMethod;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuCrosshair", "HandleInputMethodChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9203,12 +10574,15 @@ void UCrUW_CrafterInterior::HandleCraftingMultiplierChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "HandleCraftingMultiplierChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "HandleCraftingMultiplierChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9222,12 +10596,15 @@ void UCrUW_CrafterInterior::HandleItemsToCraftChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "HandleItemsToCraftChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "HandleItemsToCraftChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9241,12 +10618,15 @@ void UCrUW_CrafterInterior::HandleOpenTooltip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "HandleOpenTooltip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "HandleOpenTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9260,12 +10640,15 @@ void UCrUW_CrafterInterior::HandleTransfer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "HandleTransfer");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "HandleTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9279,12 +10662,15 @@ void UCrUW_CrafterInterior::HandleTransfer100()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "HandleTransfer100");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "HandleTransfer100"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9298,12 +10684,15 @@ void UCrUW_CrafterInterior::HideTooltip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "HideTooltip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "HideTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9321,12 +10710,15 @@ class UUserWidget* UCrUW_CrafterInterior::NativeGetTooltipWidget()
 
 	Params::CrUW_CrafterInterior_NativeGetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "NativeGetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9342,12 +10734,15 @@ void UCrUW_CrafterInterior::ShowTooltip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrafterInterior", "ShowTooltip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrafterInterior", "ShowTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9361,12 +10756,15 @@ void UCrUW_CraftingBottomPanel::HandlePickAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingBottomPanel", "HandlePickAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingBottomPanel", "HandlePickAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9380,12 +10778,15 @@ void UCrUW_CraftingBottomPanel::HandleTransfer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingBottomPanel", "HandleTransfer");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingBottomPanel", "HandleTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9399,12 +10800,15 @@ void UCrUW_CraftingBottomPanel::HandleTransfer100()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingBottomPanel", "HandleTransfer100");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingBottomPanel", "HandleTransfer100"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9418,12 +10822,15 @@ void UCrUW_CraftingBottomPanel::InfiniteCrafting()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingBottomPanel", "InfiniteCrafting");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingBottomPanel", "InfiniteCrafting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9435,7 +10842,10 @@ void UCrUW_CraftingBottomPanel::SetEmptyOutItem()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptyOutItem", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingBottomPanel", "SetEmptyOutItem"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9447,7 +10857,10 @@ void UCrUW_CraftingProgress::OnRecipeChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecipeChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgress", "OnRecipeChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9459,7 +10872,10 @@ void UCrUW_CraftingProgress::OnRecipeCleared()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecipeCleared", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgress", "OnRecipeCleared"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9477,7 +10893,10 @@ void UCrUW_CraftingProgress::SetProgressStopButtonVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgress", "SetProgressStopButtonVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9495,7 +10914,10 @@ void UCrUW_CraftingProgress::UpdateProgress(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgress", "UpdateProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9515,7 +10937,10 @@ void UCrUW_CraftingProgress::UpdateProgressByDigits(int32 Tens, int32 Ones)
 	Parms.Tens = Tens;
 	Parms.Ones = Ones;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgress", "UpdateProgressByDigits"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9533,12 +10958,15 @@ const class UCrItemRecipeData* UCrUW_CraftingProgress::GetSelectedRecipe() const
 
 	Params::CrUW_CraftingProgress_GetSelectedRecipe Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgress", "GetSelectedRecipe"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9554,12 +10982,15 @@ void UCrUW_CraftingProgressInterior::CraftMultiplierHundred()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingProgressInterior", "CraftMultiplierHundred");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "CraftMultiplierHundred"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9573,12 +11004,15 @@ void UCrUW_CraftingProgressInterior::CraftMultiplierTen()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingProgressInterior", "CraftMultiplierTen");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "CraftMultiplierTen"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9590,7 +11024,10 @@ void UCrUW_CraftingProgressInterior::InitButtons()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitButtons", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "InitButtons"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9602,7 +11039,10 @@ void UCrUW_CraftingProgressInterior::OnRecipeChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecipeChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "OnRecipeChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9614,7 +11054,10 @@ void UCrUW_CraftingProgressInterior::OnRecipeCleared()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecipeCleared", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "OnRecipeCleared"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9632,7 +11075,10 @@ void UCrUW_CraftingProgressInterior::SetColors(const class UCrCommonUIColorsDevS
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9644,7 +11090,10 @@ void UCrUW_CraftingProgressInterior::SetFoodProcessorVersion()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFoodProcessorVersion", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "SetFoodProcessorVersion"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9658,12 +11107,15 @@ void UCrUW_CraftingProgressInterior::SetMaxMultiplier()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingProgressInterior", "SetMaxMultiplier");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "SetMaxMultiplier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9677,12 +11129,15 @@ void UCrUW_CraftingProgressInterior::SetMinMultiplier()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingProgressInterior", "SetMinMultiplier");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "SetMinMultiplier"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9700,7 +11155,10 @@ void UCrUW_CraftingProgressInterior::UpdateMaxInfo(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "UpdateMaxInfo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9718,12 +11176,15 @@ const class UCrItemRecipeData* UCrUW_CraftingProgressInterior::GetSelectedRecipe
 
 	Params::CrUW_CraftingProgressInterior_GetSelectedRecipe Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingProgressInterior", "GetSelectedRecipe"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9737,7 +11198,10 @@ void UCrUW_MarketingWidget::CheckButtons()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CheckButtons", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_MarketingWidget", "CheckButtons"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9751,12 +11215,15 @@ void UCrUW_MarketingWidget::GetNextElement()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MarketingWidget", "GetNextElement");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MarketingWidget", "GetNextElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9770,12 +11237,15 @@ void UCrUW_MarketingWidget::GetNextWidget()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MarketingWidget", "GetNextWidget");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MarketingWidget", "GetNextWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9789,12 +11259,15 @@ void UCrUW_MarketingWidget::GetPrevElement()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MarketingWidget", "GetPrevElement");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MarketingWidget", "GetPrevElement"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9814,7 +11287,10 @@ void UCrUW_MarketingWidget::HighlightDot(int32 InIndex, bool bIsHighlighted)
 	Parms.InIndex = InIndex;
 	Parms.bIsHighlighted = bIsHighlighted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MarketingWidget", "HighlightDot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9828,12 +11304,15 @@ void UCrUW_MarketingWidget::ReadMoreClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MarketingWidget", "ReadMoreClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MarketingWidget", "ReadMoreClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9851,7 +11330,10 @@ void UCrUW_CraftingQueueListViewElement::HandleOnStoppedStatusChanged(bool bStop
 
 	Parms.bStopped = bStopped;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingQueueListViewElement", "HandleOnStoppedStatusChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9863,13 +11345,16 @@ void UCrUW_CraftingQueueListViewElement::HandleOnStoppedStatusChanged(bool bStop
 void UCrUW_CraftingQueueListViewElement::OnListItemObjectSet(class UObject* ListItemObject)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemObjectSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserObjectListEntry::StaticClass(), GetStaticName(L"OnListItemObjectSet", FnName));
 
 	Params::UserObjectListEntry_OnListItemObjectSet Parms{};
 
 	Parms.ListItemObject = ListItemObject;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9879,9 +11364,12 @@ void UCrUW_CraftingQueueListViewElement::OnListItemObjectSet(class UObject* List
 void UCrUW_CraftingQueueListViewElement::BP_OnEntryReleased()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEntryReleased", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9893,13 +11381,16 @@ void UCrUW_CraftingQueueListViewElement::BP_OnEntryReleased()
 void UCrUW_CraftingQueueListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemExpansionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemExpansionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemExpansionChanged Parms{};
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9911,13 +11402,16 @@ void UCrUW_CraftingQueueListViewElement::BP_OnItemExpansionChanged(bool bIsExpan
 void UCrUW_CraftingQueueListViewElement::BP_OnItemSelectionChanged(bool bIsSelected)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemSelectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemSelectionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemSelectionChanged Parms{};
 
 	Parms.bIsSelected = bIsSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -9937,12 +11431,15 @@ void UCrUW_CraftingQueue::HandleOnQueueElementClicked(class UObject* ListItem)
 
 	Parms.ListItem = ListItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingQueue", "HandleOnQueueElementClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -9960,12 +11457,15 @@ float UCrUW_CraftingQueue::GetCraftingProgress() const
 
 	Params::CrUW_CraftingQueue_GetCraftingProgress Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingQueue", "GetCraftingProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -9979,7 +11479,10 @@ void UCrUW_CraftingRecipeSelectionListViewElement::OnSetEmpty()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnSetEmpty", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSelectionListViewElement", "OnSetEmpty"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -9991,13 +11494,16 @@ void UCrUW_CraftingRecipeSelectionListViewElement::OnSetEmpty()
 void UCrUW_CraftingRecipeSelectionListViewElement::OnListItemObjectSet(class UObject* ListItemObject)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemObjectSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserObjectListEntry::StaticClass(), GetStaticName(L"OnListItemObjectSet", FnName));
 
 	Params::UserObjectListEntry_OnListItemObjectSet Parms{};
 
 	Parms.ListItemObject = ListItemObject;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10007,9 +11513,12 @@ void UCrUW_CraftingRecipeSelectionListViewElement::OnListItemObjectSet(class UOb
 void UCrUW_CraftingRecipeSelectionListViewElement::BP_OnEntryReleased()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEntryReleased", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10021,13 +11530,16 @@ void UCrUW_CraftingRecipeSelectionListViewElement::BP_OnEntryReleased()
 void UCrUW_CraftingRecipeSelectionListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemExpansionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemExpansionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemExpansionChanged Parms{};
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10039,13 +11551,16 @@ void UCrUW_CraftingRecipeSelectionListViewElement::BP_OnItemExpansionChanged(boo
 void UCrUW_CraftingRecipeSelectionListViewElement::BP_OnItemSelectionChanged(bool bIsSelected)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemSelectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemSelectionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemSelectionChanged Parms{};
 
 	Parms.bIsSelected = bIsSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10067,12 +11582,15 @@ void UCrUW_NotificationsHud::OnCheatHUDShowNotification(EFAuNotificationType Not
 	Parms.NotificationType = NotificationType;
 	Parms.Show = Show;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NotificationsHud", "OnCheatHUDShowNotification"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10092,12 +11610,15 @@ void UCrUW_NotificationsHud::OnCorporationQuestItemAdded(const class UCrItemData
 
 	Parms.Data = Data;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NotificationsHud", "OnCorporationQuestItemAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10117,12 +11638,15 @@ void UCrUW_NotificationsHud::OnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NotificationsHud", "OnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10142,12 +11666,15 @@ void UCrUW_NotificationsHud::OnUnlockedFeaturesChanged(const TArray<ECrCorporati
 
 	Parms.UnlockedFeatures = std::move(UnlockedFeatures);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NotificationsHud", "OnUnlockedFeaturesChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10161,12 +11688,15 @@ void UCrUW_CraftingRecipeSelection::HandleConfirm()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingRecipeSelection", "HandleConfirm");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSelection", "HandleConfirm"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10184,12 +11714,15 @@ class UUserWidget* UCrUW_CraftingRecipeSlot::GetTooltipWidget()
 
 	Params::CrUW_CraftingRecipeSlot_GetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "GetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10209,7 +11742,10 @@ void UCrUW_CraftingRecipeSlot::SetColors(const struct FLinearColor& HighlightCol
 
 	Parms.HighlightColor = std::move(HighlightColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10221,7 +11757,10 @@ void UCrUW_CraftingRecipeSlot::SetFillAlignment()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFillAlignment", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "SetFillAlignment"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10239,7 +11778,10 @@ void UCrUW_CraftingRecipeSlot::SetRecipeDisabled(bool bLevelFinished)
 
 	Parms.bLevelFinished = bLevelFinished;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "SetRecipeDisabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10251,7 +11793,10 @@ void UCrUW_CraftingRecipeSlot::SetRecipeLocked()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRecipeLocked", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "SetRecipeLocked"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10269,7 +11814,10 @@ void UCrUW_CraftingRecipeSlot::SetRecipeLockedCurrentLevel(bool bIsCurrentLevel_
 
 	Parms.bIsCurrentLevel_0 = bIsCurrentLevel_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "SetRecipeLockedCurrentLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10287,7 +11835,10 @@ void UCrUW_CraftingRecipeSlot::ShowChooseText(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "ShowChooseText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10305,7 +11856,10 @@ void UCrUW_CraftingRecipeSlot::ShowHighlight(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "ShowHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10323,7 +11877,10 @@ void UCrUW_CraftingRecipeSlot::ShowItemNameInIcon(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10343,7 +11900,10 @@ void UCrUW_CraftingRecipeSlot::ShowPoints(bool bShow, int32 Points)
 	Parms.bShow = bShow;
 	Parms.Points = Points;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "ShowPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10361,7 +11921,10 @@ void UCrUW_CraftingRecipeSlot::ShowSelection(bool bSelected)
 
 	Parms.bSelected = bSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingRecipeSlot", "ShowSelection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10375,12 +11938,15 @@ void UCrUW_CraftingSelectionWidget::OnSearchBoxClearPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingSelectionWidget", "OnSearchBoxClearPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingSelectionWidget", "OnSearchBoxClearPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10400,12 +11966,15 @@ void UCrUW_CraftingSelectionWidget::SearchBoxTextChanged(const class FText& InTe
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingSelectionWidget", "SearchBoxTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10417,7 +11986,10 @@ void UCrUW_CraftingSelectionWidget::SetListStateVisual()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetListStateVisual", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingSelectionWidget", "SetListStateVisual"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10435,7 +12007,10 @@ void UCrUW_CraftingStatus::GetCraftingType(TSubclassOf<class ACrCrafter> Craftin
 
 	Parms.CraftingClass = CraftingClass;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "GetCraftingType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10449,12 +12024,15 @@ void UCrUW_CraftingStatus::HandleRecipeSelectionButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingStatus", "HandleRecipeSelectionButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "HandleRecipeSelectionButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10468,12 +12046,15 @@ void UCrUW_CraftingStatus::HandleTransferRequiredItemsClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingStatus", "HandleTransferRequiredItemsClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "HandleTransferRequiredItemsClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10487,12 +12068,15 @@ void UCrUW_CraftingStatus::HandleTransferRequiredItemsx100Clicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CraftingStatus", "HandleTransferRequiredItemsx100Clicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "HandleTransferRequiredItemsx100Clicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10504,7 +12088,10 @@ void UCrUW_CraftingStatus::OnRecipeChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecipeChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "OnRecipeChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10516,7 +12103,10 @@ void UCrUW_CraftingStatus::OnRecipeCleared()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRecipeCleared", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "OnRecipeCleared"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10534,12 +12124,15 @@ const class UCrItemRecipeData* UCrUW_CraftingStatus::GetSelectedRecipe() const
 
 	Params::CrUW_CraftingStatus_GetSelectedRecipe Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CraftingStatus", "GetSelectedRecipe"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10559,12 +12152,15 @@ bool UCrUW_CrosshairBase::CanShoot() const
 
 	Params::CrUW_CrosshairBase_CanShoot Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrosshairBase", "CanShoot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10584,12 +12180,15 @@ struct FLinearColor UCrUW_CrosshairBase::GetCrosshairColor() const
 
 	Params::CrUW_CrosshairBase_GetCrosshairColor Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrosshairBase", "GetCrosshairColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10605,12 +12204,15 @@ void UCrUW_PauseMenuMainScreen::ApplyClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PauseMenuMainScreen", "ApplyClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "ApplyClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10624,12 +12226,15 @@ void UCrUW_PauseMenuMainScreen::BackButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PauseMenuMainScreen", "BackButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "BackButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10647,7 +12252,10 @@ void UCrUW_PauseMenuMainScreen::EnableBlur(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "EnableBlur"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10665,7 +12273,10 @@ void UCrUW_PauseMenuMainScreen::EnableUpAndDownFrame(bool bEnable)
 
 	Parms.bEnable = bEnable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "EnableUpAndDownFrame"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10686,12 +12297,15 @@ struct FCrMenuConfig UCrUW_PauseMenuMainScreen::GetWidgetsData(const ECrMenuType
 
 	Parms.Type = Type;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "GetWidgetsData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -10705,7 +12319,10 @@ void UCrUW_PauseMenuMainScreen::InitilizeCustomGameButtons()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitilizeCustomGameButtons", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "InitilizeCustomGameButtons"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10719,12 +12336,15 @@ void UCrUW_PauseMenuMainScreen::LoadClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PauseMenuMainScreen", "LoadClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "LoadClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10744,12 +12364,15 @@ void UCrUW_PauseMenuMainScreen::OnActionTriggered(ECrMenuType MenuType)
 
 	Parms.MenuType = MenuType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "OnActionTriggered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10763,12 +12386,15 @@ void UCrUW_PauseMenuMainScreen::RestoreToDefaulsActionTriggered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PauseMenuMainScreen", "RestoreToDefaulsActionTriggered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "RestoreToDefaulsActionTriggered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10782,12 +12408,15 @@ void UCrUW_PauseMenuMainScreen::StartClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PauseMenuMainScreen", "StartClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "StartClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10809,12 +12438,15 @@ void UCrUW_PauseMenuMainScreen::TabChanged(int32 Old, int32 Active)
 	Parms.Old = Old;
 	Parms.Active = Active;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenuMainScreen", "TabChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10828,12 +12460,15 @@ void UCrUW_CrosshairDynamic::UpdateCrosshairTextures()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CrosshairDynamic", "UpdateCrosshairTextures");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CrosshairDynamic", "UpdateCrosshairTextures"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10851,7 +12486,10 @@ void UCrUW_CustomGame::AddCategoryLine(ECrCustomGameCategory InCategory)
 
 	Parms.InCategory = InCategory;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CustomGame", "AddCategoryLine"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10869,7 +12507,10 @@ void UCrUW_CustomGame::ApplayHeaderLineDesctiption(const class FText& HeaderText
 
 	Parms.HeaderText = std::move(HeaderText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CustomGame", "ApplayHeaderLineDesctiption"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10891,12 +12532,15 @@ void UCrUW_CustomGame::OnOptionChanged(ECrCustomGameOption InOption, float InVal
 	Parms.InOption = InOption;
 	Parms.InValue = InValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CustomGame", "OnOptionChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10918,12 +12562,15 @@ void UCrUW_CustomGame::OnOptionHighlighted(ECrCustomGameOption InOption, float I
 	Parms.InOption = InOption;
 	Parms.InValue = InValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CustomGame", "OnOptionHighlighted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10941,7 +12588,10 @@ void UCrUW_CustomGame::ShowNewGameOnlyWarning(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_CustomGame", "ShowNewGameOnlyWarning"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -10953,7 +12603,10 @@ void UCrUW_CustomGame::StartOnlineSession()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartOnlineSession", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_CustomGame", "StartOnlineSession"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -10967,12 +12620,15 @@ void UCrUW_CutsceneLetterBox::Hide()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CutsceneLetterBox", "Hide");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "Hide"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -10986,12 +12642,15 @@ void UCrUW_CutsceneLetterBox::HideHint()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CutsceneLetterBox", "HideHint");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "HideHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11011,12 +12670,15 @@ void UCrUW_CutsceneLetterBox::OnAnyInputKeyDetected(const struct FKey& Key)
 
 	Parms.Key = std::move(Key);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "OnAnyInputKeyDetected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11028,12 +12690,15 @@ void UCrUW_CutsceneLetterBox::OnHide()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHide", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "OnHide"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11047,12 +12712,15 @@ void UCrUW_CutsceneLetterBox::OnHideCompleted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CutsceneLetterBox", "OnHideCompleted");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "OnHideCompleted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11064,12 +12732,15 @@ void UCrUW_CutsceneLetterBox::OnHideHint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHideHint", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "OnHideHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11081,12 +12752,15 @@ void UCrUW_CutsceneLetterBox::OnShow()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShow", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "OnShow"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11098,12 +12772,15 @@ void UCrUW_CutsceneLetterBox::OnShowHint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowHint", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "OnShowHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11117,12 +12794,15 @@ void UCrUW_CutsceneLetterBox::Show()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CutsceneLetterBox", "Show");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "Show"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11136,12 +12816,15 @@ void UCrUW_CutsceneLetterBox::ShowHint()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_CutsceneLetterBox", "ShowHint");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_CutsceneLetterBox", "ShowHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11161,12 +12844,15 @@ void UCrUW_DatapadBaseWidget::OnDatapadRead(class FName RowName)
 
 	Parms.RowName = RowName;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DatapadBaseWidget", "OnDatapadRead"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11180,12 +12866,15 @@ void UCrUW_MultiplayerWidget::GoOfflineClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MultiplayerWidget", "GoOfflineClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "GoOfflineClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11199,12 +12888,15 @@ void UCrUW_MultiplayerWidget::GoOnlineClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MultiplayerWidget", "GoOnlineClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "GoOnlineClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11226,12 +12918,15 @@ void UCrUW_MultiplayerWidget::HandleRotatorChangedValue(int32 Value, bool bUserI
 	Parms.Value = Value;
 	Parms.bUserInitiated = bUserInitiated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "HandleRotatorChangedValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11251,12 +12946,15 @@ void UCrUW_MultiplayerWidget::OnCreateSessionComplete(const struct FOnlineResult
 
 	Parms.Result = std::move(Result);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "OnCreateSessionComplete"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11270,12 +12968,15 @@ void UCrUW_MultiplayerWidget::OptionDecreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MultiplayerWidget", "OptionDecreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "OptionDecreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11289,12 +12990,15 @@ void UCrUW_MultiplayerWidget::OptionIncreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MultiplayerWidget", "OptionIncreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "OptionIncreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11314,12 +13018,15 @@ void UCrUW_MultiplayerWidget::ProfessionStateChanged(EProfessionType Profession)
 
 	Parms.Profession = Profession;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "ProfessionStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11333,12 +13040,15 @@ void UCrUW_MultiplayerWidget::SessionStateChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MultiplayerWidget", "SessionStateChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "SessionStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11350,7 +13060,10 @@ void UCrUW_MultiplayerWidget::SetCurrentOnlineMode()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetCurrentOnlineMode", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "SetCurrentOnlineMode"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11368,7 +13081,10 @@ void UCrUW_MultiplayerWidget::SetOnlineModeVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MultiplayerWidget", "SetOnlineModeVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11386,7 +13102,10 @@ void UCrUW_DatapadComputer::SetAuthor(const class FText& Author)
 
 	Parms.Author = std::move(Author);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DatapadComputer", "SetAuthor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11406,7 +13125,10 @@ void UCrUW_DatapadMessage::SetTitle(const class FText& Author, const class FText
 	Parms.Author = std::move(Author);
 	Parms.Date = std::move(Date);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DatapadMessage", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11426,12 +13148,15 @@ void UCrUW_PackageSender::HandleConnectionChanged(const struct FCrMassEntityRepl
 
 	Parms.InConnection = std::move(InConnection);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "HandleConnectionChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11451,12 +13176,15 @@ void UCrUW_PackageSender::HandleReceiverStateChanged(const struct FCrMassEntityR
 
 	Parms.InReceiver = std::move(InReceiver);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "HandleReceiverStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11476,7 +13204,10 @@ void UCrUW_PackageSender::OnConnectionChanged(const class UAuItemDataBase* InIte
 	Parms.InItem = InItem;
 	Parms.bReceiverValid = bReceiverValid;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "OnConnectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11490,12 +13221,15 @@ void UCrUW_PackageSender::SelectItem()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PackageSender", "SelectItem");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "SelectItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11509,12 +13243,15 @@ void UCrUW_PackageSender::SelectReceiver()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PackageSender", "SelectReceiver");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "SelectReceiver"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11536,7 +13273,10 @@ void UCrUW_PackageSender::SetBuildingStatus(bool bPowerOk, bool bTemperatureOk, 
 	Parms.bTemperatureOk = bTemperatureOk;
 	Parms.bInventoryOk = bInventoryOk;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "SetBuildingStatus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11548,7 +13288,10 @@ void UCrUW_PackageSender::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11566,7 +13309,10 @@ void UCrUW_PackageSender::SetProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "SetProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11588,7 +13334,10 @@ void UCrUW_PackageSender::SetReceiverData(bool bInReceiverValid, const class FSt
 	Parms.InName = std::move(InName);
 	Parms.InDistance = InDistance;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageSender", "SetReceiverData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11609,12 +13358,15 @@ float UCrUW_DeathScreen::GetDeathDistanceToHubSpawnPoint(const struct FVector& D
 
 	Parms.DeathLocation = std::move(DeathLocation);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "GetDeathDistanceToHubSpawnPoint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -11636,12 +13388,15 @@ void UCrUW_DeathScreen::HandleSpawnPointRemoved(const struct FCrMassEntityReplic
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "HandleSpawnPointRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11653,7 +13408,10 @@ void UCrUW_DeathScreen::InitButtons()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"InitButtons", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "InitButtons"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11665,12 +13423,15 @@ void UCrUW_DeathScreen::RespawnPlayerAtStartingLocationButtonPressed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RespawnPlayerAtStartingLocationButtonPressed", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "RespawnPlayerAtStartingLocationButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11684,12 +13445,15 @@ void UCrUW_DeathScreen::RespawnPlayerClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_DeathScreen", "RespawnPlayerClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "RespawnPlayerClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11703,12 +13467,15 @@ void UCrUW_DeathScreen::RespawnPlayerInSpawnPointClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_DeathScreen", "RespawnPlayerInSpawnPointClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "RespawnPlayerInSpawnPointClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11726,7 +13493,10 @@ void UCrUW_DeathScreen::SetDeathScreenCloningBedState(ECrDeathScreenCloningBedSt
 
 	Parms.CloningBedState = CloningBedState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DeathScreen", "SetDeathScreenCloningBedState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11738,7 +13508,10 @@ void UCrUW_PowerGenerator::RefreshLines()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshLines", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_PowerGenerator", "RefreshLines"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11756,7 +13529,10 @@ void UCrUW_PowerGenerator::SetStateColor(bool bWorking)
 
 	Parms.bWorking = bWorking;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PowerGenerator", "SetStateColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11768,7 +13544,10 @@ void UCrUW_PowerGenerator::SetupVisuals()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupVisuals", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_PowerGenerator", "SetupVisuals"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11788,7 +13567,10 @@ void UCrUW_PowerGenerator::UpdateGridPower(float PowerUsedInGrid, float PowerGen
 	Parms.PowerUsedInGrid = PowerUsedInGrid;
 	Parms.PowerGeneratedByGrid = PowerGeneratedByGrid;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PowerGenerator", "UpdateGridPower"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11800,7 +13582,10 @@ void UCrUW_DroneJunctionFilterSelection::BP_OnFilterItemSelected()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnFilterItemSelected", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneJunctionFilterSelection", "BP_OnFilterItemSelected"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11812,7 +13597,10 @@ void UCrUW_DroneJunctionFilterSelection::BP_OnSlotIndexSet()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSlotIndexSet", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneJunctionFilterSelection", "BP_OnSlotIndexSet"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -11826,12 +13614,15 @@ void UCrUW_DroneJunctionFilterSelection::HandleOnFilterCleared()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_DroneJunctionFilterSelection", "HandleOnFilterCleared");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneJunctionFilterSelection", "HandleOnFilterCleared"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11851,12 +13642,15 @@ void UCrUW_DroneJunctionFilterSelection::HandleOnFilterItemSelected(class UObjec
 
 	Parms.ListItem = ListItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneJunctionFilterSelection", "HandleOnFilterItemSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11876,7 +13670,10 @@ void UCrUW_DroneJunctionInfo::OnFilterWidgetAdded(class UCrUW_DroneJunctionFilte
 	Parms.Widget = Widget;
 	Parms.SlotIdx = SlotIdx;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneJunctionInfo", "OnFilterWidgetAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -11890,12 +13687,15 @@ void UCrUW_PlayerParamsHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PlayerParamsHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerParamsHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11915,12 +13715,15 @@ void UCrUW_PlayerParamsHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerParamsHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11934,12 +13737,15 @@ void UCrUW_DroneRailFilterSelection::HandleOnFilterCleared()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_DroneRailFilterSelection", "HandleOnFilterCleared");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneRailFilterSelection", "HandleOnFilterCleared"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11959,12 +13765,15 @@ void UCrUW_DroneRailFilterSelection::HandleOnFilterItemSelected(class UObject* L
 
 	Parms.ListItem = ListItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DroneRailFilterSelection", "HandleOnFilterItemSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -11982,7 +13791,10 @@ void UCrUW_OnScreenBuildingResultNotification::OnPlacementResultNotif(EAuAPPlace
 
 	Parms.PlacementResult = PlacementResult;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_OnScreenBuildingResultNotification", "OnPlacementResultNotif"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12000,12 +13812,15 @@ const class UCrCommonUIColorsDevSettings* UTabButton::GetSettings()
 
 	Params::TabButton_GetSettings Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TabButton", "GetSettings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -12021,12 +13836,15 @@ void UTabButton::OnButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("TabButton", "OnButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TabButton", "OnButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12040,12 +13858,15 @@ void UTabButton::OnClickedEvent()
 	if (Func == nullptr)
 		Func = Class->GetFunction("TabButton", "OnClickedEvent");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TabButton", "OnClickedEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12065,12 +13886,15 @@ void UTabButton::SetButtonStyle(const struct FButtonStyle& InStyle)
 
 	Parms.InStyle = std::move(InStyle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TabButton", "SetButtonStyle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12090,12 +13914,15 @@ void UTabButton::SetButtonText(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TabButton", "SetButtonText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12113,7 +13940,10 @@ void UTabButton::SetHighlight(bool Highlight)
 
 	Parms.Highlight = Highlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "TabButton", "SetHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12133,12 +13963,15 @@ void UTabButton::SetIndex(int32 InIndex)
 
 	Parms.InIndex = InIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "TabButton", "SetIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12156,7 +13989,10 @@ void UTabButton::SetSelected(bool Selected)
 
 	Parms.Selected = Selected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "TabButton", "SetSelected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12174,7 +14010,10 @@ void UTabButton::ShowWarningIcon(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "TabButton", "ShowWarningIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12192,12 +14031,15 @@ class UUserWidget* UCrUW_DSSaveButton::CreateIncompatibleSaveTooltip()
 
 	Params::CrUW_DSSaveButton_CreateIncompatibleSaveTooltip Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_DSSaveButton", "CreateIncompatibleSaveTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -12213,12 +14055,15 @@ void UCrUW_PlayerProgressionSkill::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PlayerProgressionSkill", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerProgressionSkill", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12230,7 +14075,10 @@ void UCrUW_PlayerProgressionSkill::SetMaxLevel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxLevel", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerProgressionSkill", "SetMaxLevel"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -12248,7 +14096,10 @@ void UCrUW_PlayerProgressionSkill::SetSkillIcon(ECrPlayerProgressionSkill InSkil
 
 	Parms.InSkill = InSkill;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerProgressionSkill", "SetSkillIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12270,12 +14121,15 @@ void UCrUW_PlayerProgressionSkill::UpdateExperience(ECrPlayerProgressionSkill In
 	Parms.InSkill = InSkill;
 	Parms.InExperience = InExperience;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerProgressionSkill", "UpdateExperience"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12297,12 +14151,15 @@ void UCrUW_PlayerProgressionSkill::UpdateLevel(ECrPlayerProgressionSkill InSkill
 	Parms.InSkill = InSkill;
 	Parms.InLevel = InLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerProgressionSkill", "UpdateLevel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12322,7 +14179,10 @@ void UCrUW_DynamicCoopWidget::SetStatusVisibility(bool bVisible, bool bFallen)
 	Parms.bVisible = bVisible;
 	Parms.bFallen = bFallen;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DynamicCoopWidget", "SetStatusVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12338,7 +14198,10 @@ struct FVector2D UCrUW_DynamicCoopWidget::GetWidgetSize() const
 
 	Params::CrUW_DynamicCoopWidget_GetWidgetSize Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DynamicCoopWidget", "GetWidgetSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -12354,12 +14217,15 @@ void UCrUW_RecipeTableCrafter::CheckPossibleActions()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableCrafter", "CheckPossibleActions");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "CheckPossibleActions"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12371,7 +14237,10 @@ void UCrUW_RecipeTableCrafter::Expand()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Expand", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "Expand"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -12385,12 +14254,15 @@ void UCrUW_RecipeTableCrafter::OnDropDownClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableCrafter", "OnDropDownClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "OnDropDownClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12404,12 +14276,15 @@ void UCrUW_RecipeTableCrafter::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableCrafter", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12427,7 +14302,10 @@ void UCrUW_RecipeTableCrafter::SetDropDownFocus(bool bHasFocus)
 
 	Parms.bHasFocus = bHasFocus;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "SetDropDownFocus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12445,7 +14323,10 @@ void UCrUW_RecipeTableCrafter::SetHovered(bool bHovered)
 
 	Parms.bHovered = bHovered;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "SetHovered"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12463,7 +14344,10 @@ void UCrUW_RecipeTableCrafter::SetResourceAvailable(bool bAvailable)
 
 	Parms.bAvailable = bAvailable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "SetResourceAvailable"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12481,7 +14365,10 @@ void UCrUW_RecipeTableCrafter::ShowActionPossibleIcon(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableCrafter", "ShowActionPossibleIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12499,7 +14386,10 @@ void UCrUW_DynamicFallenCoop::SetArrowAngle(float InAngleDegrees)
 
 	Parms.InAngleDegrees = InAngleDegrees;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DynamicFallenCoop", "SetArrowAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12515,7 +14405,10 @@ struct FVector2D UCrUW_DynamicFallenCoop::GetWidgetSize() const
 
 	Params::CrUW_DynamicFallenCoop_GetWidgetSize Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_DynamicFallenCoop", "GetWidgetSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -12535,7 +14428,10 @@ void UCrUW_QuickUseEntry::OnDataRefresh(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickUseEntry", "OnDataRefresh"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12549,12 +14445,15 @@ void UCrUW_EffectsHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EffectsHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EffectsHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12574,12 +14473,15 @@ void UCrUW_EffectsHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EffectsHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12593,12 +14495,15 @@ void UCrUW_EncyclopediaAudiologInfoMenu::OnButtonPlayClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EncyclopediaAudiologInfoMenu", "OnButtonPlayClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaAudiologInfoMenu", "OnButtonPlayClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12612,12 +14517,15 @@ void UCrUW_EncyclopediaAudiologInfoMenu::OnSliderCaptureBegin()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EncyclopediaAudiologInfoMenu", "OnSliderCaptureBegin");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaAudiologInfoMenu", "OnSliderCaptureBegin"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12631,12 +14539,15 @@ void UCrUW_EncyclopediaAudiologInfoMenu::OnSliderCaptureEnd()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EncyclopediaAudiologInfoMenu", "OnSliderCaptureEnd");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaAudiologInfoMenu", "OnSliderCaptureEnd"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12654,7 +14565,10 @@ void UCrUW_EncyclopediaAudiologInfoMenu::SetEntryTitleBP(const class FText& Titl
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaAudiologInfoMenu", "SetEntryTitleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12674,12 +14588,15 @@ void UCrUW_PlayerPingHud::OnPlayerPingChanged(const TArray<struct FCrPlayerPingD
 
 	Parms.PlayerPingData = std::move(PlayerPingData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerPingHud", "OnPlayerPingChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12693,12 +14610,15 @@ void UCrUW_EncyclopediaCategoryButton::OnCategoryButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EncyclopediaCategoryButton", "OnCategoryButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaCategoryButton", "OnCategoryButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12716,7 +14636,10 @@ void UCrUW_EncyclopediaDatapadInfoMenu::SetEntryAuthorTextBP(const class FText& 
 
 	Parms.Author = std::move(Author);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaDatapadInfoMenu", "SetEntryAuthorTextBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12734,7 +14657,10 @@ void UCrUW_EncyclopediaDatapadInfoMenu::SetEntryTitleBP(const class FText& Title
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaDatapadInfoMenu", "SetEntryTitleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12756,12 +14682,15 @@ void UCrUW_WeaponTooltip::SetItemInfo(const class FText& InName, const class FTe
 	Parms.InName = std::move(InName);
 	Parms.InDescription = std::move(InDescription);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponTooltip", "SetItemInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12779,7 +14708,10 @@ void UCrUW_WeaponTooltip::SetItemName(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponTooltip", "SetItemName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12791,7 +14723,10 @@ void UCrUW_EncyclopediaEntryButton::BP_OnSelectionChange()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnSelectionChange", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaEntryButton", "BP_OnSelectionChange"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -12809,12 +14744,15 @@ bool UCrUW_EncyclopediaEntryButton::GetIsEntryLocked() const
 
 	Params::CrUW_EncyclopediaEntryButton_GetIsEntryLocked Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaEntryButton", "GetIsEntryLocked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -12834,12 +14772,15 @@ bool UCrUW_EncyclopediaEntryButton::GetIsSelected() const
 
 	Params::CrUW_EncyclopediaEntryButton_GetIsSelected Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaEntryButton", "GetIsSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -12855,12 +14796,15 @@ void UCrUW_ResearchLevelWidget::ClaimButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResearchLevelWidget", "ClaimButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "ClaimButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12874,12 +14818,15 @@ void UCrUW_ResearchLevelWidget::ClaimButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResearchLevelWidget", "ClaimButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "ClaimButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12893,12 +14840,15 @@ void UCrUW_ResearchLevelWidget::PlayClickSound()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResearchLevelWidget", "PlayClickSound");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "PlayClickSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -12910,7 +14860,10 @@ void UCrUW_ResearchLevelWidget::RewardCanBeClaimed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RewardCanBeClaimed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "RewardCanBeClaimed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -12922,7 +14875,10 @@ void UCrUW_ResearchLevelWidget::SetButttonClaimed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetButttonClaimed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "SetButttonClaimed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -12940,7 +14896,10 @@ void UCrUW_ResearchLevelWidget::SetColors(const class UCrCommonUIColorsDevSettin
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12958,7 +14917,10 @@ void UCrUW_ResearchLevelWidget::SetExpanded(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "SetExpanded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12976,7 +14938,10 @@ void UCrUW_ResearchLevelWidget::SetLevel(int32 InLevel)
 
 	Parms.InLevel = InLevel;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "SetLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -12994,7 +14959,10 @@ void UCrUW_ResearchLevelWidget::SetLevelButtonFocus(bool bFocused)
 
 	Parms.bFocused = bFocused;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "SetLevelButtonFocus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13012,7 +14980,10 @@ void UCrUW_ResearchLevelWidget::SetLinesEnabled(bool InEnable)
 
 	Parms.InEnable = InEnable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchLevelWidget", "SetLinesEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13024,7 +14995,10 @@ void UCrUW_EncyclopediaInfoMenu::ClearEntryAuthorBP()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearEntryAuthorBP", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaInfoMenu", "ClearEntryAuthorBP"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -13042,7 +15016,10 @@ void UCrUW_EncyclopediaInfoMenu::SetEntryAuthorBP(const struct FEncyclopediaEntr
 
 	Parms.AuthorData = std::move(AuthorData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaInfoMenu", "SetEntryAuthorBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13060,7 +15037,10 @@ void UCrUW_EncyclopediaInfoMenu::SetEntryTitleBP(const class FText& Title)
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaInfoMenu", "SetEntryTitleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13074,12 +15054,15 @@ void UCrUW_EncyclopediaMenu::HandleOnDeactivate()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EncyclopediaMenu", "HandleOnDeactivate");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "HandleOnDeactivate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13093,12 +15076,15 @@ void UCrUW_EncyclopediaMenu::HandleOnDebugButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EncyclopediaMenu", "HandleOnDebugButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "HandleOnDebugButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13118,12 +15104,15 @@ void UCrUW_EncyclopediaMenu::OnCategoryButtonPressed(class FName Category)
 
 	Parms.Category = Category;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnCategoryButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13141,7 +15130,10 @@ void UCrUW_EncyclopediaMenu::OnCategorySelected(class FName Category)
 
 	Parms.Category = Category;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnCategorySelected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13161,12 +15153,15 @@ void UCrUW_EncyclopediaMenu::OnEncyclopediaEntryChanged(const struct FCrEncyclop
 
 	Parms.EntryData = std::move(EntryData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnEncyclopediaEntryChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13186,12 +15181,15 @@ void UCrUW_EncyclopediaMenu::OnEntryButtonHovered(class UCrUW_EncyclopediaEntryB
 
 	Parms.Button = Button;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnEntryButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13211,12 +15209,15 @@ void UCrUW_EncyclopediaMenu::OnEntryButtonPressed(class UCrUW_EncyclopediaEntryB
 
 	Parms.Button = Button;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnEntryButtonPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13234,7 +15235,10 @@ void UCrUW_EncyclopediaMenu::OnEntrySelected(class FName EntryID)
 
 	Parms.EntryID = EntryID;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnEntrySelected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13254,12 +15258,15 @@ void UCrUW_EncyclopediaMenu::OnHyperlinkPressed(const class FString& HyperlinkID
 
 	Parms.HyperlinkID = std::move(HyperlinkID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaMenu", "OnHyperlinkPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13277,7 +15284,10 @@ void UCrUW_EncyclopediaSubcategoryGrid::SetGridExpanded(bool Expanded)
 
 	Parms.Expanded = Expanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaSubcategoryGrid", "SetGridExpanded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13295,7 +15305,10 @@ void UCrUW_EncyclopediaSubcategoryGrid::SetSubCategoryTitleBP(const class FText&
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaSubcategoryGrid", "SetSubCategoryTitleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13313,7 +15326,10 @@ void UCrUW_EncyclopediaSubcategoryGrid::SetSubcategoryTitleStyleBP(const bool is
 
 	Parms.isHighlight = isHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaSubcategoryGrid", "SetSubcategoryTitleStyleBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13331,7 +15347,10 @@ void UCrUW_EncyclopediaSubcategoryGrid::SetUnreadStatusIcons(bool Unread)
 
 	Parms.Unread = Unread;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaSubcategoryGrid", "SetUnreadStatusIcons"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13349,12 +15368,15 @@ class UUniformGridPanel* UCrUW_EncyclopediaSubcategoryGrid::GetUniformGridPanel(
 
 	Params::CrUW_EncyclopediaSubcategoryGrid_GetUniformGridPanel Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EncyclopediaSubcategoryGrid", "GetUniformGridPanel"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -13376,12 +15398,15 @@ void UCrUW_EnergyHud::InitEnergyChangeDelegate(class ACrCharacterPlayerBase* InC
 
 	Parms.InCharacter = InCharacter;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EnergyHud", "InitEnergyChangeDelegate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13395,12 +15420,15 @@ void UCrUW_EnergyHud::OnPlayerSetProfession()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_EnergyHud", "OnPlayerSetProfession");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EnergyHud", "OnPlayerSetProfession"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13420,12 +15448,15 @@ void UCrUW_EnergyHud::OnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EnergyHud", "OnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13445,12 +15476,15 @@ void UCrUW_EnergyHud::OnUnPossesed(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_EnergyHud", "OnUnPossesed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13468,12 +15502,15 @@ class UUserWidget* UCrUW_WeaponSlot::GetTooltip()
 
 	Params::CrUW_WeaponSlot_GetTooltip Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponSlot", "GetTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -13487,7 +15524,10 @@ void UCrUW_WeaponSlot::SetEmptySlot()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptySlot", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponSlot", "SetEmptySlot"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -13505,7 +15545,10 @@ void UCrUW_WeaponSlot::SetIcon(const struct FSlateBrush& InBrush)
 
 	Parms.InBrush = std::move(InBrush);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponSlot", "SetIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13517,7 +15560,10 @@ void UCrUW_WeaponSlot::SetLockedView()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetLockedView", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponSlot", "SetLockedView"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -13535,7 +15581,10 @@ void UCrUW_ExportingSelectionWidget::SetCorpoColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingSelectionWidget", "SetCorpoColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13553,7 +15602,10 @@ void UCrUW_ExportingSelectionWidget::SetDisabledOpacity(bool bInDisabled)
 
 	Parms.bInDisabled = bInDisabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingSelectionWidget", "SetDisabledOpacity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13571,7 +15623,10 @@ void UCrUW_ExportingSelectionWidget::SetNoCorpoSelectedState(bool bInNoCorpo)
 
 	Parms.bInNoCorpo = bInNoCorpo;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingSelectionWidget", "SetNoCorpoSelectedState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13585,12 +15640,15 @@ void UCrUW_ItemSelectionList::OnSearchBoxClearPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ItemSelectionList", "OnSearchBoxClearPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionList", "OnSearchBoxClearPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13610,12 +15668,15 @@ void UCrUW_ItemSelectionList::SearchBoxTextChanged(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionList", "SearchBoxTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13627,7 +15688,10 @@ void UCrUW_ItemSelectionList::SetListStateVisual()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetListStateVisual", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionList", "SetListStateVisual"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -13647,7 +15711,10 @@ void UCrUW_ItemSelectionList::SetTitle(bool bVisible, const class FText& InTitle
 	Parms.bVisible = bVisible;
 	Parms.InTitle = std::move(InTitle);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionList", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13661,12 +15728,15 @@ void UCrUW_ExportingWidget::HandleTransfer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExportingWidget", "HandleTransfer");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "HandleTransfer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13680,12 +15750,15 @@ void UCrUW_ExportingWidget::HandleTransfer100()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExportingWidget", "HandleTransfer100");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "HandleTransfer100"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13705,12 +15778,15 @@ void UCrUW_ExportingWidget::OnExporterRecipeCrafted(int32 CraftMultipler)
 
 	Parms.CraftMultipler = CraftMultipler;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "OnExporterRecipeCrafted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13724,12 +15800,15 @@ void UCrUW_ExportingWidget::RefreshCurrentCorpoPoints()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExportingWidget", "RefreshCurrentCorpoPoints");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "RefreshCurrentCorpoPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13749,12 +15828,15 @@ void UCrUW_ExportingWidget::SetAnimationInProgress(bool InAnimationInProgress)
 
 	Parms.InAnimationInProgress = InAnimationInProgress;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "SetAnimationInProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13772,7 +15854,10 @@ void UCrUW_ExportingWidget::SetBackgroundCorpoImage(const struct FSlateBrush& Co
 
 	Parms.CorporationIcon = std::move(CorporationIcon);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "SetBackgroundCorpoImage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13790,12 +15875,15 @@ void UCrUW_ExportingWidget::SetOutputPoints(int32 Value)
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "SetOutputPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13815,7 +15903,10 @@ void UCrUW_ExportingWidget::SetPoints(int32 CurrentValue, int32 Max)
 	Parms.CurrentValue = CurrentValue;
 	Parms.Max = Max;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "SetPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13833,7 +15924,10 @@ void UCrUW_ExportingWidget::SetupAnimation(int32 Number)
 
 	Parms.Number = Number;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "SetupAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13851,7 +15945,10 @@ void UCrUW_ExportingWidget::SetupBackground(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "SetupBackground"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13869,7 +15966,10 @@ void UCrUW_ExportingWidget::TriggerAnimation(int32 Reputation)
 
 	Parms.Reputation = Reputation;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "TriggerAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13889,7 +15989,10 @@ void UCrUW_ExportingWidget::UpdateSendProgress(int32 Tens, int32 Ones)
 	Parms.Tens = Tens;
 	Parms.Ones = Ones;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExportingWidget", "UpdateSendProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -13903,12 +16006,15 @@ void UCrUW_ExtractionEncounterFinished::AttachToEncounterReplicationHelper()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExtractionEncounterFinished", "AttachToEncounterReplicationHelper");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "AttachToEncounterReplicationHelper"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13922,12 +16028,15 @@ void UCrUW_ExtractionEncounterFinished::HandleTriggerFadeOut()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExtractionEncounterFinished", "HandleTriggerFadeOut");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "HandleTriggerFadeOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13947,12 +16056,15 @@ void UCrUW_ExtractionEncounterFinished::OnEncounterFinished(bool bSuccess)
 
 	Parms.bSuccess = bSuccess;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "OnEncounterFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13966,12 +16078,15 @@ void UCrUW_ExtractionEncounterFinished::OnEncounterReplicationHelperReplicated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExtractionEncounterFinished", "OnEncounterReplicationHelperReplicated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "OnEncounterReplicationHelperReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -13985,12 +16100,15 @@ void UCrUW_ExtractionEncounterFinished::OnLocalPlayerClosestEncounterInstanceCha
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExtractionEncounterFinished", "OnLocalPlayerClosestEncounterInstanceChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "OnLocalPlayerClosestEncounterInstanceChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14002,7 +16120,10 @@ void UCrUW_ExtractionEncounterFinished::TriggerFadeIn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeIn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "TriggerFadeIn"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14014,7 +16135,10 @@ void UCrUW_ExtractionEncounterFinished::TriggerFadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOut", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "TriggerFadeOut"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14032,7 +16156,10 @@ void UCrUW_ExtractionEncounterFinished::UpdateVisuals(bool bSuccess)
 
 	Parms.bSuccess = bSuccess;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterFinished", "UpdateVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14050,7 +16177,10 @@ void UCrUW_RewardItem::HighlightSlot(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardItem", "HighlightSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14062,7 +16192,10 @@ void UCrUW_RewardItem::SetClaimed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetClaimed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardItem", "SetClaimed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14080,7 +16213,10 @@ void UCrUW_RewardItem::SetColors(const struct FLinearColor& Blue)
 
 	Parms.Blue = std::move(Blue);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardItem", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14098,7 +16234,10 @@ void UCrUW_RewardItem::SetLocked(bool InLocked)
 
 	Parms.InLocked = InLocked;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardItem", "SetLocked"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14112,12 +16251,15 @@ void UCrUW_ExtractionEncounterInfo::OnEncounterReplicationHelperReplicated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExtractionEncounterInfo", "OnEncounterReplicationHelperReplicated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterInfo", "OnEncounterReplicationHelperReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14131,12 +16273,15 @@ void UCrUW_ExtractionEncounterInfo::OnLocalPlayerClosestEncounterInstanceChanged
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ExtractionEncounterInfo", "OnLocalPlayerClosestEncounterInstanceChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterInfo", "OnLocalPlayerClosestEncounterInstanceChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14148,7 +16293,10 @@ void UCrUW_ExtractionEncounterInfo::RunBlinkAnimation()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RunBlinkAnimation", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterInfo", "RunBlinkAnimation"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14166,7 +16314,10 @@ void UCrUW_ExtractionEncounterInfo::UpdateWidget(const struct FCrExtractionState
 
 	Parms.ExtractionState = std::move(ExtractionState);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ExtractionEncounterInfo", "UpdateWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14178,7 +16329,10 @@ void UCrUW_ResearchTerminalInfo::HideNameWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideNameWidget", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalInfo", "HideNameWidget"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14190,7 +16344,10 @@ void UCrUW_ResearchTerminalInfo::HideOutputWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideOutputWidget", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalInfo", "HideOutputWidget"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14208,7 +16365,10 @@ void UCrUW_ResearchTerminalInfo::SetCorpoColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalInfo", "SetCorpoColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14226,7 +16386,10 @@ void UCrUW_ResearchTerminalInfo::SetItemName(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalInfo", "SetItemName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14251,7 +16414,10 @@ class UCrUW_RewardCollectionRow* UCrUW_ResearchTerminalInfo::SetupBuildingInColl
 	Parms.Unlocked = Unlocked;
 	Parms.Reputation = Reputation;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalInfo", "SetupBuildingInCollection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14265,7 +16431,10 @@ void UCrUW_ResearchTerminalInfo::ShowOutputWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowOutputWidget", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalInfo", "ShowOutputWidget"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14281,7 +16450,10 @@ int32 UCrUW_FEDisplay::GetWidgetHeight()
 
 	Params::CrUW_FEDisplay_GetWidgetHeight Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_FEDisplay", "GetWidgetHeight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14297,12 +16469,15 @@ void UCrUW_FEDisplay::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_FEDisplay", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_FEDisplay", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14316,12 +16491,15 @@ void UCrUW_FEMainProgress::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_FEMainProgress", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_FEMainProgress", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14339,12 +16517,15 @@ class UUserWidget* UCrUW_FoodEffectHud::NativeGetTooltipWidget()
 
 	Params::CrUW_FoodEffectHud_NativeGetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_FoodEffectHud", "NativeGetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14360,12 +16541,15 @@ void UCrUW_Storage::HandleSortClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Storage", "HandleSortClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Storage", "HandleSortClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14379,12 +16563,15 @@ void UCrUW_Storage::HandleTakeAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Storage", "HandleTakeAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Storage", "HandleTakeAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14400,7 +16587,10 @@ bool UCrUW_Storage::IsUniversalStorage()
 
 	Params::CrUW_Storage_IsUniversalStorage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Storage", "IsUniversalStorage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14420,7 +16610,10 @@ void UCrUW_Storage::SetColors(const class UCrCommonUIColorsDevSettings* Settings
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Storage", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14434,12 +16627,15 @@ void UCrUW_ResourceRedistributor::OnInventoryChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResourceRedistributor", "OnInventoryChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResourceRedistributor", "OnInventoryChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14457,7 +16653,10 @@ void UCrUW_ResourceRedistributor::UpdateStoragLevelVisuals(ECrStorageLevel Stora
 
 	Parms.StorageLevel = StorageLevel;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResourceRedistributor", "UpdateStoragLevelVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14477,12 +16676,15 @@ void UCrUW_SessionBox::ExpandSession(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionBox", "ExpandSession"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14500,7 +16702,10 @@ void UCrUW_SessionBox::SetColors(const class UCrCommonUIColorsDevSettings* Setti
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionBox", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14518,7 +16723,10 @@ void UCrUW_SessionBox::SetExpanded(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionBox", "SetExpanded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14536,7 +16744,10 @@ void UCrUW_SessionBox::SetSessionButtonFocus(bool bFocused)
 
 	Parms.bFocused = bFocused;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionBox", "SetSessionButtonFocus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14554,7 +16765,10 @@ void UCrUW_SessionBox::SetSessionButtonHighlight(bool bHighlighted)
 
 	Parms.bHighlighted = bHighlighted;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionBox", "SetSessionButtonHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14572,7 +16786,10 @@ void UCrUW_SessionBox::SetSessionTitle(const class FString& Timestamp)
 
 	Parms.Timestamp = std::move(Timestamp);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionBox", "SetSessionTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14586,12 +16803,15 @@ void UCrUW_FriendsButton::ButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_FriendsButton", "ButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_FriendsButton", "ButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14609,7 +16829,10 @@ void UCrUW_FriendsButton::SetButtonEmpty(bool bEmpty)
 
 	Parms.bEmpty = bEmpty;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_FriendsButton", "SetButtonEmpty"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14631,12 +16854,15 @@ void UCrUW_GemInventorySlot::HandleSkillLevelChanged(ECrPlayerProgressionSkill I
 	Parms.InSkill = InSkill;
 	Parms.InLevel = InLevel;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GemInventorySlot", "HandleSkillLevelChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14656,7 +16882,10 @@ void UCrUW_GemInventorySlot::UpdateVisuals(bool bInLocked, int32 Level)
 	Parms.bInLocked = bInLocked;
 	Parms.Level = Level;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_GemInventorySlot", "UpdateVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -14670,12 +16899,15 @@ void UCrUW_GenericAmmoCounter::OnTimerEnded()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_GenericAmmoCounter", "OnTimerEnded");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "OnTimerEnded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14689,12 +16921,15 @@ void UCrUW_GenericAmmoCounter::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_GenericAmmoCounter", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14714,12 +16949,15 @@ void UCrUW_GenericAmmoCounter::SetOwningWeaponType(const struct FGameplayTag& Ne
 
 	Parms.NewWeaponType = std::move(NewWeaponType);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "SetOwningWeaponType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14731,7 +16969,10 @@ void UCrUW_GenericAmmoCounter::UpdateAmmo()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UpdateAmmo", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "UpdateAmmo"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -14749,12 +16990,15 @@ float UCrUW_GenericAmmoCounter::GetCurrentAmmoCount() const
 
 	Params::CrUW_GenericAmmoCounter_GetCurrentAmmoCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "GetCurrentAmmoCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14774,12 +17018,15 @@ float UCrUW_GenericAmmoCounter::GetCurrentInventoryMaxAmmoCount() const
 
 	Params::CrUW_GenericAmmoCounter_GetCurrentInventoryMaxAmmoCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "GetCurrentInventoryMaxAmmoCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14799,12 +17046,15 @@ float UCrUW_GenericAmmoCounter::GetCurrentWeaponMaxMagAmmo() const
 
 	Params::CrUW_GenericAmmoCounter_GetCurrentWeaponMaxMagAmmo Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "GetCurrentWeaponMaxMagAmmo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14824,12 +17074,15 @@ const struct FSlateBrush UCrUW_GenericAmmoCounter::GetEquippedWeaponAmmoItemType
 
 	Params::CrUW_GenericAmmoCounter_GetEquippedWeaponAmmoItemType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_GenericAmmoCounter", "GetEquippedWeaponAmmoItemType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -14845,12 +17098,15 @@ void UCrUW_ResearchTerminalScreen::SetupBindings()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResearchTerminalScreen", "SetupBindings");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalScreen", "SetupBindings"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14864,12 +17120,15 @@ void UCrUW_HarvesterHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HarvesterHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HarvesterHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14891,12 +17150,15 @@ void UCrUW_HarvesterHud::OnBoostLevelChanged(int32 Level, float Duration)
 	Parms.Level = Level;
 	Parms.Duration = Duration;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HarvesterHud", "OnBoostLevelChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14910,12 +17172,15 @@ void UCrUW_HarvesterHud::OnItemPostEquip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HarvesterHud", "OnItemPostEquip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HarvesterHud", "OnItemPostEquip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14935,12 +17200,15 @@ void UCrUW_HarvesterHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HarvesterHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14960,12 +17228,15 @@ void UCrUW_HarvesterHud::UpdateProgress(float ProgressValue)
 
 	Parms.ProgressValue = ProgressValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HarvesterHud", "UpdateProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14979,12 +17250,15 @@ void UCrUW_HealingHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HealingHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -14998,12 +17272,15 @@ void UCrUW_HealingHud::OnBeingHealedChange()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HealingHud", "OnBeingHealedChange");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "OnBeingHealedChange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15017,12 +17294,15 @@ void UCrUW_HealingHud::OnItemPostEquip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HealingHud", "OnItemPostEquip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "OnItemPostEquip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15042,12 +17322,15 @@ void UCrUW_HealingHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15065,7 +17348,10 @@ void UCrUW_HealingHud::SetGettingUpProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "SetGettingUpProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15083,7 +17369,10 @@ void UCrUW_HealingHud::SetHealedProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "SetHealedProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15101,7 +17390,10 @@ void UCrUW_HealingHud::SetProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HealingHud", "SetProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15119,7 +17411,10 @@ void UCrUW_SenderReceiverButton::UpdateVisuals(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiverButton", "UpdateVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15133,12 +17428,15 @@ void UCrUW_HealthHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HealthHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HealthHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15158,12 +17456,15 @@ void UCrUW_HealthHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HealthHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15181,7 +17482,10 @@ void UCrUW_HeaterCoolerInfo::UpdateState(ECrMassHeaterCoolerState State)
 
 	Parms.State = State;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HeaterCoolerInfo", "UpdateState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15199,12 +17503,15 @@ int32 UCrUW_HeaterCoolerInfo::GetConnectedSocketNum() const
 
 	Params::CrUW_HeaterCoolerInfo_GetConnectedSocketNum Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HeaterCoolerInfo", "GetConnectedSocketNum"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -15224,12 +17531,15 @@ class UCrItemDataBase* UCrUW_HeaterCoolerInfo::GetFuelItemType() const
 
 	Params::CrUW_HeaterCoolerInfo_GetFuelItemType Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HeaterCoolerInfo", "GetFuelItemType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -15249,12 +17559,15 @@ float UCrUW_HeaterCoolerInfo::GetPowerPerSocket() const
 
 	Params::CrUW_HeaterCoolerInfo_GetPowerPerSocket Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HeaterCoolerInfo", "GetPowerPerSocket"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -15274,12 +17587,15 @@ int32 UCrUW_HeaterCoolerInfo::GetTotalSocketNum() const
 
 	Params::CrUW_HeaterCoolerInfo_GetTotalSocketNum Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HeaterCoolerInfo", "GetTotalSocketNum"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -15293,7 +17609,10 @@ void UCrUW_SessionWidget::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionWidget", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -15311,7 +17630,10 @@ void UCrUW_SessionWidget::ShowHighlight(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionWidget", "ShowHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15329,7 +17651,10 @@ void UCrUW_SessionWidget::ShowSelection(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SessionWidget", "ShowSelection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15349,12 +17674,15 @@ void UCrUW_HintHUD::DisplayHint(const class FText& HintText)
 
 	Parms.HintText = std::move(HintText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "DisplayHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15368,12 +17696,15 @@ void UCrUW_HintHUD::HideHint()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HintHUD", "HideHint");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "HideHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15391,12 +17722,15 @@ void UCrUW_HintHUD::OnDisplayHint(const class FText& HintText)
 
 	Parms.HintText = std::move(HintText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "OnDisplayHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15408,12 +17742,15 @@ void UCrUW_HintHUD::OnHideHint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHideHint", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "OnHideHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15433,12 +17770,15 @@ void UCrUW_HintHUD::OnKeyProfileChanged(const class UEnhancedPlayerMappableKeyPr
 
 	Parms.InNewProfile = InNewProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "OnKeyProfileChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15450,12 +17790,15 @@ void UCrUW_HintHUD::OnRefreshHint()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnRefreshHint", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "OnRefreshHint"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15469,12 +17812,15 @@ void UCrUW_HintHUD::OnUserSettingsApplied()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HintHUD", "OnUserSettingsApplied");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "OnUserSettingsApplied"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15494,12 +17840,15 @@ void UCrUW_HintHUD::OnUserSettingsChanged(class UEnhancedInputUserSettings* InSe
 
 	Parms.InSettings = InSettings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HintHUD", "OnUserSettingsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15521,12 +17870,15 @@ void UCrUW_HitIndicator::CreateHitIndicator(const struct FVector& InDirection, E
 	Parms.InDirection = std::move(InDirection);
 	Parms.InHitReactionType = InHitReactionType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HitIndicator", "CreateHitIndicator"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15546,12 +17898,15 @@ void UCrUW_SenderReceiver::HandleNameChanged(const class FString& InName)
 
 	Parms.InName = std::move(InName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "HandleNameChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15571,12 +17926,15 @@ void UCrUW_SenderReceiver::HandleStateChanged(const struct FCrMassEntityReplicat
 
 	Parms.InReceiver = std::move(InReceiver);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "HandleStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15598,7 +17956,10 @@ void UCrUW_SenderReceiver::SetBuildingStatus(bool bPowerOk, bool bTemperatureOk,
 	Parms.bTemperatureOk = bTemperatureOk;
 	Parms.bStandby = bStandby;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetBuildingStatus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15610,7 +17971,10 @@ void UCrUW_SenderReceiver::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -15622,7 +17986,10 @@ void UCrUW_SenderReceiver::SetEmpty()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmpty", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetEmpty"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -15640,7 +18007,10 @@ void UCrUW_SenderReceiver::SetEntityEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetEntityEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15652,7 +18022,10 @@ void UCrUW_SenderReceiver::SetHideConnection()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetHideConnection", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetHideConnection"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -15670,7 +18043,10 @@ void UCrUW_SenderReceiver::SetNoConnection(const class UCrItemDataBase* ItemType
 
 	Parms.ItemType = ItemType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetNoConnection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15690,7 +18066,10 @@ void UCrUW_SenderReceiver::SetReceiverData(const class FString& ConnectionName, 
 	Parms.ConnectionName = std::move(ConnectionName);
 	Parms.ItemType = ItemType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetReceiverData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15710,7 +18089,10 @@ void UCrUW_SenderReceiver::SetSenderData(const class FString& ConnectionName, co
 	Parms.ConnectionName = std::move(ConnectionName);
 	Parms.ItemType = ItemType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "SetSenderData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15728,7 +18110,10 @@ void UCrUW_SenderReceiver::ShowHighlightFrame(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "ShowHighlightFrame"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15746,7 +18131,10 @@ void UCrUW_SenderReceiver::ShowSelectedFrame(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "ShowSelectedFrame"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -15767,12 +18155,15 @@ struct FColor UCrUW_SenderReceiver::GetItemColor(const class UCrItemDataBase* It
 
 	Parms.Item = Item;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiver", "GetItemColor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -15794,12 +18185,15 @@ void UCrUW_Hotbar::OnActionTriggeredStart(const TArray<int32>& Indexes)
 
 	Parms.Indexes = std::move(Indexes);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnActionTriggeredStart"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15819,12 +18213,15 @@ void UCrUW_Hotbar::OnActionTriggeredStop(const TArray<int32>& Indexes)
 
 	Parms.Indexes = std::move(Indexes);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnActionTriggeredStop"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15846,12 +18243,15 @@ void UCrUW_Hotbar::OnActiveHotbarChanged(const TArray<struct FHotbarInternalSlot
 	Parms.NewHotbarSlotsArray = std::move(NewHotbarSlotsArray);
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnActiveHotbarChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15873,12 +18273,15 @@ void UCrUW_Hotbar::OnBuildingAssignToHotbar(int32 Index_0, class UCrBuildingData
 	Parms.Index_0 = Index_0;
 	Parms.InBuilding = InBuilding;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnBuildingAssignToHotbar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15898,12 +18301,15 @@ void UCrUW_Hotbar::OnDuplicatedItemsRemoved(const TArray<int32>& Indexes)
 
 	Parms.Indexes = std::move(Indexes);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnDuplicatedItemsRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15923,12 +18329,15 @@ void UCrUW_Hotbar::OnForceShowInMenu(bool bShown)
 
 	Parms.bShown = bShown;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnForceShowInMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15950,12 +18359,15 @@ void UCrUW_Hotbar::OnItemAssignedToHotbar(int32 Index_0, class UCrEdibleItemBase
 	Parms.Index_0 = Index_0;
 	Parms.ConsumableItem = ConsumableItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnItemAssignedToHotbar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -15975,12 +18387,15 @@ void UCrUW_Hotbar::OnItemWithZeroCountUsed(const TArray<int32>& Indexes)
 
 	Parms.Indexes = std::move(Indexes);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnItemWithZeroCountUsed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16000,12 +18415,15 @@ void UCrUW_Hotbar::OnOneOffActionTriggered(const TArray<int32>& Indexes)
 
 	Parms.Indexes = std::move(Indexes);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnOneOffActionTriggered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16019,12 +18437,15 @@ void UCrUW_Hotbar::OnSettingsValuesChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Hotbar", "OnSettingsValuesChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnSettingsValuesChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16046,12 +18467,15 @@ void UCrUW_Hotbar::OnWeaponAssignToHotbar(int32 Index_0, const struct FAuItemSlo
 	Parms.Index_0 = Index_0;
 	Parms.WeaponSlot = std::move(WeaponSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnWeaponAssignToHotbar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16073,12 +18497,15 @@ void UCrUW_Hotbar::OnWeaponOnSlotChanged(const class UAuItemData* NewItem, const
 	Parms.NewItem = NewItem;
 	Parms.WeaponSlot = std::move(WeaponSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "OnWeaponOnSlotChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16092,12 +18519,15 @@ void UCrUW_Hotbar::ShowHotbar()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Hotbar", "ShowHotbar");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Hotbar", "ShowHotbar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16119,12 +18549,15 @@ void UCrUW_HotbarSlot::OnWeaponOnSlotChanged(const class UAuItemData* NewItem, c
 	Parms.NewItem = NewItem;
 	Parms.WeaponSlot = std::move(WeaponSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HotbarSlot", "OnWeaponOnSlotChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16150,12 +18583,15 @@ void UCrUW_HotbarSlot::OnWeaponShot(const struct FAuEquippedWeapon& EquippedWeap
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HotbarSlot", "OnWeaponShot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16167,7 +18603,10 @@ void UCrUW_HotbarSlot::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_HotbarSlot", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -16179,7 +18618,10 @@ void UCrUW_HotbarSlot::SetEmptyWeaponToolIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetEmptyWeaponToolIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_HotbarSlot", "SetEmptyWeaponToolIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -16197,7 +18639,10 @@ void UCrUW_HotbarSlot::SetWarningColor(bool bWarning)
 
 	Parms.bWarning = bWarning;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HotbarSlot", "SetWarningColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -16211,12 +18656,15 @@ void UCrUW_MessagesHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MessagesHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MessagesHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16236,12 +18684,15 @@ void UCrUW_MessagesHud::OnAttackedBaseResult(bool Secured)
 
 	Parms.Secured = Secured;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MessagesHud", "OnAttackedBaseResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16261,12 +18712,15 @@ void UCrUW_MessagesHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MessagesHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16286,12 +18740,15 @@ void UCrUW_MessagesHud::SetupAttackedBaseInfo(const struct FMassEntityHandle& At
 
 	Parms.AttackedBase = std::move(AttackedBase);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MessagesHud", "SetupAttackedBaseInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16305,12 +18762,15 @@ void UCrUW_HUDCentralNotification::HandleShowCooldownTimer()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDCentralNotification", "HandleShowCooldownTimer");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "HandleShowCooldownTimer"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16324,12 +18784,15 @@ void UCrUW_HUDCentralNotification::HandleTriggerFadeOut()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDCentralNotification", "HandleTriggerFadeOut");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "HandleTriggerFadeOut"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16349,12 +18812,15 @@ void UCrUW_HUDCentralNotification::OnAbandonBaseCompleted(const struct FCrAbando
 
 	Parms.AbandonBaseData = std::move(AbandonBaseData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "OnAbandonBaseCompleted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16368,12 +18834,15 @@ void UCrUW_HUDCentralNotification::OnAbandonBaseInfoReplicated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDCentralNotification", "OnAbandonBaseInfoReplicated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "OnAbandonBaseInfoReplicated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16395,12 +18864,15 @@ void UCrUW_HUDCentralNotification::OnLocalPlayerEnterOrLeaveAbandonBase(const st
 	Parms.AbandonBaseData = std::move(AbandonBaseData);
 	Parms.Entered = Entered;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "OnLocalPlayerEnterOrLeaveAbandonBase"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16412,7 +18884,10 @@ void UCrUW_HUDCentralNotification::TriggerFadeIn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeIn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "TriggerFadeIn"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -16424,7 +18899,10 @@ void UCrUW_HUDCentralNotification::TriggerFadeOut()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOut", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDCentralNotification", "TriggerFadeOut"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -16436,12 +18914,15 @@ void UCrUW_SubObjectiveEntry::OnCompleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SubObjectiveEntry", "OnCompleted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16461,12 +18942,15 @@ void UCrUW_SubObjectiveEntry::OnKeyProfileChanged(const class UEnhancedPlayerMap
 
 	Parms.InNewProfile = InNewProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SubObjectiveEntry", "OnKeyProfileChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16478,12 +18962,15 @@ void UCrUW_SubObjectiveEntry::OnUpdated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdated", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SubObjectiveEntry", "OnUpdated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16497,12 +18984,15 @@ void UCrUW_SubObjectiveEntry::OnUserSettingsApplied()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SubObjectiveEntry", "OnUserSettingsApplied");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SubObjectiveEntry", "OnUserSettingsApplied"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16522,12 +19012,15 @@ void UCrUW_SubObjectiveEntry::OnUserSettingsChanged(class UEnhancedInputUserSett
 
 	Parms.InSettings = InSettings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SubObjectiveEntry", "OnUserSettingsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16541,12 +19034,15 @@ void UCrUW_HUDLayout::BaseCoreAttackStateFromReplicationHelper()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "BaseCoreAttackStateFromReplicationHelper");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "BaseCoreAttackStateFromReplicationHelper"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16560,12 +19056,15 @@ void UCrUW_HUDLayout::EncounterStateFromReplicationHelper()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "EncounterStateFromReplicationHelper");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "EncounterStateFromReplicationHelper"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16579,12 +19078,15 @@ void UCrUW_HUDLayout::NativeOnTextChat()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "NativeOnTextChat");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "NativeOnTextChat"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16598,12 +19100,15 @@ void UCrUW_HUDLayout::OnBaseCoreStatusChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "OnBaseCoreStatusChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnBaseCoreStatusChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16617,12 +19122,15 @@ void UCrUW_HUDLayout::OnBuildingDroneActivated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "OnBuildingDroneActivated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnBuildingDroneActivated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16636,12 +19144,15 @@ void UCrUW_HUDLayout::OnBuildingDroneDeactivated()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "OnBuildingDroneDeactivated");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnBuildingDroneDeactivated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16663,12 +19174,15 @@ void UCrUW_HUDLayout::OnChatEntryAdded(class ACrPlayerStateBase* Player, const c
 	Parms.Player = Player;
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnChatEntryAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16680,12 +19194,15 @@ void UCrUW_HUDLayout::OnCutsceneCompletedEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCutsceneCompletedEvent", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnCutsceneCompletedEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16697,12 +19214,15 @@ void UCrUW_HUDLayout::OnCutsceneStartedEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCutsceneStartedEvent", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnCutsceneStartedEvent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16714,7 +19234,10 @@ void UCrUW_HUDLayout::OnHideInventoryEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnHideInventoryEvent", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnHideInventoryEvent"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -16734,12 +19257,15 @@ void UCrUW_HUDLayout::OnHUDAlienActivityTypeChanged(EHUDAlienActivityType Activi
 
 	Parms.ActivityType = ActivityType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnHUDAlienActivityTypeChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16753,12 +19279,15 @@ void UCrUW_HUDLayout::OnHUDEncounterStateChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "OnHUDEncounterStateChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnHUDEncounterStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16780,12 +19309,15 @@ void UCrUW_HUDLayout::OnLocalPlayerEnterOrLeaveAbandonBase(const struct FCrAband
 	Parms.AbandonBase = std::move(AbandonBase);
 	Parms.Enter = Enter;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnLocalPlayerEnterOrLeaveAbandonBase"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16805,12 +19337,15 @@ void UCrUW_HUDLayout::OnPlayerProfessionsChanged(EProfessionType Profession)
 
 	Parms.Profession = Profession;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnPlayerProfessionsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16824,12 +19359,15 @@ void UCrUW_HUDLayout::OnProfessionsChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_HUDLayout", "OnProfessionsChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnProfessionsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16841,7 +19379,10 @@ void UCrUW_HUDLayout::OnShowInventoryEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnShowInventoryEvent", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnShowInventoryEvent"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -16863,12 +19404,15 @@ void UCrUW_HUDLayout::OnSystemMessage(ECrSystemMessageType MessageType, const cl
 	Parms.MessageType = MessageType;
 	Parms.PlayerNickname = std::move(PlayerNickname);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "OnSystemMessage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16886,7 +19430,10 @@ void UCrUW_HUDLayout::SetSubtitlesPadding(bool bUp)
 
 	Parms.bUp = bUp;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "SetSubtitlesPadding"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -16906,12 +19453,15 @@ void UCrUW_HUDLayout::ShowBlur(bool bShow)
 
 	Parms.bShow = bShow;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_HUDLayout", "ShowBlur"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16929,7 +19479,10 @@ void UCrUW_HudRoundTimer::SetProgress(float Value)
 
 	Parms.Value = Value;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_HudRoundTimer", "SetProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -16943,12 +19496,15 @@ void UCrUW_MissingPartDevice::DebugOpenExecute()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MissingPartDevice", "DebugOpenExecute");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MissingPartDevice", "DebugOpenExecute"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16962,12 +19518,15 @@ void UCrUW_MissingPartDevice::HandleInsertClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_MissingPartDevice", "HandleInsertClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MissingPartDevice", "HandleInsertClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -16989,7 +19548,10 @@ void UCrUW_MissingPartDevice::SetColors(const struct FLinearColor& NormalOrangeC
 	Parms.OrangeHighlightColor = std::move(OrangeHighlightColor);
 	Parms.NormalColor = std::move(NormalColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MissingPartDevice", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17007,7 +19569,10 @@ void UCrUW_MissingPartDevice::SetProgressPercent(float InPercent)
 
 	Parms.InPercent = InPercent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_MissingPartDevice", "SetProgressPercent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17019,7 +19584,10 @@ void UCrUW_MessageHud::TriggerFadeOutAnimation()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeOutAnimation", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_MessageHud", "TriggerFadeOutAnimation"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -17033,12 +19601,15 @@ void UCrUW_InGameMenu::GoOnline()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InGameMenu", "GoOnline");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InGameMenu", "GoOnline"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17058,12 +19629,15 @@ void UCrUW_InGameMenu::SetTargetSessionOnlineMode(ECrOnlineSessionMode InTargetM
 
 	Parms.InTargetMode = InTargetMode;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InGameMenu", "SetTargetSessionOnlineMode"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17081,12 +19655,15 @@ class UUserWidget* UCrUW_StoryItemSlot::OpenTooltip()
 
 	Params::CrUW_StoryItemSlot_OpenTooltip Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StoryItemSlot", "OpenTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -17106,7 +19683,10 @@ void UCrUW_StoryItemSlot::SetAmount(int32 InAmount)
 
 	Parms.InAmount = InAmount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_StoryItemSlot", "SetAmount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17126,12 +19706,15 @@ void UCrUW_InputActionWidget::HandleInputMethodChanged(bool bUsingGamepad)
 
 	Parms.bUsingGamepad = bUsingGamepad;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputActionWidget", "HandleInputMethodChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17149,12 +19732,15 @@ class FString UCrUW_InputTextPopup::GetClipBoardText()
 
 	Params::CrUW_InputTextPopup_GetClipBoardText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputTextPopup", "GetClipBoardText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -17176,12 +19762,15 @@ void UCrUW_InputTextPopup::InputTextChanged(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputTextPopup", "InputTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17195,12 +19784,15 @@ void UCrUW_InputTextPopup::OnCancelButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InputTextPopup", "OnCancelButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputTextPopup", "OnCancelButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17214,12 +19806,15 @@ void UCrUW_InputTextPopup::OnConfirmButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InputTextPopup", "OnConfirmButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputTextPopup", "OnConfirmButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17231,7 +19826,10 @@ void UCrUW_InputTextPopup::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InputTextPopup", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -17245,12 +19843,15 @@ void UCrUW_TakeRemainingItems::HandleOnTakeAllButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_TakeRemainingItems", "HandleOnTakeAllButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TakeRemainingItems", "HandleOnTakeAllButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17268,7 +19869,10 @@ void UCrUW_TakeRemainingItems::SetBackgroundColor(const struct FColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TakeRemainingItems", "SetBackgroundColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17282,12 +19886,15 @@ void UCrUW_StorageShareable::HandleSortClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageShareable", "HandleSortClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageShareable", "HandleSortClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17301,12 +19908,15 @@ void UCrUW_StorageShareable::HandleTakeAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageShareable", "HandleTakeAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageShareable", "HandleTakeAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17324,7 +19934,10 @@ void UCrUW_StorageShareable::SetColors(const class UCrCommonUIColorsDevSettings*
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageShareable", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17342,7 +19955,10 @@ void UCrUW_StorageShareable::UpdateTabIndex(int32 InTabIndex)
 
 	Parms.InTabIndex = InTabIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageShareable", "UpdateTabIndex"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17356,12 +19972,15 @@ void UCrUW_InputPasswordPopup::OnOkButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InputPasswordPopup", "OnOkButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputPasswordPopup", "OnOkButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17381,12 +20000,15 @@ void UCrUW_InputPasswordPopup::OnTextChanged(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InputPasswordPopup", "OnTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17398,7 +20020,10 @@ void UCrUW_InputPasswordPopup::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InputPasswordPopup", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -17416,7 +20041,10 @@ void UCrUW_InputPasswordPopup::SetTitle(bool bSetPassword)
 
 	Parms.bSetPassword = bSetPassword;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InputPasswordPopup", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17434,12 +20062,15 @@ class FText UCrUW_InteractionInfo::GetInteractionAdditionalText()
 
 	Params::CrUW_InteractionInfo_GetInteractionAdditionalText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InteractionInfo", "GetInteractionAdditionalText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -17459,12 +20090,15 @@ class FText UCrUW_InteractionInfo::GetInteractionDisplayName()
 
 	Params::CrUW_InteractionInfo_GetInteractionDisplayName Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InteractionInfo", "GetInteractionDisplayName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -17484,7 +20118,10 @@ void UCrUW_InteractionInfo::OnSetupInfo(class AActor* InteractionActor)
 
 	Parms.InteractionActor = InteractionActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InteractionInfo", "OnSetupInfo"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17498,12 +20135,15 @@ void UCrUW_TeleporterButton::HandleOnButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_TeleporterButton", "HandleOnButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleporterButton", "HandleOnButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17529,12 +20169,15 @@ void UCrUW_InventoryContainer::ExecuteOnDropForSlot(int32 SlotIdx, const struct 
 	Parms.InDragDropEvent = std::move(InDragDropEvent);
 	Parms.InOperation = InOperation;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "ExecuteOnDropForSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17548,12 +20191,15 @@ void UCrUW_InventoryContainer::HandleClearFilterSelectionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryContainer", "HandleClearFilterSelectionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "HandleClearFilterSelectionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17573,12 +20219,15 @@ void UCrUW_InventoryContainer::HandleFilterSelectedClicked(class UCrItemDataBase
 
 	Parms.Filter = Filter;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "HandleFilterSelectedClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17592,12 +20241,15 @@ void UCrUW_InventoryContainer::HandleOnInventorySizeChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryContainer", "HandleOnInventorySizeChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "HandleOnInventorySizeChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17611,12 +20263,15 @@ void UCrUW_InventoryContainer::HandlePickAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryContainer", "HandlePickAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "HandlePickAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17636,12 +20291,15 @@ void UCrUW_InventoryContainer::OnFilterTextChanged(const class FText& FilterText
 
 	Parms.FilterText = std::move(FilterText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "OnFilterTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17655,12 +20313,15 @@ void UCrUW_InventoryContainer::OnSortButtonClick()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryContainer", "OnSortButtonClick");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "OnSortButtonClick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17680,7 +20341,10 @@ void UCrUW_InventoryContainer::SetRecipeOutSlot(const struct FSlateBrush& InBrus
 	Parms.InBrush = std::move(InBrush);
 	Parms.InUIType = InUIType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "SetRecipeOutSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17698,7 +20362,10 @@ void UCrUW_InventoryContainer::SetSlotOffset(class UGridSlot* InSlot)
 
 	Parms.InSlot = InSlot;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryContainer", "SetSlotOffset"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17720,12 +20387,15 @@ void UCrUW_UpgradeStationPanel::OnActorEndPlay(class AActor* Actor, EEndPlayReas
 	Parms.Actor = Actor;
 	Parms.Reason = Reason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationPanel", "OnActorEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17739,12 +20409,15 @@ void UCrUW_InventoryFilterSelection::HandleOnFilterCleared()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryFilterSelection", "HandleOnFilterCleared");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryFilterSelection", "HandleOnFilterCleared"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17764,12 +20437,15 @@ void UCrUW_InventoryFilterSelection::HandleOnFilterItemSelected(class UObject* L
 
 	Parms.ListItem = ListItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryFilterSelection", "HandleOnFilterItemSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17787,7 +20463,10 @@ void UCrUW_TooltipPrompt::SetShowTooltip(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TooltipPrompt", "SetShowTooltip"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17805,7 +20484,10 @@ void UCrUW_TooltipPrompt::SetSupportTransfer(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TooltipPrompt", "SetSupportTransfer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17823,7 +20505,10 @@ void UCrUW_TooltipPrompt::SetupExpand(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TooltipPrompt", "SetupExpand"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17841,7 +20526,10 @@ void UCrUW_InventoryScreen::AddAdditionalWidget(class UCrUW_ActivatableWidget* W
 
 	Parms.Widget = Widget;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "AddAdditionalWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17863,12 +20551,15 @@ void UCrUW_InventoryScreen::AddAdditionalWidgetCaller(class UCrUW_ActivatableWid
 	Parms.Widget = Widget;
 	Parms.Align = Align;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "AddAdditionalWidgetCaller"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17886,7 +20577,10 @@ void UCrUW_InventoryScreen::AddWidgetToHBox(class UCrUW_ActivatableWidget* Widge
 
 	Parms.Widget = Widget;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "AddWidgetToHBox"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17906,12 +20600,15 @@ void UCrUW_InventoryScreen::CheckQuickMenuState(bool bIsOpen)
 
 	Parms.bIsOpen = bIsOpen;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "CheckQuickMenuState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17925,12 +20622,15 @@ void UCrUW_InventoryScreen::DepositAllActionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryScreen", "DepositAllActionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "DepositAllActionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17952,12 +20652,15 @@ void UCrUW_InventoryScreen::HideInventory(class UCrUW_ActivatableWidget* Widget,
 	Parms.Widget = Widget;
 	Parms.Align = Align;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "HideInventory"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -17977,7 +20680,10 @@ void UCrUW_InventoryScreen::HideInventoryAndReplaceRightWidgets(class UCrUW_Acti
 	Parms.Widget = Widget;
 	Parms.Align = Align;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "HideInventoryAndReplaceRightWidgets"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -17999,12 +20705,15 @@ void UCrUW_InventoryScreen::OnActorEndPlay(class AActor* Actor, EEndPlayReason R
 	Parms.Actor = Actor;
 	Parms.Reason = Reason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "OnActorEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18018,12 +20727,15 @@ void UCrUW_InventoryScreen::OpenQuickActionsLeft()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryScreen", "OpenQuickActionsLeft");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "OpenQuickActionsLeft"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18037,12 +20749,15 @@ void UCrUW_InventoryScreen::OpenQuickActionsRight()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryScreen", "OpenQuickActionsRight");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "OpenQuickActionsRight"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18054,7 +20769,10 @@ void UCrUW_InventoryScreen::RemoveLastAddedAdditionalWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RemoveLastAddedAdditionalWidget", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "RemoveLastAddedAdditionalWidget"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18074,7 +20792,10 @@ void UCrUW_InventoryScreen::ReplaceInventory(class UCrUW_ActivatableWidget* Widg
 	Parms.Widget = Widget;
 	Parms.Align = Align;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "ReplaceInventory"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18092,12 +20813,15 @@ class UUserWidget* UCrUW_InventoryScreen::SetUpActionsMenu()
 
 	Params::CrUW_InventoryScreen_SetUpActionsMenu Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "SetUpActionsMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -18111,7 +20835,10 @@ void UCrUW_InventoryScreen::ShowInventory()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowInventory", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "ShowInventory"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18123,7 +20850,10 @@ void UCrUW_InventoryScreen::ShowInventoryAndRemoveRightWidgets()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowInventoryAndRemoveRightWidgets", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "ShowInventoryAndRemoveRightWidgets"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18137,12 +20867,15 @@ void UCrUW_InventoryScreen::SortActionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryScreen", "SortActionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "SortActionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18156,12 +20889,15 @@ void UCrUW_InventoryScreen::TakeAllActionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventoryScreen", "TakeAllActionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventoryScreen", "TakeAllActionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18173,13 +20909,16 @@ void UCrUW_InventoryScreen::TakeAllActionClicked()
 void UCrUW_InventorySlotFilterListViewElement::OnListItemObjectSet(class UObject* ListItemObject)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnListItemObjectSet", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserObjectListEntry::StaticClass(), GetStaticName(L"OnListItemObjectSet", FnName));
 
 	Params::UserObjectListEntry_OnListItemObjectSet Parms{};
 
 	Parms.ListItemObject = ListItemObject;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserObjectListEntry", "OnListItemObjectSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18189,9 +20928,12 @@ void UCrUW_InventorySlotFilterListViewElement::OnListItemObjectSet(class UObject
 void UCrUW_InventorySlotFilterListViewElement::BP_OnEntryReleased()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnEntryReleased", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnEntryReleased", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnEntryReleased"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18203,13 +20945,16 @@ void UCrUW_InventorySlotFilterListViewElement::BP_OnEntryReleased()
 void UCrUW_InventorySlotFilterListViewElement::BP_OnItemExpansionChanged(bool bIsExpanded)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemExpansionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemExpansionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemExpansionChanged Parms{};
 
 	Parms.bIsExpanded = bIsExpanded;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemExpansionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18221,13 +20966,16 @@ void UCrUW_InventorySlotFilterListViewElement::BP_OnItemExpansionChanged(bool bI
 void UCrUW_InventorySlotFilterListViewElement::BP_OnItemSelectionChanged(bool bIsSelected)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnItemSelectionChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IUserListEntry::StaticClass(), GetStaticName(L"BP_OnItemSelectionChanged", FnName));
 
 	Params::UserListEntry_BP_OnItemSelectionChanged Parms{};
 
 	Parms.bIsSelected = bIsSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "UserListEntry", "BP_OnItemSelectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18241,12 +20989,15 @@ void UCrUW_InventorySplitWindow::ExecuteAction()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventorySplitWindow", "ExecuteAction");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySplitWindow", "ExecuteAction"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18260,12 +21011,15 @@ void UCrUW_InventorySplitWindow::ResetInputDigits()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_InventorySplitWindow", "ResetInputDigits");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySplitWindow", "ResetInputDigits"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18287,7 +21041,10 @@ void UCrUW_InventorySplitWindow::SetColors(const struct FLinearColor& NormalOran
 	Parms.OrangeHighlightColor = std::move(OrangeHighlightColor);
 	Parms.NormalColor = std::move(NormalColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySplitWindow", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18307,12 +21064,15 @@ void UCrUW_InventorySplitWindow::SetSliderPosition(float InValue)
 
 	Parms.InValue = InValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySplitWindow", "SetSliderPosition"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18330,7 +21090,10 @@ void UCrUW_InventorySplitWindow::SetupWidget(const class FText& ItemName)
 
 	Parms.ItemName = std::move(ItemName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySplitWindow", "SetupWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18348,7 +21111,10 @@ void UCrUW_InventorySplitWindow::UpdateAmountText(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_InventorySplitWindow", "UpdateAmountText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18362,12 +21128,15 @@ void UCrUW_UpgradeBuildingWidget::ClaimButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_UpgradeBuildingWidget", "ClaimButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "ClaimButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18381,12 +21150,15 @@ void UCrUW_UpgradeBuildingWidget::ClaimButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_UpgradeBuildingWidget", "ClaimButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "ClaimButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18406,12 +21178,15 @@ void UCrUW_UpgradeBuildingWidget::HandleOnTaskUpgradeTaskCompleted(const struct 
 
 	Parms.InTask = std::move(InTask);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "HandleOnTaskUpgradeTaskCompleted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18425,12 +21200,15 @@ void UCrUW_UpgradeBuildingWidget::PlayClickSound()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_UpgradeBuildingWidget", "PlayClickSound");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "PlayClickSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18448,7 +21226,10 @@ void UCrUW_UpgradeBuildingWidget::RequiredLevelReached(bool bReached)
 
 	Parms.bReached = bReached;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "RequiredLevelReached"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18466,7 +21247,10 @@ void UCrUW_UpgradeBuildingWidget::SetColors(const class UCrCommonUIColorsDevSett
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18484,7 +21268,10 @@ void UCrUW_UpgradeBuildingWidget::SetLevel(int32 InLevel)
 
 	Parms.InLevel = InLevel;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "SetLevel"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18502,7 +21289,10 @@ void UCrUW_UpgradeBuildingWidget::SetLevelButtonFocus(bool bFocused)
 
 	Parms.bFocused = bFocused;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "SetLevelButtonFocus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18514,7 +21304,10 @@ void UCrUW_UpgradeBuildingWidget::SetRewardClaimed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetRewardClaimed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeBuildingWidget", "SetRewardClaimed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18532,7 +21325,10 @@ void UCrUW_ItemSelectionGroup::EnableLine(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionGroup", "EnableLine"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18550,7 +21346,10 @@ void UCrUW_ItemSelectionGroup::SetColors(const class UCrCommonUIColorsDevSetting
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionGroup", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18568,7 +21367,10 @@ void UCrUW_ItemSelectionGroup::SetExpanded(bool bExpand)
 
 	Parms.bExpand = bExpand;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionGroup", "SetExpanded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18586,7 +21388,10 @@ void UCrUW_ItemSelectionGroup::SetTitle(const class FText& Title)
 
 	Parms.Title = std::move(Title);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionGroup", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18604,12 +21409,15 @@ TArray<class UWidget*> UCrUW_ItemSelectionGroup::GetAllGridSlots() const
 
 	Params::CrUW_ItemSelectionGroup_GetAllGridSlots Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionGroup", "GetAllGridSlots"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -18631,12 +21439,15 @@ void UCrUW_WidgetOptionSlider::OnSliderValueChanged(float InValue)
 
 	Parms.InValue = InValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionSlider", "OnSliderValueChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18654,7 +21465,10 @@ void UCrUW_WidgetOptionSlider::SetInternalEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionSlider", "SetInternalEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18666,12 +21480,15 @@ void UCrUW_UpgradeStationTask::OnCompleted()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnCompleted", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationTask", "OnCompleted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18691,12 +21508,15 @@ void UCrUW_UpgradeStationTask::OnTaskCompleted(const struct FCrBuildingUpgradeTa
 
 	Parms.InTask = std::move(InTask);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationTask", "OnTaskCompleted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18716,12 +21536,15 @@ void UCrUW_UpgradeStationTask::OnTaskUpdated(const struct FCrBuildingUpgradeTask
 
 	Parms.InTask = std::move(InTask);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationTask", "OnTaskUpdated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18733,12 +21556,15 @@ void UCrUW_UpgradeStationTask::OnUpdated()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnUpdated", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationTask", "OnUpdated"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18756,12 +21582,15 @@ class UUserWidget* UCrUW_ItemSelectionSlot::GetTooltipWidget()
 
 	Params::CrUW_ItemSelectionSlot_GetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "GetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -18781,7 +21610,10 @@ void UCrUW_ItemSelectionSlot::SetColors(const struct FLinearColor& HighlightColo
 
 	Parms.HighlightColor = std::move(HighlightColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18793,7 +21625,10 @@ void UCrUW_ItemSelectionSlot::SetFillAlignment()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetFillAlignment", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "SetFillAlignment"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18811,7 +21646,10 @@ void UCrUW_ItemSelectionSlot::SetItemLocked(bool bLocked)
 
 	Parms.bLocked = bLocked;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "SetItemLocked"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18823,7 +21661,10 @@ void UCrUW_ItemSelectionSlot::SetNoItem()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetNoItem", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "SetNoItem"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -18841,7 +21682,10 @@ void UCrUW_ItemSelectionSlot::ShowChooseText(bool Show)
 
 	Parms.Show = Show;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "ShowChooseText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18859,7 +21703,10 @@ void UCrUW_ItemSelectionSlot::ShowHighlight(bool bHighlight)
 
 	Parms.bHighlight = bHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "ShowHighlight"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18877,7 +21724,10 @@ void UCrUW_ItemSelectionSlot::ShowItemNameInIcon(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "ShowItemNameInIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18897,7 +21747,10 @@ void UCrUW_ItemSelectionSlot::ShowName(bool bShow, const class FText& Name_0)
 	Parms.bShow = bShow;
 	Parms.Name_0 = std::move(Name_0);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "ShowName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18915,7 +21768,10 @@ void UCrUW_ItemSelectionSlot::ShowSelection(bool bSelected)
 
 	Parms.bSelected = bSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ItemSelectionSlot", "ShowSelection"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -18929,12 +21785,15 @@ void UCrUW_JoinSessionMenu::CancelInputClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_JoinSessionMenu", "CancelInputClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "CancelInputClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18956,12 +21815,15 @@ void UCrUW_JoinSessionMenu::ConfirmInputClicked(const class FString& InText, con
 	Parms.InText = std::move(InText);
 	Parms.InPassword = std::move(InPassword);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "ConfirmInputClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18975,12 +21837,15 @@ void UCrUW_JoinSessionMenu::CreateDedicatedServerPopup()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_JoinSessionMenu", "CreateDedicatedServerPopup");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "CreateDedicatedServerPopup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -18994,12 +21859,15 @@ void UCrUW_JoinSessionMenu::JoinGameClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_JoinSessionMenu", "JoinGameClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "JoinGameClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19019,12 +21887,15 @@ void UCrUW_JoinSessionMenu::OnJoinSessionComplete(const struct FOnlineResultInfo
 
 	Parms.Result = std::move(Result);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "OnJoinSessionComplete"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19046,12 +21917,15 @@ void UCrUW_JoinSessionMenu::OnSessionSearchFinished(bool bSucceeded, const class
 	Parms.bSucceeded = bSucceeded;
 	Parms.ErrorMessage = std::move(ErrorMessage);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "OnSessionSearchFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19073,12 +21947,15 @@ void UCrUW_JoinSessionMenu::OnSessionSearchInProgress(bool bSucceeded, const cla
 	Parms.bSucceeded = bSucceeded;
 	Parms.ErrorMessage = std::move(ErrorMessage);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "OnSessionSearchInProgress"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19092,12 +21969,15 @@ void UCrUW_JoinSessionMenu::RefreshClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_JoinSessionMenu", "RefreshClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "RefreshClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19115,7 +21995,10 @@ void UCrUW_JoinSessionMenu::RunSpinAnimation(bool bRun)
 
 	Parms.bRun = bRun;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "RunSpinAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -19135,12 +22018,15 @@ void UCrUW_JoinSessionMenu::SetSelectedResultIndex(int32 InIndex)
 
 	Parms.InIndex = InIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "SetSelectedResultIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19158,7 +22044,10 @@ void UCrUW_JoinSessionMenu::SetupButtons(bool bLowerFont)
 
 	Parms.bLowerFont = bLowerFont;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "SetupButtons"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -19170,7 +22059,10 @@ void UCrUW_JoinSessionMenu::ShowNoSessionsWidget()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ShowNoSessionsWidget", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "ShowNoSessionsWidget"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -19188,7 +22080,10 @@ void UCrUW_JoinSessionMenu::ShowSearchingInProgress(bool InProgress)
 
 	Parms.InProgress = InProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_JoinSessionMenu", "ShowSearchingInProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -19208,12 +22103,15 @@ void UCrUW_Lobby::ButtonClicked(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "ButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19227,12 +22125,15 @@ void UCrUW_Lobby::CustomGameClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Lobby", "CustomGameClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "CustomGameClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19252,12 +22153,15 @@ void UCrUW_Lobby::OnTextChanged(const class FText& Text)
 
 	Parms.Text = std::move(Text);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "OnTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19275,7 +22179,10 @@ void UCrUW_Lobby::PasswordSetVisuals(bool bPasswordSet)
 
 	Parms.bPasswordSet = bPasswordSet;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "PasswordSetVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -19293,7 +22200,10 @@ void UCrUW_Lobby::SetButtonVisuals(EUIAction Mode)
 
 	Parms.Mode = Mode;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "SetButtonVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -19305,7 +22215,10 @@ void UCrUW_Lobby::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -19325,12 +22238,15 @@ void UCrUW_Lobby::SetCurrentSessionIndex(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "SetCurrentSessionIndex"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19344,12 +22260,15 @@ void UCrUW_Lobby::SetPasswordClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Lobby", "SetPasswordClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "SetPasswordClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19363,12 +22282,15 @@ void UCrUW_Lobby::StartLoadSessionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_Lobby", "StartLoadSessionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_Lobby", "StartLoadSessionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19388,12 +22310,15 @@ void UCrUW_ManagerServerScreen::ChangeStateToInitial(ECommonMessagingResult Conf
 
 	Parms.ConfirmationResult = ConfirmationResult;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "ChangeStateToInitial"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19407,12 +22332,15 @@ void UCrUW_ManagerServerScreen::CheckServerStarted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ManagerServerScreen", "CheckServerStarted");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "CheckServerStarted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19432,12 +22360,15 @@ void UCrUW_ManagerServerScreen::HandleConfirmationResult(ECommonMessagingResult 
 
 	Parms.ConfirmationResult = ConfirmationResult;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "HandleConfirmationResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19451,12 +22382,15 @@ void UCrUW_ManagerServerScreen::LoadClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ManagerServerScreen", "LoadClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "LoadClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19476,12 +22410,15 @@ void UCrUW_ManagerServerScreen::OnConfirmPasswordButtonClicked(const class FStri
 
 	Parms.InPassword = std::move(InPassword);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnConfirmPasswordButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19501,12 +22438,15 @@ void UCrUW_ManagerServerScreen::OnConfirmSetPasswordButtonClicked(const class FS
 
 	Parms.InPassword = std::move(InPassword);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnConfirmSetPasswordButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19526,12 +22466,15 @@ void UCrUW_ManagerServerScreen::OnConnectionStatusChanged(EServerManagementState
 
 	Parms.NewStatus = NewStatus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnConnectionStatusChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19553,12 +22496,15 @@ void UCrUW_ManagerServerScreen::OnDSSessionSearchFinished(bool bSucceeded, const
 	Parms.bSucceeded = bSucceeded;
 	Parms.ErrorMessage = std::move(ErrorMessage);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnDSSessionSearchFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19578,12 +22524,15 @@ void UCrUW_ManagerServerScreen::OnServerErrorMessage(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnServerErrorMessage"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19603,12 +22552,15 @@ void UCrUW_ManagerServerScreen::OnSetPlayerPasswordButtonClicked(const class FSt
 
 	Parms.InPassword = std::move(InPassword);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnSetPlayerPasswordButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19628,12 +22580,15 @@ void UCrUW_ManagerServerScreen::OnUIActionChanged(EUIAction NewStatus)
 
 	Parms.NewStatus = NewStatus;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "OnUIActionChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19647,12 +22602,15 @@ void UCrUW_ManagerServerScreen::StartClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ManagerServerScreen", "StartClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ManagerServerScreen", "StartClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19672,12 +22630,15 @@ void UCrUW_MapMenuMapArea::OnBaseAttackMarkerAdded(const struct FBaseAttackMarke
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnBaseAttackMarkerAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19697,12 +22658,15 @@ void UCrUW_MapMenuMapArea::OnBaseAttackMarkerChanged(const struct FBaseAttackMar
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnBaseAttackMarkerChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19722,12 +22686,15 @@ void UCrUW_MapMenuMapArea::OnBaseAttackMarkerRemoved(const struct FBaseAttackMar
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnBaseAttackMarkerRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19747,12 +22714,15 @@ void UCrUW_MapMenuMapArea::OnBuildingMarkerAdded(const struct FBuildingMarkerDat
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnBuildingMarkerAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19772,12 +22742,15 @@ void UCrUW_MapMenuMapArea::OnBuildingMarkerChanged(const struct FBuildingMarkerD
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnBuildingMarkerChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19797,12 +22770,15 @@ void UCrUW_MapMenuMapArea::OnBuildingMarkerRemoved(const struct FBuildingMarkerD
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnBuildingMarkerRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19822,12 +22798,15 @@ void UCrUW_MapMenuMapArea::OnCoopPlayerMarkerAdded(const struct FPlayerMarkerDat
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnCoopPlayerMarkerAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19847,12 +22826,15 @@ void UCrUW_MapMenuMapArea::OnCoopPlayerMarkerChanged(const struct FPlayerMarkerD
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnCoopPlayerMarkerChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19872,12 +22854,15 @@ void UCrUW_MapMenuMapArea::OnCoopPlayerMarkerRemoved(const struct FPlayerMarkerD
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnCoopPlayerMarkerRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19899,12 +22884,15 @@ void UCrUW_MapMenuMapArea::OnFilterButtonChanged(ECrMapMenuMarkerFilter Filter, 
 	Parms.Filter = Filter;
 	Parms.Status = Status;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnFilterButtonChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19924,12 +22912,15 @@ void UCrUW_MapMenuMapArea::OnFoundableMarkerAdded(const struct FFoundableMarkerD
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnFoundableMarkerAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19949,12 +22940,15 @@ void UCrUW_MapMenuMapArea::OnFoundableMarkerRemoved(const struct FFoundableMarke
 
 	Parms.Data = std::move(Data);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnFoundableMarkerRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19974,12 +22968,15 @@ void UCrUW_MapMenuMapArea::OnMarkerHovered(class UCrUW_MapMenuMarker* MarkerHove
 
 	Parms.MarkerHovered = MarkerHovered;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnMarkerHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -19999,12 +22996,15 @@ void UCrUW_MapMenuMapArea::OnMarkerUnovered(class UCrUW_MapMenuMarker* MarkerUnh
 
 	Parms.MarkerUnhovered = MarkerUnhovered;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnMarkerUnovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20024,12 +23024,15 @@ void UCrUW_MapMenuMapArea::OnPOIMarkerChanged(const struct FGuid& POIMarkerID)
 
 	Parms.POIMarkerID = std::move(POIMarkerID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnPOIMarkerChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20049,12 +23052,15 @@ void UCrUW_MapMenuMapArea::OnWarningLocation(const TArray<struct FVector3f>& Loc
 
 	Parms.Locations = std::move(Locations);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMapArea", "OnWarningLocation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20074,12 +23080,15 @@ void UCrUW_MapMenuMarkersList::OnMarkerDetachFromParent(class UCrUW_MapMenuMarke
 
 	Parms.Marker = Marker;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMarkersList", "OnMarkerDetachFromParent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20099,12 +23108,15 @@ void UCrUW_MapMenuMarkersList::OnMarkerPriorityChange(class UCrUW_MapMenuMarker*
 
 	Parms.Marker = Marker;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuMarkersList", "OnMarkerPriorityChange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20124,12 +23136,15 @@ void UCrUW_MapMenuZoomSlider::OnMapMenuZoomValueChangedExternal(float ZoomValue)
 
 	Parms.ZoomValue = ZoomValue;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuZoomSlider", "OnMapMenuZoomValueChangedExternal"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20149,12 +23164,15 @@ void UCrUW_MapMenuZoomSlider::OnSliderValueChange(float Value)
 
 	Parms.Value = Value;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_MapMenuZoomSlider", "OnSliderValueChange"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20178,7 +23196,10 @@ void UCrUW_Message::SetColors(const struct FLinearColor& Highlight, const struct
 	Parms.Default = std::move(Default);
 	Parms.Read = std::move(Read);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Message", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20196,7 +23217,10 @@ void UCrUW_Message::SetStateColor(EMessageState State)
 
 	Parms.State = State;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Message", "SetStateColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20214,7 +23238,10 @@ void UCrUW_Message::SetStateIcon(EMessageState State)
 
 	Parms.State = State;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_Message", "SetStateIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20228,12 +23255,15 @@ void UCrUW_NewSessionMenu::CustomGameClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_NewSessionMenu", "CustomGameClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "CustomGameClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20251,7 +23281,10 @@ void UCrUW_NewSessionMenu::GrayoutSessionTypeText(bool Grey)
 
 	Parms.Grey = Grey;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "GrayoutSessionTypeText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20273,12 +23306,15 @@ void UCrUW_NewSessionMenu::HandleRotatorChangedValue(int32 Value, bool bUserInit
 	Parms.Value = Value;
 	Parms.bUserInitiated = bUserInitiated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "HandleRotatorChangedValue"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20298,12 +23334,15 @@ void UCrUW_NewSessionMenu::OnNewSessionNameChanged(const class FText& InName)
 
 	Parms.InName = std::move(InName);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "OnNewSessionNameChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20317,12 +23356,15 @@ void UCrUW_NewSessionMenu::OptionDecreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_NewSessionMenu", "OptionDecreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "OptionDecreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20336,12 +23378,15 @@ void UCrUW_NewSessionMenu::OptionIncreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_NewSessionMenu", "OptionIncreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "OptionIncreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20359,7 +23404,10 @@ void UCrUW_NewSessionMenu::SetColors(const struct FLinearColor& Orange)
 
 	Parms.Orange = std::move(Orange);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20373,12 +23421,15 @@ void UCrUW_NewSessionMenu::SetSessionName()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_NewSessionMenu", "SetSessionName");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "SetSessionName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20396,7 +23447,10 @@ void UCrUW_NewSessionMenu::SetSkipTutorialCheckboxEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "SetSkipTutorialCheckboxEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20416,12 +23470,15 @@ void UCrUW_NewSessionMenu::SkipTutorialStateChanged(bool bChanged)
 
 	Parms.bChanged = bChanged;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "SkipTutorialStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20435,12 +23492,15 @@ void UCrUW_NewSessionMenu::StartNewSession()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_NewSessionMenu", "StartNewSession");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "StartNewSession"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20452,7 +23512,10 @@ void UCrUW_NewSessionMenu::StartOnlineSession()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StartOnlineSession", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_NewSessionMenu", "StartOnlineSession"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -20464,7 +23527,10 @@ void UCrUW_NotificationHud::OnNotificationAdded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnNotificationAdded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_NotificationHud", "OnNotificationAdded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -20476,12 +23542,15 @@ void UCrUW_ObjectivesHUD::OnActivate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnActivate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20493,12 +23562,15 @@ void UCrUW_ObjectivesHUD::OnComplete()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnComplete", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnComplete"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20510,12 +23582,15 @@ void UCrUW_ObjectivesHUD::OnDeactivate()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivate", FnName));
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnDeactivate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20535,12 +23610,15 @@ void UCrUW_ObjectivesHUD::OnKeyProfileChanged(const class UEnhancedPlayerMappabl
 
 	Parms.InNewProfile = InNewProfile;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnKeyProfileChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20560,12 +23638,15 @@ void UCrUW_ObjectivesHUD::OnObjectivesActivate(const struct FCrObjectiveEntrySta
 
 	Parms.ObjectiveEntryStatus = std::move(ObjectiveEntryStatus);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnObjectivesActivate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20585,12 +23666,15 @@ void UCrUW_ObjectivesHUD::OnObjectiveStatusChanged(const struct FCrObjectiveEntr
 
 	Parms.ObjectiveEntryStatus = std::move(ObjectiveEntryStatus);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnObjectiveStatusChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20608,12 +23692,15 @@ void UCrUW_ObjectivesHUD::OnSubobjectiveComplete(bool AllCompleted)
 
 	Parms.AllCompleted = AllCompleted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnSubobjectiveComplete"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20631,12 +23718,15 @@ void UCrUW_ObjectivesHUD::OnUpdate(bool bCompleted)
 
 	Parms.bCompleted = bCompleted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnUpdate"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20650,12 +23740,15 @@ void UCrUW_ObjectivesHUD::OnUserSettingsApplied()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ObjectivesHUD", "OnUserSettingsApplied");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnUserSettingsApplied"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20675,12 +23768,15 @@ void UCrUW_ObjectivesHUD::OnUserSettingsChanged(class UEnhancedInputUserSettings
 
 	Parms.InSettings = InSettings;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ObjectivesHUD", "OnUserSettingsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20700,12 +23796,15 @@ void UCrUW_PackageReceiver::HandleConnectionChanged(const struct FCrMassEntityRe
 
 	Parms.InReceiver = std::move(InReceiver);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "HandleConnectionChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20725,12 +23824,15 @@ void UCrUW_PackageReceiver::HandleSenderStateChanged(const struct FCrMassEntityR
 
 	Parms.InSender = std::move(InSender);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "HandleSenderStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20750,7 +23852,10 @@ void UCrUW_PackageReceiver::OnConnectionChanged(const class UAuItemDataBase* InI
 	Parms.InItem = InItem;
 	Parms.bReceiverValid = bReceiverValid;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "OnConnectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20764,12 +23869,15 @@ void UCrUW_PackageReceiver::OnInventoryChanged()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PackageReceiver", "OnInventoryChanged");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "OnInventoryChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20783,12 +23891,15 @@ void UCrUW_PackageReceiver::OnTakeAllPressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PackageReceiver", "OnTakeAllPressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "OnTakeAllPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20802,12 +23913,15 @@ void UCrUW_PackageReceiver::SelectSender()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PackageReceiver", "SelectSender");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "SelectSender"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20829,7 +23943,10 @@ void UCrUW_PackageReceiver::SetBuildingStatus(bool bPowerOk, bool bTemperatureOk
 	Parms.bTemperatureOk = bTemperatureOk;
 	Parms.bInventoryOk = bInventoryOk;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "SetBuildingStatus"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20841,7 +23958,10 @@ void UCrUW_PackageReceiver::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -20859,7 +23979,10 @@ void UCrUW_PackageReceiver::SetProgress(float Progress)
 
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "SetProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20881,7 +24004,10 @@ void UCrUW_PackageReceiver::SetSenderData(bool bInSenderValid, const class FStri
 	Parms.InName = std::move(InName);
 	Parms.InDistance = InDistance;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PackageReceiver", "SetSenderData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -20901,12 +24027,15 @@ void UCrUW_PauseMenu::ButtonClicked(int32 Index_0)
 
 	Parms.Index_0 = Index_0;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenu", "ButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20920,12 +24049,15 @@ void UCrUW_PauseMenu::CreateUnstackPopup()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PauseMenu", "CreateUnstackPopup");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenu", "CreateUnstackPopup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20945,12 +24077,15 @@ void UCrUW_PauseMenu::HandleUnstackPopupResult(ECommonMessagingResult Confirmati
 
 	Parms.ConfirmationResult = ConfirmationResult;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenu", "HandleUnstackPopupResult"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20970,12 +24105,15 @@ void UCrUW_PauseMenu::SessionTimeCheckBoxStateChanged(bool bChecked)
 
 	Parms.bChecked = bChecked;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenu", "SessionTimeCheckBoxStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -20993,7 +24131,10 @@ void UCrUW_PauseMenu::SetColors(const struct FLinearColor& OrangeColor)
 
 	Parms.OrangeColor = std::move(OrangeColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PauseMenu", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21011,7 +24152,10 @@ void UCrUW_PlayerInfoWidget::InitPlayerState(EProfessionType CurrentProfession)
 
 	Parms.CurrentProfession = CurrentProfession;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerInfoWidget", "InitPlayerState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21033,12 +24177,15 @@ void UCrUW_PlayerInfoWidget::OnFoodItemHighlighted(const class UAuItemDataBase* 
 	Parms.InItem = InItem;
 	Parms.bHighlighted = bHighlighted;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerInfoWidget", "OnFoodItemHighlighted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21056,7 +24203,10 @@ void UCrUW_PlayerPingItem::SetArrowRotation(float RotationAngle)
 
 	Parms.RotationAngle = RotationAngle;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerPingItem", "SetArrowRotation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21074,7 +24224,10 @@ void UCrUW_PlayerPingItem::SetColor(const struct FLinearColor& Color)
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerPingItem", "SetColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21092,7 +24245,10 @@ void UCrUW_PlayerPingItem::SetDistance(float DistToCamera)
 
 	Parms.DistToCamera = DistToCamera;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerPingItem", "SetDistance"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21108,12 +24264,15 @@ struct FVector2D UCrUW_PlayerPingItem::GetWidgetSize() const
 
 	Params::CrUW_PlayerPingItem_GetWidgetSize Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerPingItem", "GetWidgetSize"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -21133,7 +24292,10 @@ void UCrUW_PlayerProgression::SetWarningIconColor(const struct FLinearColor& InC
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_PlayerProgression", "SetWarningIconColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21152,7 +24314,10 @@ class UCrUW_ActionButton* UCrUW_QuickActionsMenu::AddAction(ECrUIInputActionType
 
 	Parms.InAction = InAction;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "AddAction"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -21166,7 +24331,10 @@ void UCrUW_QuickActionsMenu::ClearMenu()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ClearMenu", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "ClearMenu"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -21180,12 +24348,15 @@ void UCrUW_QuickActionsMenu::DropClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_QuickActionsMenu", "DropClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "DropClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21206,12 +24377,15 @@ struct FSlateBrush UCrUW_QuickActionsMenu::GetActionIcon(ECrUIInputActionType In
 
 	Parms.InAction = InAction;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "GetActionIcon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -21227,12 +24401,15 @@ void UCrUW_QuickActionsMenu::RemoveClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_QuickActionsMenu", "RemoveClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "RemoveClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21246,12 +24423,15 @@ void UCrUW_QuickActionsMenu::ResizeStackClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_QuickActionsMenu", "ResizeStackClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "ResizeStackClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21265,12 +24445,15 @@ void UCrUW_QuickActionsMenu::ResizeStackClickedForSender()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_QuickActionsMenu", "ResizeStackClickedForSender");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "ResizeStackClickedForSender"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21288,7 +24471,10 @@ void UCrUW_QuickActionsMenu::SetUsableWidget(bool InUsable)
 
 	Parms.InUsable = InUsable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "SetUsableWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21302,12 +24488,15 @@ void UCrUW_QuickActionsMenu::SplitClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_QuickActionsMenu", "SplitClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "SplitClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21321,12 +24510,15 @@ void UCrUW_QuickActionsMenu::UseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_QuickActionsMenu", "UseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickActionsMenu", "UseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21348,7 +24540,10 @@ void UCrUW_QuickUseMenu::OnCurrentEntryIndexChange(int32 Index_0, int32 NumberOf
 	Parms.NumberOfEntries = NumberOfEntries;
 	Parms.bActive = bActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickUseMenu", "OnCurrentEntryIndexChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21360,7 +24555,10 @@ void UCrUW_QuickUseMenu::OnMenuOpened()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnMenuOpened", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_QuickUseMenu", "OnMenuOpened"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -21378,7 +24576,10 @@ void UCrUW_RecipeDetails::AddOrderName(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeDetails", "AddOrderName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21396,7 +24597,10 @@ void UCrUW_RecipeDetails::SetRecipeName(const class FText& InName)
 
 	Parms.InName = std::move(InName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeDetails", "SetRecipeName"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21410,12 +24614,15 @@ void UCrUW_RecipeTable::DebugRevealAllPlantRecipes()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTable", "DebugRevealAllPlantRecipes");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTable", "DebugRevealAllPlantRecipes"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21429,12 +24636,15 @@ void UCrUW_RecipeTable::UpdateCrafters()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTable", "UpdateCrafters");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTable", "UpdateCrafters"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21448,12 +24658,15 @@ void UCrUW_RecipeTable::UpdateFoodProcessorTab()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTable", "UpdateFoodProcessorTab");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTable", "UpdateFoodProcessorTab"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21467,12 +24680,15 @@ void UCrUW_RecipeTableRecipe::DebugUnlockRecipe()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableRecipe", "DebugUnlockRecipe");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipe", "DebugUnlockRecipe"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21486,12 +24702,15 @@ void UCrUW_RecipeTableRecipe::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecipeTableRecipe", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecipeTableRecipe", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21505,12 +24724,15 @@ void UCrUW_RecyclingStatus::HandleOnFullRecycleButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecyclingStatus", "HandleOnFullRecycleButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecyclingStatus", "HandleOnFullRecycleButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21524,12 +24746,15 @@ void UCrUW_RecyclingStatus::HandleOnRecycleButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RecyclingStatus", "HandleOnRecycleButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RecyclingStatus", "HandleOnRecycleButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21549,12 +24774,15 @@ void UCrUW_RenameBuilding::OnBuildingNameTextChanged(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RenameBuilding", "OnBuildingNameTextChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21568,12 +24796,15 @@ void UCrUW_RenameBuilding::OnCancelClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RenameBuilding", "OnCancelClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RenameBuilding", "OnCancelClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21587,12 +24818,15 @@ void UCrUW_RenameBuilding::OnConfirmClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RenameBuilding", "OnConfirmClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RenameBuilding", "OnConfirmClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21612,12 +24846,15 @@ void UCrUW_RenameBuilding::SetBuildingActor(class ACrBuildingActorBase* InActor)
 
 	Parms.InActor = InActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RenameBuilding", "SetBuildingActor"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21629,7 +24866,10 @@ void UCrUW_ResearchTerminal::CanLevel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CanLevel", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "CanLevel"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -21647,7 +24887,10 @@ void UCrUW_ResearchTerminal::CurrentProgressPercent(float Percent)
 
 	Parms.Percent = Percent;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "CurrentProgressPercent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21659,7 +24902,10 @@ void UCrUW_ResearchTerminal::Leveled()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Leveled", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "Leveled"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -21679,12 +24925,15 @@ void UCrUW_ResearchTerminal::OnButtonClicked(int32 ButtonIndex)
 
 	Parms.ButtonIndex = ButtonIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "OnButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21704,12 +24953,15 @@ void UCrUW_ResearchTerminal::OnDataPointsChanged(int32 InDataPoints)
 
 	Parms.InDataPoints = InDataPoints;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "OnDataPointsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21727,7 +24979,10 @@ void UCrUW_ResearchTerminal::SendingStatusChanged(bool bSendInProgress)
 
 	Parms.bSendInProgress = bSendInProgress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SendingStatusChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21745,7 +25000,10 @@ void UCrUW_ResearchTerminal::SetColors(const class UCrCommonUIColorsDevSettings*
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21763,7 +25021,10 @@ void UCrUW_ResearchTerminal::SetCorpoColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SetCorpoColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21781,7 +25042,10 @@ void UCrUW_ResearchTerminal::SetCorporationsCount(int32 Count)
 
 	Parms.Count = Count;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SetCorporationsCount"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21801,12 +25065,15 @@ void UCrUW_ResearchTerminal::SetDataPoints(int32 InPoints)
 
 	Parms.InPoints = InPoints;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SetDataPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21826,7 +25093,10 @@ void UCrUW_ResearchTerminal::SetPoints(int32 CurrentValue, int32 Max)
 	Parms.CurrentValue = CurrentValue;
 	Parms.Max = Max;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SetPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21846,7 +25116,10 @@ void UCrUW_ResearchTerminal::SetupButton(class UTexture2D* InTex, int32 Index_0)
 	Parms.InTex = InTex;
 	Parms.Index_0 = Index_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "SetupButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21864,7 +25137,10 @@ void UCrUW_ResearchTerminal::ShowGlow(bool bShow)
 
 	Parms.bShow = bShow;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "ShowGlow"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21876,7 +25152,10 @@ void UCrUW_ResearchTerminal::StopHover()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopHover", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "StopHover"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -21894,7 +25173,10 @@ void UCrUW_ResearchTerminal::UpdateButtonState(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "UpdateButtonState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21908,12 +25190,15 @@ void UCrUW_ResearchTerminal::UseDataButtonHovered()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResearchTerminal", "UseDataButtonHovered");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "UseDataButtonHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21927,12 +25212,15 @@ void UCrUW_ResearchTerminal::UseDataPoints()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ResearchTerminal", "UseDataPoints");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminal", "UseDataPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21954,12 +25242,15 @@ void UCrUW_ResearchTerminalPanel::OnActorEndPlay(class AActor* Actor, EEndPlayRe
 	Parms.Actor = Actor;
 	Parms.Reason = Reason;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ResearchTerminalPanel", "OnActorEndPlay"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -21977,7 +25268,10 @@ void UCrUW_RewardCollectionRow::Desaturate(bool bLevelFinished)
 
 	Parms.bLevelFinished = bLevelFinished;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardCollectionRow", "Desaturate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -21991,12 +25285,15 @@ void UCrUW_RewardCollectionRow::HandleOpenTooltip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_RewardCollectionRow", "HandleOpenTooltip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardCollectionRow", "HandleOpenTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22008,7 +25305,10 @@ void UCrUW_RewardCollectionRow::HideReputationAndLockedIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HideReputationAndLockedIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardCollectionRow", "HideReputationAndLockedIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -22026,12 +25326,15 @@ class UUserWidget* UCrUW_RewardCollectionRow::NativeGetTooltipWidget()
 
 	Params::CrUW_RewardCollectionRow_NativeGetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardCollectionRow", "NativeGetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -22051,7 +25354,10 @@ void UCrUW_RewardCollectionRow::SetFinishedViusal(bool bInFinished)
 
 	Parms.bInFinished = bInFinished;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardCollectionRow", "SetFinishedViusal"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22063,7 +25369,10 @@ void UCrUW_RewardCollectionRow::SetMinimalVersion()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMinimalVersion", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_RewardCollectionRow", "SetMinimalVersion"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -22081,7 +25390,10 @@ void UCrUW_SaveElement::HighlightSlot(bool InHighlight)
 
 	Parms.InHighlight = InHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "HighlightSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22099,12 +25411,15 @@ class UUserWidget* UCrUW_SaveElement::NativeGetTooltipWidget()
 
 	Params::CrUW_SaveElement_NativeGetTooltipWidget Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "NativeGetTooltipWidget"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -22126,7 +25441,10 @@ void UCrUW_SaveElement::SetColors(const struct FLinearColor& HighlightColor, con
 	Parms.HighlightColor = std::move(HighlightColor);
 	Parms.OrangeColor = std::move(OrangeColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22144,7 +25462,10 @@ void UCrUW_SaveElement::SetCustomGameVisuals(bool bModified)
 
 	Parms.bModified = bModified;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "SetCustomGameVisuals"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22162,7 +25483,10 @@ void UCrUW_SaveElement::SetEmpty(bool bEmpty)
 
 	Parms.bEmpty = bEmpty;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "SetEmpty"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22174,7 +25498,10 @@ void UCrUW_SaveElement::SetIcon()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetIcon", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "SetIcon"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -22192,7 +25519,10 @@ void UCrUW_SaveElement::SetSelectedSlot(bool InSelected)
 
 	Parms.InSelected = InSelected;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "SetSelectedSlot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22210,7 +25540,10 @@ void UCrUW_SaveElement::SetTypeBP(ECrSlotType InType)
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveElement", "SetTypeBP"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22224,12 +25557,15 @@ void UCrUW_SaveSessionMenu::DeleteSessionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SaveSessionMenu", "DeleteSessionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "DeleteSessionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22243,12 +25579,15 @@ void UCrUW_SaveSessionMenu::DeleteSessionSaveClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SaveSessionMenu", "DeleteSessionSaveClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "DeleteSessionSaveClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22268,12 +25607,15 @@ void UCrUW_SaveSessionMenu::ExpandedSessionChanged(int32 ExpandedIndex)
 
 	Parms.ExpandedIndex = ExpandedIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "ExpandedSessionChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22287,12 +25629,15 @@ void UCrUW_SaveSessionMenu::HandleSaveFinished()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SaveSessionMenu", "HandleSaveFinished");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "HandleSaveFinished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22306,12 +25651,15 @@ void UCrUW_SaveSessionMenu::HandleSaveStarted()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SaveSessionMenu", "HandleSaveStarted");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "HandleSaveStarted"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22325,12 +25673,15 @@ void UCrUW_SaveSessionMenu::SaveButtonClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SaveSessionMenu", "SaveButtonClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "SaveButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22358,12 +25709,15 @@ void UCrUW_SaveSessionMenu::SelectedSaveChanged(const class FString& InSelectedI
 	Parms.InNewIndex = InNewIndex;
 	Parms.IconType = IconType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "SelectedSaveChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22377,12 +25731,15 @@ void UCrUW_SaveSessionMenu::Setup()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SaveSessionMenu", "Setup");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "Setup"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22400,7 +25757,10 @@ void UCrUW_SaveSessionMenu::SetupButtons(bool bLowerFont)
 
 	Parms.bLowerFont = bLowerFont;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveSessionMenu", "SetupButtons"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22420,12 +25780,15 @@ void UCrUW_SenderReceiverActionList::HandleOnItemPressed(ECrSenderReceiverAction
 
 	Parms.ItemType = ItemType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiverActionList", "HandleOnItemPressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22443,7 +25806,10 @@ void UCrUW_SenderReceiverActionList::OnDisplaySenderReceiverList(ECrSenderReceiv
 
 	Parms.InMode = InMode;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiverActionList", "OnDisplaySenderReceiverList"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22461,12 +25827,15 @@ bool UCrUW_SenderReceiverActionList::IsSender() const
 
 	Params::CrUW_SenderReceiverActionList_IsSender Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiverActionList", "IsSender"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -22488,12 +25857,15 @@ void UCrUW_SenderReceiversList::HandleConfirmSwitchConnection(ECommonMessagingRe
 
 	Parms.ConfirmationResult = ConfirmationResult;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "HandleConfirmSwitchConnection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22505,7 +25877,10 @@ void UCrUW_SenderReceiversList::HandleOnChangeNotConfirmed()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"HandleOnChangeNotConfirmed", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "HandleOnChangeNotConfirmed"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -22527,12 +25902,15 @@ void UCrUW_SenderReceiversList::HandleOnItemAdded(const struct FCrMassEntityRepl
 	Parms.InEntity = std::move(InEntity);
 	Parms.bInIsSender = bInIsSender;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "HandleOnItemAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22552,12 +25930,15 @@ void UCrUW_SenderReceiversList::HandleOnItemChanged(const struct FCrMassEntityRe
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "HandleOnItemChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22579,12 +25960,15 @@ void UCrUW_SenderReceiversList::HandleOnItemClicked(const struct FCrMassEntityRe
 	Parms.InEntity = std::move(InEntity);
 	Parms.InIndex = InIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "HandleOnItemClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22604,12 +25988,15 @@ void UCrUW_SenderReceiversList::HandleOnItemRemoved(const struct FCrMassEntityRe
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "HandleOnItemRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22627,7 +26014,10 @@ void UCrUW_SenderReceiversList::OnDisplayModeSet(ECrSenderReceiverActionType InM
 
 	Parms.InMode = InMode;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "OnDisplayModeSet"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22645,7 +26035,10 @@ void UCrUW_SenderReceiversList::SetDisabledOpacity(bool bDisabled)
 
 	Parms.bDisabled = bDisabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SenderReceiversList", "SetDisabledOpacity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22659,12 +26052,15 @@ void UCrUW_ShieldHud::HideMiningBar()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ShieldHud", "HideMiningBar");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShieldHud", "HideMiningBar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22678,12 +26074,15 @@ void UCrUW_ShieldHud::InitDelegates()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ShieldHud", "InitDelegates");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShieldHud", "InitDelegates"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22703,12 +26102,15 @@ void UCrUW_ShieldHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShieldHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22720,7 +26122,10 @@ void UCrUW_ShotgunAmmoCounter::CalculateLowAmmoFactor()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"CalculateLowAmmoFactor", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ShotgunAmmoCounter", "CalculateLowAmmoFactor"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -22738,12 +26143,15 @@ class FText UCrUW_ShotgunAmmoCounter::GetAmmoText()
 
 	Params::CrUW_ShotgunAmmoCounter_GetAmmoText Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShotgunAmmoCounter", "GetAmmoText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -22765,7 +26173,10 @@ void UCrUW_ShotgunAmmoCounter::SetBulletState(int32 Index_0, bool HasBullet)
 	Parms.Index_0 = Index_0;
 	Parms.HasBullet = HasBullet;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ShotgunAmmoCounter", "SetBulletState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22779,12 +26190,15 @@ void UCrUW_ShowPlaytestEndVideoWidget::OnEndReached()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ShowPlaytestEndVideoWidget", "OnEndReached");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShowPlaytestEndVideoWidget", "OnEndReached"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22804,12 +26218,15 @@ void UCrUW_ShowPlaytestEndVideoWidget::OnMediaOpened(const class FString& Opened
 
 	Parms.OpenedUrl = std::move(OpenedUrl);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShowPlaytestEndVideoWidget", "OnMediaOpened"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22823,12 +26240,15 @@ void UCrUW_ShowPlaytestEndVideoWidget::ReturnToMainMenu()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ShowPlaytestEndVideoWidget", "ReturnToMainMenu");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ShowPlaytestEndVideoWidget", "ReturnToMainMenu"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22846,7 +26266,10 @@ void UCrUW_SkillsTab::SetWarningIconColor(const struct FLinearColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SkillsTab", "SetWarningIconColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -22860,12 +26283,15 @@ void UCrUW_PickAll::HandleClickClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_PickAll", "HandleClickClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_PickAll", "HandleClickClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22879,12 +26305,15 @@ void UCrUW_StorageBoxContextMenu::HandleOpenClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageBoxContextMenu", "HandleOpenClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageBoxContextMenu", "HandleOpenClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22898,12 +26327,15 @@ void UCrUW_StorageBoxContextMenu::HandlePickAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageBoxContextMenu", "HandlePickAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageBoxContextMenu", "HandlePickAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22917,12 +26349,15 @@ void UCrUW_StorageInventory::HandleClearSelectionClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageInventory", "HandleClearSelectionClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageInventory", "HandleClearSelectionClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22936,12 +26371,15 @@ void UCrUW_StorageInventory::HandleDecreaseInventoryClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageInventory", "HandleDecreaseInventoryClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageInventory", "HandleDecreaseInventoryClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22955,12 +26393,15 @@ void UCrUW_StorageInventory::HandleIncreaseInventoryClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageInventory", "HandleIncreaseInventoryClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageInventory", "HandleIncreaseInventoryClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22980,12 +26421,15 @@ void UCrUW_StorageInventory::HandleOnFilterItemSelected(class UObject* ListItem)
 
 	Parms.ListItem = ListItem;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageInventory", "HandleOnFilterItemSelected"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -22999,12 +26443,15 @@ void UCrUW_StorageInventory::HandlePickAllClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageInventory", "HandlePickAllClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageInventory", "HandlePickAllClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23018,12 +26465,15 @@ void UCrUW_StorageInventory::HandleSelectFilterClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageInventory", "HandleSelectFilterClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageInventory", "HandleSelectFilterClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23037,12 +26487,15 @@ void UCrUW_StorageSizeAdjustment::OnDecreaseSizePressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageSizeAdjustment", "OnDecreaseSizePressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageSizeAdjustment", "OnDecreaseSizePressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23056,12 +26509,15 @@ void UCrUW_StorageSizeAdjustment::OnIncreaseSizePressed()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageSizeAdjustment", "OnIncreaseSizePressed");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageSizeAdjustment", "OnIncreaseSizePressed"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23075,12 +26531,15 @@ void UCrUW_StorageSizeAdjustment::PlayClickSound()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageSizeAdjustment", "PlayClickSound");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageSizeAdjustment", "PlayClickSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23094,12 +26553,15 @@ void UCrUW_StorageSizeAdjustment::PlayHoverSound()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StorageSizeAdjustment", "PlayHoverSound");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageSizeAdjustment", "PlayHoverSound"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23111,7 +26573,10 @@ void UCrUW_StorageSizeAdjustment::SetColors()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetColors", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageSizeAdjustment", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -23131,7 +26596,10 @@ void UCrUW_StorageSizeAdjustment::UpdateElectricityValues(int32 Plus, int32 Minu
 	Parms.Plus = Plus;
 	Parms.Minus = Minus;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_StorageSizeAdjustment", "UpdateElectricityValues"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23145,12 +26613,15 @@ void UCrUW_StoryTab::FillGrid()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_StoryTab", "FillGrid");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_StoryTab", "FillGrid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23170,12 +26641,15 @@ void UCrUW_TeleporterMenu::NativeOnTeleporterAdded(const struct FCrMassEntityRep
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleporterMenu", "NativeOnTeleporterAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23195,12 +26669,15 @@ void UCrUW_TeleporterMenu::NativeOnTeleporterChanged(const struct FCrMassEntityR
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleporterMenu", "NativeOnTeleporterChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23220,12 +26697,15 @@ void UCrUW_TeleporterMenu::NativeOnTeleporterRemoved(const struct FCrMassEntityR
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleporterMenu", "NativeOnTeleporterRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23243,7 +26723,10 @@ void UCrUW_TeleporterMenu::OnButtonInitialised(class UCrUW_TeleporterButton* InB
 
 	Parms.InButton = InButton;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleporterMenu", "OnButtonInitialised"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23265,12 +26748,15 @@ void UCrUW_TeleportersList::HandleOnTeleportClicked(const struct FCrMassEntityRe
 	Parms.InEntity = std::move(InEntity);
 	Parms.InIndex = InIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleportersList", "HandleOnTeleportClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23290,12 +26776,15 @@ void UCrUW_TeleportersList::HandleOnTeleporterAdded(const struct FCrMassEntityRe
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleportersList", "HandleOnTeleporterAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23315,12 +26804,15 @@ void UCrUW_TeleportersList::HandleOnTeleporterRemoved(const struct FCrMassEntity
 
 	Parms.InEntity = std::move(InEntity);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TeleportersList", "HandleOnTeleporterRemoved"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23334,12 +26826,15 @@ void UCrUW_ToolPanelHud::Init()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ToolPanelHud", "Init");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "Init"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23359,12 +26854,15 @@ void UCrUW_ToolPanelHud::OnFeaureUnlocked(const TArray<ECrCorporationUnlockedFea
 
 	Parms.UnlockedFeatures = std::move(UnlockedFeatures);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "OnFeaureUnlocked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23378,12 +26876,15 @@ void UCrUW_ToolPanelHud::OnItemPostEquip()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ToolPanelHud", "OnItemPostEquip");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "OnItemPostEquip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23403,12 +26904,15 @@ void UCrUW_ToolPanelHud::OnPossess(class APawn* InPawn)
 
 	Parms.InPawn = InPawn;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "OnPossess"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23420,7 +26924,10 @@ void UCrUW_ToolPanelHud::RefreshLines()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"RefreshLines", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "RefreshLines"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -23438,7 +26945,10 @@ void UCrUW_ToolPanelHud::SetLeftLineSize(ECrToolPanelState State)
 
 	Parms.State = State;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "SetLeftLineSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23458,7 +26968,10 @@ void UCrUW_ToolPanelHud::SetToolIcon(ECrCorporationUnlockedFeatures Feature, boo
 	Parms.Feature = Feature;
 	Parms.bUnlocked = bUnlocked;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "SetToolIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23472,12 +26985,15 @@ void UCrUW_ToolPanelHud::ShiftAnimationFnished()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_ToolPanelHud", "ShiftAnimationFnished");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "ShiftAnimationFnished"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23489,7 +27005,10 @@ void UCrUW_ToolPanelHud::TriggerShiftWeaponAnimation()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerShiftWeaponAnimation", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_ToolPanelHud", "TriggerShiftWeaponAnimation"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -23509,7 +27028,10 @@ void UCrUW_TriggerHud::SetDeinfectingProgress(bool Visible, float Progress)
 	Parms.Visible = Visible;
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TriggerHud", "SetDeinfectingProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23529,7 +27051,10 @@ void UCrUW_TriggerHud::SetRemovingTemperatureProgress(bool Visible, float Progre
 	Parms.Visible = Visible;
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TriggerHud", "SetRemovingTemperatureProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23549,7 +27074,10 @@ void UCrUW_TriggerHud::SetRevivingCoopProgress(bool Visible, float Progress)
 	Parms.Visible = Visible;
 	Parms.Progress = Progress;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_TriggerHud", "SetRevivingCoopProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23569,12 +27097,15 @@ void UCrUW_UpgradeStation::OnButtonClicked(int32 ButtonIndex)
 
 	Parms.ButtonIndex = ButtonIndex;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "OnButtonClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23594,12 +27125,15 @@ void UCrUW_UpgradeStation::OnDataPointsChanged(int32 InDataPoints)
 
 	Parms.InDataPoints = InDataPoints;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "OnDataPointsChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23617,7 +27151,10 @@ void UCrUW_UpgradeStation::SetColors(const class UCrCommonUIColorsDevSettings* S
 
 	Parms.Settings = Settings;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23635,7 +27172,10 @@ void UCrUW_UpgradeStation::SetCorpoColor(const struct FColor& InColor)
 
 	Parms.InColor = std::move(InColor);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "SetCorpoColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23655,12 +27195,15 @@ void UCrUW_UpgradeStation::SetDataPoints(int32 InPoints)
 
 	Parms.InPoints = InPoints;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "SetDataPoints"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23672,7 +27215,10 @@ void UCrUW_UpgradeStation::SetMaxLevel()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetMaxLevel", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "SetMaxLevel"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -23692,7 +27238,10 @@ void UCrUW_UpgradeStation::SetupButton(class UTexture2D* InTex, int32 Index_0)
 	Parms.InTex = InTex;
 	Parms.Index_0 = Index_0;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "SetupButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23704,7 +27253,10 @@ void UCrUW_UpgradeStation::StopHover()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"StopHover", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "StopHover"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -23716,7 +27268,10 @@ void UCrUW_UpgradeStation::TriggerFadeAnimation()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"TriggerFadeAnimation", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStation", "TriggerFadeAnimation"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -23730,12 +27285,15 @@ void UCrUW_UpgradeStationRecipe::DebugCompleteTasks()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_UpgradeStationRecipe", "DebugCompleteTasks");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationRecipe", "DebugCompleteTasks"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23749,12 +27307,15 @@ void UCrUW_UpgradeStationRecipe::DebugUnlockRecipe()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_UpgradeStationRecipe", "DebugUnlockRecipe");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationRecipe", "DebugUnlockRecipe"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23768,12 +27329,15 @@ void UCrUW_UpgradeStationRecipe::SetColors()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_UpgradeStationRecipe", "SetColors");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_UpgradeStationRecipe", "SetColors"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23791,7 +27355,10 @@ void UCrUW_WaveTimeCounter::OnNextPhaseChange(int32 NewNextPhase)
 
 	Parms.NewNextPhase = NewNextPhase;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WaveTimeCounter", "OnNextPhaseChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23809,7 +27376,10 @@ void UCrUW_WaveTimeCounter::OnNextTimeChange(float NewNextTime)
 
 	Parms.NewNextTime = NewNextTime;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WaveTimeCounter", "OnNextTimeChange"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23827,7 +27397,10 @@ void UCrUW_WaveTimeCounter::OnShowWidget(bool bInActive)
 
 	Parms.bInActive = bInActive;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WaveTimeCounter", "OnShowWidget"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23845,12 +27418,15 @@ float UCrUW_WaveTimeCounter::GetNextPhase() const
 
 	Params::CrUW_WaveTimeCounter_GetNextPhase Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WaveTimeCounter", "GetNextPhase"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -23870,12 +27446,15 @@ float UCrUW_WaveTimeCounter::GetNextTime() const
 
 	Params::CrUW_WaveTimeCounter_GetNextTime Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WaveTimeCounter", "GetNextTime"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -23895,12 +27474,15 @@ bool UCrUW_WaveTimeCounter::GetPause() const
 
 	Params::CrUW_WaveTimeCounter_GetPause Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WaveTimeCounter", "GetPause"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -23922,7 +27504,10 @@ void UCrUW_WeaponsToolsTab::AddModIcon(class UCrWeaponModDataAsset* ModDA, int32
 	Parms.ModDA = ModDA;
 	Parms.WeaponIndex = WeaponIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponsToolsTab", "AddModIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -23944,12 +27529,15 @@ void UCrUW_WeaponsToolsTab::OnWeaponSlotHovered(const struct FAuItemSlot& InSlot
 	Parms.InSlot = std::move(InSlot);
 	Parms.bHovered = bHovered;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WeaponsToolsTab", "OnWeaponSlotHovered"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23963,12 +27551,15 @@ void UCrUW_WidgetOptionRotator::OnOptionDecreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_WidgetOptionRotator", "OnOptionDecreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionRotator", "OnOptionDecreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -23982,12 +27573,15 @@ void UCrUW_WidgetOptionRotator::OnOptionIncreaseClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_WidgetOptionRotator", "OnOptionIncreaseClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionRotator", "OnOptionIncreaseClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24009,12 +27603,15 @@ void UCrUW_WidgetOptionRotator::OnRotatorValueChanged(int32 InValue, bool bUserI
 	Parms.InValue = InValue;
 	Parms.bUserInitiated = bUserInitiated;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionRotator", "OnRotatorValueChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24032,7 +27629,10 @@ void UCrUW_WidgetOptionRotator::SetInternalEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionRotator", "SetInternalEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24046,12 +27646,15 @@ void UCrUW_WidgetOptionToggle::OnButtonOffClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_WidgetOptionToggle", "OnButtonOffClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionToggle", "OnButtonOffClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24065,12 +27668,15 @@ void UCrUW_WidgetOptionToggle::OnButtonOnClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_WidgetOptionToggle", "OnButtonOnClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionToggle", "OnButtonOnClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24088,7 +27694,10 @@ void UCrUW_WidgetOptionToggle::SetInternalEnabled(bool bEnabled)
 
 	Parms.bEnabled = bEnabled;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionToggle", "SetInternalEnabled"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24102,12 +27711,15 @@ void UCrUW_WidgetOptionToggle::UpdateSelection()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_WidgetOptionToggle", "UpdateSelection");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_WidgetOptionToggle", "UpdateSelection"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24129,7 +27741,10 @@ void UCr_UW_InventoryToolTip::AddEffect(int32 InValue, const struct FSlateBrush&
 	Parms.InIcon = std::move(InIcon);
 	Parms.InDescription = std::move(InDescription);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "AddEffect"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24150,12 +27765,15 @@ class FText UCr_UW_InventoryToolTip::GetTypeText(EUIItemType Type)
 
 	Parms.Type = Type;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "GetTypeText"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24175,7 +27793,10 @@ void UCr_UW_InventoryToolTip::SetCraftedInVisibility(ESlateVisibility InVisibili
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetCraftedInVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24193,7 +27814,10 @@ void UCr_UW_InventoryToolTip::SetGatheredFromVisibility(ESlateVisibility InVisib
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetGatheredFromVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24211,7 +27835,10 @@ void UCr_UW_InventoryToolTip::SetSupportTransfer(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetSupportTransfer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24229,7 +27856,10 @@ void UCr_UW_InventoryToolTip::SetupCraftingType(const EUICraftingType InType)
 
 	Parms.InType = InType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupCraftingType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24247,7 +27877,10 @@ void UCr_UW_InventoryToolTip::SetupDataPoints(int32 Points)
 
 	Parms.Points = Points;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupDataPoints"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24267,12 +27900,15 @@ void UCr_UW_InventoryToolTip::SetupEffectTooltip(const struct FFoodEffectData& I
 
 	Parms.InEffect = std::move(InEffect);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupEffectTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24290,7 +27926,10 @@ void UCr_UW_InventoryToolTip::SetupExpand(bool bSupport)
 
 	Parms.bSupport = bSupport;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupExpand"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24316,7 +27955,10 @@ void UCr_UW_InventoryToolTip::SetupInfoBox(const class FText& Name_0, const int3
 	Parms.UIType = UIType;
 	Parms.IsUsable = IsUsable;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupInfoBox"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24338,12 +27980,15 @@ void UCr_UW_InventoryToolTip::SetupMinimalTooltip(const class FText& InDescripti
 	Parms.InDescription = std::move(InDescription);
 	Parms.Title = std::move(Title);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupMinimalTooltip"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24361,7 +28006,10 @@ void UCr_UW_InventoryToolTip::SetupMinimalVersion(bool bHideItemType)
 
 	Parms.bHideItemType = bHideItemType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "Cr_UW_InventoryToolTip", "SetupMinimalVersion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24382,12 +28030,15 @@ struct FCrSurvivalStat USurvivalStatsData::GetStatData(EAttributeType InType)
 
 	Parms.InType = InType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "SurvivalStatsData", "GetStatData"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24407,7 +28058,10 @@ void UCrUW_BoundActionButton::SetActionImageVisibility(ESlateVisibility InVisibi
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetActionImageVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24425,7 +28079,10 @@ void UCrUW_BoundActionButton::SetButtonImageVisibility(ESlateVisibility InVisibi
 
 	Parms.InVisibility = InVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetButtonImageVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24443,7 +28100,10 @@ void UCrUW_BoundActionButton::SetLongIconText(bool bLong)
 
 	Parms.bLong = bLong;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetLongIconText"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24463,7 +28123,10 @@ void UCrUW_BoundActionButton::SetModIconData(bool bLong, const class FText& InNa
 	Parms.bLong = bLong;
 	Parms.InName = std::move(InName);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetModIconData"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24475,7 +28138,10 @@ void UCrUW_BoundActionButton::SetSmallerSize()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetSmallerSize", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetSmallerSize"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -24493,7 +28159,10 @@ void UCrUW_BoundActionButton::SetTemporaryIconKey(const class FText& InText)
 
 	Parms.InText = std::move(InText);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetTemporaryIconKey"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24511,7 +28180,10 @@ void UCrUW_BoundActionButton::SetTemporaryIconVisibility(bool bVisible)
 
 	Parms.bVisible = bVisible;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_BoundActionButton", "SetTemporaryIconVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24531,12 +28203,15 @@ void UCrUW_TabButtonBase::SetTabLabelInfo_Implementation(const struct FCrTabDesc
 
 	Parms.TabLabelInfo = std::move(TabLabelInfo);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabButtonBase", "SetTabLabelInfo_Implementation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24548,18 +28223,21 @@ void UCrUW_TabButtonBase::SetTabLabelInfo_Implementation(const struct FCrTabDesc
 void UCrUW_TabButtonBase::SetTabLabelInfo(const struct FCrTabDescriptor& TabDescriptor)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetTabLabelInfo", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, ICrTabButtonInterface::StaticClass(), GetStaticName(L"SetTabLabelInfo", FnName));
 
 	Params::CrTabButtonInterface_SetTabLabelInfo Parms{};
 
 	Parms.TabDescriptor = std::move(TabDescriptor);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrTabButtonInterface", "SetTabLabelInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24581,12 +28259,15 @@ bool UCrUW_TabListWidgetBase::GetPreregisteredTabInfo(const class FName TabNameI
 
 	Parms.TabNameID = TabNameID;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "GetPreregisteredTabInfo"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (OutTabInfo != nullptr)
 		*OutTabInfo = std::move(Parms.OutTabInfo);
@@ -24609,12 +28290,15 @@ int32 UCrUW_TabListWidgetBase::GetVisibleTabCount()
 
 	Params::CrUW_TabListWidgetBase_GetVisibleTabCount Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "GetVisibleTabCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24637,12 +28321,15 @@ bool UCrUW_TabListWidgetBase::IsTabVisible(class FName TabId)
 
 	Parms.TabId = TabId;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "IsTabVisible"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24665,12 +28352,15 @@ bool UCrUW_TabListWidgetBase::RegisterDynamicTab(const struct FCrTabDescriptor& 
 
 	Parms.TabDescriptor = std::move(TabDescriptor);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "RegisterDynamicTab"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24694,12 +28384,15 @@ void UCrUW_TabListWidgetBase::SetTabHiddenState(class FName TabNameID, bool bHid
 	Parms.TabNameID = TabNameID;
 	Parms.bHidden = bHidden;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "SetTabHiddenState"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24717,12 +28410,15 @@ bool UCrUW_TabListWidgetBase::IsFirstTabActive() const
 
 	Params::CrUW_TabListWidgetBase_IsFirstTabActive Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "IsFirstTabActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24742,12 +28438,15 @@ bool UCrUW_TabListWidgetBase::IsLastTabActive() const
 
 	Params::CrUW_TabListWidgetBase_IsLastTabActive Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_TabListWidgetBase", "IsLastTabActive"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24772,12 +28471,15 @@ struct FEventReply UCrUW_ConfirmationScreen::HandleTapToCloseZoneMouseButtonDown
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_ConfirmationScreen", "HandleTapToCloseZoneMouseButtonDown"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24797,7 +28499,10 @@ void UCrUW_ConfirmationScreen::SetColors(const struct FLinearColor& Orange)
 
 	Parms.Orange = std::move(Orange);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ConfirmationScreen", "SetColors"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24815,7 +28520,10 @@ void UCrUW_ConfirmationScreen::SetSaveImage(ECrSlotIconType IconType)
 
 	Parms.IconType = IconType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_ConfirmationScreen", "SetSaveImage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24833,7 +28541,10 @@ void UCrUW_SaveCompatibilityConfirmDialog::SetSaveIcon(ECrSlotIconType IconType)
 
 	Parms.IconType = IconType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SaveCompatibilityConfirmDialog", "SetSaveIcon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -24852,7 +28563,10 @@ struct FSlateBrush UCrUW_SettingsListEntrySetting_KeyboardInput::GetIconForKey(c
 
 	Parms.InKey = std::move(InKey);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "CrUW_SettingsListEntrySetting_KeyboardInput", "GetIconForKey"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -24868,12 +28582,15 @@ void UCrUW_SafeZoneEditor::HandleBackClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SafeZoneEditor", "HandleBackClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SafeZoneEditor", "HandleBackClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24887,12 +28604,15 @@ void UCrUW_SafeZoneEditor::HandleDoneClicked()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrUW_SafeZoneEditor", "HandleDoneClicked");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrUW_SafeZoneEditor", "HandleDoneClicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -24906,19 +28626,22 @@ void UCrUW_SafeZoneEditor::HandleDoneClicked()
 bool UCrUW_SafeZoneEditor::ExecuteActionForSetting(const struct FGameplayTag& ActionTag, class UGameSetting* InSetting)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ExecuteActionForSetting", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IGameSettingActionInterface::StaticClass(), GetStaticName(L"ExecuteActionForSetting", FnName));
 
 	Params::GameSettingActionInterface_ExecuteActionForSetting Parms{};
 
 	Parms.ActionTag = std::move(ActionTag);
 	Parms.InSetting = InSetting;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameSettingActionInterface", "ExecuteActionForSetting"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

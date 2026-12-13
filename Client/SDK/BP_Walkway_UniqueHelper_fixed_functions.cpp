@@ -30,7 +30,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::ExecuteUbergraph_BP_Walkway_UniqueHelper_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "ExecuteUbergraph_BP_Walkway_UniqueHelper_fixed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ double ABP_Walkway_UniqueHelper_fixed_C::GetRampAngle()
 
 	Params::BP_Walkway_UniqueHelper_fixed_C_GetRampAngle Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "GetRampAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -64,7 +70,10 @@ bool ABP_Walkway_UniqueHelper_fixed_C::IsLadder()
 
 	Params::BP_Walkway_UniqueHelper_fixed_C_IsLadder Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "IsLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -82,7 +91,10 @@ bool ABP_Walkway_UniqueHelper_fixed_C::IsRamp()
 
 	Params::BP_Walkway_UniqueHelper_fixed_C_IsRamp Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "IsRamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -102,7 +114,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::OnConfirmedPoint(const struct FAuAPConfir
 
 	Parms.NewPoint = std::move(NewPoint);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "OnConfirmedPoint"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +135,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::OnSplinePointAdded(int32 PointIndex)
 
 	Parms.PointIndex = PointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "OnSplinePointAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +156,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::OnSplinePointRemoved(int32 PointIndex)
 
 	Parms.PointIndex = PointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "OnSplinePointRemoved"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -156,7 +177,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -174,7 +198,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::RemoveSteps(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "RemoveSteps"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -192,7 +219,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::SetMeshColor(const struct FLinearColor& C
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -214,7 +244,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::SetSplineSegment(class USplineMeshCompone
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "SetSplineSegment"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -226,7 +259,10 @@ void ABP_Walkway_UniqueHelper_fixed_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_Walkway_UniqueHelper_fixed_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 

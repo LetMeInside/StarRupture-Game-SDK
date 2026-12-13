@@ -32,7 +32,10 @@ void UBTTask_Animal_Crab_RegisterFXEvent_C::ReceiveExecuteAI(class AAIController
 	Parms.OwnerController_ReceiveExecuteAI = OwnerController_ReceiveExecuteAI;
 	Parms.ControlledPawn_ReceiveExecuteAI = ControlledPawn_ReceiveExecuteAI;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_RegisterFXEvent_C", "ReceiveExecuteAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTTask_Animal_Crab_RegisterFXEvent_C::ExecuteUbergraph_BTTask_Animal_Crab_
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTTask_Animal_Crab_RegisterFXEvent_C", "ExecuteUbergraph_BTTask_Animal_Crab_RegisterFXEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

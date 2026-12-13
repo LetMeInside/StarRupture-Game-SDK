@@ -30,7 +30,10 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::AddInstantInfectionToCharacter(
 
 	Parms.InCharacter = InCharacter;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "AddInstantInfectionToCharacter"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::ExecuteUbergraph_BP_Exploder_Ti
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "ExecuteUbergraph_BP_Exploder_Tier3_PooledProjectilePiece"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::OnHit(const struct FHitResult& 
 
 	Parms.HitResult = std::move(HitResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "OnHit"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_Exploder_Tier3_PooledProjectilePiece_C::OnProjectileShot(const struct F
 
 	Parms.InProjectileParameters = std::move(InProjectileParameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Exploder_Tier3_PooledProjectilePiece_C", "OnProjectileShot"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

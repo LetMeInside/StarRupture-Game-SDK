@@ -24,16 +24,19 @@ SDK_NAMESPACE_START
 class UCrAiAnimalPanzerHundUpdateStateComponent* ICrAiAnimalPanzerHundInterface::GetPanzerHundUpdateStateComponent()
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"GetPanzerHundUpdateStateComponent", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetPanzerHundUpdateStateComponent", FnName));
 
 	Params::CrAiAnimalPanzerHundInterface_GetPanzerHundUpdateStateComponent Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundInterface", "GetPanzerHundUpdateStateComponent"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -55,12 +58,15 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnShotInAwarenessZone(const stru
 
 	Parms.EquippedWeapon = std::move(EquippedWeapon);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnShotInAwarenessZone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -86,12 +92,15 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnShotToDangerZone(const struct 
 	Parms.TargetingHandle = std::move(TargetingHandle);
 	Parms.CustomData = std::move(CustomData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnShotToDangerZone"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -117,12 +126,15 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::OnWaveStateChanged(EEnviroWave W
 	Parms.Settings = std::move(Settings);
 	Parms.Progress = Progress;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "OnWaveStateChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -136,12 +148,15 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::ResetDamageTimestamp()
 	if (Func == nullptr)
 		Func = Class->GetFunction("CrAiAnimalPanzerHundUpdateStateComponent", "ResetDamageTimestamp");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "CrAiAnimalPanzerHundUpdateStateComponent", "ResetDamageTimestamp"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -153,18 +168,21 @@ void UCrAiAnimalPanzerHundUpdateStateComponent::ResetDamageTimestamp()
 void UCrAiAnimalPanzerHundUpdateStateComponent::OnPooledOwnerActivityChanged(bool bNewEnabled)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPooledOwnerActivityChanged", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(this, IMassEnemyPooledActorComponentInterface::StaticClass(), GetStaticName(L"OnPooledOwnerActivityChanged", FnName));
 
 	Params::MassEnemyPooledActorComponentInterface_OnPooledOwnerActivityChanged Parms{};
 
 	Parms.bNewEnabled = bNewEnabled;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "MassEnemyPooledActorComponentInterface", "OnPooledOwnerActivityChanged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

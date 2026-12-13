@@ -30,7 +30,10 @@ void ABP_PlacementHelperConnector_C::ExecuteUbergraph_BP_PlacementHelperConnecto
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "ExecuteUbergraph_BP_PlacementHelperConnector"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ double ABP_PlacementHelperConnector_C::GetRampAngle()
 
 	Params::BP_PlacementHelperConnector_C_GetRampAngle Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "GetRampAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -64,7 +70,10 @@ bool ABP_PlacementHelperConnector_C::IsLadder()
 
 	Params::BP_PlacementHelperConnector_C_IsLadder Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "IsLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -82,7 +91,10 @@ bool ABP_PlacementHelperConnector_C::IsRamp()
 
 	Params::BP_PlacementHelperConnector_C_IsRamp Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "IsRamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -102,7 +114,10 @@ void ABP_PlacementHelperConnector_C::OnSplinePointAdded(int32 PointIndex)
 
 	Parms.PointIndex = PointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "OnSplinePointAdded"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +135,10 @@ void ABP_PlacementHelperConnector_C::OnSplinePointRemoved(int32 PointIndex)
 
 	Parms.PointIndex = PointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "OnSplinePointRemoved"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +156,10 @@ void ABP_PlacementHelperConnector_C::ReceiveTick(float DeltaSeconds)
 
 	Parms.DeltaSeconds = DeltaSeconds;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "ReceiveTick"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -156,7 +177,10 @@ void ABP_PlacementHelperConnector_C::RemoveSteps(int32 Amount)
 
 	Parms.Amount = Amount;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "RemoveSteps"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -174,7 +198,10 @@ void ABP_PlacementHelperConnector_C::SetMeshColor(const struct FLinearColor& Col
 
 	Parms.Color = std::move(Color);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "SetMeshColor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -196,7 +223,10 @@ void ABP_PlacementHelperConnector_C::SetSplineSegment(class USplineMeshComponent
 	Parms.FirstPointIndex = FirstPointIndex;
 	Parms.SecondPointIndex = SecondPointIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_PlacementHelperConnector_C", "SetSplineSegment"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

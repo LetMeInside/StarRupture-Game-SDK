@@ -29,7 +29,10 @@ void ABP_HorizontalBridgeConnector_C::GetBuildingMeshes(class UMeshComponent** M
 
 	Params::BP_HorizontalBridgeConnector_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_HorizontalBridgeConnector_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

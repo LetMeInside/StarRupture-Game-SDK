@@ -24,7 +24,10 @@ void UWBP_MenuPopupIncompatibleSave_C::Construct()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Construct", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupIncompatibleSave_C", "Construct"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_MenuPopupIncompatibleSave_C::ExecuteUbergraph_WBP_MenuPopupIncompatibl
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupIncompatibleSave_C", "ExecuteUbergraph_WBP_MenuPopupIncompatibleSave"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -63,7 +69,10 @@ struct FEventReply UWBP_MenuPopupIncompatibleSave_C::OnMouseButtonDown_0(const s
 	Parms.MyGeometry = std::move(MyGeometry);
 	Parms.MouseEvent = std::move(MouseEvent);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupIncompatibleSave_C", "OnMouseButtonDown_0"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -83,7 +92,10 @@ void UWBP_MenuPopupIncompatibleSave_C::SetSaveImage(ECrSlotIconType IconType)
 
 	Parms.IconType = IconType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_MenuPopupIncompatibleSave_C", "SetSaveImage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

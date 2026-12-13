@@ -33,7 +33,10 @@ bool UBTDecorator_Exploder_Tier3_IsInCystLocationOrExcludedArea_C::PerformCondit
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTDecorator_Exploder_Tier3_IsInCystLocationOrExcludedArea_C", "PerformConditionCheckAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

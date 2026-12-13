@@ -30,7 +30,10 @@ void ABP_RailingWalkway_C::ExecuteUbergraph_BP_RailingWalkway(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailingWalkway_C", "ExecuteUbergraph_BP_RailingWalkway"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ double ABP_RailingWalkway_C::GetRampAngle()
 
 	Params::BP_RailingWalkway_C_GetRampAngle Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailingWalkway_C", "GetRampAngle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -64,7 +70,10 @@ bool ABP_RailingWalkway_C::IsLadder()
 
 	Params::BP_RailingWalkway_C_IsLadder Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailingWalkway_C", "IsLadder"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -82,7 +91,10 @@ bool ABP_RailingWalkway_C::IsRamp()
 
 	Params::BP_RailingWalkway_C_IsRamp Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailingWalkway_C", "IsRamp"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -102,7 +114,10 @@ void ABP_RailingWalkway_C::OnSplineReady(class USplineComponent* InSpline)
 
 	Parms.InSpline = InSpline;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailingWalkway_C", "OnSplineReady"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

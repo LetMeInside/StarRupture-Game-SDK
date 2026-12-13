@@ -30,7 +30,10 @@ void ABP_Foundable_DeadBody_E_C::UpdateFoundableVisibilityForStorageState(bool B
 
 	Parms.BeginPlay_UpdateFoundableVisibilityForStorageState = BeginPlay_UpdateFoundableVisibilityForStorageState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_DeadBody_E_C", "UpdateFoundableVisibilityForStorageState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ bool ABP_Foundable_DeadBody_E_C::OnStorageEmptied()
 
 	Params::BP_Foundable_DeadBody_E_C_OnStorageEmptied Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_DeadBody_E_C", "OnStorageEmptied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

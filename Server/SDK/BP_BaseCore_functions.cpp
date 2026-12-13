@@ -30,7 +30,10 @@ void ABP_BaseCore_C::SetBaseCoreAreaVisibility(bool Visible_SetBaseCoreAreaVisib
 
 	Parms.Visible_SetBaseCoreAreaVisibility = Visible_SetBaseCoreAreaVisibility;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "SetBaseCoreAreaVisibility"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_BaseCore_C::ReceiveEndPlay(EEndPlayReason EndPlayReason_ReceiveEndPlay)
 
 	Parms.EndPlayReason_ReceiveEndPlay = EndPlayReason_ReceiveEndPlay;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void ABP_BaseCore_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -80,7 +89,10 @@ void ABP_BaseCore_C::PlayAlarm(bool Slow, bool Fast)
 	Parms.Slow = Slow;
 	Parms.Fast = Fast;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "PlayAlarm"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -96,7 +108,10 @@ void ABP_BaseCore_C::IsPlayingAttackSound(bool* Result)
 
 	Params::BP_BaseCore_C_IsPlayingAttackSound Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "IsPlayingAttackSound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -117,7 +132,10 @@ void ABP_BaseCore_C::ExecuteUbergraph_BP_BaseCore(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "ExecuteUbergraph_BP_BaseCore"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -129,7 +147,10 @@ void ABP_BaseCore_C::BP_UpdateBaseCoreArea()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_UpdateBaseCoreArea", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_UpdateBaseCoreArea"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -149,7 +170,10 @@ void ABP_BaseCore_C::BP_OnUpgreadLevelChanged(uint8 NewUpgreadLevel_BP_OnUpgread
 	Parms.NewUpgreadLevel_BP_OnUpgreadLevelChanged = NewUpgreadLevel_BP_OnUpgreadLevelChanged;
 	Parms.Immediately_BP_OnUpgreadLevelChanged = Immediately_BP_OnUpgreadLevelChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnUpgreadLevelChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -169,7 +193,10 @@ void ABP_BaseCore_C::BP_OnInfectionChanged(float Infection_BP_OnInfectionChanged
 	Parms.Infection_BP_OnInfectionChanged = Infection_BP_OnInfectionChanged;
 	Parms.InfectionActive_BP_OnInfectionChanged = InfectionActive_BP_OnInfectionChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectionChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -181,7 +208,10 @@ void ABP_BaseCore_C::BP_OnInfectedChanged()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BP_OnInfectedChanged", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnInfectedChanged"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -199,7 +229,10 @@ void ABP_BaseCore_C::BP_OnBeingAttackedStateChanged(bool bUnderAttack_BP_OnBeing
 
 	Parms.bUnderAttack_BP_OnBeingAttackedStateChanged = bUnderAttack_BP_OnBeingAttackedStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBeingAttackedStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -219,7 +252,10 @@ void ABP_BaseCore_C::BP_OnBaseCoreInfectionActorDestroyed(bool LastActor_BP_OnBa
 	Parms.LastActor_BP_OnBaseCoreInfectionActorDestroyed = LastActor_BP_OnBaseCoreInfectionActorDestroyed;
 	Parms.ActorLocation_BP_OnBaseCoreInfectionActorDestroyed = std::move(ActorLocation_BP_OnBaseCoreInfectionActorDestroyed);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnBaseCoreInfectionActorDestroyed"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -237,7 +273,10 @@ void ABP_BaseCore_C::BP_OnActiveCoolingChanged(bool ActiveCooling_BP_OnActiveCoo
 
 	Parms.ActiveCooling_BP_OnActiveCoolingChanged = ActiveCooling_BP_OnActiveCoolingChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_BaseCore_C", "BP_OnActiveCoolingChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

@@ -30,7 +30,10 @@ void UGA_TestUseItem_C::ExecuteUbergraph_GA_TestUseItem(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_TestUseItem_C", "ExecuteUbergraph_GA_TestUseItem"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void UGA_TestUseItem_C::K2_ActivateAbilityFromEvent(const struct FGameplayEventD
 
 	Parms.EventData = std::move(EventData);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GA_TestUseItem_C", "K2_ActivateAbilityFromEvent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

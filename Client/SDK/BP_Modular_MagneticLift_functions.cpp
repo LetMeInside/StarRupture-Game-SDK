@@ -40,7 +40,10 @@ void ABP_Modular_MagneticLift_C::BndEvt__BP_Ladder_LadderTrigger_K2Node_Componen
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_MagneticLift_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +67,10 @@ void ABP_Modular_MagneticLift_C::BndEvt__BP_Ladder_LadderTrigger_K2Node_Componen
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_MagneticLift_C", "BndEvt__BP_Ladder_LadderTrigger_K2Node_ComponentBoundEvent_3_ComponentEndOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +88,10 @@ void ABP_Modular_MagneticLift_C::ExecuteUbergraph_BP_Modular_MagneticLift(int32 
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_MagneticLift_C", "ExecuteUbergraph_BP_Modular_MagneticLift"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

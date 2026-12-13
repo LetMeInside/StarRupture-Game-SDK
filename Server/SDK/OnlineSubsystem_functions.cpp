@@ -24,13 +24,16 @@ SDK_NAMESPACE_START
 void ITurnBasedMatchInterface::OnMatchEnded(const class FString& Match)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnMatchEnded", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnMatchEnded", FnName));
 
 	Params::TurnBasedMatchInterface_OnMatchEnded Parms{};
 
 	Parms.Match = std::move(Match);
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "TurnBasedMatchInterface", "OnMatchEnded"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -43,14 +46,17 @@ void ITurnBasedMatchInterface::OnMatchEnded(const class FString& Match)
 void ITurnBasedMatchInterface::OnMatchReceivedTurn(const class FString& Match, bool bDidBecomeActive)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"OnMatchReceivedTurn", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"OnMatchReceivedTurn", FnName));
 
 	Params::TurnBasedMatchInterface_OnMatchReceivedTurn Parms{};
 
 	Parms.Match = std::move(Match);
 	Parms.bDidBecomeActive = bDidBecomeActive;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "TurnBasedMatchInterface", "OnMatchReceivedTurn"))
+	{
+		AsUObject()->ProcessEvent(Func, &Parms);
+	}
 }
 
 

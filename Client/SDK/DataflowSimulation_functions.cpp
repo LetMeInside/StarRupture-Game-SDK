@@ -25,19 +25,22 @@ SDK_NAMESPACE_START
 void IDataflowSimulationActor::PostDataflowSimulationTick(const float SimulationTime, const float DeltaTime)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PostDataflowSimulationTick", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"PostDataflowSimulationTick", FnName));
 
 	Params::DataflowSimulationActor_PostDataflowSimulationTick Parms{};
 
 	Parms.SimulationTime = SimulationTime;
 	Parms.DeltaTime = DeltaTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowSimulationActor", "PostDataflowSimulationTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -50,19 +53,22 @@ void IDataflowSimulationActor::PostDataflowSimulationTick(const float Simulation
 void IDataflowSimulationActor::PreDataflowSimulationTick(const float SimulationTime, const float DeltaTime)
 {
 	static class FName FnName;
-	class UFunction* Func = InSDKUtils::FindFunctionChecked(AsUObject(), GetStaticName(L"PreDataflowSimulationTick", FnName));
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"PreDataflowSimulationTick", FnName));
 
 	Params::DataflowSimulationActor_PreDataflowSimulationTick Parms{};
 
 	Parms.SimulationTime = SimulationTime;
 	Parms.DeltaTime = DeltaTime;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "DataflowSimulationActor", "PreDataflowSimulationTick"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 

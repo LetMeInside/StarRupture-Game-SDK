@@ -28,7 +28,10 @@ bool ABP_Foundable_InsideDeadBody_Sol_A_C::OnStorageEmptied()
 
 	Params::BP_Foundable_InsideDeadBody_Sol_A_C_OnStorageEmptied Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Foundable_InsideDeadBody_Sol_A_C", "OnStorageEmptied"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

@@ -30,7 +30,10 @@ void ABP_RailDroneBase_C::OnRequestInvalidStateChanged(bool bAborted_OnRequestIn
 
 	Parms.bAborted_OnRequestInvalidStateChanged = bAborted_OnRequestInvalidStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnRequestInvalidStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void ABP_RailDroneBase_C::OnPrepareForPooling()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPrepareForPooling", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnPrepareForPooling"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -54,7 +60,10 @@ void ABP_RailDroneBase_C::OnPickUpRequested()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnPickUpRequested", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnPickUpRequested"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +81,10 @@ void ABP_RailDroneBase_C::OnMovementStateChanged(bool bMoving_OnMovementStateCha
 
 	Parms.bMoving_OnMovementStateChanged = bMoving_OnMovementStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnMovementStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +102,10 @@ void ABP_RailDroneBase_C::OnCarriedItemChanged(const struct FAuSimpleItem& Item_
 
 	Parms.Item_OnCarriedItemChanged = std::move(Item_OnCarriedItemChanged);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "OnCarriedItemChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -108,7 +123,10 @@ void ABP_RailDroneBase_C::ExecuteUbergraph_BP_RailDroneBase(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "ExecuteUbergraph_BP_RailDroneBase"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -126,7 +144,10 @@ void ABP_RailDroneBase_C::BP_OnStartFalling(const struct FVector& TargetLocation
 
 	Parms.TargetLocation_BP_OnStartFalling = std::move(TargetLocation_BP_OnStartFalling);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "BP_OnStartFalling"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -142,7 +163,10 @@ class UStaticMeshComponent* ABP_RailDroneBase_C::GetCargoComponent() const
 
 	Params::BP_RailDroneBase_C_GetCargoComponent Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_RailDroneBase_C", "GetCargoComponent"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

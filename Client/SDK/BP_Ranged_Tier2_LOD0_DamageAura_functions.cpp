@@ -30,7 +30,10 @@ void ABP_Ranged_Tier2_LOD0_DamageAura_C::ExecuteUbergraph_BP_Ranged_Tier2_LOD0_D
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_DamageAura_C", "ExecuteUbergraph_BP_Ranged_Tier2_LOD0_DamageAura"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_Ranged_Tier2_LOD0_DamageAura_C::ReceiveActorBeginOverlap(class AActor* 
 
 	Parms.OtherActor = OtherActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_DamageAura_C", "ReceiveActorBeginOverlap"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_Ranged_Tier2_LOD0_DamageAura_C::ReceiveActorEndOverlap(class AActor* Ot
 
 	Parms.OtherActor = OtherActor;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Ranged_Tier2_LOD0_DamageAura_C", "ReceiveActorEndOverlap"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

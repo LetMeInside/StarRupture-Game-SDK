@@ -33,12 +33,15 @@ void UGameFeatureData::GetPluginName(const class UGameFeatureData* GFD, class FS
 
 	Parms.GFD = GFD;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "GameFeatureData", "GetPluginName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (PluginName != nullptr)
 		*PluginName = std::move(Parms.PluginName);

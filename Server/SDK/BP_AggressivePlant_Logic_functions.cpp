@@ -40,7 +40,10 @@ void ABP_AggressivePlant_Logic_C::BndEvt__BP_AggressivePlant_CapsuleCollision_K2
 	Parms.bFromSweep = bFromSweep;
 	Parms.SweepResult = std::move(SweepResult);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_0_ComponentBeginOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -64,7 +67,10 @@ void ABP_AggressivePlant_Logic_C::BndEvt__BP_AggressivePlant_CapsuleCollision_K2
 	Parms.OtherComp = OtherComp;
 	Parms.OtherBodyIndex = OtherBodyIndex;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "BndEvt__BP_AggressivePlant_CapsuleCollision_K2Node_ComponentBoundEvent_1_ComponentEndOverlapSignature__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +88,10 @@ void ABP_AggressivePlant_Logic_C::ChangedDelegate(bool NewValue)
 
 	Parms.NewValue = NewValue;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ChangedDelegate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +109,10 @@ void ABP_AggressivePlant_Logic_C::ExecuteUbergraph_BP_AggressivePlant_Logic(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ExecuteUbergraph_BP_AggressivePlant_Logic"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -116,7 +128,10 @@ void ABP_AggressivePlant_Logic_C::GetCurrentWaveNormalizedProgress(double* Norma
 
 	Params::BP_AggressivePlant_Logic_C_GetCurrentWaveNormalizedProgress Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "GetCurrentWaveNormalizedProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NormalizedCurrentStageProgress != nullptr)
 		*NormalizedCurrentStageProgress = Parms.NormalizedCurrentStageProgress;
@@ -135,7 +150,10 @@ void ABP_AggressivePlant_Logic_C::GetCurrentWaveStage(EEnviroWaveStage* CurrentW
 
 	Params::BP_AggressivePlant_Logic_C_GetCurrentWaveStage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "GetCurrentWaveStage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (CurrentWaveStage != nullptr)
 		*CurrentWaveStage = Parms.CurrentWaveStage;
@@ -150,7 +168,10 @@ void ABP_AggressivePlant_Logic_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -168,7 +189,10 @@ void ABP_AggressivePlant_Logic_C::ReceiveEndPlay(EEndPlayReason EndPlayReason)
 
 	Parms.EndPlayReason = EndPlayReason;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "ReceiveEndPlay"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -186,7 +210,10 @@ void ABP_AggressivePlant_Logic_C::SetHidden(bool IsHidden)
 
 	Parms.IsHidden = IsHidden;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_AggressivePlant_Logic_C", "SetHidden"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

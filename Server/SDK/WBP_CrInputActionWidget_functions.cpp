@@ -30,7 +30,10 @@ void UWBP_CrInputActionWidget_C::SetFontSize(int32 InSize)
 
 	Parms.InSize = InSize;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CrInputActionWidget_C", "SetFontSize"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UWBP_CrInputActionWidget_C::GetActionImage(class UImage** NewParam)
 
 	Params::WBP_CrInputActionWidget_C_GetActionImage Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CrInputActionWidget_C", "GetActionImage"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = Parms.NewParam;
@@ -67,7 +73,10 @@ void UWBP_CrInputActionWidget_C::SetLongKeyVersion(bool bInLongKey_SetLongKeyVer
 
 	Parms.bInLongKey_SetLongKeyVersion = bInLongKey_SetLongKeyVersion;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_CrInputActionWidget_C", "SetLongKeyVersion"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

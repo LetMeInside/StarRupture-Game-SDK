@@ -34,7 +34,10 @@ void UBTService_GapAttackUpdate_C::ReceiveTickAI(class AAIController* OwnerContr
 	Parms.ControlledPawn_ReceiveTickAI = ControlledPawn_ReceiveTickAI;
 	Parms.DeltaSeconds_ReceiveTickAI = DeltaSeconds_ReceiveTickAI;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "ReceiveTickAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -46,7 +49,10 @@ void UBTService_GapAttackUpdate_C::OnDeactivateGapAttack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnDeactivateGapAttack", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "OnDeactivateGapAttack"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -58,7 +64,10 @@ void UBTService_GapAttackUpdate_C::OnActivateGapAttack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"OnActivateGapAttack", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "OnActivateGapAttack"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -76,7 +85,10 @@ void UBTService_GapAttackUpdate_C::ExecuteUbergraph_BTService_GapAttackUpdate(in
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "ExecuteUbergraph_BTService_GapAttackUpdate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -92,7 +104,10 @@ void UBTService_GapAttackUpdate_C::CanPerformGapAttack(bool* Result)
 
 	Params::BTService_GapAttackUpdate_C_CanPerformGapAttack Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_GapAttackUpdate_C", "CanPerformGapAttack"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;

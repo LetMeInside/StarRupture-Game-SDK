@@ -33,7 +33,10 @@ void ABP_FE2_Powered_Device_C::Get_Meshes(class USceneComponent* Static_0, class
 	Parms.Static_0 = Static_0;
 	Parms.Animated = Animated;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_FE2_Powered_Device_C", "Get Meshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (NewParam != nullptr)
 		*NewParam = std::move(Parms.NewParam);

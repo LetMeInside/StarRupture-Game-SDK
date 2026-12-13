@@ -33,7 +33,10 @@ bool UGC_Medtool3FovChange_C::OnActive(class AActor* MyTarget, const struct FGam
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GC_Medtool3FovChange_C", "OnActive"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -56,7 +59,10 @@ bool UGC_Medtool3FovChange_C::OnRemove(class AActor* MyTarget, const struct FGam
 	Parms.MyTarget = MyTarget;
 	Parms.Parameters = std::move(Parameters);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "GC_Medtool3FovChange_C", "OnRemove"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }

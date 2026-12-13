@@ -30,7 +30,10 @@ void ABP_CoolerActive_C::OnSocketDisconnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnSocketDisconnected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -48,7 +51,10 @@ void ABP_CoolerActive_C::OnSocketConnected(class FName SocketName)
 
 	Parms.SocketName = SocketName;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnSocketConnected"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -66,7 +72,10 @@ void ABP_CoolerActive_C::OnHeaterCoolerStateChanged(ECrMassHeaterCoolerState Sta
 
 	Parms.State_OnHeaterCoolerStateChanged = State_OnHeaterCoolerStateChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerStateChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -84,7 +93,10 @@ void ABP_CoolerActive_C::OnHeaterCoolerInventoryChanged(float UsedSpaceNormalize
 
 	Parms.UsedSpaceNormalized_OnHeaterCoolerInventoryChanged = UsedSpaceNormalized_OnHeaterCoolerInventoryChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerInventoryChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +114,10 @@ void ABP_CoolerActive_C::OnHeaterCoolerConnectionsChanged(const TArray<class FNa
 
 	Parms.ConnectedSockets_OnHeaterCoolerConnectionsChanged = std::move(ConnectedSockets_OnHeaterCoolerConnectionsChanged);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "OnHeaterCoolerConnectionsChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -120,7 +135,10 @@ void ABP_CoolerActive_C::ExecuteUbergraph_BP_CoolerActive(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CoolerActive_C", "ExecuteUbergraph_BP_CoolerActive"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

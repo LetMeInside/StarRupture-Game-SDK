@@ -32,7 +32,10 @@ void ABP_Modular_SafetyBarrierDiagonal_C::GetBuildingProgressMeshes(float Buildi
 
 	Parms.BuildingProgressPercentage = BuildingProgressPercentage;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_SafetyBarrierDiagonal_C", "GetBuildingProgressMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (OutMeshesToHide != nullptr)
 		*OutMeshesToHide = std::move(Parms.OutMeshesToHide);
@@ -55,7 +58,10 @@ void ABP_Modular_SafetyBarrierDiagonal_C::GetBuildingMeshes(class UMeshComponent
 
 	Params::BP_Modular_SafetyBarrierDiagonal_C_GetBuildingMeshes Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_Modular_SafetyBarrierDiagonal_C", "GetBuildingMeshes"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (MainBody != nullptr)
 		*MainBody = Parms.MainBody;

@@ -24,7 +24,10 @@ void ABP_CloudsHorizon_C::UserConstructionScript()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"UserConstructionScript", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "UserConstructionScript"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -36,7 +39,10 @@ void ABP_CloudsHorizon_C::Update_From_Material_Texture()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Update From Material Texture", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "Update From Material Texture"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -48,7 +54,10 @@ void ABP_CloudsHorizon_C::Timeline__UpdateFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__UpdateFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "Timeline__UpdateFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -60,7 +69,10 @@ void ABP_CloudsHorizon_C::Timeline__FinishedFunc()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"Timeline__FinishedFunc", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "Timeline__FinishedFunc"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -72,7 +84,10 @@ void ABP_CloudsHorizon_C::SetupPrimParams()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"SetupPrimParams", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "SetupPrimParams"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -90,7 +105,10 @@ void ABP_CloudsHorizon_C::SetCurrentDensity(double Multiplyer)
 
 	Parms.Multiplyer = Multiplyer;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "SetCurrentDensity"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +120,10 @@ void ABP_CloudsHorizon_C::ReceiveBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"ReceiveBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "ReceiveBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -120,7 +141,10 @@ void ABP_CloudsHorizon_C::OnDataLayerDeactivate_Exec(bool FromLoad_OnDataLayerDe
 
 	Parms.FromLoad_OnDataLayerDeactivate_Exec = FromLoad_OnDataLayerDeactivate_Exec;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "OnDataLayerDeactivate_Exec"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -138,7 +162,10 @@ void ABP_CloudsHorizon_C::OnDataLayerActivate_Exec(bool FromLoad_OnDataLayerActi
 
 	Parms.FromLoad_OnDataLayerActivate_Exec = FromLoad_OnDataLayerActivate_Exec;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "OnDataLayerActivate_Exec"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -157,7 +184,10 @@ void ABP_CloudsHorizon_C::Is_Current_Data_Layer(class UDataLayerInstance* DataLa
 
 	Parms.DataLayer = DataLayer;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "Is Current Data Layer"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (Result != nullptr)
 		*Result = Parms.Result;
@@ -178,7 +208,10 @@ void ABP_CloudsHorizon_C::ExecuteUbergraph_BP_CloudsHorizon(int32 EntryPoint)
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BP_CloudsHorizon_C", "ExecuteUbergraph_BP_CloudsHorizon"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

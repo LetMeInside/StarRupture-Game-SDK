@@ -24,7 +24,10 @@ void UWBP_HeaderLineInfoScreen_C::BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "BndEvt__WBP_HeaderLineInfoScreen_Button_277_K2Node_ComponentBoundEvent_0_OnButtonClickedEvent__DelegateSignature"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -42,7 +45,10 @@ void UWBP_HeaderLineInfoScreen_C::ExecuteUbergraph_WBP_HeaderLineInfoScreen(int3
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "ExecuteUbergraph_WBP_HeaderLineInfoScreen"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -60,7 +66,10 @@ void UWBP_HeaderLineInfoScreen_C::Set_Text_Size(class UClass* InStyle)
 
 	Parms.InStyle = InStyle;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "Set Text Size"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -82,7 +91,10 @@ void UWBP_HeaderLineInfoScreen_C::SetRenameButtonStyle(const struct FLinearColor
 	Parms.Hovered = std::move(Hovered);
 	Parms.Pressed = std::move(Pressed);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetRenameButtonStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -100,7 +112,10 @@ void UWBP_HeaderLineInfoScreen_C::SetTextStyle(bool isHighlight)
 
 	Parms.isHighlight = isHighlight;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTextStyle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -118,7 +133,10 @@ void UWBP_HeaderLineInfoScreen_C::SetTitle(const class FText& InTitle)
 
 	Parms.InTitle = std::move(InTitle);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTitle"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -136,7 +154,10 @@ void UWBP_HeaderLineInfoScreen_C::SetTitleMaxWidth(int32 Size)
 
 	Parms.Size = Size;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTitleMaxWidth"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -154,7 +175,10 @@ void UWBP_HeaderLineInfoScreen_C::SetTransformPolicy(bool ToUpper)
 
 	Parms.ToUpper = ToUpper;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "SetTransformPolicy"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -172,7 +196,10 @@ void UWBP_HeaderLineInfoScreen_C::ShowRenameButton(bool ShowButton)
 
 	Parms.ShowButton = ShowButton;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "WBP_HeaderLineInfoScreen_C", "ShowRenameButton"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

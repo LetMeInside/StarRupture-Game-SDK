@@ -37,12 +37,15 @@ void UStreamlineLibrary::BreakStreamlineFeatureRequirements(EStreamlineFeatureRe
 
 	Parms.Requirements = Requirements;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "BreakStreamlineFeatureRequirements"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (D3D11Supported != nullptr)
 		*D3D11Supported = Parms.D3D11Supported;
@@ -78,12 +81,15 @@ struct FStreamlineFeatureRequirements UStreamlineLibrary::GetStreamlineFeatureIn
 
 	Parms.Feature = Feature;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "GetStreamlineFeatureInformation"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -106,12 +112,15 @@ bool UStreamlineLibrary::IsStreamlineFeatureSupported(EStreamlineFeature Feature
 
 	Parms.Feature = Feature;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "IsStreamlineFeatureSupported"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -134,12 +143,15 @@ EStreamlineFeatureSupport UStreamlineLibrary::QueryStreamlineFeatureSupport(EStr
 
 	Parms.Feature = Feature;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "StreamlineLibrary", "QueryStreamlineFeatureSupport"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }

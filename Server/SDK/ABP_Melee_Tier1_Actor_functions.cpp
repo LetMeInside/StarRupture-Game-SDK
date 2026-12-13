@@ -32,7 +32,10 @@ void UABP_Melee_Tier1_Actor_C::UpdateYawRotationRateForLocomotionState(ECrEnemyL
 	Parms.OldLocomotionType_UpdateYawRotationRateForLocomotionState = OldLocomotionType_UpdateYawRotationRateForLocomotionState;
 	Parms.NewLocomotionType_UpdateYawRotationRateForLocomotionState = NewLocomotionType_UpdateYawRotationRateForLocomotionState;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "UpdateYawRotationRateForLocomotionState"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -52,7 +55,10 @@ void UABP_Melee_Tier1_Actor_C::UpdateYawRotationRateForAttackType(ECrEnemyAttack
 	Parms.OldAttackType_UpdateYawRotationRateForAttackType = OldAttackType_UpdateYawRotationRateForAttackType;
 	Parms.NewAttackType_UpdateYawRotationRateForAttackType = NewAttackType_UpdateYawRotationRateForAttackType;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "UpdateYawRotationRateForAttackType"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -72,7 +78,10 @@ void UABP_Melee_Tier1_Actor_C::ResetSyncedAnimProgress(const struct FAnimUpdateC
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "ResetSyncedAnimProgress"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -90,7 +99,10 @@ void UABP_Melee_Tier1_Actor_C::ExecuteUbergraph_ABP_Melee_Tier1_Actor(int32 Entr
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "ExecuteUbergraph_ABP_Melee_Tier1_Actor"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -102,7 +114,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_FFCFF9FE470A19D60216DFB13B52B8EC", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_FFCFF9FE470A19D60216DFB13B52B8EC"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -114,7 +129,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_F7DF5C554FC70221EEBAA398759A9024", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_F7DF5C554FC70221EEBAA398759A9024"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -126,7 +144,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_F5DA8CFB44406D26C6EFEBBEB76842A5", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_F5DA8CFB44406D26C6EFEBBEB76842A5"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -138,7 +159,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_E884CDCA4C888DF93425FC92D29A98D1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_E884CDCA4C888DF93425FC92D29A98D1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -150,7 +174,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_E0CEF457432101636B571296ECAEEE99", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_E0CEF457432101636B571296ECAEEE99"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -162,7 +189,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_DB528E4A41CB3C6BA49866BB9A0A0C61", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_DB528E4A41CB3C6BA49866BB9A0A0C61"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -174,7 +204,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_CFDB541441DCE1FD78F3EDB5C0717503", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_CFDB541441DCE1FD78F3EDB5C0717503"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -186,7 +219,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_C1BBB9D84C9DD052F9592C88A97D7092", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_C1BBB9D84C9DD052F9592C88A97D7092"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -198,7 +234,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_BDC83EA04C5D6B2C8AA6948B7B8CB523", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_BDC83EA04C5D6B2C8AA6948B7B8CB523"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -210,7 +249,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_B771CFEF4A270B498669BBAEC1C99A2D", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_B771CFEF4A270B498669BBAEC1C99A2D"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -222,7 +264,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_B3EFBAA2492FD2866DF3429A61616B9B", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_B3EFBAA2492FD2866DF3429A61616B9B"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -234,7 +279,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_AFCF5DA547351AA44E5D8A91A2500668", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_AFCF5DA547351AA44E5D8A91A2500668"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -246,7 +294,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_9FA947544D6668BC098919B160D7EEEF", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_9FA947544D6668BC098919B160D7EEEF"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -258,7 +309,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_9C4AD5174488B78B8EB5E5A94D2C2830", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_9C4AD5174488B78B8EB5E5A94D2C2830"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -270,7 +324,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_985EE23249F2FAF44E268F8AE8C207B6", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_985EE23249F2FAF44E268F8AE8C207B6"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -282,7 +339,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_97B8C3264D685386CE2CED9036024BFC", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_97B8C3264D685386CE2CED9036024BFC"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -294,7 +354,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_957D4A8644938086CF8DAFA7025EC5F1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_957D4A8644938086CF8DAFA7025EC5F1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -306,7 +369,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_909300764DD38989BD9106878ED5D839", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_909300764DD38989BD9106878ED5D839"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -318,7 +384,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_8E290D8F4D1C6CE3D70ECD8DBA15790E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_8E290D8F4D1C6CE3D70ECD8DBA15790E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -330,7 +399,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_8981E9B648D4851F90EFF5A91B6451A9", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_8981E9B648D4851F90EFF5A91B6451A9"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -342,7 +414,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_89176BFC4B548823F26133934689D146", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_89176BFC4B548823F26133934689D146"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -354,7 +429,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_7CAC9FF142B884DD8FA45AA12147B095", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_7CAC9FF142B884DD8FA45AA12147B095"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -366,7 +444,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_798D76344985D2DF06A59A876D7E006A", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_798D76344985D2DF06A59A876D7E006A"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -378,7 +459,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_72996BD64F99A018D01E4AA5955975AD", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_72996BD64F99A018D01E4AA5955975AD"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -390,7 +474,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_71050E2740253A10862D91BA8E891DF1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_71050E2740253A10862D91BA8E891DF1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -402,7 +489,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_6AA78A504C741FD73EC2DCA9E655253A", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_6AA78A504C741FD73EC2DCA9E655253A"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -414,7 +504,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_69524C0F4C5A878AB16996980AB814D2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_69524C0F4C5A878AB16996980AB814D2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -426,7 +519,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_680861034527E5F2249565B86A750867", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_680861034527E5F2249565B86A750867"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -438,7 +534,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_62D3F83644F89A1FBAF03D81F9305B67", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_62D3F83644F89A1FBAF03D81F9305B67"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -450,7 +549,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_60821E0F4DDE03BA49141E8724BE2F4E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_60821E0F4DDE03BA49141E8724BE2F4E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -462,7 +564,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_5517E5D942ED5918050DFABD645D6068", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_5517E5D942ED5918050DFABD645D6068"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -474,7 +579,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_4DD90A3F49F2176E9A930B821F800A92", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_4DD90A3F49F2176E9A930B821F800A92"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -486,7 +594,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_432F4F654D741906970DB4B4EB040AB3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_432F4F654D741906970DB4B4EB040AB3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -498,7 +609,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_42BDCF4D4903FADB3A3696A756022CD9", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_42BDCF4D4903FADB3A3696A756022CD9"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -510,7 +624,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_3EC3779A42908C3371558AA71B61174E", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_3EC3779A42908C3371558AA71B61174E"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -522,7 +639,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_39E44AE547BF565D29A4DB83D6A03DFF", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_39E44AE547BF565D29A4DB83D6A03DFF"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -534,7 +654,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_3610FE8943BDB62A8F48BA8B7E549701", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_3610FE8943BDB62A8F48BA8B7E549701"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -546,7 +669,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_3090BB8E4214EFCB007EC5B08FF20122", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_3090BB8E4214EFCB007EC5B08FF20122"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -558,7 +684,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_2BB1379448C85C3D0B2FD5860E082A0B", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_2BB1379448C85C3D0B2FD5860E082A0B"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -570,7 +699,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_18F26D984F5E93E15F1D7184B16E4A0D", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_18F26D984F5E93E15F1D7184B16E4A0D"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -582,7 +714,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_186387924C6941F56FEE2D960C8D9CAE", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_186387924C6941F56FEE2D960C8D9CAE"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -594,7 +729,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_163E1B0443912722B5FAA986DF01E9F6", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_163E1B0443912722B5FAA986DF01E9F6"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -606,7 +744,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_161D897647FDCD3FFD507891ED059FDA", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_161D897647FDCD3FFD507891ED059FDA"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -618,7 +759,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_15B204DE4A9B2DFAE75FB7AAE971E803", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_15B204DE4A9B2DFAE75FB7AAE971E803"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -630,7 +774,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_0C90B7E64EDFF202D621A9A0E712154B", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_TransitionResult_0C90B7E64EDFF202D621A9A0E712154B"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -642,7 +789,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendSpacePlayer_80349342460E933F867466A5F3D019A1", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendSpacePlayer_80349342460E933F867466A5F3D019A1"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -654,7 +804,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_F55E7EA94007B7853EA86EA6B02BB4DF", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_F55E7EA94007B7853EA86EA6B02BB4DF"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -666,7 +819,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_F4E2BBB846BBA5373CA0E380EF4D51FB", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_F4E2BBB846BBA5373CA0E380EF4D51FB"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -678,7 +834,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_B85FD48C4F49BDDEEEB33EBC2FDD7E00", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_B85FD48C4F49BDDEEEB33EBC2FDD7E00"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -690,7 +849,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_A9D98E684608A14FAF1D30BD23D89A9F", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_A9D98E684608A14FAF1D30BD23D89A9F"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -702,7 +864,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_7AC8E5214D1CE6F20B7685835D1F2CCD", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_7AC8E5214D1CE6F20B7685835D1F2CCD"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -714,7 +879,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_498E55864D44957B994629B3E4B8D0B8", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_498E55864D44957B994629B3E4B8D0B8"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -726,7 +894,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_478531C5489FC81172876288B5972219", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_478531C5489FC81172876288B5972219"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -738,7 +909,10 @@ void UABP_Melee_Tier1_Actor_C::EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_M
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_2040AA4A44CBA72E035D738429D5D73D", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "EvaluateGraphExposedInputs_ExecuteUbergraph_ABP_Melee_Tier1_Actor_AnimGraphNode_BlendListByBool_2040AA4A44CBA72E035D738429D5D73D"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -754,7 +928,10 @@ bool UABP_Melee_Tier1_Actor_C::CanUseAddWalkAdditive()
 
 	Params::ABP_Melee_Tier1_Actor_C_CanUseAddWalkAdditive Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "CanUseAddWalkAdditive"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	return Parms.ReturnValue;
 }
@@ -776,7 +953,10 @@ void UABP_Melee_Tier1_Actor_C::BPOnLocomotionTypeChanged(ECrEnemyLocomotionType 
 	Parms.OldLocomotionType_BPOnLocomotionTypeChanged = OldLocomotionType_BPOnLocomotionTypeChanged;
 	Parms.NewLocomotionType_BPOnLocomotionTypeChanged = NewLocomotionType_BPOnLocomotionTypeChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "BPOnLocomotionTypeChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -788,7 +968,10 @@ void UABP_Melee_Tier1_Actor_C::BPOnDamageReceived()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BPOnDamageReceived", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "BPOnDamageReceived"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -808,7 +991,10 @@ void UABP_Melee_Tier1_Actor_C::BPOnAttackTypeChanged(ECrEnemyAttackType OldAttac
 	Parms.OldAttackType_BPOnAttackTypeChanged = OldAttackType_BPOnAttackTypeChanged;
 	Parms.NewAttackType_BPOnAttackTypeChanged = NewAttackType_BPOnAttackTypeChanged;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "BPOnAttackTypeChanged"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -826,7 +1012,10 @@ void UABP_Melee_Tier1_Actor_C::BlueprintUpdateAnimation(float DeltaTimeX_Bluepri
 
 	Parms.DeltaTimeX_BlueprintUpdateAnimation = DeltaTimeX_BlueprintUpdateAnimation;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "BlueprintUpdateAnimation"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -838,7 +1027,10 @@ void UABP_Melee_Tier1_Actor_C::BlueprintBeginPlay()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"BlueprintBeginPlay", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "BlueprintBeginPlay"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -858,7 +1050,10 @@ void UABP_Melee_Tier1_Actor_C::AttackConduitOnUpdate(const struct FAnimUpdateCon
 	Parms.Context = std::move(Context);
 	Parms.Node = std::move(Node);
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AttackConduitOnUpdate"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -870,7 +1065,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_Walk()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Walk", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_Walk"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -882,7 +1080,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_Taunt()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Taunt", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_Taunt"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -894,7 +1095,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_Strafe()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Strafe", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_Strafe"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -906,7 +1110,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_Spawn()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Spawn", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_Spawn"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -918,7 +1125,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_RangedAttack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_RangedAttack", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_RangedAttack"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -930,7 +1140,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_JumpAttack()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_JumpAttack", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_JumpAttack"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -942,7 +1155,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_Jump()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Jump", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_Jump"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -954,7 +1170,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleCStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleCStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleCStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -966,7 +1185,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleCLoop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleCLoop", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleCLoop"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -978,7 +1200,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleCEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleCEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleCEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -990,7 +1215,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleBStart()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleBStart", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleBStart"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1002,7 +1230,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleBLoop()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleBLoop", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleBLoop"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1014,7 +1245,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleBEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleBEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleBEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1026,7 +1260,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_IdleA()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_IdleA", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_IdleA"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1038,7 +1275,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_Dead()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_Dead", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_Dead"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1050,7 +1290,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnTransition_AttackInPlace()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnTransition_AttackInPlace", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnTransition_AttackInPlace"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1062,7 +1305,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnAttackInPlaceEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnAttackInPlaceEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnAttackInPlaceEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1074,7 +1320,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnAttackEnd()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnAttackEnd", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnAttackEnd"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1086,7 +1335,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_OnAiLanded()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_OnAiLanded", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_OnAiLanded"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1098,7 +1350,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_Jumped()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_Jumped", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_Jumped"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1110,7 +1365,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_HitVO_Start5()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start5", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_HitVO_Start5"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1122,7 +1380,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_HitVO_Start4()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start4", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_HitVO_Start4"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1134,7 +1395,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_HitVO_Start3()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start3", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_HitVO_Start3"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1146,7 +1410,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_HitVO_Start2()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start2", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_HitVO_Start2"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1158,7 +1425,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_HitVO_Start()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_HitVO_Start", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_HitVO_Start"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1170,7 +1440,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_EndAnimAction()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_EndAnimAction", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_EndAnimAction"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1182,7 +1455,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_DealDamage()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_DealDamage", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_DealDamage"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1194,7 +1470,10 @@ void UABP_Melee_Tier1_Actor_C::AnimNotify_AnimationFinishedEvent()
 	static class FName FnName;
 	class UFunction* Func = InSDKUtils::FindFunctionChecked(this, GetStaticName(L"AnimNotify_AnimationFinishedEvent", FnName));
 
-	UObject::ProcessEvent(Func, nullptr);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimNotify_AnimationFinishedEvent"))
+	{
+		UObject::ProcessEvent(Func, nullptr);
+	}
 }
 
 
@@ -1210,7 +1489,10 @@ void UABP_Melee_Tier1_Actor_C::AnimGraph(struct FPoseLink* AnimGraph)
 
 	Params::ABP_Melee_Tier1_Actor_C_AnimGraph Parms{};
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "ABP_Melee_Tier1_Actor_C", "AnimGraph"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 
 	if (AnimGraph != nullptr)
 		*AnimGraph = std::move(Parms.AnimGraph);

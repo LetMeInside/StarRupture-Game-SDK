@@ -30,7 +30,10 @@ void UBTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition_C::ExecuteUberg
 
 	Parms.EntryPoint = EntryPoint;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition_C", "ExecuteUbergraph_BTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -50,7 +53,10 @@ void UBTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition_C::ReceiveActiv
 	Parms.OwnerController = OwnerController;
 	Parms.ControlledPawn = ControlledPawn;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition_C", "ReceiveActivationAI"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -70,7 +76,10 @@ void UBTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition_C::UpdateAfterS
 	Parms.Pawn = Pawn;
 	Parms.Controller = Controller;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "BTService_Exploder_Tier2_LOD0_UpdateAfterShotFiredPosition_C", "UpdateAfterShotFiredPosition"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 

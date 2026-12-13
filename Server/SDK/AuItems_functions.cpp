@@ -32,12 +32,15 @@ void UAuEquipmentItemBarComponent::BP_SelectBar(const struct FAuBarID& BarID)
 
 	Parms.BarID = std::move(BarID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "BP_SelectBar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -57,12 +60,15 @@ void UAuEquipmentItemBarComponent::OnRep_CurrentBarID(const struct FAuBarID& Old
 
 	Parms.OldBar = std::move(OldBar);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "OnRep_CurrentBarID"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -88,12 +94,15 @@ void UAuEquipmentItemBarComponent::ServerAddItemOnBar(const struct FAuBarID& Bar
 	Parms.Item = std::move(Item);
 	Parms.FromInventory = FromInventory;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "ServerAddItemOnBar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -113,12 +122,15 @@ void UAuEquipmentItemBarComponent::ServerSelectBar(const struct FAuBarID& BarID)
 
 	Parms.BarID = std::move(BarID);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "ServerSelectBar"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -136,12 +148,15 @@ TArray<struct FAuItemSlot> UAuEquipmentItemBarComponent::GetBarsItemSlots() cons
 
 	Params::AuEquipmentItemBarComponent_GetBarsItemSlots Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuEquipmentItemBarComponent", "GetBarsItemSlots"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -164,12 +179,15 @@ class USoundBase* UAuItemDataBase::GetOnUseSound_FPP(uint8 InProfession) const
 
 	Parms.InProfession = InProfession;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemDataBase", "GetOnUseSound_FPP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -192,12 +210,15 @@ class USoundBase* UAuItemDataBase::GetOnUseSound_TPP(uint8 InProfession) const
 
 	Parms.InProfession = InProfession;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemDataBase", "GetOnUseSound_TPP"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -219,12 +240,15 @@ void AAuItemPickupBase::AddItem(class UAuItemsComponent* Inventory)
 
 	Parms.Inventory = Inventory;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "AddItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -244,12 +268,15 @@ void AAuItemPickupBase::MulticastPlayOnItemPickedEffects(class AActor* PickingAc
 
 	Parms.PickingActor = PickingActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "MulticastPlayOnItemPickedEffects"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -267,7 +294,10 @@ void AAuItemPickupBase::OnFound(class APlayerController* FoundBy)
 
 	Parms.FoundBy = FoundBy;
 
-	UObject::ProcessEvent(Func, &Parms);
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "OnFound"))
+	{
+		UObject::ProcessEvent(Func, &Parms);
+	}
 }
 
 
@@ -285,12 +315,15 @@ void AAuItemPickupBase::OnItemPicked(class AActor* PickingActor)
 
 	Parms.PickingActor = PickingActor;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "OnItemPicked"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -304,12 +337,15 @@ void AAuItemPickupBase::ResetGuid()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemPickupBase", "ResetGuid");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "ResetGuid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -327,12 +363,15 @@ struct FGuid AAuItemPickupBase::GetGuid() const
 
 	Params::AuItemPickupBase_GetGuid Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "GetGuid"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -352,12 +391,15 @@ TArray<class FText> AAuItemPickupBase::GetItemNames() const
 
 	Params::AuItemPickupBase_GetItemNames Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemPickupBase", "GetItemNames"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -382,12 +424,15 @@ const bool UAuItemsBPF::EqualId(const struct FAuItemId& A, const struct FAuItemI
 	Parms.A = std::move(A);
 	Parms.B = std::move(B);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "EqualId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -408,12 +453,15 @@ struct FSlateBrush UAuItemsBPF::GetIcon(struct FAuItemEntry* Item)
 
 	Params::AuItemsBPF_GetIcon Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetIcon"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	if (Item != nullptr)
 		*Item = std::move(Parms.Item);
@@ -439,12 +487,15 @@ const class FText UAuItemsBPF::GetItemName(const struct FAuItemEntry& Item)
 
 	Parms.Item = std::move(Item);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetItemName"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -467,12 +518,15 @@ const struct FGameplayTagContainer UAuItemsBPF::GetTags(const struct FAuItemEntr
 
 	Parms.Item = std::move(Item);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsBPF", "GetTags"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -495,12 +549,15 @@ struct FAuItemId UAuItemsComponent::GetItemId(const struct FGameplayEventData& E
 
 	Parms.EventData = std::move(EventData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -523,12 +580,15 @@ class AActor* UAuItemsComponent::GetItemOwner(const struct FGameplayEventData& E
 
 	Parms.EventData = std::move(EventData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemOwner"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -551,12 +611,15 @@ const class UAuItemDataBase* UAuItemsComponent::GetItemType(const struct FGamepl
 
 	Parms.EventData = std::move(EventData);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetItemType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	GetDefaultObj()->ProcessEvent(Func, &Parms);
+		GetDefaultObj()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -572,12 +635,15 @@ void UAuItemsComponent::AddCheatSlotsItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "AddCheatSlotsItems");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "AddCheatSlotsItems"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -591,12 +657,15 @@ void UAuItemsComponent::AddDefaultSlotsItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "AddDefaultSlotsItems");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "AddDefaultSlotsItems"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -621,12 +690,15 @@ struct FAuItemId UAuItemsComponent::BP_AddComponentToItemHandle(const struct FAu
 	Parms.InComponentSlot = std::move(InComponentSlot);
 	Parms.InComponentData = InComponentData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_AddComponentToItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -656,12 +728,15 @@ void UAuItemsComponent::BP_MoveComponentToItemHandle(const struct FAuItemId& Mod
 	Parms.From = From;
 	Parms.bRemove = bRemove;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -685,12 +760,15 @@ void UAuItemsComponent::BP_MoveComponentToItems(const struct FAuItemId& Componen
 	Parms.FromId = std::move(FromId);
 	Parms.To = To;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItems"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -714,12 +792,15 @@ void UAuItemsComponent::BP_MoveComponentToItemsFromItem(const struct FAuItemId& 
 	Parms.InSlot = std::move(InSlot);
 	Parms.To = To;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveComponentToItemsFromItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -743,12 +824,15 @@ void UAuItemsComponent::BP_MoveItem(const struct FAuItemId& Item, class UAuItems
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -774,12 +858,15 @@ void UAuItemsComponent::BP_MoveItemToSlot(const struct FAuItemSlot& Slot, const 
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_MoveItemToSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -801,12 +888,15 @@ void UAuItemsComponent::BP_RemoveComponentFromItemHandle(const struct FAuItemId&
 	Parms.InItem = std::move(InItem);
 	Parms.InComponentSlot = std::move(InComponentSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_RemoveComponentFromItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -828,12 +918,15 @@ void UAuItemsComponent::BP_SetItemOnSlot(const struct FAuItemId& Handle, const s
 	Parms.Handle = std::move(Handle);
 	Parms.TargetSlot = std::move(TargetSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "BP_SetItemOnSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -855,12 +948,15 @@ void UAuItemsComponent::ClientOnNewItemAddedToSlot(const class UAuItemData* NewI
 	Parms.NewItem = NewItem;
 	Parms.Slot = std::move(Slot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ClientOnNewItemAddedToSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -878,12 +974,15 @@ TMulticastInlineDelegate<void(const class UAuItemData* NewItem, const struct FAu
 
 	Params::AuItemsComponent_GetOnWeaponItemAssignedToSlot Parms{};
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "GetOnWeaponItemAssignedToSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -909,12 +1008,15 @@ void UAuItemsComponent::K2_ServerAddNewItemToSlot(const class UAuItemData* NewIt
 	Parms.Slot = std::move(Slot);
 	Parms.bRemoveIfExists = bRemoveIfExists;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "K2_ServerAddNewItemToSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -934,12 +1036,15 @@ void UAuItemsComponent::MulticastResetSlot(const struct FAuItemSlot& SlotToReset
 
 	Parms.SlotToReset = std::move(SlotToReset);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "MulticastResetSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -953,12 +1058,15 @@ void UAuItemsComponent::OnRep_ItemsComponentId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_ItemsComponentId");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_ItemsComponentId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -972,12 +1080,15 @@ void UAuItemsComponent::OnRep_ItemsDataArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_ItemsDataArray");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_ItemsDataArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -991,12 +1102,15 @@ void UAuItemsComponent::OnRep_OwnedItems()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_OwnedItems");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_OwnedItems"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1010,12 +1124,15 @@ void UAuItemsComponent::OnRep_SlottedItemsArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "OnRep_SlottedItemsArray");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "OnRep_SlottedItemsArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1029,12 +1146,15 @@ void UAuItemsComponent::ServerAckComponentId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsComponent", "ServerAckComponentId");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAckComponentId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1058,12 +1178,15 @@ void UAuItemsComponent::ServerAddComponentToItemHandle(const struct FAuItemId& I
 	Parms.InComponentSlot = std::move(InComponentSlot);
 	Parms.InComponentData = InComponentData;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAddComponentToItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1083,12 +1206,15 @@ void UAuItemsComponent::ServerAddNewItemBatch(const TArray<struct FAuSimpleItem>
 
 	Parms.ItemBatch = std::move(ItemBatch);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerAddNewItemBatch"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1108,12 +1234,15 @@ void UAuItemsComponent::ServerDestroyItem(const struct FAuItemId& Item)
 
 	Parms.Item = std::move(Item);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerDestroyItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1137,12 +1266,15 @@ void UAuItemsComponent::ServerDropItem(const struct FAuItemId& InItemId, bool bR
 	Parms.bRemove = bRemove;
 	Parms.Count = Count;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerDropItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1166,12 +1298,15 @@ void UAuItemsComponent::ServerMergeStack(const struct FAuItemId& FromItemId, con
 	Parms.ToItemId = std::move(ToItemId);
 	Parms.Amount = Amount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMergeStack"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1193,12 +1328,15 @@ void UAuItemsComponent::ServerMoveBetweenSlots(const struct FAuItemSlot& Slot, c
 	Parms.Slot = std::move(Slot);
 	Parms.FromSlot = std::move(FromSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveBetweenSlots"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1226,12 +1364,15 @@ void UAuItemsComponent::ServerMoveComponentToItemHandle(const struct FAuItemId& 
 	Parms.From = From;
 	Parms.bRemove = bRemove;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1255,12 +1396,15 @@ void UAuItemsComponent::ServerMoveComponentToItems(const struct FAuItemId& Compo
 	Parms.FromId = std::move(FromId);
 	Parms.To = To;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItems"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1284,12 +1428,15 @@ void UAuItemsComponent::ServerMoveComponentToItemsFromItem(const struct FAuItemI
 	Parms.InSlot = std::move(InSlot);
 	Parms.To = To;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveComponentToItemsFromItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1313,12 +1460,15 @@ void UAuItemsComponent::ServerMoveItem(const struct FAuItemId& Handle, class UAu
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1344,12 +1494,15 @@ void UAuItemsComponent::ServerMoveItemToSlot(const struct FAuItemSlot& Slot, con
 	Parms.From = From;
 	Parms.bRemoveFrom = bRemoveFrom;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerMoveItemToSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1371,12 +1524,15 @@ void UAuItemsComponent::ServerRemoveComponentFromItemHandle(const struct FAuItem
 	Parms.InItem = std::move(InItem);
 	Parms.InComponentSlot = std::move(InComponentSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveComponentFromItemHandle"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1400,12 +1556,15 @@ void UAuItemsComponent::ServerRemoveItem(const struct FAuItemId& Item, int32 Amo
 	Parms.Amount = Amount;
 	Parms.bRemoveFromStore = bRemoveFromStore;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1429,12 +1588,15 @@ void UAuItemsComponent::ServerRemoveItemByType(const class UAuItemDataBase* InIt
 	Parms.Amount = Amount;
 	Parms.bRemoveFromStore = bRemoveFromStore;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerRemoveItemByType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1456,12 +1618,15 @@ void UAuItemsComponent::ServerSetItemOnSlot(const struct FAuItemId& Handle, cons
 	Parms.Handle = std::move(Handle);
 	Parms.TargetSlot = std::move(TargetSlot);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerSetItemOnSlot"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1483,12 +1648,15 @@ void UAuItemsComponent::ServerSplitStack(const struct FAuItemId& ItemId, float A
 	Parms.ItemId = std::move(ItemId);
 	Parms.Amount = Amount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerSplitStack"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1514,12 +1682,15 @@ void UAuItemsComponent::ServerUseSystemAbilitOnOwnery(class UObject* InOwner, co
 	Parms.ItemType = ItemType;
 	Parms.InAbilityTag = std::move(InAbilityTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerUseSystemAbilitOnOwnery"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1541,12 +1712,15 @@ void UAuItemsComponent::ServerUseSystemAbility(const struct FAuItemId& InItemId,
 	Parms.InItemId = std::move(InItemId);
 	Parms.InAbilityTag = std::move(InAbilityTag);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsComponent", "ServerUseSystemAbility"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1568,12 +1742,15 @@ void UAuItemsStoreComponent::ClientOnItemAdded(const class UAuItemDataBase* NewI
 	Parms.NewItem = NewItem;
 	Parms.Amount = Amount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "ClientOnItemAdded"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1597,12 +1774,15 @@ void UAuItemsStoreComponent::ClientOnItemMerged(const class UAuItemDataBase* New
 	Parms.Amount = Amount;
 	Parms.AddedAmount = AddedAmount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "ClientOnItemMerged"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1616,12 +1796,15 @@ void UAuItemsStoreComponent::OnRep_ItemsArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsStoreComponent", "OnRep_ItemsArray");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1635,12 +1818,15 @@ void UAuItemsStoreComponent::OnRep_ItemsComponentId()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsStoreComponent", "OnRep_ItemsComponentId");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsComponentId"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1654,12 +1840,15 @@ void UAuItemsStoreComponent::OnRep_ItemsDataArray()
 	if (Func == nullptr)
 		Func = Class->GetFunction("AuItemsStoreComponent", "OnRep_ItemsDataArray");
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "OnRep_ItemsDataArray"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, nullptr);
+		UObject::ProcessEvent(Func, nullptr);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1680,12 +1869,15 @@ struct FAuItemEntry UAuItemsStoreComponent::GetItemCopy(const struct FAuItemId& 
 
 	Parms.Handle = std::move(Handle);
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuItemsStoreComponent", "GetItemCopy"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	UObject::ProcessEvent(Func, &Parms);
+		UObject::ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1699,22 +1891,23 @@ struct FAuItemEntry UAuItemsStoreComponent::GetItemCopy(const struct FAuItemId& 
 
 void IAuUseableItemOwnerInterface::AddItem(const class UAuItemDataBase* InItem, int32 Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuUseableItemOwnerInterface", "AddItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"AddItem", FnName));
 
 	Params::AuUseableItemOwnerInterface_AddItem Parms{};
 
 	Parms.InItem = InItem;
 	Parms.Count = Count;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "AddItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1726,22 +1919,23 @@ void IAuUseableItemOwnerInterface::AddItem(const class UAuItemDataBase* InItem, 
 
 void IAuUseableItemOwnerInterface::RemoveItem(const struct FAuItemId& InItemId, int32 Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuUseableItemOwnerInterface", "RemoveItem");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RemoveItem", FnName));
 
 	Params::AuUseableItemOwnerInterface_RemoveItem Parms{};
 
 	Parms.InItemId = std::move(InItemId);
 	Parms.Count = Count;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "RemoveItem"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1753,22 +1947,23 @@ void IAuUseableItemOwnerInterface::RemoveItem(const struct FAuItemId& InItemId, 
 
 void IAuUseableItemOwnerInterface::RemoveItemType(const class UAuItemDataBase* InItem, int32 Count)
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuUseableItemOwnerInterface", "RemoveItemType");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"RemoveItemType", FnName));
 
 	Params::AuUseableItemOwnerInterface_RemoveItemType Parms{};
 
 	Parms.InItem = InItem;
 	Parms.Count = Count;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "RemoveItemType"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 }
 
 
@@ -1780,21 +1975,22 @@ void IAuUseableItemOwnerInterface::RemoveItemType(const class UAuItemDataBase* I
 
 int32 IAuUseableItemOwnerInterface::GetItemCount(const class UAuItemDataBase* InItemType) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuUseableItemOwnerInterface", "GetItemCount");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"GetItemCount", FnName));
 
 	Params::AuUseableItemOwnerInterface_GetItemCount Parms{};
 
 	Parms.InItemType = InItemType;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "GetItemCount"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
@@ -1809,22 +2005,23 @@ int32 IAuUseableItemOwnerInterface::GetItemCount(const class UAuItemDataBase* In
 
 bool IAuUseableItemOwnerInterface::HaveSpace(const class UAuItemDataBase* InItem, int32 Amount) const
 {
-	static class UFunction* Func = nullptr;
-
-	if (Func == nullptr)
-		Func = AsUObject()->Class->GetFunction("AuUseableItemOwnerInterface", "HaveSpace");
+	static class FName FnName;
+	class UFunction* Func = InSDKUtils::FindInterfaceFunction(AsUObject(), StaticClass(), GetStaticName(L"HaveSpace", FnName));
 
 	Params::AuUseableItemOwnerInterface_HaveSpace Parms{};
 
 	Parms.InItem = InItem;
 	Parms.Amount = Amount;
 
-	auto Flgs = Func->FunctionFlags;
-	Func->FunctionFlags |= 0x400;
+	if (InSDKUtils::CanCall(Func, "AuUseableItemOwnerInterface", "HaveSpace"))
+	{
+		auto Flgs = Func->FunctionFlags;
+		Func->FunctionFlags |= 0x400;
 
-	AsUObject()->ProcessEvent(Func, &Parms);
+		AsUObject()->ProcessEvent(Func, &Parms);
 
-	Func->FunctionFlags = Flgs;
+		Func->FunctionFlags = Flgs;
+	}
 
 	return Parms.ReturnValue;
 }
