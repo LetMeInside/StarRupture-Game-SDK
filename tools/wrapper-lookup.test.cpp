@@ -39,7 +39,6 @@ extern "C" __declspec(dllexport) const char* TestWarning(int Index)
 #include "SDK/BPI_SetWeakpointState_classes.hpp"
 #include "SDK/FacialAnimation_classes.hpp"
 #include "SDK/WBP_DentLine_classes.hpp"
-#include "SDK/WBP_DentLine_parameters.hpp"
 
 using namespace SDK;
 
@@ -196,7 +195,8 @@ int main()
 	MetaFunction->CastFlags = EClassCastFlags::Function;
 
 	UClass* Line = NewClass("WBP_DentLine_C");
-	UFunction* Paint = NewFunction(Line, "OnPaint", SDK_PARMS_SIZE(Params::WBP_DentLine_C_OnPaint, Context));
+	// Context only: the struct's other members are Blueprint locals.
+	UFunction* Paint = NewFunction(Line, "OnPaint", 0x30);
 	UClass* ChildLine = NewClass("ChildLine_C", Line);
 	UClass* Empty = NewClass("Empty_C");
 
