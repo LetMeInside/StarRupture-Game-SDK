@@ -1,0 +1,455 @@
+"""Match every generated enumerator against complete native evidence."""
+from __future__ import annotations
+
+import collections
+import hashlib
+import json
+import re
+from pathlib import Path
+from typing import Any
+
+from native_manifest import canonical_hash, validate_native_manifest
+from source import EnumDeclaration, TYPE_WIDTHS, mask_non_code, scan_sdk
+
+PLAN_FORMAT = "starrupture.enum-reconstruction-plan"
+PLAN_VERSION = 1
+
+
+def native_numeric_value(raw: str, underlying: dict[str, Any]) -> int:
+    """Interpret signed CodeView numeric leaves using proven unsigned width when needed."""
+    value = int(raw)
+    if underlying.get("signed") is False and value < 0:
+        size = underlying.get("size")
+        if size not in (1, 2, 4, 8): raise ValueError("unsupported unsigned enum storage width")
+        return value & ((1 << (size * 8)) - 1)
+    return value
+
+
+def identifier_prefix_map(generated: list[tuple[str, int | None]], native: list[tuple[str, int]]) -> dict[str, str]:
+    """Map generated identifiers to prefixes proven by three unique value pairs."""
+    generated_by_value: dict[int, list[str]] = collections.defaultdict(list)
+    native_by_value: dict[int, list[str]] = collections.defaultdict(list)
+    for name, value in generated:
+        if value is not None:
+            generated_by_value[value].append(name)
+    for name, value in native:
+        native_by_value[value].append(name)
+    pairs = []
+    for value, names in generated_by_value.items():
+        candidates = native_by_value.get(value, [])
+        if len(names) == len(candidates) == 1 and names[0] != candidates[0]:
+            generated_name, native_name = names[0], candidates[0]
+            if len(native_name) > len(generated_name) and native_name.endswith(generated_name):
+                pairs.append((generated_name, native_name[:-len(generated_name)]))
+    prefix_counts = collections.Counter(prefix for _, prefix in pairs)
+    return {name: prefix for name, prefix in pairs if prefix_counts[prefix] >= 3}
+
+
+def identifier_prefix(generated: list[tuple[str, int | None]], native: list[tuple[str, int]]) -> str | None:
+    """Return one stable prefix when a native/generated pair supports one."""
+    prefixes = identifier_prefix_map(generated, native)
+    return sorted(set(prefixes.values()))[0] if prefixes else None
+
+def _record_signature(record: dict[str, Any]) -> tuple[Any, ...]:
+    """Build the semantic signature used to collapse identical PDB type records."""
+    underlying = record.get("underlying") or {}
+    members = tuple((item["name"], native_numeric_value(item["value"], underlying)) for item in record["members"])
+    return record["name"], underlying.get("size"), underlying.get("signed"), members
+
+
+def _native_maps(manifest: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
+    """Index complete native definitions by short name, preserving conflicts."""
+    result: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
+    distinct: dict[tuple[Any, ...], dict[str, Any]] = {}
+    for record in manifest["nativeEnums"]:
+        if not record.get("complete"): continue
+        signature = _record_signature(record)
+        if signature not in distinct:
+            members = [(item["name"], native_numeric_value(item["value"], record["underlying"])) for item in record["members"]]
+            distinct[signature] = {
+                "name": record["name"], "members": members,
+                "underlying": record["underlying"], "recordTypeIndices": [],
+                "uniqueName": record.get("uniqueName", ""),
+            }
+        distinct[signature]["recordTypeIndices"].extend(record.get("recordTypeIndices", [record.get("recordTypeIndex", "")]))
+    for record in distinct.values():
+        record["memberMap"] = collections.defaultdict(list)
+        record["memberValueMap"] = collections.defaultdict(list)
+        for name, value in record["members"]:
+            record["memberMap"][name].append(value)
+            record["memberValueMap"][value].append(name)
+        result[record["name"].split("::")[-1]].append(record)
+    return result
+
+
+def _candidate_names(declaration: EnumDeclaration) -> set[str]:
+    """List generated and established Unreal E-prefix type-name candidates."""
+    names = {declaration.name, declaration.identity.split(".")[-1]}
+    for name in tuple(names):
+        if len(name) > 1 and name[0] == "E" and name[1].isupper(): names.add(name[1:])
+    return names
+
+
+def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[str, Any]]]) -> tuple[dict[str, Any] | None, list[dict[str, Any]]]:
+    """Choose a unique complete record using identity, values and member evidence."""
+    names = _candidate_names(declaration)
+    candidates = []
+    for name in names:
+        candidates.extend(native_map.get(name, []))
+    generated = [(member.name, member.value) for member in declaration.members]
+    generated_set = set(generated)
+    generated_values = {value for _, value in generated if value is not None}
+    unique = {tuple((record["name"], record["underlying"].get("size"), record["underlying"].get("signed"), tuple(record["members"]))): record for record in candidates}
+    scored = []
+    for record in unique.values():
+        exact_pairs = len(generated_set.intersection(record["members"]))
+        value_overlap = len(generated_values.intersection(record["memberValueMap"]))
+        smaller = min(len(generated_values), len(record["memberValueMap"]))
+        ratio = value_overlap / smaller if smaller else 0
+        leaf_name = record["name"].split("::")[-1]
+        type_hit = leaf_name in names
+        full_hit = record["name"] in names
+        transform = identifier_prefix(generated, record["members"])
+        width, signed = TYPE_WIDTHS.get(declaration.underlying, (None, None))
+        native_underlying = record["underlying"]
+        abi_hit = width is not None and width // 8 == native_underlying.get("size") and signed == native_underlying.get("signed")
+        qualified = (
+            (full_hit and value_overlap >= min(2, smaller) and ratio >= 0.5)
+            or (exact_pairs >= min(2, smaller) and exact_pairs / smaller >= 0.5 if smaller else False)
+            or (type_hit and transform and value_overlap >= min(3, smaller) and ratio >= 0.5)
+        )
+        if qualified:
+            scored.append({"record": record, "score": (full_hit, type_hit, exact_pairs, value_overlap, ratio, abi_hit),
+                           "exactPairs": exact_pairs, "valueOverlap": value_overlap, "prefix": transform})
+    conflicting_names: dict[str, set[tuple[Any, ...]]] = collections.defaultdict(set)
+    for candidate in scored:
+        candidate_record = candidate["record"]
+        conflicting_names[candidate_record["name"]].add(
+            (candidate_record["underlying"].get("size"), candidate_record["underlying"].get("signed"), tuple(candidate_record["members"]))
+        )
+    if any(len(signatures) > 1 for signatures in conflicting_names.values()):
+        return None, scored
+    scored.sort(key=lambda item: item["score"], reverse=True)
+    if not scored: return None, scored
+    best = scored[0]
+    tied = [item for item in scored if item["score"] == best["score"]]
+    if len(tied) != 1: return None, scored
+    return best["record"], scored
+
+
+def _type_bounds(type_name: str) -> tuple[int, int] | None:
+    """Return exact C++ integer bounds, or none when signedness is platform-defined."""
+    shape = TYPE_WIDTHS.get(type_name)
+    if not shape or type_name == "char": return None
+    width, signed = shape
+    return (-(1 << (width - 1)), (1 << (width - 1)) - 1) if signed else (0, (1 << width) - 1)
+
+
+def _declaration_id(declaration: EnumDeclaration) -> str:
+    """Create a path and identity key that is independent of line-number shifts."""
+    raw = "\0".join((declaration.path, declaration.identity, declaration.name)).encode("utf-8")
+    return hashlib.sha256(raw).hexdigest()[:24]
+
+
+def _member_rows(declaration: EnumDeclaration, native: dict[str, Any] | None, scored: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+    """Classify each generated member and return safe actions and deferred evidence."""
+    rows = []
+    actions = []
+    deferred = []
+    if native is None:
+        for member in declaration.members:
+            rows.append({"generatedName": member.name, "generatedValue": str(member.value) if member.value is not None else None,
+                         "classification": "unresolved", "evidence": "no unique complete native enum match"})
+        return rows, actions, deferred
+    native_members = native["members"]
+    native_map: dict[str, list[int]] = native["memberMap"]
+    native_values: dict[int, list[str]] = native["memberValueMap"]
+    generated_pairs = [(member.name, member.value) for member in declaration.members]
+    prefix_by_member = identifier_prefix_map(generated_pairs, native_members)
+    proven_prefixes = set(prefix_by_member.values())
+    native_root_prefix = native_members[0][0]
+    for native_name, _ in native_members[1:]:
+        while native_root_prefix and not native_name.startswith(native_root_prefix):
+            native_root_prefix = native_root_prefix[:-1]
+    if native_root_prefix.endswith("_"):
+        proven_prefixes.add(native_root_prefix)
+    else:
+        native_root_prefix = None
+    common_prefix = None
+    if native_members and declaration.members:
+        common = native_members[0][0]
+        for native_name, _ in native_members[1:]:
+            while common and not native_name.startswith(common):
+                common = common[:-1]
+        if common.endswith("_"):
+            already_prefixed = sum(member.name.startswith(common) for member in declaration.members)
+            if already_prefixed >= 3 and already_prefixed * 2 >= len(declaration.members):
+                common_prefix = common
+    generated_names = {member.name for member in declaration.members}
+    generated_to_native: dict[str, str] = {}
+    native_order = {name: index for index, (name, _) in enumerate(native_members)}
+    bounds = _type_bounds(declaration.underlying)
+    decl_id = _declaration_id(declaration)
+    recognized_native_names = set()
+    for member in declaration.members:
+        prefix = prefix_by_member.get(member.name)
+        if not prefix:
+            matching_prefixes = [candidate for candidate in proven_prefixes
+                                 if candidate + member.name in native_map]
+            if len(matching_prefixes) == 1:
+                prefix = matching_prefixes[0]
+            elif common_prefix:
+                prefix = common_prefix
+        value = member.value
+        native_name = None
+        native_value = None
+        classification = "unresolved"
+        reason = "membership correspondence is ambiguous or generated value is not a literal"
+        if value is None:
+            pass
+        elif (member.name, value) in native_members:
+            native_name, native_value = member.name, value
+            generated_to_native[member.name] = native_name
+            recognized_native_names.add(native_name)
+            classification = "genuine-correct"
+            reason = "exact native name and value"
+        elif member.name in native_map and len(native_map[member.name]) == 1:
+            native_name = member.name
+            native_value = native_map[native_name][0]
+            generated_to_native[member.name] = native_name
+            recognized_native_names.add(native_name)
+            classification = "genuine-numeric-mismatch"
+            reason = "exact native name exists with a different value"
+        else:
+            same = native_values.get(value, [])
+            transformed_name = prefix + member.name if prefix else ""
+            if len(same) == 1 and transformed_name and same[0] == transformed_name:
+                native_name, native_value = same[0], value
+                generated_to_native[member.name] = native_name
+                recognized_native_names.add(native_name)
+                classification = "genuine-identifier-mismatch"
+                reason = f"stable native prefix {prefix!r} maps this unique value"
+            elif len(same) == 1:
+                native_name, native_value = same[0], value
+                recognized_native_names.add(native_name)
+                classification = "unresolved"
+                reason = "unique native value is present under a different name without a proven identifier transform"
+            elif len(same) > 1:
+                classification = "unresolved"
+                reason = "generated value aliases multiple native enumerators"
+            elif transformed_name and transformed_name in native_map and len(native_map[transformed_name]) == 1:
+                native_name = transformed_name
+                native_value = native_map[native_name][0]
+                generated_to_native[member.name] = native_name
+                recognized_native_names.add(native_name)
+                classification = "genuine-identifier-mismatch"
+                reason = f"stable native prefix {prefix!r} maps this member name"
+            elif not same:
+                classification = "generated-only"
+                reason = "complete native enum has neither this name nor this numeric value"
+        if native_name:
+            recognized_native_names.add(native_name)
+            representable = bounds is not None and bounds[0] <= native_value <= bounds[1]
+            if classification == "genuine-numeric-mismatch" or (classification == "genuine-identifier-mismatch" and value != native_value):
+                if representable:
+                    actions.append({"kind": "correct-member", "declarationId": decl_id,
+                                    "generatedName": member.name, "generatedValue": str(value),
+                                    "nativeName": native_name, "nativeValue": str(native_value),
+                                    "correctName": classification == "genuine-identifier-mismatch"})
+                else:
+                    if classification == "genuine-identifier-mismatch" and native_name not in generated_names:
+                        actions.append({"kind": "correct-member", "declarationId": decl_id,
+                                        "generatedName": member.name, "generatedValue": str(value),
+                                        "nativeName": native_name, "nativeValue": str(native_value),
+                                        "correctName": True, "correctValue": False})
+                    deferred.append({"kind": "numeric-correction", "declarationId": decl_id,
+                                     "generatedName": member.name, "nativeName": native_name,
+                                     "nativeValue": str(native_value), "reason": "native value is not representable by the retained generated underlying datatype"})
+                    classification = "deferred-genuine-correction"
+            elif classification == "genuine-identifier-mismatch":
+                if native_name in generated_names and native_name != member.name:
+                    deferred.append({"kind": "identifier-correction", "declarationId": decl_id,
+                                     "generatedName": member.name, "nativeName": native_name,
+                                     "reason": "correct native identifier collides with another generated member"})
+                else:
+                    actions.append({"kind": "correct-member", "declarationId": decl_id,
+                                    "generatedName": member.name, "generatedValue": str(value),
+                                    "nativeName": native_name, "nativeValue": str(native_value),
+                                    "correctName": True})
+        elif classification == "generated-only":
+            actions.append({"kind": "remove-member", "declarationId": decl_id,
+                            "generatedName": member.name, "generatedValue": str(value)})
+        rows.append({"generatedName": member.name, "generatedValue": str(value) if value is not None else None,
+                     "nativeName": native_name, "nativeValue": str(native_value) if native_value is not None else None,
+                     "classification": classification, "evidence": reason})
+    for native_name, native_value in native_members:
+        if native_name in recognized_native_names or native_name in native_map and native_name in generated_names:
+            continue
+        if prefix and native_name in {prefix + name for name in generated_names}:
+            continue
+        same_value = native_values.get(native_value, [])
+        if same_value and (len(same_value) != 1 or same_value[0] != native_name):
+            continue
+        if native_name in generated_names:
+            continue
+        if bounds is None or not bounds[0] <= native_value <= bounds[1]:
+            deferred.append({"kind": "restore-member", "declarationId": decl_id, "nativeName": native_name,
+                             "nativeValue": str(native_value), "reason": "native member value is not representable by the retained generated underlying datatype"})
+            continue
+        if any(member.name == native_name for member in declaration.members):
+            deferred.append({"kind": "restore-member", "declarationId": decl_id, "nativeName": native_name,
+                             "nativeValue": str(native_value), "reason": "identifier collision in generated enum"})
+            continue
+        later = [(native_order[name], generated_name) for generated_name, name in generated_to_native.items()
+                 if name in native_order and native_order[name] > native_order[native_name]]
+        insert_before = min(later)[1] if later else None
+        actions.append({"kind": "restore-member", "declarationId": decl_id,
+                        "nativeName": native_name, "nativeValue": str(native_value),
+                        "nativeOrder": native_order[native_name], "insertBeforeGeneratedName": insert_before})
+    return rows, actions, deferred
+
+
+def _enum_record(declaration: EnumDeclaration, native: dict[str, Any] | None, scored: list[dict[str, Any]], rows: list[dict[str, Any]]) -> dict[str, Any]:
+    """Serialize complete expected declaration details and match provenance."""
+    native_members = native["members"] if native else []
+    return {
+        "declarationId": _declaration_id(declaration), "file": declaration.path,
+        "identity": declaration.identity, "name": declaration.name,
+        "underlying": declaration.underlying, "scope": declaration.scope,
+        "sourceSha256": declaration.file_sha256,
+        "generatedMembers": [{"name": member.name, "value": str(member.value) if member.value is not None else None} for member in declaration.members],
+        "nativeRecord": ({"name": native["name"], "recordTypeIndices": sorted(native["recordTypeIndices"]),
+                          "underlying": native["underlying"],
+                          "members": [{"name": name, "value": str(value)} for name, value in native_members],
+                          "prefixTransform": identifier_prefix([(member.name, member.value) for member in declaration.members], native_members)} if native else None),
+        "matchStatus": "matched-complete-unique" if native else ("ambiguous" if scored else "unmatched"),
+        "candidateEvidence": [{"name": item["record"]["name"], "recordTypeIndices": sorted(item["record"]["recordTypeIndices"]),
+                               "score": list(item["score"]), "exactPairs": item["exactPairs"],
+                               "valueOverlap": item["valueOverlap"]} for item in scored[:8]],
+        "members": rows,
+    }
+
+
+def _tree_fingerprint(file_hashes: dict[str, str]) -> str:
+    """Hash path/hash pairs in stable sorted order."""
+    content = "".join(f"{path}\0{file_hashes[path]}\n" for path in sorted(file_hashes)).encode("utf-8")
+    return hashlib.sha256(content).hexdigest()
+
+
+def _typed_reference_edits(root: Path, files: list[tuple[Path, str, str, list[EnumDeclaration]]], actions: list[dict[str, Any]], declarations: list[dict[str, Any]], deferred: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Scan source once for exact qualified uses of affected enum members."""
+    affected = [action for action in actions if action.get("kind") in {"correct-member", "remove-member"}]
+    declarations_by_id = {row["declarationId"]: row for row in declarations}
+    names = collections.defaultdict(set)
+    for row in declarations:
+        names[row["name"]].add(row["declarationId"])
+    lookup = {}
+    for action in affected:
+        row = declarations_by_id[action["declarationId"]]
+        if len(names[row["name"]]) != 1:
+            action["deferred"] = True
+            deferred.append({"kind": "identifier-reference", "declarationId": row["declarationId"],
+                "generatedName": action["generatedName"], "nativeName": action.get("nativeName"),
+                "reason": "generated enum short name is not unique for source reference analysis"})
+            continue
+        key = (row["name"], action["generatedName"])
+        lookup.setdefault(key, []).append((action, row))
+    if not lookup:
+        return []
+    expression = re.compile(r"\b([A-Za-z_]\w*)\s*::\s*([A-Za-z_]\w*)\b")
+    token_expression = re.compile(r"\b[A-Za-z_]\w*\b")
+    unqualified = collections.defaultdict(list)
+    spans = collections.defaultdict(dict)
+    for action, row in ((action, declarations_by_id[action["declarationId"]]) for action in affected):
+        if row.get("scope") == "unscoped":
+            unqualified[action["generatedName"]].append((action, row))
+    for path, _, _, enums in files:
+        relative = path.relative_to(root).as_posix()
+        for declaration in enums:
+            spans[relative][_declaration_id(declaration)] = (declaration.start, declaration.body_close + 1)
+    edits = []
+    references = collections.defaultdict(list)
+    unqualified_references = collections.defaultdict(list)
+    for path, text, _, _ in files:
+        code = mask_non_code(text)
+        relative = path.relative_to(root).as_posix()
+        for match in expression.finditer(code):
+            key = (match.group(1), match.group(2))
+            for action, row in lookup.get(key, []):
+                if action["kind"] == "remove-member":
+                    references[id(action)].append(relative)
+                elif action.get("correctName"):
+                    start = match.end(2) - len(action["generatedName"])
+                    edits.append({"relativePath": relative, "start": start, "end": match.end(2),
+                        "old": action["generatedName"], "new": action["nativeName"],
+                        "declarationId": row["declarationId"]})
+        for match in token_expression.finditer(code):
+            for action, row in unqualified.get(match.group(0), []):
+                span = spans.get(relative, {}).get(row["declarationId"])
+                if span and span[0] <= match.start() < span[1]:
+                    continue
+                if re.search(r"::\s*$", code[max(0, match.start() - 8):match.start()]):
+                    continue
+                unqualified_references[id(action)].append(relative)
+    for action in affected:
+        if action["kind"] != "remove-member":
+            continue
+        paths = references.get(id(action), [])
+        if paths:
+            action["deferred"] = True
+            deferred.append({"kind": "generated-only-member-reference", "declarationId": action["declarationId"],
+                "generatedName": action["generatedName"], "references": sorted(paths),
+                "reason": "generated code references a proven non-native member; use-site correction needs separate evidence"})
+        paths = unqualified_references.get(id(action), [])
+        if paths:
+            action["deferred"] = True
+            deferred.append({"kind": "unqualified-enum-member-reference", "declarationId": action["declarationId"],
+                "generatedName": action["generatedName"], "nativeName": action.get("nativeName"),
+                "references": sorted(paths),
+                "reason": "unscoped enumerator has unqualified source uses; token intent cannot be proven safely"})
+    return edits
+
+def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]) -> dict[str, Any]:
+    """Inventory and qualify every enum in a complete generated SDK source tree."""
+    validate_native_manifest(manifest, target, build_id)
+    parsed_files = scan_sdk(root)
+    native_map = _native_maps(manifest)
+    declarations = []
+    actions = []
+    deferred = []
+    file_hashes = {}
+    for path, text, encoding, enums in parsed_files:
+        relative = path.relative_to(root).as_posix()
+        file_hashes[relative] = hashlib.sha256(path.read_bytes()).hexdigest()
+        for declaration in enums:
+            native, scored = _match_native(declaration, native_map)
+            member_rows, enum_actions, enum_deferred = _member_rows(declaration, native, scored)
+            row = _enum_record(declaration, native, scored, member_rows)
+            declarations.append(row)
+            actions.extend(enum_actions)
+            deferred.extend(enum_deferred)
+            if native:
+                generated_type = declaration.underlying
+                native_type = native["underlying"]
+                width, signed = TYPE_WIDTHS.get(generated_type, (None, None))
+                if width is None or width // 8 != native_type.get("size") or signed != native_type.get("signed"):
+                    deferred.append({"kind": "underlying-datatype", "declarationId": row["declarationId"],
+                                     "generatedType": generated_type, "nativeType": native_type,
+                                     "reason": "datatype correction deferred to preserve generated property and callable ABI"})
+    ref_edits = _typed_reference_edits(root, parsed_files, actions, declarations, deferred)
+    plan = {
+        "format": PLAN_FORMAT, "schemaVersion": PLAN_VERSION, "target": target,
+        "gameBuildId": build_id, "nativeEvidenceSha256": manifest["contentSha256"],
+        "sdkRootLabel": target, "sourceFileCount": len(file_hashes),
+        "sourceTreeSha256": _tree_fingerprint(file_hashes), "sourceFileHashes": file_hashes,
+        "declarations": declarations, "actions": actions,
+        "referenceEdits": ref_edits, "deferred": deferred,
+    }
+    from repair import build_patched_files
+    predicted = build_patched_files(root, plan)
+    after_hashes = dict(file_hashes)
+    for relative, content in predicted.items(): after_hashes[relative] = hashlib.sha256(content).hexdigest()
+    plan["sourceFileHashesAfter"] = after_hashes
+    plan["sourceTreeSha256After"] = _tree_fingerprint(after_hashes)
+    plan["contentSha256"] = canonical_hash({key: value for key, value in plan.items() if key != "contentSha256"})
+    return plan
