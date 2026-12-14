@@ -96,7 +96,7 @@ The `--use-site-evidence` argument is optional. Without it, datatype corrections
 
 The plan format is `starrupture.enum-reconstruction-plan` schema version 1. It records SHA-256 for every supported SDK source file and the full source-tree fingerprint before and after the proposed patch. It also binds to the native evidence hash and the selected plain-char target contract. Matching uses complete native records plus names, values, type shape, and corroborating identity. Conflicting or incomplete records do not establish non-membership.
 
-Plan schema version 1 has additive `datatypeGroups` and `forwardDeclarationEdits` fields. A datatype group binds one complete native enum definition to its generated declaration, verified source-use scan, any unique forward declarations, and the member corrections that depend on the native base type. Groups with no generated uses can be corrected when every member is resolved. A group with uses can be corrected only when every source token maps one-to-one to an exact Phase 4A PDB field anchor for a direct, non-container field whose PDB size and reflected property size equal the native enum size. The type form must not use `TEnumAsByte`. Any unmatched field, property wrapper, container, helper, value expression, or callable use defers the whole group. PDB field anchors qualify storage only; they do not prove native callable signatures.
+Plan schema version 1 has additive `datatypeGroups` and `forwardDeclarationEdits` fields. A datatype group binds one complete native enum definition to its generated declaration, verified source-use scan, any unique forward declarations, and the member corrections that depend on the native base type. Groups with no generated uses can be corrected when every member is resolved. Groups with uses can be corrected only when every use maps one-to-one to exact PDB field evidence for a supported storage form. Supported forms are direct scalar enum fields with matching native and reflected sizes, proven `TEnumAsByte` scalar fields represented by `T1ByteEnum`, and single-enum `TArray` fields with the qualified default allocator and exact 16-byte x64 header contract; array elements may be direct or proven byte-backed. Any unmatched field, other property wrapper, unsupported container, helper, value expression, or callable use defers the whole group. PDB field anchors qualify storage only; they do not prove native callable signatures.
 
 The optional use-site sidecar format is `starrupture.native-enum-use-site-evidence` schema version 1. It carries target/build, PDB GUID and age, executable and PDB hashes, exact generated source field locations and declaration text, native type-form matches, and storage sizes. Its source provenance must include the complete source-tree fingerprint and source-file count for the exact snapshot used to qualify the field anchors. The Phase 4A field ledger alone is not sufficient: anchors must be requalified against that snapshot and retained PDB field records. It must come from the same validated target/build as the enum manifest. The plan binds to its content hash. The matcher requires one-to-one agreement on source file, line, supported direct declaration, member, containing type, native field anchor, and source fingerprint; stale, duplicate, reused, missing, or incomplete anchors defer the group.
 
@@ -117,7 +117,7 @@ python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+K
 python src\enum_reconstruction.py verify --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --plain-char-mode signed
 ```
 
-The source editor changes only qualified member spans, qualified enum base-type spans, exact forward-declaration base-type spans, exact fully qualified reference tokens, and established `NumValues` annotations. It preserves UTF-8 BOMs and line endings, and it writes explicit values where removing an earlier implicit enumerator would otherwise change later values. It rejects ambiguous anchors and collisions. Unscoped token references that cannot be attributed safely are reported and deferred. Type changes do not use field-size annotations as a substitute for native PDB type evidence.
+The source editor changes only qualified member spans, qualified enum base-type spans, exact forward-declaration base-type spans, qualified field-storage spans, exact fully qualified reference tokens, and established `NumValues` annotations. It preserves UTF-8 BOMs and line endings, and it writes explicit values where removing an earlier implicit enumerator would otherwise change later values. It rejects ambiguous anchors and collisions. Unscoped token references that cannot be attributed safely are reported and deferred. Type changes do not use field-size annotations as a substitute for native PDB type evidence.
 
 ## Regression fixtures
 
@@ -130,6 +130,21 @@ python tests\test_enum_reconstruction.py
 `fixtures\NativeEnumFixture.cpp` covers scoped/unscoped, nested, duplicate-valued, sparse, signed/unsigned boundary, flags, and explicit sentinel declarations. Its DIA evidence fixture was extracted from the compiled test PDB. `fixtures\GeneratedEnumFixture.hpp` exercises generated-only entries, incorrect names and values, missing members, comments, strings, implicit values, and source formatting. `fixtures\EnumStorageLayoutFixture.cpp` statically demonstrates how widening an enum without changing its byte-backed property representation changes the containing structure layout. It also checks the existing `T1ByteEnum` byte wrapper's size, alignment, standard-layout/trivial-copy properties, member offset, conversion behavior, and the MSVC x64 signed plain-`char` setting required by native `char` values.
 
 Compile only these standalone fixtures and the standalone DIA utility. Do not build the generated SDK, plugins, or ModLoader as part of this tool's workflow.
+
+## Accepted CL-131596 validation
+
+The accepted Phase 5 evidence produced these reconstruction results:
+
+| Target | Matched native enums | Generated-only members removed | Datatype corrections | Deferred datatype groups | Field-storage edits | Numeric corrections applied / deferred |
+|---|---:|---:|---:|---:|---:|---:|
+| Client | 2,350 | 2,017 | 472 | 86 | 241 | 11 / 4 |
+| Server | 2,351 | 2,018 | 473 | 86 | 241 | 11 / 4 |
+
+All 41 permanent Python regression tests passed, and repeated application was verified as idempotent. Under the signed plain-char MSVC configuration, both reconstructed `SDK.hpp` aggregators compiled successfully, including active layout assertions. Generated function implementation compilation succeeded for 773 of 778 Client translation units and 633 of 708 Server translation units. All five failing Client units were also compiled against the original inputs; four representative failing Server units were compiled against the originals. In both targets, every failing implementation file and its paired parameter header were unchanged from the original SDK inputs. The failures were pre-existing generated function/parameter declaration inconsistencies; no reconstruction-induced compilation blocker was identified. Full SDK compilation therefore did not pass.
+
+Two out-of-range enum warning locations remain per target: `AuNotification_structs.hpp:20` and `InterchangeNodes_structs.hpp:339`. These correspond to deferred numeric corrections and were not altered to silence warnings.
+
+For SDK generation integration, run `produce` separately for Client and Server after generating each target, review the report, then apply and verify the resulting plan before packaging or publishing the reconstructed SDK. Keep evidence outside the SDK and contribution trees. This contribution does not change repository generation workflows; maintainers can integrate the documented commands after review.
 
 ## Safety boundaries
 
