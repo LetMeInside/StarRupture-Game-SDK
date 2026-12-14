@@ -60,9 +60,12 @@ def _record_signature(record: dict[str, Any]) -> tuple[Any, ...]:
 def _native_maps(manifest: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
     """Index complete native definitions by short name, preserving conflicts."""
     result: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
+    incomplete_by_name: dict[str, list[dict[str, Any]]] = collections.defaultdict(list)
     distinct: dict[tuple[Any, ...], dict[str, Any]] = {}
     for record in manifest["nativeEnums"]:
-        if not record.get("complete"): continue
+        if not record.get("complete"):
+            incomplete_by_name[record["name"].split("::")[-1]].append(record)
+            continue
         signature = _record_signature(record)
         if signature not in distinct:
             members = [(item["name"], native_numeric_value(item["value"], record["underlying"])) for item in record["members"]]
@@ -73,6 +76,7 @@ def _native_maps(manifest: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
             }
         distinct[signature]["recordTypeIndices"].extend(record.get("recordTypeIndices", [record.get("recordTypeIndex", "")]))
     for record in distinct.values():
+        record["incompleteRecords"] = incomplete_by_name[record["name"].split("::")[-1]]
         record["memberMap"] = collections.defaultdict(list)
         record["memberValueMap"] = collections.defaultdict(list)
         for name, value in record["members"]:
@@ -80,6 +84,29 @@ def _native_maps(manifest: dict[str, Any]) -> dict[str, list[dict[str, Any]]]:
             record["memberValueMap"][value].append(name)
         result[record["name"].split("::")[-1]].append(record)
     return result
+
+
+def _empty_enum_has_conflicting_incomplete_record(record: dict[str, Any]) -> bool:
+    """Reject empty-definition matching when same-name incomplete evidence conflicts."""
+    for incomplete in record.get("incompleteRecords", []):
+        if incomplete.get("name") != record["name"]:
+            continue
+        complete_type = record.get("underlying") or {}
+        incomplete_type = incomplete.get("underlying") or {}
+        same_identity = bool(record.get("uniqueName") and
+                             record.get("uniqueName") == incomplete.get("uniqueName"))
+        same_storage = all(complete_type.get(key) == incomplete_type.get(key)
+                           for key in ("type", "size", "signed"))
+        incomplete_members = incomplete.get("members") or []
+        counts_zero = (incomplete.get("memberCountDeclared") == 0 and
+                       incomplete.get("memberCountExtracted") == 0)
+        # A compatible forward declaration is expected and does not compete
+        # with the complete definition. A non-forward incomplete record is
+        # harmless only when its identity, storage, and empty membership all
+        # corroborate that same complete definition; otherwise it may conflict.
+        if not (same_identity and same_storage and not incomplete_members and counts_zero):
+            return True
+    return False
 
 
 def _candidate_names(declaration: EnumDeclaration) -> set[str]:
@@ -100,6 +127,21 @@ def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[
     generated_set = set(generated)
     generated_values = {value for _, value in generated if value is not None}
     unique = {tuple((record["name"], record["underlying"].get("size"), record["underlying"].get("signed"), tuple(record["members"]))): record for record in candidates}
+    # Empty native enums have no value/member overlap to score. A complete,
+    # unique exact-name PDB record with matching storage still proves their
+    # native membership (empty), so reflected entries can be qualified.
+    exact_name_records = [record for record in unique.values() if record["name"] == declaration.name]
+    if len(exact_name_records) == 1:
+        record = exact_name_records[0]
+        width, signed = TYPE_WIDTHS.get(declaration.underlying, (None, None))
+        underlying = record["underlying"]
+        if (not record["members"] and record.get("uniqueName")
+                and width is not None and width // 8 == underlying.get("size")
+                and signed == underlying.get("signed")
+                and not _empty_enum_has_conflicting_incomplete_record(record)):
+            return record, [{"record": record, "score": (True, True, 0, 0, 0, True),
+                             "exactPairs": 0, "valueOverlap": 0, "prefix": None,
+                             "emptyExactIdentity": True}]
     scored = []
     for record in unique.values():
         exact_pairs = len(generated_set.intersection(record["members"]))
@@ -178,7 +220,7 @@ def _member_rows(declaration: EnumDeclaration, native: dict[str, Any] | None, sc
     generated_pairs = [(member.name, member.value) for member in declaration.members]
     prefix_by_member = identifier_prefix_map(generated_pairs, native_members)
     proven_prefixes = set(prefix_by_member.values())
-    native_root_prefix = native_members[0][0]
+    native_root_prefix = native_members[0][0] if native_members else ""
     for native_name, _ in native_members[1:]:
         while native_root_prefix and not native_name.startswith(native_root_prefix):
             native_root_prefix = native_root_prefix[:-1]

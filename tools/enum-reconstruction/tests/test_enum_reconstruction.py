@@ -142,6 +142,110 @@ class EnumReconstructionTests(unittest.TestCase):
         self.assertFalse(any(action.get("declarationId") == row["declarationId"] and action["kind"] == "restore-member"
                              for action in plan["actions"]))
 
+    def test_exact_complete_empty_native_enum_qualifies_generated_only_max(self) -> None:
+        manifest = copy.deepcopy(self.manifest)
+        record = copy.deepcopy(next(item for item in manifest["nativeEnums"]
+                                    if item["name"] == "Fixture::Plain"))
+        record.update({"name": "EmptyNative", "uniqueName": ".?AW4EmptyNative@@",
+                       "recordTypeIndices": ["0x7777"], "members": [],
+                       "memberCountDeclared": 0, "memberCountExtracted": 0})
+        manifest["nativeEnums"] = [record]
+        manifest["provenance"]["enumRecordCount"] = 1
+        manifest["provenance"]["completeRecordCount"] = 1
+        manifest.pop("contentSha256")
+        manifest["contentSha256"] = canonical_hash(manifest)
+        (self.root / "EmptyNative.hpp").write_text(
+            "enum class EmptyNative : std::uint8_t { EmptyNative_MAX = 1, };\n", encoding="utf-8")
+
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest)
+        row = next(item for item in plan["declarations"] if item["name"] == "EmptyNative")
+        self.assertEqual(row["matchStatus"], "matched-complete-unique")
+        self.assertEqual(row["members"][0]["classification"], "generated-only")
+        self.assertTrue(any(action.get("declarationId") == row["declarationId"]
+                            and action["kind"] == "remove-member"
+                            and action["generatedName"] == "EmptyNative_MAX" for action in plan["actions"]))
+        apply_plan(self.root, plan, apply=True)
+        self.assertIn("enum class EmptyNative : std::uint8_t { };",
+                      (self.root / "EmptyNative.hpp").read_text(encoding="utf-8"))
+        second = qualify_sdk(self.root, "Client", "TestFixture", manifest)
+        self.assertFalse(any(action.get("declarationId") == row["declarationId"]
+                             for action in second["actions"]))
+
+    def test_empty_native_enum_requires_unique_complete_exact_storage_record(self) -> None:
+        base = copy.deepcopy(self.manifest)
+        record = copy.deepcopy(next(item for item in base["nativeEnums"]
+                                    if item["name"] == "Fixture::Plain"))
+        record.update({"name": "EmptyNative", "uniqueName": ".?AW4EmptyNative@@",
+                       "recordTypeIndices": ["0x7777"], "members": [],
+                       "memberCountDeclared": 0, "memberCountExtracted": 0})
+        (self.root / "EmptyNative.hpp").write_text(
+            "enum class EmptyNative : std::uint8_t { EmptyNative_MAX = 1, };\n", encoding="utf-8")
+
+        cases = []
+        incomplete = copy.deepcopy(record)
+        incomplete["complete"] = False
+        incomplete["forwardReference"] = True
+        cases.append([incomplete])
+        conflicting = copy.deepcopy(record)
+        conflicting["underlying"] = {"type": "uint16", "size": 2, "signed": False, "typeIndex": "0x21"}
+        conflicting["recordTypeIndices"] = ["0x7778"]
+        cases.append([record, conflicting])
+        wrong_storage = copy.deepcopy(record)
+        wrong_storage["underlying"] = {"type": "uint16", "size": 2, "signed": False, "typeIndex": "0x21"}
+        cases.append([wrong_storage])
+        for records in cases:
+            manifest = copy.deepcopy(base)
+            manifest["nativeEnums"] = records
+            manifest["provenance"]["enumRecordCount"] = len(records)
+            manifest["provenance"]["completeRecordCount"] = sum(item["complete"] for item in records)
+            manifest.pop("contentSha256")
+            manifest["contentSha256"] = canonical_hash(manifest)
+            plan = qualify_sdk(self.root, "Client", "TestFixture", manifest)
+            row = next(item for item in plan["declarations"] if item["name"] == "EmptyNative")
+            self.assertEqual(row["matchStatus"], "unmatched")
+            self.assertEqual(row["members"][0]["classification"], "unresolved")
+            self.assertFalse(any(action.get("declarationId") == row["declarationId"]
+                                 and action["kind"] == "remove-member" for action in plan["actions"]))
+
+    def test_empty_native_enum_checks_incomplete_same_name_records(self) -> None:
+        base = copy.deepcopy(self.manifest)
+        complete = copy.deepcopy(next(item for item in base["nativeEnums"]
+                                      if item["name"] == "Fixture::Plain"))
+        complete.update({"name": "EmptyNative", "uniqueName": ".?AW4EmptyNative@@",
+                         "recordTypeIndices": ["0x7777"], "members": [],
+                         "memberCountDeclared": 0, "memberCountExtracted": 0})
+        (self.root / "EmptyNative.hpp").write_text(
+            "enum class EmptyNative : std::uint8_t { EmptyNative_MAX = 1, };\n", encoding="utf-8")
+
+        def make_plan(incomplete: dict[str, object]) -> dict[str, object]:
+            manifest = copy.deepcopy(base)
+            manifest["nativeEnums"] = [copy.deepcopy(complete), incomplete]
+            manifest["provenance"]["enumRecordCount"] = 2
+            manifest["provenance"]["completeRecordCount"] = 1
+            manifest.pop("contentSha256")
+            manifest["contentSha256"] = canonical_hash(manifest)
+            return qualify_sdk(self.root, "Client", "TestFixture", manifest)
+
+        compatible_forward = copy.deepcopy(complete)
+        compatible_forward.update({"complete": False, "forwardReference": True,
+                                   "recordTypeIndices": ["0x7778"]})
+        forward_plan = make_plan(compatible_forward)
+        forward_row = next(item for item in forward_plan["declarations"] if item["name"] == "EmptyNative")
+        self.assertEqual(forward_row["matchStatus"], "matched-complete-unique")
+        self.assertEqual(forward_row["members"][0]["classification"], "generated-only")
+
+        conflicting_definition = copy.deepcopy(complete)
+        conflicting_definition.update({"complete": False, "forwardReference": False,
+                                      "recordTypeIndices": ["0x7779"],
+                                      "members": [{"name": "ConflictingMember", "value": "2"}],
+                                      "memberCountDeclared": 1, "memberCountExtracted": 1})
+        conflict_plan = make_plan(conflicting_definition)
+        conflict_row = next(item for item in conflict_plan["declarations"] if item["name"] == "EmptyNative")
+        self.assertEqual(conflict_row["matchStatus"], "unmatched")
+        self.assertEqual(conflict_row["members"][0]["classification"], "unresolved")
+        self.assertFalse(any(action.get("declarationId") == conflict_row["declarationId"]
+                             and action["kind"] == "remove-member" for action in conflict_plan["actions"]))
+
     def test_conflicting_complete_records_do_not_select_a_winner(self) -> None:
         manifest = copy.deepcopy(self.manifest)
         record = copy.deepcopy(next(item for item in manifest["nativeEnums"] if item["name"] == "Fixture::Plain"))
