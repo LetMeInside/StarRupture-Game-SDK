@@ -8,7 +8,7 @@ import re
 from pathlib import Path
 from typing import Any
 
-from native_manifest import canonical_hash, validate_native_manifest
+from native_manifest import canonical_hash, validate_native_manifest, validate_use_site_evidence
 from source import EnumDeclaration, TYPE_WIDTHS, mask_non_code, scan_sdk
 
 PLAN_FORMAT = "starrupture.enum-reconstruction-plan"
@@ -140,9 +140,19 @@ def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[
 def _type_bounds(type_name: str) -> tuple[int, int] | None:
     """Return exact C++ integer bounds, or none when signedness is platform-defined."""
     shape = TYPE_WIDTHS.get(type_name)
-    if not shape or type_name == "char": return None
+    if not shape: return None
     width, signed = shape
     return (-(1 << (width - 1)), (1 << (width - 1)) - 1) if signed else (0, (1 << width) - 1)
+
+
+def _native_type_name(underlying: dict[str, Any]) -> str:
+    """Return the SDK's canonical spelling for a PDB-qualified primitive type."""
+    from source import normalize_type
+    name = normalize_type(underlying.get("type"))
+    shape = TYPE_WIDTHS.get(name)
+    if not shape or shape != ((underlying.get("size", 0) * 8), underlying.get("signed")):
+        raise ValueError(f"unsupported or inconsistent native enum type: {underlying!r}")
+    return name
 
 
 def _declaration_id(declaration: EnumDeclaration) -> str:
@@ -151,7 +161,8 @@ def _declaration_id(declaration: EnumDeclaration) -> str:
     return hashlib.sha256(raw).hexdigest()[:24]
 
 
-def _member_rows(declaration: EnumDeclaration, native: dict[str, Any] | None, scored: list[dict[str, Any]]) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
+def _member_rows(declaration: EnumDeclaration, native: dict[str, Any] | None, scored: list[dict[str, Any]],
+                 correction_type: str | None = None) -> tuple[list[dict[str, Any]], list[dict[str, Any]], list[dict[str, Any]]]:
     """Classify each generated member and return safe actions and deferred evidence."""
     rows = []
     actions = []
@@ -188,7 +199,7 @@ def _member_rows(declaration: EnumDeclaration, native: dict[str, Any] | None, sc
     generated_names = {member.name for member in declaration.members}
     generated_to_native: dict[str, str] = {}
     native_order = {name: index for index, (name, _) in enumerate(native_members)}
-    bounds = _type_bounds(declaration.underlying)
+    bounds = _type_bounds(correction_type or declaration.underlying)
     decl_id = _declaration_id(declaration)
     recognized_native_names = set()
     for member in declaration.members:
@@ -330,6 +341,135 @@ def _enum_record(declaration: EnumDeclaration, native: dict[str, Any] | None, sc
     }
 
 
+def _datatype_use_scan(root: Path, parsed_files: list[tuple[Path, str, str, list[EnumDeclaration]]],
+                       declarations: list[EnumDeclaration], candidates: set[str]) -> dict[str, dict[str, Any]]:
+    """Find every source token use beyond a definition or an editable forward declaration."""
+    names = sorted(candidates, key=len, reverse=True)
+    if not names:
+        return {}
+    token_pattern = re.compile(r"\b(?:" + "|".join(re.escape(name) for name in names) + r")\b")
+    forward_pattern = re.compile(
+        r"\benum\s+(?:(?:class|struct)\s+)?(?P<name>(?:" + "|".join(re.escape(name) for name in names) +
+        r"))\s*:\s*(?P<base>[A-Za-z_]\w*(?:::\w+)*)\s*;"
+    )
+    names_per_declaration = collections.Counter(declaration.name for declaration in declarations)
+    result = {name: {"uses": [], "forwardDeclarations": [], "ambiguousName": names_per_declaration[name] != 1}
+              for name in names}
+    scope_map = {}
+    owner_name_counts = collections.Counter()
+    for path, text, _, _ in parsed_files:
+        code = mask_non_code(text)
+        scopes = _class_scope_intervals(code)
+        scope_map[path] = (code, scopes)
+        owner_name_counts.update(scope["name"] for scope in scopes)
+    for path, text, _, enums in parsed_files:
+        relative_path = path.relative_to(root).as_posix()
+        code, scopes = scope_map[path]
+        code_lines = code.splitlines()
+        raw_lines = text.splitlines()
+        forward_spans: dict[str, list[tuple[int, int, int, int, str]]] = collections.defaultdict(list)
+        for match in forward_pattern.finditer(code):
+            name = match.group("name")
+            forward_spans[name].append((match.start(), match.end(), match.start("base"), match.end("base"), match.group("base")))
+            result[name]["forwardDeclarations"].append({
+                "relativePath": relative_path, "start": match.start("base"), "end": match.end("base"),
+                "old": match.group("base"),
+            })
+        definition_name_spans = {declaration.name_span for declaration in enums}
+        for match in token_pattern.finditer(code):
+            name = match.group()
+            span = (match.start(), match.end())
+            if span in definition_name_spans:
+                continue
+            if any(start <= match.start() < end for start, end, _, _, _ in forward_spans.get(name, [])):
+                continue
+            line = code.count("\n", 0, match.start()) + 1
+            source_text = raw_lines[line - 1] if line <= len(raw_lines) else ""
+            code_text = code_lines[line - 1].strip() if line <= len(code_lines) else ""
+            owners = [scope for scope in scopes if scope["open"] < match.start() < scope["close"]]
+            owner_type = min(owners, key=lambda scope: scope["close"] - scope["open"])["name"] if owners else None
+            result[name]["uses"].append({"relativePath": relative_path, "line": line,
+                                         "sourceText": source_text, "codeText": code_text,
+                                         "ownerType": owner_type,
+                                         "ownerTypeAmbiguous": owner_type is not None and owner_name_counts[owner_type] != 1})
+    return result
+
+
+def _class_scope_intervals(code: str) -> list[dict[str, Any]]:
+    """Return class and struct body intervals for direct field owner checks."""
+    brace_stack = []
+    brace_pairs = {}
+    for index, character in enumerate(code):
+        if character == "{":
+            brace_stack.append(index)
+        elif character == "}" and brace_stack:
+            opening = brace_stack.pop()
+            brace_pairs[opening] = index
+    scopes = []
+    # Match the declaration and opening brace as one form. Searching forward
+    # from `class T* field;` can otherwise mistake a later class body for T.
+    declaration_pattern = re.compile(
+        r"\b(?:class|struct)\s+(?:alignas\s*\([^()]*\)\s+)?([A-Za-z_]\w*)\b[^{};()<>]*\{"
+    )
+    for match in declaration_pattern.finditer(code):
+        if re.search(r"\benum\s+$", code[max(0, match.start() - 16):match.start()]):
+            continue
+        opening = match.end() - 1
+        if opening not in brace_pairs:
+            continue
+        scopes.append({"name": match.group(1), "open": opening, "close": brace_pairs[opening]})
+    return scopes
+
+
+def _qualified_direct_field_uses(declaration: EnumDeclaration, uses: list[dict[str, Any]],
+                                 evidence: dict[str, Any] | None, target: str,
+                                 native_size: int) -> bool:
+    """Accept only complete one-to-one PDB anchors for direct, same-size enum fields."""
+    if not uses:
+        return not any(record.get("target") == target and record.get("identity") == declaration.identity
+                       for record in (evidence or {}).get("fieldUses", []))
+    if not evidence:
+        return False
+    rows = [record for record in evidence.get("fieldUses", [])
+            if record.get("target") == target and record.get("identity") == declaration.identity]
+    if len(rows) != len(uses):
+        return False
+    by_location: dict[tuple[str, str], list[tuple[int, dict[str, Any]]]] = collections.defaultdict(list)
+    for index, row in enumerate(rows):
+        by_location[(row["sourceFile"], str(row["line"]))].append((index, row))
+    consumed = set()
+    for use in uses:
+        key = (use["relativePath"], str(use["line"]))
+        matches = by_location.get(key, [])
+        if len(matches) != 1:
+            return False
+        row_index, row = matches[0]
+        if row_index in consumed:
+            return False
+        consumed.add(row_index)
+        sizes = {value for value in row["pdbMatchedTypeSizesBytes"].split("|") if value}
+        property_size = row["propertyAnnotationSizeBytes"]
+        matched_forms = {value.strip() for value in row["pdbMatchedTypeForms"].split("|") if value.strip()}
+        source_expression = " ".join(row["sourceTypeOrExpression"].split())
+        direct_declaration = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", source_expression)
+        source_declaration = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", use["codeText"])
+        if (row["pdbAnchorMatch"] != "exact" or row["useSiteKind"] not in
+                {"aggregate_storage_field", "parameter_storage_field"}
+                or row["typeForm"] != "direct" or matched_forms != {declaration.name}
+                or not direct_declaration or not source_declaration
+                or direct_declaration.group(1) != source_declaration.group(1)
+                or direct_declaration.group(1) != row["memberName"]
+                or use["ownerType"] != row["containingType"]
+                or use["ownerTypeAmbiguous"]
+                or row["containerKind"] not in ("", "none")
+                or row.get("arrayDimension", "")
+                or "TEnumAsByte" in row["pdbMatchedTypeForms"]
+                or sizes != {str(native_size)} or property_size != str(native_size)
+                or row["pdbStorageSizeAgreement"] != "yes"):
+            return False
+    return len(consumed) == len(rows)
+
+
 def _tree_fingerprint(file_hashes: dict[str, str]) -> str:
     """Hash path/hash pairs in stable sorted order."""
     content = "".join(f"{path}\0{file_hashes[path]}\n" for path in sorted(file_hashes)).encode("utf-8")
@@ -392,6 +532,14 @@ def _typed_reference_edits(root: Path, files: list[tuple[Path, str, str, list[En
                     continue
                 unqualified_references[id(action)].append(relative)
     for action in affected:
+        if action["kind"] == "correct-member" and action.get("correctName"):
+            paths = unqualified_references.get(id(action), [])
+            if paths:
+                action["deferred"] = True
+                deferred.append({"kind": "unqualified-identifier-reference", "declarationId": action["declarationId"],
+                    "generatedName": action["generatedName"], "nativeName": action.get("nativeName"),
+                    "references": sorted(paths),
+                    "reason": "unscoped identifier use cannot be attributed safely"})
         if action["kind"] != "remove-member":
             continue
         paths = references.get(id(action), [])
@@ -409,40 +557,136 @@ def _typed_reference_edits(root: Path, files: list[tuple[Path, str, str, list[En
                 "reason": "unscoped enumerator has unqualified source uses; token intent cannot be proven safely"})
     return edits
 
-def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]) -> dict[str, Any]:
+def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any],
+                use_site_evidence: dict[str, Any] | None = None,
+                plain_char_mode: str = "unknown") -> dict[str, Any]:
     """Inventory and qualify every enum in a complete generated SDK source tree."""
+    if plain_char_mode not in {"unknown", "signed", "unsigned"}:
+        raise ValueError("plain_char_mode must be unknown, signed, or unsigned")
     validate_native_manifest(manifest, target, build_id)
     parsed_files = scan_sdk(root)
+    file_hashes = {path.relative_to(root).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+                   for path, _, _, _ in parsed_files}
+    source_tree_sha256 = _tree_fingerprint(file_hashes)
+    if use_site_evidence is not None:
+        validate_use_site_evidence(use_site_evidence, manifest, target, build_id,
+                                   source_tree_sha256, len(file_hashes))
     native_map = _native_maps(manifest)
+    all_declarations = [declaration for _, _, _, enums in parsed_files for declaration in enums]
+    matched = []
+    datatype_candidates = set()
+    for path, text, encoding, enums in parsed_files:
+        for declaration in enums:
+            native, scored = _match_native(declaration, native_map)
+            matched.append((path, text, encoding, declaration, native, scored))
+            if native:
+                width, signed = TYPE_WIDTHS.get(declaration.underlying, (None, None))
+                native_underlying = native["underlying"]
+                if width is None or width // 8 != native_underlying.get("size") or signed != native_underlying.get("signed"):
+                    datatype_candidates.add(declaration.name)
+    use_scan = _datatype_use_scan(root, parsed_files, all_declarations, datatype_candidates)
     declarations = []
     actions = []
     deferred = []
-    file_hashes = {}
-    for path, text, encoding, enums in parsed_files:
+    datatype_groups = []
+    forward_declaration_edits = []
+    for path, text, encoding, declaration, native, scored in matched:
         relative = path.relative_to(root).as_posix()
-        file_hashes[relative] = hashlib.sha256(path.read_bytes()).hexdigest()
-        for declaration in enums:
-            native, scored = _match_native(declaration, native_map)
+        decl_id = _declaration_id(declaration)
+        correction_type = None
+        group = None
+        if native:
+            generated_width, generated_signed = TYPE_WIDTHS.get(declaration.underlying, (None, None))
+            native_underlying = native["underlying"]
+            mismatch = (generated_width is None or generated_width // 8 != native_underlying.get("size")
+                        or generated_signed != native_underlying.get("signed"))
+            if mismatch:
+                use_record = use_scan.get(declaration.name, {"uses": [], "forwardDeclarations": [], "ambiguousName": True})
+                native_type = _native_type_name(native_underlying)
+                blockers = []
+                if use_record["ambiguousName"]:
+                    blockers.append("generated enum short name is not unique")
+                if native_type == "char" and plain_char_mode != "signed":
+                    blockers.append("native plain char requires an explicit signed-char target contract")
+                has_exact_direct_uses = _qualified_direct_field_uses(
+                    declaration, use_record["uses"], use_site_evidence, target, native_underlying["size"])
+                if use_record["uses"] and not has_exact_direct_uses:
+                    blockers.append("generated declarations, expressions, helper uses, or callable/property types remain outside supported forward declarations")
+                if not use_record["uses"] and use_site_evidence is not None and not has_exact_direct_uses:
+                    blockers.append("use-site evidence contains field anchors absent from this source snapshot")
+                candidate_rows, candidate_actions, candidate_deferred = _member_rows(
+                    declaration, native, scored, correction_type=native_type)
+                if any(member["classification"] == "unresolved" for member in candidate_rows):
+                    blockers.append("one or more enumerators have unresolved native membership")
+                if candidate_deferred:
+                    blockers.append("one or more native member corrections remain unresolved or collide")
+                group_status = "applied" if not blockers else "deferred"
+                group = {
+                    "groupId": decl_id,
+                    "declarationId": decl_id,
+                    "identity": declaration.identity,
+                    "generatedName": declaration.name,
+                    "generatedUnderlying": declaration.underlying,
+                    "nativeUnderlying": native_type,
+                    "status": group_status,
+                    "useDisposition": ("unused-in-generated-source" if not use_record["uses"] else
+                                       "pdb-qualified-direct-fields" if has_exact_direct_uses else "unresolved-source-uses"),
+                    "sourceUses": use_record["uses"],
+                    "qualifiedFieldUseCount": len(use_record["uses"]) if has_exact_direct_uses else 0,
+                    "forwardDeclarationCount": len(use_record["forwardDeclarations"]),
+                    "blockers": blockers,
+                }
+                datatype_groups.append(group)
+                if group_status == "applied":
+                    correction_type = native_type
+                    member_rows, enum_actions, enum_deferred = candidate_rows, candidate_actions, candidate_deferred
+                    for action in enum_actions:
+                        action["datatypeGroupId"] = decl_id
+                    actions.append({"kind": "correct-underlying", "declarationId": decl_id,
+                                    "generatedType": declaration.underlying, "nativeType": native_type,
+                                    "datatypeGroupId": decl_id})
+                    forward_declaration_edits.extend({**edit, "datatypeGroupId": decl_id, "new": native_type}
+                                                     for edit in use_record["forwardDeclarations"])
+                else:
+                    member_rows, enum_actions, enum_deferred = _member_rows(declaration, native, scored)
+                    deferred.append({"kind": "underlying-datatype", "declarationId": decl_id,
+                                     "generatedType": declaration.underlying, "nativeType": native_underlying,
+                                     "datatypeGroupId": decl_id, "reason": "; ".join(blockers)})
+            else:
+                member_rows, enum_actions, enum_deferred = _member_rows(declaration, native, scored)
+        else:
             member_rows, enum_actions, enum_deferred = _member_rows(declaration, native, scored)
-            row = _enum_record(declaration, native, scored, member_rows)
-            declarations.append(row)
-            actions.extend(enum_actions)
-            deferred.extend(enum_deferred)
-            if native:
-                generated_type = declaration.underlying
-                native_type = native["underlying"]
-                width, signed = TYPE_WIDTHS.get(generated_type, (None, None))
-                if width is None or width // 8 != native_type.get("size") or signed != native_type.get("signed"):
-                    deferred.append({"kind": "underlying-datatype", "declarationId": row["declarationId"],
-                                     "generatedType": generated_type, "nativeType": native_type,
-                                     "reason": "datatype correction deferred to preserve generated property and callable ABI"})
+        row = _enum_record(declaration, native, scored, member_rows)
+        declarations.append(row)
+        actions.extend(enum_actions)
+        deferred.extend(enum_deferred)
     ref_edits = _typed_reference_edits(root, parsed_files, actions, declarations, deferred)
+    for group in datatype_groups:
+        if group["status"] != "applied":
+            continue
+        blocked_actions = [action for action in actions
+                           if action.get("datatypeGroupId") == group["groupId"] and action.get("deferred")]
+        if blocked_actions:
+            group["status"] = "deferred"
+            group["blockers"].append("a member source reference could not be updated safely")
+            for action in actions:
+                if action.get("datatypeGroupId") == group["groupId"]:
+                    action["deferred"] = True
+            deferred.append({"kind": "underlying-datatype", "declarationId": group["declarationId"],
+                             "generatedType": group["generatedUnderlying"],
+                             "nativeType": group["nativeUnderlying"], "datatypeGroupId": group["groupId"],
+                             "reason": group["blockers"][-1]})
     plan = {
         "format": PLAN_FORMAT, "schemaVersion": PLAN_VERSION, "target": target,
         "gameBuildId": build_id, "nativeEvidenceSha256": manifest["contentSha256"],
+        "targetConfiguration": {"plainCharMode": plain_char_mode,
+                                "plainCharSignedContract": plain_char_mode == "signed"},
         "sdkRootLabel": target, "sourceFileCount": len(file_hashes),
-        "sourceTreeSha256": _tree_fingerprint(file_hashes), "sourceFileHashes": file_hashes,
+        "sourceTreeSha256": source_tree_sha256, "sourceFileHashes": file_hashes,
         "declarations": declarations, "actions": actions,
+        "datatypeGroups": datatype_groups,
+        "forwardDeclarationEdits": forward_declaration_edits,
+        "nativeUseSiteEvidenceSha256": use_site_evidence.get("contentSha256") if use_site_evidence else None,
         "referenceEdits": ref_edits, "deferred": deferred,
     }
     from repair import build_patched_files

@@ -13,6 +13,8 @@ from source import scan_sdk
 
 FORMAT_NAME = "starrupture.native-enum-evidence"
 SCHEMA_VERSION = 1
+USE_SITE_FORMAT = "starrupture.native-enum-use-site-evidence"
+USE_SITE_SCHEMA_VERSION = 1
 
 
 def canonical_hash(value: Any) -> str:
@@ -206,3 +208,42 @@ def validate_native_manifest(manifest: dict[str, Any], target: str, build_id: st
     for enum in manifest.get("nativeEnums", []):
         if enum.get("complete") and enum.get("memberCountDeclared") != enum.get("memberCountExtracted"):
             raise ValueError(f"complete native enum has inconsistent member count: {enum.get('name')}")
+
+
+def validate_use_site_evidence(evidence: dict[str, Any], manifest: dict[str, Any],
+                               target: str, build_id: str, source_tree_sha256: str,
+                               source_file_count: int) -> None:
+    """Bind field evidence to matching native and exact generated source snapshots."""
+    if evidence.get("format") != USE_SITE_FORMAT or evidence.get("schemaVersion") != USE_SITE_SCHEMA_VERSION:
+        raise ValueError("unsupported native enum use-site evidence format or schema")
+    if evidence.get("target") != target or evidence.get("gameBuildId") != build_id:
+        raise ValueError("use-site evidence target/build does not match the requested SDK")
+    enum_provenance = manifest.get("provenance", {})
+    use_provenance = evidence.get("provenance", {})
+    expected_pdb = enum_provenance.get("pdbIdentity", {})
+    actual_pdb = use_provenance.get("pdbIdentity", {})
+    if (actual_pdb.get("guid", "").lower() != expected_pdb.get("guid", "").lower()
+            or int(actual_pdb.get("age", -1)) != int(expected_pdb.get("age", -2))):
+        raise ValueError("use-site evidence PDB GUID/age differs from native enum evidence")
+    for key in ("pdbSha256", "executableSha256"):
+        if use_provenance.get(key) != enum_provenance.get(key):
+            raise ValueError(f"use-site evidence {key} differs from native enum evidence")
+    source_provenance = evidence.get("sourceProvenance", {})
+    if (source_provenance.get("sourceTreeSha256") != source_tree_sha256
+            or int(source_provenance.get("sourceFileCount", -1)) != source_file_count):
+        raise ValueError("use-site evidence source provenance does not match the SDK source snapshot")
+    if source_provenance.get("qualificationMethod") != "requalified-source-anchors-against-retained-pdb-fields":
+        raise ValueError("use-site evidence source anchors were not requalified against retained PDB fields")
+    expected_hash = canonical_hash({key: value for key, value in evidence.items() if key != "contentSha256"})
+    if evidence.get("contentSha256") != expected_hash:
+        raise ValueError("use-site evidence content hash does not match")
+    for record in evidence.get("fieldUses", []):
+        required = ("target", "identity", "sourceFile", "line", "useSiteKind", "typeForm", "pdbAnchorMatch",
+                    "containerKind", "arrayDimension", "sourceTypeOrExpression",
+                    "containingType", "memberName", "storageOffsetHex",
+                    "pdbMatchedTypeForms", "pdbMatchedTypeSizesBytes",
+                    "propertyAnnotationSizeBytes", "pdbStorageSizeAgreement")
+        if any(key not in record for key in required):
+            raise ValueError("use-site evidence field record is missing a required field")
+        if record["target"] != target:
+            raise ValueError("use-site evidence contains a record for the wrong target")

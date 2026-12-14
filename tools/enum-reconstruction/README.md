@@ -25,14 +25,15 @@ The extractor validates the expected PDB GUID and age through `IDiaDataSource::l
 Supply the exact build identifier and corresponding generated SDK root. The SDK root scopes the manifest to native enum names that could match declarations in that tree, while retaining every matching PDB record so duplicate and conflicting definitions remain visible.
 
 ```powershell
+$gameRoot = $env:GAME_ROOT
 python src\enum_reconstruction.py extract `
   --target Client `
   --build-id '++Earth20+Kobalt-CL-131596' `
-  --executable 'C:\path\to\Client.exe' `
-  --pdb 'C:\path\to\Client.pdb' `
+  --executable "$gameRoot\Binaries\Win64\Client.exe" `
+  --pdb "$gameRoot\Binaries\Win64\Client.pdb" `
   --dia-extractor .\build\NativeEnumExtract.exe `
-  --dia-dll 'C:\path\to\DIA SDK\bin\amd64\msdia140.dll' `
-  --sdk-root 'C:\path\to\Client SDK' `
+  --dia-dll "$env:VSINSTALLDIR\DIA SDK\bin\amd64\msdia140.dll" `
+  --sdk-root "$gameRoot\Client\SDK" `
   --output .\Client-NativeEvidence.v1.json
 ```
 
@@ -48,10 +49,20 @@ python src\enum_reconstruction.py qualify `
   --build-id '++Earth20+Kobalt-CL-131596' `
   --sdk-root 'C:\path\to\Client SDK' `
   --native-manifest .\Client-NativeEvidence.v1.json `
+  --use-site-evidence .\Client-UseSiteEvidence.v1.json `
+  --plain-char-mode signed `
   --output .\Client-RepairPlan.v1.json
 ```
 
-The plan format is `starrupture.enum-reconstruction-plan` schema version 1. It records SHA-256 for every supported SDK source file and the full source-tree fingerprint before and after the proposed patch. It also binds to the native evidence hash. Matching uses complete native records plus names, values, type shape, and corroborating identity. Conflicting or incomplete records do not establish non-membership.
+The `--use-site-evidence` argument is optional. Without it, datatype corrections are limited to enums with no generated source uses other than their definition and editable forward declarations. Use-site sidecars are qualification inputs; the later `repair` command needs only the validated plan.
+
+The plan format is `starrupture.enum-reconstruction-plan` schema version 1. It records SHA-256 for every supported SDK source file and the full source-tree fingerprint before and after the proposed patch. It also binds to the native evidence hash and the selected plain-char target contract. Matching uses complete native records plus names, values, type shape, and corroborating identity. Conflicting or incomplete records do not establish non-membership.
+
+Plan schema version 1 has additive `datatypeGroups` and `forwardDeclarationEdits` fields. A datatype group binds one complete native enum definition to its generated declaration, verified source-use scan, any unique forward declarations, and the member corrections that depend on the native base type. Groups with no generated uses can be corrected when every member is resolved. A group with uses can be corrected only when every source token maps one-to-one to an exact Phase 4A PDB field anchor for a direct, non-container field whose PDB size and reflected property size equal the native enum size. The type form must not use `TEnumAsByte`. Any unmatched field, property wrapper, container, helper, value expression, or callable use defers the whole group. PDB field anchors qualify storage only; they do not prove native callable signatures.
+
+The optional use-site sidecar format is `starrupture.native-enum-use-site-evidence` schema version 1. It carries target/build, PDB GUID and age, executable and PDB hashes, exact generated source field locations and declaration text, native type-form matches, and storage sizes. Its source provenance must include the complete source-tree fingerprint and source-file count for the exact snapshot used to qualify the field anchors. The Phase 4A field ledger alone is not sufficient: anchors must be requalified against that snapshot and retained PDB field records. It must come from the same validated target/build as the enum manifest. The plan binds to its content hash. The matcher requires one-to-one agreement on source file, line, supported direct declaration, member, containing type, native field anchor, and source fingerprint; stale, duplicate, reused, missing, or incomplete anchors defer the group.
+
+Native enums whose declared underlying type is plain `char` require an explicit target compilation contract. Use `--plain-char-mode signed` only for a target compiled with signed plain `char` (MSVC's default when `/J` is not enabled); use `unsigned` when the target uses `/J`, and leave the default `unknown` when the target configuration is not established. The tool defers datatype groups and dependent numeric corrections that require a signed plain-char interpretation unless the plan records `signed`. The selected mode is included in the plan hash and must be repeated for report, apply, and verification. This option is an explicit build-configuration attestation, not a compiler probe.
 
 ## Report, apply, and verify
 
@@ -59,16 +70,16 @@ The plan format is `starrupture.enum-reconstruction-plan` schema version 1. It r
 
 ```powershell
 # Report only; no source files are written.
-python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json
+python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --plain-char-mode signed
 
 # Apply the validated plan.
-python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --apply
+python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --plain-char-mode signed --apply
 
 # Verify exact corrected source file hashes.
-python src\enum_reconstruction.py verify --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json
+python src\enum_reconstruction.py verify --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --plain-char-mode signed
 ```
 
-The source editor changes only qualified member spans, exact fully qualified reference tokens, and established `NumValues` annotations. It preserves UTF-8 BOMs and line endings, and it writes explicit values where removing an earlier implicit enumerator would otherwise change later values. It rejects ambiguous anchors and collisions. Unscoped token references that cannot be attributed safely are reported and deferred.
+The source editor changes only qualified member spans, qualified enum base-type spans, exact forward-declaration base-type spans, exact fully qualified reference tokens, and established `NumValues` annotations. It preserves UTF-8 BOMs and line endings, and it writes explicit values where removing an earlier implicit enumerator would otherwise change later values. It rejects ambiguous anchors and collisions. Unscoped token references that cannot be attributed safely are reported and deferred. Type changes do not use field-size annotations as a substitute for native PDB type evidence.
 
 ## Regression fixtures
 
@@ -78,7 +89,7 @@ Run the permanent standard-library test suite:
 python tests\test_enum_reconstruction.py
 ```
 
-`fixtures\NativeEnumFixture.cpp` covers scoped/unscoped, nested, duplicate-valued, sparse, signed/unsigned boundary, flags, and explicit sentinel declarations. Its DIA evidence fixture was extracted from the compiled test PDB. `fixtures\GeneratedEnumFixture.hpp` exercises generated-only entries, incorrect names and values, missing members, comments, strings, implicit values, and source formatting. `fixtures\EnumStorageLayoutFixture.cpp` statically demonstrates how widening an enum without changing its byte-backed property representation changes the containing structure layout.
+`fixtures\NativeEnumFixture.cpp` covers scoped/unscoped, nested, duplicate-valued, sparse, signed/unsigned boundary, flags, and explicit sentinel declarations. Its DIA evidence fixture was extracted from the compiled test PDB. `fixtures\GeneratedEnumFixture.hpp` exercises generated-only entries, incorrect names and values, missing members, comments, strings, implicit values, and source formatting. `fixtures\EnumStorageLayoutFixture.cpp` statically demonstrates how widening an enum without changing its byte-backed property representation changes the containing structure layout. It also checks the existing `T1ByteEnum` byte wrapper's size, alignment, standard-layout/trivial-copy properties, member offset, conversion behavior, and the MSVC x64 signed plain-`char` setting required by native `char` values.
 
 Compile only these standalone fixtures and the standalone DIA utility. Do not build the generated SDK, plugins, or ModLoader as part of this tool's workflow.
 
@@ -88,9 +99,9 @@ Compile only these standalone fixtures and the standalone DIA utility. Do not bu
 - Proven generated-only members are removed; explicitly native members remain.
 - Proven names and values are repaired only when source references and retained underlying types permit it.
 - Missing native members are restored only with complete membership, exact values, an unambiguous identifier, and retained-type representability.
-- Native underlying-type differences are reported, not changed. Numeric repairs that cannot fit the currently emitted type are deferred.
+- Native underlying-type differences are changed only for complete groups whose uses are either absent or fully qualified by direct same-size PDB field evidence. Numeric values in the group are corrected against the native type at the same time. Any unresolved member or additional use defers the entire group.
+- Container, wrapper-backed, helper, value-expression, reflected-parameter, and callable use groups remain deferred unless every use has a supported exact disposition. Equal outer `sizeof` or reflected parameter-buffer size alone is insufficient.
 - Unmatched, conflicting, ambiguous, incomplete, and reflection-only declarations remain untouched and are reported. An unmatched enum is not presumed Blueprint-defined.
 - The evidence manifest avoids reopening the PDB during qualification and repair. Extract a new manifest for each validated target/build pair.
 
 No build-specific manifest, full SDK copy, PDB, game executable, or plugin material belongs in this directory's contribution. CI or generation-workflow integration should be proposed separately after maintainer review; this tool does not alter existing workflows.
-

@@ -13,9 +13,10 @@ SOURCE = ROOT / "src"
 FIXTURES = ROOT / "fixtures"
 sys.path.insert(0, str(SOURCE))
 
-from native_manifest import canonical_hash, validate_native_manifest
-from qualification import qualify_sdk
-from repair import apply_plan
+from native_manifest import (USE_SITE_FORMAT, USE_SITE_SCHEMA_VERSION, canonical_hash,
+                             validate_native_manifest)
+from qualification import _class_scope_intervals, _tree_fingerprint, qualify_sdk
+from repair import apply_plan, current_file_hashes
 from source import parse_source
 
 
@@ -23,7 +24,9 @@ class EnumReconstructionTests(unittest.TestCase):
     """Exercise evidence checks, membership classification, and idempotent edits."""
 
     def setUp(self) -> None:
-        self._temporary = tempfile.TemporaryDirectory(dir=ROOT / "build", prefix="test-run-")
+        build_root = ROOT / "build"
+        build_root.mkdir(parents=True, exist_ok=True)
+        self._temporary = tempfile.TemporaryDirectory(dir=build_root, prefix="test-run-")
         self.root = Path(self._temporary.name) / "SDK"
         self.root.mkdir()
         (self.root / "GeneratedEnumFixture.hpp").write_bytes(
@@ -34,6 +37,24 @@ class EnumReconstructionTests(unittest.TestCase):
 
     def tearDown(self) -> None:
         self._temporary.cleanup()
+
+    def test_owner_scope_reconciles_final_inheritance_and_ignores_elaborated_types(self) -> None:
+        code = (
+            "class Forward;\n"
+            "class Forward* PointerMember;\n"
+            "void Use(TSubclassOf<class Forward> Value) { int local; }\n"
+            "struct alignas(16) StorageOwner final : BaseType\n"
+            "{\n"
+            "    EStorageType Value;\n"
+            "};\n"
+        )
+        scopes = _class_scope_intervals(code)
+        self.assertEqual([scope["name"] for scope in scopes], ["StorageOwner"])
+        value_offset = code.index("EStorageType Value")
+        self.assertEqual(
+            [scope["name"] for scope in scopes if scope["open"] < value_offset < scope["close"]],
+            ["StorageOwner"],
+        )
 
     def test_artificial_members_are_not_limited_to_sentinel_names_or_ranges(self) -> None:
         members = self._members_by_identity()
@@ -64,16 +85,16 @@ class EnumReconstructionTests(unittest.TestCase):
     def test_identifier_can_be_corrected_while_unrepresentable_value_is_deferred(self) -> None:
         row = next(item for item in self.plan["declarations"] if item["identity"] == "Fixture.PrefixAndNumeric")
         member = next(item for item in row["members"] if item["generatedName"] == "D")
-        self.assertEqual(member["classification"], "deferred-genuine-correction")
+        self.assertEqual(member["classification"], "genuine-identifier-mismatch")
         action = next(item for item in self.plan["actions"]
                       if item.get("declarationId") == row["declarationId"] and item.get("generatedName") == "D")
         self.assertTrue(action["correctName"])
-        self.assertFalse(action["correctValue"])
+        self.assertEqual(action["nativeValue"], "-129")
         apply_plan(self.root, self.plan, apply=True)
         text = (self.root / "GeneratedEnumFixture.hpp").read_text(encoding="utf-8")
         section = text.split("enum class EPrefixAndNumeric", 1)[1].split("};", 1)[0]
-        self.assertIn("Numeric_D = 127", section)
-        self.assertNotIn("Numeric_D = -129", section)
+        self.assertIn(": int16", section)
+        self.assertIn("Numeric_D = -129", section)
         after = qualify_sdk(self.root, "Client", "TestFixture", self.manifest)
         self.assertFalse(any(action.get("declarationId") == row["declarationId"] and action["kind"] == "remove-member"
                              for action in after["actions"]))
@@ -82,9 +103,12 @@ class EnumReconstructionTests(unittest.TestCase):
         kinds = [action["kind"] for action in self.plan["actions"]]
         self.assertIn("correct-member", kinds)
         self.assertIn("restore-member", kinds)
+        self.assertIn("correct-underlying", kinds)
         self.assertTrue(any(action.get("nativeName") == "PlainNext" for action in self.plan["actions"]))
-        self.assertTrue(any(row["kind"] == "underlying-datatype" for row in self.plan["deferred"]))
-        self.assertTrue(any(row.get("nativeName") == "SparseC" for row in self.plan["deferred"]))
+        sparse_group = next(group for group in self.plan["datatypeGroups"]
+                            if group["identity"] == "Fixture.Sparse")
+        self.assertEqual(sparse_group["status"], "applied")
+        self.assertTrue(any(action.get("nativeName") == "SparseC" for action in self.plan["actions"]))
 
     def test_ambiguous_duplicate_and_incomplete_evidence_stays_unresolved(self) -> None:
         declarations = {row["identity"]: row for row in self.plan["declarations"]}
@@ -148,9 +172,292 @@ class EnumReconstructionTests(unittest.TestCase):
         self.assertIn("EPrefixStyle::Prefix_A", text)
         self.assertIn('"EPrefixStyle::A"', text)
         sparse = text.split("enum class ESparse", 1)[1].split("};", 1)[0]
-        self.assertIn("std::uint8_t", sparse)
-        self.assertNotIn("SparseC = 4096", sparse)
+        self.assertIn(": uint32", sparse)
+        self.assertIn("SparseC = 4096", sparse)
         self.assertIn("// NumValues: 0x0003\n", text)
+
+    def test_datatype_group_defers_when_a_property_or_callable_type_use_remains(self) -> None:
+        source = self.root / "UsedWidened.hpp"
+        source.write_text(
+            "#include <cstdint>\n"
+            "// Enum Fixture.UsedWidened\n"
+            "enum class EUsedWidened : std::uint8_t { UsedZero = 0, UsedOne = 1, };\n"
+            "inline EUsedWidened ReadUsedWidened() { return EUsedWidened::UsedOne; }\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::UsedWidened", "int32", True, 4,
+                                            [("UsedZero", 0), ("UsedOne", 1)])
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.UsedWidened")
+        self.assertEqual(group["status"], "deferred")
+        self.assertTrue(group["sourceUses"])
+        self.assertFalse(any(action.get("datatypeGroupId") == group["groupId"]
+                             and action["kind"] == "correct-underlying" and not action.get("deferred")
+                             for action in plan["actions"]))
+
+    def test_exact_pdb_direct_field_evidence_allows_only_same_size_storage_group(self) -> None:
+        source = self.root / "QualifiedField.hpp"
+        source.write_text(
+            "// Enum Fixture.QualifiedField\n"
+            "enum class EQualifiedField : uint32 { QualifiedFieldZero = 0, QualifiedFieldOne = 1, };\n"
+            "struct FQualifiedFieldOwner {\n"
+            "\tEQualifiedField Value;\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::QualifiedField", "int32", True, 4,
+                                            [("QualifiedFieldZero", 0), ("QualifiedFieldOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.QualifiedField", "QualifiedField.hpp", 4, 4)
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.QualifiedField")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(group["useDisposition"], "pdb-qualified-direct-fields")
+        self.assertEqual(group["qualifiedFieldUseCount"], 1)
+
+    def test_pdb_field_evidence_with_wrapper_or_size_mismatch_defers_group(self) -> None:
+        source = self.root / "UnqualifiedField.hpp"
+        source.write_text(
+            "// Enum Fixture.UnqualifiedField\n"
+            "enum class EUnqualifiedField : uint8 { UnqualifiedFieldZero = 0, UnqualifiedFieldOne = 1, };\n"
+            "struct FUnqualifiedFieldOwner {\n"
+            "\tEUnqualifiedField Value;\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::UnqualifiedField", "int32", True, 4,
+                                            [("UnqualifiedFieldZero", 0), ("UnqualifiedFieldOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.UnqualifiedField", "UnqualifiedField.hpp", 4, 1)
+        evidence["fieldUses"][0]["pdbMatchedTypeForms"] = "TEnumAsByte<EUnqualifiedField>"
+        evidence.pop("contentSha256")
+        evidence["contentSha256"] = canonical_hash(evidence)
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.UnqualifiedField")
+        self.assertEqual(group["status"], "deferred")
+
+    def test_direct_field_anchor_cannot_qualify_a_changed_container_declaration(self) -> None:
+        source = self.root / "ContainerField.hpp"
+        source.write_text(
+            "// Enum Fixture.ContainerField\n"
+            "enum class EContainerField : uint8 { ContainerFieldZero = 0, ContainerFieldOne = 1, };\n"
+            "struct FContainerFieldOwner {\n"
+            "\tTArray<EContainerField> Values;\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::ContainerField", "int32", True, 4,
+                                            [("ContainerFieldZero", 0), ("ContainerFieldOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.ContainerField", "ContainerField.hpp", 4, 4)
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.ContainerField")
+        self.assertEqual(group["status"], "deferred")
+        self.assertEqual(group["qualifiedFieldUseCount"], 0)
+
+    def test_direct_field_anchor_rejects_semantic_mutation_that_retains_its_substring(self) -> None:
+        source = self.root / "StaticField.hpp"
+        source.write_text(
+            "// Enum Fixture.StaticField\n"
+            "enum class EStaticField : uint32 { StaticFieldZero = 0, StaticFieldOne = 1, };\n"
+            "struct FStaticFieldOwner {\n"
+            "\tstatic EStaticField Value;\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::StaticField", "int32", True, 4,
+                                            [("StaticFieldZero", 0), ("StaticFieldOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.StaticField", "StaticField.hpp", 4, 4)
+        self.assertIn("EStaticField Value;", source.read_text(encoding="utf-8"))
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.StaticField")
+        self.assertEqual(group["status"], "deferred")
+
+    def test_duplicate_or_missing_field_anchor_is_not_reused(self) -> None:
+        source = self.root / "TwoFields.hpp"
+        source.write_text(
+            "// Enum Fixture.TwoFields\n"
+            "enum class ETwoFields : uint32 { TwoFieldsZero = 0, TwoFieldsOne = 1, };\n"
+            "struct FTwoFieldsFirst {\n"
+            "\tETwoFields First;\n"
+            "};\n"
+            "struct FTwoFieldsSecond {\n"
+            "\tETwoFields Second;\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::TwoFields", "int32", True, 4,
+                                            [("TwoFieldsZero", 0), ("TwoFieldsOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.TwoFields", "TwoFields.hpp", 4, 4)
+        first = dict(evidence["fieldUses"][0])
+        first["containingType"] = "FTwoFieldsFirst"
+        first["memberName"] = "First"
+        evidence["fieldUses"] = [first, dict(first)]
+        evidence.pop("contentSha256")
+        evidence["contentSha256"] = canonical_hash(evidence)
+        duplicate_plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        duplicate_group = next(g for g in duplicate_plan["datatypeGroups"] if g["identity"] == "Fixture.TwoFields")
+        self.assertEqual(duplicate_group["status"], "deferred")
+
+        evidence["fieldUses"] = [first]
+        evidence.pop("contentSha256")
+        evidence["contentSha256"] = canonical_hash(evidence)
+        missing_plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        missing_group = next(g for g in missing_plan["datatypeGroups"] if g["identity"] == "Fixture.TwoFields")
+        self.assertEqual(missing_group["status"], "deferred")
+
+    def test_stale_use_site_source_fingerprint_is_rejected(self) -> None:
+        source = self.root / "StaleField.hpp"
+        source.write_text(
+            "// Enum Fixture.StaleField\n"
+            "enum class EStaleField : uint32 { StaleFieldZero = 0, StaleFieldOne = 1, };\n"
+            "struct FStaleFieldOwner {\n"
+            "\tEStaleField Value;\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::StaleField", "int32", True, 4,
+                                            [("StaleFieldZero", 0), ("StaleFieldOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.StaleField", "StaleField.hpp", 4, 4)
+        source.write_text(source.read_text(encoding="utf-8") + "// edited after anchor requalification\n",
+                          encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "source provenance"):
+            qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+
+    def _direct_field_evidence(self, manifest: dict[str, object], identity: str, source_file: str,
+                               line: int, storage_size: int) -> dict[str, object]:
+        provenance = manifest["provenance"]
+        if "pdbIdentity" not in provenance:
+            provenance.update({"pdbIdentity": {"guid": "fixture-guid", "age": 1},
+                               "pdbSha256": "fixture-pdb", "executableSha256": "fixture-exe"})
+            manifest.pop("contentSha256")
+            manifest["contentSha256"] = canonical_hash(manifest)
+        evidence = {
+            "format": USE_SITE_FORMAT,
+            "schemaVersion": USE_SITE_SCHEMA_VERSION,
+            "target": "Client",
+            "gameBuildId": "TestFixture",
+            "provenance": {key: provenance[key] for key in ("pdbIdentity", "pdbSha256", "executableSha256")},
+            "sourceProvenance": {
+                "sourceTreeSha256": _tree_fingerprint(current_file_hashes(self.root)),
+                "sourceFileCount": len(current_file_hashes(self.root)),
+                "qualificationMethod": "requalified-source-anchors-against-retained-pdb-fields",
+            },
+            "fieldUses": [{
+                "target": "Client", "identity": identity, "sourceFile": source_file, "line": str(line),
+                "useSiteKind": "aggregate_storage_field", "typeForm": "direct",
+                "pdbAnchorMatch": "exact", "containerKind": "none",
+                "containingType": "F" + identity.split(".")[-1].removeprefix("E") + "Owner",
+                "memberName": "Value", "storageOffsetHex": "0x0",
+                "arrayDimension": "", "sourceTypeOrExpression": "E" + identity.split(".")[-1] + " Value;",
+                "pdbMatchedTypeForms": "E" + identity.split(".")[-1],
+                "pdbMatchedTypeSizesBytes": str(storage_size),
+                "propertyAnnotationSizeBytes": str(storage_size), "pdbStorageSizeAgreement": "yes",
+            }],
+        }
+        evidence["contentSha256"] = canonical_hash(evidence)
+        return evidence
+
+    def test_forward_declaration_is_repaired_with_its_enum_definition(self) -> None:
+        source = self.root / "Forwarded.hpp"
+        source.write_text(
+            "#include <cstdint>\n"
+            "enum class EForwarded : std::uint8_t;\n"
+            "// Enum Fixture.Forwarded\n"
+            "enum class EForwarded : std::uint8_t { ForwardedZero = 0, ForwardedOne = 1, };\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::Forwarded", "int32", True, 4,
+                                            [("ForwardedZero", 0), ("ForwardedOne", 1)])
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.Forwarded")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(group["forwardDeclarationCount"], 1)
+        apply_plan(self.root, plan, apply=True)
+        text = source.read_text(encoding="utf-8")
+        self.assertIn("enum class EForwarded : int32;", text)
+        self.assertIn("enum class EForwarded : int32 {", text)
+
+    def test_native_signed_char_value_is_restored_with_its_base_type(self) -> None:
+        source = self.root / "NativeChar.hpp"
+        source.write_text(
+            "// Enum Fixture.NativeChar\n"
+            "enum class ENativeChar : uint8 { NativeCharValid = 0, NativeCharOther = 1, NativeCharInvalid = 18446744073709551615ull, };\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::NativeChar", "char", True, 1,
+                                            [("NativeCharValid", 0), ("NativeCharOther", 1),
+                                             ("NativeCharInvalid", -1)])
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, plain_char_mode="signed")
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.NativeChar")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(plan["targetConfiguration"], {"plainCharMode": "signed", "plainCharSignedContract": True})
+        with self.assertRaisesRegex(ValueError, "plain-char configuration"):
+            apply_plan(self.root, plan, apply=True)
+        apply_plan(self.root, plan, apply=True, plain_char_mode="signed")
+        text = source.read_text(encoding="utf-8")
+        self.assertIn("ENativeChar : char", text)
+        self.assertIn("NativeCharInvalid = -1", text)
+
+    def test_absent_or_unsigned_plain_char_contract_defers_native_char_group(self) -> None:
+        source = self.root / "NativeCharDeferred.hpp"
+        source.write_text(
+            "// Enum Fixture.NativeChar\n"
+            "enum class ENativeChar : uint8 { NativeCharValid = 0, NativeCharOther = 1, NativeCharInvalid = 18446744073709551615ull, };\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::NativeChar", "char", True, 1,
+                                            [("NativeCharValid", 0), ("NativeCharOther", 1),
+                                             ("NativeCharInvalid", -1)])
+        for mode in ("unknown", "unsigned"):
+            with self.subTest(mode=mode):
+                plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, plain_char_mode=mode)
+                group = next(item for item in plan["datatypeGroups"]
+                             if item["identity"] == "Fixture.NativeChar")
+                self.assertEqual(group["status"], "deferred")
+                self.assertTrue(any("signed-char target contract" in blocker for blocker in group["blockers"]))
+                self.assertFalse(any(action.get("datatypeGroupId") == group["groupId"]
+                                     and action["kind"] == "correct-underlying"
+                                     and not action.get("deferred") for action in plan["actions"]))
+                self.assertTrue(any(item["kind"] == "numeric-correction"
+                                    and item["declarationId"] == group["declarationId"]
+                                    for item in plan["deferred"]))
+
+    def test_incomplete_datatype_group_is_rejected_before_source_changes(self) -> None:
+        plan = copy.deepcopy(self.plan)
+        group = next(item for item in plan["datatypeGroups"]
+                     if item["identity"] == "Fixture.PrefixAndNumeric")
+        plan["actions"] = [action for action in plan["actions"]
+                           if not (action["kind"] == "correct-underlying"
+                                   and action.get("datatypeGroupId") == group["groupId"])]
+        plan.pop("contentSha256")
+        plan["contentSha256"] = canonical_hash(plan)
+        before = (self.root / "GeneratedEnumFixture.hpp").read_bytes()
+        with self.assertRaisesRegex(ValueError, "incomplete datatype correction group"):
+            apply_plan(self.root, plan, apply=True)
+        self.assertEqual((self.root / "GeneratedEnumFixture.hpp").read_bytes(), before)
+
+    def _manifest_with_enum(self, name: str, type_name: str, signed: bool, size: int,
+                            members: list[tuple[str, int]]) -> dict[str, object]:
+        """Append one complete, target-bound enum record for a source-use fixture."""
+        manifest = copy.deepcopy(self.manifest)
+        record = copy.deepcopy(next(item for item in manifest["nativeEnums"]
+                                    if item["name"] == "Fixture::Plain"))
+        record["name"] = name
+        record["uniqueName"] = f".?AW4{name.split('::')[-1]}@Fixture@@"
+        record["recordTypeIndex"] = "0x7f01"
+        record["recordTypeIndices"] = ["0x7f01"]
+        record["underlying"] = {"type": type_name, "size": size, "signed": signed, "typeIndex": "0x74"}
+        record["members"] = [{"attributes": 3, "name": member_name, "numericLeaf": "small", "value": str(value)}
+                              for member_name, value in members]
+        record["memberCountDeclared"] = len(members)
+        record["memberCountExtracted"] = len(members)
+        record["complete"] = True
+        record["forwardReference"] = False
+        manifest["nativeEnums"].append(record)
+        for count_name in ("enumRecordCount", "uniqueEnumRecordCount", "completeRecordCount"):
+            if count_name in manifest["provenance"]:
+                manifest["provenance"][count_name] += 1
+        manifest.pop("contentSha256")
+        manifest["contentSha256"] = canonical_hash(manifest)
+        return manifest
 
     def test_stale_source_and_wrong_target_are_rejected(self) -> None:
         path = self.root / "GeneratedEnumFixture.hpp"

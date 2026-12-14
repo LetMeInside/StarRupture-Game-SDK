@@ -43,6 +43,9 @@ def _plan_summary(plan: dict[str, Any]) -> dict[str, Any]:
     for item in plan.get("deferred", []):
         key = item["kind"]
         deferred[key] = deferred.get(key, 0) + 1
+    datatype_group_status = {"applied": 0, "deferred": 0}
+    for group in plan.get("datatypeGroups", []):
+        datatype_group_status[group["status"]] = datatype_group_status.get(group["status"], 0) + 1
     return {"target": plan["target"], "gameBuildId": plan["gameBuildId"],
             "sourceFiles": plan["sourceFileCount"], "enumDeclarations": len(declarations),
             "generatedEnumerators": enumerators, "matchStatus": {
@@ -50,6 +53,7 @@ def _plan_summary(plan: dict[str, Any]) -> dict[str, Any]:
                 "ambiguous": sum(row["matchStatus"] == "ambiguous" for row in declarations),
                 "unmatched": sum(row["matchStatus"] == "unmatched" for row in declarations)},
             "memberClassifications": classes, "proposedActions": actions,
+            "datatypeGroups": datatype_group_status,
             "deferred": deferred, "sourceTreeSha256": plan["sourceTreeSha256"],
             "sourceTreeSha256After": plan.get("sourceTreeSha256After")}
 
@@ -68,7 +72,9 @@ def _extract(args: argparse.Namespace) -> dict[str, Any]:
 def _qualify(args: argparse.Namespace) -> dict[str, Any]:
     """Build a report-only, source-snapshot-bound correction plan."""
     manifest = _read_json(args.native_manifest)
-    plan = qualify_sdk(args.sdk_root, args.target, args.build_id, manifest)
+    use_site_evidence = _read_json(args.use_site_evidence) if args.use_site_evidence else None
+    plan = qualify_sdk(args.sdk_root, args.target, args.build_id, manifest, use_site_evidence,
+                       args.plain_char_mode)
     _write_json(args.output, plan)
     summary = _plan_summary(plan)
     summary.update({"status": "plan-created", "output": str(args.output),
@@ -83,7 +89,10 @@ def _repair(args: argparse.Namespace) -> dict[str, Any]:
         raise ValueError(f"evidence target is {plan.get('target')!r}; requested {args.target!r}")
     if plan.get("gameBuildId") != args.build_id:
         raise ValueError("evidence game build does not match the requested SDK build")
-    result = apply_plan(args.sdk_root, plan, args.apply)
+    expected_char_mode = plan.get("targetConfiguration", {}).get("plainCharMode", "unknown")
+    if args.plain_char_mode != expected_char_mode:
+        raise ValueError("repair plain-char configuration does not match the qualified plan")
+    result = apply_plan(args.sdk_root, plan, args.apply, args.plain_char_mode)
     return {**_plan_summary(plan), **result, "evidence": str(args.evidence)}
 
 
@@ -92,6 +101,9 @@ def _verify(args: argparse.Namespace) -> dict[str, Any]:
     plan = _read_json(args.evidence)
     if plan.get("target") != args.target or plan.get("gameBuildId") != args.build_id:
         raise ValueError("evidence target/build does not match verification request")
+    expected_char_mode = plan.get("targetConfiguration", {}).get("plainCharMode", "unknown")
+    if args.plain_char_mode != expected_char_mode:
+        raise ValueError("verification plain-char configuration does not match the qualified plan")
     if plan.get("format") != PLAN_FORMAT or plan.get("schemaVersion") != PLAN_VERSION:
         raise ValueError("unsupported repair plan format or schema")
     expected_hash = __import__("hashlib").sha256(json.dumps(
@@ -129,18 +141,26 @@ def create_parser() -> argparse.ArgumentParser:
     _add_target_args(qualify)
     qualify.add_argument("--sdk-root", type=Path, required=True)
     qualify.add_argument("--native-manifest", type=Path, required=True)
+    qualify.add_argument("--use-site-evidence", type=Path,
+                         help="optional PDB-qualified field-use evidence from the matching build")
+    qualify.add_argument("--plain-char-mode", choices=("unknown", "signed", "unsigned"), default="unknown",
+                         help="explicit target compilation contract; select signed only when plain char is signed")
     qualify.add_argument("--output", type=Path, required=True)
     qualify.set_defaults(handler=_qualify)
     repair = subparsers.add_parser("repair", help="report or apply a previously qualified plan")
     _add_target_args(repair)
     repair.add_argument("--sdk-root", type=Path, required=True)
     repair.add_argument("--evidence", type=Path, required=True)
+    repair.add_argument("--plain-char-mode", choices=("unknown", "signed", "unsigned"), default="unknown",
+                        help="must match the target configuration recorded by qualification")
     repair.add_argument("--apply", action="store_true", help="apply after whole-tree validation; default is report-only")
     repair.set_defaults(handler=_repair)
     verify = subparsers.add_parser("verify", help="verify the SDK tree against a corrected qualified plan")
     _add_target_args(verify)
     verify.add_argument("--sdk-root", type=Path, required=True)
     verify.add_argument("--evidence", type=Path, required=True)
+    verify.add_argument("--plain-char-mode", choices=("unknown", "signed", "unsigned"), default="unknown",
+                        help="must match the target configuration recorded by qualification")
     verify.set_defaults(handler=_verify)
     return parser
 

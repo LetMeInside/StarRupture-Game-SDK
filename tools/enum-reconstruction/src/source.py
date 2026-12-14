@@ -9,7 +9,7 @@ from pathlib import Path
 
 SOURCE_EXTENSIONS = {".hpp", ".h", ".cpp", ".inl", ".cc", ".cxx"}
 ENUM_PATTERN = re.compile(
-    r"\benum\s+(?:(class|struct)\s+)?([A-Za-z_]\w*)\s*(?::\s*([^{}]+?))?\s*\{",
+    r"\benum\s+(?:(class|struct)\s+)?([A-Za-z_]\w*)\s*(?::\s*([^{};]+?))?\s*\{",
     re.DOTALL,
 )
 MEMBER_PATTERN = re.compile(r"^\s*([A-Za-z_]\w*)\s*(?:=\s*(.*?))?\s*$", re.DOTALL)
@@ -55,6 +55,8 @@ class EnumDeclaration:
     name: str
     identity: str
     underlying: str
+    underlying_span: tuple[int, int]
+    name_span: tuple[int, int]
     scope: str
     start: int
     body_open: int
@@ -209,9 +211,16 @@ def parse_source(path: Path, root: Path) -> tuple[str, str, list[EnumDeclaration
         members = _parse_members(text, code, segments)
         identity, annotation_span, annotation_value = _annotations(text, match.start())
         underlying = normalize_type(match.group(3))
+        underlying_raw = match.group(3) or "int32"
+        underlying_start = match.start(3) if match.group(3) else match.end(2)
+        while underlying_start < len(text) and text[underlying_start].isspace():
+            underlying_start += 1
+        underlying_end = underlying_start + len(underlying_raw.strip())
         if not identity: identity = match.group(2)
         declarations.append(EnumDeclaration(
             path.relative_to(root).as_posix(), match.group(2), identity, underlying,
+            (underlying_start, underlying_end),
+            (match.start(2), match.end(2)),
             "scoped" if match.group(1) else "unscoped", match.start(), opening, closing,
             members, tuple(segments), tuple(commas), annotation_span, annotation_value,
             hashlib.sha256(raw).hexdigest(),

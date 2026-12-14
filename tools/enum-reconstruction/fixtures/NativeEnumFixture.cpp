@@ -54,10 +54,3 @@ int main() {
 	    + w + x + y + static_cast<int>(l) + static_cast<int>(m) + static_cast<int>(n) + static_cast<int>(o)
 	    + static_cast<int>(q) + r + t + u);
 }
-
-
-
-
-
-
-

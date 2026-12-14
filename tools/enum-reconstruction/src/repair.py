@@ -8,7 +8,7 @@ import tempfile
 from pathlib import Path
 from typing import Any
 
-from source import EnumDeclaration, mask_non_code, scan_sdk
+from source import EnumDeclaration, mask_non_code, normalize_type, scan_sdk
 
 
 def _declaration_id(declaration: EnumDeclaration) -> str:
@@ -84,6 +84,20 @@ def _declaration_edits(text: str, declaration: EnumDeclaration,
     relevant = [action for action in relevant if action.get("actionId") not in deferred_ids]
     removed = {action["generatedName"] for action in relevant if action["kind"] == "remove-member"}
     changes: list[tuple[int, int, str]] = list((start, end, "") for start, end in _member_ranges(declaration, removed))
+    underlying_corrections = [action for action in relevant if action["kind"] == "correct-underlying"]
+    if underlying_corrections:
+        if len(underlying_corrections) != 1:
+            raise ValueError(f"multiple underlying datatype actions for {declaration.name}")
+        action = underlying_corrections[0]
+        start, end = declaration.underlying_span
+        if action["generatedType"] != declaration.underlying:
+            raise ValueError(f"stale generated enum datatype in {declaration.path}::{declaration.name}")
+        if start == end:
+            changes.append((declaration.name_span[1], declaration.name_span[1], f": {action['nativeType']}"))
+        else:
+            if normalize_type(text[start:end]) != action["generatedType"]:
+                raise ValueError(f"stale enum datatype source span in {declaration.path}::{declaration.name}")
+            changes.append((start, end, action["nativeType"]))
     corrections = {action["generatedName"]: action for action in relevant if action["kind"] == "correct-member"}
     insertions = [action for action in relevant if action["kind"] == "restore-member"]
     removed_before = min((member.segment_index for member in declaration.members if member.name in removed), default=10**9)
@@ -151,6 +165,9 @@ def build_patched_files(root: Path, plan: dict[str, Any]) -> dict[str, bytes]:
     reference_edits: dict[str, list[dict[str, Any]]] = {}
     for edit in plan.get("referenceEdits", []):
         reference_edits.setdefault(edit["relativePath"], []).append(edit)
+    forward_edits: dict[str, list[dict[str, Any]]] = {}
+    for edit in plan.get("forwardDeclarationEdits", []):
+        forward_edits.setdefault(edit["relativePath"], []).append(edit)
     for path, text, encoding, declarations in parsed:
         relative = path.relative_to(root).as_posix()
         original_text = text
@@ -167,6 +184,10 @@ def build_patched_files(root: Path, plan: dict[str, Any]) -> dict[str, bytes]:
         for edit in reference_edits.get(relative, []):
             if original_text[edit["start"]:edit["end"]] != edit["old"]:
                 raise ValueError(f"stale identifier reference span in {relative}")
+            changes.append((edit["start"], edit["end"], edit["new"]))
+        for edit in forward_edits.get(relative, []):
+            if original_text[edit["start"]:edit["end"]] != edit["old"]:
+                raise ValueError(f"stale forward declaration span in {relative}")
             changes.append((edit["start"], edit["end"], edit["new"]))
         ordered = sorted(changes, key=lambda item: (item[0], item[1]), reverse=True)
         previous_start = len(original_text) + 1
@@ -206,8 +227,12 @@ def current_file_hashes(root: Path) -> dict[str, str]:
     return result
 
 
-def apply_plan(root: Path, plan: dict[str, Any], apply: bool) -> dict[str, Any]:
+def apply_plan(root: Path, plan: dict[str, Any], apply: bool,
+               plain_char_mode: str = "unknown") -> dict[str, Any]:
     """Validate the whole tree and atomically stage all file replacements."""
+    expected_char_mode = plan.get("targetConfiguration", {}).get("plainCharMode", "unknown")
+    if plain_char_mode != expected_char_mode:
+        raise ValueError("repair plain-char configuration does not match the qualified plan")
     if plan.get("format") != "starrupture.enum-reconstruction-plan" or plan.get("schemaVersion") != 1:
         raise ValueError("unsupported repair plan format or schema")
     expected_hash = hashlib.sha256(__import__("json").dumps(
@@ -215,6 +240,20 @@ def apply_plan(root: Path, plan: dict[str, Any], apply: bool) -> dict[str, Any]:
         sort_keys=True, separators=(",", ":"), ensure_ascii=False).encode("utf-8")).hexdigest()
     if plan.get("contentSha256") != expected_hash:
         raise ValueError("repair plan content hash does not match")
+    groups = {group["groupId"]: group for group in plan.get("datatypeGroups", [])}
+    actions_by_group: dict[str, list[dict[str, Any]]] = {}
+    for action in plan.get("actions", []):
+        if action.get("kind") == "correct-underlying" and not action.get("deferred"):
+            group_id = action.get("datatypeGroupId")
+            actions_by_group.setdefault(group_id, []).append(action)
+    for group_id, group in groups.items():
+        group_actions = actions_by_group.get(group_id, [])
+        if group["status"] == "applied" and len(group_actions) != 1:
+            raise ValueError(f"incomplete datatype correction group {group_id}")
+        if group["status"] != "applied" and group_actions:
+            raise ValueError(f"deferred datatype group has an active correction {group_id}")
+    if any(group_id not in groups for group_id in actions_by_group):
+        raise ValueError("datatype correction action has no validated correction group")
     actual = current_file_hashes(root)
     before = plan.get("sourceFileHashes", {})
     after = plan.get("sourceFileHashesAfter", {})
