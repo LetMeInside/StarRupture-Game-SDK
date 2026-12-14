@@ -33,10 +33,10 @@ def pe_identity(path: Path) -> dict:
         if kind == 2 and data[raw:raw+4] == b"RSDS" and size >= 24:
             guid = uuid.UUID(bytes_le=data[raw+4:raw+20])
             age = struct.unpack_from("<I", data, raw+20)[0]
-            pdb_path = data[raw+24:raw+size].split(b"\0",1)[0].decode("utf-8", "replace")
-            result.append({"guid":str(guid),"age":age,"pdbPath":pdb_path})
+            # The embedded path can disclose a developer account or local install.
+            result.append({"guid":str(guid),"age":age})
     if not result: raise ValueError(f"no RSDS CodeView record: {path}")
-    return {"path":str(path),"length":len(data),"sha256":hashlib.sha256(data).hexdigest(),"machine":f"0x{machine:04x}","peTimestamp":f"0x{stamp:08x}","codeview":result}
+    return {"length":len(data),"sha256":hashlib.sha256(data).hexdigest(),"machine":f"0x{machine:04x}","peTimestamp":f"0x{stamp:08x}","codeview":result}
 
 def sha256(path: Path) -> str:
     digest=hashlib.sha256()
@@ -48,5 +48,5 @@ if __name__ == "__main__":
     if len(sys.argv) not in (2,3): raise SystemExit("usage: pe_pdb_identity.py executable [pdb]")
     exe=Path(sys.argv[1]); data=pe_identity(exe)
     if len(sys.argv)==3:
-        pdb=Path(sys.argv[2]); data["pdb"]={"path":str(pdb),"length":pdb.stat().st_size,"sha256":sha256(pdb)}
+        pdb=Path(sys.argv[2]); data["pdb"]={"name":pdb.name,"length":pdb.stat().st_size,"sha256":sha256(pdb)}
     print(json.dumps(data,indent=2))

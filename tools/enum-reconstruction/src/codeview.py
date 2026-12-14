@@ -38,6 +38,9 @@ class MsfPdb:
         return self.f.read(self.block_size)
     def stream(self,index):
         return b''.join(self.block(b) for b in self.stream_blocks[index])[:self.sizes[index]]
+    def close(self):
+        """Close the backing PDB file after its streams have been read."""
+        self.f.close()
     def record(self,index):
         if index < self.first or index >= self.last: return b''
         pos=self.offsets[index-self.first]

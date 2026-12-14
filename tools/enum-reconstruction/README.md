@@ -4,6 +4,44 @@ This standalone tool compares generated Client or Server SDK enums with complete
 
 The tool is Python standard-library only for manifest qualification, scanning, reporting, repair, and verification. Native extraction uses the Windows x64 Visual Studio C++ toolchain and the installed DIA SDK. No DIA registration is required.
 
+## Repeatable native evidence and plan production
+
+`produce` is the one-command workflow for a new build. It scans the selected SDK, validates the executable/PDB pair, extracts native enum records with CodeView, uses registration-free DIA to collect native field type records, reconciles supported field anchors to the exact SDK source snapshot, and creates a report-only repair plan. It does not modify the SDK. No historical CSV inventory, use-site sidecar, or extracted field record is an input.
+
+Prerequisites are Windows, Python 3.10 or later, Visual Studio with the C++ x64 tools and DIA SDK components, and `vswhere.exe` (installed with Visual Studio). The command discovers the latest matching Visual Studio installation and builds `NativeFieldUseSiteExtract.cpp` into `.native-tools` under the requested evidence output directory. `--vswhere` and `--dia-dll` can select a nonstandard installation. The evidence output directory must be outside both the SDK tree and contribution repository.
+
+Set runtime paths for the matching target artifacts and a separate output directory. These example variables are intentionally generic:
+
+```powershell
+$sdkRoot = $env:CLIENT_SDK_ROOT
+$executable = $env:CLIENT_EXECUTABLE
+$pdb = $env:CLIENT_PDB
+$evidenceDir = $env:ENUM_EVIDENCE_DIR
+$buildId = $env:GAME_BUILD_ID
+
+python src\enum_reconstruction.py produce `
+  --target Client `
+  --build-id $buildId `
+  --sdk-root $sdkRoot `
+  --executable $executable `
+  --pdb $pdb `
+  --output-dir $evidenceDir `
+  --plain-char-mode signed
+```
+
+Run the same command with `--target Server` and that target's SDK, executable, PDB, and output directory. `produce` writes the versioned native manifest, source-bound use-site sidecar, raw native field TSV, and repair plan. Their filenames are `<Target>-NativeEvidence.v1.json`, `<Target>-UseSiteEvidence.v1.json`, `<Target>-NativeFieldUseSites.tsv`, and `<Target>-RepairPlan.v1.json`. The manifest and sidecar preserve target/build, executable and PDB SHA-256, PDB GUID/age, and complete SDK source fingerprint; they omit absolute input paths and embedded CodeView paths. Re-running production replaces artifacts only in the selected evidence directory.
+
+Then report, apply, and verify separately:
+
+```powershell
+$plan = Join-Path $evidenceDir 'Client-RepairPlan.v1.json'
+python src\enum_reconstruction.py repair --target Client --build-id $buildId --sdk-root $sdkRoot --evidence $plan --plain-char-mode signed
+python src\enum_reconstruction.py repair --target Client --build-id $buildId --sdk-root $sdkRoot --evidence $plan --plain-char-mode signed --apply
+python src\enum_reconstruction.py verify --target Client --build-id $buildId --sdk-root $sdkRoot --evidence $plan --plain-char-mode signed
+```
+
+Report is the default. `produce`, report-only repair, and verify do not write SDK files. Apply validates the complete plan and source snapshot before writing. A repeated apply reports `already-applied` and changes no files. Wrong PE/PDB identity, DIA validation failure, missing toolchain components, malformed or incomplete field output, and stale source evidence stop with an actionable error or defer affected datatype groups; none are silently accepted.
+
 ## Build the DIA extractor
 
 Run from this directory in PowerShell. `vswhere` locates Visual Studio; the `amd64` DIA library is linked and loaded by absolute path at runtime.

@@ -3,13 +3,19 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
+import subprocess
 import sys
+import tempfile
 from pathlib import Path
 from typing import Any
 
-from native_manifest import build_native_manifest, validate_native_manifest
+from native_manifest import (_generated_type_candidates, build_native_manifest,
+                             validate_native_manifest)
+from pe_identity import sha256
 from qualification import PLAN_FORMAT, PLAN_VERSION, qualify_sdk
 from repair import apply_plan, current_file_hashes
+from use_site_evidence import build_use_site_evidence, generated_field_owner_members
 
 
 def _read_json(path: Path) -> dict[str, Any]:
@@ -68,6 +74,115 @@ def _extract(args: argparse.Namespace) -> dict[str, Any]:
             "nativeEnumRecords": len(manifest["nativeEnums"]),
             "completeNativeEnumRecords": manifest["provenance"]["completeRecordCount"],
             "contentSha256": manifest["contentSha256"], "output": str(args.output)}
+
+
+def _native_toolchain(args: argparse.Namespace, output_dir: Path) -> tuple[Path, Path]:
+    """Find the installed Visual Studio DIA SDK and build the field extractor outside the SDK tree."""
+    if os.name != "nt":
+        raise ValueError("native evidence production requires Windows, Visual Studio C++, and the DIA SDK")
+    program_files = os.environ.get("ProgramFiles(x86)") or os.environ.get("ProgramFiles")
+    vswhere = args.vswhere or (Path(program_files) / "Microsoft Visual Studio" / "Installer" / "vswhere.exe"
+                               if program_files else None)
+    if vswhere is None or not vswhere.is_file():
+        raise ValueError("vswhere.exe was not found; install/enable the Visual Studio C++ x64 toolchain prerequisite")
+    query = subprocess.run(
+        [str(vswhere), "-latest", "-products", "*", "-requires",
+         "Microsoft.VisualStudio.Component.VC.Tools.x86.x64", "-property", "installationPath"],
+        capture_output=True, text=True, encoding="utf-8", errors="replace", check=False,
+    )
+    installation = Path(query.stdout.strip()) if query.returncode == 0 and query.stdout.strip() else None
+    if installation is None or not installation.is_dir():
+        raise ValueError("vswhere found no Visual Studio installation with the C++ x64 tools component")
+    vcvars = installation / "VC" / "Auxiliary" / "Build" / "vcvars64.bat"
+    dia_root = installation / "DIA SDK"
+    include = dia_root / "include"
+    library = dia_root / "lib" / "amd64"
+    dia_dll = args.dia_dll or (dia_root / "bin" / "amd64" / "msdia140.dll")
+    for required, description in ((vcvars, "vcvars64.bat"), (include / "diacreate.h", "DIA SDK headers"),
+                                  (library / "diaguids.lib", "amd64 DIA SDK library"),
+                                  (dia_dll, "amd64 msdia140.dll")):
+        if not required.is_file():
+            raise ValueError(f"required {description} is unavailable; verify the Visual Studio DIA SDK component")
+    source = Path(__file__).resolve().with_name("NativeFieldUseSiteExtract.cpp")
+    if not source.is_file():
+        raise ValueError("integrated NativeFieldUseSiteExtract.cpp source is missing")
+    tool_dir = output_dir / ".native-tools"
+    tool_dir.mkdir(parents=True, exist_ok=True)
+    extractor = tool_dir / "NativeFieldUseSiteExtract.exe"
+    object_file = tool_dir / "NativeFieldUseSiteExtract.obj"
+    command = (f'call "{vcvars}" amd64 >nul && cl /nologo /std:c++17 /EHsc /W4 '
+               f'/I"{include}" /Fo"{object_file}" "{source}" /link '
+               f'/LIBPATH:"{library}" diaguids.lib advapi32.lib ole32.lib oleaut32.lib /OUT:"{extractor}"')
+    result = subprocess.run(command, shell=True, capture_output=True,
+                            text=True, encoding="utf-8", errors="replace", check=False)
+    if result.returncode:
+        detail = (result.stderr or result.stdout).strip().splitlines()
+        raise ValueError("failed to build the DIA field extractor: "
+                         + (" | ".join(detail[-3:]) if detail else f"compiler exit status {result.returncode}"))
+    return extractor, dia_dll
+
+
+def _produce(args: argparse.Namespace) -> dict[str, Any]:
+    """Extract fresh native evidence, reconcile exact source anchors, and emit a report-only plan."""
+    sdk_root = args.sdk_root.resolve()
+    output_dir = args.output_dir.resolve()
+    repository_root = Path(__file__).resolve().parents[3]
+    if output_dir == repository_root or output_dir.is_relative_to(repository_root):
+        raise ValueError("evidence output must be outside the contribution repository to protect private provenance")
+    if output_dir == sdk_root or output_dir.is_relative_to(sdk_root) or sdk_root.is_relative_to(output_dir):
+        raise ValueError("evidence output directory must be separate from the SDK input tree")
+    for input_path, description in ((args.executable, "executable"), (args.pdb, "PDB")):
+        if not input_path.is_file():
+            raise ValueError(f"matching native {description} input does not exist")
+    output_dir.mkdir(parents=True, exist_ok=True)
+    extractor, dia_dll = _native_toolchain(args, output_dir)
+    names = sorted(_generated_type_candidates(sdk_root), key=lambda name: (-len(name), name))
+    if not names:
+        raise ValueError("SDK scan found no generated enum declarations to scope native evidence")
+
+    with tempfile.TemporaryDirectory(prefix="enum-evidence-", dir=output_dir) as temporary:
+        temporary_dir = Path(temporary)
+        names_path = temporary_dir / "generated-enum-names.txt"
+        candidate_fields_path = temporary_dir / "generated-field-owner-members.tsv"
+        field_path = temporary_dir / "native-field-use-sites.tsv"
+        names_path.write_text("".join(name + "\n" for name in names), encoding="utf-8", newline="\n")
+        field_candidates = generated_field_owner_members(sdk_root)
+        candidate_fields_path.write_text(
+            "".join(f"{owner}\t{member}\n" for owner, member in field_candidates),
+            encoding="utf-8", newline="\n",
+        )
+        manifest = build_native_manifest(args.target, args.build_id, args.executable, args.pdb,
+                                         extractor, dia_dll, sdk_root, names_path,
+                                         candidate_fields_path, field_path)
+        raw_fields = field_path.read_text(encoding="utf-8")
+        sidecar, sidecar_report = build_use_site_evidence(
+            sdk_root, args.target, args.build_id, manifest, raw_fields, sha256(
+                Path(__file__).resolve().with_name("NativeFieldUseSiteExtract.cpp")))
+        plan = qualify_sdk(sdk_root, args.target, args.build_id, manifest, sidecar, args.plain_char_mode)
+
+        prefix = args.target
+        manifest_path = output_dir / f"{prefix}-NativeEvidence.v1.json"
+        sidecar_path = output_dir / f"{prefix}-UseSiteEvidence.v1.json"
+        field_path_out = output_dir / f"{prefix}-NativeFieldUseSites.tsv"
+        plan_path = output_dir / f"{prefix}-RepairPlan.v1.json"
+        _write_json(manifest_path, manifest)
+        _write_json(sidecar_path, sidecar)
+        field_path_out.write_text(raw_fields, encoding="utf-8", newline="\n")
+        _write_json(plan_path, plan)
+
+    summary = _plan_summary(plan)
+    summary.update({
+        "status": "evidence-and-plan-created",
+        "nativeManifestSha256": manifest["contentSha256"],
+        "useSiteEvidenceSha256": sidecar["contentSha256"],
+        "useSiteEvidence": sidecar_report,
+        "evidenceFiles": [manifest_path.name, sidecar_path.name, field_path_out.name, plan_path.name],
+        "diaValidated": manifest["provenance"]["diaValidated"],
+        "pePdbIdentity": manifest["provenance"]["pdbIdentity"],
+        "nativeEnumRecords": len(manifest["nativeEnums"]),
+        "completeNativeEnumRecords": manifest["provenance"]["completeRecordCount"],
+    })
+    return summary
 
 
 def _qualify(args: argparse.Namespace) -> dict[str, Any]:
@@ -138,6 +253,18 @@ def create_parser() -> argparse.ArgumentParser:
     extract.add_argument("--sdk-root", type=Path, required=True, help="matching generated Client or Server SDK tree to scope evidence")
     extract.add_argument("--output", type=Path, required=True)
     extract.set_defaults(handler=_extract)
+    produce = subparsers.add_parser("produce", help="extract fresh native and source-use evidence and create a repair plan")
+    _add_target_args(produce)
+    produce.add_argument("--sdk-root", type=Path, required=True)
+    produce.add_argument("--executable", type=Path, required=True)
+    produce.add_argument("--pdb", type=Path, required=True)
+    produce.add_argument("--output-dir", type=Path, required=True,
+                         help="evidence directory outside the SDK and contribution repository")
+    produce.add_argument("--vswhere", type=Path, help="optional path to the installed Visual Studio vswhere.exe")
+    produce.add_argument("--dia-dll", type=Path, help="optional path to the installed amd64 msdia140.dll")
+    produce.add_argument("--plain-char-mode", choices=("unknown", "signed", "unsigned"), default="unknown",
+                         help="explicit target compilation contract; select signed only when plain char is signed")
+    produce.set_defaults(handler=_produce)
     qualify = subparsers.add_parser("qualify", help="inventory the full SDK and create a report-only repair plan")
     _add_target_args(qualify)
     qualify.add_argument("--sdk-root", type=Path, required=True)

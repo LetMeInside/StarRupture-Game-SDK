@@ -39,14 +39,17 @@ def _generated_type_candidates(sdk_root: Path) -> set[str]:
 def _read_codeview_records(pdb_path: Path, include_names: set[str]) -> tuple[dict[str, Any], list[dict[str, Any]], int, int]:
     """Extract matching TPI enum records and counts without retaining unrelated types."""
     pdb = MsfPdb(pdb_path)
-    records = []
-    total = complete = 0
-    for record in pdb.enums():
-        total += 1
-        complete += bool(record.get("complete"))
-        if record["name"].split("::")[-1] in include_names:
-            records.append(record)
-    return pdb.identity, records, total, complete
+    try:
+        records = []
+        total = complete = 0
+        for record in pdb.enums():
+            total += 1
+            complete += bool(record.get("complete"))
+            if record["name"].split("::")[-1] in include_names:
+                records.append(record)
+        return pdb.identity, records, total, complete
+    finally:
+        pdb.close()
 
 
 def _deduplicate_records(records: list[dict[str, Any]]) -> list[dict[str, Any]]:
@@ -74,14 +77,23 @@ def _validate_pe_pair(pe: dict[str, Any], pdb_identity: dict[str, Any]) -> dict[
         raise ValueError("PE RSDS GUID/age does not match the PDB identity")
     if len(matches) != 1:
         raise ValueError("PE contains multiple RSDS entries matching the PDB")
-    return matches[0]
+    # Keep only identity fields. CodeView records also carry an embedded local PDB path.
+    return {"guid": matches[0]["guid"], "age": int(matches[0]["age"])}
 
 
-def _run_dia(extractor: Path, dia_dll: Path, pdb_path: Path, identity: dict[str, Any]) -> None:
+def _run_dia(extractor: Path, dia_dll: Path, pdb_path: Path, identity: dict[str, Any],
+             field_enum_names: Path | None = None, field_owner_members: Path | None = None,
+             field_output: Path | None = None) -> None:
     """Run the standalone DIA extractor to validate PDB identity and symbols."""
+    field_arguments = (field_enum_names, field_owner_members, field_output)
+    if any(argument is None for argument in field_arguments) and any(argument is not None for argument in field_arguments):
+        raise ValueError("field enum names, owner/member candidates, and output must be supplied together")
     guid = "{" + identity["guid"] + "}"
+    command = [str(extractor), str(dia_dll), str(pdb_path), guid, str(identity["age"])]
+    if field_enum_names is not None:
+        command.extend((str(field_enum_names), str(field_owner_members), str(field_output)))
     result = subprocess.run(
-        [str(extractor), str(dia_dll), str(pdb_path), guid, str(identity["age"])],
+        command,
         stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True, encoding="utf-8",
         errors="replace", check=False,
     )
@@ -93,6 +105,8 @@ def _run_dia(extractor: Path, dia_dll: Path, pdb_path: Path, identity: dict[str,
 def build_native_manifest(
     target: str, build_id: str, executable: Path, pdb_path: Path,
     dia_extractor: Path, dia_dll: Path, sdk_root: Path,
+    field_enum_names: Path | None = None, field_owner_members: Path | None = None,
+    field_output: Path | None = None,
 ) -> dict[str, Any]:
     """Validate the executable/PDB pair and return versioned native enum evidence."""
     if target not in {"Client", "Server"}:
@@ -103,7 +117,8 @@ def build_native_manifest(
     include_names = _generated_type_candidates(sdk_root)
     pdb_identity, enums, total_records, total_complete = _read_codeview_records(pdb_path, include_names)
     rsds = _validate_pe_pair(pe, pdb_identity)
-    _run_dia(dia_extractor, dia_dll, pdb_path, pdb_identity)
+    _run_dia(dia_extractor, dia_dll, pdb_path, pdb_identity,
+             field_enum_names, field_owner_members, field_output)
     original_record_count = len(enums)
     enums = _deduplicate_records(enums)
     provenance = {
@@ -116,7 +131,9 @@ def build_native_manifest(
         "pdbSha256": sha256(pdb_path),
         "pdbIdentity": pdb_identity,
         "diaValidated": True,
-        "diaExtractor": "NoRegCoCreate + IDiaDataSource::loadAndValidateDataFromPdb",
+        "diaExtractor": ("NoRegCoCreate + IDiaDataSource::loadAndValidateDataFromPdb + native field inventory"
+                         if field_enum_names is not None else
+                         "NoRegCoCreate + IDiaDataSource::loadAndValidateDataFromPdb"),
         "enumRecordCount": original_record_count,
         "sourceEnumRecordCount": total_records,
         "sourceCompleteEnumRecordCount": total_complete,
@@ -168,12 +185,12 @@ def import_validated_research_manifest(
         raise ValueError("Phase 2 DIA and CodeView PDB ages differ")
     enums = _deduplicate_records(selected)
     provenance = {
-        "executableName": Path(identity_data["path"]).name,
+        "executableName": identity_data.get("executableName") or Path(identity_data.get("path", "executable")).name,
         "executableSha256": identity_data["sha256"],
         "peMachine": identity_data["machine"],
         "peTimestamp": identity_data["peTimestamp"],
         "rsds": next(item for item in pe_records if item["guid"].lower() == pdb_identity["guid"].lower()),
-        "pdbName": identity_data["pdb"]["path"].split("\\")[-1],
+        "pdbName": identity_data["pdb"].get("name") or Path(identity_data["pdb"].get("path", "symbols.pdb")).name,
         "pdbSha256": identity_data["pdb"]["sha256"],
         "pdbIdentity": pdb_identity,
         "diaValidated": True,
@@ -232,8 +249,10 @@ def validate_use_site_evidence(evidence: dict[str, Any], manifest: dict[str, Any
     if (source_provenance.get("sourceTreeSha256") != source_tree_sha256
             or int(source_provenance.get("sourceFileCount", -1)) != source_file_count):
         raise ValueError("use-site evidence source provenance does not match the SDK source snapshot")
-    if source_provenance.get("qualificationMethod") != "requalified-source-anchors-against-retained-pdb-fields":
-        raise ValueError("use-site evidence source anchors were not requalified against retained PDB fields")
+    accepted_methods = {"requalified-source-anchors-against-retained-pdb-fields",
+                        "fresh-DIA-field-records-reconciled-to-complete-generated-source-tree"}
+    if source_provenance.get("qualificationMethod") not in accepted_methods:
+        raise ValueError("use-site evidence source anchors were not reconciled against validated native PDB fields")
     expected_hash = canonical_hash({key: value for key, value in evidence.items() if key != "contentSha256"})
     if evidence.get("contentSha256") != expected_hash:
         raise ValueError("use-site evidence content hash does not match")

@@ -3,9 +3,11 @@ from __future__ import annotations
 
 import copy
 import json
+import struct
 import sys
 import tempfile
 import unittest
+import uuid
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -13,11 +15,14 @@ SOURCE = ROOT / "src"
 FIXTURES = ROOT / "fixtures"
 sys.path.insert(0, str(SOURCE))
 
-from native_manifest import (USE_SITE_FORMAT, USE_SITE_SCHEMA_VERSION, canonical_hash,
-                             validate_native_manifest)
+from native_manifest import (USE_SITE_FORMAT, USE_SITE_SCHEMA_VERSION, _validate_pe_pair,
+                             canonical_hash, validate_native_manifest)
+from pe_identity import pe_identity
 from qualification import _class_scope_intervals, _tree_fingerprint, qualify_sdk
 from repair import apply_plan, current_file_hashes
 from source import parse_source
+from use_site_evidence import (_read_field_records, build_use_site_evidence,
+                               generated_field_owner_members)
 
 
 class EnumReconstructionTests(unittest.TestCase):
@@ -381,6 +386,164 @@ class EnumReconstructionTests(unittest.TestCase):
         self.assertEqual(group["qualifiedDirectContainerUseCount"], 1)
         self.assertFalse(plan["fieldStorageEdits"])
 
+    def test_fresh_use_site_evidence_is_deterministic_source_bound_and_target_bound(self) -> None:
+        source_name = "FreshUseSite.hpp"
+        source = self.root / source_name
+        source.write_text(
+            "// Enum Fixture.FreshUseSite\n"
+            "enum class EFreshUseSite : uint8 { FreshUseSiteZero = 0, FreshUseSiteOne = 1, };\n"
+            "struct FFreshUseSiteOwner {\n"
+            "\tEFreshUseSite Value; // 0x0(0x4)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum(
+            "Fixture::FreshUseSite", "int32", True, 4,
+            [("FreshUseSiteZero", 0), ("FreshUseSiteOne", 1)],
+        )
+        raw_fields = (
+            "kind\tudt\tmember\toffset\tsize\ttypeTag\ttypeName\n"
+            "member\tFFreshUseSiteOwner\tValue\t0x0\t4\t12\tEFreshUseSite\n"
+        )
+        self.assertIn(("FFreshUseSiteOwner", "Value"), generated_field_owner_members(self.root))
+        evidence, report = build_use_site_evidence(
+            self.root, "Client", "TestFixture", manifest, raw_fields, "fixture-extractor-hash",
+        )
+        repeated, repeated_report = build_use_site_evidence(
+            self.root, "Client", "TestFixture", manifest, raw_fields, "fixture-extractor-hash",
+        )
+        self.assertEqual(evidence, repeated)
+        self.assertEqual(report, repeated_report)
+        self.assertEqual(report["emittedFieldAnchorCount"], 1)
+        self.assertEqual(evidence["fieldUses"][0]["pdbAnchorMatch"], "exact")
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(row for row in plan["datatypeGroups"] if row["identity"] == "Fixture.FreshUseSite")
+        self.assertEqual(group["status"], "applied")
+
+        source.write_text(source.read_text(encoding="utf-8") + "// stale source snapshot\n", encoding="utf-8")
+        with self.assertRaisesRegex(ValueError, "source provenance"):
+            qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        with self.assertRaisesRegex(ValueError, "target"):
+            build_use_site_evidence(self.root, "Server", "TestFixture", manifest,
+                                    raw_fields, "fixture-extractor-hash")
+
+    def test_missing_fresh_field_evidence_defers_the_dependent_group(self) -> None:
+        source_name = "MissingFreshField.hpp"
+        (self.root / source_name).write_text(
+            "// Enum Fixture.MissingFreshField\n"
+            "enum class EMissingFreshField : uint8 { MissingFreshFieldZero = 0, MissingFreshFieldOne = 1, };\n"
+            "struct FMissingFreshFieldOwner {\n"
+            "\tEMissingFreshField Value; // 0x0(0x4)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum(
+            "Fixture::MissingFreshField", "int32", True, 4,
+            [("MissingFreshFieldZero", 0), ("MissingFreshFieldOne", 1)],
+        )
+        empty_fields = "kind\tudt\tmember\toffset\tsize\ttypeTag\ttypeName\n"
+        evidence, report = build_use_site_evidence(
+            self.root, "Client", "TestFixture", manifest, empty_fields, "fixture-extractor-hash",
+        )
+        self.assertEqual(report["nativeFieldRecordCount"], 0)
+        self.assertFalse(evidence["fieldUses"])
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(row for row in plan["datatypeGroups"] if row["identity"] == "Fixture.MissingFreshField")
+        self.assertEqual(group["status"], "deferred")
+
+    def test_incomplete_native_field_marker_blocks_a_false_unique_anchor(self) -> None:
+        (self.root / "IncompleteNativeField.hpp").write_text(
+            "// Enum Fixture.IncompleteNativeField\n"
+            "enum class EIncompleteNativeField : uint8 { IncompleteNativeFieldZero = 0, IncompleteNativeFieldOne = 1, };\n"
+            "struct FIncompleteNativeFieldOwner {\n"
+            "\tEIncompleteNativeField Value; // 0x0(0x4)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum(
+            "Fixture::IncompleteNativeField", "int32", True, 4,
+            [("IncompleteNativeFieldZero", 0), ("IncompleteNativeFieldOne", 1)],
+        )
+        raw_fields = (
+            "kind\tudt\tmember\toffset\tsize\ttypeTag\ttypeName\n"
+            "member\tFIncompleteNativeFieldOwner\tValue\t0x0\t4\t12\tEIncompleteNativeField\n"
+            "incomplete\tFIncompleteNativeFieldOwner\tValue\t\t\t\t\n"
+        )
+        evidence, report = build_use_site_evidence(
+            self.root, "Client", "TestFixture", manifest, raw_fields, "fixture-extractor-hash",
+        )
+        self.assertEqual(report["incompleteNativeFieldRecordCount"], 1)
+        self.assertEqual(report["incompleteNativeFieldUseCount"], 1)
+        self.assertFalse(evidence["fieldUses"])
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(row for row in plan["datatypeGroups"] if row["identity"] == "Fixture.IncompleteNativeField")
+        self.assertEqual(group["status"], "deferred")
+
+    def test_native_field_records_reject_unavailable_or_defaulted_metadata(self) -> None:
+        header = "kind\tudt\tmember\toffset\tsize\ttypeTag\ttypeName\n"
+        values = ("member", "Owner", "Field", "0x0", "1", "11", "TEnumAsByte<EFixture>")
+        self.assertEqual(len(_read_field_records(header + "\t".join(values) + "\n")), 1)
+
+        fields = ("kind", "udt", "member", "offset", "size", "typeTag", "typeName")
+        invalid_values = (("udt", ""), ("member", ""), ("offset", "-1"),
+                          ("offset", "unknown"), ("size", "0"),
+                          ("typeTag", "0"), ("typeName", ""))
+        for field, value in invalid_values:
+            with self.subTest(field=field, value=value):
+                record = dict(zip(fields, values))
+                record[field] = value
+                row = "\t".join(record[key] for key in fields) + "\n"
+                with self.assertRaises(ValueError):
+                    _read_field_records(header + row)
+
+    def test_field_extractor_checks_native_getters_enumeration_and_output(self) -> None:
+        source = (SOURCE / "NativeFieldUseSiteExtract.cpp").read_text(encoding="utf-8")
+        self.assertIn("type->get_symTag(&typeTag)) != S_OK", source)
+        self.assertIn("type->get_length(&size)) != S_OK", source)
+        self.assertIn("member->get_offset(&offset)) != S_OK", source)
+        self.assertIn("result == S_FALSE && fetched == 0 && !*symbol", source)
+        self.assertIn('"incomplete\\t"', source)
+        self.assertIn("memberCandidates.find(memberName)", source)
+        self.assertIn("output.flush()", source)
+        self.assertIn("output.fail()", source)
+
+    def test_pe_pair_provenance_strips_embedded_local_codeview_path(self) -> None:
+        identity = {"guid": "fixture-guid", "age": 3}
+        pe = {"codeview": [{**identity, "pdbPath": "redacted-build-root/game.pdb"}]}
+        selected = _validate_pe_pair(pe, identity)
+        self.assertEqual(selected, identity)
+        self.assertNotIn("pdbPath", json.dumps(selected))
+
+    def test_pe_identity_does_not_return_embedded_codeview_path(self) -> None:
+        embedded_path = b"redacted-build-root/game.pdb\0"
+        guid = uuid.uuid4()
+        image = bytearray(0x500)
+        image[:2] = b"MZ"
+        struct.pack_into("<I", image, 0x3C, 0x80)
+        image[0x80:0x84] = b"PE\0\0"
+        struct.pack_into("<HHIIIHH", image, 0x84, 0x8664, 1, 0x12345678, 0, 0, 240, 0x22)
+        optional = 0x98
+        struct.pack_into("<H", image, optional, 0x20B)
+        struct.pack_into("<II", image, optional + 112 + 6 * 8, 0x1000, 28)
+        section = optional + 240
+        image[section:section + 8] = b".rdata\0\0"
+        struct.pack_into("<IIII", image, section + 8, 0x100, 0x1000, 0x100, 0x200)
+        codeview_data = 0x220
+        struct.pack_into("<IIHHIIII", image, 0x200, 0, 0, 0, 0, 2,
+                         24 + len(embedded_path), 0x1020, codeview_data)
+        image[codeview_data:codeview_data + 4] = b"RSDS"
+        image[codeview_data + 4:codeview_data + 20] = guid.bytes_le
+        struct.pack_into("<I", image, codeview_data + 20, 2)
+        image[codeview_data + 24:codeview_data + 24 + len(embedded_path)] = embedded_path
+        executable = self.root / "CodeViewPrivacyFixture.exe"
+        executable.write_bytes(image)
+
+        result = pe_identity(executable)
+        serialized = json.dumps(result)
+        self.assertNotIn("redacted-build-root", serialized)
+        self.assertNotIn("pdbPath", serialized)
+        self.assertEqual(result["codeview"], [{"guid": str(guid), "age": 2}])
+
     def test_tarray_requires_complete_default_allocator_type_and_exact_header_size(self) -> None:
         invalid_contracts = (
             ("TrailingArray", "TArray<enum TrailingArray,TSizedDefaultAllocator<32> > const", "16", "16"),
@@ -686,6 +849,9 @@ class EnumReconstructionTests(unittest.TestCase):
         record["complete"] = True
         record["forwardReference"] = False
         manifest["nativeEnums"].append(record)
+        manifest["provenance"].setdefault("pdbIdentity", {"guid": "fixture-guid", "age": 1})
+        manifest["provenance"].setdefault("pdbSha256", "fixture-pdb")
+        manifest["provenance"].setdefault("executableSha256", "fixture-exe")
         for count_name in ("enumRecordCount", "uniqueEnumRecordCount", "completeRecordCount"):
             if count_name in manifest["provenance"]:
                 manifest["provenance"][count_name] += 1
