@@ -54,6 +54,7 @@ def _plan_summary(plan: dict[str, Any]) -> dict[str, Any]:
                 "unmatched": sum(row["matchStatus"] == "unmatched" for row in declarations)},
             "memberClassifications": classes, "proposedActions": actions,
             "datatypeGroups": datatype_group_status,
+            "byteBackedFieldRepairs": len(plan.get("fieldStorageEdits", [])),
             "deferred": deferred, "sourceTreeSha256": plan["sourceTreeSha256"],
             "sourceTreeSha256After": plan.get("sourceTreeSha256After")}
 

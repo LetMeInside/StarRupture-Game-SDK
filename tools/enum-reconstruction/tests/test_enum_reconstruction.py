@@ -234,6 +234,120 @@ class EnumReconstructionTests(unittest.TestCase):
         group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.UnqualifiedField")
         self.assertEqual(group["status"], "deferred")
 
+    def test_exact_tenumasbyte_anchor_restores_wide_enum_and_byte_field_atomically(self) -> None:
+        source = self.root / "ByteBacked.hpp"
+        source.write_text(
+            "// Enum Fixture.ByteBacked\n"
+            "enum class EByteBacked : uint8 { ByteBackedNone = 0, ByteBackedInvalid = 255, ByteBackedOther = 1, };\n"
+            "struct FByteBackedOwner {\n"
+            "\tEByteBacked Value; // 0x0(0x1)(ZeroConstructor)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::ByteBacked", "int32", True, 4,
+                                            [("ByteBackedNone", 0), ("ByteBackedInvalid", -1), ("ByteBackedOther", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.ByteBacked", "ByteBacked.hpp", 4, 1)
+        evidence["fieldUses"][0]["pdbMatchedTypeForms"] = "TEnumAsByte<enum EByteBacked>"
+        evidence["fieldUses"][0]["sourceTypeOrExpression"] = "EByteBacked Value;"
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.ByteBacked")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(group["qualifiedByteBackedFieldUseCount"], 1)
+        self.assertEqual(len(plan["fieldStorageEdits"]), 1)
+        report = apply_plan(self.root, plan, apply=False)
+        self.assertEqual(report["status"], "report-only")
+        apply_plan(self.root, plan, apply=True)
+        text = source.read_text(encoding="utf-8")
+        self.assertIn("enum class EByteBacked : int32", text)
+        self.assertIn("T1ByteEnum<EByteBacked> Value; // 0x0(0x1)(ZeroConstructor)", text)
+        self.assertEqual(apply_plan(self.root, plan, apply=True)["changedFiles"], 0)
+
+    def test_signed_native_enum_byte_contract_and_mismatched_form_handling(self) -> None:
+        source = self.root / "SignedByteBacked.hpp"
+        source.write_text(
+            "// Enum Fixture.SignedByteBacked\n"
+            "enum class ESignedByteBacked : uint8 { SignedByteBackedNegative = 255, SignedByteBackedZero = 0, SignedByteBackedOther = 1, };\n"
+            "struct FSignedByteBackedOwner {\n\tESignedByteBacked Value;\n};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::SignedByteBacked", "int32", True, 4,
+                                            [("SignedByteBackedNegative", -1), ("SignedByteBackedZero", 0), ("SignedByteBackedOther", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.SignedByteBacked", "SignedByteBacked.hpp", 4, 1)
+        evidence["fieldUses"][0]["pdbMatchedTypeForms"] = "TEnumAsByte<enum ESignedByteBacked>"
+        evidence["fieldUses"][0]["sourceTypeOrExpression"] = "ESignedByteBacked Value;"
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.SignedByteBacked")
+        self.assertEqual(group["status"], "applied")
+
+        evidence["fieldUses"][0]["pdbMatchedTypeForms"] = "TEnumAsByte<enum EOtherEnum>"
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        rejected = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        rejected_group = next(item for item in rejected["datatypeGroups"] if item["identity"] == "Fixture.SignedByteBacked")
+        self.assertEqual(rejected_group["status"], "deferred")
+
+        evidence["fieldUses"][0]["pdbMatchedTypeForms"] = "TEnumAsByte<enum ESignedByteBacked>"
+        evidence["fieldUses"][0]["useSiteKind"] = "parameter_storage_field"
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        parameter_plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        parameter_group = next(item for item in parameter_plan["datatypeGroups"]
+                               if item["identity"] == "Fixture.SignedByteBacked")
+        self.assertEqual(parameter_group["status"], "deferred")
+
+    def test_group_coordinates_direct_and_byte_backed_fields(self) -> None:
+        source = self.root / "MixedStorage.hpp"
+        source.write_text(
+            "// Enum Fixture.MixedStorage\n"
+            "enum class EMixedStorage : uint8 { MixedStorageZero = 0, MixedStorageOne = 1, MixedStorageOther = 2, };\n"
+            "struct FMixedStorageOwner {\n"
+            "\tEMixedStorage Direct; // 0x0(0x4)\n"
+            "\tEMixedStorage Byte; // 0x4(0x1)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::MixedStorage", "int32", True, 4,
+                                            [("MixedStorageZero", 0), ("MixedStorageOne", 1), ("MixedStorageOther", 2)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.MixedStorage", "MixedStorage.hpp", 4, 4)
+        direct = evidence["fieldUses"][0]
+        direct.update({"containingType": "FMixedStorageOwner", "memberName": "Direct", "storageOffsetHex": "0x0",
+                       "sourceTypeOrExpression": "EMixedStorage Direct;"})
+        byte = dict(direct)
+        byte.update({"line": "5", "memberName": "Byte", "storageOffsetHex": "0x4",
+                     "sourceTypeOrExpression": "EMixedStorage Byte;", "pdbMatchedTypeForms": "TEnumAsByte<enum EMixedStorage>",
+                     "pdbMatchedTypeSizesBytes": "1", "propertyAnnotationSizeBytes": "1"})
+        evidence["fieldUses"] = [direct, byte]
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.MixedStorage")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(group["qualifiedDirectFieldUseCount"], 1)
+        self.assertEqual(group["qualifiedByteBackedFieldUseCount"], 1)
+        apply_plan(self.root, plan, apply=True)
+        text = source.read_text(encoding="utf-8")
+        self.assertIn("EMixedStorage Direct; // 0x0(0x4)", text)
+        self.assertIn("T1ByteEnum<EMixedStorage> Byte; // 0x4(0x1)", text)
+
+    def test_byte_backed_group_defers_if_another_enum_use_is_unsupported(self) -> None:
+        source = self.root / "MixedUnsupported.hpp"
+        source.write_text(
+            "// Enum Fixture.MixedUnsupported\n"
+            "enum class EMixedUnsupported : uint8 { MixedUnsupportedZero = 0, MixedUnsupportedOne = 1, };\n"
+            "struct FMixedUnsupportedOwner {\n\tEMixedUnsupported Value;\n};\n"
+            "inline EMixedUnsupported ReadMixedUnsupported() { return EMixedUnsupported::MixedUnsupportedOne; }\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::MixedUnsupported", "int32", True, 4,
+                                            [("MixedUnsupportedZero", 0), ("MixedUnsupportedOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.MixedUnsupported", "MixedUnsupported.hpp", 4, 1)
+        evidence["fieldUses"][0]["pdbMatchedTypeForms"] = "TEnumAsByte<enum EMixedUnsupported>"
+        evidence["fieldUses"][0]["sourceTypeOrExpression"] = "EMixedUnsupported Value;"
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.MixedUnsupported")
+        self.assertEqual(group["status"], "deferred")
+        self.assertFalse(plan["fieldStorageEdits"])
+
     def test_direct_field_anchor_cannot_qualify_a_changed_container_declaration(self) -> None:
         source = self.root / "ContainerField.hpp"
         source.write_text(

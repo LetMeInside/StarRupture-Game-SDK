@@ -168,6 +168,9 @@ def build_patched_files(root: Path, plan: dict[str, Any]) -> dict[str, bytes]:
     forward_edits: dict[str, list[dict[str, Any]]] = {}
     for edit in plan.get("forwardDeclarationEdits", []):
         forward_edits.setdefault(edit["relativePath"], []).append(edit)
+    field_edits: dict[str, list[dict[str, Any]]] = {}
+    for edit in plan.get("fieldStorageEdits", []):
+        field_edits.setdefault(edit["relativePath"], []).append(edit)
     for path, text, encoding, declarations in parsed:
         relative = path.relative_to(root).as_posix()
         original_text = text
@@ -188,6 +191,12 @@ def build_patched_files(root: Path, plan: dict[str, Any]) -> dict[str, bytes]:
         for edit in forward_edits.get(relative, []):
             if original_text[edit["start"]:edit["end"]] != edit["old"]:
                 raise ValueError(f"stale forward declaration span in {relative}")
+            changes.append((edit["start"], edit["end"], edit["new"]))
+        for edit in field_edits.get(relative, []):
+            if edit.get("kind") != "byte-backed-field":
+                raise ValueError(f"unsupported field storage edit in {relative}")
+            if original_text[edit["start"]:edit["end"]] != edit["old"]:
+                raise ValueError(f"stale byte-backed field span in {relative}")
             changes.append((edit["start"], edit["end"], edit["new"]))
         ordered = sorted(changes, key=lambda item: (item[0], item[1]), reverse=True)
         previous_start = len(original_text) + 1
@@ -252,6 +261,12 @@ def apply_plan(root: Path, plan: dict[str, Any], apply: bool,
             raise ValueError(f"incomplete datatype correction group {group_id}")
         if group["status"] != "applied" and group_actions:
             raise ValueError(f"deferred datatype group has an active correction {group_id}")
+        field_group_edits = [edit for edit in plan.get("fieldStorageEdits", [])
+                             if edit.get("datatypeGroupId") == group_id]
+        if field_group_edits and group["status"] != "applied":
+            raise ValueError(f"deferred datatype group has active byte-backed field edits {group_id}")
+        if group["status"] == "applied" and group.get("qualifiedByteBackedFieldUseCount", 0) != len(field_group_edits):
+            raise ValueError(f"incomplete byte-backed field correction group {group_id}")
     if any(group_id not in groups for group_id in actions_by_group):
         raise ValueError("datatype correction action has no validated correction group")
     actual = current_file_hashes(root)

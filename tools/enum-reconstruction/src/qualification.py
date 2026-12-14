@@ -390,6 +390,7 @@ def _datatype_use_scan(root: Path, parsed_files: list[tuple[Path, str, str, list
             owner_type = min(owners, key=lambda scope: scope["close"] - scope["open"])["name"] if owners else None
             result[name]["uses"].append({"relativePath": relative_path, "line": line,
                                          "sourceText": source_text, "codeText": code_text,
+                                         "sourceOffset": text.rfind("\n", 0, match.start()) + 1,
                                          "ownerType": owner_type,
                                          "ownerTypeAmbiguous": owner_type is not None and owner_name_counts[owner_type] != 1})
     return result
@@ -421,31 +422,32 @@ def _class_scope_intervals(code: str) -> list[dict[str, Any]]:
     return scopes
 
 
-def _qualified_direct_field_uses(declaration: EnumDeclaration, uses: list[dict[str, Any]],
-                                 evidence: dict[str, Any] | None, target: str,
-                                 native_size: int) -> bool:
-    """Accept only complete one-to-one PDB anchors for direct, same-size enum fields."""
+def _qualified_storage_field_uses(declaration: EnumDeclaration, uses: list[dict[str, Any]],
+                                  evidence: dict[str, Any] | None, target: str,
+                                  native_size: int) -> tuple[bool, list[dict[str, Any]]]:
+    """Accept exact direct fields or proven TEnumAsByte fields, one-to-one."""
     if not uses:
-        return not any(record.get("target") == target and record.get("identity") == declaration.identity
-                       for record in (evidence or {}).get("fieldUses", []))
+        return (not any(record.get("target") == target and record.get("identity") == declaration.identity
+                        for record in (evidence or {}).get("fieldUses", [])), [])
     if not evidence:
-        return False
+        return False, []
     rows = [record for record in evidence.get("fieldUses", [])
             if record.get("target") == target and record.get("identity") == declaration.identity]
     if len(rows) != len(uses):
-        return False
+        return False, []
     by_location: dict[tuple[str, str], list[tuple[int, dict[str, Any]]]] = collections.defaultdict(list)
     for index, row in enumerate(rows):
         by_location[(row["sourceFile"], str(row["line"]))].append((index, row))
     consumed = set()
+    byte_edits = []
     for use in uses:
         key = (use["relativePath"], str(use["line"]))
         matches = by_location.get(key, [])
         if len(matches) != 1:
-            return False
+            return False, []
         row_index, row = matches[0]
         if row_index in consumed:
-            return False
+            return False, []
         consumed.add(row_index)
         sizes = {value for value in row["pdbMatchedTypeSizesBytes"].split("|") if value}
         property_size = row["propertyAnnotationSizeBytes"]
@@ -453,9 +455,17 @@ def _qualified_direct_field_uses(declaration: EnumDeclaration, uses: list[dict[s
         source_expression = " ".join(row["sourceTypeOrExpression"].split())
         direct_declaration = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", source_expression)
         source_declaration = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", use["codeText"])
-        if (row["pdbAnchorMatch"] != "exact" or row["useSiteKind"] not in
-                {"aggregate_storage_field", "parameter_storage_field"}
-                or row["typeForm"] != "direct" or matched_forms != {declaration.name}
+        direct_storage = (row["typeForm"] == "direct" and matched_forms == {declaration.name}
+                          and sizes == {str(native_size)} and property_size == str(native_size)
+                          and row["pdbStorageSizeAgreement"] == "yes")
+        byte_type_form = f"TEnumAsByte<enum {declaration.name}>"
+        byte_storage = (row["typeForm"] == "direct" and matched_forms == {byte_type_form}
+                        and sizes == {"1"} and property_size == "1"
+                        and row["pdbStorageSizeAgreement"] == "yes")
+        supported_storage_kind = (row["useSiteKind"] in {"aggregate_storage_field", "parameter_storage_field"}
+                                  if direct_storage else row["useSiteKind"] == "aggregate_storage_field")
+        if (row["pdbAnchorMatch"] != "exact" or not supported_storage_kind
+                or not (direct_storage or byte_storage)
                 or not direct_declaration or not source_declaration
                 or direct_declaration.group(1) != source_declaration.group(1)
                 or direct_declaration.group(1) != row["memberName"]
@@ -463,11 +473,20 @@ def _qualified_direct_field_uses(declaration: EnumDeclaration, uses: list[dict[s
                 or use["ownerTypeAmbiguous"]
                 or row["containerKind"] not in ("", "none")
                 or row.get("arrayDimension", "")
-                or "TEnumAsByte" in row["pdbMatchedTypeForms"]
-                or sizes != {str(native_size)} or property_size != str(native_size)
-                or row["pdbStorageSizeAgreement"] != "yes"):
-            return False
-    return len(consumed) == len(rows)
+                or not (direct_storage or byte_storage)):
+            return False, []
+        if byte_storage:
+            indent = re.match(r"\s*", use["sourceText"]).group(0)
+            start = use["sourceOffset"] + len(indent)
+            byte_edits.append({"kind": "byte-backed-field", "datatypeGroupId": _declaration_id(declaration),
+                               "relativePath": use["relativePath"], "start": start,
+                               "end": start + len(declaration.name), "old": declaration.name,
+                               "new": f"T1ByteEnum<{declaration.name}>",
+                               "ownerType": row["containingType"], "memberName": row["memberName"],
+                               "storageOffsetHex": row["storageOffsetHex"], "nativeTypeForm": byte_type_form})
+    if len(consumed) != len(rows):
+        return False, []
+    return True, byte_edits
 
 
 def _tree_fingerprint(file_hashes: dict[str, str]) -> str:
@@ -590,6 +609,7 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
     deferred = []
     datatype_groups = []
     forward_declaration_edits = []
+    field_storage_edits = []
     for path, text, encoding, declaration, native, scored in matched:
         relative = path.relative_to(root).as_posix()
         decl_id = _declaration_id(declaration)
@@ -608,11 +628,11 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
                     blockers.append("generated enum short name is not unique")
                 if native_type == "char" and plain_char_mode != "signed":
                     blockers.append("native plain char requires an explicit signed-char target contract")
-                has_exact_direct_uses = _qualified_direct_field_uses(
+                has_exact_supported_uses, byte_edits = _qualified_storage_field_uses(
                     declaration, use_record["uses"], use_site_evidence, target, native_underlying["size"])
-                if use_record["uses"] and not has_exact_direct_uses:
+                if use_record["uses"] and not has_exact_supported_uses:
                     blockers.append("generated declarations, expressions, helper uses, or callable/property types remain outside supported forward declarations")
-                if not use_record["uses"] and use_site_evidence is not None and not has_exact_direct_uses:
+                if not use_record["uses"] and use_site_evidence is not None and not has_exact_supported_uses:
                     blockers.append("use-site evidence contains field anchors absent from this source snapshot")
                 candidate_rows, candidate_actions, candidate_deferred = _member_rows(
                     declaration, native, scored, correction_type=native_type)
@@ -630,9 +650,13 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
                     "nativeUnderlying": native_type,
                     "status": group_status,
                     "useDisposition": ("unused-in-generated-source" if not use_record["uses"] else
-                                       "pdb-qualified-direct-fields" if has_exact_direct_uses else "unresolved-source-uses"),
+                                       "pdb-qualified-direct-and-byte-backed-fields" if has_exact_supported_uses and byte_edits and len(byte_edits) < len(use_record["uses"]) else
+                                       "pdb-qualified-byte-backed-fields" if has_exact_supported_uses and byte_edits else
+                                       "pdb-qualified-direct-fields" if has_exact_supported_uses else "unresolved-source-uses"),
                     "sourceUses": use_record["uses"],
-                    "qualifiedFieldUseCount": len(use_record["uses"]) if has_exact_direct_uses else 0,
+                    "qualifiedFieldUseCount": len(use_record["uses"]) if has_exact_supported_uses else 0,
+                    "qualifiedDirectFieldUseCount": len(use_record["uses"]) - len(byte_edits) if has_exact_supported_uses else 0,
+                    "qualifiedByteBackedFieldUseCount": len(byte_edits) if has_exact_supported_uses else 0,
                     "forwardDeclarationCount": len(use_record["forwardDeclarations"]),
                     "blockers": blockers,
                 }
@@ -647,6 +671,7 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
                                     "datatypeGroupId": decl_id})
                     forward_declaration_edits.extend({**edit, "datatypeGroupId": decl_id, "new": native_type}
                                                      for edit in use_record["forwardDeclarations"])
+                    field_storage_edits.extend(byte_edits)
                 else:
                     member_rows, enum_actions, enum_deferred = _member_rows(declaration, native, scored)
                     deferred.append({"kind": "underlying-datatype", "declarationId": decl_id,
@@ -676,6 +701,9 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
                              "generatedType": group["generatedUnderlying"],
                              "nativeType": group["nativeUnderlying"], "datatypeGroupId": group["groupId"],
                              "reason": group["blockers"][-1]})
+    applied_group_ids = {group["groupId"] for group in datatype_groups if group["status"] == "applied"}
+    field_storage_edits = [edit for edit in field_storage_edits
+                           if edit.get("datatypeGroupId") in applied_group_ids]
     plan = {
         "format": PLAN_FORMAT, "schemaVersion": PLAN_VERSION, "target": target,
         "gameBuildId": build_id, "nativeEvidenceSha256": manifest["contentSha256"],
@@ -686,6 +714,7 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
         "declarations": declarations, "actions": actions,
         "datatypeGroups": datatype_groups,
         "forwardDeclarationEdits": forward_declaration_edits,
+        "fieldStorageEdits": field_storage_edits,
         "nativeUseSiteEvidenceSha256": use_site_evidence.get("contentSha256") if use_site_evidence else None,
         "referenceEdits": ref_edits, "deferred": deferred,
     }
