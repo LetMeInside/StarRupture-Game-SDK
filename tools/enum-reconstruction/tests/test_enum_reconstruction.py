@@ -328,6 +328,126 @@ class EnumReconstructionTests(unittest.TestCase):
         self.assertIn("EMixedStorage Direct; // 0x0(0x4)", text)
         self.assertIn("T1ByteEnum<EMixedStorage> Byte; // 0x4(0x1)", text)
 
+    def test_exact_byte_backed_tarray_element_is_repaired_with_native_enum(self) -> None:
+        source = self.root / "ByteArray.hpp"
+        source.write_text(
+            "// Enum Fixture.ByteArray\n"
+            "enum class EByteArray : uint8 { ByteArrayZero = 0, ByteArrayOne = 1, ByteArrayOther = 2, };\n"
+            "struct FByteArrayOwner {\n"
+            "\tTArray<EByteArray> Values; // 0x0(0x10)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::ByteArray", "int32", True, 4,
+                                            [("ByteArrayZero", 0), ("ByteArrayOne", 1), ("ByteArrayOther", 2)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.ByteArray", "ByteArray.hpp", 4, 16)
+        row = evidence["fieldUses"][0]
+        row.update({"containingType": "FByteArrayOwner", "memberName": "Values", "storageOffsetHex": "0x0",
+                    "containerKind": "TArray", "sourceTypeOrExpression": "TArray<EByteArray> Values;",
+                    "pdbMatchedTypeForms": "TArray<TEnumAsByte<enum ByteArray>,TSizedDefaultAllocator<32> >",
+                    "pdbStorageSizeAgreement": "container_outer_size_only"})
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.ByteArray")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(group["qualifiedByteBackedContainerUseCount"], 1)
+        self.assertEqual(len(plan["fieldStorageEdits"]), 1)
+        apply_plan(self.root, plan, apply=True)
+        self.assertIn("TArray<T1ByteEnum<EByteArray>> Values; // 0x0(0x10)", source.read_text(encoding="utf-8"))
+        self.assertEqual(apply_plan(self.root, plan, apply=True)["changedFiles"], 0)
+
+    def test_exact_direct_tarray_preserves_native_element_representation(self) -> None:
+        source = self.root / "DirectArray.hpp"
+        source.write_text(
+            "// Enum Fixture.DirectArray\n"
+            "enum class EDirectArray : uint8 { DirectArrayZero = 0, DirectArrayOne = 1, DirectArrayOther = 2, };\n"
+            "struct FDirectArrayOwner {\n"
+            "\tTArray<EDirectArray> Values; // 0x0(0x10)\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::DirectArray", "int32", True, 4,
+                                            [("DirectArrayZero", 0), ("DirectArrayOne", 1), ("DirectArrayOther", 2)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.DirectArray", "DirectArray.hpp", 4, 16)
+        row = evidence["fieldUses"][0]
+        row.update({"containingType": "FDirectArrayOwner", "memberName": "Values", "storageOffsetHex": "0x0",
+                    "containerKind": "TArray", "sourceTypeOrExpression": "TArray<EDirectArray> Values;",
+                    "pdbMatchedTypeForms": "TArray<enum DirectArray,TSizedDefaultAllocator<32> >",
+                    "pdbStorageSizeAgreement": "container_outer_size_only"})
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.DirectArray")
+        self.assertEqual(group["status"], "applied")
+        self.assertEqual(group["qualifiedDirectContainerUseCount"], 1)
+        self.assertFalse(plan["fieldStorageEdits"])
+
+    def test_tarray_requires_complete_default_allocator_type_and_exact_header_size(self) -> None:
+        invalid_contracts = (
+            ("TrailingArray", "TArray<enum TrailingArray,TSizedDefaultAllocator<32> > const", "16", "16"),
+            ("AllocatorArray", "TArray<enum AllocatorArray,TFixedAllocator<32>>", "16", "16"),
+            ("ExtraArgumentArray", "TArray<enum ExtraArgumentArray,TSizedDefaultAllocator<32>,FExtra>", "16", "16"),
+            ("WrongSizeArray", "TArray<enum WrongSizeArray,TSizedDefaultAllocator<32>>", "24", "24"),
+        )
+        for suffix, native_form, native_size, property_size in invalid_contracts:
+            with self.subTest(suffix=suffix):
+                source_name = f"{suffix}.hpp"
+                enum_name = f"E{suffix}"
+                source = self.root / source_name
+                source.write_text(
+                    f"// Enum Fixture.{suffix}\n"
+                    f"enum class {enum_name} : uint8 {{ {suffix}Zero = 0, {suffix}One = 1, }};\n"
+                    f"struct F{suffix}Owner {{\n"
+                    f"\tTArray<{enum_name}> Values; // 0x0(0x{int(property_size):X})\n"
+                    "};\n",
+                    encoding="utf-8",
+                )
+                manifest = self._manifest_with_enum(
+                    f"Fixture::{suffix}", "int32", True, 4,
+                    [(f"{suffix}Zero", 0), (f"{suffix}One", 1)],
+                )
+                evidence = self._direct_field_evidence(
+                    manifest, f"Fixture.{suffix}", source_name, 4, int(property_size),
+                )
+                row = evidence["fieldUses"][0]
+                row.update({
+                    "containingType": f"F{suffix}Owner",
+                    "memberName": "Values",
+                    "storageOffsetHex": "0x0",
+                    "containerKind": "TArray",
+                    "sourceTypeOrExpression": f"TArray<{enum_name}> Values;",
+                    "pdbMatchedTypeForms": native_form,
+                    "pdbMatchedTypeSizesBytes": native_size,
+                    "propertyAnnotationSizeBytes": property_size,
+                    "pdbStorageSizeAgreement": "container_outer_size_only",
+                })
+                evidence["contentSha256"] = canonical_hash(
+                    {key: value for key, value in evidence.items() if key != "contentSha256"}
+                )
+                plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+                group = next(item for item in plan["datatypeGroups"] if item["identity"] == f"Fixture.{suffix}")
+                self.assertEqual(group["status"], "deferred")
+                self.assertFalse(plan["fieldStorageEdits"])
+
+    def test_unqualified_map_and_fixed_array_contracts_remain_deferred(self) -> None:
+        (self.root / "UnsupportedContainers.hpp").write_text(
+            "// Enum Fixture.UnsupportedContainers\n"
+            "enum class EUnsupportedContainers : uint8 { UnsupportedContainersZero = 0, UnsupportedContainersOne = 1, };\n"
+            "struct FUnsupportedContainersOwner {\n"
+            "\tTMap<EUnsupportedContainers, int32> Lookup;\n"
+            "\tEUnsupportedContainers Fixed[2];\n"
+            "};\n",
+            encoding="utf-8",
+        )
+        manifest = self._manifest_with_enum("Fixture::UnsupportedContainers", "int32", True, 4,
+                                            [("UnsupportedContainersZero", 0), ("UnsupportedContainersOne", 1)])
+        evidence = self._direct_field_evidence(manifest, "Fixture.UnsupportedContainers", "UnsupportedContainers.hpp", 4, 16)
+        evidence["fieldUses"] = []
+        evidence["contentSha256"] = canonical_hash({k: v for k, v in evidence.items() if k != "contentSha256"})
+        plan = qualify_sdk(self.root, "Client", "TestFixture", manifest, evidence)
+        group = next(item for item in plan["datatypeGroups"] if item["identity"] == "Fixture.UnsupportedContainers")
+        self.assertEqual(group["status"], "deferred")
+        self.assertFalse(plan["fieldStorageEdits"])
+
     def test_byte_backed_group_defers_if_another_enum_use_is_unsupported(self) -> None:
         source = self.root / "MixedUnsupported.hpp"
         source.write_text(

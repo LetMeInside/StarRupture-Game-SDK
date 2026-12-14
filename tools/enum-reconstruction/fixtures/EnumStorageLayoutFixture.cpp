@@ -2,6 +2,7 @@
 #include <cstddef>
 #include <cstdint>
 #include <climits>
+#include <array>
 #include <type_traits>
 
 #include "../../../Client/SDK/Basic.hpp"
@@ -58,6 +59,12 @@ static_assert(offsetof(WidenedEnumLayout, trailingValue) == 8);
 static_assert(sizeof(OriginalPropertyLayout) == 8);
 static_assert(sizeof(SignedByteBackedLayout) == 8);
 static_assert(sizeof(WidenedEnumLayout) == 12);
+static_assert(sizeof(SDK::TArray<NativeMode>) == 0x10);
+static_assert(alignof(SDK::TArray<NativeMode>) == 8);
+static_assert(sizeof(SDK::TArray<SDK::T1ByteEnum<NativeMode>>) == 0x10);
+static_assert(alignof(SDK::TArray<SDK::T1ByteEnum<NativeMode>>) == 8);
+static_assert(sizeof(SDK::TArray<SDK::T1ByteEnum<NativeMode>>) == sizeof(SDK::TArray<NativeMode>));
+static_assert(alignof(SDK::TArray<SDK::T1ByteEnum<NativeMode>>) == alignof(SDK::TArray<NativeMode>));
 
 /** Confirms the MSVC x64 plain-char behavior required by native char enums. */
 static_assert(CHAR_MIN == -128);
@@ -85,4 +92,21 @@ constexpr bool VerifyByteWrapperMemberOperations()
 }
 static_assert(VerifyByteWrapperMemberOperations());
 
+bool VerifyByteArrayOperations()
+{
+	using Storage = SDK::T1ByteEnum<NativeMode>;
+	std::array<Storage, 3> elements{};
+	SDK::TArray<Storage> array(elements.data(), 0, static_cast<std::int32_t>(elements.size()));
+	if (!array.Add(NativeMode::Enabled) || !array.Add(NativeMode::Disabled)) return false;
+	if (array.Num() != 2 || array[0] != NativeMode::Enabled || array[1] != NativeMode::Disabled) return false;
+	const auto found = array.Find(NativeMode::Enabled);
+	return found.has_value() && *found == NativeMode::Enabled
+		&& array.GetDataPtr() + 1 == &elements[1];
+}
+
 } // namespace EnumStorageFixture
+
+int main()
+{
+	return EnumStorageFixture::VerifyByteArrayOperations() ? 0 : 1;
+}

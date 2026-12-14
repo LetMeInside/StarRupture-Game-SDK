@@ -422,19 +422,43 @@ def _class_scope_intervals(code: str) -> list[dict[str, Any]]:
     return scopes
 
 
+def _template_arguments(type_form: str, template: str) -> list[str] | None:
+    """Split one exact PDB template spelling into its top-level arguments."""
+    prefix = template + "<"
+    if not type_form.startswith(prefix): return None
+    depth = 1
+    arguments = []
+    start = len(prefix)
+    for index in range(start, len(type_form)):
+        character = type_form[index]
+        if character == "<": depth += 1
+        elif character == ">":
+            depth -= 1
+            if depth == 0:
+                if type_form[index + 1:].strip(): return None
+                arguments.append(type_form[start:index].strip())
+                return arguments if all(arguments) else None
+        elif character == "," and depth == 1:
+            arguments.append(type_form[start:index].strip())
+            start = index + 1
+    return None
+
+
 def _qualified_storage_field_uses(declaration: EnumDeclaration, uses: list[dict[str, Any]],
                                   evidence: dict[str, Any] | None, target: str,
-                                  native_size: int) -> tuple[bool, list[dict[str, Any]]]:
-    """Accept exact direct fields or proven TEnumAsByte fields, one-to-one."""
+                                  native_size: int, native_enum_name: str
+                                  ) -> tuple[bool, list[dict[str, Any]], dict[str, int]]:
+    """Accept exact scalar and TArray enum storage anchors, one-to-one."""
+    counts = {"directField": 0, "byteField": 0, "directContainer": 0, "byteContainer": 0}
     if not uses:
         return (not any(record.get("target") == target and record.get("identity") == declaration.identity
-                        for record in (evidence or {}).get("fieldUses", [])), [])
+                        for record in (evidence or {}).get("fieldUses", [])), [], counts)
     if not evidence:
-        return False, []
+        return False, [], counts
     rows = [record for record in evidence.get("fieldUses", [])
             if record.get("target") == target and record.get("identity") == declaration.identity]
     if len(rows) != len(uses):
-        return False, []
+        return False, [], counts
     by_location: dict[tuple[str, str], list[tuple[int, dict[str, Any]]]] = collections.defaultdict(list)
     for index, row in enumerate(rows):
         by_location[(row["sourceFile"], str(row["line"]))].append((index, row))
@@ -444,49 +468,91 @@ def _qualified_storage_field_uses(declaration: EnumDeclaration, uses: list[dict[
         key = (use["relativePath"], str(use["line"]))
         matches = by_location.get(key, [])
         if len(matches) != 1:
-            return False, []
+            return False, [], {"directField": 0, "byteField": 0, "directContainer": 0, "byteContainer": 0}
         row_index, row = matches[0]
         if row_index in consumed:
-            return False, []
+            return False, [], {"directField": 0, "byteField": 0, "directContainer": 0, "byteContainer": 0}
         consumed.add(row_index)
         sizes = {value for value in row["pdbMatchedTypeSizesBytes"].split("|") if value}
         property_size = row["propertyAnnotationSizeBytes"]
         matched_forms = {value.strip() for value in row["pdbMatchedTypeForms"].split("|") if value.strip()}
         source_expression = " ".join(row["sourceTypeOrExpression"].split())
-        direct_declaration = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", source_expression)
-        source_declaration = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", use["codeText"])
-        direct_storage = (row["typeForm"] == "direct" and matched_forms == {declaration.name}
+        enum_names = {declaration.name, native_enum_name}
+        scalar_source = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", source_expression)
+        scalar_code = re.fullmatch(rf"{re.escape(declaration.name)}\s+([A-Za-z_]\w*)\s*;", use["codeText"])
+        direct_storage = (row["containerKind"] in ("", "none") and row.get("arrayDimension", "") == ""
+                          and row["typeForm"] == "direct" and matched_forms in ({declaration.name}, {native_enum_name})
                           and sizes == {str(native_size)} and property_size == str(native_size)
-                          and row["pdbStorageSizeAgreement"] == "yes")
-        byte_type_form = f"TEnumAsByte<enum {declaration.name}>"
-        byte_storage = (row["typeForm"] == "direct" and matched_forms == {byte_type_form}
+                          and row["pdbStorageSizeAgreement"] == "yes" and scalar_source and scalar_code)
+        byte_scalar_form = next((form for form in matched_forms
+                                 if (args := _template_arguments(form, "TEnumAsByte")) is not None
+                                 and len(args) == 1 and re.fullmatch(r"enum\s+[A-Za-z_]\w*", args[0])
+                                 and args[0].removeprefix("enum ") in enum_names), None)
+        byte_storage = (row["containerKind"] in ("", "none") and row.get("arrayDimension", "") == ""
+                        and row["typeForm"] == "direct" and matched_forms == {byte_scalar_form}
                         and sizes == {"1"} and property_size == "1"
-                        and row["pdbStorageSizeAgreement"] == "yes")
+                        and row["pdbStorageSizeAgreement"] == "yes" and scalar_source and scalar_code)
+        container_source = re.fullmatch(rf"TArray\s*<\s*{re.escape(declaration.name)}\s*>\s*([A-Za-z_]\w*)\s*;", source_expression)
+        container_code = re.fullmatch(rf"TArray\s*<\s*{re.escape(declaration.name)}\s*>\s*([A-Za-z_]\w*)\s*;", use["codeText"])
+        array_form = next(iter(matched_forms)) if len(matched_forms) == 1 else ""
+        array_arguments = _template_arguments(array_form, "TArray")
+        qualified_allocator = (array_arguments is not None and len(array_arguments) == 2
+                               and re.fullmatch(r"TSizedDefaultAllocator\s*<\s*32\s*>", array_arguments[1]))
+        direct_array = (qualified_allocator
+                        and re.fullmatch(r"enum\s+[A-Za-z_]\w*", array_arguments[0])
+                        and array_arguments[0].removeprefix("enum ") in enum_names)
+        byte_array = False
+        if qualified_allocator:
+            element_arguments = _template_arguments(array_arguments[0], "TEnumAsByte")
+            byte_array = (element_arguments is not None and len(element_arguments) == 1
+                          and re.fullmatch(r"enum\s+[A-Za-z_]\w*", element_arguments[0])
+                          and element_arguments[0].removeprefix("enum ") in enum_names)
+        array_storage = (row["containerKind"] == "TArray" and row.get("arrayDimension", "") == ""
+                         and row["typeForm"] == "direct" and len(matched_forms) == 1
+                         and (direct_array or byte_array) and sizes == {"16"}
+                         and property_size == "16"
+                         and row["pdbStorageSizeAgreement"] == "container_outer_size_only"
+                         and row["useSiteKind"] == "aggregate_storage_field"
+                         and container_source and container_code)
         supported_storage_kind = (row["useSiteKind"] in {"aggregate_storage_field", "parameter_storage_field"}
                                   if direct_storage else row["useSiteKind"] == "aggregate_storage_field")
         if (row["pdbAnchorMatch"] != "exact" or not supported_storage_kind
-                or not (direct_storage or byte_storage)
-                or not direct_declaration or not source_declaration
-                or direct_declaration.group(1) != source_declaration.group(1)
-                or direct_declaration.group(1) != row["memberName"]
+                or not (direct_storage or byte_storage or array_storage)
+                or (direct_storage or byte_storage) and (scalar_source.group(1) != scalar_code.group(1)
+                                                          or scalar_source.group(1) != row["memberName"])
+                or array_storage and (container_source.group(1) != container_code.group(1)
+                                      or container_source.group(1) != row["memberName"])
                 or use["ownerType"] != row["containingType"]
                 or use["ownerTypeAmbiguous"]
-                or row["containerKind"] not in ("", "none")
-                or row.get("arrayDimension", "")
-                or not (direct_storage or byte_storage)):
-            return False, []
+                or not (direct_storage or byte_storage or array_storage)):
+            return False, [], {"directField": 0, "byteField": 0, "directContainer": 0, "byteContainer": 0}
         if byte_storage:
             indent = re.match(r"\s*", use["sourceText"]).group(0)
-            start = use["sourceOffset"] + len(indent)
+            start = use["sourceOffset"] + len(indent) + use["codeText"].index(declaration.name)
             byte_edits.append({"kind": "byte-backed-field", "datatypeGroupId": _declaration_id(declaration),
                                "relativePath": use["relativePath"], "start": start,
                                "end": start + len(declaration.name), "old": declaration.name,
                                "new": f"T1ByteEnum<{declaration.name}>",
                                "ownerType": row["containingType"], "memberName": row["memberName"],
-                               "storageOffsetHex": row["storageOffsetHex"], "nativeTypeForm": byte_type_form})
+                               "storageOffsetHex": row["storageOffsetHex"], "nativeTypeForm": byte_scalar_form})
+            counts["byteField"] += 1
+        elif direct_storage:
+            counts["directField"] += 1
+        elif byte_array:
+            indent = re.match(r"\s*", use["sourceText"]).group(0)
+            start = use["sourceOffset"] + len(indent) + use["codeText"].index(declaration.name)
+            byte_edits.append({"kind": "byte-backed-tarray-element", "datatypeGroupId": _declaration_id(declaration),
+                               "relativePath": use["relativePath"], "start": start,
+                               "end": start + len(declaration.name), "old": declaration.name,
+                               "new": f"T1ByteEnum<{declaration.name}>",
+                               "ownerType": row["containingType"], "memberName": row["memberName"],
+                               "storageOffsetHex": row["storageOffsetHex"], "nativeTypeForm": array_form})
+            counts["byteContainer"] += 1
+        else:
+            counts["directContainer"] += 1
     if len(consumed) != len(rows):
-        return False, []
-    return True, byte_edits
+        return False, [], {"directField": 0, "byteField": 0, "directContainer": 0, "byteContainer": 0}
+    return True, byte_edits, counts
 
 
 def _tree_fingerprint(file_hashes: dict[str, str]) -> str:
@@ -628,8 +694,9 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
                     blockers.append("generated enum short name is not unique")
                 if native_type == "char" and plain_char_mode != "signed":
                     blockers.append("native plain char requires an explicit signed-char target contract")
-                has_exact_supported_uses, byte_edits = _qualified_storage_field_uses(
-                    declaration, use_record["uses"], use_site_evidence, target, native_underlying["size"])
+                has_exact_supported_uses, byte_edits, use_counts = _qualified_storage_field_uses(
+                    declaration, use_record["uses"], use_site_evidence, target, native_underlying["size"],
+                    native["name"].split("::")[-1])
                 if use_record["uses"] and not has_exact_supported_uses:
                     blockers.append("generated declarations, expressions, helper uses, or callable/property types remain outside supported forward declarations")
                 if not use_record["uses"] and use_site_evidence is not None and not has_exact_supported_uses:
@@ -650,13 +717,15 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
                     "nativeUnderlying": native_type,
                     "status": group_status,
                     "useDisposition": ("unused-in-generated-source" if not use_record["uses"] else
-                                       "pdb-qualified-direct-and-byte-backed-fields" if has_exact_supported_uses and byte_edits and len(byte_edits) < len(use_record["uses"]) else
+                                       "pdb-qualified-container-and-field-uses" if has_exact_supported_uses and (use_counts["directContainer"] or use_counts["byteContainer"]) else
                                        "pdb-qualified-byte-backed-fields" if has_exact_supported_uses and byte_edits else
                                        "pdb-qualified-direct-fields" if has_exact_supported_uses else "unresolved-source-uses"),
                     "sourceUses": use_record["uses"],
                     "qualifiedFieldUseCount": len(use_record["uses"]) if has_exact_supported_uses else 0,
-                    "qualifiedDirectFieldUseCount": len(use_record["uses"]) - len(byte_edits) if has_exact_supported_uses else 0,
-                    "qualifiedByteBackedFieldUseCount": len(byte_edits) if has_exact_supported_uses else 0,
+                    "qualifiedDirectFieldUseCount": use_counts["directField"] if has_exact_supported_uses else 0,
+                    "qualifiedByteBackedFieldUseCount": use_counts["byteField"] if has_exact_supported_uses else 0,
+                    "qualifiedDirectContainerUseCount": use_counts["directContainer"] if has_exact_supported_uses else 0,
+                    "qualifiedByteBackedContainerUseCount": use_counts["byteContainer"] if has_exact_supported_uses else 0,
                     "forwardDeclarationCount": len(use_record["forwardDeclarations"]),
                     "blockers": blockers,
                 }

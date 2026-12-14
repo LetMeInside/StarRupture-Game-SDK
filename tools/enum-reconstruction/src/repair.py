@@ -193,7 +193,7 @@ def build_patched_files(root: Path, plan: dict[str, Any]) -> dict[str, bytes]:
                 raise ValueError(f"stale forward declaration span in {relative}")
             changes.append((edit["start"], edit["end"], edit["new"]))
         for edit in field_edits.get(relative, []):
-            if edit.get("kind") != "byte-backed-field":
+            if edit.get("kind") not in {"byte-backed-field", "byte-backed-tarray-element"}:
                 raise ValueError(f"unsupported field storage edit in {relative}")
             if original_text[edit["start"]:edit["end"]] != edit["old"]:
                 raise ValueError(f"stale byte-backed field span in {relative}")
@@ -265,8 +265,10 @@ def apply_plan(root: Path, plan: dict[str, Any], apply: bool,
                              if edit.get("datatypeGroupId") == group_id]
         if field_group_edits and group["status"] != "applied":
             raise ValueError(f"deferred datatype group has active byte-backed field edits {group_id}")
-        if group["status"] == "applied" and group.get("qualifiedByteBackedFieldUseCount", 0) != len(field_group_edits):
-            raise ValueError(f"incomplete byte-backed field correction group {group_id}")
+        expected_storage_edits = (group.get("qualifiedByteBackedFieldUseCount", 0)
+                                  + group.get("qualifiedByteBackedContainerUseCount", 0))
+        if group["status"] == "applied" and expected_storage_edits != len(field_group_edits):
+            raise ValueError(f"incomplete byte-backed storage correction group {group_id}")
     if any(group_id not in groups for group_id in actions_by_group):
         raise ValueError("datatype correction action has no validated correction group")
     actual = current_file_hashes(root)
