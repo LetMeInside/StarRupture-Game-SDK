@@ -117,7 +117,7 @@ def _candidate_names(declaration: EnumDeclaration) -> set[str]:
     return names
 
 
-def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[str, Any]]]) -> tuple[dict[str, Any] | None, list[dict[str, Any]]]:
+def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[str, Any]]]) -> tuple[dict[str, Any] | None, list[dict[str, Any]], list[dict[str, Any]]]:
     """Choose a unique complete record using identity, values and member evidence."""
     names = _candidate_names(declaration)
     candidates = []
@@ -141,10 +141,15 @@ def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[
                 and not _empty_enum_has_conflicting_incomplete_record(record)):
             return record, [{"record": record, "score": (True, True, 0, 0, 0, True),
                              "exactPairs": 0, "valueOverlap": 0, "prefix": None,
-                             "emptyExactIdentity": True}]
+                             "emptyExactIdentity": True}], []
     scored = []
+    diagnostics = []
     for record in unique.values():
         exact_pairs = len(generated_set.intersection(record["members"]))
+        native_names = {name for name, _ in record["members"]}
+        generated_names = {name for name, _ in generated}
+        member_name_agreements = sorted(generated_names.intersection(native_names))
+        exact_name_value_pairs = sorted({(name, value) for name, value in generated_set.intersection(record["members"])})
         value_overlap = len(generated_values.intersection(record["memberValueMap"]))
         smaller = min(len(generated_values), len(record["memberValueMap"]))
         ratio = value_overlap / smaller if smaller else 0
@@ -155,28 +160,45 @@ def _match_native(declaration: EnumDeclaration, native_map: dict[str, list[dict[
         width, signed = TYPE_WIDTHS.get(declaration.underlying, (None, None))
         native_underlying = record["underlying"]
         abi_hit = width is not None and width // 8 == native_underlying.get("size") and signed == native_underlying.get("signed")
-        qualified = (
+        # Type identity and common values are insufficient: 0 and 1 are
+        # ubiquitous. Require an exact member name/value pair or a prefix
+        # proven by three unique value/name pairs before this record qualifies.
+        name_evidence = exact_pairs > 0 or transform is not None
+        qualified = name_evidence and (
             (full_hit and value_overlap >= min(2, smaller) and ratio >= 0.5)
             or (exact_pairs >= min(2, smaller) and exact_pairs / smaller >= 0.5 if smaller else False)
             or (type_hit and transform and value_overlap >= min(3, smaller) and ratio >= 0.5)
         )
+        candidate = {"record": record, "score": (full_hit, type_hit, exact_pairs, value_overlap, ratio, abi_hit),
+                     "exactPairs": exact_pairs, "valueOverlap": value_overlap, "prefix": transform,
+                     "memberNameAgreements": member_name_agreements,
+                     "exactNameValuePairs": exact_name_value_pairs,
+                     "qualified": qualified}
         if qualified:
-            scored.append({"record": record, "score": (full_hit, type_hit, exact_pairs, value_overlap, ratio, abi_hit),
-                           "exactPairs": exact_pairs, "valueOverlap": value_overlap, "prefix": transform})
+            scored.append(candidate)
+        if exact_pairs == 0:
+            if qualified and transform:
+                candidate["diagnosticStatus"] = "accepted-prefix-relationship"
+            elif member_name_agreements:
+                candidate["diagnosticStatus"] = "rejected-name-only-agreement"
+            else:
+                candidate["diagnosticStatus"] = "rejected-no-agreeing-member-names"
+            diagnostics.append(candidate)
     conflicting_names: dict[str, set[tuple[Any, ...]]] = collections.defaultdict(set)
     for candidate in scored:
         candidate_record = candidate["record"]
         conflicting_names[candidate_record["name"]].add(
             (candidate_record["underlying"].get("size"), candidate_record["underlying"].get("signed"), tuple(candidate_record["members"]))
         )
+    qualified_candidates = [item for item in scored if item["qualified"]]
     if any(len(signatures) > 1 for signatures in conflicting_names.values()):
-        return None, scored
-    scored.sort(key=lambda item: item["score"], reverse=True)
-    if not scored: return None, scored
-    best = scored[0]
-    tied = [item for item in scored if item["score"] == best["score"]]
-    if len(tied) != 1: return None, scored
-    return best["record"], scored
+        return None, qualified_candidates, diagnostics
+    qualified_candidates.sort(key=lambda item: item["score"], reverse=True)
+    if not qualified_candidates: return None, [], diagnostics
+    best = qualified_candidates[0]
+    tied = [item for item in qualified_candidates if item["score"] == best["score"]]
+    if len(tied) != 1: return None, qualified_candidates, diagnostics
+    return best["record"], qualified_candidates, diagnostics
 
 
 def _type_bounds(type_name: str) -> tuple[int, int] | None:
@@ -378,6 +400,9 @@ def _enum_record(declaration: EnumDeclaration, native: dict[str, Any] | None, sc
         "matchStatus": "matched-complete-unique" if native else ("ambiguous" if scored else "unmatched"),
         "candidateEvidence": [{"name": item["record"]["name"], "recordTypeIndices": sorted(item["record"]["recordTypeIndices"]),
                                "score": list(item["score"]), "exactPairs": item["exactPairs"],
+                               "agreeingMemberNames": item.get("memberNameAgreements", []),
+                               "exactNameValuePairs": [{"name": name, "value": str(value)}
+                                                        for name, value in item.get("exactNameValuePairs", [])],
                                "valueOverlap": item["valueOverlap"]} for item in scored[:8]],
         "members": rows,
     }
@@ -704,8 +729,8 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
     datatype_candidates = set()
     for path, text, encoding, enums in parsed_files:
         for declaration in enums:
-            native, scored = _match_native(declaration, native_map)
-            matched.append((path, text, encoding, declaration, native, scored))
+            native, scored, match_diagnostics = _match_native(declaration, native_map)
+            matched.append((path, text, encoding, declaration, native, scored, match_diagnostics))
             if native:
                 width, signed = TYPE_WIDTHS.get(declaration.underlying, (None, None))
                 native_underlying = native["underlying"]
@@ -718,7 +743,7 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
     datatype_groups = []
     forward_declaration_edits = []
     field_storage_edits = []
-    for path, text, encoding, declaration, native, scored in matched:
+    for path, text, encoding, declaration, native, scored, match_diagnostics in matched:
         relative = path.relative_to(root).as_posix()
         decl_id = _declaration_id(declaration)
         correction_type = None
@@ -823,6 +848,18 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
         "sdkRootLabel": target, "sourceFileCount": len(file_hashes),
         "sourceTreeSha256": source_tree_sha256, "sourceFileHashes": file_hashes,
         "declarations": declarations, "actions": actions,
+        "matchDiagnostics": [
+            {"declarationId": _declaration_id(declaration), "identity": declaration.identity,
+             "candidateName": candidate["record"]["name"],
+             "agreeingMemberNames": candidate["memberNameAgreements"],
+             "exactNameValuePairs": [{"name": name, "value": str(value)}
+                                     for name, value in candidate["exactNameValuePairs"]],
+             "provenPrefix": candidate.get("prefix"), "status": candidate["diagnosticStatus"]}
+            for path, text, encoding, declaration, native, candidates, diagnostics in matched
+            for candidate in diagnostics
+            if candidate["exactPairs"] == 0
+            and candidate["record"]["name"].split("::")[-1] in _candidate_names(declaration)
+        ],
         "datatypeGroups": datatype_groups,
         "forwardDeclarationEdits": forward_declaration_edits,
         "fieldStorageEdits": field_storage_edits,
@@ -837,3 +874,4 @@ def qualify_sdk(root: Path, target: str, build_id: str, manifest: dict[str, Any]
     plan["sourceTreeSha256After"] = _tree_fingerprint(after_hashes)
     plan["contentSha256"] = canonical_hash({key: value for key, value in plan.items() if key != "contentSha256"})
     return plan
+

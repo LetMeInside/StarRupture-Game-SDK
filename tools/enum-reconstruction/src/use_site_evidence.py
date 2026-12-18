@@ -101,7 +101,7 @@ def build_use_site_evidence(root: Path, target: str, build_id: str, manifest: di
     candidates = set()
     aliases_to_names: dict[str, set[str]] = defaultdict(set)
     for declaration in declarations:
-        native, _ = _match_native(declaration, native_map)
+        native, _, _ = _match_native(declaration, native_map)
         if not native:
             continue
         native_by_name[declaration.name] = native
@@ -258,3 +258,4 @@ def build_use_site_evidence(root: Path, target: str, build_id: str, manifest: di
         "contentSha256": evidence["contentSha256"],
     }
     return evidence, report
+

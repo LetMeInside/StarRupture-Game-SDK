@@ -231,6 +231,8 @@ def current_file_hashes(root: Path) -> dict[str, str]:
     result = {}
     for path in sorted(root.rglob("*")):
         if path.is_file() and path.suffix.lower() in {".hpp", ".h", ".cpp", ".inl", ".cc", ".cxx"}:
+            if path.name.casefold() == "basic.hpp":
+                continue
             digest = hashlib.sha256(path.read_bytes()).hexdigest()
             result[path.relative_to(root).as_posix()] = digest
     return result
@@ -303,3 +305,4 @@ def apply_plan(root: Path, plan: dict[str, Any], apply: bool,
         raise
     return {"status": "applied", "changedFiles": len(patched),
             "changedMembers": sum(1 for action in plan["actions"] if not action.get("deferred"))}
+

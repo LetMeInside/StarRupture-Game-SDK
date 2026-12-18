@@ -81,7 +81,7 @@ class MsfPdb:
         return entries
     @staticmethod
     def primitive(index):
-        types={0x10:('char',1,True),0x20:('unsigned char',1,False),0x11:('short',2,True),0x21:('unsigned short',2,False),0x12:('long',4,True),0x22:('unsigned long',4,False),0x13:('long long',8,True),0x23:('unsigned long long',8,False),0x68:('int8',1,True),0x69:('uint8',1,False),0x72:('int16',2,True),0x73:('uint16',2,False),0x74:('int32',4,True),0x75:('uint32',4,False),0x76:('int64',8,True),0x77:('uint64',8,False)}
+        types={0x10:('int8',1,True),0x20:('unsigned char',1,False),0x11:('short',2,True),0x21:('unsigned short',2,False),0x12:('long',4,True),0x22:('unsigned long',4,False),0x13:('long long',8,True),0x23:('unsigned long long',8,False),0x68:('int8',1,True),0x69:('uint8',1,False),0x72:('int16',2,True),0x73:('uint16',2,False),0x74:('int32',4,True),0x75:('uint32',4,False),0x76:('int64',8,True),0x77:('uint64',8,False)}
         return types.get(index&0xff)
     def underlying(self,index,depth=0):
         if depth>16:return None
@@ -116,3 +116,4 @@ def main():
         for item in pdb.enums():f.write(json.dumps(item,separators=(',',':'),ensure_ascii=False)+'\n');count+=1
     print(json.dumps({'identity':pdb.identity,'enumRecords':count,'output':str(out),'tpiBytes':len(pdb.tpi)}))
 if __name__=='__main__':main()
+

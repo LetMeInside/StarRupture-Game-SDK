@@ -18,9 +18,12 @@ sys.path.insert(0, str(SOURCE))
 from native_manifest import (USE_SITE_FORMAT, USE_SITE_SCHEMA_VERSION, _validate_pe_pair,
                              canonical_hash, validate_native_manifest)
 from pe_identity import pe_identity
-from qualification import _class_scope_intervals, _tree_fingerprint, qualify_sdk
-from repair import apply_plan, current_file_hashes
-from source import parse_source
+from qualification import (_class_scope_intervals, _match_native, _native_maps,
+                           _tree_fingerprint, qualify_sdk)
+from repair import apply_plan, build_patched_files, current_file_hashes
+from source import parse_source, scan_sdk
+from codeview import MsfPdb
+from enum_reconstruction import _change_report, main
 from use_site_evidence import (_read_field_records, build_use_site_evidence,
                                generated_field_owner_members)
 
@@ -86,6 +89,94 @@ class EnumReconstructionTests(unittest.TestCase):
         second_plan = qualify_sdk(self.root, "Client", "TestFixture", self.manifest)
         self.assertFalse(any(action["declarationId"] == row["declarationId"]
                              for action in second_plan["actions"]))
+
+    def test_same_enum_name_and_shared_values_without_member_names_do_not_match(self) -> None:
+        altered = copy.deepcopy(self.manifest)
+        record = next(item for item in altered["nativeEnums"] if item["name"] == "Fixture::Plain")
+        record["members"] = [{**member, "name": "Unrelated" + str(index)}
+                             for index, member in enumerate(record["members"])]
+        _, _, declarations = parse_source(self.root / "GeneratedEnumFixture.hpp", self.root)
+        declaration = next(item for item in declarations if item.identity == "Fixture.Plain")
+        matched, candidates, diagnostics = _match_native(declaration, _native_maps(altered))
+        self.assertIsNone(matched)
+        self.assertTrue(any(item["record"]["name"] == "Fixture::Plain" and item["exactPairs"] == 0
+                            and item["prefix"] is None for item in diagnostics))
+
+    def test_candidate_report_separates_name_agreement_from_exact_name_value_pair(self) -> None:
+        altered = copy.deepcopy(self.manifest)
+        record = next(item for item in altered["nativeEnums"] if item["name"] == "Fixture::Plain")
+        _, _, declarations = parse_source(self.root / "GeneratedEnumFixture.hpp", self.root)
+        declaration = next(item for item in declarations if item.identity == "Fixture.Plain")
+        generated_name = declaration.members[0].name
+        record["members"] = [{**member, "name": "Unrelated" + str(index),
+                              "value": str(int(member["value"]) + 1000)}
+                             for index, member in enumerate(record["members"])]
+        record["members"][0]["name"] = generated_name
+        matched, _, diagnostics = _match_native(declaration, _native_maps(altered))
+        candidate = next(item for item in diagnostics if item["record"]["name"] == "Fixture::Plain")
+        self.assertIsNone(matched)
+        self.assertEqual(candidate["diagnosticStatus"], "rejected-name-only-agreement")
+        self.assertEqual(candidate["memberNameAgreements"], [generated_name])
+        self.assertEqual(candidate["exactNameValuePairs"], [])
+
+    def test_basic_hpp_is_excluded_from_reconstruction_inventory(self) -> None:
+        basic_dir = self.root / "SDK"
+        basic_dir.mkdir()
+        basic = basic_dir / "Basic.hpp"
+        basic.write_text("enum EObjectFlags { BeginDestroyed = 1, } ;\n", encoding="utf-8")
+        before = basic.read_bytes()
+        scanned = scan_sdk(self.root)
+        self.assertNotIn("Basic.hpp", [path.name for path, _, _, _ in scanned])
+        plan = qualify_sdk(self.root, "Client", "TestFixture", self.manifest)
+        self.assertFalse(any(path.endswith("Basic.hpp") for path in plan["sourceFileHashes"]))
+        self.assertFalse(any(path.endswith("Basic.hpp") for path in current_file_hashes(self.root)))
+        apply_plan(self.root, plan, apply=True)
+        self.assertEqual(basic.read_bytes(), before)
+
+    def test_requalifying_corrected_sdk_has_no_active_actions(self) -> None:
+        apply_plan(self.root, self.plan, apply=True)
+        second = qualify_sdk(self.root, "Client", "TestFixture", self.manifest)
+        self.assertFalse([action for action in second["actions"] if not action.get("deferred")])
+        self.assertEqual(second["sourceTreeSha256"], second["sourceTreeSha256After"])
+
+    def test_interrupted_partial_apply_requires_a_fresh_clean_copy(self) -> None:
+        (self.root / "SecondGeneratedEnumFixture.hpp").write_bytes(
+            (FIXTURES / "GeneratedEnumFixture.hpp").read_bytes())
+        plan = qualify_sdk(self.root, "Client", "TestFixture", self.manifest)
+        patched = build_patched_files(self.root, plan)
+        self.assertGreaterEqual(len(patched), 2)
+        first_path = next(iter(patched))
+        untouched = {relative: (self.root / relative).read_bytes()
+                     for relative in patched if relative != first_path}
+        (self.root / first_path).write_bytes(patched[first_path])
+        with self.assertRaisesRegex(ValueError, "does not match the evidence-bound source snapshot"):
+            apply_plan(self.root, plan, apply=True)
+        for relative, content in untouched.items():
+            self.assertEqual((self.root / relative).read_bytes(), content)
+
+    def test_build_stamp_mismatch_is_rejected_before_apply(self) -> None:
+        (self.root / "build_cl.txt").write_text("456\n", encoding="utf-8")
+        before = (self.root / "GeneratedEnumFixture.hpp").read_bytes()
+        status = main(["repair", "--target", "Client", "--build-id", "++Earth20+Kobalt-CL-123",
+                       "--sdk-root", str(self.root), "--evidence", str(self.root / "missing.json"), "--apply"])
+        self.assertEqual(status, 2)
+        self.assertEqual((self.root / "GeneratedEnumFixture.hpp").read_bytes(), before)
+
+    def test_signed_char_primitive_codeview_type_is_int8(self) -> None:
+        self.assertEqual(MsfPdb.primitive(0x10), ("int8", 1, True))
+
+    def test_combined_client_server_change_report_is_complete(self) -> None:
+        client = {"target": "Client", "gameBuildId": "CL-131596", "declarations": [
+            {"declarationId": "x", "identity": "Game.EFoo", "sourceFile": "Foo.hpp"}], "actions": [
+            {"kind": "remove-member", "declarationId": "x", "generatedName": "Foo_MAX", "generatedValue": "4"},
+            {"kind": "correct-member", "declarationId": "x", "generatedName": "Old", "nativeName": "New",
+             "generatedValue": "2", "nativeValue": "2"}]}
+        server = copy.deepcopy(client)
+        server["target"] = "Server"
+        report = _change_report([client, server])
+        self.assertEqual(report["counts"]["Client"], {"removed": 1, "renamed": 1})
+        self.assertEqual(report["targets"]["Server"]["removed"][0]["generatedName"], "Foo_MAX")
+        self.assertEqual(report["targets"]["Client"]["renamed"][0]["sourceFile"], "Foo.hpp")
 
     def test_identifier_can_be_corrected_while_unrepresentable_value_is_deferred(self) -> None:
         row = next(item for item in self.plan["declarations"] if item["identity"] == "Fixture.PrefixAndNumeric")
@@ -1008,3 +1099,4 @@ class EnumReconstructionTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)
+

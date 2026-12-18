@@ -79,7 +79,7 @@ Use a separate command and output manifest for `Server`. The native evidence for
 
 ## Qualify the complete generated tree
 
-Qualification recursively scans `.h`, `.hpp`, `.cpp`, `.inl`, `.cc`, and `.cxx` files. It writes one plan containing every enum declaration and enumerator, candidate matching evidence, correction actions, unresolved cases, and deferred type mismatches.
+Qualification recursively scans `.h`, `.hpp`, `.cpp`, `.inl`, `.cc`, and `.cxx` files, except hand-maintained `Basic.hpp`, which is outside reconstruction scope. It writes one plan containing every scanned enum declaration and enumerator, candidate matching evidence, correction actions, unresolved cases, and deferred type mismatches.
 
 ```powershell
 python src\enum_reconstruction.py qualify `
@@ -94,7 +94,7 @@ python src\enum_reconstruction.py qualify `
 
 The `--use-site-evidence` argument is optional. Without it, datatype corrections are limited to enums with no generated source uses other than their definition and editable forward declarations. Use-site sidecars are qualification inputs; the later `repair` command needs only the validated plan.
 
-The plan format is `starrupture.enum-reconstruction-plan` schema version 1. It records SHA-256 for every supported SDK source file and the full source-tree fingerprint before and after the proposed patch. It also binds to the native evidence hash and the selected plain-char target contract. Matching uses complete native records plus names, values, type shape, and corroborating identity. Conflicting or incomplete records do not establish non-membership.
+The plan format is `starrupture.enum-reconstruction-plan` schema version 1. It records SHA-256 for every supported SDK source file (excluding `Basic.hpp`) and the full source-tree fingerprint before and after the proposed patch. It also binds to the native evidence hash and the selected plain-char target contract. Matching uses complete native records plus names, values, type shape, and corroborating identity. A candidate needs at least one exactly agreeing member name or a prefix demonstrated by three unique value/name pairs; enum-name and numerical overlap alone never qualify. Conflicting or incomplete records do not establish non-membership. `matchDiagnostics` records same-name candidates that have no agreeing member names, including whether a proven prefix justified a match.
 
 Plan schema version 1 has additive `datatypeGroups` and `forwardDeclarationEdits` fields. A datatype group binds one complete native enum definition to its generated declaration, verified source-use scan, any unique forward declarations, and the member corrections that depend on the native base type. Groups with no generated uses can be corrected when every member is resolved. Groups with uses can be corrected only when every use maps one-to-one to exact PDB field evidence for a supported storage form. Supported forms are direct scalar enum fields with matching native and reflected sizes, proven `TEnumAsByte` scalar fields represented by `T1ByteEnum`, and single-enum `TArray` fields with the qualified default allocator and exact 16-byte x64 header contract; array elements may be direct or proven byte-backed. Any unmatched field, other property wrapper, unsupported container, helper, value expression, or callable use defers the whole group. PDB field anchors qualify storage only; they do not prove native callable signatures.
 
@@ -106,6 +106,8 @@ Native enums whose declared underlying type is plain `char` require an explicit 
 
 `repair` is report-only unless `--apply` is supplied. The entire plan and source snapshot are validated and patched in memory before any write. Stale files, mismatched target/build, bad evidence hashes, overlapping edits, and unsupported source anchors are rejected. A second apply of the same plan is a no-op.
 
+Every command that accepts `--sdk-root` first checks the trailing `CL-<number>` in `--build-id` against the exact numeric value in that SDK root's `build_cl.txt`. Missing or mismatched build stamps stop before evidence output or source changes.
+
 ```powershell
 # Report only; no source files are written.
 python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --plain-char-mode signed
@@ -116,6 +118,17 @@ python src\enum_reconstruction.py repair --target Client --build-id '++Earth20+K
 # Verify exact corrected source file hashes.
 python src\enum_reconstruction.py verify --target Client --build-id '++Earth20+Kobalt-CL-131596' --sdk-root 'C:\path\to\Client SDK' --evidence .\Client-RepairPlan.v1.json --plain-char-mode signed
 ```
+
+After creating both target plans, create one complete dependent-plugin review report. It lists every active removed and renamed enumerator with its enum identity, source file, prior name/value, and native name/value:
+
+```powershell
+python src\enum_reconstruction.py report `
+  --client-plan .\Client-RepairPlan.v1.json `
+  --server-plan .\Server-RepairPlan.v1.json `
+  --output .\Client-Server-EnumeratorChanges.v1.json
+```
+
+Run qualification and apply from clean, isolated Client and Server working copies. Do not apply a plan to a tree with unrelated edits. Apply stages each output file before replacing sources, but process termination during the replacement phase can leave a partially changed tree. If that happens, discard that isolated working copy by restoring it from a fresh clean checkout/copy of the matching SDK, then rerun qualification and report-only review before applying again. Do not resume against a partially changed tree; its hashes intentionally fail the plan's source-snapshot check. Keep the original SDK untouched until the repaired copy passes verification.
 
 The source editor changes only qualified member spans, qualified enum base-type spans, exact forward-declaration base-type spans, qualified field-storage spans, exact fully qualified reference tokens, and established `NumValues` annotations. It preserves UTF-8 BOMs and line endings, and it writes explicit values where removing an earlier implicit enumerator would otherwise change later values. It rejects ambiguous anchors and collisions. Unscoped token references that cannot be attributed safely are reported and deferred. Type changes do not use field-size annotations as a substitute for native PDB type evidence.
 
@@ -140,7 +153,7 @@ The accepted Phase 5 evidence produced these reconstruction results:
 | Client | 2,350 | 2,017 | 472 | 86 | 241 | 11 / 4 |
 | Server | 2,351 | 2,018 | 473 | 86 | 241 | 11 / 4 |
 
-All 41 permanent Python regression tests passed, and repeated application was verified as idempotent. Under the signed plain-char MSVC configuration, both reconstructed `SDK.hpp` aggregators compiled successfully, including active layout assertions. Generated function implementation compilation succeeded for 773 of 778 Client translation units and 633 of 708 Server translation units. All five failing Client units were also compiled against the original inputs; four representative failing Server units were compiled against the originals. In both targets, every failing implementation file and its paired parameter header were unchanged from the original SDK inputs. The failures were pre-existing generated function/parameter declaration inconsistencies; no reconstruction-induced compilation blocker was identified. Full SDK compilation therefore did not pass.
+The original PR baseline had 41 permanent Python regression tests. The review follow-up adds coverage for conservative name qualification, `Basic.hpp` exclusion, build-stamp rejection, signed-char type decoding, complete target reports, and a fresh second qualification pass against a corrected SDK. Repeated application remains separately checked as idempotent. The CL-131596 totals below are the original pre-review qualification and must be regenerated with the strengthened matcher before integration. Under the signed plain-char MSVC configuration, both previously reconstructed `SDK.hpp` aggregators compiled successfully, including active layout assertions. Generated function implementation compilation succeeded for 773 of 778 Client translation units and 633 of 708 Server translation units. All five failing Client units were also compiled against the original inputs; four representative failing Server units were compiled against the originals. In both targets, every failing implementation file and its paired parameter header were unchanged from the original SDK inputs. The failures were pre-existing generated function/parameter declaration inconsistencies; no reconstruction-induced compilation blocker was identified. Full SDK compilation therefore did not pass.
 
 Two out-of-range enum warning locations remain per target: `AuNotification_structs.hpp:20` and `InterchangeNodes_structs.hpp:339`. These correspond to deferred numeric corrections and were not altered to silence warnings.
 
@@ -158,3 +171,4 @@ For SDK generation integration, run `produce` separately for Client and Server a
 - The evidence manifest avoids reopening the PDB during qualification and repair. Extract a new manifest for each validated target/build pair.
 
 No build-specific manifest, full SDK copy, PDB, game executable, or plugin material belongs in this directory's contribution. CI or generation-workflow integration should be proposed separately after maintainer review; this tool does not alter existing workflows.
+

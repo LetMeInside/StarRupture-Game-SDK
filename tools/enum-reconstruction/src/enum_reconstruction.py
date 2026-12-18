@@ -4,6 +4,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import tempfile
@@ -52,6 +53,14 @@ def _plan_summary(plan: dict[str, Any]) -> dict[str, Any]:
     datatype_group_status = {"applied": 0, "deferred": 0}
     for group in plan.get("datatypeGroups", []):
         datatype_group_status[group["status"]] = datatype_group_status.get(group["status"], 0) + 1
+    name_diagnostics = {"acceptedPrefixWithoutSharedName": 0,
+                        "rejectedWithoutSharedMemberNames": 0,
+                        "rejectedNameOnlyAgreementWithoutExactPair": 0}
+    for item in plan.get("matchDiagnostics", []):
+        key = {"accepted-prefix-relationship": "acceptedPrefixWithoutSharedName",
+               "rejected-no-agreeing-member-names": "rejectedWithoutSharedMemberNames",
+               "rejected-name-only-agreement": "rejectedNameOnlyAgreementWithoutExactPair"}[item["status"]]
+        name_diagnostics[key] += 1
     return {"target": plan["target"], "gameBuildId": plan["gameBuildId"],
             "sourceFiles": plan["sourceFileCount"], "enumDeclarations": len(declarations),
             "generatedEnumerators": enumerators, "matchStatus": {
@@ -59,10 +68,67 @@ def _plan_summary(plan: dict[str, Any]) -> dict[str, Any]:
                 "ambiguous": sum(row["matchStatus"] == "ambiguous" for row in declarations),
                 "unmatched": sum(row["matchStatus"] == "unmatched" for row in declarations)},
             "memberClassifications": classes, "proposedActions": actions,
+            "memberNameDiagnostics": name_diagnostics,
             "datatypeGroups": datatype_group_status,
             "byteBackedStorageRepairs": len(plan.get("fieldStorageEdits", [])),
             "deferred": deferred, "sourceTreeSha256": plan["sourceTreeSha256"],
             "sourceTreeSha256After": plan.get("sourceTreeSha256After")}
+
+
+def _validate_sdk_build(args: argparse.Namespace) -> None:
+    """Require the requested CL identifier to match the selected SDK's build stamp."""
+    build_file = args.sdk_root / "build_cl.txt"
+    if not build_file.is_file():
+        raise ValueError(f"SDK build stamp is missing: {build_file}")
+    stamped = build_file.read_text(encoding="utf-8-sig").strip()
+    match = re.search(r"(?:^|[-+])CL-(\d+)$", args.build_id)
+    requested_cl = match.group(1) if match else args.build_id if args.build_id.isdecimal() else None
+    if requested_cl is None or stamped != requested_cl:
+        raise ValueError(f"requested build {args.build_id!r} does not match SDK build_cl.txt value {stamped!r}")
+
+
+def _change_report(plans: list[dict[str, Any]]) -> dict[str, Any]:
+    """Return every removed and renamed enumerator from Client and Server plans."""
+    targets = {}
+    build_ids = set()
+    for plan in plans:
+        target = plan.get("target")
+        if target not in {"Client", "Server"} or target in targets:
+            raise ValueError("reports require exactly one Client plan and one Server plan")
+        build_ids.add(plan.get("gameBuildId"))
+        declarations = {row["declarationId"]: row for row in plan.get("declarations", [])}
+        removed = []
+        renamed = []
+        for action in plan.get("actions", []):
+            if action.get("deferred"):
+                continue
+            declaration = declarations.get(action.get("declarationId"), {})
+            detail = {"identity": declaration.get("identity"),
+                      "sourceFile": declaration.get("file", declaration.get("sourceFile")),
+                      "generatedName": action.get("generatedName"),
+                      "nativeName": action.get("nativeName"),
+                      "generatedValue": action.get("generatedValue"),
+                      "nativeValue": action.get("nativeValue")}
+            if action.get("kind") == "remove-member":
+                removed.append(detail)
+            elif (action.get("kind") == "correct-member"
+                  and action.get("generatedName") != action.get("nativeName")):
+                renamed.append(detail)
+        targets[target] = {"removed": removed, "renamed": renamed}
+    if set(targets) != {"Client", "Server"} or len(build_ids) != 1:
+        raise ValueError("Client and Server plans must describe the same game build")
+    return {"format": "starrupture.enum-reconstruction-change-report", "schemaVersion": 1,
+            "gameBuildId": next(iter(build_ids)), "targets": targets,
+            "counts": {target: {"removed": len(data["removed"]), "renamed": len(data["renamed"])}
+                       for target, data in targets.items()}}
+
+
+def _report(args: argparse.Namespace) -> dict[str, Any]:
+    """Write a combined dependent-plugin review report from Client and Server plans."""
+    report = _change_report([_read_json(args.client_plan), _read_json(args.server_plan)])
+    _write_json(args.output, report)
+    return {"status": "report-created", "gameBuildId": report["gameBuildId"],
+            "counts": report["counts"], "output": str(args.output)}
 
 
 def _extract(args: argparse.Namespace) -> dict[str, Any]:
@@ -290,6 +356,11 @@ def create_parser() -> argparse.ArgumentParser:
     verify.add_argument("--plain-char-mode", choices=("unknown", "signed", "unsigned"), default="unknown",
                         help="must match the target configuration recorded by qualification")
     verify.set_defaults(handler=_verify)
+    report = subparsers.add_parser("report", help="combine Client and Server removed/renamed enumerator reports")
+    report.add_argument("--client-plan", type=Path, required=True)
+    report.add_argument("--server-plan", type=Path, required=True)
+    report.add_argument("--output", type=Path, required=True)
+    report.set_defaults(handler=_report)
     return parser
 
 
@@ -298,6 +369,8 @@ def main(argv: list[str] | None = None) -> int:
     parser = create_parser()
     args = parser.parse_args(argv)
     try:
+        if getattr(args, "sdk_root", None) is not None:
+            _validate_sdk_build(args)
         result = args.handler(args)
     except (OSError, ValueError, KeyError, json.JSONDecodeError) as error:
         print(f"enum-reconstruction: error: {error}", file=sys.stderr)
@@ -309,3 +382,4 @@ def main(argv: list[str] | None = None) -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+

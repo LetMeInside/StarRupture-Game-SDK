@@ -233,6 +233,9 @@ def scan_sdk(root: Path) -> list[tuple[Path, str, str, list[EnumDeclaration]]]:
     result = []
     for path in sorted(root.rglob("*")):
         if path.is_file() and path.suffix.lower() in SOURCE_EXTENSIONS:
+            if path.name.casefold() == "basic.hpp":
+                continue
             text, encoding, declarations = parse_source(path, root)
             result.append((path, text, encoding, declarations))
     return result
+
